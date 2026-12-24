@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw057_b037_bank_030",
+ "source_batch": "b037_bank_030",
+ "scene": "bank_030",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; アゼス = Azes; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "26c92676cc674095",
+ "rows": [
+  {
+   "unit_id": "u_3ba41b2255a5",
+   "class": "dialogue",
+   "jp": "これは{1A}村の皆で出し合いました\\n{1A}少ないですが{1A}旅のしたくに\\n{1A}お役立てくだされ",
+   "jp_show": "これは 村の皆で出し合いました\\n 少ないですが 旅のしたくに\\n お役立てくだされ",
+   "old_en": "The whole village gathered this. It's not much, but please use it for your journey.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "50",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5f7bf81e8ab4",
+   "class": "dialogue",
+   "jp": "旅の先々で{1A}邪帝ギールの手先\\n{1A}邪悪の軍団が{1A}行く手を\\n{1A}阻もうとすることでしょう\\n{1E}しかし{1A}人々の話をよく聞き\\n{1A}勇気と知恵を{1A}もってすれば\\n{1A}必ず{1A}ギールに迫れるはずです{1B}",
+   "jp_show": "旅の先々で 邪帝ギールの手先\\n 邪悪の軍団が 行く手を\\n 阻もうとすることでしょう\\n{1E}しかし 人々の話をよく聞き\\n 勇気と知恵を もってすれば\\n 必ず ギールに迫れるはずです",
+   "old_en": "Along the way, the evil army, servants of the Evil Emperor Gheel, will surely try to block your path.\\n{1E}But listen well to people, and with courage and wisdom you are sure to reach Gheel.",
+   "constraints": "max_slot=112;lines<=1",
+   "fit": {
+    "src": "112",
+    "enc_bytes": "118",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=112;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e01db58dcf8c",
+   "class": "dialogue",
+   "jp": "まずは{1A}長老様の話を\\n{1A}お聞きください{1B}",
+   "jp_show": "まずは 長老様の話を\\n お聞きください",
+   "old_en": "First, please hear what the elder has to say.",
+   "constraints": "max_slot=25;lines<=1",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "28",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=25;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a4a8f3c31d30",
+   "class": "dialogue",
+   "jp": "村の中にも{1A}スパイがいたように\\n{1A}邪悪の軍団は{1A}人の心のスキを\\n{1A}突くのが{1A}うまいようです\\n{1E}あなたは{1A}まだ若いし\\n{1A}よほど{1A}用心をして\\n{1A}旅を{1A}なさってくださいよ{1B}",
+   "jp_show": "村の中にも スパイがいたように\\n 邪悪の軍団は 人の心のスキを\\n 突くのが うまいようです\\n{1E}あなたは まだ若いし\\n よほど 用心をして\\n 旅を なさってくださいよ",
+   "old_en": "Just as there was a spy in the village, the army of evil is skilled at striking at the gaps in people's hearts.\\n{1E}You're still young, so please be very careful as you travel.",
+   "constraints": "max_slot=96;lines<=1",
+   "fit": {
+    "src": "96",
+    "enc_bytes": "107",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=96;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_71d514e551c9",
+   "class": "dialogue",
+   "jp": "長老様の話を\\n{1A}聞いた方が{1A}いいと思うよ{1B}",
+   "jp_show": "長老様の話を\\n 聞いた方が いいと思うよ",
+   "old_en": "I think you should hear what the elder has to say.",
+   "constraints": "max_slot=28;lines<=1",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "30",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=28;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c3bb8be6642f",
+   "class": "markerless-plain",
+   "jp": "＠Ｍ達は\\n戦いに{1A}勝った{1B}\\n＠·11·Ｇを{1A}得た{1B}",
+   "jp_show": "@M達は\\n戦いに 勝った \\n@[11]Ｇを 得た",
+   "old_en": "@M and the others won the battle.\\nThey gained @[11]G.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "36",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  }
+ ]
+}

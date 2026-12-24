@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw286_b165_bank_119",
+ "fingerprint": "fca9093365bb8908",
+ "units": {
+  "u_ff744af732c2": {
+   "old": "I... I wish I hadn't been born\\n into a world ruled by\\n Evil Emperor Gheel like this.\\n",
+   "new": "I... I wish I'd never been born\\n into a world ruled by\\n Evil Emperor Gheel.\\n",
+   "round": 1
+  },
+  "u_97ece5c5dae9": {
+   "old": "It seems I was having\\n a terrible nightmare...\\n Ah, what a relief.\\n",
+   "new": "It seems I had\\n a terrible nightmare...\\n Ah, what a relief.\\n",
+   "round": 1
+  },
+  "u_2f22b4dcd28e": {
+   "old": "In our village, they say\\n there's a treasure called\\n the Aurora Mirror.\\n{1E}But they say\\n if a woman doesn't hold it,\\n it's a waste of a treasure.\\n",
+   "new": "Our village has a treasure\\n called the Aurora Mirror.\\n{1E}But a woman must hold it,\\n or it's wasted treasure,\\n they say.",
+   "round": 2
+  },
+  "u_3b3b9481df42": {
+   "old": "Was it you, traveler, who\\n defeated the Spider in that cave\\n over there...?\\n{1E}I am so glad.\\n My master... no, the village volunteers\\n can rest in peace now... ohhh.\\n",
+   "new": "Was it you, traveler, who\\n beat the Spider in that cave\\n over there...?\\n{1E}I'm so glad.\\n My master... no, the village volunteers\\n can rest now... ohhh.",
+   "round": 2
+  },
+  "u_e0d9a7c6338f": {
+   "old": "Thank you very much.\\n In a little while everyone will notice,\\n and the village will return to normal.\\n",
+   "new": "Thank you.\\n In a while everyone will notice,\\n and the village will be restored.\\n",
+   "round": 2
+  },
+  "u_3577eeedb63a": {
+   "old": "You are the benefactor of Beran Village.\\n At least tell me your name...\\n \\n{1E}Ah, no... I won't be so rude.\\n Looking at your eyes,\\n I understand well.\\n{1E}You travel, I suspect, with\\n a firm, hidden will.\\n I won't ask.\\n{1E}Please take care.\\n Beyond this land, past the mountains,\\n the power of evil grows ever stronger.\\n",
+   "new": "You're Beran Village's benefactor.\\n At least tell me your name...\\n \\n{1E}Ah, no... I won't be rude.\\n One look at your eyes\\n tells me plenty.\\n{1E}You travel, I think, with\\n a firm, hidden will.\\n I won't ask.\\n{1E}Please be careful.\\n Past here, over the mountains,\\n evil's power grows ever stronger.\\n",
+   "round": 2
+  },
+  "u_71212f8f6761": {
+   "old": "The shrine of the Stone Idol\\n in Ausland is beyond the mountains,\\n in the land of the forest lake.\\n",
+   "new": "Ausland's Idol shrine\\nis past the mountains,\\nby the forest lake.",
+   "round": 2
+  },
+  "u_3ccbc502c64e": {
+   "old": "In Gasta Village, they say\\n someone turned a monster into a pig.\\n What a funny thing to do.\\n",
+   "new": "They say a monster in Gasta\\nVillage became a pig.\\nHow funny that was!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

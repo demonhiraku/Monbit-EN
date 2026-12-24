@@ -1,0 +1,225 @@
+{
+ "batch_id": "b005_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_9fe744d0d600",
+   "jp": "シーアの印から\\n青き光が ほとばしり\\n@Dを 輝きに包んだ"
+  },
+  {
+   "unit_id": "u_94447d742b39",
+   "jp": "今 シーアの印の力で\\n@Dは シードラゴンに\\n進化した \\n@Dは 水かきがはえた \\n@Mたちを乗せて\\n泳ぐことが できるようになった \\n@Dの 傷がいえた \\n@Dの体に 力がみなぎった"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_f60eb9a6f80e",
+   "jp": "〈@[10]〉 消費ＭＰ @[11]\\n近い敵[11]匹に [12][15][10]ポイント前後\\n遠くの敵全員に [11][12][15]ポイント前後の\\n@[12]貫光の魔法"
+  },
+  {
+   "unit_id": "u_e554ae7359b6",
+   "jp": "〈@[10]〉 消費ＭＰ @[11]\\n近くの全敵に [18][15]ポイント前後の\\n@[12]真空斬りの魔法"
+  }
+ ],
+ "names": "ファイヤードラゴン = Fire Dragon; シードラゴン = Sea Dragon; スカイドラゴン = Sky Dragon; 影の戦士 = Shadow; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_be7e33cb9bbb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=57",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nアメリの印は{1A}大自然の温もりで\\nオレンジ色の{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nアメリの印は 大自然の温もりで\\nオレンジ色の 輝きにみちた",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_80ee67600e4f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "アメリの印から\\nオレンジ色の光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "アメリの印から\\nオレンジ色の光が ほとばしり\\n@Dを 輝きに包んだ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_d49254abfead",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=99",
+   "jp": "今{1A}アメリの印の力で\\n＠Ｄは{1A}ファイヤードラゴンに\\n進化した{1B}\\n＠Ｄは{1A}火炎をはくことが\\nできるようになった{1B}\\n＠Ｄの{1A}傷がいえた{1B}\\n＠Ｄの体に{1A}力がみなぎった",
+   "jp_show": "今 アメリの印の力で\\n@Dは ファイヤードラゴンに\\n進化した \\n@Dは 火炎をはくことが\\nできるようになった \\n@Dの 傷がいえた \\n@Dの体に 力がみなぎった",
+   "legacy_len": 146
+  },
+  {
+   "unit_id": "u_09643cdb0b3c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nオースの印は{1A}人々を育む愛の力\\nムラサキの{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nオースの印は 人々を育む愛の力\\nムラサキの 輝きにみちた",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_8422925aa072",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=39",
+   "jp": "オースの印から\\nムラサキの光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "オースの印から\\nムラサキの光が ほとばしり\\n@Dを 輝きに包んだ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_4fe1fbb8344c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=113",
+   "jp": "今{1A}オースの印の力で\\n＠Ｄは{1A}スカイドラゴンに\\n進化した{1B}\\n＠Ｄは{1A}翼がはえた{1B}\\n＠Ｍと＠Ｑを乗せて\\n空を飛べるようになった{1B}\\n＠Ｄの{1A}傷がいえた{1B}\\n＠Ｄの体に{1A}力がみなぎった",
+   "jp_show": "今 オースの印の力で\\n@Dは スカイドラゴンに\\n進化した \\n@Dは 翼がはえた \\n@Mと@Qを乗せて\\n空を飛べるようになった \\n@Dの 傷がいえた \\n@Dの体に 力がみなぎった",
+   "legacy_len": 154
+  },
+  {
+   "unit_id": "u_3c60b24e7746",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·11·の魔法を{1A}おぼえた",
+   "jp_show": "@[11]の魔法を おぼえた",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_9428397f0bde",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "オーラ\\n影の戦士を{1A}呼びますか？\\n{1A}",
+   "jp_show": "オーラ\\n影の戦士を 呼びますか？\\n",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_0a3fed191f9b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "オーラ\\n影の戦士を呼び出した{1B}\\n{1A}",
+   "jp_show": "オーラ\\n影の戦士を呼び出した \\n",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_c8304d79a890",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "呼び出すには\\nオーラが{1A}足りない",
+   "jp_show": "呼び出すには\\nオーラが 足りない",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_c7be4621c882",
+   "class": "fullscan-candidate",
+   "role": "inline-candidate",
+   "constraints": "max_slot=52",
+   "jp": "＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·グループに{1A}·12··10·ポイント前後の\\n＠·12·電撃の魔法",
+   "jp_show": "@[10]〉 消費ＭＰ @[11]\\n敵[11]グループに [12][10]ポイント前後の\\n@[12]電撃の魔法",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_434d9a55d254",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=54",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·グループに{1A}·17··10·ポイント前後の\\n＠·12·電撃の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]グループに [17][10]ポイント前後の\\n@[12]電撃の魔法",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_f4c27956af58",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=54",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·グループに·11··12··10·ポイント前後の\\n＠·12·電撃の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]グループに[11][12][10]ポイント前後の\\n@[12]電撃の魔法",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_90e28ff004f7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=48",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n·11·人のＨＰを{1A}·13··10·ポイント\\n回復する魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n[11]人のＨＰを [13][10]ポイント\\n回復する魔法",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_18ff21bf19d7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=48",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n·11·人のＨＰを{1A}·19··10·ポイント\\n回復する魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n[11]人のＨＰを [19][10]ポイント\\n回復する魔法",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_4ecbb0e1b7e3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=43",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n·11·人のＨＰを{1A}全回復する魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n[11]人のＨＰを 全回復する魔法",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_8b5c3dc499f4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=54",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n行ったことのある{1A}村や町なら\\n一瞬にして帰れる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n行ったことのある 村や町なら\\n一瞬にして帰れる魔法",
+   "legacy_len": 86
+  },
+  {
+   "unit_id": "u_becd1b4f079a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n横一列の敵に{1A}·16··15·ポイント前後の\\n＠·12·オーロラの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n横一列の敵に [16][15]ポイント前後の\\n@[12]オーロラの魔法",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_57ae043a3def",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n横一列の敵に{1A}·19··10·ポイント前後の\\n＠·12·オーロラの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n横一列の敵に [19][10]ポイント前後の\\n@[12]オーロラの魔法",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_d08227685e0e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=57",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n横一列の敵に{1A}·11··17··10·ポイント前後の\\n＠·12·オーロラの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n横一列の敵に [11][17][10]ポイント前後の\\n@[12]オーロラの魔法",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_2afb37fe75dd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=79",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近い敵·11·匹に{1A}·11··12··10·ポイント前後\\n遠くの敵全員に{1A}·16··10·ポイント前後の\\n＠·12·貫光の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近い敵[11]匹に [11][12][10]ポイント前後\\n遠くの敵全員に [16][10]ポイント前後の\\n@[12]貫光の魔法",
+   "legacy_len": 104
+  },
+  {
+   "unit_id": "u_dc06c3d9d322",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=79",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近い敵·11·匹に{1A}·11··19··10·ポイント前後\\n遠くの敵全員に{1A}·19··15·ポイント前後の\\n＠·12·貫光の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近い敵[11]匹に [11][19][10]ポイント前後\\n遠くの敵全員に [19][15]ポイント前後の\\n@[12]貫光の魔法",
+   "legacy_len": 128
+  }
+ ]
+}

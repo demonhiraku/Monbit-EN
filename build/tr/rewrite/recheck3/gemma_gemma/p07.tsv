@@ -1,0 +1,146 @@
+1	Thanks to you cleaning the sea, the children were able to return. It seems that a problem has occurred. To let the village flow away... It must be the work of an evil being. Will you use that power to defeat Evil King Buul and take back Ameri's mark? In that case, won't you let me and the children help you and the people of the village?	WRONG	high	The reference says 'the children' (plural), while our English says 'my child' (singular). The reference says 'Ameri's mark', while our English says 'Ameri's seal'. The reference asks 'won't you let me... help you' (a rhetorical question/invitation), while our English is a direct statement 'I will help you'.	Thanks to you cleaning the sea, the children could return. Things have gotten bad. Washing the village away... That must be the work of an evil being. Will you use that power to defeat Evil King Buul and take back Ameri's mark? In that case, let my child and I help you and the villagers!
+2	Yo! You guys also were invited by the singing and came to this town, right!	OK
+3	How frustrating! We have been made into Satrimes's food!	WRONG	high	Our English uses 'bait' instead of 'food' (えさ).	Damn it. We've been made into Satrimes's food!
+4	Satrimes has a mysterious power. The Truth Orb should be useful!	OK
+5	Uhihihihi. You guys, I'm sorry, but you cannot return. It is a problem if the truth is told. You will become souls and live happily on this island! There are many comrades. Uhihihi.	WRONG	high	Our English says 'you can go home' while the Japanese says '帰ることはできない' (you cannot return). The reference translation is correct; our English expresses the opposite meaning.	Hee hee! Sorry, you can't go home.
+6	The people of this town, everyone, came by crossing the sea, but they have ended up not wanting to go back!	OK
+7	This town is the best! Everyone is very kind and the goods are all cheap!	OK
+8	Crystal Knife. When equipped, attack power increases by [12][15] points.	OK
+9	Boomerang. When equipped, against each of the far and near enemies, attack power increases by [12][12] points.	OK
+10	Equipping the Steel Axe increases attack power by [14][15] points.	OK
+11	Hoop Gem. A Magic Orb that can move instantly to villages and towns you have been to. You can use it forever!	OK
+12	Moon Veil. When equipped, defense power increases by [12][10] points.	OK
+13	Equipping Winged Dress increases defense by [13][17] points.	OK
+14	Iron Mask when equipped defense power [12][10] points go up	OK
+15	Star Shield. When equipped, defense power increases by [13][12] points.	OK
+16	@[10] has become able to use magic!	OK
+17	What a courageous person you are. I am already okay.	OK
+18	I am sorry for causing you worry. For making you delay your journey for my sake... I am very happy!	OK
+19	Now, let's go, aiming for the castle of Evil Emperor Gheel!	OK
+20	Oh? My earring... only one side! Princess @Q spoke to me! Lord @M, by any chance... do you not know about the earring?	WRONG	high	Our English says Princess @Q spoke to @M ('spoke to you'), but the Japanese says she spoke to the speaker ('私に'). Our English asks if @M knows 'an earring', while the Japanese refers specifically to 'the earring' (the one that is missing).	Oh? My earring... only one! Princess @Q spoke to me! @M, by any chance... do you know about the earring?
+21	Do you give the earrings to Princess @Q?	WRONG	low	Our English uses the singular 'earring' while the Japanese '耳飾り' (mimi-kazari) and reference 'earrings' are plural.	Give the earrings to Princess @Q?
+22	Eh! You were holding it for me? Thank you @M-sama! It was important equipment for me! Princess @Q received the earrings!	OK
+23	However, [10] noticed that the monbit does not have earrings!	WRONG	high	Our English changes the subject of the action: the reference says [10] noticed the monbit lacks earrings, but our English says Monbit realized he (Monbit) didn't have them. Also, 'earrings' (plural) vs 'the earring' (singular).	However, [10] noticed the monbit had no earrings!
+24	@[10] caused a blizzard!	OK
+25	Thank you very much for having saved the princess! Please stop by anytime!	OK
+26	Uuuh, how pitiful, Princess... For us, there is nothing we can do.	OK
+27	Greatly Energetic Moss. When used on a wounded body, it restores [17][10] points of stamina. Medicine Moss.	OK
+28	When you throw a Napple Bomb, it bursts and deals damage.	OK
+29	I apologize! If it is you, you will also be able to destroy this evil world!	WRONG	high	Our English changes 'I apologize' to 'I underestimated you'. The reference uses 'will also be able to', while our English uses 'may well be able to'.	I apologize! You could even destroy this evil world!
+30	The King is saying that he will even give the castle's treasure to the person who saved the princess.	OK
+31	In this castle, it is said that there is a great treasure that will save everyone who fell in battle.	OK
+32	Oh! Oh!! You	OK
+33	You have [14] Purple Pearls! How grateful.	OK
+34	Oh, my cute princess has been turned into a cat by the curse of an evil being from the sea. Furthermore, there is someone with enough courage to cross the sea and travel the world in search of pearls... When [14] are gathered, the princess can return to being a human. Oh, princess, how pitiful... Please, if you obtain [14] pearls, will you give them to me? In return, I shall give you the castle's treasure!	OK
+35	Oh, I thank you! With only this, the cute princess can return to being a human.	WRONG	low	Our English changes 'the cute princess' to 'my dear princess'.	With this, the cute princess can be human again.
+36	Meow! Meow!	OK
+37	Because of you, I was able to return to being a human; I will not forget my feelings of gratitude!	OK
+38	I somehow am being drawn to you as well.	OK
+39	A person as courageous as you, even if I searched the whole world, surely there is no one!	OK
+40	I will never forget my heart of gratitude toward you!	OK
+41	Oh! You... me...!	OK
+42	I am very happy to have been helped by a wonderful person with courage like you!	OK
+43	Please, by all means, take care and please go on your journey.	OK
+44	I am praying for your safe journey.	OK
+45	In the treasure chest, @[11] gold was inside.	OK
+46	Inside the treasure chest, @[11] was inside.	OK
+47	I will surely become a splendid evil soldier who is liked by Lord Gheel!	OK
+48	We fight for Lord Gheel! I won't let you go!!	WRONG	low	Our English adds 'home' to the end of the second sentence, which is not in the Japanese or the reference. The Japanese '帰さない' (won't let you return/go back) is more general than specifically 'home'.	We fight for Lord Gheel. I won't let you go!!
+49	I am a proud soldier of evil! I am Lord Gheel's faithful subordinate!	OK
+50	@S blew @[11].	OK
+51	@[10] fell into sleep!	OK
+52	@[10] sang Ena's song!	OK
+53	@[10] used nenha! On the stone tablet, there were characters left by Baschi. @[10] read the stone tablet.	OK
+54	@M used @[10]	OK
+55	What @D has grown into a Fire Dragon! @D breathed fire.	OK
+56	Mo-o Mo-mo-o!	OK
+57	Nmon!	OK
+58	My father said, but the best armor in this world is the Great Priest of Monbit's, right? They say Monbit hid it so that it wouldn't be handed over to people with evil hearts, but I wonder if it really exists?	OK
+59	When you equip White Ribbon, defense power increases by [11][15] points.	OK
+60	Equipping Winged Dress increases defense by [14][12] points.	OK
+61	Well, well, customer, did you come from across the sea? You must have become tired, so please take a bath or something and replenish your energy for tomorrow!	OK
+62	I am traveling in search of a rare Purple Pearl, but not at all, where it is...	OK
+63	Ah, is that so? That is a pity! Please do come visit once again; we are open anytime!	OK
+64	Yes, welcome, traveler! However, what is it, customer? I also traveled pulling a wagon, but there are kind people in this world, aren't there? The wagon got stuck in a rut and I was in trouble, but in one word, you helped me... Man, I was saved. Oh, you... by any chance... Ah, no, excuse me! It was because you were similar, the part with the long ears... By the way, customer, the bathing fee for the undersea hot spring is [11][10][10] gold per party. Will you go in?	OK
+65	That is a shame. Customer, please try coming again. We are open anytime!	OK
+66	Wow, it's worth coming from far away. For this hot spring, [11][10][10] gold is cheap, isn't it! Right, An-san!	NAME	high	Our English changes the name 'An-san' to 'friend'.	Well now, worth the trip! For this hot spring, [11][10][10] gold is cheap, right, An-san?
+67	As I thought! My eyes were correct! You all will surely save the world someday.	OK
+68	Above all, the courage you possess, that wisdom, and... the heart of love will destroy evil! From now on, please cherish the heart that loves comrades, the heart that loves people, and the heart that loves the world, and continue the journey!	OK
+69	Oh, this is this! The other day, you were saved. Was the Sea Horn useful?	WRONG	high	Our English changes the subject of the second sentence from 'you were saved' to 'you helped me'.	Oh, my, my. You saved me the other day. Was the Sea Horn useful?
+70	Oh, it was you! ...In that case, I would certainly like you to take this!	OK
+71	Oh! This is this, thank you very much! Finally, I was able to become free!	OK
+72	I am a person called Kikuji. I was imprisoned by that Banger's curse.	OK
+73	I thought so, but... how disappointing! It seems you do not have a female companion! If you do not have the power of a woman, even if I hand this important object to you, it will only become a burden! I will never, ever forget that you helped me. Let us meet again!	OK
+74	Is that so... It cannot be helped. However... If there is no madness in my eyes, you all are the ones who are the saviors! Someday, this Sea Horn will certainly be of use! Please come to take it at any time!	WRONG	high	Our English changes 'no madness in my eyes' to 'my eyes don't deceive me'. The reference translation is more literal to the Japanese 'くるい' (madness/insanity).	But... if there's no madness in my eyes, you are the saviors.
+75	Could it be that you are @M-sama who departed from the village of Noor heard of in the rumors? Well, as I thought! Some time ago, when it became the world of darkness, I am grateful for being saved by you!	OK
+76	As for my friend, it is good if they are safe... You too, travel carefully. In the sea, you don't know what will happen!	OK
+77	I, when I went out to the sea before, forgot the Hoop Gem and could not return home and met with a terrible fate.	OK
+78	This is Yourland. The village's name is Talia. It is a village of the Trop tribe.	OK
+79	I heard that a person called @M defeated Ero! They must have been a cool person.	OK
+80	There is a village of Ulba nearby, or so my grandfather used to say a long time ago.	MISSING	low	The reference includes 'a long time ago', which our English omits.	
+81	That's strange! Your ears are long, and besides, isn't the person behind you hot? Wearing a stuffed animal like that!	MISSING	low	Our English omits 'stuffed animal' (ぬいぐるみ).	Huh? Weird, your ears are long. And isn't the one in back hot in that stuffed animal?
+82	Wow! You have long ears. You look like a Monbit person that I have heard about from my mother.	OK
+83	I saw the evil one take [11] men and go to the row of [13] houses on the northern coast of Sealand.	OK
+84	Poor thing... It would be good if even a courageous person could help, but I wonder what happened to that man...	OK
+85	Moon Veil. When equipped, defense power increases by [12][16] points.	OK
+86	Star Knife. When equipped, attack power increases by [14][11] points.	OK
+87	Boomerang. When equipped, against each of the far and near enemies, attack power increases by [14][14] points.	OK
+88	Ugh, it's cold, it's cold! Seriously, what is this cold! He he he, *achoo*!!	OK
+89	That was good, wasn't it? Amerirand was also able to travel by going through the land!	OK
+90	Oh, it is a happy thing. Like before, this Amerirand has truly become warm.	OK
+91	As I thought!! No, I know, it must not be made public because it cannot be known by the evil ones.	OK
+92	My grandfather also fought against the army of evil in those old days... Please, I entrust the revenge for my grandfather's part as well!	OK
+93	It is a story that there is a tunnel between Amerirand and Ausland, which is in the south!	OK
+94	If you go north along the coast, they say there is something called Selina's village. They say all the way south is Kaple's village.	WRONG	high	Our English says 'south' for Selina's village, but the Japanese says 'north' (北).	Go north along the coast to find Selina's village. Far south is Kaple's village.
+95	Crystal Knife. When equipped, attack power increases by [13][10] points.	OK
+96	The snow doll that I made melted... *sniff!*	OK
+97	Did you look at the snow doll I made at the entrance?	OK
+98	Heckshon!! Hee, did I catch a cold? He he he Heckshon!! Good grief, what on earth is the matter, why is it so cold? Before, there was no such thing as a mountain of ice.	OK
+99	Equipping Power Hammer increases attack power by [15][16] points.	OK
+100	When you equip the Star Hairpin, defense power increases by [12][10] points.	OK
+101	Star Shield When equipped, defense power increases by [13][17] points.	OK
+102	Equipping Steel Armor increases defense by [16][10] points.	OK
+103	It is a nice day, isn't it? You came all the way to Kaple's village. Welcome to our Poko village!	WRONG	high	Our English says 'You came all the way to Kaple' instead of 'Kaple's village'.	What a lovely day. You came all the way to Kaple's village. Welcome to our Poko village.
+104	It seems that someone has defeated Evil King Buul, but what a brave person there is!	OK
+105	Yay! Yay! I am happy, I am happy, if I become happy, I am happy. It is good that it became warm.	MISSING	low	Our English combines the last two clauses into one. The reference treats 'if I become happy' as a separate thought, whereas our English implies the happiness is caused by the warmth.	
+106	*Cough* *Cough* *Ahem* Ah, I am sorry. It is that I have caught a bit of a cold. *Cough* Before, there was not such a cold thing, but what on earth has happened...	OK
+107	The continent to the east is Ausland. If you go down to the south, there is a large bay, and on the island there... *Ahem!*	WRONG	high	Our English says 'north' while the Japanese and reference say 'south' (南).	The east continent is Ausland. Go south to a big bay, and on its island...
+108	What, that rare Purple Pearl might be there! Muhoho.	WRONG	high	Our English changes 'What' (an exclamation of surprise) to 'They say' (an attribution of hearsay). Our English also changes the laugh 'Muhoho' to 'Muhuhu'.	What, that rare Purple Pearl might be there! Muhuho!
+109	I from now on will make sure to listen properly to what the mothers say!	WRONG	high	Our English changes 'the mothers' (plural/general) to 'my mom and the others'.	From now on, I'll listen to what the mothers say.
+110	Thank you very much for saving the children! I can let them play outside with peace of mind.	OK
+111	I cannot believe that a monster lives near the village; what a terrifying thing it is.	WRONG	low	Our English changes the tense from present ('lives') to past ('lived').	To think a monster lives so near the village... How awful!
+112	The traveler who is in the village was saying strange things, but I wonder if it has something to do with the incident?	OK
+113	It is a request! I am worried about the children. Could you please investigate their whereabouts? I beg of you!	OK
+114	The fact that you helped us, the village children will surely not forget even after they become adults!	OK
+115	These are all the children who disappeared...! Oh, thank goodness, thank goodness, well, quickly enter the house!!	OK
+116	To the monster called Algoll... Is that so! How should I give my thanks... That's it! Please take this. It is the treasure passed down in the village, the Revival Sand. And... that terrible @[11], I shall take responsibility and keep it for you.	OK
+117	@[10] handed @[11] to [10].	OK
+118	@[12] handed @[11] the hand.	WRONG	high	The reference says @[12] handed @[11] 'the hand', but the Japanese says @[12] handed @[11] 'to the hand' (or 'to the hand' as a destination/recipient). Our English omits the 'hand' entirely, treating @[11] as the object being handed.	@[12] handed it to @[11]'s hand.
+119	If your companion has breathed their last, please use those star sands! Thank you very much!	OK
+120	I am the village elder. Have the villagers been told about the incident?	WRONG	high	Our English changes the subject of the second sentence from 'the villagers' (passive voice: have they been told?) to 'the villagers' (active voice: have they told you?).	Have the villagers been told about the incident?
+121	Or is it something? Do you mean to say you have some power to do something about it? Eh? You dare think about the master! In these times, it's a journey, so go home! Go home!!	WRONG	high	Our English changes 'the master' (人さま) to 'others'. It also changes the command 'go home' to a question 'Traveling at a time like this?' before the final command.	Or what? You think you have the power to do something? Huh? You dare think of the master! It's a journey in these times, so go home! Go home!!
+122	Thank you for saving us children from being made into the minions of the evil ones!	OK
+123	Thank you for saving us!	OK
+124	I wonder where everyone went…? This is boring.	OK
+125	Yay! Yay! It was good that everyone could come back!	OK
+126	What happened? Imuka-chan and Toi-chan, everyone has disappeared.	OK
+127	Eh--!! My child disappeared!? Ummm... *thump*!	OK
+128	I disappeared and made Grandpa worry. From now on, I must be careful!	OK
+129	Thank you! My child has returned safely. Thank you very much!	OK
+130	We are a race called the Poppo. The inside of the tree is our home!	OK
+131	If you go around to the east of this Ausland, there is Utal's village. They live in a pumpkin house.	WRONG	high	Our English says 'west' instead of 'east'. Our English says 'He lives' instead of 'They live'.	Go east of Ausland to find Utal's village. They live in a pumpkin house.
+132	Hello! You came to look through the telescope, didn't you? The fee is [11][10] gold! Right now, you can see the floating continent floating in the great sky! If you put the fee into the slot, it's fine. Want to take a look?	OK
+133	@[10] put [11][10] gold into the telescope's fee slot.	OK
+134	Is that so? That is a pity! Please come again.	OK
+135	Have you also never heard? I see it as a thing that there is a island of utopia somewhere, but...	WRONG	high	Our English changes 'never heard' to 'heard'. The reference includes 'I see it as a thing' (expressing the speaker's personal opinion/suspicion), which our English omits.	Never heard of it? I suspect there's a Utopia island somewhere...
+136	I know! The evil star, the Demon Star Gheel, comes once every [13][10][10] years.	WRONG	high	Our English uses 'Comet' instead of 'Demon Star'.	I know! The evil star, Demon Star Gheel, comes once every [13][10][10] years.
+137	Whew! I'm finished, huh. In this cold, it's a lookout duty. But, you know, if the army of evil comes.	WRONG	high	Our English changes 'I'm finished' (まいっちまった) to 'you got me'. The reference includes 'lookout duty' while our English uses 'Standing watch'.	Whew, I'm beat. Standing watch in this cold. But if the evil army comes...
+138	Well! Well well well—! What you are holding is…	OK
+139	@[10] received the Mist Robe!	OK
+140	This is our Tosk village, and I am called Dale.	WRONG	high	Our English says the village is called Dale, whereas the Japanese and reference indicate that the speaker's name is Dale.	This is our Tosk village. I'm Dale.
+141	Super Vigor Moss. If used on a wounded body, it restores [11][16][10] points of stamina. Medicine Moss.	OK
+142	Ice Tent. If it is a snowy field, it can be pitched anywhere. It is a magic tent, and if you stay, HP and MP will recover.	OK
+143	Ugh, shivering... It's cold...	OK
+144	Kyaa! Kyaa!	OK
+145	Yo, let me ask you a bit, did you not see a strange guy? I see... it seems that some kind of strange guy is loitering around.	MISSING	low	Our English omits the specific detail that the strange guy is 'loitering' (ウロついてる).	I see... I heard a strange guy is loitering around.
+146	Amazing, you! I can't believe that Seidon helped.	OK

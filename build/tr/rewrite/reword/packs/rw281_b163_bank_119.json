@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw281_b163_bank_119",
+ "source_batch": "b163_bank_119",
+ "scene": "bank_119",
+ "names": "聖なる原石 = Holy Ore; 聖炎の剣 = Sword of Holy Flame (short: FlameSW); バスチ = Baschi; タルク = Tark; モンビット族 = Monbit",
+ "fingerprint": "517e72ef91cca680",
+ "rows": [
+  {
+   "unit_id": "u_00eef13f3318",
+   "class": "dialogue",
+   "jp": "お客さん…いや{1A}あんた{1B}\\n{1A}金が足りんのに{1A}はいはズルイ{1B}\\n{1A}また来ると{1A}いいのである",
+   "jp_show": "お客さん…いや あんた \\n 金が足りんのに はいはズルイ \\n また来ると いいのである",
+   "old_en": "Customer... no, you.\\n Saying yes without enough gold is sneaky.\\n Better come back later.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "52",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_062a9458450d",
+   "class": "dialogue",
+   "jp": "けちなのである\\n{1A}そうやって{1A}一生持ってれば\\n{1A}いいのである{1A}ぷいっ{1B}",
+   "jp_show": "けちなのである\\n そうやって 一生持ってれば\\n いいのである ぷいっ",
+   "old_en": "You're a cheapskate.\\n Go on holding it your whole life.\\n Hmph!",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "41",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_912d04e629e5",
+   "class": "dialogue",
+   "jp": "わしは{1A}かじやである\\n{1A}であるが{1A}並の武器や防具は作らん\\n{1A}その昔の{1A}技術を伝える者である\\n{1E}つまり{1A}モンビット族に仕えた\\n{1A}先祖の技術を{1A}持つ者なのである\\n{1A}だもんで{1A}そこらのは作れん\\n{1E}だから{1A}とっても\\n{1A}貧乏しておるのであるからして\\n{1A}実は{1A}困っておるのである\\n{1E}わしの作る{1A}武器は\\n{1A}聖なる武器と{1A}呼ばれる物だが\\n{1A}その材料は{1A}聖なる原石である\\n{1E}であるが{1A}その原石が手に入らん\\n{1A}持ってくる者が{1A}あれば\\n{1A}いつでも{1A}作れるのである{1B}",
+   "jp_show": "わしは かじやである\\n であるが 並の武器や防具は作らん\\n その昔の 技術を伝える者である\\n{1E}つまり モンビット族に仕えた\\n 先祖の技術を 持つ者なのである\\n だもんで そこらのは作れん\\n{1E}だから とっても\\n 貧乏しておるのであるからして\\n 実は 困っておるのである\\n{1E}わしの作る 武器は\\n 聖なる武器と 呼ばれる物だが\\n その材料は 聖なる原石である\\n{1E}であるが その原石が手に入らん\\n 持ってくる者が あれば\\n いつでも 作れるのである",
+   "old_en": "I'm a blacksmith.\\n But I don't make ordinary weapons or armor.\\n I carry on the techniques of long ago.\\n{1E}My ancestors served the Monbit,\\n and I hold their techniques.\\n So I can't make that sort of thing.\\n{1E}That's why\\n I'm so very poor,\\n and honestly, I'm in trouble.\\n{1E}The weapons I make\\n are called sacred weapons,\\n and their material is Holy Ore.\\n{1E}But I can't get that ore.\\n If someone brings it,\\n I can make one anytime.",
+   "constraints": "max_slot=265;lines<=1",
+   "fit": {
+    "src": "265",
+    "enc_bytes": "270",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "18",
+    "pages": "7",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=265;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1394da96a049",
+   "class": "dialogue",
+   "jp": "では{1A}·14··10··10··10··10·ゴールドで\\n{1A}作ってさしあげましょう{1B}\\n{1A}高いですかな…？",
+   "jp_show": "では [14][10][10][10][10]ゴールドで\\n 作ってさしあげましょう \\n 高いですかな…？",
+   "old_en": "Then I'll make it for you\\n for [14][10][10][10][10] gold.\\n Is that too expensive...?",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "42",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_71714fe901be",
+   "class": "dialogue",
+   "jp": "世界唯一の技術を{1A}提供するのです\\n{1A}しかも{1A}わしは少々\\n{1A}金に{1A}困っておるわけです\\n{1E}だからして…助けると思って\\n{1A}ここは{1A}·14··10··10··10··10·ゴールドで{1B}\\n{1A}",
+   "jp_show": "世界唯一の技術を 提供するのです\\n しかも わしは少々\\n 金に 困っておるわけです\\n{1E}だからして…助けると思って\\n ここは [14][10][10][10][10]ゴールドで \\n",
+   "old_en": "I'm offering the world's only technique.\\n Besides, I'm a little\\n short on gold, you see.\\n{1E}So... think of it as helping me out.\\n The price is [14][10][10][10][10] gold.\\n",
+   "constraints": "max_slot=90;lines<=1",
+   "fit": {
+    "src": "90",
+    "enc_bytes": "104",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=90;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ad1edbfa9e68",
+   "class": "dialogue",
+   "jp": "これは{1A}これは{1A}お客様\\n{1A}よい{1A}ご決断をされましたなぁ\\n{1A}ほほほう{1A}うれしいですな",
+   "jp_show": "これは これは お客様\\n よい ご決断をされましたなぁ\\n ほほほう うれしいですな",
+   "old_en": "Oh, oh, customer!\\n You've made a good decision.\\n Ho ho ho, how delightful.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "51",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_19726cfc45fd",
+   "class": "dialogue",
+   "jp": "ところで{1A}聖なる武器は\\n{1A}原石から{1A}·11·種類しか作れません\\n{1A}それは…",
+   "jp_show": "ところで 聖なる武器は\\n 原石から [11]種類しか作れません\\n それは…",
+   "old_en": "By the way, from the ore\\n I can make only [11] kinds of sacred weapons.\\n Namely...",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "49",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b781fde722cc",
+   "class": "dialogue",
+   "jp": "聖炎の剣と呼ばれ\\n{1A}それはそれは{1A}強うございます\\n{1A}なにしろ{1A}聖なる武器ですからね",
+   "jp_show": "聖炎の剣と呼ばれ\\n それはそれは 強うございます\\n なにしろ 聖なる武器ですからね",
+   "old_en": "It's called the Sword of Holy Flame,\\n and it's truly, truly strong.\\n After all, it's a sacred weapon.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "66",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  }
+ ]
+}

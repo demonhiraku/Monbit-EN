@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw036_b024_bank_019",
+ "fingerprint": "25e7fe3024840bb3",
+ "units": {
+  "u_081be8dee153": {
+   "old": "@[10] and the others fled",
+   "new": "@[10] and the rest fled",
+   "round": 1
+  },
+  "u_f4fa10f6cde5": {
+   "old": "There was no opponent",
+   "new": "No opponent was there",
+   "round": 1
+  },
+  "u_86bc9371b34f": {
+   "old": "@[11] was wounded and fell",
+   "new": "@[11] was hurt and fell",
+   "round": 1
+  },
+  "u_5b78c0ea0f65": {
+   "old": "...And then, the Revival Idol revived @M and the others",
+   "new": "...Then the Revival Idol revived @M and the rest",
+   "round": 2
+  },
+  "u_52eaec0bcae8": {
+   "old": "But... the way ahead was blocked",
+   "new": "But... our path was blocked",
+   "round": 2
+  },
+  "u_bf47b53927b3": {
+   "old": "Evil one's painful strike",
+   "new": "Evil one's blow",
+   "round": 2
+  },
+  "u_d57e974cbc2a": {
+   "old": "@[10]'s attack missed",
+   "new": "@[10] misses",
+   "round": 2
+  },
+  "u_58a81f31e46e": {
+   "old": "@[11] takes @[12] damage",
+   "new": "@[12] damages\\n@[11]",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

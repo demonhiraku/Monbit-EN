@@ -1,0 +1,71 @@
+{
+ "batch_id": "b057_bank_044",
+ "ok": true,
+ "units": {
+  "u_8fc3f60dd25a": {
+   "faithful": "Gii...\\n Gi-hi-hi-hi... Over here!",
+   "final": "Gii...\\n Gi-hi-hi-hi... Over here!"
+  },
+  "u_50e61b4c68e4": {
+   "faithful": "Inside the treasure chest\\nwas @[11].",
+   "final": "The chest contained\\n@[11]."
+  },
+  "u_8c32a7797827": {
+   "faithful": "Inside the treasure chest\\nwas @[11] gold.",
+   "final": "The chest contained\\n@[11] gold."
+  },
+  "u_ea56a20db89e": {
+   "faithful": "@[10]\\nobtained @[11] gold.",
+   "final": "@[10]\\ngot @[11] gold."
+  },
+  "u_419031fa0c55": {
+   "faithful": "Gi-hi-hi-hi... Sorry about this,\\n but I'll be taking your egg!\\n{1E}After all, our queen\\n loves eggs so much!\\n Gi-hi, gi-hi-hi-hi!",
+   "final": "Gi-hi-hi-hi... Sorry, but\\n I'll be taking your egg!\\n{1E}Our queen just loves\\n eggs, you see!\\n Gi-hi, gi-hi-hi-hi!"
+  },
+  "u_881f7006cae5": {
+   "faithful": "What...!\\n@M has had the precious @[11]\\nstolen!",
+   "final": "What...!\\n@M had the precious @[11]\\nstolen!"
+  },
+  "u_df0f90fbe4c6": {
+   "faithful": "Your opponent is me!",
+   "final": "Your opponent is me!"
+  },
+  "u_b523e2d9279d": {
+   "faithful": "Hi-hi-hi-hi-hi!\\n What's this? Come to take\\n back your egg, boy?",
+   "final": "Hi-hi-hi-hi-hi!\\n What's this? Come to take\\n back your egg, boy?"
+  },
+  "u_6517f9401bc9": {
+   "faithful": "Fool!\\n You're prey for my fierce formic acid!",
+   "final": "Fool!\\n You're prey for my fierce formic acid!"
+  },
+  "u_07923bc8275c": {
+   "faithful": "@M took back the Dragon Egg\\nfrom Quinant.",
+   "final": "@M took back the Dragon Egg\\nfrom Quinant."
+  },
+  "u_7df63570d5c4": {
+   "faithful": "Your belongings are full.\\nTo get the precious Dragon Egg,\\nthrow something away.",
+   "final": "Your belongings are full.\\nTo get the precious Dragon Egg,\\nthrow something away."
+  },
+  "u_bb04f99d7b17": {
+   "faithful": "@M threw away\\n@[11] and obtained\\nthe Dragon Egg.",
+   "final": "@M threw away\\n@[11] and got\\nthe Dragon Egg."
+  },
+  "u_a8a130062e73": {
+   "faithful": "@[11] cannot be thrown away.",
+   "final": "@[11] cannot be thrown away."
+  },
+  "u_09bbf3211d0d": {
+   "faithful": "Inside the egg\\nwas @[11].",
+   "final": "Inside the egg\\nwas @[11]."
+  },
+  "u_c8453da6cb0a": {
+   "faithful": "It's Eggman!\\n@M was attacked.",
+   "final": "It's Eggman!\\n@M was attacked."
+  },
+  "u_30c5ed62cc17": {
+   "faithful": "@[11]'s HP\\nrecovered by @[12] points.",
+   "final": "@[11]'s HP\\nrecovered by @[12] points."
+  }
+ },
+ "bad": {}
+}

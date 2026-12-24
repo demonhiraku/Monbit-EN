@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw312_b179_bank_130",
+ "source_batch": "b179_bank_130",
+ "scene": "bank_130",
+ "names": "邪帝ギール = Gheel; フープ = Hoop; モンビット族 = Monbit",
+ "fingerprint": "aae79e4c4df882c8",
+ "rows": [
+  {
+   "unit_id": "u_db9e48bdc58d",
+   "class": "dialogue",
+   "jp": "浮遊大陸の地下を{1A}移動されるなら\\n{1A}この浮遊車を{1A}お使いください{1B}\\n{1A}あ…{1A}あの…\\n{1E}どうか{1A}邪帝ギールを…\\n{1A}頑張ってください{1B}\\n{1A}お願い{1A}いたします{1B}",
+   "jp_show": "浮遊大陸の地下を 移動されるなら\\n この浮遊車を お使いください \\n あ… あの…\\n{1E}どうか 邪帝ギールを…\\n 頑張ってください \\n お願い いたします",
+   "old_en": "If you're traveling under the floating continent,\\n please use this Hovercar.\\n Ah... um...\\n{1E}Please... do your best\\n against Evil Emperor Gheel.\\n I beg of you.",
+   "constraints": "max_slot=97;lines<=1",
+   "fit": {
+    "src": "97",
+    "enc_bytes": "100",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=97;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5609baffee99",
+   "class": "dialogue",
+   "jp": "ここは{1A}浮遊車の乗り場です\\n{1A}あなた方でした",
+   "jp_show": "ここは 浮遊車の乗り場です\\n あなた方でした",
+   "old_en": "This is the Hovercar platform.\\n Oh, it's you.",
+   "constraints": "max_slot=28;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "29",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "141",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_07e70c7dd924",
+   "class": "dialogue",
+   "jp": "モンビット族の方でしたか{1B}\\n{1A}ここは{1A}地下の乗り物\\n{1A}浮遊車の乗り場です\\n{1E}あなた方でしたら\\n{1A}ご自由に{1A}乗ってください{1B}\\n{1A}\\n{1E}あ…そうそう\\n{1A}地上には{1A}私どもの\\n{1A}仲間が{1A}いるのですが…\\n{1E}みんな{1A}ギールの呪いで\\n{1A}小さくされて{1A}しまいました\\n{1A}\\n{1E}もし{1A}地上へ出られるなら\\n{1A}虫メガネを{1A}持っていかれると\\n{1A}よろしいかと{1A}思います\\n{1E}虫メガネは{1A}この地下の\\n{1A}どこかに{1A}置いてあったと\\n{1A}思うのですが…\\n{1E}さあ{1A}どうぞ\\n{1A}台の中心に{1A}お乗りに\\n{1A}なってください",
+   "jp_show": "モンビット族の方でしたか \\n ここは 地下の乗り物\\n 浮遊車の乗り場です\\n{1E}あなた方でしたら\\n ご自由に 乗ってください \\n \\n{1E}あ…そうそう\\n 地上には 私どもの\\n 仲間が いるのですが…\\n{1E}みんな ギールの呪いで\\n 小さくされて しまいました\\n \\n{1E}もし 地上へ出られるなら\\n 虫メガネを 持っていかれると\\n よろしいかと 思います\\n{1E}虫メガネは この地下の\\n どこかに 置いてあったと\\n 思うのですが…\\n{1E}さあ どうぞ\\n 台の中心に お乗りに\\n なってください",
+   "old_en": "Oh, you're of the Monbit tribe.\\n This is the underground vehicle,\\n the Hovercar platform.\\n{1E}If it's you, then\\n please ride as you like.\\n \\n{1E}Ah... that's right.\\n Our comrades are on the surface, but...\\n{1E}Everyone was made small\\n by Gheel's curse.\\n \\n{1E}If you can get to the surface,\\n I think you should take\\n a magnifying glass.\\n{1E}I think the magnifying glass\\n was left somewhere\\n down here...\\n{1E}Now, please go ahead.\\n Step onto the center\\n of the platform.",
+   "constraints": "max_slot=273;lines<=1",
+   "fit": {
+    "src": "273",
+    "enc_bytes": "288",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "21",
+    "pages": "9",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=273;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_620d96a69785",
+   "class": "dialogue",
+   "jp": "見たところ{1A}邪帝ギールの\\n{1A}手の者では{1A}ないようだが…\\n{1A}\\n{1E}ここは{1A}地下を{1A}行き来する\\n{1A}浮遊車の乗り場だ{1B}\\n{1A}見知らぬ者は{1A}乗せられん{1B}",
+   "jp_show": "見たところ 邪帝ギールの\\n 手の者では ないようだが…\\n \\n{1E}ここは 地下を 行き来する\\n 浮遊車の乗り場だ \\n 見知らぬ者は 乗せられん",
+   "old_en": "You don't look like one of\\n Evil Emperor Gheel's men, but...\\n \\n{1E}This is the Hovercar platform\\n for traveling underground.\\n I can't let strangers ride.",
+   "constraints": "max_slot=89;lines<=1",
+   "fit": {
+    "src": "89",
+    "enc_bytes": "96",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=89;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_343d199d4e55",
+   "class": "dialogue",
+   "jp": "地下には{1A}復活の泉がございます\\n{1A}浮遊車で{1A}行かれるといいでしょう\\n{1A}それと{1A}戦いの無事を祈って…\\n{1E}フレー{1A}フレーッ{1B}{1A}＠Ｍ{1B}\\n{1A}フレー{1A}フレーッ{1B}{1A}＠Ｑ{1B}\\n{1A}フレー{1A}フレーッ{1B}{1A}＠Ｄ{1B}",
+   "jp_show": "地下には 復活の泉がございます\\n 浮遊車で 行かれるといいでしょう\\n それと 戦いの無事を祈って…\\n{1E}フレー フレーッ @M \\n フレー フレーッ @Q \\n フレー フレーッ @D",
+   "old_en": "The Spring of Revival is underground.\\n You should go there by Hovercar.\\n And, praying for your safety in battle...\\n{1E}Hooray, hooray, @M!\\n Hooray, hooray, @Q!\\n Hooray, hooray, @D!",
+   "constraints": "max_slot=114;lines<=6",
+   "fit": {
+    "src": "114",
+    "enc_bytes": "129",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=114;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_9fe9a79154aa",
+   "class": "dialogue",
+   "jp": "モンビット族の方とは知らず\\n{1A}失礼しました\\n{1A}どうぞ{1A}お通りください{1B}",
+   "jp_show": "モンビット族の方とは知らず\\n 失礼しました\\n どうぞ お通りください",
+   "old_en": "I didn't know you were of the Monbit tribe.\\n Forgive my rudeness.\\n Please go on through.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "58",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0d4ae31238b9",
+   "class": "dialogue",
+   "jp": "あっ{1B}{1A}おまえたち\\n{1A}どこから来たっ{1B}{1B}\\n{1A}邪帝ギールの{1A}手の者か{1B}？",
+   "jp_show": "あっ おまえたち\\n どこから来たっ \\n 邪帝ギールの 手の者か ？",
+   "old_en": "Ah, you lot!\\n Where did you come from?\\n Are you with Evil Emperor Gheel?",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "49",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d79b96d42a0c",
+   "class": "dialogue",
+   "jp": "いや…{1A}ちがうようだな\\n{1A}澄んだ目を{1A}している\\n{1A}それに{1A}妙に長い耳だが…\\n{1E}え…{1A}モ{1A}モンビット族っ{1B}？\\n{1A}失礼しました\\n{1A}どうぞ{1A}お通りください{1B}",
+   "jp_show": "いや… ちがうようだな\\n 澄んだ目を している\\n それに 妙に長い耳だが…\\n{1E}え… モ モンビット族っ ？\\n 失礼しました\\n どうぞ お通りください",
+   "old_en": "No... you seem different.\\n You have clear eyes.\\n And oddly long ears, but...\\n{1E}Eh... M-Monbit tribe?!\\n Forgive my rudeness.\\n Please go on through.",
+   "constraints": "max_slot=87;lines<=1",
+   "fit": {
+    "src": "87",
+    "enc_bytes": "97",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=87;jp_lines=1"
+   }
+  }
+ ]
+}

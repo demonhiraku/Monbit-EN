@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw306_b175_bank_123",
+ "fingerprint": "a867aa441cf50c1c",
+ "units": {
+  "u_30b572bcc603": {
+   "old": "Ena's singing voice could be heard. \\n \\n",
+   "new": "I heard Ena's singing voice. \\n \\n",
+   "round": 1
+  },
+  "u_5af20dc963df": {
+   "old": "Are you traveling with a flying dragon? \\n Then... the Monbit's \\n{1E}Oh, how the people of the world must have dreamed of this day and waited for it!",
+   "new": "Are you traveling with a flying dragon? \\n Then... the Monbit's \\n{1E}Oh, how the world's people must have dreamed of this day and waited for it!",
+   "round": 1
+  },
+  "u_5d786ff8463b": {
+   "old": "In town, there's someone keeping a rare animal called Pupu, I hear.",
+   "new": "In town, someone keeps a rare animal called Pupu, I hear.",
+   "round": 1
+  },
+  "u_0e7880457319": {
+   "old": "In town, there's a blacksmith with rare skills, I hear.",
+   "new": "I hear there's a blacksmith in town with rare skills.",
+   "round": 1
+  },
+  "u_edf56a4dcddf": {
+   "old": "I see, so Gheel has, after all... \\n even the floating continent in his grasp. \\n What a thing, what a thing...",
+   "new": "So Gheel truly... \\n even the floating continent is his. \\n What a thing, what a...",
+   "round": 2
+  },
+  "u_869ae3fb4de5": {
+   "old": "Oh no! \\n Gheel has crossed over to the floating continent, they say?",
+   "new": "Oh no!\\nDid Gheel go to\\nthe floating continent?",
+   "round": 2
+  },
+  "u_1c438225d297": {
+   "old": "Ena, who lives in this village, is the younger sister of the brothers in the house near the village, and they say she carries Baschi's blood.",
+   "new": "Ena lives here, sister to a nearby house's brothers, said to have Baschi's blood.",
+   "round": 2
+  },
+  "u_4fb5339ab6f3": {
+   "old": "Tremo village is already... \\n a light before the wind. \\n \\n{1E}It's a wonder it's been safe this long. \\n After all... \\n{1E}Evil Emperor Gheel is in the tower on the island in the western sea, right over there.",
+   "new": "Tremo village is...\\non its last legs.\\n{1E}It's a wonder it stayed safe so far.\\nAfter all...\\n{1E}Evil Emperor Gheel is in a tower\\non a nearby isle in the western sea.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,95 @@
+{
+ "batch_id": "b010_bank_016",
+ "ok": true,
+ "units": {
+  "u_d5449eae4a27": {
+   "faithful": "@[10] (Star Sand of Revival)\\nMagical sand that can revive a comrade who has\\nunfortunately died, in perfect condition.",
+   "final": "@[10] (Star Sand of Revival)\\nMagic sand that revives a fallen comrade\\nin perfect condition."
+  },
+  "u_2e481d8e2d20": {
+   "faithful": "@[10] (Statue of Revival)\\nWhen you have unfortunately been wiped out,\\nrevives everyone in perfect condition after the battle.",
+   "final": "@[10] (Statue of Revival)\\nIf you are wiped out, revives everyone\\nin perfect condition after the battle."
+  },
+  "u_c60ce195a580": {
+   "faithful": "@[10] (Dirty Dress)\\nA slightly soiled, old-looking dress.",
+   "final": "@[10] (Dirty Dress)\\nA slightly soiled, old-looking dress."
+  },
+  "u_38c879a2a1fa": {
+   "faithful": "@[10] (Dirty Gem)\\nA slightly soiled gem with no shine.",
+   "final": "@[10] (Dirty Gem)\\nA slightly soiled gem with no shine."
+  },
+  "u_fb45f446ed38": {
+   "faithful": "@[10] (Wooden Doll)\\nA magic doll made of hard wood that takes\\nattacks in your place.",
+   "final": "@[10] (Wooden Doll)\\nA magic doll of hard wood that takes\\nattacks in your place."
+  },
+  "u_923da80b3c94": {
+   "faithful": "@[10] (Ice Tent)\\nA magic tent that can be pitched anywhere in\\nthe snowfields; resting in it restores HP and MP.",
+   "final": "@[10] (Ice Tent)\\nA magic tent that can be pitched anywhere\\nin the snowfields. Resting restores HP and MP."
+  },
+  "u_e939c9a2ab7f": {
+   "faithful": "@[10] (Miracle Lamp)\\nA mysterious lamp said to create a wall of\\nflame and ward off fierce blizzards.",
+   "final": "@[10] (Miracle Lamp)\\nA mysterious lamp said to make a wall of\\nflame that wards off fierce blizzards."
+  },
+  "u_7b40d502be04": {
+   "faithful": "@[10] (Beautiful Dress)\\nA gorgeous dress adorned with fine embroidery.",
+   "final": "@[10] (Beautiful Dress)\\nA gorgeous dress adorned with fine embroidery."
+  },
+  "u_2b80bb52beec": {
+   "faithful": "@[10] (Dragon Nuts)\\nA fruit more powerful than the Dora Fruit.",
+   "final": "@[10] (Dragon Nuts)\\nA fruit more powerful than the Dora Fruit."
+  },
+  "u_ea1612fa57b8": {
+   "faithful": "@[10] (Jail Key)\\nA key that opens the jail in the tower\\nwhere Gozamic lives.",
+   "final": "@[10] (Jail Key)\\nA key that opens the jail in the tower\\nwhere Gozamic lives."
+  },
+  "u_25ae67fc5e86": {
+   "faithful": "@[10] (Angel Arrow)\\nWhen used on a distant enemy, the monster\\nstruck by the arrow becomes confused.",
+   "final": "@[10] (Angel Arrow)\\nUsed on a distant enemy, the monster\\nstruck by the arrow becomes confused."
+  },
+  "u_6ce2ca7aaea5": {
+   "faithful": "@[10] (Glass)\\nA glass trinket made to look like a gem.",
+   "final": "@[10] (Glass)\\nA glass trinket made to look like a gem."
+  },
+  "u_3bd244a0cd18": {
+   "faithful": "@[10] (Broken Kettle)\\nA dented kettle with a hole in it.",
+   "final": "@[10] (Broken Kettle)\\nA dented kettle with a hole in it."
+  },
+  "u_fff8fbabcc53": {
+   "faithful": "@[10] (Winning Ticket)\\nA ticket that lets you pick a treasure chest\\nat the racetrack.",
+   "final": "@[10] (Winning Ticket)\\nA ticket that lets you pick a treasure chest\\nat the racetrack."
+  },
+  "u_25b3f8519d9c": {
+   "faithful": "@[10] (Pot of Captivity)\\nAn evil pot said to hold the people of Rolook\\ntown sealed inside by a curse.",
+   "final": "@[10] (Pot of Captivity)\\nAn evil pot said to hold the people of Rolook\\ntown sealed inside by a curse."
+  },
+  "u_f173a9288116": {
+   "faithful": "@[10] (Magnifying Glass)\\nA magnifier made with a convex lens; a tool\\nfor seeing small things enlarged.",
+   "final": "@[10] (Magnifying Glass)\\nA magnifier with a convex lens; a tool\\nfor seeing small things enlarged."
+  },
+  "u_64e61d827494": {
+   "faithful": "@[10] (Burst Mushroom)\\nWhen thrown at the evil army, it bursts and\\ndeals damage.",
+   "final": "@[10] (Burst Mushroom)\\nThrown at the evil army, it bursts and\\ndeals damage."
+  },
+  "u_79aeb8025ce6": {
+   "faithful": "@[10] (Arrowhead of Evil Bane)\\nA holy arrowhead with the power to break\\nthe barrier the evil one has raised.",
+   "final": "@[10] (Arrowhead of Evil Bane)\\nA holy arrowhead with the power to break\\nthe barrier raised by the evil one."
+  },
+  "u_3282afc61f4c": {
+   "faithful": "@[10] (Soft Powder)\\nAn ointment with an antidote effect, used to\\npull out thorns.",
+   "final": "@[10] (Soft Powder)\\nAn ointment with an antidote effect, used\\nto pull out thorns."
+  },
+  "u_03712962daa9": {
+   "faithful": "@[10] (Aurora Mirror)\\nA holy mirror with the power to restore to\\nsanity a comrade affected by Marineo magic.",
+   "final": "@[10] (Aurora Mirror)\\nA holy mirror with the power to restore\\nsanity to a comrade hit by Marineo magic."
+  },
+  "u_1db92e045322": {
+   "faithful": "@[10] (Tattered Umbrella)\\nA ragged umbrella with a hole in it.",
+   "final": "@[10] (Tattered Umbrella)\\nA ragged umbrella with a hole in it."
+  },
+  "u_8a141635f9a6": {
+   "faithful": "@[10] (Holy Ore)\\nA mysterious ore handed down among the Monbit;\\nwhen worked into a weapon, it gains the power to banish evil.",
+   "final": "@[10] (Holy Ore)\\nA mysterious ore handed down among the Monbit.\\nWorked into a weapon, it gains the power to banish evil."
+  }
+ },
+ "bad": {}
+}

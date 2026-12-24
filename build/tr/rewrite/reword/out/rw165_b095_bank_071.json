@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw165_b095_bank_071",
+ "fingerprint": "db9b54b6e3922287",
+ "units": {
+  "u_a1b1fb932c03": {
+   "old": "Customer, I'm terribly sorry\\n to have kept you waiting.\\n It was awfully dirty.\\n{1E}Well then, here's your @[11],\\n now sparkling clean.\\n That'll be [11][10] gold.\\n@[10] received the clean\\n@[11]\\nand paid [11][10] gold.",
+   "new": "Customer, I'm so sorry\\n to have kept you waiting.\\n It was awfully dirty.\\n{1E}Well then, here's your @[11],\\n now sparkling clean.\\n That'll be [11][10] gold.\\n@[10] received the clean\\n@[11]\\nand paid [11][10] gold.",
+   "round": 1
+  },
+  "u_9cae630462d9": {
+   "old": "My dad started what he calls\\n a new business, but with the water\\n polluted, it's no use at all.",
+   "new": "My dad began what he calls\\n a new business, but polluted\\n water makes it hopeless.",
+   "round": 1
+  },
+  "u_2192701697ef": {
+   "old": "I'm terribly sorry.\\n Items made of mud\\n would break, so we can't wash them.",
+   "new": "Sorry, but mud items would break,\\n so we can't wash them.",
+   "round": 2
+  },
+  "u_fc464bae38fc": {
+   "old": "Customer,\\n no matter how much you pay,\\n we can't wash liquids.",
+   "new": "Customer, no price\\n lets us wash\\n liquids.",
+   "round": 2
+  },
+  "u_65059065c4c5": {
+   "old": "Thank you kindly. By the way,\\n is there anything else to wash?",
+   "new": "Thanks! Anything else\\nto wash, by the way?",
+   "round": 2
+  },
+  "u_1f7854e608d8": {
+   "old": "I'm terribly sorry.\\n We don't have the tools for powder or moss,\\n so we can't wash them.",
+   "new": "Sorry.\\n We've no tools to wash off\\n powder and moss.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

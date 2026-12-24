@@ -1,0 +1,58 @@
+{
+ "scenario": "build/tr/rewrite/reloc_boot_check2.json",
+ "server": {
+  "description": "Debug/control Geargrafx PC Engine/TurboGrafx-16: execution, breakpoints, memory, HuC6280 CPU, HuC6270 VDC, HuC6260 VCE, PSG, CD-ROM/SCSI, ADPCM, Arcade Card, TurboLink, sprites, save states, rewind, input, screenshots, video recording.",
+  "name": "geargrafx-mcp-server",
+  "title": "Geargrafx MCP Server",
+  "version": "1.8.9"
+ },
+ "steps": [
+  {
+   "i": 0,
+   "op": "boot",
+   "name": "",
+   "ok": true,
+   "ms": 5435,
+   "summary": "media crc 516B5639, ran 300 frames",
+   "artifacts": [
+    "build\\tr\\rewrite\\reloc_boot_check2_out\\media_info.json"
+   ]
+  },
+  {
+   "i": 1,
+   "op": "input",
+   "name": "press RUN to start disc",
+   "ok": true,
+   "ms": 15173,
+   "summary": "2 input command(s)",
+   "artifacts": []
+  },
+  {
+   "i": 2,
+   "op": "read",
+   "name": "card RAM bank $6A = relocated payload",
+   "ok": true,
+   "ms": 96,
+   "summary": "64 B 1e 81 97 82 6c 21 20 50 e4 e3 a0 68 b3 70 da 65 \u2026",
+   "artifacts": []
+  },
+  {
+   "i": 3,
+   "op": "read",
+   "name": "card RAM bank $6B still zero",
+   "ok": true,
+   "ms": 96,
+   "summary": "16 B 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+   "artifacts": []
+  },
+  {
+   "i": 4,
+   "op": "find",
+   "name": "payload occurs once in card RAM",
+   "ok": true,
+   "ms": 114,
+   "summary": "1 hit(s) [\"04000\"]",
+   "artifacts": []
+  }
+ ]
+}

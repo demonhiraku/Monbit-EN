@@ -1,0 +1,186 @@
+id	verdict	final_en	reason
+0000	FIX	<@[10]> MP @[11]\nAll near foes: ~[11][13][15] dmg.\n@[12] Vacuum Slash	NEW dropped 'near'; restored it.
+0001	NEW	Zzz... Zzz...\nSnore... Snore...\n{1E}\nStrange. This rock\nseems to be snoring\nin its sleep.	New keeps the JP meaning and markers.
+0002	NEW	{1E}Search this island's pure\npond's waterside. Surely\nDrashin grass is there.	New keeps the JP meaning and markers.
+0003	NEW	{1E}@M, I know how you feel,\nbut we cannot dawdle.\n{1E}Have you forgotten @D,\nwho is ill...? Hurry back\nto Golan Village.	New keeps the JP meaning and markers.
+0004	FIX	Zo zo zo[1B]zo? Zo[12] buzo	NEW used literal 2 instead of the [12] digit marker.
+0005	NEW	Oink!	New keeps the JP meaning and markers.
+0006	NEW	Oink!	New keeps the JP meaning and markers.
+0007	NEW	Snort!	New keeps the JP meaning and markers.
+0008	FIX	{1E}Daddy!\nDaddy... come back!\nDaddy!	NEW had a stray blank line after the page break.
+0033	NEW	(Check it, then press\nany key.)	New keeps the JP meaning and markers.
+0034	NEW	(Check it, then press\nthe ESC key.)	New keeps the JP meaning and markers.
+0035	NEW	DefPwr	New keeps the JP meaning and markers.
+0036	NEW	Bag is full.\nDiscard something?	New keeps the JP meaning and markers.
+0037	NEW	Music Room.\nChange data?	New keeps the JP meaning and markers.
+0038	NEW	{1E}By the Shia Seal's power,\n@D is a Sea Dragon now![1B]\n@D grew webbing![1B]\n{1E}It swims, carrying @M![1B]\n@D's wounds healed![1B]\nPower fills @D's body!	New keeps the JP meaning and markers.
+0039	NEW	<@[10]> MP @[11]\n[11] group: ~[17][10] dmg.\n@[12] Thunder spell	New keeps the JP meaning and markers.
+0040	NEW	<@[10]> MP @[11]\nRow of foes: ~[16][15] dmg.\n@[12] Aurora spell	New keeps the JP meaning and markers.
+0041	NEW	<@[10]> MP @[11]\nRow of foes: ~[19][10] dmg.\n@[12] Aurora spell	New keeps the JP meaning and markers.
+0042	NEW	<@[10]> MP @[11]\nRow of foes: ~[11][17][10] dmg.\n@[12] Aurora spell	New keeps the JP meaning and markers.
+0043	NEW	<@[10]> MP @[11]\nNear [11] foes: [12][15][10] dmg.\nFar foes: [11][12][15] dmg.\n{1E}\n@[12] Piercing Light	New keeps the JP meaning and markers.
+0044	NEW	<@[10]> MP @[11]\nAll near foes: ~[18][15] dmg.\n@[12] Vacuum Slash	New keeps the JP meaning and markers.
+0045	NEW	<@[10]> MP @[11]\nAll near foes: ~[11][19][10] dmg.\n@[12] Vacuum Slash	New keeps the JP meaning and markers.
+0046	NEW	<@[10]> MP @[11]\nHeal [11] ally [11][18][10] HP.	New keeps the JP meaning and markers.
+0047	NEW	<@[10]> MP @[11]\nHeal all allies [12][10][10] HP.	New keeps the JP meaning and markers.
+0048	NEW	<@[10]> MP @[11]\nNullifies magic/ability\neffects on enemies.	New keeps the JP meaning and markers.
+0049	NEW	<@[10]> MP @[11]\nGuaranteed retreat.\nSome foes may resist.	New keeps the JP meaning and markers.
+0050	NEW	<@[10]> MP @[11]\nAll foes: ~[11][11][10] dmg.\n@[12] Airburst spell	New keeps the JP meaning and markers.
+0051	NEW	<@[10]> MP @[11]\nAll foes: ~[11][16][10] dmg.\n@[12] Airburst spell	New keeps the JP meaning and markers.
+0052	NEW	<@[10]> MP @[11]\n[11] foe: ~[13][10][10] dmg.\n@[12] Fireball spell	New keeps the JP meaning and markers.
+0053	NEW	<@[10]> MP @[11]\n[11] foe: ~[13][16][10] dmg.\n@[12] Fireball spell	New keeps the JP meaning and markers.
+0054	NEW	<@[10]> MP @[11]\n[11] foe: ~[14][10][10] dmg.\n@[12] Fireball spell	New keeps the JP meaning and markers.
+0055	FIX	<@[10]> MP @[11]\nSplit earth, seal nearby\nfoes deep underground.	NEW dropped 'deep'.
+0056	NEW	<@[10]> MP @[11]\nAll foes: ~[11][13][15] dmg.\n@[12] Lightning spell	New keeps the JP meaning and markers.
+0057	NEW	<@[10]> MP @[11]\nAll foes: ~[11][16][15] dmg.\n@[12] Lightning spell	New keeps the JP meaning and markers.
+0058	NEW	<@[10]> MP @[11]\nAll foes: ~[13][10][10] dmg.\n@[12] Lightning spell	New keeps the JP meaning and markers.
+0059	NEW	<@[10]> MP @[11]\nFar foes: ~[16][10] dmg.\n@[12] Supersonic spell	New keeps the JP meaning and markers.
+0060	NEW	<@[10]> MP @[11]\nMagic: reduces random\nencounters while active.	New keeps the JP meaning and markers.
+0061	NEW	@[10] (Evolution Moss)\nGlowing moss said to\nevolve creatures.	New keeps the JP meaning and markers.
+0062	NEW	@[10] (Dirty Gem)\nA dull, dirty gem.	New keeps the JP meaning and markers.
+0063	NEW	@[10]\nA dented, holey kettle	New keeps the JP meaning and markers.
+0064	NEW	@[10] (Blast Shroom)\nThrow at the evil army\nto burst and deal damage.	New keeps the JP meaning and markers.
+0065	NEW	@[10] (Orola Mirror)\nA holy mirror that cures\nallies under Marineo magic.	New keeps the JP meaning and markers.
+0066	NEW	@[10]\nAn old, holey umbrella	New keeps the JP meaning and markers.
+0067	NEW	Strong vs fire, thunder, ice	New keeps the JP meaning and markers.
+0068	NEW	Strikes fast, but attacks\nare easy to dodge.	New keeps the JP meaning and markers.
+0069	NEW	Effective at both\nlong and close range	New keeps the JP meaning and markers.
+0070	NEW	@[10] (@[12])\nEquipping this raises\n? points.	New keeps the JP meaning and markers.
+0071	NEW	Stone Ax	New keeps the JP meaning and markers.
+0072	NEW	{1E}Gugu... Goo!\nThis shouldn't be...\n{1E}\nG... Gheel-sama, I'm so...\nSorry. We defeated Evil King\nEro.	New keeps the JP meaning and markers.
+0073	FIX	{1E}Gu-guhoh! I never thought\nyou had such power...\nBeat Argol	NEW invented a {1B} the JP lacks and turned the log line into dialogue.
+0074	NEW	{1E}Gii gii. Huh?\nSeems I made a\nmistake?\n{1E}\nYou are the Monbit\ntribe, right?\nGii gii. Sorry.	New keeps the JP meaning and markers.
+0075	NEW	{1E}Please, I beg you,\nforgive me.	New keeps the JP meaning and markers.
+0076	NEW	{1E}Ba-bafuh! No way...\nIt's a dream, just a dream!\nBeat Bakuda	New keeps the JP meaning and markers.
+0077	NEW	{1E}Kii... kishoume...\nLord Onada too... Now...\nBeat Onada	New keeps the JP meaning and markers.
+0078	NEW	Beat Satorimes[1B]	New keeps the JP meaning and markers.
+0079	NEW	{1E}Ba-bafuh! No way...\nIt's a dream, just a dream!\nBeat Ice Baku	New keeps the JP meaning and markers.
+0080	FIX	@M's party won!\nGained @[11]G[1B]	NEW dropped the party plural (達).
+0081	NEW	@M\nwon the battle!\nGained @[11]G[1B]	New keeps the JP meaning and markers.
+0082	NEW	@M took\n@[11] damage[1B]	New keeps the JP meaning and markers.
+0083	NEW	{1E}The elder told us to\ngo and check on @M.	New keeps the JP meaning and markers.
+0084	NEW	{1E}Tokos is to the east,\nbut quicksand has hit\nthat village hard.	New keeps the JP meaning and markers.
+0085	NEW	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?	New keeps the JP meaning and markers.
+0086	NEW	Travel Knife\nEquip to raise Atk by\n[17] points.	New keeps the JP meaning and markers.
+0087	NEW	Travel Clothes\nEquip to raise Def by\n[16] points.	New keeps the JP meaning and markers.
+0088	NEW	Dagger\nEquip to raise Atk by\n[11][12] points.	New keeps the JP meaning and markers.
+0089	NEW	Travel Hat\nEquip to raise Def by\n[12] points.	New keeps the JP meaning and markers.
+0090	NEW	Travel Mantle\nEquip: Agi +[15]	New keeps the JP meaning and markers.
+0091	NEW	Leather Helm\nEquip: Def +[16]	New keeps the JP meaning and markers.
+0092	NEW	Leather Armor\nEquip: Def +[12][10]	New keeps the JP meaning and markers.
+0093	NEW	Leather Shield\nEquip: Def +[19]	New keeps the JP meaning and markers.
+0094	NEW	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.	New keeps the JP meaning and markers.
+0095	NEW	Stone Axe\nEquip: Atk +[11][18]	New keeps the JP meaning and markers.
+0096	NEW	Hammer\nEquip: Atk +[12][12]	New keeps the JP meaning and markers.
+0097	NEW	Copper Sword\nEquip: Atk +[12][17]	New keeps the JP meaning and markers.
+0098	NEW	Traveler? Welcome to\nKabachi Village.	New keeps the JP meaning and markers.
+0099	NEW	@[10] costs\n@[11] gold. Okay?	New keeps the JP meaning and markers.
+0100	NEW	Sturdy Clothes\nEquip: Def +[11][10]	New keeps the JP meaning and markers.
+0101	NEW	@[10] costs\n@[11] gold. Okay?	New keeps the JP meaning and markers.
+0102	OLD	Moo moo	NEW adds a stray trailing page break and an empty page; old is the plain sound.
+0103	NEW	Pi[1B]\nPi pi[1B]	New keeps the JP meaning and markers.
+0104	NEW	Oh no... @M had\n@[11] stolen.[1B]	New keeps the JP meaning and markers.
+0105	NEW	Oh! Oh! That is @[11]!\nHow can I thank the gods?\n@M, thank you...	New keeps the JP meaning and markers.
+0106	NEW	Leather Helm\nEquip: Def +[16]	New keeps the JP meaning and markers.
+0107	FIX	Wooden Bow\nEquip: Atk +[12][14]\nvs near or far foes.	'all foes' loses the near/far distinction.
+0108	NEW	Durable Cloak\nEquip: Agi +[11][18]	New keeps the JP meaning and markers.
+0109	FIX	Bu bu bu[11]\nzu zu zu zu	NEW used literal 1 instead of the [11] digit marker.
+0110	NEW	Heh... just between us, Naana\nacross the valley is very\ncute.\n{1E}\nWait... but you are cute too.\nOh boy.	New keeps the JP meaning and markers.
+0111	NEW	Gege... Naana said you're a\nprince!? No way! Sniff sniff.	New keeps the JP meaning and markers.
+0112	NEW	We built a sturdy fence\naround the village so evil\nones can't get in!\n{1E}\nHow's that? Cool, huh!\n...Oh? If you don't like it,\nI'll be very sad...	New keeps the JP meaning and markers.
+0113	NEW	Iron Shield\nEquip: Def +[12][17]	New keeps the JP meaning and markers.
+0114	NEW	The save spell has\nbeen cast.	New keeps the JP meaning and markers.
+0115	NEW	Stop! Stop it!\nHelp me!	New keeps the JP meaning and markers.
+0116	NEW	@M,\nharden the lava below?	New keeps the JP meaning and markers.
+0117	FIX	@M,\nharden the lava right?	NEW added 'sir' and lost the 'the' parallel with the other lava rows.
+0118	NEW	@M,\nharden the lava above?	New keeps the JP meaning and markers.
+0119	NEW	Ha! Baab's down, the water's\nclean... but will it last?\nWill Evil Emperor Gheel stay\n{1E}\nsilent? Am I just a worrier?	New keeps the JP meaning and markers.
+0120	NEW	Iron Bow\nEquip to boost Atk by\n[13][16] vs near or far foes.	New keeps the JP meaning and markers.
+0121	NEW	To raise your level, @[10]\nmust gain @[11] more EXP.\nKeep at it.	New keeps the JP meaning and markers.
+0122	NEW	Drop [11], eat [10]\nseeds, [17]? [18]?{1A}	New keeps the JP meaning and markers.
+0123	NEW	Iron Helmet\nEquip to boost Def by\n[11][12] points.	New keeps the JP meaning and markers.
+0124	NEW	{1E}Take this pebble as a\ngift. Come again!	New keeps the JP meaning and markers.
+0125	NEW	{1E}Yo, a rare customer. You\ncame all the way to this\ncave. We dig @[11] here.	New keeps the JP meaning and markers.
+0126	NEW	{1E}As expected of the Monbit\ntribe. I knew it was you\nwho beat Baab!\n{1E}\nHo ho ho, delightful! Gheel\nmust be fuming. Even my old\nbody feels lively.	New keeps the JP meaning and markers.
+0127	NEW	{1E}You can tell by looking.\nYou are Monbit tribe.\nYour family fought well.\n{1E}\nBut Evil Emperor Gheel's\npower was too great...\nEven a dragon...\n{1E}\nAh, excuse me. Age makes\nme weak. Please, cherish\nyour life.	New keeps the JP meaning and markers.
+0128	NEW	{1E}Atta boy! Go on, mister.\nDo it!	New keeps the JP meaning and markers.
+0129	FIX	{1E}Hi @M! How are you?\nI was practicing my dance.\nI'll be the best dancer!	NEW dropped 'dancer' so the dream made no sense.
+0130	NEW	Iron Armor\nEquip to boost Def by\n[14][15] points.	New keeps the JP meaning and markers.
+0131	NEW	{1E}Wash up and come back.\nI'll wait here.\n...Hmph, not worth it.	New keeps the JP meaning and markers.
+0132	NEW	A young traveler\nspoke to you.[1B]\n\n	New keeps the JP meaning and markers.
+0133	NEW	{1E}I heard a legend that\nMonbit Great Priests are\nthe ones who raise dragons.	New keeps the JP meaning and markers.
+0134	NEW	{1E}Well done! As expected of\n@M, the Monbit Great\nPriest.\n{1E}\nThank you. Now, enshrine\nthe statue, and the rivers\nand sea will be clean.	New keeps the JP meaning and markers.
+0135	NEW	What a surprise! When we\nwashed @[11], it was\nreally @[12].	New keeps the JP meaning and markers.
+0136	NEW	{1E}Protect Princess @Q.\nNever overdo it, please.\n{1E}Most of all, the dragon's\ngrowth is what matters.	New keeps the JP meaning and markers.
+0137	NEW	@[10] is full, so cannot\ntake @[11].	New keeps the JP meaning and markers.
+0138	NEW	{1E}You're my only hope, ok?\nPlease! Bye... ouch, ow ow\now...	New keeps the JP meaning and markers.
+0139	NEW	{1E}Even talking like this is\nhard on me.\n{1E}\nIf you get some medicine,\ncome back here. I'll be\nwaiting.\n{1E}\nYou're my only hope, ok?\nPlease! Bye... ouch, ow ow\now...	New keeps the JP meaning and markers.
+0140	NEW	{1E}Even talking like this is\nhard. I'll sleep there.\n{1E}\nIf you get some medicine,\ncome back here. I'll be\nout.\n{1E}\nYou're my only hope, miss.\nPlease! Bye... ouch, ow ow\now...	New keeps the JP meaning and markers.
+0141	NEW	{1E}But Evil Emperor Gheel's\ncastle is in Ausland,\nI'd rather you not go, but...\n{1E}You've twice the wisdom and\ncourage of anyone else.\nGive it your all with that!\n{1E}Thanks to you, my trip was\nthe best. It was so fun!\nUhuu...\n{1E}Uhu... oops, no good.\nWater's in my eyes now.\nHehe... see ya.\n{1E}Bye. I'll pray for you.\nNow and then, remember me,\nRock the Rock Man!\n{1E}Well... I'm heading off\nfirst. Bye-bye!	New keeps the JP meaning and markers.
+0142	NEW	Crystal Knife\nEquip to boost Atk by\n[12][15] points.	New keeps the JP meaning and markers.
+0143	NEW	Star Knife\nEquip to boost Atk by\n[13][15] points.	New keeps the JP meaning and markers.
+0144	NEW	Steel Axe\nEquip to boost Atk by\n[14][15] points.	New keeps the JP meaning and markers.
+0145	NEW	Hoop Orb\nWarps to any village or town\nyou've visited. Endless use.[1B]	New keeps the JP meaning and markers.
+0146	NEW	Moon Veil\nEquip to boost Def by\n[12][10] points.	New keeps the JP meaning and markers.
+0147	NEW	Wing Dress\nEquip to boost Def by\n[13][17] points.	New keeps the JP meaning and markers.
+0148	NEW	Iron Mask\nEquip to boost Def by\n[12][10] points.	New keeps the JP meaning and markers.
+0149	NEW	Star Shield\nEquip to boost Def by\n[13][12] points.	New keeps the JP meaning and markers.
+0150	NEW	Meow\nMeow	New keeps the JP meaning and markers.
+0151	NEW	ATK is now @[11][1B]\nDEF is now @[12]	New keeps the JP meaning and markers.
+0152	NEW	I'm so happy. Helping\nGheel-sama is like a\ndream come true.	New keeps the JP meaning and markers.
+0153	NEW	Crystal Knife\nEquip: Attack\n+[13][10] points.	New keeps the JP meaning and markers.
+0154	NEW	Star Hairpin\nEquip: Defense\n+[12][10] points.	New keeps the JP meaning and markers.
+0155	OLD	For @[10] to level\nup, gain @[11] more EXP.	NEW addresses @[10] as 'you' although the JP speaks about @[10] in the third person.
+0156	NEW	Ji[12]u Ro?{1A}Ke	New keeps the JP meaning and markers.
+0157	NEW	@[10] handed @[11]\nfrom @[12]'s bag[1B]	New keeps the JP meaning and markers.
+0158	NEW	Brr, shivering!\nIt's so cold...\n{1E}\nWelcome, travelers.\nThis is Tara village.\nBrr, cold!	New keeps the JP meaning and markers.
+0159	NEW	"I feel Seidon will help.\n{1E}\nAdults just say, ""Don't\nbe foolish, you'll be\neaten."" [81]"	New keeps the JP meaning and markers.
+0160	NEW	Thank you for saving\nGrandma and bringing\nher here.\n{1E}\nBy the way, odd things\nhave been happening in\nthis village lately...\n{1E}\nThere are so many\nearthquakes, I am very\nuneasy.\n{1E}\nWe already live in fear\nof the Evil Emperor Gheel.\n{1E}\nWhat could possibly\nhappen next? I am so\nworried.	New keeps the JP meaning and markers.
+0161	NEW	Steel Sword\nEquip: Attack\n+[16][15] points.	New keeps the JP meaning and markers.
+0162	NEW	Iron Bowgun\nEquip: Attack +[16][12]\nvs far or near foes.	New keeps the JP meaning and markers.
+0163	NEW	Leather Whip\nEquip: Attack\n+[15][12] points.	New keeps the JP meaning and markers.
+0164	NEW	{1E}Snow is gone and we can\nplay outside, but monsters\nare still here. Scary.	New keeps the JP meaning and markers.
+0165	NEW	Thorn Whip\nEquip: Attack\n+[16][17] points.	New keeps the JP meaning and markers.
+0166	NEW	Chakram\nEquip: Attack +[16][12]\nvs far or near foes.	New keeps the JP meaning and markers.
+0167	NEW	"I am the mayor of\nRolook town.\n{1E}\nThe ice seal is broken,\nbut many people have\nvanished. It is strange.\n{1E}\nSome say they heard a\nscream when people\nvanished.\n{1E}\n""Uwaa! I'm being sucked\ninto the pot!""... they say.\n{1E}\nWhat exactly is this pot?\n{1E}\nDear traveler...\nIf you learn anything\nabout our missing people\n{1E}\nduring your travels, or\nfind a suspicious pot,\nplease bring it to me.\n{1E}\nI would be so grateful\nif you could remember\nthat."	New keeps the JP meaning and markers.
+0168	NEW	{1E}Rolook town was rebuilt?\n{1E}\nI wonder if the race\ntrack is open like before.\nIt must be lively.	New keeps the JP meaning and markers.
+0169	NEW	Hero's Sword\nEquip: Attack\n+[18][13] points.	New keeps the JP meaning and markers.
+0170	FIX	Falcon Boomerang\nEquip: ATK +[17][15] vs far\nand near enemies alike.	NEW hard-coded 75 instead of the [17][15] digit markers.
+0171	NEW	{1E}Lovely song, right? It's\nthe hero's song. It was\ncomposed by Hanakashi.	New keeps the JP meaning and markers.
+0172	NEW	Steel Bowgun\nEquip: Attack +[18][15]\nvs far or near foes.	New keeps the JP meaning and markers.
+0173	NEW	Meteor Whip\nEquip: Attack +[18][15]\nand allows combos[1B]	New keeps the JP meaning and markers.
+0174	NEW	{1E}Oh, could you be... that\nperson?\n{1E}\nIndeed, you are the one\nwho saved the continent\nand our town. My apologies.\n{1E}\nYes! Please, would you\ngive your name to this\ntown?\n{1E}\nPeople will be overjoyed\nto hear the name of our\nsavior, and it will\n{1E}\nfill them with courage.\n@M town... Yes.\n{1E}\nNo matter what, this\nshall be the name.\n@M town... Yes, yes.\n{1E}\nFrom now on, we shall\ncall it @M town.\n{1E}\nLord @M, thank you for\nthe name. Please visit\n@M town again.	New keeps the JP meaning and markers.
+0175	NEW	{1E}Evil flames are eternal!\nWoorah! Woolalah!\nDear Gheel... [81]	New keeps the JP meaning and markers.
+0176	NEW	{1E}Evil flame is eternal!\nWoorah! Woolalah!\nDear Gheel... [81]	New keeps the JP meaning and markers.
+0177	NEW	{1E}Uula{1B} Uula	New keeps the JP meaning and markers.
+0178	FIX	{1E}Was it you, traveler, who\nbeat the spider sorcerer in\nthat cave?\n{1E}I am so happy. My master...\nno, the village volunteers\ncan finally rest... ohh.	NEW dropped the cave and 'my master... no'.
+0179	FIX	{1E}@[10] needs @[11] more\nEXP to level up.	OLD had stray {1A} spacing and NEW addressed @[10] as 'you'.
+0180	NEW	Rev[18]chi, I[11]i[1B]	New keeps the JP meaning and markers.
+0181	NEW	?Ro{1A}--Ro	New keeps the JP meaning and markers.
+0182	NEW	?Ro{1A}--Ro	New keeps the JP meaning and markers.
+0183	NEW	Hero's Armor\nEquip to raise Defense\nby [18][13] points.	New keeps the JP meaning and markers.
+0184	NEW	You're that...\nPlease do your best!\nWe've no one but you to lean\n{1E}\non.	New keeps the JP meaning and markers.
+0185	NEW	No one can intrude into\nthe tower where Gheel lives.\nAround the tower, Gheel's\n{1E}\nwill casts a powerful\nbarrier of evil.\nThe only one in the world\n{1E}\nwho can break it is that\nba... banishing...\n{1E}\nI forgot, but only that one.	New keeps the JP meaning and markers.
+0186	NEW	As expected of the Great\nPriest's son, Lord @M.	New keeps the JP meaning and markers.
+0187	NEW	As expected of the Monbit\ntribe's royal family, @Q.\n{1E}\nThe Monbit tribe fought to\nthe end to guard peace. It's\ntruly beyond words...\n{1E}\nAusland too, for Gheel's\nsake, is now as you see. Our\nguardian statue was stolen;\n{1E}\nhearts are in chaos.\nEveryone trembles in fear.\nThe one who stole\n{1E}\nthe statue is a spider mage\nnesting in a cave in the\nnorthern mountain range.\n{1E}\nIf only we could get the\nstatue back... Oh!\nIs that what you're\n{1E}\ncarrying there?\nAs expected of @Q. You\npossess courage beyond\n{1E}\nwhat your gentle\nappearance suggests.\nNow, please place\n{1E}\nthe statue there on the\npedestal. I beg you.	New keeps the JP meaning and markers.
+0188	NEW	Guardian statue taken;\nhearts in chaos,\nall tremble in fear.\n{1E}\nThe one who stole it is a\nspider mage nesting in a\ncave in the north.	New keeps the JP meaning and markers.
+0189	NEW	No... that's not right.\nClear eyes\nand those strangely long\n{1E}\nears... Eh... Monbit tribe?\nExcuse me.\nPlease pass.	New keeps the JP meaning and markers.
+0190	NEW	@[10]!\n@[10]!\nGet a grip!	New keeps the JP meaning and markers.
+0191	NEW	But... saved life...\nTo live long, never face me\nagain.\n{1E}\nI won't hide; I\nmove to the sky's floating\ncontinent.\n{1E}\nFufufu... Do you have\nthe nerve to chase me to\nthe floating continent?\n{1E}\nHahaha...	New keeps the JP meaning and markers.
+0192	NEW	Madomi{1A}BuBuBu[10]	New keeps the JP meaning and markers.
+0193	NEW	{1E}Looking into @[10]'s eyes,\nI can tell how many\nhardships you have faced.	New keeps the JP meaning and markers.
+0194	NEW	And @M... you're the\nGreat Priest of the Monbit\ntribe. Double joy.\n{1E}\nI'll help you defeat Evil\nKing Redda with all my\nstrength.\n{1E}\nThe statue's power must\nhave saved Torpono too. I'll\ngo to the town.\n{1E}\nUsing materials in town, we\ncan surely make medicine to\nharden the lava.\n{1E}\nThat will surely help.\nWell then, I'll take my leave\nfor now. I'll meet you again,\n{1E}\n@M, in the town\nof Torpono.	New keeps the JP meaning and markers.
+0195	NEW	Evil Emperor Gheel, look at\nthis fool's soul. We'll offer\nit to Gheel.	New keeps the JP meaning and markers.
+0196	NEW	Then I'll show 'em,\nLord Onada!	New keeps the JP meaning and markers.
+0197	NEW	Ending Theme\nYouth, Tiny Us[1F]\nSong: Mami Inoue	New keeps the JP meaning and markers.
+0198	NEW	H	New keeps the JP meaning and markers.
+0199	NEW	Can't reach me till you move\nthat rock, can you?	New keeps the JP meaning and markers.
+0200	NEW	Oops, fell on	New keeps the JP meaning and markers.
+0201	NEW	Gheel. Ero reports.\nI'll never be late again.	New keeps the JP meaning and markers.
+0202	NEW	Redda is back! This time,\nRedda will fight for\nGheel!	New keeps the JP meaning and markers.
+0203	NEW	Gufufu. Gheel. This\nBaab rose with even more\npower!	New keeps the JP meaning and markers.
+0204	NEW	Buul bows. Now is the time to\ncombine our powers and\nfight for Gheel!	New keeps the JP meaning and markers.
+0205	NEW	Please give us your fee.\n@[12]G received.	New keeps the JP meaning and markers.
+0206	NEW	You lack money.	New keeps the JP meaning and markers.
+0207	NEW	Hey hey.\nDon't loaf around.\nIt won't start till you sit.	New keeps the JP meaning and markers.
+0208	NEW	I have the\nacrobat's autograph.\nNice, huh? Hee hee.	New keeps the JP meaning and markers.

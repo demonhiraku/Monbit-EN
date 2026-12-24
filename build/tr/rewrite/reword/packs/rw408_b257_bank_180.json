@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw408_b257_bank_180",
+ "source_batch": "b257_bank_180",
+ "scene": "bank_180",
+ "names": "(none)",
+ "fingerprint": "b9aa99e48cf06a94",
+ "rows": [
+  {
+   "unit_id": "u_0c9c7751425a",
+   "class": "markerless-plain",
+   "jp": "<81C0?>ぁぇめロ{1A}でを",
+   "jp_show": "<81C0?>ぁぇめロ でを",
+   "old_en": "<unreadable>aemu Ro dewo",
+   "constraints": "max_slot=9",
+   "fit": {
+    "src": "9",
+    "enc_bytes": "20",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=9"
+   }
+  }
+ ]
+}

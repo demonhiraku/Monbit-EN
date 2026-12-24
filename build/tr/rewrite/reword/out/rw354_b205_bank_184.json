@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw354_b205_bank_184",
+ "fingerprint": "5465cb4cec5e51f9",
+ "units": {
+  "u_a6f05ce33461": {
+   "old": "Evil Emperor Gheel, in the great volcano of Karialand, is",
+   "new": "Evil Emperor Gheel, in Karialand's great volcano, is",
+   "round": 1
+  },
+  "u_4af97fedad47": {
+   "old": "storing up evil power",
+   "new": "hoarding",
+   "round": 1
+  },
+  "u_32f452af60f4": {
+   "old": "You have come well.\\n Your spirit and strength both seem sufficient.\\n Then you may challenge Gheel.",
+   "new": "Welcome.\\n Your spirit and strength look ample.\\n Then go challenge Gheel.",
+   "round": 2
+  },
+  "u_9faa90a83d2e": {
+   "old": "@D, now the Holy Dragon,\\n will calm the great volcano\\n and descend into the crater.\\n{1E}Now go.\\n With your power,\\n destroy Evil Emperor Gheel.",
+   "new": "@D, now Holy Dragon,\\n will calm the great volcano\\n and drop into the crater.\\n{1E}Now go.\\n By your power,\\n destroy Evil Emperor Gheel.",
+   "round": 2
+  },
+  "u_4e2a68b26919": {
+   "old": "Well, you have come well,\\n Great Priest @M, and\\n Princess @Q and Holy Dragon @D.\\n{1E}Evil Emperor Gheel\\n is storing up evil power\\n in the great volcano of Karialand.\\n{1E}Therefore, the battle too\\n will surely force\\n considerable hardship on you.\\n{1E}Just to be safe, shall I\\n record your battles up to now?\\n",
+   "new": "So, welcome,\\n Great Priest @M, and\\n Princess @Q and Holy Dragon @D.\\n{1E}Evil Emperor Gheel\\n is storing evil power\\n in Karialand's great volcano.\\n{1E}So the fight will\\n surely be quite hard\\n for you.\\n{1E}Just in case, shall I\\n log your battles so far?",
+   "round": 2
+  },
+  "u_0cc91521e392": {
+   "old": "Great Priest @M,\\n Princess @Q, and\\n Holy Dragon @D.\\n{1E}You must not\\n fall here.\\n{1E}You must defeat Evil Emperor Gheel\\n and save the people of the world\\n from the rule of evil.\\n{1E}Now once more,\\n go to the great volcano of Karialand\\n and challenge Evil Emperor Gheel.\\n{1E}And destroy Gheel,\\n build eternal peace in this world,\\n and protect it forever.\\n{1E}Now go, to the great volcano.\\n With the power of the Monbit and their great friend\\n the dragon, defeat Gheel.",
+   "new": "Great Priest @M,\\n Princess @Q, and\\n Holy Dragon @D.\\n{1E}You must not\\n fall here.\\n{1E}Defeat Evil Emperor Gheel\\n and save the world's people\\n from evil's rule.\\n{1E}Now again,\\n go to Karialand's great volcano\\n and challenge Evil Emperor Gheel.\\n{1E}Destroy Gheel,\\n build eternal peace here,\\n and guard it forever.\\n{1E}Now go, to the great volcano.\\n With the Monbit's power and their great friend\\n the dragon's, defeat Gheel.",
+   "round": 2
+  },
+  "u_d0391a35ad20": {
+   "old": "Now the dragon @D,\\n by the power of the God of Peace,\\n is about to complete its final evolution.\\nHoly Dragon\\nA dragon's final form, heard of in legend.\\nGolden scales, grown in splendid array.\\nIts mighty limbs brim with power,\\n and courage burns in its eyes.\\nAnd\\n@D has learned\\nDrazga, the ultimate magic.",
+   "new": "Now the dragon @D,\\nby the God of Peace's power,\\nends its last evolution.\\nHoly Dragon\\nDragon's final form in lore.\\nGolden scales all grown.\\nStrong limbs full of power;\\ncourage burns in its eyes.\\nAnd\\n@D learned\\nthe ultimate magic,\\nDrazga.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_a52a3c9640e6": {
+   "old": "The dragon that became the Holy Dragon\\n will calm the great volcano\\n and descend into the crater.\\n{1E}Now go.\\n With your power,\\n destroy Evil Emperor Gheel.",
+   "draft": "The dragon, now Holy Dragon\\nwill calm the huge volcano\\nand dive to its crater.\\n{1E}Go now.\\nBy your power\\nslay Evil Emperor Gheel",
+   "why": "still 1 B over slot (encoded 85 > slot 84)",
+   "round": 2
+  }
+ }
+}

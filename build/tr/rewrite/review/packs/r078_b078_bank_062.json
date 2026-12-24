@@ -1,0 +1,90 @@
+{
+ "batch_id": "r078_b078_bank_062",
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; ドラシンの草 = Drashin Herb (short: Drashin); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_b5a453e89433",
+   "class": "dialogue",
+   "jp": "お{1A}おりょりょ{1B}{1A}なんと…\\n{1A}モンビット族のお姫さま{1A}お·11·人で\\n{1A}＠Ｍどのは{1A}どうされました？",
+   "jp_show": "お おりょりょ なんと…\\n モンビット族のお姫さま お[11]人で\\n @Mどのは どうされました？",
+   "en": "Oh my, good heavens...\\n The Monbit princess, just [11] of you?\\n Where is @M?"
+  },
+  {
+   "unit_id": "u_1effda8d363c",
+   "class": "dialogue",
+   "jp": "おりょりょ{1B}{1A}＠Ｍどの\\n{1A}よく{1A}たずねて来られましたの\\n{1A}わしは{1A}この通り元気ですぞ",
+   "jp_show": "おりょりょ @Mどの\\n よく たずねて来られましたの\\n わしは この通り元気ですぞ",
+   "en": "Oh my, @M.\\n How good of you to visit.\\n As you see, I am quite well."
+  },
+  {
+   "unit_id": "u_ef9b44a6707a",
+   "class": "dialogue",
+   "jp": "ドラシンの草は\\n{1A}ドラゴンの病を治す{1A}貴重な薬草\\n{1A}この島にしか{1A}はえませんのじゃ\\n{1E}年寄りとはいえ{1A}まだまだ…\\n{1A}この島の清き池は{1A}必ず\\n{1A}わしが{1A}守り通しますからな{1B}",
+   "jp_show": "ドラシンの草は\\n ドラゴンの病を治す 貴重な薬草\\n この島にしか はえませんのじゃ\\n{1E}年寄りとはいえ まだまだ…\\n この島の清き池は 必ず\\n わしが 守り通しますからな",
+   "en": "The Drashin Herb is\\n a precious herb that cures the dragon's illness.\\n It grows only on this island.\\n{1E}Old I may be, but I am not done yet...\\n This island's pure pond, I shall\\n surely guard to the very end."
+  },
+  {
+   "unit_id": "u_f0d932044613",
+   "class": "dialogue",
+   "jp": "おりょりょ{1B}{1A}よく来られましたの\\n{1A}人に会うのは{1A}ほんと久しぶりじゃ\\n{1A}なに？{1A}ドラシンの草を探しに？",
+   "jp_show": "おりょりょ よく来られましたの\\n 人に会うのは ほんと久しぶりじゃ\\n なに？ ドラシンの草を探しに？",
+   "en": "Oh my, how nice you came.\\n I've seen no one in ages.\\n What? Hunting Drashin Herb?"
+  },
+  {
+   "unit_id": "u_f15fbe76c8c1",
+   "class": "dialogue",
+   "jp": "この世に{1A}まだドラゴンが\\n{1A}生きておったとは{1A}びっくりじゃ{1B}\\n{1A}すると{1A}モンビット族のお方…？",
+   "jp_show": "この世に まだドラゴンが\\n 生きておったとは びっくりじゃ \\n すると モンビット族のお方…？",
+   "en": "A dragon lives in this world?\\n What a shock. So you're of\\n the Monbit...?"
+  },
+  {
+   "unit_id": "u_d001ac687b58",
+   "class": "dialogue",
+   "jp": "そうですか…それは心配なことじゃ\\n{1A}何十年前だか{1A}ドラシンの草を\\n{1A}大神官様が{1A}取りに来られたが…",
+   "jp_show": "そうですか…それは心配なことじゃ\\n 何十年前だか ドラシンの草を\\n 大神官様が 取りに来られたが…",
+   "en": "I see... that is worrying.\\n Some decades ago, the Great Priest\\n came for the Drashin Herb, but..."
+  },
+  {
+   "unit_id": "u_e111ece946e1",
+   "class": "dialogue",
+   "jp": "あの大神官様の{1A}むすこどのとは{1B}\\n{1A}邪帝ギールの野望を{1A}打ち砕くには\\n{1A}ドラゴンの力は{1A}ぜひとも必要",
+   "jp_show": "あの大神官様の むすこどのとは \\n 邪帝ギールの野望を 打ち砕くには\\n ドラゴンの力は ぜひとも必要",
+   "en": "Great Priest's son, eh.\\nTo end Evil Emperor Gheel's ambition,\\nwe do need the dragon's power."
+  },
+  {
+   "unit_id": "u_e3adafc9b563",
+   "class": "dialogue",
+   "jp": "ならば{1A}教えてさしあげましょう{1B}\\n{1A}ドラシンの草はの{1A}シーアランドに\\n{1A}ただひとつ残された{1A}清き水の所",
+   "jp_show": "ならば 教えてさしあげましょう \\n ドラシンの草はの シーアランドに\\n ただひとつ残された 清き水の所",
+   "en": "Then I shall tell you.\\n The Drashin Herb is in Sealand,\\n at the one remaining pure water."
+  },
+  {
+   "unit_id": "u_258abfe6f0d0",
+   "class": "dialogue",
+   "jp": "この島の清き池の水辺を\\n{1A}探してごらんなされ{1B}{1A}きっと\\n{1A}ドラシンの草が{1A}ありましょう{1B}",
+   "jp_show": "この島の清き池の水辺を\\n 探してごらんなされ きっと\\n ドラシンの草が ありましょう",
+   "en": "Search this island's pure pond shore.\\nThe Drashin Herb will surely\\nbe there."
+  },
+  {
+   "unit_id": "u_3047bcddf69c",
+   "class": "dialogue",
+   "jp": "＠Ｍどの{1B}{1A}このままでは\\n{1A}全世界の水が{1A}汚されてしまいます\\n{1A}この島の池も…",
+   "jp_show": "@Mどの このままでは\\n 全世界の水が 汚されてしまいます\\n この島の池も…",
+   "en": "@M, at this rate\\n all the world's water will be tainted.\\n Even this island's pond..."
+  },
+  {
+   "unit_id": "u_efb915f0aa2f",
+   "class": "record",
+   "jp": "は{1A}清き池を守ること\\n{1A}しかし{1A}年より·11·人ではの\\n{1E}＠Ｍどの{1B}{1A}一刻も早く\\n{1A}ドラゴンを治し{1A}その力をもって\\n{1A}世界に平和を{1A}もたらして下され{1B}",
+   "jp_show": "は 清き池を守ること\\n しかし 年より[11]人ではの\\n{1E}@Mどの 一刻も早く\\n ドラゴンを治し その力をもって\\n 世界に平和を もたらして下され",
+   "en": "is to guard the pure pond.\\n But with [11] old man...\\n{1E}@M, as soon as you can,\\n heal the dragon and use its power\\n to bring peace to the world."
+  },
+  {
+   "unit_id": "u_9e7d7f43063f",
+   "class": "dialogue",
+   "jp": "＠Ｍどの{1B}{1A}一刻も早く\\n{1A}ドラゴンを治し{1A}その力をもって\\n{1A}世界に平和を{1A}もたらして下され{1B}",
+   "jp_show": "@Mどの 一刻も早く\\n ドラゴンを治し その力をもって\\n 世界に平和を もたらして下され",
+   "en": "@M, as soon as you can,\\n heal the dragon and with its power\\n bring peace to the world."
+  }
+ ]
+}

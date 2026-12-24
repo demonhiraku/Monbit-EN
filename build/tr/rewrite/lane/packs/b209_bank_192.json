@@ -1,0 +1,216 @@
+{
+ "batch_id": "b209_bank_192",
+ "scene": "bank_192",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_1be9e4c4355f",
+   "jp": "[11]等を 当てれば\\n すてきな品物と 交換できる\\n 当たり券を さしあげますよ \\n{1E}さあ さあ\\n レースも 今や最高潮だ \\n 券[11]枚 [11][10][10]ゴールドだよ"
+  },
+  {
+   "unit_id": "u_e25b6fbe73d8",
+   "jp": "どうだね\\n お客さんも 券を買うかね？\\n"
+  }
+ ],
+ "names": "当たり券 = Winning Ticket (short: WinTix)",
+ "rows": [
+  {
+   "unit_id": "u_da70eccfddba",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=125;lines<=12",
+   "jp": "おっほっほ\\n{1A}今日は{1A}勝ったぞぉ{1B}\\n{1A}\\n{1E}これで{1A}帰りゃあ\\n{1A}あの{1A}口うるさい{1A}ばあさまも\\n{1A}ええ顔すんじゃろ…\\n{1E}じゃが{1A}も少し{1A}遊びたいし\\n{1A}もし{1A}負けたら{1A}ばあさまが…\\n{1A}\\n{1E}うーむむむ\\n{1A}思案の{1A}しどころじゃわい\\n{1A}",
+   "jp_show": "おっほっほ\\n 今日は 勝ったぞぉ \\n \\n{1E}これで 帰りゃあ\\n あの 口うるさい ばあさまも\\n ええ顔すんじゃろ…\\n{1E}じゃが も少し 遊びたいし\\n もし 負けたら ばあさまが…\\n \\n{1E}うーむむむ\\n 思案の しどころじゃわい\\n",
+   "legacy_len": 188
+  },
+  {
+   "unit_id": "u_807a6d2ae1b9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "私の彼ったら{1A}情けないわー\\n{1A}すっかり{1A}はずれて\\n{1A}怒って{1A}帰っちゃったのよ",
+   "jp_show": "私の彼ったら 情けないわー\\n すっかり はずれて\\n 怒って 帰っちゃったのよ",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_a9bde6e2394f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=25;lines<=3",
+   "jp": "でも{1A}私は{1A}大当りーで\\n{1A}ほっくほくよ{1B}\\n{1A}",
+   "jp_show": "でも 私は 大当りーで\\n ほっくほくよ \\n",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_711002d9e05c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "こうなったら{1A}男なんて\\n{1A}目じゃないわ{1B}\\n{1A}次のレースも{1A}がんばらなきゃ{1B}",
+   "jp_show": "こうなったら 男なんて\\n 目じゃないわ \\n 次のレースも がんばらなきゃ",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_3e98ddbf5311",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=101;lines<=1",
+   "jp": "お客さん{1A}お客さん{1B}\\n{1A}券を{1A}買うんだったら\\n{1A}第·13·コースだぜ{1B}\\n{1E}なんたって\\n{1A}俺が{1A}育てた動物だからね{1B}\\n{1A}\\n{1E}でも…\\n{1A}はずれたら{1A}ゴメンよ\\n{1A}調子の悪い時も{1A}あるでよ",
+   "jp_show": "お客さん お客さん \\n 券を 買うんだったら\\n 第[13]コースだぜ \\n{1E}なんたって\\n 俺が 育てた動物だからね \\n \\n{1E}でも…\\n はずれたら ゴメンよ\\n 調子の悪い時も あるでよ",
+   "legacy_len": 142
+  },
+  {
+   "unit_id": "u_d6f93af77e5d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=125;lines<=9",
+   "jp": "レース場でしたら{1A}二階です\\n{1A}そちらの階段をのぼって{1A}右手の\\n{1A}券売所で{1A}券をお求めください\\n{1E}また\\n{1A}一階の交換所にて{1A}当り券と\\n{1A}物品の交換を行なっております\\n{1E}それでは{1A}がんばってください\\n{1A}\\n{1A}",
+   "jp_show": "レース場でしたら 二階です\\n そちらの階段をのぼって 右手の\\n 券売所で 券をお求めください\\n{1E}また\\n 一階の交換所にて 当り券と\\n 物品の交換を行なっております\\n{1E}それでは がんばってください\\n \\n",
+   "legacy_len": 194
+  },
+  {
+   "unit_id": "u_57293747ea51",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=2",
+   "jp": "良いものが入ってましたか？\\n{1A}また{1A}どうぞ{1B}",
+   "jp_show": "良いものが入ってましたか？\\n また どうぞ",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_41be0da95e42",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=140;lines<=1",
+   "jp": "ここは{1A}レースの当り券と\\n{1A}品物を交換する\\n{1A}交換所です\\n{1E}当り券·11·枚で{1A}·14·つの木の箱\\n{1A}·13·枚で{1A}·14·つの銅の箱\\n{1A}·15·枚で{1A}·14·つの金の箱が出ます\\n{1E}·14·つの箱の中から\\n{1A}好きな箱を{1A}選んでくださいね\\n{1A}何が当るかは{1A}お楽しみ{1B}",
+   "jp_show": "ここは レースの当り券と\\n 品物を交換する\\n 交換所です\\n{1E}当り券[11]枚で [14]つの木の箱\\n [13]枚で [14]つの銅の箱\\n [15]枚で [14]つの金の箱が出ます\\n{1E}[14]つの箱の中から\\n 好きな箱を 選んでくださいね\\n 何が当るかは お楽しみ",
+   "legacy_len": 222
+  },
+  {
+   "unit_id": "u_14b50d9f2e2d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=3",
+   "jp": "当り券{1A}·11·枚と{1A}交換しますか？\\n{1A}\\n{1A}",
+   "jp_show": "当り券 [11]枚と 交換しますか？\\n \\n",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_aec12d865f4d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=3",
+   "jp": "それでは{1A}·13·枚と交換ですか？\\n{1A}\\n{1A}",
+   "jp_show": "それでは [13]枚と交換ですか？\\n \\n",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_c5532e42dcaa",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=20;lines<=3",
+   "jp": "なんと{1B}\\n{1A}·15·枚と交換ですか？\\n{1A}",
+   "jp_show": "なんと \\n [15]枚と交換ですか？\\n",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_ee700f55bdc7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=17;lines<=1",
+   "jp": "当り券を持って{1A}またどうぞ{1B}",
+   "jp_show": "当り券を持って またどうぞ",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_9a09ec646886",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "なんだなー{1A}お客さん{1B}\\n{1A}当り券が{1A}足りないですよ\\n{1A}当り券を持って{1A}またどうぞ{1B}",
+   "jp_show": "なんだなー お客さん \\n 当り券が 足りないですよ\\n 当り券を持って またどうぞ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_f943eef91868",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "はい{1B}{1A}·11·枚と交換ですね\\n{1A}では{1A}·14·つの木の箱の中から\\n{1A}好きな箱を{1A}選んでくださいね{1B}",
+   "jp_show": "はい [11]枚と交換ですね\\n では [14]つの木の箱の中から\\n 好きな箱を 選んでくださいね",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_33adac964b21",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=1",
+   "jp": "さあどうぞ\\n{1A}下の宝箱の部屋へ\\n{1A}降りてください{1B}",
+   "jp_show": "さあどうぞ\\n 下の宝箱の部屋へ\\n 降りてください",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_84fe2477fca2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "はい{1B}{1A}·13·枚と交換ですね\\n{1A}では{1A}·14·つの銅の箱の中から\\n{1A}好きな箱を{1A}選んでくださいね{1B}",
+   "jp_show": "はい [13]枚と交換ですね\\n では [14]つの銅の箱の中から\\n 好きな箱を 選んでくださいね",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_0da45d16ade5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "はい{1B}{1A}·15·枚と交換ですね\\n{1A}では{1A}·14·つの金の箱の中から\\n{1A}好きな箱を{1A}選んでくださいね{1B}",
+   "jp_show": "はい [15]枚と交換ですね\\n では [14]つの金の箱の中から\\n 好きな箱を 選んでくださいね",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_0fd8ccaa14ad",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "私{1A}交換所で{1A}箱を選んだら\\n{1A}必要ない物が{1A}当っちゃったわ\\n{1A}道具屋さんに{1A}売ろうかしら",
+   "jp_show": "私 交換所で 箱を選んだら\\n 必要ない物が 当っちゃったわ\\n 道具屋さんに 売ろうかしら",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_f40b51974999",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "どひゃーっ{1B}{1A}まいったな\\n{1A}今日は{1A}つきまくっちまってよぉ\\n{1A}当り",
+   "jp_show": "どひゃーっ まいったな\\n 今日は つきまくっちまってよぉ\\n 当り",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_5ec0d22a73d3",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=12",
+   "jp": "券が{1A}こーんなだぜっ{1B}",
+   "jp_show": "券が こーんなだぜっ",
+   "legacy_len": 18
+  },
+  {
+   "unit_id": "u_6b44ac0be82a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "ひええーっ{1B}{1A}まいったな\\n{1A}今日は{1A}ついてねえやぁ\\n{1A}おかげで{1A}スッカラカンよ…",
+   "jp_show": "ひええーっ まいったな\\n 今日は ついてねえやぁ\\n おかげで スッカラカンよ…",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_eb0e020ba259",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "はい{1A}いらっしゃい{1B}\\n{1A}ここは{1A}レース場の\\n{1A}券売所です",
+   "jp_show": "はい いらっしゃい \\n ここは レース場の\\n 券売所です",
+   "legacy_len": 51
+  }
+ ]
+}

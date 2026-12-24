@@ -1,0 +1,160 @@
+{
+ "batch_id": "r217_b217_bank_078",
+ "names": "シーバ = Sheeba; ドラゴナッツ = Dragon Nuts (short: DragNuts); ナップル弾 = Napple Bomb (short: Napple); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_5ce2a0f2cf87",
+   "class": "record",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n来たりし者よ\\nこの地は{1A}我らがモンビットの王家を\\nあがめ祭りし{1A}聖地なり\\nまがまがしき邪心の者{1A}入るを許さず\\n進入あれば{1A}我ら力を持ちて\\nこれを排除するものなり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n来たりし者よ\\nこの地は 我らがモンビットの王家を\\nあがめ祭りし 聖地なり\\nまがまがしき邪心の者 入るを許さず\\n進入あれば 我ら力を持ちて\\nこれを排除するものなり",
+   "en": "@[10] used Psi. \\n \\nThen oddly, letters rose\\nfrom the stone tablet. \\n \\nO you who come,\\nthis land is sacred ground where we Monbit\\nrevere and worship the royal house.\\nNo wicked-hearted may enter.\\nWe shall expel intruders by power."
+  },
+  {
+   "unit_id": "u_f5ede6292c86",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nモンビットの大神官たるもの\\nドラゴンを育て導き\\n王家の守りとなすべし\\nドラゴナッツというは………\\n{1A}\\n{1A}\\n石板は{1A}欠けている\\nこれ以上{1A}読むことはできない{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nモンビットの大神官たるもの\\nドラゴンを育て導き\\n王家の守りとなすべし\\nドラゴナッツというは………\\n \\n \\n石板は 欠けている\\nこれ以上 読むことはできない \\n",
+   "en": "@[10] used Psi. \\n \\nThen oddly letters rose\\nfrom the stone slab. \\n \\nThe Monbit Great Priest\\nmust raise and guide the dragon\\nand guard the royal house.\\nSo-called Dragon Nuts......... \\n \\n \\nThe tablet's broken.\\nNo more is legible. \\n"
+  },
+  {
+   "unit_id": "u_95120b814b19",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nモンビットの血を継ぐ者よ\\n正しき心を有する{1A}能力ある者よ\\n祭だんにて{1A}能力をつかうべし\\nその時{1A}聖地へ導く入口は\\n自ら{1A}招き入れんがため\\nその扉を{1A}開くであろう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nモンビットの血を継ぐ者よ\\n正しき心を有する 能力ある者よ\\n祭だんにて 能力をつかうべし\\nその時 聖地へ導く入口は\\n自ら 招き入れんがため\\nその扉を 開くであろう",
+   "en": "@[10] used Psi. \\n \\nThen, oddly, letters rose\\nfrom the stone tablet. \\n \\nO heir to Monbit blood,\\nO righteous one with power,\\nuse your power at the altar.\\nThen the entrance to the sacred ground\\nwill open its door itself\\nto invite you in."
+  },
+  {
+   "unit_id": "u_a06039ab5cc9",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nしかし…\\n石板は{1A}欠けてしまっている\\n文字を{1A}読むことはできない",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nしかし…\\n石板は 欠けてしまっている\\n文字を 読むことはできない",
+   "en": "@[10] used Psi. \\n \\nBut...\\nthe stone tablet is broken.\\nThe letters cannot be read."
+  },
+  {
+   "unit_id": "u_14d365c1c9eb",
+   "class": "dialogue",
+   "jp": "ジャアクノモノヲ{1A}タオスタメニハ\\n{1A}アイノココロト{1A}ドラゴンノチカラ\\n{1A}ギギー{1A}ワスレテハ{1A}ナリマセン",
+   "jp_show": "ジャアクノモノヲ タオスタメニハ\\n アイノココロト ドラゴンノチカラ\\n ギギー ワスレテハ ナリマセン",
+   "en": "To beat the evil one,\\nrecall the heart of love\\nand the dragon's power. Gigi."
+  },
+  {
+   "unit_id": "u_97f463ca6678",
+   "class": "dialogue",
+   "jp": "ギギー{1A}シーバハ{1A}コレカラモ\\n{1A}セイチヲ{1A}マモリツヅケマショウ{1B}\\n{1A}セカイノ{1A}ヘイワヲイノリツツ…",
+   "jp_show": "ギギー シーバハ コレカラモ\\n セイチヲ マモリツヅケマショウ \\n セカイノ ヘイワヲイノリツツ…",
+   "en": "Gigi. Sheeba will go on\\nguarding this holy"
+  },
+  {
+   "unit_id": "u_3df69e517425",
+   "class": "markerless-plain",
+   "jp": "ショウ{1B}\\n{1A}セカイノ{1A}ヘイワヲイノリツツ…",
+   "jp_show": "ショウ \\n セカイノ ヘイワヲイノリツツ…",
+   "en": " ground.\\nPraying for world peace..."
+  },
+  {
+   "unit_id": "u_d1a0f6a069bb",
+   "class": "dialogue",
+   "jp": "ギギー{1A}ワガシュ{1A}モンビットサマ\\n{1A}ヨク{1A}コラレマシタ\\n{1A}オオ{1B}{1A}キズヲ{1A}ウケテマスネ",
+   "jp_show": "ギギー ワガシュ モンビットサマ\\n ヨク コラレマシタ\\n オオ キズヲ ウケテマスネ",
+   "en": "Gigi. Lord Monbit,\\nwelcome.\\nOh, you are badly wounded."
+  },
+  {
+   "unit_id": "u_c85b62dfc31e",
+   "class": "dialogue",
+   "jp": "ギギ{1A}コノ{1A}シーバのチカラデ…\\n{1A}\\n{1A}",
+   "jp_show": "ギギ コノ シーバのチカラデ…\\n \\n",
+   "en": "Gigi. With this power of Sheeba...\\n \\n"
+  },
+  {
+   "unit_id": "u_e4083928d933",
+   "class": "dialogue",
+   "jp": "ジャアクノモノヲ{1A}タオスタメニハ\\n{1A}アイノココロト{1A}ドラゴンノチカラ\\n{1A}ギギー{1A}ワスレテハ{1A}ナリマセン\\n{1E}\\nギギー{1A}シーバハ{1A}コレカラモ\\n{1A}セイチヲ{1A}マモリツヅケマショウ{1B}\\n{1A}セカイノ{1A}ヘイワヲイノリツツ…",
+   "jp_show": "ジャアクノモノヲ タオスタメニハ\\n アイノココロト ドラゴンノチカラ\\n ギギー ワスレテハ ナリマセン\\n{1E}\\nギギー シーバハ コレカラモ\\n セイチヲ マモリツヅケマショウ \\n セカイノ ヘイワヲイノリツツ…",
+   "en": "To defeat the evil one,\\nyou must not forget the heart of love\\nand the power of the dragon. Gigi.\\n{1E}\\nGigi. Sheeba will go on protecting\\nthe holy ground. \\nPraying for peace in the world..."
+  },
+  {
+   "unit_id": "u_ff82a85d70cb",
+   "class": "dialogue",
+   "jp": "ギーギッ{1A}シーバハ{1A}コレカラモ\\n{1A}オウノセイチヲ{1A}マモリマショウ{1B}\\n{1A}セカイニ{1A}ヘイワガクルヒマデ…",
+   "jp_show": "ギーギッ シーバハ コレカラモ\\n オウノセイチヲ マモリマショウ \\n セカイニ ヘイワガクルヒマデ…",
+   "en": "Gii-gi. Sheeba will go on protecting\\nthe king's holy ground. \\nUntil peace comes to the world..."
+  },
+  {
+   "unit_id": "u_8ba4d5f5cf1e",
+   "class": "dialogue",
+   "jp": "ギギ{1A}オマエハ{1A}ダレダ{1B}\\n{1A}ギギギ{1A}ココハ{1A}シンセイナル\\n{1A}オウノ{1A}ネムルトコロナリ{1A}ギギ\\n{1E}\\nギーギギ{1A}ワタシハ{1A}シーバ\\n{1A}オマエヲ{1A}タオシ{1A}ギギ\\n{1A}セイチヲ{1A}マモルモノナリ{1B}{1B}",
+   "jp_show": "ギギ オマエハ ダレダ \\n ギギギ ココハ シンセイナル\\n オウノ ネムルトコロナリ ギギ\\n{1E}\\nギーギギ ワタシハ シーバ\\n オマエヲ タオシ ギギ\\n セイチヲ マモルモノナリ",
+   "en": "Gigi. Who are you? \\nGigigi. This is where the sacred\\nking sleeps. Gigi.\\n{1E}\\nGii-gigi. I am Sheeba,\\nwho will defeat you, Gigi,\\nand protect this holy ground."
+  },
+  {
+   "unit_id": "u_b6e878ffc170",
+   "class": "dialogue",
+   "jp": "ギギ{1A}ワタシハ{1A}シーバ\\n{1A}セイチヲ{1A}マモルタメ\\n{1A}オウヨリ{1A}ツカサワレタモノデス",
+   "jp_show": "ギギ ワタシハ シーバ\\n セイチヲ マモルタメ\\n オウヨリ ツカサワレタモノデス",
+   "en": "Gigi. The king sent me,\\nSheeba, to guard\\nthe holy ground."
+  },
+  {
+   "unit_id": "u_a94f8aa70122",
+   "class": "dialogue",
+   "jp": "モウ{1A}モンビットサマハ\\n{1A}オイデニ{1A}ナラナイモノト…\\n{1A}シツレイ{1A}イタシマシタ{1A}ギギー",
+   "jp_show": "モウ モンビットサマハ\\n オイデニ ナラナイモノト…\\n シツレイ イタシマシタ ギギー",
+   "en": "I thought Lord Monbit\\nwould never come again...\\nForgive me. Gigi."
+  },
+  {
+   "unit_id": "u_ac9d4d0e4566",
+   "class": "dialogue",
+   "jp": "ナガイアイダ{1A}マモッテキマシタ\\n{1A}ギギ{1A}オウヨリ{1A}アズカリシタカラ\\n{1A}ドウゾ{1A}オモチクダサイ{1A}ギギー",
+   "jp_show": "ナガイアイダ マモッテキマシタ\\n ギギ オウヨリ アズカリシタカラ\\n ドウゾ オモチクダサイ ギギー",
+   "en": "I've guarded it long. Gigi.\\nPlease take the king's\\ntreasure. Gigi."
+  },
+  {
+   "unit_id": "u_bb34fc1cc2de",
+   "class": "dialogue",
+   "jp": "ギギ{1A}ゴシュジン{1A}モンビットサマ\\n{1A}ジャアクノ{1A}ココロノモノニ\\n{1A}マケテハ{1A}ナリマセヌ{1B}\\n{1E}\\nギギー{1A}シーバハ{1A}コレカラモ\\n{1A}セイチヲ{1A}マモリツヅケマショウ{1B}\\n{1A}セカイノ{1A}ヘイワヲイノリツツ…",
+   "jp_show": "ギギ ゴシュジン モンビットサマ\\n ジャアクノ ココロノモノニ\\n マケテハ ナリマセヌ \\n{1E}\\nギギー シーバハ コレカラモ\\n セイチヲ マモリツヅケマショウ \\n セカイノ ヘイワヲイノリツツ…",
+   "en": "Gigi. Master, Lord Monbit,\\nyou must not lose to those\\nof the evil heart. \\n{1E}\\nGigi. Sheeba will guard\\nthe holy ground on. \\nPraying for world peace..."
+  },
+  {
+   "unit_id": "u_202c26ccb414",
+   "class": "markerless-plain",
+   "jp": "＠Ｍの\\n傷が{1A}治った",
+   "jp_show": "@Mの\\n傷が 治った",
+   "en": "@M's\\nwounds mended."
+  },
+  {
+   "unit_id": "u_b1d784f2faad",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n息を吹きかえした",
+   "jp_show": "@Mは\\n息を吹きかえした",
+   "en": "@M\\nis alive again."
+  },
+  {
+   "unit_id": "u_cd2e362e684c",
+   "class": "markerless-plain",
+   "jp": "＠Ｑの\\n傷が{1A}治った",
+   "jp_show": "@Qの\\n傷が 治った",
+   "en": "@Q's wound\\nhealed."
+  },
+  {
+   "unit_id": "u_1665b637bf94",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\n息を吹きかえした",
+   "jp_show": "@Qは\\n息を吹きかえした",
+   "en": "@Q\\nis alive again."
+  },
+  {
+   "unit_id": "u_355297575dd7",
+   "class": "markerless-plain",
+   "jp": "＠Ｄの\\n傷が{1A}治った",
+   "jp_show": "@Dの\\n傷が 治った",
+   "en": "@D's\\nwounds are fine."
+  },
+  {
+   "unit_id": "u_103cc432b1c1",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは\\n息を吹きかえした",
+   "jp_show": "@Dは\\n息を吹きかえした",
+   "en": "@D\\nis alive again."
+  }
+ ]
+}

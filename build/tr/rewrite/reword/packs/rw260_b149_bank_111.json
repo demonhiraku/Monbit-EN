@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw260_b149_bank_111",
+ "source_batch": "b149_bank_111",
+ "scene": "bank_111",
+ "names": "オースランド = Ausland; チャクラム = Chakram; きぬのローブ = Silk Robe; やわらか粉 = Soft Powder (short: SoftPwd); トゲのムチ = Thorn Whip (short: ThornWhip); 捕われのツボ = Trapped Jar (short: Trapped); ロールック = Rolook",
+ "fingerprint": "388d25594200c4c9",
+ "rows": [
+  {
+   "unit_id": "u_333958cdc2cb",
+   "class": "dialogue",
+   "jp": "貴重品だからな…\\n{1A}よし{1A}·11··10··10··10··10··10··10·ゴールドで\\n{1A}売ってあげよう{1B}",
+   "jp_show": "貴重品だからな…\\n よし [11][10][10][10][10][10][10]ゴールドで\\n 売ってあげよう",
+   "old_en": "It's a precious item...\\n All right, I'll sell it to you\\n for [11][10][10][10][10][10][10] gold",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "45",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_10cb7d801d84",
+   "class": "dialogue",
+   "jp": "とげぬきの妙薬{1A}やわらか粉だ\\n{1A}旅の備えに{1A}持っていくかい？\\n{1A}",
+   "jp_show": "とげぬきの妙薬 やわらか粉だ\\n 旅の備えに 持っていくかい？\\n",
+   "old_en": "The wonder drug for pulling out thorns, Soft Powder\\n Will you take some along for your journey?\\n",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "63",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3ea785a16dce",
+   "class": "record",
+   "jp": "＠·10·が\\n＠·11·を受けとり\\n＠·12·の道具袋にしまった",
+   "jp_show": "@[10]が\\n@[11]を受けとり\\n@[12]の道具袋にしまった",
+   "old_en": "@[10]\\nreceived @[11]\\nand put it in @[12]'s item bag",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "32",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_09788abe3045",
+   "class": "dialogue",
+   "jp": "おっと{1B}{1A}悪いが{1A}旅の人よ\\n{1A}それ以上{1A}物は{1A}持てんだろうが\\n{1A}とっとくから{1A}また{1A}おいでよ",
+   "jp_show": "おっと 悪いが 旅の人よ\\n それ以上 物は 持てんだろうが\\n とっとくから また おいでよ",
+   "old_en": "Oops, sorry, traveler\\n You can't carry any more than that, can you?\\n I'll hold it for you, so come again",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "64",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_db2f14fe1eac",
+   "class": "dialogue",
+   "jp": "おい{1A}おい{1A}いらないのかい？\\n{1A}旅には{1A}必要な時もあると思うが…\\n{1A}とっておくから{1A}また来なよ{1B}",
+   "jp_show": "おい おい いらないのかい？\\n 旅には 必要な時もあると思うが…\\n とっておくから また来なよ",
+   "old_en": "Hey, hey, you don't want it?\\n I think you might need it on your journey...\\n I'll keep it for you, so come again",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "72",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f5e63d456ee2",
+   "class": "dialogue",
+   "jp": "さてと{1A}きりもいいし\\n{1A}ちょいと{1A}店は\\n{1A}休みと{1A}するかな",
+   "jp_show": "さてと きりもいいし\\n ちょいと 店は\\n 休みと するかな",
+   "old_en": "Well then, this is a good place to stop\\n I think I'll\\n close the shop for a bit",
+   "constraints": "max_slot=31;lines<=3",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "47",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "3",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0bb3629ef296",
+   "class": "dialogue",
+   "jp": "わしは\\n{1A}ロールックの町の\\n{1A}町長ですじゃ\\n{1E}氷の封印は{1A}とかれましたものの\\n{1A}消えた人間が{1A}何人もおってのう\\n{1A}ふしぎな{1A}ことですじゃ\\n{1E}ある者の{1A}話では\\n{1A}人が消えた時に\\n{1A}悲鳴を{1A}聞いたというんじゃ\\n{1E}うあーっ{1B}{1A}つ{1A}ツボに\\n{1A}吸い込まれるー{1B}{1A}…とな\\n{1A}\\n{1E}いったい{1A}ツボとはのう？\\n{1A}\\n{1A}旅のお方よ…\\n{1E}もしも{1A}旅のゆく先で\\n{1A}消えた{1A}町の人々のことが\\n{1A}わかることでもあれば…\\n{1E}それらしいツボでもあれば\\n{1A}なおさら{1A}わしの所へ届けては\\n{1A}もらえんでしょうかのう\\n{1E}どうか{1A}ひとつ\\n{1A}そのことを{1A}思い出してもらえたら\\n{1A}うれしいことですじゃ{1B}",
+   "jp_show": "わしは\\n ロールックの町の\\n 町長ですじゃ\\n{1E}氷の封印は とかれましたものの\\n 消えた人間が 何人もおってのう\\n ふしぎな ことですじゃ\\n{1E}ある者の 話では\\n 人が消えた時に\\n 悲鳴を 聞いたというんじゃ\\n{1E}うあーっ つ ツボに\\n 吸い込まれるー …とな\\n \\n{1E}いったい ツボとはのう？\\n \\n 旅のお方よ…\\n{1E}もしも 旅のゆく先で\\n 消えた 町の人々のことが\\n わかることでもあれば…\\n{1E}それらしいツボでもあれば\\n なおさら わしの所へ届けては\\n もらえんでしょうかのう\\n{1E}どうか ひとつ\\n そのことを 思い出してもらえたら\\n うれしいことですじゃ",
+   "old_en": "I am\\n the mayor of\\n the town of Rolook\\n{1E}Though the ice seal has been broken,\\n many people have vanished\\n It's a strange thing\\n{1E}According to one person,\\n when someone vanished,\\n they heard a scream\\n{1E}Uwaaah! I'm being sucked\\n into a jar... so they said\\n{1E}What in the world is this jar?\\n Traveler...\\n{1E}If, along your journey,\\n you should learn anything\\n about the vanished townsfolk...\\n{1E}And if you find a jar that seems\\n to be the one, all the more so,\\n won't you bring it to me?\\n{1E}I would be so glad\\n if you could just\\n keep that in mind",
+   "constraints": "max_slot=313;lines<=1",
+   "fit": {
+    "src": "313",
+    "enc_bytes": "342",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "25",
+    "pages": "10",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=313;jp_lines=1"
+   }
+  }
+ ]
+}

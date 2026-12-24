@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw015_b009_bank_016",
+ "source_batch": "b009_bank_016",
+ "scene": "bank_016",
+ "names": "バーマ = Bama; ハンマー = Hammer; 魔法の玉 = Magic Orb (short: MagicOrb); モンビット族 = Monbit",
+ "fingerprint": "e48ece0d50fde8ea",
+ "rows": [
+  {
+   "unit_id": "u_4149cc7b137f",
+   "class": "markerless-plain",
+   "jp": "＠·10·（よごれたいし）\\nうす汚れた{1A}ゴツゴツの石コロ",
+   "jp_show": "@[10]（よごれたいし）\\nうす汚れた ゴツゴツの石コロ",
+   "old_en": "@[10] (Dirty Stone)\\nA slightly grimy, rough lump of stone.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "41",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_52f5155358c4",
+   "class": "markerless-plain",
+   "jp": "＠·10·（よごれたつぼ）\\nうす汚れた{1A}古そうなツボ",
+   "jp_show": "@[10]（よごれたつぼ）\\nうす汚れた 古そうなツボ",
+   "old_en": "@[10] (Dirty Pot)\\nA slightly grimy pot that looks old.",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "38",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  },
+  {
+   "unit_id": "u_4cc82adf3958",
+   "class": "markerless-plain",
+   "jp": "＠·10·（おうけのあかし）\\nモンビット族の王家に\\n代々伝わる紋章",
+   "jp_show": "@[10]（おうけのあかし）\\nモンビット族の王家に\\n代々伝わる紋章",
+   "old_en": "@[10] (Royal Crest)\\nA crest handed down for generations in the Monbit royal family.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "55",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_252adcb0463e",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ふーぷのたま）\\n行ったことのある村や町へ\\n瞬時に移動できる{1A}魔法の玉",
+   "jp_show": "@[10]（ふーぷのたま）\\n行ったことのある村や町へ\\n瞬時に移動できる 魔法の玉",
+   "old_en": "@[10] (Fupu Orb)\\nA magic orb that moves you instantly to any village or town you have visited.",
+   "constraints": "max_slot=50",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "65",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50"
+   }
+  },
+  {
+   "unit_id": "u_663ed8ba20b1",
+   "class": "markerless-plain",
+   "jp": "＠·10·（なっぷるだん）\\n投げつけると{1A}破裂して\\nダメージを与える",
+   "jp_show": "@[10]（なっぷるだん）\\n投げつけると 破裂して\\nダメージを与える",
+   "old_en": "@[10] (Napalm Bomb)\\nThrow it and it bursts, dealing damage.",
+   "constraints": "max_slot=38",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "39",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38"
+   }
+  },
+  {
+   "unit_id": "u_a6b995af5d1a",
+   "class": "markerless-plain",
+   "jp": "＠·10·（だいや）\\n美しく輝く{1A}高価な宝石",
+   "jp_show": "@[10]（だいや）\\n美しく輝く 高価な宝石",
+   "old_en": "@[10] (Diamond)\\nA beautiful, shining, precious gem.",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "37",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  },
+  {
+   "unit_id": "u_72bf4f1e5323",
+   "class": "markerless-plain",
+   "jp": "＠·10·（むらさきしんじゅ）\\n世界の島のどこかに隠されてるという\\n全部で·14·つしかない{1A}美しい真珠",
+   "jp_show": "@[10]（むらさきしんじゅ）\\n世界の島のどこかに隠されてるという\\n全部で[14]つしかない 美しい真珠",
+   "old_en": "@[10] (Purple Pearl)\\nA beautiful pearl hidden somewhere on an island. Only [14] exist in all the world.",
+   "constraints": "max_slot=58",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "69",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58"
+   }
+  },
+  {
+   "unit_id": "u_95a1ccaca2c4",
+   "class": "markerless-plain",
+   "jp": "＠·10·（まほんのみ）\\n食べると{1A}ＭＰを全部回復できる\\n魔法の実で{1A}·11·つしか持ち歩けない",
+   "jp_show": "@[10]（まほんのみ）\\n食べると ＭＰを全部回復できる\\n魔法の実で [11]つしか持ち歩けない",
+   "old_en": "@[10] (Magic Fruit)\\nA magic fruit that fully restores MP when eaten. You can carry only [11].",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "58",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  }
+ ]
+}

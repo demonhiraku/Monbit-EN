@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw090_b055_bank_041",
+ "fingerprint": "dbac400ccef7dda4",
+ "units": {
+  "u_d55349d226c5": {
+   "old": "@M placed @[11] on the altar.",
+   "new": "@M set @[11] on the altar.",
+   "round": 1
+  },
+  "u_a9742f815b92": {
+   "old": "Only the Monbit, who can befriend a dragon, can defeat the Evil Emperor Gheel.",
+   "new": "Only the Monbit, dragon-friends, can beat Evil Emperor Gheel.",
+   "round": 2
+  },
+  "u_1ee067326598": {
+   "old": "Now, by the power of Yua's seal,\\nthe last dragon has been born.\\n",
+   "new": "Yua's seal's power has now\\nbirthed the final dragon.\\n",
+   "round": 2
+  },
+  "u_5936767adade": {
+   "old": "@M held the ring of the Monbit seal high to the heavens. The Yua's seal set in it gathered heaven's blessed light, and from the Yua's seal, blazing red, red light burst out and wrapped @[11] in its glow.",
+   "new": "@M held the Monbit seal ring high to the sky. The Yua's seal set in it gathered heaven's blessed light, and blazing red light burst from the Yua's seal, wrapping @[11] in its glow.",
+   "round": 2
+  },
+  "u_35e30cc047c6": {
+   "old": "Oh? Those ears of yours... What a miracle! So the Monbit still live in this world.\\n{1E}This is the altar where, since ancient times, the Great Priest of the Monbit has brought dragons to birth.\\n{1E}I have guarded these ruins for generations. I know no details. You must have a power that ordinary people lack.\\n{1E}You must have the power of Psi. With it, you should be able to read the stone tablet we cannot read.\\n{1E}Please, I beg you. Bring the dragon to birth. And raise it strong.",
+   "new": "Oh? Those ears of yours... A miracle! So Monbits still live in this world.\\n{1E}This is the altar where the Monbit Great Priest has birthed dragons since ancient times.\\n{1E}My family has guarded these ruins for generations. I know no details. You must have a power ordinary folk lack.\\n{1E}You must have Psi. With it, you can read the stone tablet we cannot.\\n{1E}Please, I beg you. Birth the dragon. And raise it strong.",
+   "round": 2
+  },
+  "u_4ed86bc5f5cd": {
+   "old": "Please give a name to the Baby Dragon, who will become your precious traveling companion.",
+   "new": "Please name the Baby Dragon, your precious travel buddy.",
+   "round": 2
+  },
+  "u_0d860608f27d": {
+   "old": "@[10] used Psi.\\n \\nThen, strangely enough, letters surfaced on the stone tablet.\\n \\nThis land is the altar where, since ancient times, the dragon, great friend of us Monbit, has been brought to birth. Guiding the dragon as a friend is the work of the Great Priest of the Monbit, by the power of the Monbit seal.",
+   "new": "@[10] used Psi.\\n \\nThen, oddly, letters came out on the stone tablet.\\n \\nThis land is the altar where the dragon, our Monbit's great friend, was born since ancient times. Guiding the dragon as a friend is the Great Priest's work, by the Monbit seal's power.",
+   "round": 2
+  },
+  "u_de48d8f5e650": {
+   "old": "Oh, oh, ohhh! Y-you did it! At last, the legendary dragon...\\n{1E}Oh? Oh my? It's surprisingly small. But it's a dragon, no doubt. Please raise it big and strong.\\n{1E}Only the Monbit, who can befriend a dragon, can defeat the Evil Emperor Gheel.",
+   "new": "Oh, oh, ohhh! Y-you did it! The legendary dragon, at last...\\n{1E}Oh? It's small, but surely a dragon. Raise it big and strong.\\n{1E}Only the Monbit, who can befriend a dragon, can beat Evil Emperor Gheel.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

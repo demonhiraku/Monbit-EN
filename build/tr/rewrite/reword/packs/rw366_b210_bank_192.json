@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw366_b210_bank_192",
+ "source_batch": "b210_bank_192",
+ "scene": "bank_192",
+ "names": "当たり券 = Winning Ticket (short: WinTix)",
+ "fingerprint": "962e33b09698ab53",
+ "rows": [
+  {
+   "unit_id": "u_b0a2cd6dcdb9",
+   "class": "dialogue",
+   "jp": "今日は{1A}ついてるのねん\\n{1A}も{1A}·11·回やって\\n{1A}服を{1A}買わなくっちゃなのよん{1B}",
+   "jp_show": "今日は ついてるのねん\\n も [11]回やって\\n 服を 買わなくっちゃなのよん",
+   "old_en": "Today is my lucky day, I tell ya.\\nI'll play [11] more times\\nand buy some clothes, I tell ya.",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "63",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_37e3f6236382",
+   "class": "dialogue",
+   "jp": "ピス{1B}{1A}ピス{1B}{1A}ピス{1B}\\n{1A}おかげで{1A}大当りー{1B}{1A}なのねん\\n{1A}",
+   "jp_show": "ピス ピス ピス \\n おかげで 大当りー なのねん\\n",
+   "old_en": "Psi, psi, psi!\\nThanks to you, it's a big win, I tell ya!",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "38",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a8ffa0665dd6",
+   "class": "dialogue",
+   "jp": "約束通り{1A}借金{1A}返しちゃうよん\\n{1A}倍にして…\\n{1A}はい{1A}·12··10··10·ゴールド{1B}",
+   "jp_show": "約束通り 借金 返しちゃうよん\\n 倍にして…\\n はい [12][10][10]ゴールド",
+   "old_en": "As promised, I'll pay back the debt, I tell ya.\\nDouble it...\\nHere, [12][10][10] gold.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "49",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "batch_id": "b104_bank_079",
+ "ok": true,
+ "units": {
+  "u_f3f2f1859844": {
+   "faithful": "It's @[10], isn't it? I've been waiting for you.",
+   "final": "@[10]! I've been waiting for you."
+  },
+  "u_4df2118a4135": {
+   "faithful": "I won't do bad things anymore. Really, I'm a timid Ape.",
+   "final": "I won't do bad things anymore. Really, I'm a timid Ape."
+  },
+  "u_b37b66214e57": {
+   "faithful": "I live quietly under the eternal snow, so please come visit me.",
+   "final": "I live quietly under the eternal snow, so come visit me."
+  },
+  "u_d4478c1e8ee7": {
+   "faithful": "Kupii! @[10], how good of you to come.\\n{1E}Look at me, I'm doing fine as you can see.\\n{1E}@[10], please travel safely too.\\n{1E}I'm praying that the world will become peaceful too.",
+   "final": "Kupii! @[10], good of you to come.\\n{1E}See, I'm doing fine as you can see.\\n{1E}@[10], travel safely too.\\n{1E}I'm praying for a peaceful world."
+  },
+  "u_9fc9cb86713d": {
+   "faithful": "Kupii!\\n{1E}Wh-what?! You're...\\n{1E}Do you know I'm a terrifying Ape?\\n{1E}Kupipipipi! You looked in the next room and didn't flinch. You've got guts!\\n{1E}Shall I knock you flying?",
+   "final": "Kupii!\\n{1E}Wh-what?! You're...\\n{1E}You know I'm a terrifying Ape?\\n{1E}Kupipipipi! You saw the next room and didn't flinch. You've got guts!\\n{1E}Shall I knock you flying?"
+  },
+  "u_fd5e29c61447": {
+   "faithful": "I'm terribly sorry. As an apology, I'll give you the cloak I stole in Elpa village.\\n{1E}Ah, no... um... sorry. I'll never steal again.\\n{1E}Yes, I swear it, just like this.\\n{1E}Actually, I'm in trouble too, being bullied by the evil ones.\\n{1E}When I heard the Monbit had come, my courage grew a hundredfold.\\n{1E}Please, teach those evil ones a lesson.",
+   "final": "I'm terribly sorry. As an apology, take the cloak I stole in Elpa village.\\n{1E}Ah, no... um... sorry. I'll never steal again.\\n{1E}Yes, I swear it, just like this.\\n{1E}Actually, the evil ones are bullying me too.\\n{1E}When I heard the Monbit had come, my courage grew a hundredfold.\\n{1E}Please, teach those evil ones a lesson."
+  },
+  "u_037defe9d973": {
+   "faithful": "Here, please. I'm returning this cloak to you. Please take it.",
+   "final": "Here, please. I'm returning this cloak. Take it."
+  },
+  "u_119ec032d93b": {
+   "faithful": "However, @[10]'s belongings are full,\\nso they cannot receive @[11].\\n",
+   "final": "But @[10]'s pack is full,\\nso they can't take @[11].\\n"
+  },
+  "u_d2f79de56dbe": {
+   "faithful": "I'll take good care of this cloak, so please come visit again.",
+   "final": "I'll take good care of this cloak, so come visit again."
+  },
+  "u_b96883b699bf": {
+   "faithful": "I won't do bad things anymore. Really, I'm a timid Ape.\\n{1E}I live quietly under the eternal snow, so please come visit me.",
+   "final": "I won't do bad things anymore. Really, I'm a timid Ape.\\n{1E}I live quietly under the eternal snow, so come visit me."
+  },
+  "u_d21a6f82c7ed": {
+   "faithful": "@[11]'s MP recovered by @[12] points.",
+   "final": "@[11]'s MP recovered by @[12] points."
+  }
+ },
+ "bad": {}
+}

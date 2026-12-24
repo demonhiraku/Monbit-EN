@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw134_b080_bank_064",
+ "fingerprint": "3f2d4475faa64206",
+ "units": {
+  "u_464bd2719bdd": {
+   "old": "So you've come to see the mine.\\n Then why not go have a talk\\n with the gatekeeper fellow?",
+   "new": "So you came to see the mine.\\n Then why not go talk\\n to the gatekeeper fellow?",
+   "round": 1
+  },
+  "u_fffd01fef822": {
+   "old": "Well now, that's a happy thing.\\n The water's clean again, and the kids\\n are glad they can play in it again.",
+   "new": "Oh, what good news!\\nThe water's clean, and the kids\\nare happy to play in it.",
+   "round": 2
+  },
+  "u_f329ef751ea8": {
+   "old": "Beyond the eastern mountain range,\\n they say there are two towns.\\n I hope nothing bad happens.",
+   "new": "Past the east mountains,\\n they say two towns lie.\\n I hope nothing bad happens.",
+   "round": 2
+  },
+  "u_df4e843fac25": {
+   "old": "The shrine of the Stone Idol, guardian deity\\n who protects this country,\\n lies beyond the eastern mountain range.",
+   "new": "The Stone Idol shrine that guards this land\\n lies past the eastern mountains.",
+   "round": 2
+  },
+  "u_bd42e87aa9ad": {
+   "old": "They say the big town has been rebuilt.\\n How wonderful.\\n I'd like to go see it too.",
+   "new": "They say the big town's rebuilt.\\n How lovely.\\n I'd like to see it too.",
+   "round": 2
+  },
+  "u_bf5f92489283": {
+   "old": "If a little pebble like this is fine,\\n I'll give you one as a souvenir anytime.\\n Come again, y'hear.",
+   "new": "If this pebble's OK,\\ntake one as a memento anytime.\\nCome again.",
+   "round": 2
+  },
+  "u_a4020ef6a012": {
+   "old": "Welcome to Penon, village of the Konda.\\n This village has a mine, you know.\\n The gatekeeper is north of the village.",
+   "new": "Welcome to Penon, a Konda village.\\n We have a mine, you know.\\n The mine guard is north of us.",
+   "round": 2
+  },
+  "u_926e292eb75b": {
+   "old": "Did you know there's a tower of Evil King Baab\\n on the island in the lake?\\n Surely nobody would try to go there, but\\n{1E}even if someone did,\\n you can't swim in this filthy water,\\n so they couldn't reach the island anyway.",
+   "new": "Know of Evil King Baab's tower\\non the lake's isle?\\nNo one would go, but\\n{1E}even if they thought so,\\nyou can't swim in this dirty water,\\nso you can't reach it.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

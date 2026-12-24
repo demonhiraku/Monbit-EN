@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw215_b127_bank_102",
+ "source_batch": "b127_bank_102",
+ "scene": "bank_102",
+ "names": "アメリランド = Amerirand; カリアランド = Karialand; 邪王ブール = Buul; 邪帝ギール = Gheel; セリナ = Selina; トレーク = Trek; ゼルス = Zelus; クマラ族 = Kumara",
+ "fingerprint": "e5a0fd86defd751e",
+ "rows": [
+  {
+   "unit_id": "u_9028663e41ca",
+   "class": "dialogue",
+   "jp": "ふぁ{1A}ふぁーっと{1B}\\n{1A}んー{1A}いいねえ{1A}あたたかくてよ\\n{1A}ねむくなっちまあな{1B}{1A}ね{1B}",
+   "jp_show": "ふぁ ふぁーっと \\n んー いいねえ あたたかくてよ\\n ねむくなっちまあな ね",
+   "old_en": "Fwaa, fwaaah... \\nMmm, so nice... warm and cozy... getting sleepy... zzz.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "53",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b6c1ee1b8a7e",
+   "class": "dialogue",
+   "jp": "あら{1A}よく来たわね旅の方\\n{1A}この村は{1A}セリナの村といいます\\n{1A}私達",
+   "jp_show": "あら よく来たわね旅の方\\n この村は セリナの村といいます\\n 私達",
+   "old_en": "Oh, welcome, traveler.\\nThis village is called Selina's Village.\\nWe",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "42",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7486267f0934",
+   "class": "record",
+   "jp": "は{1A}クマラ族の者ですわ",
+   "jp_show": "は クマラ族の者ですわ",
+   "old_en": "are of the Kumara tribe.",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "16",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  },
+  {
+   "unit_id": "u_916917a73aef",
+   "class": "dialogue",
+   "jp": "あら{1A}よく海を越えてきたものね{1B}\\n{1A}こんな{1A}凍りついた寒い国まで\\n{1A}ここは{1A}クマラ族のセリナの村よ{1B}",
+   "jp_show": "あら よく海を越えてきたものね \\n こんな 凍りついた寒い国まで\\n ここは クマラ族のセリナの村よ",
+   "old_en": "Oh, you crossed the sea? \\nAll the way to this frozen land.\\nThis is Selina's Village of the Kumara tribe.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "64",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_40e510a56532",
+   "class": "dialogue",
+   "jp": "前はね{1A}このアメリランドは\\n{1A}こんなに{1A}氷に囲まれてなかったよ\\n{1A}緑ゆたかな{1A}あったかい所だったよ",
+   "jp_show": "前はね このアメリランドは\\n こんなに 氷に囲まれてなかったよ\\n 緑ゆたかな あったかい所だったよ",
+   "old_en": "Before, Amerirand wasn't surrounded by ice like this.\\nIt was a warm place, rich in greenery.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "60",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5436908fdadf",
+   "class": "dialogue",
+   "jp": "氷も溶げで{1A}雪もなぐなっだのにー\\n{1A}あだじの{1A}ガゼば{1A}なぼんないよー\\n{1A}ズビッ{1A}ズルルーウ{1A}ズルッ",
+   "jp_show": "氷も溶げで 雪もなぐなっだのにー\\n あだじの ガゼば なぼんないよー\\n ズビッ ズルルーウ ズルッ",
+   "old_en": "The ice is melting and the snow's gone soft, but...\\nmy cold just won't go away...\\nSniff, snorrrrk, snort.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "74",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6572de95392c",
+   "class": "dialogue",
+   "jp": "ズルーッ{1B}{1A}あだ{1A}やだあー\\n{1A}あだじ{1A}おバナ{1A}ダレぢゃっだー{1B}\\n{1A}ばずがじい{1A}ズル{1A}ズルルーッ",
+   "jp_show": "ズルーッ あだ やだあー\\n あだじ おバナ ダレぢゃっだー \\n ばずがじい ズル ズルルーッ",
+   "old_en": "Snorrrrk... I hate this...\\nWho's that, who's there...?\\nMy nose is running... snrk, snorrrrk.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "66",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e84decfe2615",
+   "class": "dialogue",
+   "jp": "ずうっと前に{1A}海を渡って来た人に\\n{1A}聞いたことがありますけど\\n{1A}カリアランドを{1A}ごぞんじ？\\n{1E}なんでも{1A}その大陸の近くに\\n{1A}美しいお姫さまのいる\\n{1A}小さな国が{1A}あるそうですわよ",
+   "jp_show": "ずうっと前に 海を渡って来た人に\\n 聞いたことがありますけど\\n カリアランドを ごぞんじ？\\n{1E}なんでも その大陸の近くに\\n 美しいお姫さまのいる\\n 小さな国が あるそうですわよ",
+   "old_en": "I heard this long ago from someone who crossed the sea,\\nbut do you know of Karialand?\\n{1E}They say that near that continent\\nthere is a small country with a beautiful princess.",
+   "constraints": "max_slot=101;lines<=6",
+   "fit": {
+    "src": "101",
+    "enc_bytes": "109",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=101;jp_lines=6"
+   }
+  }
+ ]
+}

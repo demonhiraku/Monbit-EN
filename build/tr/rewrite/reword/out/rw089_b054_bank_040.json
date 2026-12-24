@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw089_b054_bank_040",
+ "fingerprint": "50a7e64cb0ed315b",
+ "units": {
+  "u_94697e791cf7": {
+   "old": "Hey, I'm Stone Man.\\nDon't look down on me just 'cause I'm a rock.",
+   "new": "Hey, I'm Stone Man.\\nDon't mock me just 'cause I'm a rock.",
+   "round": 1
+  },
+  "u_0460be2c34cc": {
+   "old": "I may look like this, but I'm strong, you know.\\nAnd I'm real knowledgeable, too.\\n{1E}But sadly, I'm a rock, so I can't walk.\\n{1E}So I've got a favor to ask. Somewhere out there,\\nthere's something called Evolution Moss, I hear.\\n{1E}A traveling man told me that if I eat Evolution Moss,\\nI'll be able to walk too.\\n{1E}Bring me Evolution Moss, and I'll give you something\\nthat's sure to be useful to you. Please, I'm begging you!",
+   "new": "I may look like this, but I'm strong, you know.\\nAnd I know a lot, too.\\n{1E}Sadly, though, I'm a rock, so I can't walk.\\n{1E}So I've got a favor to ask. Somewhere out there,\\nthere's something called Evolution Moss, I hear.\\n{1E}A traveler told me that eating Evolution Moss\\nwould let me walk too.\\n{1E}Bring me Evolution Moss, and I'll give you something\\nsure to help you. Please, I'm begging!",
+   "round": 3
+  },
+  "u_56c4f62294ff": {
+   "old": "Thank you. Ugh... I'm so happy.\\nI can finally go on the journey I've dreamed of.\\n{1E}Oops, I have to give you a thank-you gift.\\nThis is called @[11].\\nTry using it at the pond to the northwest.",
+   "new": "Thanks! Ugh... I'm so glad.\\nI can finally take the trip I dreamed of.\\n{1E}Oops, I owe you a gift.\\nThis is called @[11].\\nTry it at the northwest pond.",
+   "round": 3
+  },
+  "u_543c85ee5461": {
+   "old": "Hey, is that you? Th-that's Evolution Moss, right?\\nThanks a lot. Hurry and use it on me.",
+   "new": "Hey, is that you?\\nTh-that's EvoMoss, right?\\nThanks! Use it now!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

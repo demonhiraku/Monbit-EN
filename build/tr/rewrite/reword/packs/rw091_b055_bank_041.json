@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw091_b055_bank_041",
+ "source_batch": "b055_bank_041",
+ "scene": "bank_041",
+ "names": "ベビードラゴン = Baby Dragon; 邪帝ギール = Gheel; ミルク = Milk; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "829eeea4e64f5724",
+ "rows": [
+  {
+   "unit_id": "u_df9d3b1f8d7f",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n祭壇に{1A}ドラゴンのタマゴを置くべし\\n天高く{1A}聖なるモンビットの印の輪を\\nかかげよ{1B}\\n輪にはまりたる{1A}ユーアの印は\\n神の恵たる{1A}大いなる光を集め\\nタマゴを{1A}輝きに包むであろう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n祭壇に ドラゴンのタマゴを置くべし\\n天高く 聖なるモンビットの印の輪を\\nかかげよ \\n輪にはまりたる ユーアの印は\\n神の恵たる 大いなる光を集め\\nタマゴを 輝きに包むであろう",
+   "old_en": "@[10] used Psi.\\n \\nThen, strangely, letters rose from the stone tablet.\\n \\nPlace the dragon's egg on the altar.\\nRaise the ring of the holy Monbit seal high into the sky.\\nThe Yua's seal set in the ring gathers the great light of God's blessing\\nand will wrap the egg in its glow.",
+   "constraints": "max_slot=156",
+   "fit": {
+    "src": "156",
+    "enc_bytes": "180",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "12",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=156"
+   }
+  },
+  {
+   "unit_id": "u_adc4abbd3a32",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n光に照らされし{1A}タマゴより\\nやがて{1A}ユーアの印に導かれ\\n偉大なるドラゴンは{1A}誕生せむ{1B}\\n生まれ出し{1A}ドラゴンを育むは\\n大神官の務めなり{1B}\\n{1A}\\nドラゴン鳴くは{1A}食を欲する時なり{1B}\\nミルクを与わば{1A}鳴き止むべし\\n大神官たる者{1A}心して育てるべし",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n光に照らされし タマゴより\\nやがて ユーアの印に導かれ\\n偉大なるドラゴンは 誕生せむ \\n生まれ出し ドラゴンを育むは\\n大神官の務めなり \\n \\nドラゴン鳴くは 食を欲する時なり \\nミルクを与わば 鳴き止むべし\\n大神官たる者 心して育てるべし",
+   "old_en": "@[10] used Psi.\\n \\nThen, strangely, letters rose from the stone tablet.\\n \\nFrom the egg bathed in light, guided before long by Yua's seal, the great dragon shall be born. The Great Priest's duty is to raise the dragon that is born.\\n \\nWhen the dragon cries, it wants food. Give it Milk and it will stop crying. A Great Priest must raise it with care.",
+   "constraints": "max_slot=200",
+   "fit": {
+    "src": "200",
+    "enc_bytes": "224",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "14",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=200"
+   }
+  }
+ ]
+}

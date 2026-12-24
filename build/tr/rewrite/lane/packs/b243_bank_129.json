@@ -1,0 +1,27 @@
+{
+ "batch_id": "b243_bank_129",
+ "scene": "bank_129",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_9273e5c3b87d",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=35",
+   "jp": "塔の入口には\\n邪悪の力により\\n結界が{1A}張られている{1B}",
+   "jp_show": "塔の入口には\\n邪悪の力により\\n結界が 張られている",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_ae041e7ca0fc",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "邪悪の結界を破った",
+   "jp_show": "邪悪の結界を破った",
+   "legacy_len": 26
+  }
+ ]
+}

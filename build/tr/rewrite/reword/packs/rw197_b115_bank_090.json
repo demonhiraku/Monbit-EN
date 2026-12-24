@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw197_b115_bank_090",
+ "source_batch": "b115_bank_090",
+ "scene": "bank_090",
+ "names": "邪帝ギール = Gheel; ナップル弾 = Napple Bomb (short: Napple); ムラサキ真珠 = Purple Pearl (short: PurPearl); モンビット族 = Monbit",
+ "fingerprint": "e0837f182813744a",
+ "rows": [
+  {
+   "unit_id": "u_ed083fbbb183",
+   "class": "dialogue",
+   "jp": "ひゃーっ{1B}\\n{1A}あんたあ{1A}よっぽど勇気があるのお\\n{1A}よく{1A}真珠を集めたもんだべよお",
+   "jp_show": "ひゃーっ \\n あんたあ よっぽど勇気があるのお\\n よく 真珠を集めたもんだべよお",
+   "old_en": "Whoa! You sure got guts, you do. \\nYou really gathered up those pearls, you did.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "55",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_246444e24f9b",
+   "class": "record",
+   "jp": "王様は{1A}ムラサキ真珠だのなんのと\\n{1A}言ってらっしゃるけんどよお\\n{1A}誰が{1A}持って来れるもんかのお？",
+   "jp_show": "王様は ムラサキ真珠だのなんのと\\n 言ってらっしゃるけんどよお\\n 誰が 持って来れるもんかのお？",
+   "old_en": "The King keeps going on about the Purple Pearl and all that, but who could possibly bring it back, eh?",
+   "constraints": "max_slot=56",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "69",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56"
+   }
+  },
+  {
+   "unit_id": "u_5ffac216a2dc",
+   "class": "dialogue",
+   "jp": "王様の{1A}なげき悲しむお姿を見ると\\n{1A}わしらも{1A}心が痛みましてなー\\n{1A}なんとか{1A}ならんもんでしょうか？",
+   "jp_show": "王様の なげき悲しむお姿を見ると\\n わしらも 心が痛みましてなー\\n なんとか ならんもんでしょうか？",
+   "old_en": "Seeing the King so grief-stricken \\naches our hearts too... \\nIsn't there something we can do?",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "62",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b7ad0018f68a",
+   "class": "dialogue",
+   "jp": "よかったわあ{1A}ほんとうに\\n{1A}でもまた{1A}邪悪の者が来たら…\\n{1A}やだわ{1A}そんなことないわよねっ",
+   "jp_show": "よかったわあ ほんとうに\\n でもまた 邪悪の者が来たら…\\n やだわ そんなことないわよねっ",
+   "old_en": "I'm so glad, truly. \\nBut if the evil one comes again... \\nOh no, I don't want that. It won't happen, right?",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "70",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0710e5fe433a",
+   "class": "dialogue",
+   "jp": "もう{1A}二度とこの城には\\n{1A}邪悪の者など{1A}入れはせんぞ{1B}\\n{1A}わしら兵士の力を{1A}見せてやる{1B}",
+   "jp_show": "もう 二度とこの城には\\n 邪悪の者など 入れはせんぞ \\n わしら兵士の力を 見せてやる",
+   "old_en": "Never again will the evil one \\nenter this castle. \\nWe'll show you what us soldiers can do.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "58",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ae3e772c0d6f",
+   "class": "dialogue",
+   "jp": "そなたのように{1A}勇気と力とそして\\n{1A}やさしさを持つ女の子は{1A}珍しい{1B}\\n{1A}かのモンビット族のようじゃ{1B}",
+   "jp_show": "そなたのように 勇気と力とそして\\n やさしさを持つ女の子は 珍しい \\n かのモンビット族のようじゃ",
+   "old_en": "A girl with courage, strength, \\nand kindness like yours is rare. \\nYou're just like the Monbit.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "62",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_849736405f73",
+   "class": "dialogue",
+   "jp": "そなたのように{1A}真の勇気ある者を\\n{1A}姫のむこに{1A}迎えたいものじゃが…\\n{1A}無理は申すまい{1A}元気に旅されよ{1B}",
+   "jp_show": "そなたのように 真の勇気ある者を\\n 姫のむこに 迎えたいものじゃが…\\n 無理は申すまい 元気に旅されよ",
+   "old_en": "I'd like to take one with true courage like you as the Princess's groom... but I won't ask the impossible. Travel well.",
+   "constraints": "max_slot=65;lines<=1",
+   "fit": {
+    "src": "65",
+    "enc_bytes": "78",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=65;jp_lines=1"
+   }
+  }
+ ]
+}

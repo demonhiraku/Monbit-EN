@@ -1,0 +1,51 @@
+{
+ "batch_id": "b176_bank_123",
+ "ok": true,
+ "units": {
+  "u_a13770be2290": {
+   "faithful": "Well, that cute animal is...? Pupu, I see, so it's Pupu.\\nAnd you're giving it to me...?",
+   "final": "Oh, that cute animal is...? Pupu, so it's Pupu.\\nAnd you'd give it to me...?"
+  },
+  "u_a62421d3916b": {
+   "faithful": "@[10] handed Pupu to Ena.\\n",
+   "final": "@[10] gave Pupu to Ena.\\n"
+  },
+  "u_e780270d773a": {
+   "faithful": "Oh, thank you.\\nHow did you know my favorite animal so well?",
+   "final": "Oh, thank you.\\nHow did you know my favorite animal?"
+  },
+  "u_3ffbd56dcaba": {
+   "faithful": "O gentle, courageous, righteous one, you have given me Pupu, and I wish to thank you...\\n{1E}All I can do is sing.\\nIt is a song passed down from Baschi.\\n{1E}But I cannot sing before others.\\nBaschi forbids it.\\nSo...\\n{1E}I will sing it to Pupu.\\nLet us sing in a loud voice.\\nNow, please go outside.",
+   "final": "O gentle, brave, righteous one, you gave me Pupu, and I want to thank you...\\n{1E}All I can do is sing.\\nIt's a song passed down from Baschi.\\n{1E}But I can't sing before others.\\nBaschi forbids it.\\nSo...\\n{1E}I'll sing it to Pupu.\\nLet's sing out loud.\\nNow, please go outside."
+  },
+  "u_efb6fbe4e7a7": {
+   "faithful": "I am Ena, one of Baschi's bloodline.\\n\\n{1E}Indeed, Baschi sealed away the Anti-Evil Arrowhead.\\nIn the cave to the east.\\n{1E}And I alone have been taught, in a certain form, how to break that seal.\\n{1E}But I cannot tell you that.\\n{1E}For if the Anti-Evil Arrowhead fell into the hands of one with an evil heart, it would be a terrible thing.\\n{1E}Yet your eyes are the eyes of one with a pure, righteous heart.\\nYou seem to have courage as well.\\n{1E}But I cannot tell you directly how to break the seal.\\nBaschi forbids it.\\n{1E}I cannot tell any human.\\nThat is why I love gentle animals, who know neither good nor evil.",
+   "final": "I am Ena, of Baschi's bloodline.\\n\\n{1E}Yes, Baschi sealed the Anti-Evil Arrowhead.\\nIn the cave to the east.\\n{1E}And I alone was taught, in a certain form, how to break that seal.\\n{1E}But I cannot tell you.\\n{1E}If the Anti-Evil Arrowhead fell into evil hands, it would be terrible.\\n{1E}Yet your eyes are pure and righteous.\\nYou seem to have courage, too.\\n{1E}But I cannot tell you directly how to break the seal.\\nBaschi forbids it.\\n{1E}I cannot tell any human.\\nThat is why I love gentle animals, who know neither good nor evil."
+  },
+  "u_3c6a7abaa3e5": {
+   "faithful": "Did something good happen to you?\\nEna has started singing in front of people lately.",
+   "final": "Did something good happen?\\nEna has started singing in public lately."
+  },
+  "u_6248c832c339": {
+   "faithful": "I hear Ena loves to sing, but I've never seen her sing before others.\\nI wonder if there's some reason.",
+   "final": "I hear Ena loves to sing, but I've never seen her sing in public.\\nI wonder if there's a reason."
+  },
+  "u_6ab2b6217d14": {
+   "faithful": "Riding a dragon and flying across the continent...\\nHow nice. I'm so envious.",
+   "final": "Riding a dragon and flying across the continent...\\nHow nice. I'm so envious."
+  },
+  "u_8a514e8c8c32": {
+   "faithful": "Ena has [12] older brothers, they say.\\nI want an older brother too!",
+   "final": "Ena has [12] older brothers, I hear.\\nI want an older brother too!"
+  },
+  "u_a81a295da11e": {
+   "faithful": "I'm sure there's a hidden village tied to the Monbit on the west side of Sealand.",
+   "final": "I'm sure there's a hidden Monbit village on the west side of Sealand."
+  },
+  "u_4aa8576923b8": {
+   "faithful": "No one could ever intrude into the tower where Gheel lives.\\n{1E}Around the tower, a powerful evil barrier is raised by Gheel's Psi.\\n{1E}The only one in the world who could break that barrier is that Anti... Anti-Evil...\\n\\n{1E}I've forgotten the name, but only that one could do it.",
+   "final": "No one could ever enter the tower where Gheel lives.\\n{1E}A powerful evil barrier, raised by Gheel's Psi, surrounds the tower.\\n{1E}The only one in the world who could break it is that Anti... Anti-Evil...\\n\\n{1E}I've forgotten the name, but only that one could."
+  }
+ },
+ "bad": {}
+}

@@ -1,0 +1,95 @@
+{
+ "batch_id": "b012_bank_016",
+ "ok": true,
+ "units": {
+  "u_5e871381e202": {
+   "faithful": "@[14]Restores the HP of all party members.",
+   "final": "@[14]Restores everyone's HP."
+  },
+  "u_ab58a1508816": {
+   "faithful": "@[14]Damage to all enemies.",
+   "final": "@[14]Damages all enemies."
+  },
+  "u_9bd208e18246": {
+   "faithful": "When used, you can hear the princess's heart.",
+   "final": "Lets you hear the princess's heart."
+  },
+  "u_978b2df953eb": {
+   "faithful": "@[10] (@[12])\\nWhen equipped, attack power\\nincreases by @[11] points.",
+   "final": "@[10] (@[12])\\nEquip: Attack +@[11]"
+  },
+  "u_35260ea304d1": {
+   "faithful": "A weapon effective against both\\nfar and near enemies.",
+   "final": "A weapon good against\\nboth far and near foes."
+  },
+  "u_53bcc93b1485": {
+   "faithful": "@[10] (@[12])\\nWhen equipped, defense power\\nincreases by @[11] points.",
+   "final": "@[10] (@[12])\\nEquip: Defense +@[11]"
+  },
+  "u_102f1c60ecd6": {
+   "faithful": "@[10] (@[12])\\nWhen equipped, agility\\nincreases by @[11] points.",
+   "final": "@[10] (@[12])\\nEquip: Agility +@[11]"
+  },
+  "u_717a6fc384f3": {
+   "faithful": "@[10] (@[12])\\nWhen equipped, agility\\nincreases by ? points.",
+   "final": "@[10] (@[12])\\nEquip: Agility +?"
+  },
+  "u_67c5d52ae35f": {
+   "faithful": "Used as an item in battle,\\nit produces the effect of magic @[10].",
+   "final": "Used as an item in battle,\\nit casts magic @[10]."
+  },
+  "u_c635c3e306c5": {
+   "faithful": "When used in battle",
+   "final": "Used in battle"
+  },
+  "u_61a172603de1": {
+   "faithful": "Sturdy Cloak",
+   "final": "Sturdy Cloak"
+  },
+  "u_20d8b572bdc9": {
+   "faithful": "Warrior's Cloak",
+   "final": "Warrior's Cloak"
+  },
+  "u_16ca82728941": {
+   "faithful": "Kyura Cloak",
+   "final": "Kyura Cloak"
+  },
+  "u_bdc483049931": {
+   "faithful": "Falcon Cloak",
+   "final": "Falcon Cloak"
+  },
+  "u_3aaec699c79f": {
+   "faithful": "Fur Cloak",
+   "final": "Fur Cloak"
+  },
+  "u_8bdc1e162571": {
+   "faithful": "Travel Hat",
+   "final": "Travel Hat"
+  },
+  "u_932fa881c953": {
+   "faithful": "Leather Helm",
+   "final": "Leather Helm"
+  },
+  "u_1b3c75a90c50": {
+   "faithful": "Iron Helm",
+   "final": "Iron Helm"
+  },
+  "u_ba848d528b01": {
+   "faithful": "Raiga Mask",
+   "final": "Raiga Mask"
+  },
+  "u_2b07d9f2652f": {
+   "faithful": "Strange Mask",
+   "final": "Strange Mask"
+  },
+  "u_6749c5e40320": {
+   "faithful": "Hasha Iron Mask",
+   "final": "Hasha Iron Mask"
+  },
+  "u_02b5ed58e9ff": {
+   "faithful": "Iron Mask",
+   "final": "Iron Mask"
+  }
+ },
+ "bad": {}
+}

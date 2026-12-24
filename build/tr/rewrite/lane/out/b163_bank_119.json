@@ -1,0 +1,95 @@
+{
+ "batch_id": "b163_bank_119",
+ "ok": true,
+ "units": {
+  "u_741107c4237d": {
+   "faithful": "I'm sorry, but as the example showed,\\n it can't be done that quickly...\\n Please come again, okay?",
+   "final": "Sorry, but like I said,\\n it can't be done that fast...\\n Please come again, okay?"
+  },
+  "u_4e9f612c9457": {
+   "faithful": "Well then,\\n when it's ready,\\n please come again, okay?",
+   "final": "Well then, come again\\n when it's ready, okay?"
+  },
+  "u_00eef13f3318": {
+   "faithful": "Customer... no, you.\\n It's sneaky to say yes when you don't have enough gold.\\n You'd better come back later.",
+   "final": "Customer... no, you.\\n Saying yes without enough gold is sneaky.\\n Better come back later."
+  },
+  "u_062a9458450d": {
+   "faithful": "You're a cheapskate.\\n You can go on holding it your whole life like that.\\n Hmph!",
+   "final": "You're a cheapskate.\\n Go on holding it your whole life.\\n Hmph!"
+  },
+  "u_96df60d6d542": {
+   "faithful": "I am a blacksmith.\\n Moreover, I am the only one in the world\\n who can make sacred weapons.",
+   "final": "I'm a blacksmith.\\n And the only one in the world\\n who can make sacred weapons."
+  },
+  "u_53c4d455528e": {
+   "faithful": "I am a blacksmith.\\n Moreover, I am the only one in the world\\n who can make sacred weapons.\\n{1E}But to make a sacred weapon,\\n I need Holy Ore.\\n And I can't get my hands on it.\\n{1E}So it's no good for business,\\n and that's why I'm poor like this.\\n \\n{1E}And then I thought, you...\\n no, forgive me... customer!\\n Do you have Holy Ore?",
+   "final": "I'm a blacksmith.\\n And the only one in the world\\n who can make sacred weapons.\\n{1E}But making a sacred weapon\\n takes Holy Ore.\\n And I can't get any.\\n{1E}So business is bad,\\n and that's why I'm so poor.\\n \\n{1E}And then I thought, you...\\n no, forgive me... customer!\\n Do you have Holy Ore?"
+  },
+  "u_75df0d1aff1f": {
+   "faithful": "How about it? Shall I\\n make a sacred weapon for you?\\n",
+   "final": "How about it? Shall I\\n make a sacred weapon for you?\\n"
+  },
+  "u_912d04e629e5": {
+   "faithful": "I am a blacksmith.\\n But I do not make ordinary weapons or armor.\\n I am one who carries on the techniques of long ago.\\n{1E}In other words, I am one who holds\\n the techniques of my ancestors, who served the Monbit.\\n So I can't make that sort of thing.\\n{1E}That is why\\n I am so very poor,\\n and in fact I am in trouble.\\n{1E}The weapons I make\\n are called sacred weapons,\\n and their material is Holy Ore.\\n{1E}But I can't get that ore.\\n If someone brings it,\\n I can make one anytime.",
+   "final": "I'm a blacksmith.\\n But I don't make ordinary weapons or armor.\\n I carry on the techniques of long ago.\\n{1E}My ancestors served the Monbit,\\n and I hold their techniques.\\n So I can't make that sort of thing.\\n{1E}That's why\\n I'm so very poor,\\n and honestly, I'm in trouble.\\n{1E}The weapons I make\\n are called sacred weapons,\\n and their material is Holy Ore.\\n{1E}But I can't get that ore.\\n If someone brings it,\\n I can make one anytime."
+  },
+  "u_f7589b352fa9": {
+   "faithful": "What? Then you're\\n letting a treasure go to waste.\\n Do as you like. Hmph!",
+   "final": "What? Then you're\\n wasting a treasure.\\n Do as you like. Hmph!"
+  },
+  "u_1394da96a049": {
+   "faithful": "Then I will make it for you\\n for [14][10][10][10][10] gold.\\n Is that too expensive...?",
+   "final": "Then I'll make it for you\\n for [14][10][10][10][10] gold.\\n Is that too expensive...?"
+  },
+  "u_71714fe901be": {
+   "faithful": "I am offering the world's only technique.\\n Besides, I am a little\\n short on gold, you see.\\n{1E}So... think of it as helping me out.\\n The price here is [14][10][10][10][10] gold.\\n",
+   "final": "I'm offering the world's only technique.\\n Besides, I'm a little\\n short on gold, you see.\\n{1E}So... think of it as helping me out.\\n The price is [14][10][10][10][10] gold.\\n"
+  },
+  "u_ad1edbfa9e68": {
+   "faithful": "Oh, oh, customer!\\n You have made a good decision.\\n Ho ho ho, how delightful.",
+   "final": "Oh, oh, customer!\\n You've made a good decision.\\n Ho ho ho, how delightful."
+  },
+  "u_19726cfc45fd": {
+   "faithful": "By the way, from the ore\\n I can make only [11] kinds of sacred weapons.\\n Namely...",
+   "final": "By the way, from the ore\\n I can make only [11] kinds of sacred weapons.\\n Namely..."
+  },
+  "u_b781fde722cc": {
+   "faithful": "It is called the Sword of Holy Flame,\\n and it is truly, truly strong.\\n After all, it is a sacred weapon.",
+   "final": "It's called the Sword of Holy Flame,\\n and it's truly, truly strong.\\n After all, it's a sacred weapon."
+  },
+  "u_da0c19f8eabd": {
+   "faithful": "Then, as a down payment,\\n I will take [14][10][10][10][10] gold.\\n And I will keep @[11] in safekeeping.",
+   "final": "Then, as a down payment,\\n I'll take [14][10][10][10][10] gold.\\n And I'll hold on to @[11]."
+  },
+  "u_04e3bd44b9c4": {
+   "faithful": "I would like some time\\n to make it, but\\n well... to put it in perspective,\\n{1E}if you could fly through the sky,\\n it would take about as long\\n as going around the world... I'd say.\\n{1E}Well then,\\n when it's ready,\\n please come again, okay?",
+   "final": "I'll need some time\\n to make it, but\\n well... to put it in perspective,\\n{1E}if you could fly through the sky,\\n it would take about as long\\n as going around the world... I'd say.\\n{1E}Well then, come again\\n when it's ready, okay?"
+  },
+  "u_44ead7600d0d": {
+   "faithful": "Even though I went to the trouble of making it,\\n this is a problem... I'll keep it for you,\\n so you can just come again.",
+   "final": "I went to the trouble of making it,\\n but this is a problem... I'll keep it,\\n so just come again."
+  },
+  "u_9ed0acd4965f": {
+   "faithful": "Ah, customer!\\n You've come at just the right time.\\n",
+   "final": "Ah, customer!\\n You've come at just the right time.\\n"
+  },
+  "u_f1d2c33b828f": {
+   "faithful": "It didn't take as long as I thought.\\n The @[11] you ordered earlier\\n is now finished.\\n{1E}Now then, this fine\\n @[11] is yours.\\n Please take it.",
+   "final": "It didn't take as long as I thought.\\n The @[11] you ordered earlier\\n is now finished.\\n{1E}Now then, this fine\\n @[11] is yours.\\n Please take it."
+  },
+  "u_ce61e3d931ea": {
+   "faithful": "@[10] put\\n@[11]\\ninto @[12]'s tool bag.",
+   "final": "@[10] put\\n@[11]\\ninto @[12]'s tool bag."
+  },
+  "u_3ff0cb70db14": {
+   "faithful": "@[10] and the others\\nhave their hands full,\\nso they cannot take it.",
+   "final": "@[10] and the others\\nhave their hands full,\\nso they can't take it."
+  },
+  "u_277af7d7caa3": {
+   "faithful": "This is a masterpiece made with all my heart, the first in a long while.\\n It will surely be of use to you.\\n Thank you very much... indeed.",
+   "final": "A masterpiece made with all my heart, the first in a long while.\\n It'll surely serve you well.\\n Thank you very much... indeed."
+  }
+ },
+ "bad": {}
+}

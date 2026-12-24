@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw269_b156_bank_116",
+ "fingerprint": "95bc2da75b1ae579",
+ "units": {
+  "u_098f3ad987e1": {
+   "old": "Hmm.\\n So you're a traveler?\\n Curious sort, in times like these...\\n{1E}No need to come all the way\\n to Ausland, so ruined as it is.\\n{1E}You look young, too.\\n You there,\\n take good care of your life.",
+   "new": "Hmm.\\n So you travel?\\n Curious sort, these days...\\n{1E}No need to come to\\n Ausland, all in ruins.\\n{1E}You look young, too.\\n You there,\\n keep your life precious.",
+   "round": 2
+  },
+  "u_d78b1d6350e9": {
+   "old": "Oh, what joy!\\n The continent is as it once was.\\n \\n{1E}A light of hope now shines\\n even in the people's hearts,\\n once so utterly desolate.",
+   "new": "What joy!\\n The continent is restored.\\n \\n{1E}Hope's light now shines\\n in the people's hearts,\\n once so desolate.",
+   "round": 2
+  },
+  "u_ab6df20c6984": {
+   "old": "Thank goodness!\\n They say Banir\\n is lively again too.\\n{1E}I pray this\\n is not\\n an illusion...",
+   "new": "Great!\\n Banir's town is\\n lively again too.\\n{1E}I hope this\\n isn't\\n an illusion...",
+   "round": 2
+  },
+  "u_da35737cf6f6": {
+   "old": "It's because we\\n were cowards\\n that the evil ones got their foothold.\\n{1E}We'll all join forces\\n to protect the village.\\n No, to bring peace back to the world.",
+   "new": "We were cowards,\\n so the evil ones moved in on us.\\n{1E}We'll all join forces\\n to guard the village.\\n No, to bring peace back to the world.",
+   "round": 2
+  },
+  "u_d623435c7f0d": {
+   "old": "Damn it!\\n What's going to\\n happen to us?\\n{1E}Even if we wanted to flee,\\n the outside of the village is\\n crawling with evil ones.",
+   "new": "Damn it!\\n What'll become\\n of us?\\n{1E}We'd like to run, but\\n evil ones swarm all\\n around the village.",
+   "round": 2
+  },
+  "u_8cbd49402918": {
+   "old": "What do you want?\\n You're so noisy.\\n Get out of here.",
+   "new": "What now?\\n Shut up.\\n Beat it.",
+   "round": 2
+  },
+  "u_c4ad86cc87cf": {
+   "old": "The continent and Banir are rebuilt,\\n yet I can't truly rejoice.\\n{1E}You feel it too, right?\\n As long as Evil Emperor Gheel lives,\\n fear will never leave us.",
+   "new": "The continent and Banir are rebuilt,\\nyet true joy eludes me.\\n{1E}You agree, right?\\nWhile Evil Emperor Gheel lives,\\nfear lingers.",
+   "round": 2
+  },
+  "u_035b113c1cb8": {
+   "old": "How long will this village of Norton\\n go on like this,\\n I wonder?\\n{1E}After all, they say the village of Oga in the north\\n and the town of Linton in the east\\n were both wiped out.\\n{1E}With the evil army rampaging\\n in times like these...\\n \\n{1E}Will we\\n Kokko folk, too,\\n be wiped out, I wonder?",
+   "new": "How long will Norton village\\nlast this way,\\nI wonder?\\n{1E}They say Oga village in the north\\nand east Linton town\\nwere both wiped out.\\n{1E}The evil army rampages\\nthese days...\\n{1E}Will we\\nKokko folk, too,\\nperish, I wonder?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

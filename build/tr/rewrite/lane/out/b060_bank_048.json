@@ -1,0 +1,95 @@
+{
+ "batch_id": "b060_bank_048",
+ "ok": true,
+ "units": {
+  "u_67869ec8d482": {
+   "faithful": "I heard about you from Taury.\\n Thank you very much.\\n Please travel safely.",
+   "final": "Taury told me about you.\\n Thank you so much.\\n Travel safely, please."
+  },
+  "u_87574fd71f4d": {
+   "faithful": "This is the village of the Talb.\\n I am called Mokkoro.",
+   "final": "This is the Talb village.\\n My name is Mokkoro."
+  },
+  "u_c0e218728ae9": {
+   "faithful": "I used to travel too, long ago,\\n but I got scared and quit.\\n You're impressive, even though you're a girl.",
+   "final": "I used to travel too,\\n but I got scared and quit.\\n You're impressive, for a girl."
+  },
+  "u_07775cdddc44": {
+   "faithful": "Hey, you.\\n Do you remember? Come on, come on.\\n In the underground passage from Yourland...\\n{1E}\\nI was done for, I was so scared.\\n I quit traveling, you know.\\n Are you still going on? Take care.",
+   "final": "Hey, you.\\n Remember me? Come on, come on.\\n In the underground passage from Yourland...\\n{1E}\\nI was done for, so scared.\\n I quit traveling, you know.\\n Still going on? Take care."
+  },
+  "u_ac608f3c017b": {
+   "faithful": "To the northwest there is a large valley.\\n Beyond it\\n there is an eerie cave.",
+   "final": "To the northwest is a big valley.\\n Beyond it\\n lies an eerie cave."
+  },
+  "u_57e6f0e00179": {
+   "faithful": "Oh, Great Priest @M.\\n We have been waiting for you.\\n Now then, was there medicine in the ruins?",
+   "final": "Oh, Great Priest @M.\\n We've been waiting for you.\\n Well, was there medicine in the ruins?"
+  },
+  "u_9f922dc1402b": {
+   "faithful": "O-oh, so that is @[11].\\n Ah, how should I thank the gods?\\n Great Priest @M, truly, thank you so much...",
+   "final": "O-oh, so that's @[11].\\n Ah, how can I thank the gods?\\n Great Priest @M, truly, thank you..."
+  },
+  "u_2677f6705c65": {
+   "faithful": "@M handed\\n@[11]\\nto Taury.",
+   "final": "@M handed\\n@[11]\\nto Taury."
+  },
+  "u_af5d32f9b245": {
+   "faithful": ".........I see... B-but\\n surely in the ruins north of Arji\\n there must be medicine to cure the villagers...\\n{1E}\\nPlease, I beg you.\\n We cannot investigate the ruins ourselves.\\n Great Priest @M, somehow, the medicine...",
+   "final": ".........I see... B-but\\n surely the ruins north of Arji\\n hold medicine to cure the villagers...\\n{1E}\\nPlease, I beg you.\\n We can't search the ruins ourselves.\\n Great Priest @M, please, the medicine..."
+  },
+  "u_8c75efd3cf19": {
+   "faithful": "The villagers have all recovered.\\n We must thank the gods...\\n We will never forget what Great Priest @M has done for us.",
+   "final": "The villagers are all well again.\\n We must thank the gods...\\n We'll never forget Great Priest @M's kindness."
+  },
+  "u_287a1dd59f0c": {
+   "faithful": "Thank you very much.\\n Right away, I will give this medicine\\n to the people of the village.",
+   "final": "Thank you so much.\\n I'll give this medicine\\n to the villagers right away."
+  },
+  "u_7a9fa0526f8d": {
+   "faithful": "Great Priest @M, Great Priest @M.\\n Thanks to you, all the villagers\\n can move again.",
+   "final": "Great Priest @M, Great Priest @M.\\n Thanks to you, all the villagers\\n can move again."
+  },
+  "u_0b1da9a84f78": {
+   "faithful": "This is called @[11].\\n It is a thank-you from all the villagers of Mokkoro.\\n Please accept it.",
+   "final": "This is called @[11].\\n A thank-you from all of Mokkoro's villagers.\\n Please accept it."
+  },
+  "u_388319cc9145": {
+   "faithful": "Thank you very much.\\n Thanks to you, the village is saved.\\n We can live in peace now.",
+   "final": "Thank you so much.\\n Thanks to you, the village is saved.\\n We can live in peace now."
+  },
+  "u_0897564ee2e6": {
+   "faithful": "Thank you very much for\\n saving the village chief, Taury.\\n{1E}\\nBy the way,\\n have you found the medicine\\n to cure the villagers?",
+   "final": "Thank you for saving\\n the village chief, Taury.\\n{1E}\\nBy the way,\\n did you find the medicine\\n to cure the villagers?"
+  },
+  "u_a51f475726fd": {
+   "faithful": "Thank you very much.\\n I will surely never forget\\n Great Priest @M's kindness.",
+   "final": "Thank you so much.\\n I'll never forget\\n Great Priest @M's kindness."
+  },
+  "u_1d6bfd849ee3": {
+   "faithful": "I hear there may be medicine\\n that can cure the villagers\\n in the ruins of the Monbit.",
+   "final": "I hear the Monbit ruins\\n may hold medicine\\n that can cure the villagers."
+  },
+  "u_89db16b1e96f": {
+   "faithful": "When I watched my big sister,\\n I started wanting a rabbit doll.",
+   "final": "Watching my big sister,\\n I started wanting a rabbit doll."
+  },
+  "u_460832dab2b8": {
+   "faithful": "When I watched my big brother,\\n I started wanting a rabbit doll.",
+   "final": "Watching my big brother,\\n I started wanting a rabbit doll."
+  },
+  "u_3205516de9bc": {
+   "faithful": "The Vine Rope is a strange rope\\n that stretches out smoothly.\\n It is the village's treasure.",
+   "final": "The Vine Rope is a strange rope\\n that stretches out smoothly.\\n It's the village's treasure."
+  },
+  "u_99c9c633413c": {
+   "faithful": "You look like the person\\n who saved our village.\\n Those ears of yours, big sister.",
+   "final": "You look like the one\\n who saved our village.\\n Those ears of yours, big sister."
+  },
+  "u_300d3a9ab75c": {
+   "faithful": "You're the one who\\n saved our village, right?\\n Thank you.",
+   "final": "You're the one who\\n saved our village, right?\\n Thank you."
+  }
+ },
+ "bad": {}
+}

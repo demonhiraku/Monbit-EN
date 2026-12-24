@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw235_b136_bank_107",
+ "fingerprint": "b5ea37aed6c8ad7a",
+ "units": {
+  "u_b03e2aad329f": {
+   "old": "However, @[10] didn't have the telescope's fee,\\nso couldn't look through it.",
+   "new": "But @[10] lacked the telescope's fee,\\nso couldn't look through it.",
+   "round": 1
+  },
+  "u_083ea6875583": {
+   "old": "Have you heard it too? That there's a Utopia island somewhere.\\nI reckon it's fishy, though...",
+   "new": "Have you heard too? That a Utopia island is somewhere.\\nI reckon it's fishy, though...",
+   "round": 1
+  },
+  "u_784c5edf7b9f": {
+   "old": "Because he bathed in that evil star's light, the Evil Emperor Gheel's evil power grew mighty, right?",
+   "new": "Bathing in that evil star's light made Evil Emperor Gheel's evil power mighty, right?",
+   "round": 1
+  },
+  "u_79246a8018e8": {
+   "old": "Oh, your friend was standing in front of it.\\nWant to look [11] more time?",
+   "new": "Oh, your friend was standing in front.\\nLook [11] more time?",
+   "round": 2
+  },
+  "u_0dc10f7faf09": {
+   "old": "Near Karialand is a country with a small castle,\\nand its princess, wouldn't you know...\\n{1E}By the evil one's curse, she was turned into a black cat.\\nThe king is beside himself with grief.",
+   "new": "Near Karialand is a land with a small castle,\\nand its princess, wouldn't you know...\\n{1E}The evil one's curse turned her into a black cat.\\nThe king is sick with grief.",
+   "round": 2
+  },
+  "u_e99847035333": {
+   "old": "On my travels, I saw the evil one go to the house\\n[13] doors in, north of Sealand's west side.\\n{1E}\\nHe was leading [11] men, too.\\nHe looked like Kikuji. Someone ought to go rescue him...",
+   "new": "On my trip I saw the evil one head to [13] houses\\nnorth of Sealand's west side.\\n{1E}\\nHe brought [11] men too.\\nHe looked like Kikuji. Someone should help him...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

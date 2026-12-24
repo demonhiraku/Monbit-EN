@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw372_b215_bank_020",
+ "source_batch": "b215_bank_020",
+ "scene": "bank_020",
+ "names": "アイスボンバ = Ice Bomber (short: IceBomb); マランゼ = Maranze; モンビット族 = Monbit",
+ "fingerprint": "8b628e866d36f238",
+ "rows": [
+  {
+   "unit_id": "u_0ea954477d20",
+   "class": "dialogue",
+   "jp": "北{1A}マランゼの村\\n{1A}東{1A}モンビットの遺跡\\n{1A}南{1A}高山のため通行不可",
+   "jp_show": "北 マランゼの村\\n 東 モンビットの遺跡\\n 南 高山のため通行不可",
+   "old_en": "North: Maranze Village\\n East: Monbit Ruins\\n South: Blocked by high mountains",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "51",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw344_b199_bank_170",
+ "fingerprint": "0c56913a15206e96",
+ "units": {
+  "u_29b46234ed76": {
+   "old": "Now then, can you beat the Evil Emperor Gheel with your own skill?\\nLet me give you a little test.\\n{1E}No stamina, no talking.\\nHere, I'll fill your stamina.\\nDetaska",
+   "new": "Now then, can you beat Evil Emperor Gheel with your skill?\\nLet me test you a bit.\\n{1E}No stamina, no talk.\\nHere, I'll fill your stamina.\\nDetaska",
+   "round": 1
+  },
+  "u_80db7d888e10": {
+   "old": "The fact that I can talk, moo...\\nis absolutely a secret, moo!",
+   "new": "That I can talk, moo...\\nis a total secret, moo!",
+   "round": 1
+  },
+  "u_eb256897c4e6": {
+   "old": "Going to defeat him, you say?\\nSome Great Priest you are! Ha ha ha ha!",
+   "new": "You'll defeat him?\\nGreat Priest? Ha ha ha ha!",
+   "round": 2
+  },
+  "u_0bdab31b54c3": {
+   "old": "About me...\\nit's absolutely a secret, moo.\\nNow go search the rock gap behind here, moo.\\n{1E}Since I licked it, moo,\\nthere's only a little left, though, moo.",
+   "new": "Keep me a\\nsecret, moo.\\nNow search the rock gap behind, moo.\\n{1E}I licked it, moo,\\nso only a bit is left, moo.",
+   "round": 2
+  },
+  "u_dcf0bc83af6b": {
+   "old": "Maybe you want some Evolution Moss too, moo?",
+   "new": "You might want EvoMoss too, moo?",
+   "round": 2
+  },
+  "u_c9176618905d": {
+   "old": "Oh? You've got a dragon with you.\\nAre you the Monbit Great Priest?\\nSo the Monbit are still around?",
+   "new": "Oh? You bring a dragon.\\nYou're Monbit's Great Priest?\\nThe Monbit still live?",
+   "round": 2
+  },
+  "u_92018152897d": {
+   "old": "What's this? With skill like that, the Evil Emperor Gheel...",
+   "new": "Huh? So weak,\\nEvil Emperor Gheel...",
+   "round": 2
+  },
+  "u_6b981f964f72": {
+   "old": "Yo, just kidding, moo.\\nI can talk, moo.\\nWhy do you think that is? Moo.\\n{1E}It's absolutely a secret, but moo,\\nit's because I licked the Evolution Moss, moo.\\nBet that surprised you, moo!",
+   "new": "Yo, I'm kidding, moo.\\nI can talk, moo.\\nWhy do you think? Moo.\\n{1E}It's a secret, moo,\\nI licked EvoMoss, moo.\\nThat surprised you, moo!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,221 @@
+{
+ "batch_id": "b116_bank_090",
+ "scene": "bank_090",
+ "prev": [
+  {
+   "unit_id": "u_ae3e772c0d6f",
+   "jp": "そなたのように 勇気と力とそして\\n やさしさを持つ女の子は 珍しい \\n かのモンビット族のようじゃ"
+  },
+  {
+   "unit_id": "u_849736405f73",
+   "jp": "そなたのように 真の勇気ある者を\\n 姫のむこに 迎えたいものじゃが…\\n 無理は申すまい 元気に旅されよ"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_13ae0f8bcdc2",
+   "jp": "旅の ご無事を\\n 祈っておりますわ\\n"
+  }
+ ],
+ "names": "ムラサキ真珠 = Purple Pearl (short: PurPearl); 復活の像 = Revival Idol (short: RevIdol); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_08dca652cbb6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=14;lines<=3",
+   "jp": "おっ{1B}{1A}おお{1B}{1B}{1A}そなた\\n{1A}",
+   "jp_show": "おっ おお そなた\\n",
+   "legacy_len": 13
+  },
+  {
+   "unit_id": "u_bbf2d3127c78",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=250",
+   "jp": "ムラサキ真珠を{1A}·14·つお持ちか{1B}\\n{1A}なんと{1A}ありがたい\\n",
+   "jp_show": "ムラサキ真珠を [14]つお持ちか \\n なんと ありがたい\\n",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_dc0e3fd01173",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "それがあれば{1A}ネコになった姫が\\n{1A}人間に{1A}もどることができる…\\n{1A}ああ{1A}うれしや{1A}うううう…っ",
+   "jp_show": "それがあれば ネコになった姫が\\n 人間に もどることができる…\\n ああ うれしや うううう…っ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_4ecfd6d7d8da",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "では{1A}旅のお方よ\\n{1A}その·14·つの真珠と{1A}城の宝と\\n{1A}ひきかえじゃ{1B}",
+   "jp_show": "では 旅のお方よ\\n その[14]つの真珠と 城の宝と\\n ひきかえじゃ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_8d7991fc150f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=125;lines<=13",
+   "jp": "さあ{1A}これが城の宝\\n{1A}＠·11·じゃ{1B}\\n{1A}\\n{1E}\\nもしも{1A}皆が\\n{1A}戦いに{1A}敗れるようなことがあれば\\n{1A}この像が{1A}奇跡をおこすじゃろう{1B}\\n＠·10·は\\nムラサキ真珠を{1A}·14·つ\\n王様に手渡した{1B}\\nそして\\n復活の像を受け取った{1B}\\n{1A}",
+   "jp_show": "さあ これが城の宝\\n @[11]じゃ \\n \\n{1E}\\nもしも 皆が\\n 戦いに 敗れるようなことがあれば\\n この像が 奇跡をおこすじゃろう \\n@[10]は\\nムラサキ真珠を [14]つ\\n王様に手渡した \\nそして\\n復活の像を受け取った \\n",
+   "legacy_len": 219
+  },
+  {
+   "unit_id": "u_fd2c7163e8af",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=365;lines<=15",
+   "jp": "おお{1A}わしのかわいい姫が\\n{1A}海から来た{1A}邪悪の者の呪いで\\n{1A}ネコに{1A}されてしまったのじゃ\\n{1E}\\nましてや{1A}海を渡り{1A}真珠を求め\\n{1A}世界をめぐるほどの\\n{1A}勇気のある者が{1A}いるものやら…\\n{1E}\\n·14·つ集まった時\\n{1A}姫は{1A}人間にもどれるのじゃ\\n{1A}おお{1A}姫よ{1A}かわいそうに…\\n{1E}\\nお願いじゃ{1A}もしも真珠を·14·つ\\n{1A}手に入れたなら{1A}譲ってもらえんか\\n{1A}お礼に{1A}城の宝をさしあげよう{1B}",
+   "jp_show": "おお わしのかわいい姫が\\n 海から来た 邪悪の者の呪いで\\n ネコに されてしまったのじゃ\\n{1E}\\nましてや 海を渡り 真珠を求め\\n 世界をめぐるほどの\\n 勇気のある者が いるものやら…\\n{1E}\\n[14]つ集まった時\\n 姫は 人間にもどれるのじゃ\\n おお 姫よ かわいそうに…\\n{1E}\\nお願いじゃ もしも真珠を[14]つ\\n 手に入れたなら 譲ってもらえんか\\n お礼に 城の宝をさしあげよう",
+   "legacy_len": 360
+  },
+  {
+   "unit_id": "u_6ee9d5a725e7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "おおー{1A}感謝いたしますぞ{1B}\\n{1A}これさえあれば{1A}かわいい姫が\\n{1A}人間にもどれるのじゃ",
+   "jp_show": "おおー 感謝いたしますぞ \\n これさえあれば かわいい姫が\\n 人間にもどれるのじゃ",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_bd39f797e185",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "やっ{1A}やったあー{1B}{1B}\\n{1A}姫よ{1A}わしのかわいい姫よ\\n{1A}さぞ{1A}つらかったであろうのお{1B}",
+   "jp_show": "やっ やったあー \\n 姫よ わしのかわいい姫よ\\n さぞ つらかったであろうのお",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_3c132d8e5986",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=12;lines<=1",
+   "jp": "ニャーオ{1B}\\n{1A}ニャーオ{1B}",
+   "jp_show": "ニャーオ \\n ニャーオ",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_bd248c51d0ee",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=3",
+   "jp": "まあ{1B}{1A}うれしいわ\\n{1A}よく{1A}いらしてくださいました\\n{1A}",
+   "jp_show": "まあ うれしいわ\\n よく いらしてくださいました\\n",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_bb4d65611473",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "あなたのおかげで\\n{1A}人間に{1A}もどれたんですもの\\n{1A}感謝の心は{1A}忘れませんわ{1B}",
+   "jp_show": "あなたのおかげで\\n 人間に もどれたんですもの\\n 感謝の心は 忘れませんわ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_17213ce4af5d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "それにしても\\n{1A}あなたは{1A}勇気のある女の子ね\\n{1A}旅ができて{1A}うらやましいわ",
+   "jp_show": "それにしても\\n あなたは 勇気のある女の子ね\\n 旅ができて うらやましいわ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_8ff619b21435",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "くれぐれも{1A}気をつけて\\n{1A}旅をなさってね\\n{1A}無事を{1A}祈ってるわ{1B}",
+   "jp_show": "くれぐれも 気をつけて\\n 旅をなさってね\\n 無事を 祈ってるわ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_65b669372b97",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "私{1A}なんだかあなたに\\n{1A}とっても{1A}心を\\n{1A}ひかれてしまいますの",
+   "jp_show": "私 なんだかあなたに\\n とっても 心を\\n ひかれてしまいますの",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_5e104478997b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "あなたのように{1A}勇気のある方\\n{1A}世界中さがしたって\\n{1A}きっと{1A}いませんわ{1B}",
+   "jp_show": "あなたのように 勇気のある方\\n 世界中さがしたって\\n きっと いませんわ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_1720cc0b6fb4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=1",
+   "jp": "私{1A}あなたへの{1A}感謝の心\\n{1A}いつまでも{1A}忘れません{1B}\\n{1A}",
+   "jp_show": "私 あなたへの 感謝の心\\n いつまでも 忘れません \\n",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_28fc4bd33a99",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "どうか{1A}気をつけて\\n{1A}旅を{1A}おつづたくださいね\\n{1A}ご無事を{1A}祈ってますわ",
+   "jp_show": "どうか 気をつけて\\n 旅を おつづたくださいね\\n ご無事を 祈ってますわ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_6538a41bbb14",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=3",
+   "jp": "まあ{1B}\\n{1A}あなたが{1A}私を…{1B}\\n{1A}",
+   "jp_show": "まあ \\n あなたが 私を… \\n",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_851d912a6049",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "ああ{1A}よかったわ\\n{1A}人間に{1A}もどることができて\\n{1A}お礼のことばも{1A}ありませんわ",
+   "jp_show": "ああ よかったわ\\n 人間に もどることができて\\n お礼のことばも ありませんわ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_3293fc238bf5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "ありがとう{1A}ございました\\n{1A}心から{1A}感謝いたします\\n{1A}それに…",
+   "jp_show": "ありがとう ございました\\n 心から 感謝いたします\\n それに…",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_57608f3e0040",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "あなたのような{1A}勇気のある\\n{1A}すてきな方に{1A}助けていただいて\\n{1A}とても{1A}うれしく思いますわ{1B}",
+   "jp_show": "あなたのような 勇気のある\\n すてきな方に 助けていただいて\\n とても うれしく思いますわ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_8bdb7e7a6f1a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=3",
+   "jp": "どうか{1A}くれぐれも気をつけて\\n{1A}旅をされて{1A}くださいね\\n{1A}",
+   "jp_show": "どうか くれぐれも気をつけて\\n 旅をされて くださいね\\n",
+   "legacy_len": 40
+  }
+ ]
+}

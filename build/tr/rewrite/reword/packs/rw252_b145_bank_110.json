@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw252_b145_bank_110",
+ "source_batch": "b145_bank_110",
+ "scene": "bank_110",
+ "names": "神火のランプ = Holy Fire Lamp (short: Holy Lamp); ププ = Pupu; マランゼ = Maranze; ターラ = Tara; モンビット族 = Monbit; ノス族 = Nos",
+ "fingerprint": "a33dc54672b3733f",
+ "rows": [
+  {
+   "unit_id": "u_542df19c7bc7",
+   "class": "dialogue",
+   "jp": "あたしたちの村の{1A}勇者様は\\n{1A}いつも{1A}いろんな話をしてくれて\\n{1A}遊んでくれるのよ",
+   "jp_show": "あたしたちの村の 勇者様は\\n いつも いろんな話をしてくれて\\n 遊んでくれるのよ",
+   "old_en": "The hero of our village\\nalways tells us all sorts of stories\\nand plays with us.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "52",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_82fab3cf6bd6",
+   "class": "dialogue",
+   "jp": "あたしのペットの{1A}ププちゃんよ{1B}\\n{1A}ププちゃんを抱いて寝ると\\n{1A}あったかくて{1A}きもちいーんだ、",
+   "jp_show": "あたしのペットの ププちゃんよ \\n ププちゃんを抱いて寝ると\\n あったかくて きもちいーんだ、",
+   "old_en": "This is my pet, Pupu.\\nWhen I sleep hugging Pupu,\\nit's so warm and comfy.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "50",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  }
+ ]
+}

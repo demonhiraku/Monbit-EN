@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw301_b172_bank_122",
+ "fingerprint": "0ebff6bf86af8eb4",
+ "units": {
+  "u_be99b2150ebb": {
+   "old": "I saw\\n something astonishing,\\n I tell you.",
+   "new": "I saw\\n something amazing,\\n I swear.",
+   "round": 1
+  },
+  "u_c9dad8601338": {
+   "old": "The Great Priest rode it\\n and watched over\\n the peace of the world.",
+   "new": "The Great Priest rode it,\\n watching over\\n the world's peace.",
+   "round": 1
+  },
+  "u_f167f58e1b9d": {
+   "old": "Baschi is\\n a legendary master bowmaker said\\n to have made the Anti-Evil Arrowhead.",
+   "new": "Baschi is a legendary bowmaker\\n who made\\n the Anti-Evil Arrowhead.",
+   "round": 1
+  },
+  "u_da42616db125": {
+   "old": "Once the lake became clean,\\n the irritable villagers\\n calmed down again, as before.\\n{1E}It seems the same in other villages too;\\n surely the evil curse that covered\\n the continent has been lifted.\\n{1E}As long as the Stone Idol watches over us,\\n such things will not happen.\\n What a blessing.",
+   "new": "Once the lake was clean,\\n the irritable villagers\\n calmed down again.\\n{1E}It seems the same elsewhere;\\n surely the evil curse on\\n the continent has lifted.\\n{1E}As long as the Stone Idol watches,\\n such things won't happen.\\n What a blessing.",
+   "round": 2
+  },
+  "u_25f29f37691d": {
+   "old": "Just like in the old days,\\n a dragon was flying through the sky.\\n \\n{1E}Even though I've grown old,\\n I wouldn't mistake\\n a thing like that.\\n{1E}This means that before long\\n there may be a great war\\n with Evil Emperor Gheel.",
+   "new": "Long ago, a dragon\\n flew through the sky.\\n \\n{1E}Old as I am,\\n I'd never mistake\\n a thing like that.\\n{1E}So soon there may be\\n a great war with\\n Evil Emperor Gheel.",
+   "round": 2
+  },
+  "u_f96c1b455339": {
+   "old": "Long ago, a man named Baschi\\n made the ultimate arrowhead,\\n said to pierce anything.\\n{1E}Baschi called it\\n the Anti-Evil Arrowhead\\n and hid it somewhere, they say.\\n{1E}Because it would be terrible\\n if someone with an evil heart\\n were to use it.",
+   "new": "Long ago, a man named Baschi\\nmade the ultimate arrowhead,\\nsaid to pierce anything.\\n{1E}He called it\\nthe BaneTip\\nand hid it somewhere.\\n{1E}For it would be awful\\nif an evil-hearted person\\nused it.",
+   "round": 2
+  },
+  "u_547d3b1a3fa2": {
+   "old": "There is probably no one left\\n who can make an Anti-Evil Arrowhead\\n like Baschi did.",
+   "new": "I bet no one can\\nmake a BaneTip\\nlike Baschi now, I bet.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

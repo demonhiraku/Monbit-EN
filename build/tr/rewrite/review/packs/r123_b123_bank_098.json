@@ -1,0 +1,83 @@
+{
+ "batch_id": "r123_b123_bank_098",
+ "names": "石男のロック = Rock",
+ "rows": [
+  {
+   "unit_id": "u_e91b6b87be4d",
+   "class": "dialogue",
+   "jp": "はいどうも{1B}{1A}·11··10··10·ゴールドね{1B}\\n{1A}ゆっくり{1A}あったまってください{1B}",
+   "jp_show": "はいどうも [11][10][10]ゴールドね \\n ゆっくり あったまってください",
+   "en": "Thanks a lot! [11][10][10] gold, eh? \\n Warm up slowly."
+  },
+  {
+   "unit_id": "u_6c80bd49323a",
+   "class": "dialogue",
+   "jp": "残念だなー{1A}お客さん\\n{1A}また{1A}来てみてください\\n{1A}いつでも{1A}やってますからね{1B}",
+   "jp_show": "残念だなー お客さん\\n また 来てみてください\\n いつでも やってますからね",
+   "en": "Too bad, huh? Please come again, \\n customer. We're open anytime."
+  },
+  {
+   "unit_id": "u_31229002e3e5",
+   "class": "dialogue",
+   "jp": "いやあ{1A}遠くから来たかいがあるね\\n{1A}この温泉なら{1A}·11··10··10·ゴールドは\\n{1A}安いよねえ{1B}{1A}だろ？あんさん{1B}",
+   "jp_show": "いやあ 遠くから来たかいがあるね\\n この温泉なら [11][10][10]ゴールドは\\n 安いよねえ だろ？あんさん",
+   "en": "Well now, worth the trip! \\n For this hot spring, [11][10][10] gold \\n is cheap, right, friend?"
+  },
+  {
+   "unit_id": "u_5d77d2b9b1e8",
+   "class": "dialogue",
+   "jp": "こんな{1A}ぶっそうな世の中じゃのう\\n{1A}温泉でも入るぐらいしか\\n{1A}楽しみゃあ{1A}ないもんのお",
+   "jp_show": "こんな ぶっそうな世の中じゃのう\\n 温泉でも入るぐらいしか\\n 楽しみゃあ ないもんのお",
+   "en": "In this dangerous world, \\n a hot spring dip is the only \\n fun left, eh?"
+  },
+  {
+   "unit_id": "u_5a2a91fa59a2",
+   "class": "dialogue",
+   "jp": "ねえ{1A}この海のむこうには\\n{1A}おっかねえ怪物が{1A}うようよと\\n{1A}いるんだってね{1B}{1A}こわいねえ{1B}",
+   "jp_show": "ねえ この海のむこうには\\n おっかねえ怪物が うようよと\\n いるんだってね こわいねえ",
+   "en": "Hey, past this sea, \\n they say scary monsters swarm \\n everywhere. Scary, huh?"
+  },
+  {
+   "unit_id": "u_8f35d4b6deb6",
+   "class": "dialogue",
+   "jp": "ふー{1A}ふー\\n{1A}のぼせちゃったよー\\n{1A}ふー{1A}ふー{1A}ふーっ…",
+   "jp_show": "ふー ふー\\n のぼせちゃったよー\\n ふー ふー ふーっ…",
+   "en": "Phew, phew. \\n I got all dizzy! \\n Phew, phew, phew..."
+  },
+  {
+   "unit_id": "u_5255b9886feb",
+   "class": "record",
+   "jp": "うーん{1A}あーっ{1A}くうーっと\\n{1A}いい湯だなあと{1A}くりゃってかー\\n{1A}ひー{1A}きもちいいねえ{1A}温泉は{1B}",
+   "jp_show": "うーん あーっ くうーっと\\n いい湯だなあと くりゃってかー\\n ひー きもちいいねえ 温泉は",
+   "en": "Mmm, ahh, sigh...\\nNice bath, you say?\\nWhew, hot springs feel great."
+  },
+  {
+   "unit_id": "u_9f6070fa13c9",
+   "class": "dialogue",
+   "jp": "お？{1A}おおおー{1B}{1A}おまえさんは？\\n{1A}やっぱり{1A}おまえさんだね{1B}\\n{1A}ほれ{1A}おらだ{1A}石男のロックだ{1B}\\n{1E}旅先で{1A}海底温泉のこと聞いてね\\n{1A}いやあー{1A}いいねえ{1A}温泉は\\n{1A}旅の疲れが{1A}ぶっとんじゃうよ\\n{1E}ほんと{1A}おまえさんのおかげで\\n{1A}こうして{1A}旅ができるもんで\\n{1A}おら{1A}まったくうれしいぜえ{1B}\\n{1E}うめえコケや{1A}泥喰ってるでよ\\n{1A}おら{1A}また少し{1A}大きくなったろ？\\n{1A}へへへへ\\n{1E}おら{1A}もちっと{1A}ゆっくりしたら\\n{1A}この先へ{1A}旅するつもりさ\\n{1A}おまえさんも{1A}体きいつけてな{1B}\\n{1E}ああ{1A}そういやよ{1A}この先の大陸\\n{1A}なんでも{1A}氷にとざされちまってよ\\n{1A}えれえ{1A}なんぎしてるそうだぜえ\\n{1E}ま{1A}そんなわけでよ\\n{1A}また{1A}えんがあれば{1A}会おうぜ{1B}\\n{1A}そいじゃよ{1A}元気でな{1B}",
+   "jp_show": "お？ おおおー おまえさんは？\\n やっぱり おまえさんだね \\n ほれ おらだ 石男のロックだ \\n{1E}旅先で 海底温泉のこと聞いてね\\n いやあー いいねえ 温泉は\\n 旅の疲れが ぶっとんじゃうよ\\n{1E}ほんと おまえさんのおかげで\\n こうして 旅ができるもんで\\n おら まったくうれしいぜえ \\n{1E}うめえコケや 泥喰ってるでよ\\n おら また少し 大きくなったろ？\\n へへへへ\\n{1E}おら もちっと ゆっくりしたら\\n この先へ 旅するつもりさ\\n おまえさんも 体きいつけてな \\n{1E}ああ そういやよ この先の大陸\\n なんでも 氷にとざされちまってよ\\n えれえ なんぎしてるそうだぜえ\\n{1E}ま そんなわけでよ\\n また えんがあれば 会おうぜ \\n そいじゃよ 元気でな",
+   "en": "Oh? Ooooh, it's you? \\n Knew it was you. \\n Look, it's me, Rock. \\n{1E}I heard of the undersea hot spring on my trip. \\n Hot springs are nice. \\n They blow away travel fatigue. \\n{1E}Thanks to you, \\n I can travel like this. \\n I'm happy. \\n{1E}I eat tasty moss and mud. \\n I got a bit bigger again, right? \\n Heh heh heh heh. \\n{1E}I'll relax a bit more, then \\n travel on ahead. \\n You take care too. \\n{1E}Ah, the continent ahead \\n is frozen in ice, they say. \\n They're in awful trouble, I hear. \\n{1E}Anyway, \\n if fate allows, we'll meet again. \\n Well then, take care."
+  },
+  {
+   "unit_id": "u_3afbfddf1704",
+   "class": "markerless-plain",
+   "jp": "＠Ｍの疲れが{1A}いえた",
+   "jp_show": "@Mの疲れが いえた",
+   "en": "@M has recovered."
+  },
+  {
+   "unit_id": "u_077420b35143",
+   "class": "markerless-plain",
+   "jp": "＠Ｑの疲れが{1A}いえた",
+   "jp_show": "@Qの疲れが いえた",
+   "en": "@Q is rested now."
+  },
+  {
+   "unit_id": "u_6d90e26fd86f",
+   "class": "markerless-plain",
+   "jp": "＠Ｄの疲れが{1A}いえた",
+   "jp_show": "@Dの疲れが いえた",
+   "en": "@D is rested now."
+  }
+ ]
+}

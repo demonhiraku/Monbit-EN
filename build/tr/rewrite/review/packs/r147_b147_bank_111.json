@@ -1,0 +1,160 @@
+{
+ "batch_id": "r147_b147_bank_111",
+ "names": "モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_f74a0f434661",
+   "class": "dialogue",
+   "jp": "ね{1B}{1A}ね{1B}\\n{1A}町の近くに\\n{1A}曲芸団が{1A}来たんだって{1B}\\n{1E}行ってみたかい？\\n{1A}\\n{1A}",
+   "jp_show": "ね ね \\n 町の近くに\\n 曲芸団が 来たんだって \\n{1E}行ってみたかい？\\n \\n",
+   "en": "Hey, hey, I hear a circus came to town.\\n{1E}Have you gone to see it?"
+  },
+  {
+   "unit_id": "u_b157745d4293",
+   "class": "dialogue",
+   "jp": "あれー？\\n{1A}おかしいなあ…\\n{1A}\\n{1E}町には\\n{1A}もっと{1A}たくさんの人が\\n{1A}住んでた{1A}はずなのになあ…",
+   "jp_show": "あれー？\\n おかしいなあ…\\n \\n{1E}町には\\n もっと たくさんの人が\\n 住んでた はずなのになあ…",
+   "en": "Huh? That's odd...\\n{1E}There should've been\\nway more people\\nliving in this town..."
+  },
+  {
+   "unit_id": "u_2a885f138ca3",
+   "class": "dialogue",
+   "jp": "しょうがないわねえ{1B}\\n{1A}うちの{1A}亭主ったら{1B}\\n{1A}",
+   "jp_show": "しょうがないわねえ \\n うちの 亭主ったら \\n",
+   "en": "What can I do?\\nMy husband, you see..."
+  },
+  {
+   "unit_id": "u_4f646ee7e02c",
+   "class": "dialogue",
+   "jp": "町の近くに\\n{1A}レース場が{1A}できたもんで\\n{1A}遊んで{1A}ばかりいるのよ{1B}",
+   "jp_show": "町の近くに\\n レース場が できたもんで\\n 遊んで ばかりいるのよ",
+   "en": "They put a racetrack near town,\\nso he only plays all day."
+  },
+  {
+   "unit_id": "u_aeb4604df8a7",
+   "class": "dialogue",
+   "jp": "おかしいわ…\\n{1A}お店に{1A}人もいないし\\n{1A}他の人は{1A}どうしたのかしら？",
+   "jp_show": "おかしいわ…\\n お店に 人もいないし\\n 他の人は どうしたのかしら？",
+   "en": "How strange...\\nThe shops are empty.\\nWhere has everyone gone?"
+  },
+  {
+   "unit_id": "u_8f58f54a8dc1",
+   "class": "dialogue",
+   "jp": "町にも{1A}すっかり\\n{1A}活気が戻って\\n{1A}ほんとに{1A}よかったわ{1B}",
+   "jp_show": "町にも すっかり\\n 活気が戻って\\n ほんとに よかったわ",
+   "en": "I'm so glad the town\\nis lively again\\nat last."
+  },
+  {
+   "unit_id": "u_665cea103b90",
+   "class": "dialogue",
+   "jp": "私たち\\n{1A}氷に{1A}閉じ込められていたなんて\\n{1A}とても{1A}信じられないわ{1B}\\n{1E}それにしても\\n{1A}なんだか\\n{1A}町のようすが{1A}さびしいわねえ",
+   "jp_show": "私たち\\n 氷に 閉じ込められていたなんて\\n とても 信じられないわ \\n{1E}それにしても\\n なんだか\\n 町のようすが さびしいわねえ",
+   "en": "I can hardly believe\\nwe were trapped in ice.\\n{1E}Still, somehow\\nthe town feels so lonely."
+  },
+  {
+   "unit_id": "u_0f7fdb072224",
+   "class": "dialogue",
+   "jp": "まあ{1A}あなた\\n{1A}聞いて{1A}くださいよ{1B}\\n{1A}",
+   "jp_show": "まあ あなた\\n 聞いて くださいよ \\n",
+   "en": "Oh my, listen to this."
+  },
+  {
+   "unit_id": "u_8b63100f515c",
+   "class": "dialogue",
+   "jp": "夢の中で{1A}なやましつづけてた\\n{1A}あの化け物がね\\n{1A}退治される{1A}夢を見たんですよ",
+   "jp_show": "夢の中で なやましつづけてた\\n あの化け物がね\\n 退治される 夢を見たんですよ",
+   "en": "I dreamed that the monster\\nhaunting my dreams\\nwas finally destroyed."
+  },
+  {
+   "unit_id": "u_78ee342a4562",
+   "class": "dialogue",
+   "jp": "ほら{1A}あの伝説の\\n{1A}モンビット族が{1A}現れてね{1B}\\n{1A}いやあ{1A}痛快でしたねえ{1B}",
+   "jp_show": "ほら あの伝説の\\n モンビット族が 現れてね \\n いやあ 痛快でしたねえ",
+   "en": "Look, the legendary\\nMonbit appeared.\\nOh, that was satisfying!"
+  },
+  {
+   "unit_id": "u_a7cb512d8303",
+   "class": "dialogue",
+   "jp": "あなたにも{1A}見せたい夢でしたよ\\n{1A}うーん{1A}…気持ちよく\\n{1A}眠れるという{1A}もんですよ",
+   "jp_show": "あなたにも 見せたい夢でしたよ\\n うーん …気持ちよく\\n 眠れるという もんですよ",
+   "en": "I wanted you to see that dream too.\\nMmm... it's a sleep\\nthat feels so good."
+  },
+  {
+   "unit_id": "u_ba207d9648fc",
+   "class": "dialogue",
+   "jp": "まあ{1A}聞いてくださいよ\\n{1A}\\n{1A}\\n{1E}ここんとこ{1A}悪夢にうなされ通しで\\n{1A}全然{1A}眠れないんですよ\\n{1A}\\n{1E}もう{1A}恐くて{1A}恐くて…\\n{1A}ほら{1B}\\n{1A}目が{1A}真っ赤でしょ{1B}",
+   "jp_show": "まあ 聞いてくださいよ\\n \\n \\n{1E}ここんとこ 悪夢にうなされ通しで\\n 全然 眠れないんですよ\\n \\n{1E}もう 恐くて 恐くて…\\n ほら \\n 目が 真っ赤でしょ",
+   "en": "Oh, listen.\\n{1E}Lately I only have nightmares\\nand can't sleep a wink.\\n{1E}I'm so scared, so scared...\\nLook,\\nmy eyes are bright red, huh?"
+  },
+  {
+   "unit_id": "u_ed6bf6a99acd",
+   "class": "dialogue",
+   "jp": "町長さんの家は\\n{1A}ほらっ\\n{1A}すぐ{1A}そこだよん",
+   "jp_show": "町長さんの家は\\n ほらっ\\n すぐ そこだよん",
+   "en": "The mayor's house is\\nright over there,\\nyou know."
+  },
+  {
+   "unit_id": "u_ae59eef8bc81",
+   "class": "dialogue",
+   "jp": "うひゃー\\n{1A}ぼくたち{1A}氷の中にいたなんて…\\n{1A}もう{1A}コオリゴリだーなんてね{1B}\\n{1E}えっへへへ…\\n{1A}そこの家が\\n{1A}町長さんの家だよん",
+   "jp_show": "うひゃー\\n ぼくたち 氷の中にいたなんて…\\n もう コオリゴリだーなんてね \\n{1E}えっへへへ…\\n そこの家が\\n 町長さんの家だよん",
+   "en": "Whoa!\\nTo think we were inside the ice...\\nWhat an ice-cold gag, huh?\\n{1E}Heh heh heh...\\nThat house over there\\nis the mayor's house, you know."
+  },
+  {
+   "unit_id": "u_f1caff9b65c9",
+   "class": "dialogue",
+   "jp": "ひどい目に会ったなー\\n{1A}\\n{1A}\\n{1E}おら{1A}こんりんざい\\n{1A}ツボの中になんか\\n{1A}入りたか{1A}ねーだよ",
+   "jp_show": "ひどい目に会ったなー\\n \\n \\n{1E}おら こんりんざい\\n ツボの中になんか\\n 入りたか ねーだよ",
+   "en": "What a rough time.\\n{1E}No way I'd ever\\nwant to get stuffed\\nin a jar again."
+  },
+  {
+   "unit_id": "u_6b88eefad958",
+   "class": "dialogue",
+   "jp": "ぼくは\\n{1A}おまじない{1A}してるから\\n{1A}きっと{1A}勇かんな人になるんだっ{1B}",
+   "jp_show": "ぼくは\\n おまじない してるから\\n きっと 勇かんな人になるんだっ",
+   "en": "I'm doing a charm,\\nso I'm sure to be\\na brave person!"
+  },
+  {
+   "unit_id": "u_b1a31c6efdca",
+   "class": "dialogue",
+   "jp": "あ{1B}{1A}おねえちゃん\\n{1A}ぼくたちを{1A}助けてくれた\\n{1A}勇かんな人だろ{1B}？",
+   "jp_show": "あ おねえちゃん\\n ぼくたちを 助けてくれた\\n 勇かんな人だろ ？",
+   "en": "Oh, big sister,\\nyou're the brave one\\nwho saved us, right?"
+  },
+  {
+   "unit_id": "u_13960cc0794d",
+   "class": "dialogue",
+   "jp": "強いんだなあー{1A}おねえちゃん{1B}\\n{1A}それに{1A}とっても美人だし…\\n{1A}ね{1B}{1A}ホッペに{1A}チューしてぇ\\n王女＠Ｑは\\n男の子の{1A}ホッペタに\\nチューして{1A}あげた{1B}\\n{1E}わーい{1A}わーい{1A}わーい{1B}\\n{1A}やった{1A}やったー{1B}\\n{1A}おねえちゃんに{1A}チューされたー\\n{1E}ぼく{1A}こっちのほっぺ\\n{1A}一生{1A}洗わないように\\n{1A}しよーっと{1B}{1B}{1A}だって…\\n{1E}ぼくが\\n{1A}勇かんな人に{1A}なれるように\\n{1A}おまじないだもん{1B}",
+   "jp_show": "強いんだなあー おねえちゃん \\n それに とっても美人だし…\\n ね ホッペに チューしてぇ\\n王女@Qは\\n男の子の ホッペタに\\nチューして あげた \\n{1E}わーい わーい わーい \\n やった やったー \\n おねえちゃんに チューされたー\\n{1E}ぼく こっちのほっぺ\\n 一生 洗わないように\\n しよーっと だって…\\n{1E}ぼくが\\n 勇かんな人に なれるように\\n おまじないだもん",
+   "en": "You're so strong, big sister!\\nAnd so pretty, too...\\nHey, kiss me on the cheek!\\nPrincess @Q\\nkissed the boy\\non the cheek.\\n{1E}Yay! Yay! Yay!\\nHooray! Hooray!\\nBig sister kissed me!\\n{1E}I'm never gonna wash\\nthis cheek for the rest\\nof my life, because...\\n{1E}it's a charm\\nso I can be\\na brave person!"
+  },
+  {
+   "unit_id": "u_a9beb85b0983",
+   "class": "dialogue",
+   "jp": "あ{1B}{1A}おにいちゃん\\n{1A}ぼくたちを{1A}助けてくれた\\n{1A}勇かんな人だろ{1B}？",
+   "jp_show": "あ おにいちゃん\\n ぼくたちを 助けてくれた\\n 勇かんな人だろ ？",
+   "en": "Big brother, you're\\nthe brave one who\\nsaved us, right?"
+  },
+  {
+   "unit_id": "u_71f874e9f76c",
+   "class": "dialogue",
+   "jp": "強いんだなあー{1A}おにいちゃん{1B}\\n{1A}ね{1B}{1A}お願いだよ\\n{1A}ぼくと{1A}握手して{1B}{1A}ねっ{1B}\\n＠Ｍは\\n男の子と{1A}握手を\\nしてあげた{1B}\\n{1E}わーい{1A}わーい{1A}わーい{1B}\\n{1A}やった{1A}やったー{1B}\\n{1A}おにいちゃんと{1A}握手しちゃった\\n{1E}ぼく{1A}この手\\n{1A}一生{1A}洗わないように\\n{1A}しよーっと{1B}{1A}だって…\\n{1E}ぼくが\\n{1A}勇かんな人に{1A}なれるように\\n{1A}おまじないだもん{1B}",
+   "jp_show": "強いんだなあー おにいちゃん \\n ね お願いだよ\\n ぼくと 握手して ねっ \\n@Mは\\n男の子と 握手を\\nしてあげた \\n{1E}わーい わーい わーい \\n やった やったー \\n おにいちゃんと 握手しちゃった\\n{1E}ぼく この手\\n 一生 洗わないように\\n しよーっと だって…\\n{1E}ぼくが\\n 勇かんな人に なれるように\\n おまじないだもん",
+   "en": "You're so strong, big brother!\\nHey, please,\\nshake my hand, okay?\\n@M\\nshook hands\\nwith the boy.\\n{1E}Yay! Yay! Yay!\\nHooray! Hooray!\\nI shook hands with big brother!\\n{1E}I'll never wash\\nthis hand for the rest\\nof my life, because...\\n{1E}it's a charm\\nso I can be\\na brave person!"
+  },
+  {
+   "unit_id": "u_6ace4b1c8be6",
+   "class": "dialogue",
+   "jp": "これからは\\n{1A}自分らの町は\\n{1A}自分で{1A}守らんとな{1B}\\n{1E}な{1B}\\n{1A}あんたも{1A}そう思うだろ{1B}\\n{1A}",
+   "jp_show": "これからは\\n 自分らの町は\\n 自分で 守らんとな \\n{1E}な \\n あんたも そう思うだろ \\n",
+   "en": "From now on,\\nwe must guard our town\\nourselves.\\n{1E}Right?\\nYou think so too?"
+  },
+  {
+   "unit_id": "u_4b01caebcc1c",
+   "class": "dialogue",
+   "jp": "邪悪の者らめ\\n{1A}今度入って{1A}来やがったら\\n{1A}ぶった切って{1A}やるぜ{1B}\\n{1E}町の守りは\\n{1A}この{1A}戦士アーベに\\n{1A}おまかせだぜ{1B}",
+   "jp_show": "邪悪の者らめ\\n 今度入って 来やがったら\\n ぶった切って やるぜ \\n{1E}町の守りは\\n この 戦士アーベに\\n おまかせだぜ",
+   "en": "Those evil ones,\\ndamn them! If they come in here again,\\nI'll slice them to pieces!\\n{1E}Leave the town's defense\\nto me, the warrior Arbe!"
+  }
+ ]
+}

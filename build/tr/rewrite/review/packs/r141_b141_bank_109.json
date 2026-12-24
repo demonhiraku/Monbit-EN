@@ -1,0 +1,160 @@
+{
+ "batch_id": "r141_b141_bank_109",
+ "names": "オースランド = Ausland; 邪王ブール = Buul; 邪帝ギール = Gheel; セイドン = Seidon; マランゼ = Maranze; 邪王 = Evil King; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_7bb6d2c2186d",
+   "class": "dialogue",
+   "jp": "と{1A}すれば\\n{1A}邪王ブールは{1A}アメリの印を\\n{1A}持っているのでしょうな",
+   "jp_show": "と すれば\\n 邪王ブールは アメリの印を\\n 持っているのでしょうな",
+   "en": "Then Evil King Buul\\n must hold Ameri's seal,\\n I suppose."
+  },
+  {
+   "unit_id": "u_0776cc6c3f58",
+   "class": "dialogue",
+   "jp": "ああ{1A}なんて恐しい…\\n{1A}いよいよ{1A}邪悪の軍団が\\n{1A}村に{1A}乗り込んできたのかのう{1B}",
+   "jp_show": "ああ なんて恐しい…\\n いよいよ 邪悪の軍団が\\n 村に 乗り込んできたのかのう",
+   "en": "Oh, how awful...\\n Has the evil one's army\\n finally come into the village?"
+  },
+  {
+   "unit_id": "u_1b88594c9247",
+   "class": "dialogue",
+   "jp": "ああ{1A}なんということじゃ\\n{1A}世界は{1A}このまま\\n{1A}ギールに{1A}征服されるのかのう…",
+   "jp_show": "ああ なんということじゃ\\n 世界は このまま\\n ギールに 征服されるのかのう…",
+   "en": "Oh, what a thing this is!\\n Will the world be conquered\\n by Gheel just like this...?"
+  },
+  {
+   "unit_id": "u_fe2fdff3b2bb",
+   "class": "dialogue",
+   "jp": "よく{1A}いらっしゃいました{1B}\\n{1A}お婆ちゃんと{1A}二人で\\n{1A}元気に{1A}くらしてますわ{1B}",
+   "jp_show": "よく いらっしゃいました \\n お婆ちゃんと 二人で\\n 元気に くらしてますわ",
+   "en": "Welcome.\\n My grandma and I\\n live here together, hale and hearty."
+  },
+  {
+   "unit_id": "u_c1a80d752672",
+   "class": "dialogue",
+   "jp": "いったい{1A}あなた方は\\n{1A}どういう方たちなのでしょう{1B}\\n{1A}セイドンが{1A}助けてくれるなんて…",
+   "jp_show": "いったい あなた方は\\n どういう方たちなのでしょう \\n セイドンが 助けてくれるなんて…",
+   "en": "Just who are you people?\\n What sort of people are you,\\n that Seidon would help you...?"
+  },
+  {
+   "unit_id": "u_92a092d6a813",
+   "class": "dialogue",
+   "jp": "やっぱり\\n{1A}心配していた通りだわ\\n{1A}こんなことに{1A}なるなんて…\\n{1E}お婆ちゃんが\\n{1A}いてくれなかったら\\n{1A}とても{1A}怖くていられなかったわ{1B}",
+   "jp_show": "やっぱり\\n 心配していた通りだわ\\n こんなことに なるなんて…\\n{1E}お婆ちゃんが\\n いてくれなかったら\\n とても 怖くていられなかったわ",
+   "en": "Just as I feared,\\n it has come to this...\\n{1E}If my grandma\\n had not been here,\\n I could never have borne the fear."
+  },
+  {
+   "unit_id": "u_2b2793f23d5b",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}マランゼ村の…\\n{1A}\\n{1A}",
+   "jp_show": "まあ マランゼ村の…\\n \\n",
+   "en": "Well, in Maranze Village...\\n \\n"
+  },
+  {
+   "unit_id": "u_1b8f508dfc8f",
+   "class": "dialogue",
+   "jp": "お婆ちゃん{1B}\\n{1A}よく{1A}来てくれたわねえ\\n{1A}うれしいわ{1B}",
+   "jp_show": "お婆ちゃん \\n よく 来てくれたわねえ\\n うれしいわ",
+   "en": "Grandma,\\n how nice you came.\\n I'm so glad."
+  },
+  {
+   "unit_id": "u_03083b0f6159",
+   "class": "dialogue",
+   "jp": "お婆ちゃんを\\n{1A}助けていただいた上\\n{1A}送っていただき{1A}すいません\\n{1E}ところで{1A}この村も\\n{1A}最近{1A}変なことが\\n{1A}あるんですの…\\n{1E}やけに{1A}地震が多くなって\\n{1A}とっても{1A}不安なんですのよ\\n{1A}\\n{1E}ただでさえ\\n{1A}邪帝ギールのために\\n{1A}皆{1A}おびえて{1A}くらしているのに\\n{1E}いったい\\n{1A}この上{1A}何があるというのか\\n{1A}とても{1A}心配ですのよ",
+   "jp_show": "お婆ちゃんを\\n 助けていただいた上\\n 送っていただき すいません\\n{1E}ところで この村も\\n 最近 変なことが\\n あるんですの…\\n{1E}やけに 地震が多くなって\\n とっても 不安なんですのよ\\n \\n{1E}ただでさえ\\n 邪帝ギールのために\\n 皆 おびえて くらしているのに\\n{1E}いったい\\n この上 何があるというのか\\n とても 心配ですのよ",
+   "en": "Thank you for saving\\nmy grandma and bringing\\nher here.\\n{1E}By the way, strange things\\nhave been going on here\\nlately...\\n{1E}There are too many\\nearthquakes, and I'm so uneasy.\\n{1E}Everyone still lives\\nin fear of Evil Emperor Gheel.\\n{1E}What on earth could happen\\non top of all that?\\nI'm so worried."
+  },
+  {
+   "unit_id": "u_0381669eff25",
+   "class": "dialogue",
+   "jp": "これは{1A}これは\\n{1A}よくぞ{1A}たずねてくだしゃった\\n{1A}\\n{1E}あちしは{1A}これ{1A}この通り\\n{1A}孫娘と{1A}仲良く\\n{1A}くらしておりますぞい\\n{1E}邪悪の軍団に\\n{1A}くれぐれも{1A}注意をして\\n{1A}旅をして{1A}くだされや{1B}",
+   "jp_show": "これは これは\\n よくぞ たずねてくだしゃった\\n \\n{1E}あちしは これ この通り\\n 孫娘と 仲良く\\n くらしておりますぞい\\n{1E}邪悪の軍団に\\n くれぐれも 注意をして\\n 旅をして くだされや",
+   "en": "Well, well,\\n how good of you to visit.\\n\\n{1E}As you can see, I\\n live happily with my granddaughter.\\n{1E}Do be very careful of\\n the army of the evil one\\n as you travel."
+  },
+  {
+   "unit_id": "u_bf45cd7edc1f",
+   "class": "dialogue",
+   "jp": "うーん\\n{1A}あんたたちゃ…{1A}もしや？\\n{1A}いや{1A}たずねんでおきましょう\\n{1E}この上は{1A}ただ{1A}ただ\\n{1A}旅の無事を{1A}祈ってますわい\\n{1A}",
+   "jp_show": "うーん\\n あんたたちゃ… もしや？\\n いや たずねんでおきましょう\\n{1E}この上は ただ ただ\\n 旅の無事を 祈ってますわい\\n",
+   "en": "Hmm.\\n You folks... could you be...?\\n No, I won't ask.\\n{1E}All I can do now is\\n pray for your safe journey."
+  },
+  {
+   "unit_id": "u_7b5b412363db",
+   "class": "dialogue",
+   "jp": "おや{1A}あんた方\\n{1A}無事だったかい？\\n{1A}あれま…\\n{1E}頭に{1A}タンコブつくっちまって\\n{1A}大丈夫かいの？\\n{1A}気をつけなされや…うひゃひゃ{1B}",
+   "jp_show": "おや あんた方\\n 無事だったかい？\\n あれま…\\n{1E}頭に タンコブつくっちまって\\n 大丈夫かいの？\\n 気をつけなされや…うひゃひゃ",
+   "en": "Oh, you folks,\\n so you made it through safely?\\n Well, well...\\n{1E}You've got a bump on your head.\\n Are you all right?\\n Do be careful... hee hee hee."
+  },
+  {
+   "unit_id": "u_e1c6f0158ac5",
+   "class": "dialogue",
+   "jp": "孫娘の家まで\\n{1A}送ってくれて{1A}ありがとうよ\\n{1A}この恩は{1A}忘れはせんよ{1B}",
+   "jp_show": "孫娘の家まで\\n 送ってくれて ありがとうよ\\n この恩は 忘れはせんよ",
+   "en": "Thank you for seeing me\\n all the way to my granddaughter's house.\\n I will never forget this kindness."
+  },
+  {
+   "unit_id": "u_f16d37201084",
+   "class": "dialogue",
+   "jp": "うひゃひゃ{1B}\\n{1A}助かったぞい\\n{1A}ありがとうよ{1B}\\n{1E}会いたかった\\n{1A}孫娘に会えて\\n{1A}あちしは{1A}とてもうれしいぞい{1B}",
+   "jp_show": "うひゃひゃ \\n 助かったぞい\\n ありがとうよ \\n{1E}会いたかった\\n 孫娘に会えて\\n あちしは とてもうれしいぞい",
+   "en": "Hee hee hee.\\n I'm saved.\\n Thank you.\\n{1E}I got to see the granddaughter\\n I wanted to see,\\n and I am so very happy."
+  },
+  {
+   "unit_id": "u_5396d2dd5229",
+   "class": "dialogue",
+   "jp": "しっかし{1A}旅は疲れたわい\\n{1A}どじゃ{1A}肩をもんでくれんかの？\\n{1A}",
+   "jp_show": "しっかし 旅は疲れたわい\\n どじゃ 肩をもんでくれんかの？\\n",
+   "en": "Still, travel is tiring.\\n So, would you rub my shoulders for me?"
+  },
+  {
+   "unit_id": "u_2a96307a2615",
+   "class": "dialogue",
+   "jp": "うひゃひゃ{1B}{1A}冗談じゃよ\\n{1A}あんたは{1A}ほんとに\\n{1A}えー人だぞい",
+   "jp_show": "うひゃひゃ 冗談じゃよ\\n あんたは ほんとに\\n えー人だぞい",
+   "en": "Hee hee hee, I'm only joking.\\n You really are\\n a good person."
+  },
+  {
+   "unit_id": "u_7067c0c01b27",
+   "class": "dialogue",
+   "jp": "あちしは\\n{1A}死ぬまで\\n{1A}あんた方のことは{1A}忘れんよ{1B}",
+   "jp_show": "あちしは\\n 死ぬまで\\n あんた方のことは 忘れんよ",
+   "en": "Until the day I die,\\n I will never forget\\n you folks."
+  },
+  {
+   "unit_id": "u_d428e6ebf614",
+   "class": "dialogue",
+   "jp": "うひゃひゃ{1B}{1A}冗談じゃよ\\n{1A}そんでも{1A}思ったよりは\\n{1A}やさしく{1A}ないんじゃね\\n{1E}なんにしても\\n{1A}あちしは{1A}死ぬまで\\n{1A}あんた方のことは{1A}忘れんよ{1B}",
+   "jp_show": "うひゃひゃ 冗談じゃよ\\n そんでも 思ったよりは\\n やさしく ないんじゃね\\n{1E}なんにしても\\n あちしは 死ぬまで\\n あんた方のことは 忘れんよ",
+   "en": "Hee hee hee, I'm only joking.\\n Still, you're not as gentle\\n as I thought, are you?\\n{1E}In any case, until the day I die,\\n I will never forget\\n you folks."
+  },
+  {
+   "unit_id": "u_172473ad39d8",
+   "class": "dialogue",
+   "jp": "村を{1A}助けてくれた\\n{1A}あの{1A}セイドンの親子は\\n{1A}元気かしらね",
+   "jp_show": "村を 助けてくれた\\n あの セイドンの親子は\\n 元気かしらね",
+   "en": "I wonder if that Seidon\\n and his child, who saved the village,\\n are doing well."
+  },
+  {
+   "unit_id": "u_d69739f6ebda",
+   "class": "dialogue",
+   "jp": "し{1A}信じられないわ{1B}\\n{1A}セイドンが\\n{1A}村を{1A}助けてくれたなんて…",
+   "jp_show": "し 信じられないわ \\n セイドンが\\n 村を 助けてくれたなんて…",
+   "en": "I-I can't believe it.\\n That Seidon\\n saved the village..."
+  },
+  {
+   "unit_id": "u_eeb8e35ad5b3",
+   "class": "dialogue",
+   "jp": "ほんとは\\n{1A}セイドンって\\n{1A}や",
+   "jp_show": "ほんとは\\n セイドンって\\n や",
+   "en": "In truth,\\n Seidon was"
+  },
+  {
+   "unit_id": "u_6e98485de0b0",
+   "class": "record",
+   "jp": "さしい{1A}動物だったのね{1B}",
+   "jp_show": "さしい 動物だったのね",
+   "en": "a gentle animal, eh?"
+  }
+ ]
+}

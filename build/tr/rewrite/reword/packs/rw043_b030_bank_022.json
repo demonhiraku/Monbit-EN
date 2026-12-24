@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw043_b030_bank_022",
+ "source_batch": "b030_bank_022",
+ "scene": "bank_022",
+ "names": "石男のロック = Rock",
+ "fingerprint": "7bfaf843528c0b41",
+ "rows": [
+  {
+   "unit_id": "u_3b8f0896da31",
+   "class": "dialogue",
+   "jp": "ぐー{1A}ピー\\n{1A}すー{1A}ピー{1A}ズズッ\\n{1A}ぐおーっ{1A}ぐおーっ{1B}\\nふしぎなことに\\nこの岩は{1A}いびきをかいて\\n眠っているようだ{1B}",
+   "jp_show": "ぐー ピー\\n すー ピー ズズッ\\n ぐおーっ ぐおーっ \\nふしぎなことに\\nこの岩は いびきをかいて\\n眠っているようだ",
+   "old_en": "Zzz... pff... zzz... snrk...\\nGwooor... gwooor...\\nStrangely, this rock\\nseems to be asleep\\nand snoring.",
+   "constraints": "max_slot=61;lines<=1",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "70",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f264957d3aa5",
+   "class": "dialogue",
+   "jp": "ふあーっ{1A}あーっ{1B}\\n{1A}よく{1A}ねちまったなあ…\\n{1A}おや？{1A}おまえさんは{1A}たしか…\\n{1E}やっぱり{1A}そうかい{1B}\\n{1A}おらだよ{1A}石男のロックだよ{1B}\\n{1A}へへー{1A}楽しく旅をしてるぜえ{1B}\\n{1E}旅すんとよ{1A}腹へっちまってや\\n{1A}うめえコケだの{1A}泥喰ってたらよ\\n{1A}前よりちっと{1A}でかくなったんさ\\n{1E}さあてと{1A}ゆっくりねたしよ\\n{1A}先へ行って{1A}みっかな\\n{1A}そんじゃよ{1A}元気でな{1B}{1B}",
+   "jp_show": "ふあーっ あーっ \\n よく ねちまったなあ…\\n おや？ おまえさんは たしか…\\n{1E}やっぱり そうかい \\n おらだよ 石男のロックだよ \\n へへー 楽しく旅をしてるぜえ \\n{1E}旅すんとよ 腹へっちまってや\\n うめえコケだの 泥喰ってたらよ\\n 前よりちっと でかくなったんさ\\n{1E}さあてと ゆっくりねたしよ\\n 先へ行って みっかな\\n そんじゃよ 元気でな",
+   "old_en": "Yaaawn... ahh...\\nI sure slept well...\\nOh? You must be...\\n{1E}Yep, that's right.\\nIt's me, Rock.\\nHeh heh, I'm having a fun trip!\\n{1E}All that travelin' made me hungry, so\\nI ate tasty moss and mud, and\\nI got a bit bigger than before.\\n{1E}Well then, I've had a good rest, so\\nI'll head on ahead and see what's there.\\nSee ya, take care!",
+   "constraints": "max_slot=190;lines<=1",
+   "fit": {
+    "src": "190",
+    "enc_bytes": "219",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "14",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=190;jp_lines=1"
+   }
+  }
+ ]
+}

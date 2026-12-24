@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw062_b040_bank_033",
+ "source_batch": "b040_bank_033",
+ "scene": "bank_033",
+ "names": "短剣 = Dirk; ドクトリ草 = Doctor Grass (short: Doctgrass); シビレの粉 = Numb Powder (short: NumbPwd); 旅のマント = Trip Cape",
+ "fingerprint": "ff299816eb2056b5",
+ "rows": [
+  {
+   "unit_id": "u_e1284d6d5586",
+   "class": "dialogue",
+   "jp": "いつでも{1A}とりにきて下さい\\n{1A}あなたの{1A}お役に立つはずです\\n{1A}待ってますよ{1B}",
+   "jp_show": "いつでも とりにきて下さい\\n あなたの お役に立つはずです\\n 待ってますよ",
+   "old_en": "Come back for it anytime.\\nIt should be of use to you.\\nI'll be waiting.",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "45",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_032b3f5fbb3d",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは武器と防具の店だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちは武器と防具の店だよ\\n どんな用事かね？",
+   "old_en": "Welcome.\\nThis is a weapon and armor shop.\\nWhat can I do for you?",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "41",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_56d07e32f01d",
+   "class": "dialogue",
+   "jp": "＠·10·なら{1A}＠·11·ゴールドで\\n{1A}買うけど{1A}いいかね？\\n{1A}",
+   "jp_show": "@[10]なら @[11]ゴールドで\\n 買うけど いいかね？\\n",
+   "old_en": "For @[10], I'll pay\\n@[11] gold. Is that all right?\\n",
+   "constraints": "max_slot=29;lines<=3",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "32",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "147",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_03a527e69355",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}{1A}温泉宿屋です\\n{1A}泊りは＠·10·ゴールド{1A}泊りますか？\\n{1A}",
+   "jp_show": "いらっしゃい 温泉宿屋です\\n 泊りは@[10]ゴールド 泊りますか？\\n",
+   "old_en": "Welcome to the hot spring inn.\\nA night's stay is @[10] gold. Will you stay?\\n",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "48",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5b2877304e5e",
+   "class": "dialogue",
+   "jp": "では＠·10·ゴールド\\n{1A}いただきます\\n{1A}ごゆっくり{1A}どうぞ{1B}",
+   "jp_show": "では@[10]ゴールド\\n いただきます\\n ごゆっくり どうぞ",
+   "old_en": "That will be @[10] gold.\\nThank you.\\nPlease relax and enjoy.",
+   "constraints": "max_slot=29;lines<=3",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "36",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_27d5d81e0626",
+   "class": "dialogue",
+   "jp": "平和が{1A}なによりです{1B}\\n{1A}世界中が{1A}平和に戻ると\\n{1A}いいのですが…",
+   "jp_show": "平和が なによりです \\n 世界中が 平和に戻ると\\n いいのですが…",
+   "old_en": "Peace is the best thing of all.\\nI hope the whole world\\nreturns to peace...",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "44",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b85f027e2127",
+   "class": "dialogue",
+   "jp": "以前{1A}北の山すそを旅した時に\\n{1A}光に輝く{1A}不思議なコケを\\n{1A}見たことがありましたな{1B}",
+   "jp_show": "以前 北の山すそを旅した時に\\n 光に輝く 不思議なコケを\\n 見たことがありましたな",
+   "old_en": "When I traveled the foot of the northern mountains before,\\nI saw a strange moss that shone with light.",
+   "constraints": "max_slot=54;lines<=1",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "64",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4ae6f8c9cedd",
+   "class": "record",
+   "jp": "以前{1A}北の山すそを旅した時にな\\n{1A}光に輝く{1A}コケを見たことがあるが\\n{1A}あれは{1A}なんだったのか？",
+   "jp_show": "以前 北の山すそを旅した時にな\\n 光に輝く コケを見たことがあるが\\n あれは なんだったのか？",
+   "old_en": "When I traveled the foot of the northern mountains before,\\nI saw a moss that shone with light,\\nbut what was that?",
+   "constraints": "max_slot=56",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "71",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56"
+   }
+  }
+ ]
+}

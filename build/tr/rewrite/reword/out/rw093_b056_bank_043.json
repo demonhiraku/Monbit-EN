@@ -1,0 +1,34 @@
+{
+ "batch_id": "rw093_b056_bank_043",
+ "fingerprint": "a6856cea1ffd1794",
+ "units": {
+  "u_b4ed1a3828f8": {
+   "old": "Thank you so much. Now the darkness is gone, and light will fill the world again.\\n{1E}The people will regain their courage, and the villages and towns can be rebuilt. Now, look outside.",
+   "new": "Thank you so much. The darkness is gone and light fills the world again.\\n{1E}People will regain courage, and towns and villages can be rebuilt. Now look out.",
+   "round": 2
+  },
+  "u_6ae15987b102": {
+   "old": "@M raised the Great Priest's Sword high into the sky.",
+   "new": "@M held the Great Priest's Sword up high.",
+   "round": 2
+  },
+  "u_2e08edf7a978": {
+   "old": "The Great Priest's Sword shone with God's glory. \\n \\n",
+   "new": "God's glory lit the Great Priest's Sword. \\n \\n",
+   "round": 3
+  },
+  "u_a235989fe476": {
+   "old": "Now the Great Priest's Sword has received the power of the [15] Stone Idols and gained life as a sacred sword.",
+   "new": "The Great Priest's Sword now holds the [15] Idols' power, a living holy sword.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_3efcba82117c": {
+   "old": "The Great Priest's Sword was filled with sacred power from the guardian Stone Idol.",
+   "draft": "The guardian Idol breathed sacred power into PriestSW",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

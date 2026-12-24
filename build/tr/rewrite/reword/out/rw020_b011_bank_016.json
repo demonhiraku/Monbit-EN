@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw020_b011_bank_016",
+ "fingerprint": "e0e40d0f0fe3ec05",
+ "units": {
+  "u_04359a4a95ca": {
+   "old": "@[10] (Spirit Water)\\nWater that houses a spirit and quenches the flames of an evil curse",
+   "new": "@[10] (Spirit Water)\\nWater with a spirit that quenches evil curse flames",
+   "round": 1
+  },
+  "u_a44f5fc44baf": {
+   "old": "@[10] (Dented Pot)\\nAn old pot that's no longer any use",
+   "new": "@[10] (Dented Pot)\\nAn old pot that's now useless",
+   "round": 1
+  },
+  "u_081927f768c1": {
+   "old": "@[10] (@[12])\\nCarrying it luckily draws monsters to you, so you gain EXP in battle",
+   "new": "@[10] (@[12])\\nLuckily, carrying it draws monsters, so you gain EXP in battle",
+   "round": 1
+  },
+  "u_e74c46922a82": {
+   "old": "@[10] (@[12])\\nMoss medicine that restores [11][16][10] HP when used on a wounded body",
+   "new": "@[10] (@[12])\\nMoss medicine that heals [11][16][10] HP on a wounded body",
+   "round": 1
+  },
+  "u_27e510f1d315": {
+   "old": "When equipped and you cast magic,\\nyour MP may recover a little",
+   "new": "Equipped, casting magic may\\nrecover a little MP",
+   "round": 1
+  },
+  "u_7732f84176c4": {
+   "old": "When equipped and you take a hit,\\nyour HP may recover a little",
+   "new": "When equipped, taking a hit\\nmay restore a little HP",
+   "round": 1
+  },
+  "u_02f95dc54603": {
+   "old": "Strong vs. fire, lightning, and ice magic",
+   "new": "Strong vs. fire, lightning and ice magic",
+   "round": 1
+  },
+  "u_d0f361e2156a": {
+   "old": "Strong vs. formic acid",
+   "new": "Formic-proof",
+   "round": "fix"
+  }
+ },
+ "unfit": {}
+}

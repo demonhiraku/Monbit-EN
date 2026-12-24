@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw024_b015_bank_016",
+ "source_batch": "b015_bank_016",
+ "scene": "bank_016",
+ "names": "(none)",
+ "fingerprint": "685d1a5059a6174c",
+ "rows": [
+  {
+   "unit_id": "u_070ddc5e91b1",
+   "class": "ui-string",
+   "jp": "むてきのけん",
+   "jp_show": "むてきのけん",
+   "old_en": "Invincible Sword",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "13",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "113",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  }
+ ]
+}

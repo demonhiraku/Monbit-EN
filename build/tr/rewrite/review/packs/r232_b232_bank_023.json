@@ -1,0 +1,27 @@
+{
+ "batch_id": "r232_b232_bank_023",
+ "names": "海神のツノ = Sea Horn (short: SeaHorn)",
+ "rows": [
+  {
+   "unit_id": "u_c9f349bfdd6f",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\n海よ静まれと祈りつつ{1A}海神のツノを\\n海へ{1A}投げ入れた",
+   "jp_show": "@Qは\\n海よ静まれと祈りつつ 海神のツノを\\n海へ 投げ入れた",
+   "en": "@Q prayed \"Sea, be still\" and threw the Sea Horn in."
+  },
+  {
+   "unit_id": "u_3a920eb387cf",
+   "class": "markerless-plain",
+   "jp": "すると…{1A}ふしぎなことに\\n島をかこむ渦が{1A}静まりだした\\nそして{1A}渦は消え去った",
+   "jp_show": "すると… ふしぎなことに\\n島をかこむ渦が 静まりだした\\nそして 渦は消え去った",
+   "en": "Then... strangely, the whirlpool around the island calmed. Then it vanished."
+  },
+  {
+   "unit_id": "u_fb9ea5de8559",
+   "class": "markerless-plain",
+   "jp": "しかし{1A}＠Ｑは\\n死んでいる",
+   "jp_show": "しかし @Qは\\n死んでいる",
+   "en": "But @Q is dead."
+  }
+ ]
+}

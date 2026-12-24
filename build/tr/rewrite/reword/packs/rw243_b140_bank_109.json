@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw243_b140_bank_109",
+ "source_batch": "b140_bank_109",
+ "scene": "bank_109",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪王ブール = Buul; 邪帝ギール = Gheel; オンアダ = Onada; 怪しい男 = ShadyGuy; 石像 = Stone Idol (short: Idol); セイドン = Seidon; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "8bc53bfef1fae321",
+ "rows": [
+  {
+   "unit_id": "u_6393c272ccd2",
+   "class": "dialogue",
+   "jp": "ほーら{1A}やっぱり\\n{1A}ぼくの{1A}言った通り\\n{1A}セイドンが{1A}助けてくれたろ{1B}\\n{1E}ね{1A}あっちに見える\\n{1A}氷の城に{1A}行くのかい？\\n{1A}だったら…\\n{1E}気をつけてね\\n{1A}何か{1A}わながあるような\\n{1A}気が{1A}するんだよ{1A}ぼく",
+   "jp_show": "ほーら やっぱり\\n ぼくの 言った通り\\n セイドンが 助けてくれたろ \\n{1E}ね あっちに見える\\n 氷の城に 行くのかい？\\n だったら…\\n{1E}気をつけてね\\n 何か わながあるような\\n 気が するんだよ ぼく",
+   "old_en": "See, just as\\n I said,\\n Seidon helped us out! \\n{1E}Hey, are you going to\\n that ice castle you can see over there?\\n If so... \\n{1E}Be careful, okay?\\n I've got a feeling\\n there's some kind of trap.",
+   "constraints": "max_slot=111;lines<=1",
+   "fit": {
+    "src": "111",
+    "enc_bytes": "121",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=111;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_719c484bff59",
+   "class": "dialogue",
+   "jp": "やっぱり\\n{1A}ぼくの{1A}予感が\\n{1A}当ったね{1B}",
+   "jp_show": "やっぱり\\n ぼくの 予感が\\n 当ったね",
+   "old_en": "Just as I thought,\\n my premonition\\n came true.",
+   "constraints": "max_slot=23;lines<=3",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "27",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4e33024920b6",
+   "class": "dialogue",
+   "jp": "ぼくたち\\n{1A}どうなっちゃうんだろう？\\n{1A}でもね…",
+   "jp_show": "ぼくたち\\n どうなっちゃうんだろう？\\n でもね…",
+   "old_en": "What's going\\n to happen to us?\\n But you know...",
+   "constraints": "max_slot=25;lines<=3",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "31",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c2f0b5724950",
+   "class": "dialogue",
+   "jp": "ぼくの予感は\\n{1A}よく{1A}当るんだよ{1B}\\n{1A}最近…\\n{1E}何か{1A}村に\\n{1A}よくないことが\\n{1A}おこる{1A}気がするんだ…",
+   "jp_show": "ぼくの予感は\\n よく 当るんだよ \\n 最近…\\n{1E}何か 村に\\n よくないことが\\n おこる 気がするんだ…",
+   "old_en": "My premonitions\\n often come true. \\n Lately... \\n{1E}I feel like something bad\\n is going to happen\\n in the village...",
+   "constraints": "max_slot=61;lines<=6",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "68",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_a72ad748f099",
+   "class": "dialogue",
+   "jp": "邪帝ギールは\\n{1A}モンビットの{1A}·15·つの印を\\n{1A}·15·人の邪王に{1A}分け与えたとか…",
+   "jp_show": "邪帝ギールは\\n モンビットの [15]つの印を\\n [15]人の邪王に 分け与えたとか…",
+   "old_en": "They say Evil Emperor Gheel\\n divided the [15] Monbit seals\\n among [15] Evil Kings...",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "51",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw098_b060_bank_048",
+ "fingerprint": "ebad525871ddfd6b",
+ "units": {
+  "u_300d3a9ab75c": {
+   "old": "You're the one who\\n saved our village, right?\\n Thank you.",
+   "new": "You saved our village,\\n didn't you? Thank you.",
+   "round": 1
+  },
+  "u_99c9c633413c": {
+   "old": "You look like the one\\n who saved our village.\\n Those ears of yours, big sister.",
+   "new": "You're like the one\\n who saved our village.\\n Your ears, big sister.",
+   "round": 2
+  },
+  "u_a51f475726fd": {
+   "old": "Thank you so much.\\n I'll never forget\\n Great Priest @M's kindness.",
+   "new": "Thank you.\\n I'll never forget\\n Great Priest @M's help.",
+   "round": 2
+  },
+  "u_388319cc9145": {
+   "old": "Thank you so much.\\n Thanks to you, the village is saved.\\n We can live in peace now.",
+   "new": "Thank you.\\nThanks to you, the village is saved.\\nWe can live at ease.",
+   "round": 2
+  },
+  "u_3205516de9bc": {
+   "old": "The Vine Rope is a strange rope\\n that stretches out smoothly.\\n It's the village's treasure.",
+   "new": "Vine Rope is an odd rope,\\nstretching smoothly,\\nthe village's treasure.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

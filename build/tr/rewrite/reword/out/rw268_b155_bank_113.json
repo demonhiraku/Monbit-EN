@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw268_b155_bank_113",
+ "fingerprint": "9d144b427c038071",
+ "units": {
+  "u_ac08c9e7d868": {
+   "old": "The Ice Tent in the item bag\\ncould not withstand the warmth\\nand melted away.",
+   "new": "The Ice Tent in the bag\\ncouldn't bear the heat\\nand so it melted.",
+   "round": 2
+  },
+  "u_26a857de3998": {
+   "old": "Now, quickly!\\nEnshrine the Stone Idol\\non the pedestal.",
+   "new": "Hurry now!\\nSet the Stone Idol\\non the pedestal.",
+   "round": 2
+  },
+  "u_e94dbec968d1": {
+   "old": "Oh, joy!\\nSeeing a person puts my heart at ease.\\nActually, we are in trouble.",
+   "new": "Oh, joy!\\nMeeting someone is a relief.\\nIn fact, we're in trouble.",
+   "round": 2
+  },
+  "u_83ccb2050c83": {
+   "old": "This shrine is a sacred place where the\\nStone Idol of the guardian deity is enshrined.\\n{1E}Since long ago, the Stone Idol has been\\na precious image of the god that protects\\nthe great nature of Amerirand.\\n{1E}Never again will we let it fall into\\nthe hands of the evil one.",
+   "new": "This shrine is sacred ground for the guardian\\ndeity's Stone Idol rests.\\n{1E}Since long ago, this precious god's image\\nhas guarded Amerirand's great nature.\\n{1E}We'll never again let the evil one\\ntake it.",
+   "round": 2
+  },
+  "u_a70c80c17318": {
+   "old": "The Stone Idol of the guardian deity of\\nAmerirand was stolen from us, you see.\\n{1E}An evil one named Kugutuba came and\\nforcibly carried it off...\\n{1E}That is why the continent has now turned\\ninto this world of ice.\\n{1E}Looking closely, you seem to be a very\\ncourageous person. You look just like\\nthe Monbit.\\n{1E}I beg of you. Could you please take back\\nthe Stone Idol from Kugutuba...?\\n{1E}If the Stone Idol is not enshrined on this\\naltar, the continent will be shut in ice\\nforever, and the people will be in dire trouble.\\n{1E}Kugutuba must surely be hiding in the\\nnorthern cave. Please, hear my plea.",
+   "new": "Amerirand's guardian Stone Idol was stolen from us, you see.\\n{1E}An evil one named Kugutuba came and took it by force...\\n{1E}That's why the continent is now such an icy world.\\n{1E}Looking closely, you seem very brave. You look just like the Monbit.\\n{1E}I beg you. Could you please take the Stone Idol back from Kugutuba...?\\n{1E}If the Stone Idol isn't enshrined on this altar, the continent will stay locked in ice forever, and the people will be in dire trouble.\\n{1E}Kugutuba must surely be hiding in the northern cave. Please, hear my plea.",
+   "round": 2
+  },
+  "u_4ecd4d8be079": {
+   "old": "Thank you very much indeed.\\nThat strength, that courage... as I thought,\\nyou are of the Monbit.\\n{1E}How can I ever thank you enough...\\nNow, please go outside and see.\\n{1E}Right now, spring is about to visit Amerirand.\\n{1E}And it will revive as a beautiful green\\ncontinent, just as before.",
+   "new": "Thank you very much.\\nThat power, that courage... as I thought,\\nyou are of the Monbit.\\n{1E}How can I thank you enough...\\nNow, please go out and see.\\n{1E}Right now, spring is about to come to Amerirand.\\n{1E}And it will revive as a beautiful green\\ncontinent, as it once was.",
+   "round": 2
+  },
+  "u_0ab0a51d8250": {
+   "old": "Huh? Power for the Great Priest's Sword...\\nOh, then please, do not hesitate to stand\\nbefore the Stone Idol.\\n{1E}The warmth of the rich nature guarded by\\nthe Stone Idol of Amerirand will surely\\nshare its power with that sword.",
+   "new": "Huh? Power for the Great Priest's Sword...\\nOh, then please stand before the Stone Idol.\\n{1E}Amerirand's Stone Idol guards rich nature;\\nits warmth surely lends power to that sword.",
+   "round": 2
+  },
+  "u_3325547d8846": {
+   "old": "Oh, joy! Seeing a person puts my heart at ease.\\nWe were in trouble, having had the Stone Idol stolen.\\n{1E}Oh, o-o-oh! Th-that is...\\n{1E}Is this not the Stone Idol of the guardian\\ndeity of Amerirand...?\\n{1E}How wonderful, how wonderful!\\nUgh, uuuu...\\n{1E}Oops, I must not cry. Now, now, please.\\n{1E}As quickly as possible, enshrine the Stone Idol\\non that pedestal.\\n{1E}The power of the guardian deity's Stone Idol\\nwill melt the snow and ice of Amerirand.\\n{1E}And once again spring's green will spread\\nand give the people the warmth of the earth.",
+   "new": "Oh, joy! Seeing someone is a relief. We were troubled after the Stone Idol was taken. {1E}Oh, o-o-oh! Th-that is... {1E}Is this Amerirand's guardian deity's Idol...? {1E}How wonderful, how wonderful! Ugh, uuuu... {1E}Oops, I mustn't cry. Please, go on. {1E}Quickly enshrine the Idol on that pedestal. {1E}The power of the guardian deity's Idol will melt Amerirand's snow and ice. {1E}And spring's green will spread again and give people the warm earth's warmth.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

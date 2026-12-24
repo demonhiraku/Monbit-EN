@@ -1,0 +1,35 @@
+{
+ "batch_id": "b208_bank_187",
+ "ok": true,
+ "units": {
+  "u_5e0e81ef924f": {
+   "faithful": "Zo[14]dine!{1E} Welcome to the hot spring inn.\\n A night is @[10] gold. Will you stay?\\n",
+   "final": "Zo[14]dine!{1E} Welcome to the hot spring inn.\\n A night costs @[10] gold. Stay?\\n"
+  },
+  "u_359cbbf73d6a": {
+   "faithful": "Sorry, but you don't have enough money.",
+   "final": "Sorry, you don't have enough money."
+  },
+  "u_78fe48661bf9": {
+   "faithful": "Then that will be @[10] gold.\\n Please relax and enjoy your stay.",
+   "final": "That will be @[10] gold.\\n Please relax and enjoy your stay."
+  },
+  "u_59ea6bbdc26b": {
+   "faithful": "Well then, take care.\\n Please continue your journey.",
+   "final": "Well then, take care.\\n Please enjoy the rest of your journey."
+  },
+  "u_ac0296069ea1": {
+   "faithful": "@[10], correct? \\n Is that all right?",
+   "final": "@[10], right? \\n Is that okay?"
+  },
+  "u_9dbbafad3de5": {
+   "faithful": "When you withdraw, there is a storage fee of [11][10]G.\\n Is that all right?\\n",
+   "final": "Withdrawals cost a storage fee of [11][10]G.\\n Is that okay?\\n"
+  },
+  "u_5227025db08d": {
+   "faithful": "Here you are, then. I have received the storage fee of\\n @[12]G.",
+   "final": "Here you are. I've received the storage fee of\\n @[12]G."
+  }
+ },
+ "bad": {}
+}

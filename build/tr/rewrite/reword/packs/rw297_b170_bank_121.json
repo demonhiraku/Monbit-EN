@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw297_b170_bank_121",
+ "source_batch": "b170_bank_121",
+ "scene": "bank_121",
+ "names": "邪王ビング = Bing; 石像 = Stone Idol (short: Idol); バニール = Banir; ランス = Reims; 邪王 = Evil King",
+ "fingerprint": "1c9b923b2fe841ae",
+ "rows": [
+  {
+   "unit_id": "u_eeb732fe50ae",
+   "class": "dialogue",
+   "jp": "やはり{1A}あの湖の城には\\n{1A}魔女が{1A}住んでおるんじゃ…\\n{1A}\\n{1E}昔より{1A}魔女は\\n{1A}男たちの心を奪い\\n{1A}人形のように{1A}操るというが\\n{1E}村の男たちも{1A}みんな\\n{1A}ああ…なんて\\n{1A}なんて{1A}悲しいことじゃろう",
+   "jp_show": "やはり あの湖の城には\\n 魔女が 住んでおるんじゃ…\\n \\n{1E}昔より 魔女は\\n 男たちの心を奪い\\n 人形のように 操るというが\\n{1E}村の男たちも みんな\\n ああ…なんて\\n なんて 悲しいことじゃろう",
+   "old_en": "So a witch really does live\\n in that castle on the lake...\\n \\n{1E}They say witches have always stolen men's hearts\\n and worked them like puppets.\\n{1E}All the men of the village too...\\n Oh... what a\\n what a sad thing this is.",
+   "constraints": "max_slot=116;lines<=9",
+   "fit": {
+    "src": "116",
+    "enc_bytes": "130",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=116;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_7c98eb2f4954",
+   "class": "dialogue",
+   "jp": "すいませんけど\\n{1A}ごえんりょしてね\\n{1A}ねえ{1A}あなたぁん{1B}",
+   "jp_show": "すいませんけど\\n ごえんりょしてね\\n ねえ あなたぁん",
+   "old_en": "Sorry, but\\n please hold off on that.\\n Come on, dear.",
+   "constraints": "max_slot=28;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "31",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_28d12a0b4778",
+   "class": "dialogue",
+   "jp": "旅の方{1A}せっかく\\n{1A}ランスの村へ{1A}いらしたのに\\n{1A}村は…{1A}村は…{1A}ううう\\n{1E}男たちは\\n{1A}邪悪の城へ{1A}戦いに出たまま\\n{1A}ついに未だ…{1A}うっううう",
+   "jp_show": "旅の方 せっかく\\n ランスの村へ いらしたのに\\n 村は… 村は… ううう\\n{1E}男たちは\\n 邪悪の城へ 戦いに出たまま\\n ついに未だ… うっううう",
+   "old_en": "Traveler, you came all this way\\n to Reims village, and yet\\n the village... the village... uuu.\\n{1E}The men marched off to fight\\n at the castle of evil, and still\\n they have not... uu uuu.",
+   "constraints": "max_slot=86;lines<=6",
+   "fit": {
+    "src": "86",
+    "enc_bytes": "117",
+    "overflow_bytes": "31",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=86;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_0b864d8bf40d",
+   "class": "dialogue",
+   "jp": "へへへ{1A}悪いね\\n{1A}久しぶりに{1A}女房に会えたもんでね\\n{1A}出てって{1A}もらえるかね{1B}？",
+   "jp_show": "へへへ 悪いね\\n 久しぶりに 女房に会えたもんでね\\n 出てって もらえるかね ？",
+   "old_en": "Heh heh, sorry.\\n First time I've seen my wife in ages.\\n Mind leaving us be?",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "48",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4e01a37f9e34",
+   "class": "dialogue",
+   "jp": "バニールの町の名が\\n{1A}＠Ｍの町に{1A}変ったってな\\n{1A}その名こそは…\\n{1E}隠されているようだが\\n{1A}あなたのことでは…{1A}ないのかね？\\n{1A}おれは{1A}そう思うがな、",
+   "jp_show": "バニールの町の名が\\n @Mの町に 変ったってな\\n その名こそは…\\n{1E}隠されているようだが\\n あなたのことでは… ないのかね？\\n おれは そう思うがな、",
+   "old_en": "They say Banir town's name\\n changed to @M town.\\n That name itself is...\\n{1E}it seems to be hidden, but\\n isn't it... about you?\\n That's what I think, anyway.",
+   "constraints": "max_slot=86;lines<=6",
+   "fit": {
+    "src": "86",
+    "enc_bytes": "98",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "6",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=86;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_dfc821daa16e",
+   "class": "dialogue",
+   "jp": "バニールの町が{1A}復興したらしいな\\n{1A}なんと{1A}地中に\\n{1A}埋れていたんだそうだぜ",
+   "jp_show": "バニールの町が 復興したらしいな\\n なんと 地中に\\n 埋れていたんだそうだぜ",
+   "old_en": "Banir town has been rebuilt, I hear.\\n They say it was buried\\n underground, of all things.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "56",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3f52e7e98670",
+   "class": "dialogue",
+   "jp": "石像のほこらは\\n{1A}東の湖に\\n{1A}ありますわ…ああ…\\n{1E}これ以上{1A}とても旅の方と\\n{1A}お話する気には\\n{1A}なれません…{1A}ああ…",
+   "jp_show": "石像のほこらは\\n 東の湖に\\n ありますわ…ああ…\\n{1E}これ以上 とても旅の方と\\n お話する気には\\n なれません… ああ…",
+   "old_en": "The shrine of the Stone Idol\\n is at the lake\\n to the east... ahh...\\n{1E}I can't bring myself\\n to talk with a traveler\\n any more than this... ahh...",
+   "constraints": "max_slot=73;lines<=6",
+   "fit": {
+    "src": "73",
+    "enc_bytes": "88",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=73;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_443cb5ef2ac1",
+   "class": "dialogue",
+   "jp": "くそー{1B}{1A}くそ{1A}くっそー{1B}\\n{1A}うちの父ちゃんの仇\\n{1A}城の魔物は{1A}ぼくが倒すぞっ{1B}",
+   "jp_show": "くそー くそ くっそー \\n うちの父ちゃんの仇\\n 城の魔物は ぼくが倒すぞっ",
+   "old_en": "Damn... damn... daaamn!\\n I'll avenge my dad.\\n I'll defeat the castle's monsters!",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "53",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  }
+ ]
+}

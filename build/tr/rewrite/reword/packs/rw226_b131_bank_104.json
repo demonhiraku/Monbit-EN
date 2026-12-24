@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw226_b131_bank_104",
+ "source_batch": "b131_bank_104",
+ "scene": "bank_104",
+ "names": "強力ハンマー = Power Hammer (short: PwrHamr); ムラサキ真珠 = Purple Pearl (short: PurPearl); 星の髪飾り = Star Hairpin (short: Star Pin); 星の盾 = Star Shield (short: StarSH); 鋼鉄の鎧 = Steel Armor (short: SteelML)",
+ "fingerprint": "6305928144f50086",
+ "rows": [
+  {
+   "unit_id": "u_1cfe087f3558",
+   "class": "dialogue",
+   "jp": "この先少し沖に出て{1A}南へ行くとね\\n{1A}昔{1A}ムラサキ真珠のとれた島がね\\n{1A}あるって{1B}{1A}今でもとれるのかな？",
+   "jp_show": "この先少し沖に出て 南へ行くとね\\n 昔 ムラサキ真珠のとれた島がね\\n あるって 今でもとれるのかな？",
+   "old_en": "Go a bit offshore from here and head south,\\nand there's an island where Purple Pearl was once found.\\nI wonder if they still find them there?",
+   "constraints": "max_slot=62;lines<=3",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "91",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=62;jp_lines=3"
+   }
+  }
+ ]
+}

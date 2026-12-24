@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw405_b252_bank_167",
+ "source_batch": "b252_bank_167",
+ "scene": "bank_167",
+ "names": "(none)",
+ "fingerprint": "a7964ee3f63e432b",
+ "rows": [
+  {
+   "unit_id": "u_c55b2251b0f3",
+   "class": "markerless-plain",
+   "jp": "協力\\n{1A}{1A}{1A}{1A}{1A}バナナグローブスタジオ",
+   "jp_show": "協力\\n バナナグローブスタジオ",
+   "old_en": "Cooperation\\n Banana Grove Studio",
+   "constraints": "max_slot=21",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "23",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "138",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21"
+   }
+  }
+ ]
+}

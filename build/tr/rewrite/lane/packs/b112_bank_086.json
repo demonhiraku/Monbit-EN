@@ -1,0 +1,117 @@
+{
+ "batch_id": "b112_bank_086",
+ "scene": "bank_086",
+ "prev": [
+  {
+   "unit_id": "u_ed04fd1a2bb3",
+   "jp": "この町は 最高よ \\n 人はみな とても親切だし\\n 品物は なんでも安いのよ"
+  },
+  {
+   "unit_id": "u_8d486e928e15",
+   "jp": "水晶のナイフ（すいしょうのないふ）\\n装備すると 攻撃力が\\n[12][15]ポイントあがる"
+  }
+ ],
+ "next": [],
+ "names": "ブーメラン = Boomerang (short: Bmrng); 水晶のナイフ = Crystal Knife (short: Crystal); フープの玉 = Hoop Gem; 鉄仮面 = Iron Mask (short: IronMk); 魔法の玉 = Magic Orb (short: MagicOrb); 月のベール = Moon Veil; 星のナイフ = Star Knife (short: StarKnife); 星の盾 = Star Shield (short: StarSH); 鋼鉄の斧 = Steel Axe (short: SteelAX); 翼のドレス = Winged Dress (short: Wing)",
+ "rows": [
+  {
+   "unit_id": "u_662c618d57dd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=59",
+   "jp": "ブーメラン（ぶーめらん）\\n装備すると{1A}遠・近の敵それぞれに\\n対して{1A}攻撃力が·12··12·ポイントあがる",
+   "jp_show": "ブーメラン（ぶーめらん）\\n装備すると 遠・近の敵それぞれに\\n対して 攻撃力が[12][12]ポイントあがる",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_37b56bd2de0a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=42",
+   "jp": "星のナイフ（ほしのないふ）\\n装備すると{1A}攻撃力が\\n·13··15·ポイントあがる",
+   "jp_show": "星のナイフ（ほしのないふ）\\n装備すると 攻撃力が\\n[13][15]ポイントあがる",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_3243b32ba39e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=43",
+   "jp": "鋼鉄の斧（はがねのおの）\\n装備すると{1A}攻撃力が\\n·14··15·ポイントあがる",
+   "jp_show": "鋼鉄の斧（はがねのおの）\\n装備すると 攻撃力が\\n[14][15]ポイントあがる",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_34c767cccb85",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=13;lines<=3",
+   "jp": "何をみたいのかね？\\n{1A}\\n",
+   "jp_show": "何をみたいのかね？\\n \\n",
+   "legacy_len": 12
+  },
+  {
+   "unit_id": "u_cd6326cfcb5f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=73",
+   "jp": "フープの玉（ふーぷのたま）\\n行ったことのある村や町へ\\n瞬時に移動できる魔法の玉\\nいつまでも{1A}使うことができる{1B}\\n{1A}\\n{1A}",
+   "jp_show": "フープの玉（ふーぷのたま）\\n行ったことのある村や町へ\\n瞬時に移動できる魔法の玉\\nいつまでも 使うことができる \\n \\n",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_0c77f30be718",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "どうです{1A}この町\\n{1A}気に入ったんじゃ{1A}ありませんか？\\n{1A}旅などやめて{1A}お住みなさいな{1B}",
+   "jp_show": "どうです この町\\n 気に入ったんじゃ ありませんか？\\n 旅などやめて お住みなさいな",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_3ed508fd7b1a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=42",
+   "jp": "月のベール（つきのべーる）\\n装備すると{1A}防御力が\\n·12··10·ポイントあがる",
+   "jp_show": "月のベール（つきのべーる）\\n装備すると 防御力が\\n[12][10]ポイントあがる",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_85007f49dbe2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=43",
+   "jp": "翼のドレス（つばさのどれす）\\n装備すると{1A}防御力が\\n·13··17·ポイントあがる",
+   "jp_show": "翼のドレス（つばさのどれす）\\n装備すると 防御力が\\n[13][17]ポイントあがる",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_463217f328a9",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "鉄仮面（てっかめん）\\n装備すると{1A}防御力が\\n·12··10·ポイントあがる",
+   "jp_show": "鉄仮面（てっかめん）\\n装備すると 防御力が\\n[12][10]ポイントあがる",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_26856e39ea0c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "星の盾（ほしのたて）\\n装備すると{1A}防御力が\\n·13··12·ポイントあがる",
+   "jp_show": "星の盾（ほしのたて）\\n装備すると 防御力が\\n[13][12]ポイントあがる",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_abcfea91c4c1",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=22",
+   "jp": "＠·10·は{1A}魔法が\\n使えるようになった{1B}",
+   "jp_show": "@[10]は 魔法が\\n使えるようになった",
+   "legacy_len": 30
+  }
+ ]
+}

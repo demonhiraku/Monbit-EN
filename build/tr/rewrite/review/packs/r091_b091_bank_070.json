@@ -1,0 +1,111 @@
+{
+ "batch_id": "r091_b091_bank_070",
+ "names": "カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; 邪王バーブ = Baab; ブラキール = Brakeel; 邪帝ギール = Gheel; 影の戦士 = Shadow; 大神官の剣 = Great Priest's Sword (short: PriestSW); 石像 = Stone Idol (short: Idol); アゼス = Azes; アルマ = Alma; ポロッサ = Porossa; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_145bcf20f99a",
+   "class": "record",
+   "jp": "旅の少年が{1A}話しかけてきた{1B}\\n{1A}\\n{1A}",
+   "jp_show": "旅の少年が 話しかけてきた \\n \\n",
+   "en": "A traveling boy spoke to you. \\n \\n"
+  },
+  {
+   "unit_id": "u_d2fa8b428731",
+   "class": "dialogue",
+   "jp": "おい{1B}{1A}＠Ｍよ\\n{1A}ちょっと{1A}聞いてほしいことが\\n{1A}あるんだ{1B}\\n{1E}実は{1A}ぼくは…いえ{1A}私は\\n{1A}あなたと同じ\\n{1A}モンビット族の者です\\n{1E}モンビット族の王女\\n{1A}＠Ｑと{1A}いいます\\n{1A}だまっていて{1A}ごめんなさい\\n{1E}私は{1A}あなたのお父さまの大神官に\\n{1A}助けていただき{1A}うばに育てられ\\n{1A}シーアランドに{1A}隠れていました\\n{1E}ですが{1A}うわさで{1A}ユーアランドや\\n{1A}カリアランドを{1A}救った方がいると\\n{1A}聞いて{1A}もしやと思ったのです",
+   "jp_show": "おい @Mよ\\n ちょっと 聞いてほしいことが\\n あるんだ \\n{1E}実は ぼくは…いえ 私は\\n あなたと同じ\\n モンビット族の者です\\n{1E}モンビット族の王女\\n @Qと いいます\\n だまっていて ごめんなさい\\n{1E}私は あなたのお父さまの大神官に\\n 助けていただき うばに育てられ\\n シーアランドに 隠れていました\\n{1E}ですが うわさで ユーアランドや\\n カリアランドを 救った方がいると\\n 聞いて もしやと思ったのです",
+   "en": "Hey, @M.\\n There's something I want to tell you. \\n{1E}Actually, I... no, I am\\n a Monbit, just like you.\\n{1E}My name is @Q,\\n princess of the Monbit.\\n I'm sorry for hiding it.\\n{1E}Your father, the Great Priest,\\n saved me. My nurse raised me\\n and hid me in Sealand.\\n{1E}But I heard a rumor that someone\\n had saved Yourland and Karialand,\\n and I wondered if it was you."
+  },
+  {
+   "unit_id": "u_757a2a2cf10d",
+   "class": "dialogue",
+   "jp": "本当に{1A}その方が{1A}うわさ通りの\\n{1A}勇気のある方であったなら\\n{1A}私の力になってくれるはず{1B}",
+   "jp_show": "本当に その方が うわさ通りの\\n 勇気のある方であったなら\\n 私の力になってくれるはず",
+   "en": "If that person really has the courage\\n the rumors tell of,\\n they should help me."
+  },
+  {
+   "unit_id": "u_2006a928ef07",
+   "class": "dialogue",
+   "jp": "そう思い{1A}うばの止めるのも聞かず\\n{1A}一日でも早く会わなければと\\n{1A}私も{1A}旅に出たのです",
+   "jp_show": "そう思い うばの止めるのも聞かず\\n 一日でも早く会わなければと\\n 私も 旅に出たのです",
+   "en": "Thinking that, I ignored my nurse's protests\\n and set out myself, so I could\\n meet you a day sooner."
+  },
+  {
+   "unit_id": "u_031e1d8107e3",
+   "class": "dialogue",
+   "jp": "それが{1A}同じモンビット族の\\n{1A}しかも{1A}大神官のむすこどのと知り\\n{1A}おどろきました{1B}{1A}ですが…もし",
+   "jp_show": "それが 同じモンビット族の\\n しかも 大神官のむすこどのと知り\\n おどろきました ですが…もし",
+   "en": "I was shocked to learn it was a Monbit\\n and the Great Priest's son, too. But... if"
+  },
+  {
+   "unit_id": "u_42d8c9074936",
+   "class": "dialogue",
+   "jp": "勇気や力が{1A}うわさ通りでなければ\\n{1A}私の力となって{1A}ギールを倒すなど\\n{1A}とても無理なことです\\n{1E}それで{1A}身分を明さずに\\n{1A}ここまで{1A}ついて来たのです{1A}でも\\n{1A}あなたは{1A}とても勇気のある方{1B}\\n{1E}邪帝ギールは{1A}モンビット族の…\\n{1A}いや{1A}世界の人びと{1A}皆の敵です{1B}\\n{1A}私の力に{1A}なってください…いえ\\n{1E}私を{1A}ぜひ旅の仲間にしてください\\n{1A}王家の魔法を使って{1A}あなたや\\n{1A}ドラゴンを{1A}助けられましょう{1B}\\n{1E}私の住んでいた{1A}アルマの村まで\\n{1A}行っていただけますか？{1A}うばに\\n{1A}あいさつを{1A}したいのです\\n{1E}アルマの村は{1A}ほこらのずっと東\\n{1A}私も{1A}したくをととのえなければ…\\n{1A}さあ{1B}{1A}行きましょう{1B}",
+   "jp_show": "勇気や力が うわさ通りでなければ\\n 私の力となって ギールを倒すなど\\n とても無理なことです\\n{1E}それで 身分を明さずに\\n ここまで ついて来たのです でも\\n あなたは とても勇気のある方 \\n{1E}邪帝ギールは モンビット族の…\\n いや 世界の人びと 皆の敵です \\n 私の力に なってください…いえ\\n{1E}私を ぜひ旅の仲間にしてください\\n 王家の魔法を使って あなたや\\n ドラゴンを 助けられましょう \\n{1E}私の住んでいた アルマの村まで\\n 行っていただけますか？ うばに\\n あいさつを したいのです\\n{1E}アルマの村は ほこらのずっと東\\n 私も したくをととのえなければ…\\n さあ 行きましょう",
+   "en": "If your courage and strength aren't as rumored,\\nyou couldn't help me beat Gheel\\nat all.\\n{1E}So I came here hiding\\nwho I am. But you're truly\\nbrave.\\n{1E}Evil Emperor Gheel is the Monbit's enemy...\\nno, the enemy of all the world's people.\\nPlease lend me your strength... no,\\n{1E}please let me travel with you.\\nWith royal magic, I can help\\nyou and the dragon.\\n{1E}Will you go to Alma Village where I lived?\\nI want to greet my nurse.\\n{1E}Alma Village is far east of the shrine.\\nI must ready my things too...\\nCome, let's go."
+  },
+  {
+   "unit_id": "u_8af4ebd560ba",
+   "class": "dialogue",
+   "jp": "平和の神殿は{1A}砂漠の中に\\n{1A}その姿を隠されたものと\\n{1A}聞いてます\\n{1E}大神官の剣の力が{1A}復活した時\\n{1A}きっと{1A}あなたの前に\\n{1A}神殿が{1A}その姿を現しましょう",
+   "jp_show": "平和の神殿は 砂漠の中に\\n その姿を隠されたものと\\n 聞いてます\\n{1E}大神官の剣の力が 復活した時\\n きっと あなたの前に\\n 神殿が その姿を現しましょう",
+   "en": "I hear the Temple of Peace\\n hides itself in the desert.\\n{1E}When the Great Priest's Sword's power returns,\\n the temple will surely show itself\\n before you."
+  },
+  {
+   "unit_id": "u_981650d0e769",
+   "class": "dialogue",
+   "jp": "よくぞ{1A}来てくださいました\\n{1A}や{1B}？{1A}その剣は{1A}大神官の剣{1B}\\n{1A}ははあ…{1A}わかりました",
+   "jp_show": "よくぞ 来てくださいました\\n や ？ その剣は 大神官の剣 \\n ははあ… わかりました",
+   "en": "Welcome, you have come.\\n Oh? That sword is the Great Priest's Sword.\\n Aha... I see."
+  },
+  {
+   "unit_id": "u_d5cad965f622",
+   "class": "dialogue",
+   "jp": "シーアランドの石像は{1A}水の守り神\\n{1A}清らかなる水の精霊の力を\\n{1A}剣に授けてくれましょう\\n{1E}あなたが{1A}水の汚れを清めたのです\\n{1A}きっと{1A}求めに応じ{1A}石像も\\n{1A}答えてくださるはずです{1B}",
+   "jp_show": "シーアランドの石像は 水の守り神\\n 清らかなる水の精霊の力を\\n 剣に授けてくれましょう\\n{1E}あなたが 水の汚れを清めたのです\\n きっと 求めに応じ 石像も\\n 答えてくださるはずです",
+   "en": "The Stone Idol of Sealand is the guardian of water.\\n It will bestow the power of the pure water spirit\\n upon your sword.\\n{1E}You have cleansed the water's filth.\\n Surely the Stone Idol will answer\\n your request."
+  },
+  {
+   "unit_id": "u_abc1df34e068",
+   "class": "dialogue",
+   "jp": "それぞれの国に{1A}神の石像があり\\n{1A}私たちの世界を{1A}守っているのです\\n{1A}\\n{1E}また{1A}石像が奪われては\\n{1A}＠Ｍどのに{1A}申しわけがない\\n{1A}みんなで守りつづけていきます{1B}",
+   "jp_show": "それぞれの国に 神の石像があり\\n 私たちの世界を 守っているのです\\n \\n{1E}また 石像が奪われては\\n @Mどのに 申しわけがない\\n みんなで守りつづけていきます",
+   "en": "Each land has a Stone Idol of God,\\n and they guard our world.\\n \\n{1E}If one were taken again,\\n I couldn't face @M.\\n We'll all keep guarding them."
+  },
+  {
+   "unit_id": "u_2943b02754bd",
+   "class": "dialogue",
+   "jp": "おお{1A}正にそれこそは{1A}石像では{1B}\\n{1A}ありがとうございます\\n{1A}さあどうぞ{1B}{1A}石像を台座に{1B}",
+   "jp_show": "おお 正にそれこそは 石像では \\n ありがとうございます\\n さあどうぞ 石像を台座に",
+   "en": "Oh, that is indeed the Stone Idol!\\n Thank you so much.\\n Now then, please place the Stone Idol on the pedestal."
+  },
+  {
+   "unit_id": "u_020f4a2fe09f",
+   "class": "dialogue",
+   "jp": "シーアランドの石像は{1A}水の守り神\\n{1A}汚れた水は{1A}きよらかにすみ\\n{1A}死の海は{1A}青く輝きましょう{1B}\\n{1E}さあ{1A}外に出て{1A}ごらんください{1B}\\n{1A}＠Ｍどのの{1A}勇気と力によって\\n{1A}今{1A}よみがえるこの世界を{1B}",
+   "jp_show": "シーアランドの石像は 水の守り神\\n 汚れた水は きよらかにすみ\\n 死の海は 青く輝きましょう \\n{1E}さあ 外に出て ごらんください \\n @Mどのの 勇気と力によって\\n 今 よみがえるこの世界を",
+   "en": "The Stone Idol of Sealand is the guardian of water.\\n The fouled water will be made pure,\\n and the Sea of Death will shine blue.\\n{1E}Now, go outside and see.\\n By the courage and strength of @M,\\n this world is now reborn."
+  },
+  {
+   "unit_id": "u_6e4f570d075e",
+   "class": "dialogue",
+   "jp": "町の人々を{1A}救っていただき\\n{1A}ありがとう{1A}ございました\\n{1A}しかし{1A}水は汚れたままなのです\\n{1E}邪王バーブを倒し{1A}石像を取り戻し\\n{1A}この台座に{1A}安置しないことには\\n{1A}死の海はきれいになりません{1B}\\n{1E}どうか{1A}あなたの持つ\\n{1A}大神官の知恵と{1A}ドラゴンの力で\\n{1A}石像を{1A}手に入れてください{1B}",
+   "jp_show": "町の人々を 救っていただき\\n ありがとう ございました\\n しかし 水は汚れたままなのです\\n{1E}邪王バーブを倒し 石像を取り戻し\\n この台座に 安置しないことには\\n 死の海はきれいになりません \\n{1E}どうか あなたの持つ\\n 大神官の知恵と ドラゴンの力で\\n 石像を 手に入れてください",
+   "en": "Thank you for saving the townspeople.\\n However, the water is still fouled.\\n{1E}Unless you defeat the Evil King Baab, recover the Stone Idol,\\n and enshrine it on this pedestal,\\n the Sea of Death will not be cleansed. \\n{1E}Please, with the wisdom of the Great Priest\\n and the power of the dragon that you hold,\\n obtain the Stone Idol."
+  },
+  {
+   "unit_id": "u_c64e829cb022",
+   "class": "record",
+   "jp": "や{1B}{1A}あなたを包む{1A}そのオーラは\\n{1A}伝えきく{1A}アゼスどのと同じ\\n{1A}影の戦士を持てる者のオーラ{1B}",
+   "jp_show": "や あなたを包む そのオーラは\\n 伝えきく アゼスどのと同じ\\n 影の戦士を持てる者のオーラ",
+   "en": "Oh, your aura is just like\\n Azes's, as I was told: the aura\\n of one who bears Shadow."
+  },
+  {
+   "unit_id": "u_6149f44d0e18",
+   "class": "dialogue",
+   "jp": "そうですか…{1A}アゼスどのが…{1B}\\n{1A}モンビット族の{1A}大神官ならばこそ\\n{1A}その能力も{1A}生かせましょう{1B}",
+   "jp_show": "そうですか… アゼスどのが… \\n モンビット族の 大神官ならばこそ\\n その能力も 生かせましょう",
+   "en": "I see... Azes...\\n As the Monbit's Great Priest,\\n you can make use of that ability too."
+  }
+ ]
+}

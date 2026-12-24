@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw081_b049_bank_036",
+ "fingerprint": "19f38e6f8a008137",
+ "units": {
+  "u_9bd5aff2b816": {
+   "old": "Oh, welcome, son of the Monbit Great Priest. My divination told me you would come.",
+   "new": "Welcome, son of the Monbit Great Priest. My divination said you would come.",
+   "round": 1
+  },
+  "u_2bd951b048e2": {
+   "old": "Danda Ring\\nA magic ring that lets you escape to the surface in an instant from inside towers or deep in caves.",
+   "new": "Danda Ring\\nA magic ring that instantly escapes to the surface from towers or deep caves.",
+   "round": 1
+  },
+  "u_0858e78f78c4": {
+   "old": "The old man who lives at the edge of the village is a diviner. He also has an animal called a Tap.",
+   "new": "The old man at the village edge is a diviner. He keeps a Tap animal too.",
+   "round": 2
+  },
+  "u_d7ae56ce65a7": {
+   "old": "At this rate, the whole world will surely be destroyed by Gheel and his army of evil.\\n{1E}First, we must find Evil King Ero and defeat him. But now that the light has been stolen from us...\\n{1E}My divination requires light. If the light, if the light shines on the world once more, I will be able to divine where Ero is.",
+   "new": "At this rate, Gheel and his evil army will surely destroy the whole world.\\n{1E}First, we must find Evil King Ero and defeat him. But the light has been taken...\\n{1E}My divination needs light. If the light, if the light shines on the world again, I can divine where Ero is.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

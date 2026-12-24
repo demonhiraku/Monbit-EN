@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw309_b176_bank_123",
+ "fingerprint": "d2adabeecc25b35c",
+ "units": {
+  "u_6ab2b6217d14": {
+   "old": "Riding a dragon and flying across the continent...\\nHow nice. I'm so envious.",
+   "new": "A dragon to fly the continent on...\\nHow nice. I envy that.",
+   "round": 2
+  },
+  "u_6248c832c339": {
+   "old": "I hear Ena loves to sing, but I've never seen her sing in public.\\nI wonder if there's a reason.",
+   "new": "Ena likes to sing, I hear, but I've never seen her do it in public.\\nI wonder why.",
+   "round": 2
+  },
+  "u_4aa8576923b8": {
+   "old": "No one could ever enter the tower where Gheel lives.\\n{1E}A powerful evil barrier, raised by Gheel's Psi, surrounds the tower.\\n{1E}The only one in the world who could break it is that Anti... Anti-Evil...\\n\\n{1E}I've forgotten the name, but only that one could.",
+   "new": "Nobody could ever get into the tower where Gheel lives.\\n{1E}A strong evil barrier, made by Gheel's Psi, rings the tower.\\n{1E}The only one in the world who could break it's that Anti... Anti-Evil...\\n\\n{1E}I forgot the name, but only that one could.",
+   "round": 2
+  },
+  "u_a13770be2290": {
+   "old": "Oh, that cute animal is...? Pupu, so it's Pupu.\\nAnd you'd give it to me...?",
+   "new": "Oh, that cute animal...?\\nPupu-so it's Pupu.\\nYou'd give it to me...?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

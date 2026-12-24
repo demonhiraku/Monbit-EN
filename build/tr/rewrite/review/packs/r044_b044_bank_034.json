@@ -1,0 +1,76 @@
+{
+ "batch_id": "r044_b044_bank_034",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_9f5f9db38fea",
+   "class": "dialogue",
+   "jp": "＠·10·ですね{1B}\\n{1A}それで{1A}いいですか？\\n{1A}",
+   "jp_show": "@[10]ですね \\n それで いいですか？\\n",
+   "en": "@[10], right? \\n Is that okay?\\n"
+  },
+  {
+   "unit_id": "u_29288ec2edf3",
+   "class": "dialogue",
+   "jp": "引きだす時に{1A}あずかり代として\\n{1A}·11··10·ゴールド{1A}いただきますが\\n{1A}いいですか？\\n{1A}",
+   "jp_show": "引きだす時に あずかり代として\\n [11][10]ゴールド いただきますが\\n いいですか？\\n",
+   "en": "Taking it out costs [11][10] gold in storage fees.\\n Is that okay?\\n"
+  },
+  {
+   "unit_id": "u_13a15665fa53",
+   "class": "dialogue",
+   "jp": "すいませんが{1A}蔵がいっぱいで\\n{1A}あずかれません{1B}\\n{1A}また{1A}ご利用ください{1B}",
+   "jp_show": "すいませんが 蔵がいっぱいで\\n あずかれません \\n また ご利用ください",
+   "en": "Sorry, storage is full,\\n so we can't hold it. \\n Please come back."
+  },
+  {
+   "unit_id": "u_c4e0332af78f",
+   "class": "dialogue",
+   "jp": "うっ{1B}{1A}お客さん\\n{1A}悪いけど{1A}それは{1A}ちょっと…\\n{1A}また{1A}ご利用ください{1B}",
+   "jp_show": "うっ お客さん\\n 悪いけど それは ちょっと…\\n また ご利用ください",
+   "en": "Uh, sorry, customer,\\n that's a bit...\\n Please come again."
+  },
+  {
+   "unit_id": "u_b952374b5fc2",
+   "class": "dialogue",
+   "jp": "どれを\\n{1A}お返ししましょうか？",
+   "jp_show": "どれを\\n お返ししましょうか？",
+   "en": "Which one\\n shall we return?"
+  },
+  {
+   "unit_id": "u_25e80dd2849d",
+   "class": "dialogue",
+   "jp": "どなたがこれを\\n{1A}持つのかね？",
+   "jp_show": "どなたがこれを\\n 持つのかね？",
+   "en": "Who will\\n carry this?"
+  },
+  {
+   "unit_id": "u_5767a919835f",
+   "class": "dialogue",
+   "jp": "＠·11·さんは持ち物が\\n{1A}いっぱいですね{1B}",
+   "jp_show": "@[11]さんは持ち物が\\n いっぱいですね",
+   "en": "@[11]'s pack is\\n full, it seems."
+  },
+  {
+   "unit_id": "u_5a4602a5a349",
+   "class": "dialogue",
+   "jp": "では{1A}どうぞ{1B}{1A}あずかり代を\\n{1A}＠·12·ゴールドいただきました{1B}",
+   "jp_show": "では どうぞ あずかり代を\\n @[12]ゴールドいただきました",
+   "en": "Here you go. We took\\n @[12] gold as the storage fee."
+  },
+  {
+   "unit_id": "u_8af7e70737a3",
+   "class": "dialogue",
+   "jp": "お客さん{1A}お金がたりない\\n{1A}ようですね{1B}",
+   "jp_show": "お客さん お金がたりない\\n ようですね",
+   "en": "Customer, you don't\\n seem to have enough money."
+  },
+  {
+   "unit_id": "u_4bd6001e2986",
+   "class": "dialogue",
+   "jp": "あずかり屋さんて{1A}便利よね{1B}",
+   "jp_show": "あずかり屋さんて 便利よね",
+   "en": "Storage shops sure are handy."
+  }
+ ]
+}

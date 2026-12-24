@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw300_b172_bank_122",
+ "fingerprint": "cbc02f4ebd58c6b6",
+ "units": {
+  "u_6d0753eefc78": {
+   "old": "Do you know of the eerie castle\\n in the lake west of the Stone Idol's shrine?\\n{1E}They say it belongs to Evil King Bing,\\n who serves Evil Emperor Gheel.\\n \\n{1E}I hear Bing secretly holds\\n one of the Monbit seals,\\n Aus's seal.",
+   "new": "Know the eerie castle in the lake\\n west of the Stone Idol's shrine?\\n{1E}They say it's Evil King Bing's,\\n who serves Evil Emperor Gheel.\\n \\n{1E}I hear Bing hides one Monbit seal:\\n Aus's seal.",
+   "round": 2
+  },
+  "u_e1604bf86e53": {
+   "old": "In Reims village too, the men are back,\\n and the women must be overjoyed.\\n It really is wonderful.\\n{1E}Still, whoever rescued the men\\n from Bing must have\\n tremendous courage.",
+   "new": "In Reims village, the men are back,\\n and the women must be glad.\\n How wonderful.\\n{1E}Still, whoever saved the men\\n from Bing must be very brave.",
+   "round": 2
+  },
+  "u_984abb1bb5a0": {
+   "old": "As long as the Stone Idol is safe,\\n the continent will never be\\n invaded by the evil curse.",
+   "new": "While the Stone Idol stays safe,\\n the evil curse can't\\n invade the continent.",
+   "round": 2
+  },
+  "u_6a64900168cb": {
+   "old": "Thank goodness.\\n The lake is clean again.\\n We wondered what would become of us.",
+   "new": "Thank goodness.\\n The lake's clean again.\\n We feared the worst.",
+   "round": 2
+  },
+  "u_445efacc0dc5": {
+   "old": "Long ago, on the island in the western bay,\\n they say you could find\\n a rare Purple Pearl.",
+   "new": "They say a rare PurPearl\\nwas found on a west bay\\nisland long ago.",
+   "round": 2
+  },
+  "u_77dab0f05296": {
+   "old": "Evil King Bing\\n uses dark arts that steal people's hearts.\\n If only we had the Aurora Mirror...\\n{1E}That Aurora Mirror\\n is near the north entrance of the cave\\n where Spider was...\\n{1E}I hear the village chief of Beran village\\n has it, though.\\n \\n{1E}Evil Emperor Gheel has cast\\n an evil barrier over his castle\\n and fortified its defenses, they say...\\n{1E}No matter what you use,\\n you cannot break through\\n and enter it...",
+   "new": "Evil King Bing\\n uses dark arts to steal hearts.\\n If only we had the Aurora Mirror...\\n{1E}That Aurora Mirror\\n is near the north cave entrance,\\n where Spider was...\\n{1E}I hear Beran's village chief\\n has it, though.\\n \\n{1E}Evil Emperor Gheel cast\\n an evil barrier on his castle\\n and fortified its defenses, they say...\\n{1E}Whatever you use,\\n you can't break in...",
+   "round": 2
+  },
+  "u_725f6677d1b3": {
+   "old": "Evil Emperor Gheel has cast\\n an evil barrier over his castle\\n and fortified its defenses, they say...\\n{1E}No matter what you use,\\n you cannot break through\\n and enter it.",
+   "new": "Evil Emperor Gheel set\\nan evil barrier on his castle\\nand firmed its defenses, they say...\\n{1E}No item works;\\nyou can't get in.",
+   "round": 2
+  },
+  "u_bd9ceca326f8": {
+   "old": "Whoa, you crossed the lake?\\n Welcome to Tark village.\\n It's been ages since I met an outsider.",
+   "new": "You crossed the lake?!\\nWelcome to Tark village.\\nI met no outsider in ages.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

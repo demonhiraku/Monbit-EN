@@ -1,0 +1,83 @@
+{
+ "batch_id": "r112_b112_bank_086",
+ "names": "ブーメラン = Boomerang (short: Bmrng); 水晶のナイフ = Crystal Knife (short: Crystal); フープの玉 = Hoop Gem; 鉄仮面 = Iron Mask (short: IronMk); 魔法の玉 = Magic Orb (short: MagicOrb); 月のベール = Moon Veil; 星のナイフ = Star Knife (short: StarKnife); 星の盾 = Star Shield (short: StarSH); 鋼鉄の斧 = Steel Axe (short: SteelAX); 翼のドレス = Winged Dress (short: Wing)",
+ "rows": [
+  {
+   "unit_id": "u_662c618d57dd",
+   "class": "markerless-plain",
+   "jp": "ブーメラン（ぶーめらん）\\n装備すると{1A}遠・近の敵それぞれに\\n対して{1A}攻撃力が·12··12·ポイントあがる",
+   "jp_show": "ブーメラン（ぶーめらん）\\n装備すると 遠・近の敵それぞれに\\n対して 攻撃力が[12][12]ポイントあがる",
+   "en": "Boomerang\\nEquip: Attack +[12][12] against\\nboth far and near enemies."
+  },
+  {
+   "unit_id": "u_37b56bd2de0a",
+   "class": "markerless-plain",
+   "jp": "星のナイフ（ほしのないふ）\\n装備すると{1A}攻撃力が\\n·13··15·ポイントあがる",
+   "jp_show": "星のナイフ（ほしのないふ）\\n装備すると 攻撃力が\\n[13][15]ポイントあがる",
+   "en": "Star Knife\\nEquip: Attack +[13][15]"
+  },
+  {
+   "unit_id": "u_3243b32ba39e",
+   "class": "markerless-plain",
+   "jp": "鋼鉄の斧（はがねのおの）\\n装備すると{1A}攻撃力が\\n·14··15·ポイントあがる",
+   "jp_show": "鋼鉄の斧（はがねのおの）\\n装備すると 攻撃力が\\n[14][15]ポイントあがる",
+   "en": "Steel Axe\\nEquip: Attack +[14][15]"
+  },
+  {
+   "unit_id": "u_34c767cccb85",
+   "class": "dialogue",
+   "jp": "何をみたいのかね？\\n{1A}\\n",
+   "jp_show": "何をみたいのかね？\\n \\n",
+   "en": "Whatcha want to see?"
+  },
+  {
+   "unit_id": "u_cd6326cfcb5f",
+   "class": "markerless-plain",
+   "jp": "フープの玉（ふーぷのたま）\\n行ったことのある村や町へ\\n瞬時に移動できる魔法の玉\\nいつまでも{1A}使うことができる{1B}\\n{1A}\\n{1A}",
+   "jp_show": "フープの玉（ふーぷのたま）\\n行ったことのある村や町へ\\n瞬時に移動できる魔法の玉\\nいつまでも 使うことができる \\n \\n",
+   "en": "Hoop Gem\\nA magic gem that instantly moves you\\nto any village or town you have visited.\\nIt can be used forever."
+  },
+  {
+   "unit_id": "u_0c77f30be718",
+   "class": "dialogue",
+   "jp": "どうです{1A}この町\\n{1A}気に入ったんじゃ{1A}ありませんか？\\n{1A}旅などやめて{1A}お住みなさいな{1B}",
+   "jp_show": "どうです この町\\n 気に入ったんじゃ ありませんか？\\n 旅などやめて お住みなさいな",
+   "en": "How do you like this town?\\n Don't you find it pleasing?\\n Give up traveling and live here."
+  },
+  {
+   "unit_id": "u_3ed508fd7b1a",
+   "class": "markerless-plain",
+   "jp": "月のベール（つきのべーる）\\n装備すると{1A}防御力が\\n·12··10·ポイントあがる",
+   "jp_show": "月のベール（つきのべーる）\\n装備すると 防御力が\\n[12][10]ポイントあがる",
+   "en": "Moon Veil\\nEquip: Defense +[12][10]"
+  },
+  {
+   "unit_id": "u_85007f49dbe2",
+   "class": "markerless-plain",
+   "jp": "翼のドレス（つばさのどれす）\\n装備すると{1A}防御力が\\n·13··17·ポイントあがる",
+   "jp_show": "翼のドレス（つばさのどれす）\\n装備すると 防御力が\\n[13][17]ポイントあがる",
+   "en": "Winged Dress\\nEquip: Defense +[13][17]"
+  },
+  {
+   "unit_id": "u_463217f328a9",
+   "class": "markerless-plain",
+   "jp": "鉄仮面（てっかめん）\\n装備すると{1A}防御力が\\n·12··10·ポイントあがる",
+   "jp_show": "鉄仮面（てっかめん）\\n装備すると 防御力が\\n[12][10]ポイントあがる",
+   "en": "Iron Mask\\nEquip: Defense +[12][10]"
+  },
+  {
+   "unit_id": "u_26856e39ea0c",
+   "class": "markerless-plain",
+   "jp": "星の盾（ほしのたて）\\n装備すると{1A}防御力が\\n·13··12·ポイントあがる",
+   "jp_show": "星の盾（ほしのたて）\\n装備すると 防御力が\\n[13][12]ポイントあがる",
+   "en": "Star Shield\\nEquip: Defense +[13][12]"
+  },
+  {
+   "unit_id": "u_abcfea91c4c1",
+   "class": "record",
+   "jp": "＠·10·は{1A}魔法が\\n使えるようになった{1B}",
+   "jp_show": "@[10]は 魔法が\\n使えるようになった",
+   "en": "@[10] can\\nuse magic now."
+  }
+ ]
+}

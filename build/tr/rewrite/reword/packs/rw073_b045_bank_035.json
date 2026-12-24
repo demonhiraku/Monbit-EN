@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw073_b045_bank_035",
+ "source_batch": "b045_bank_035",
+ "scene": "bank_035",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; 邪王エロー = Ero; ギャダ = Gyada; 光のつゆ草 = Dewgrass; 進化のコケ = Evolution Moss (short: EvoMoss); フープの輪 = Hoop Ring; ハス舟の種 = Lotus Seed (short: LotusSd); 石像 = Stone Idol (short: Idol); ドイル = Doyle; エーデン = Eden; カバチ = Kabachi; マール = Marl; ランダ = Randa; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "4a36ceae33117f02",
+ "rows": [
+  {
+   "unit_id": "u_edf24f87af13",
+   "class": "dialogue",
+   "jp": "フープの輪っての{1A}知ってるかい？\\n{1A}旅先で{1A}困ったら{1A}使うといいや\\n{1A}望みの所へ{1A}戻れるんだ{1B}",
+   "jp_show": "フープの輪っての 知ってるかい？\\n 旅先で 困ったら 使うといいや\\n 望みの所へ 戻れるんだ",
+   "old_en": "Know about the Hoop Ring?\\n If you're in trouble on the road, use it.\\n It takes you back to where you want to go.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "70",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_258671d14786",
+   "class": "dialogue",
+   "jp": "ここは{1A}ランダの村よ\\n{1A}ところで{1A}旅の方…\\n{1A}\\n{1E}フープの輪って{1A}ご存知？\\n{1A}それを使うと{1A}たちどころに\\n{1A}村や町へ{1A}帰れるそうよ{1B}",
+   "jp_show": "ここは ランダの村よ\\n ところで 旅の方…\\n \\n{1E}フープの輪って ご存知？\\n それを使うと たちどころに\\n 村や町へ 帰れるそうよ",
+   "old_en": "This is Randa village.\\n By the way, traveler...\\n \\n{1E}Do you know the Hoop Ring?\\n They say it takes you back to a village or town\\n in no time at all.",
+   "constraints": "max_slot=77;lines<=6",
+   "fit": {
+    "src": "77",
+    "enc_bytes": "89",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=77;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_49ecd3985fd3",
+   "class": "dialogue",
+   "jp": "エーデンの町は{1A}あいかわらず\\n{1A}にぎやからしいね\\n{1A}やっぱり平和は{1A}ありがたいやね{1B}",
+   "jp_show": "エーデンの町は あいかわらず\\n にぎやからしいね\\n やっぱり平和は ありがたいやね",
+   "old_en": "Eden town is as lively as ever, I hear.\\n Peace really is something to be thankful for.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "51",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_83aa39f9746a",
+   "class": "dialogue",
+   "jp": "良かったなあ{1A}石像が元にもどって\\n{1A}おかげで{1A}みんな勇気づけられて\\n{1A}元気に{1A}働いてるよ{1B}\\n{1E}エーデンの町や{1A}北のドイルの村も\\n{1A}すっかり{1A}復興して{1A}人や店も増え\\n{1A}けっこう{1A}にぎやかになったってよ",
+   "jp_show": "良かったなあ 石像が元にもどって\\n おかげで みんな勇気づけられて\\n 元気に 働いてるよ \\n{1E}エーデンの町や 北のドイルの村も\\n すっかり 復興して 人や店も増え\\n けっこう にぎやかになったってよ",
+   "old_en": "What a relief, the Stone Idol is back to normal.\\n Thanks to that, everyone is encouraged\\n and working hard.\\n{1E}Eden town and Doyle village in the north\\n have been fully rebuilt, with more people and shops,\\n and I hear they're quite lively now.",
+   "constraints": "max_slot=116;lines<=1",
+   "fit": {
+    "src": "116",
+    "enc_bytes": "156",
+    "overflow_bytes": "40",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "12",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=116;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a656ae07eadd",
+   "class": "dialogue",
+   "jp": "たいへんな事に{1A}なっちまったなあ\\n{1A}エーデンの町や{1A}ドイルの村は\\n{1A}コマ要塞に{1A}ひどくやられたってね",
+   "jp_show": "たいへんな事に なっちまったなあ\\n エーデンの町や ドイルの村は\\n コマ要塞に ひどくやられたってね",
+   "old_en": "This has turned into a real mess, huh?\\n I hear Eden town and Doyle village\\n got hit hard by Koma Fortress.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "68",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d481091ae308",
+   "class": "dialogue",
+   "jp": "ああ{1A}やっぱり{1A}光あふれる世界は\\n{1A}なんて{1A}すばらしいのでしょう\\n{1A}そう言えば{1A}ご存知かしら？\\n{1E}どこかの池にね\\n{1A}光を集めて成長し{1A}光以上の光を\\n{1A}輝かせるという植物があるそうよ\\n{1E}それはね{1A}光のつゆ草っていうの{1B}\\n{1A}光の戻った今{1A}池のほとりで\\n{1A}神秘的に{1A}輝いているはずよ",
+   "jp_show": "ああ やっぱり 光あふれる世界は\\n なんて すばらしいのでしょう\\n そう言えば ご存知かしら？\\n{1E}どこかの池にね\\n 光を集めて成長し 光以上の光を\\n 輝かせるという植物があるそうよ\\n{1E}それはね 光のつゆ草っていうの \\n 光の戻った今 池のほとりで\\n 神秘的に 輝いているはずよ",
+   "old_en": "Ah, a world overflowing with light really is\\n such a wonderful thing.\\n Speaking of which, did you know?\\n{1E}In some pond, they say there's a plant\\n that gathers light and grows, and shines with a light\\n greater than light itself.\\n{1E}It's called Dewgrass.\\n Now that the light has returned, it should be shining\\n mysteriously by the pond's edge.",
+   "constraints": "max_slot=166;lines<=9",
+   "fit": {
+    "src": "166",
+    "enc_bytes": "216",
+    "overflow_bytes": "50",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "15",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=166;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_3e467f0470dd",
+   "class": "dialogue",
+   "jp": "なんて{1A}ことでしょう{1B}\\n{1A}南のほこらの{1A}大切な守り神\\n{1A}石像が{1A}盗まれてしまうなんて{1B}\\n{1E}石像を{1A}取り返して\\n{1A}ほこらに{1A}安置しないことには\\n{1A}永久に{1A}光が戻ることはないわ{1B}",
+   "jp_show": "なんて ことでしょう \\n 南のほこらの 大切な守り神\\n 石像が 盗まれてしまうなんて \\n{1E}石像を 取り返して\\n ほこらに 安置しないことには\\n 永久に 光が戻ることはないわ",
+   "old_en": "What a thing to happen!\\n The precious guardian deity of the southern shrine,\\n the Stone Idol, has been stolen!\\n{1E}Unless we take back the Stone Idol\\n and enshrine it in the shrine,\\n the light will never return.",
+   "constraints": "max_slot=105;lines<=1",
+   "fit": {
+    "src": "105",
+    "enc_bytes": "133",
+    "overflow_bytes": "28",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=105;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a80fed568267",
+   "class": "dialogue",
+   "jp": "あなたは{1A}知っとりますかの\\n{1A}ハスの池の{1A}向こう岸に咲く\\n{1A}神秘の光のつゆ草の話をの\\n{1E}ハスの池を渡るにはの\\n{1A}舟が必要じゃろうの\\n{1A}ハス舟の種を使うと{1A}便利じゃろの",
+   "jp_show": "あなたは 知っとりますかの\\n ハスの池の 向こう岸に咲く\\n 神秘の光のつゆ草の話をの\\n{1E}ハスの池を渡るにはの\\n 舟が必要じゃろうの\\n ハス舟の種を使うと 便利じゃろの",
+   "old_en": "Do you know the tale\\n of the mysterious Dewgrass that blooms on the far shore\\n of the lotus pond?\\n{1E}To cross the lotus pond, you'll need a boat, won't you?\\n Using a Lotus Seed would be handy, wouldn't it?",
+   "constraints": "max_slot=103;lines<=6",
+   "fit": {
+    "src": "103",
+    "enc_bytes": "140",
+    "overflow_bytes": "37",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=103;jp_lines=6"
+   }
+  }
+ ]
+}

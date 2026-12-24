@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw119_b071_bank_054",
+ "source_batch": "b071_bank_054",
+ "scene": "bank_054",
+ "names": "邪帝ギール = Gheel; ドーラの実 = Dora Fruit (short: DoraFruit); ナーナ = Naana; トモホン = Tomohon; ヤンプ = Yamp; モンビット族 = Monbit",
+ "fingerprint": "8c7eceff81d9acf5",
+ "rows": [
+  {
+   "unit_id": "u_075b12711f3d",
+   "class": "dialogue",
+   "jp": "えへへ…{1A}ここだけの話だけど\\n{1A}谷向こうにいる{1A}ナーナちゃんて\\n{1A}とても{1A}かわいいんだ\\n{1E}あれ…？{1A}で{1A}でも{1A}君も\\n{1A}すっごく{1A}かわいいんだね\\n{1A}まいったな{1A}ドキドキドキ…",
+   "jp_show": "えへへ… ここだけの話だけど\\n 谷向こうにいる ナーナちゃんて\\n とても かわいいんだ\\n{1E}あれ…？ で でも 君も\\n すっごく かわいいんだね\\n まいったな ドキドキドキ…",
+   "old_en": "Heh heh... Just between us,\\n Naana across the valley\\n is really cute.\\n{1E}Huh...? B-but you're\\n super cute too!\\n Oh no, my heart's pounding, pounding...",
+   "constraints": "max_slot=93;lines<=6",
+   "fit": {
+    "src": "93",
+    "enc_bytes": "102",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=93;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_0271aed26f6f",
+   "class": "dialogue",
+   "jp": "えへへ…{1A}ここだけの話だけど\\n{1A}谷向こうにいる{1A}ナーナちゃんて\\n{1A}とても{1A}かわいいんだ\\n{1E}だからって{1A}会いに行くのは\\n{1A}やめといた方が{1A}いーぜ{1B}\\n{1A}\\n{1E}おいらみたいに{1A}カッコよくたって\\n{1A}ふられちゃうんだからね\\n{1A}君じゃ{1A}ぜーんぜん無理だよっ{1B}",
+   "jp_show": "えへへ… ここだけの話だけど\\n 谷向こうにいる ナーナちゃんて\\n とても かわいいんだ\\n{1E}だからって 会いに行くのは\\n やめといた方が いーぜ \\n \\n{1E}おいらみたいに カッコよくたって\\n ふられちゃうんだからね\\n 君じゃ ぜーんぜん無理だよっ",
+   "old_en": "Heh heh... Just between us,\\n Naana across the valley\\n is really cute.\\n{1E}But even so, you'd better\\n not go to see her.\\n \\n{1E}Even a cool guy like me\\n gets turned down, you know.\\n There's no way you could ever manage it!",
+   "constraints": "max_slot=132;lines<=1",
+   "fit": {
+    "src": "132",
+    "enc_bytes": "137",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=132;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_19f66ce4aa54",
+   "class": "dialogue",
+   "jp": "この世界を征服しようとしてる\\n{1A}邪帝ギールって{1A}どんな奴だろ？\\n{1A}きっと{1A}ママよりも恐いんだろうな",
+   "jp_show": "この世界を征服しようとしてる\\n 邪帝ギールって どんな奴だろ？\\n きっと ママよりも恐いんだろうな",
+   "old_en": "What kind of guy is Gheel, the Evil Emperor\\n who's trying to conquer this world?\\n He must be scarier than Mom.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "72",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5ed2365d3af1",
+   "class": "dialogue",
+   "jp": "うちの子ったら{1A}いくら言っても\\n{1A}ギールごっこなんて{1A}するんですの\\n{1A}今も{1A}叱ったばかりですのよ{1B}",
+   "jp_show": "うちの子ったら いくら言っても\\n ギールごっこなんて するんですの\\n 今も 叱ったばかりですのよ",
+   "old_en": "My child, no matter how much I tell him,\\n plays at being Gheel.\\n I've just scolded him for it again.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "64",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_dc9343203449",
+   "class": "dialogue",
+   "jp": "えがったー{1B}{1A}ふんとによ\\n{1A}橋が{1A}かかったで\\n{1A}村の行き来が{1A}できるでよー{1B}",
+   "jp_show": "えがったー ふんとによ\\n 橋が かかったで\\n 村の行き来が できるでよー",
+   "old_en": "Yay! Really and truly,\\n the bridge is built.\\n Now we can go back and forth to the village!",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "59",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_783f91bcdf1d",
+   "class": "dialogue",
+   "jp": "困っちまったよ\\n{1A}火山の噴火の時によお\\n{1A}おっきな地割れが{1A}できてよ\\n{1E}おかげで{1A}うちらの村は\\n{1A}南北まっぷたつよ{1B}\\n{1A}どーすんべな{1A}まったくよお",
+   "jp_show": "困っちまったよ\\n 火山の噴火の時によお\\n おっきな地割れが できてよ\\n{1E}おかげで うちらの村は\\n 南北まっぷたつよ \\n どーすんべな まったくよお",
+   "old_en": "We're in a fix.\\n When the volcano erupted,\\n a huge crack opened up.\\n{1E}Thanks to that, our village is\\n split clean in two, north and south.\\n What are we to do, honestly.",
+   "constraints": "max_slot=84;lines<=1",
+   "fit": {
+    "src": "84",
+    "enc_bytes": "110",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=84;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bc3f954e798e",
+   "class": "dialogue",
+   "jp": "私の名は{1A}ナーナです\\n{1A}ああ{1A}夢の王子さまにそっくりの\\n{1A}＠Ｍさまが{1A}忘れられないわ…",
+   "jp_show": "私の名は ナーナです\\n ああ 夢の王子さまにそっくりの\\n @Mさまが 忘れられないわ…",
+   "old_en": "My name is Naana.\\n Ah, I can't forget @M, who looks\\n just like the prince of my dreams...",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "62",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw146_b086_bank_067",
+ "source_batch": "b086_bank_067",
+ "scene": "bank_067",
+ "names": "鉄の鎧 = Iron Armor (short: IronML); 鉄の剣 = Iron Sword (short: IronSW); 鋼鉄の斧 = Steel Axe (short: SteelAX); エミー = Amy; トムス = Tomus",
+ "fingerprint": "eae251582bfaa06f",
+ "rows": [
+  {
+   "unit_id": "u_33159cff33b1",
+   "class": "dialogue",
+   "jp": "うん{1A}そうそう{1A}たしか…\\n{1A}東の方の{1A}トムスの村へ行った時\\n{1A}耳の長い女の子を{1A}見かけたわ{1B}",
+   "jp_show": "うん そうそう たしか…\\n 東の方の トムスの村へ行った時\\n 耳の長い女の子を 見かけたわ",
+   "old_en": "Yes, yes, that's right...\\nWhen I went east to Tomus's village,\\nI saw a girl with long ears.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "58",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_380a9bdeeada",
+   "class": "dialogue",
+   "jp": "もう{1A}あんなことしちゃだめよ\\n{1A}みんな{1A}心配してたんだから\\n{1A}気をつけて{1A}旅をするのよ",
+   "jp_show": "もう あんなことしちゃだめよ\\n みんな 心配してたんだから\\n 気をつけて 旅をするのよ",
+   "old_en": "Don't ever do that again.\\nEveryone was worried about you.\\nBe careful on your journey.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "54",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9ed839c38783",
+   "class": "markerless-plain",
+   "jp": "瞬時に移動できる{1A}魔法の輪",
+   "jp_show": "瞬時に移動できる 魔法の輪",
+   "old_en": "A magic ring that moves you instantly",
+   "constraints": "max_slot=20",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "24",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20"
+   }
+  },
+  {
+   "unit_id": "u_a956706cba77",
+   "class": "markerless-plain",
+   "jp": "鉄の剣（てつのけん）\\n装備すると{1A}攻撃力が\\n·14··13·ポイントあがる",
+   "jp_show": "鉄の剣（てつのけん）\\n装備すると 攻撃力が\\n[14][13]ポイントあがる",
+   "old_en": "Iron Sword\\nWhen equipped, attack power\\nrises by [14][13] points.",
+   "constraints": "max_slot=40",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "41",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40"
+   }
+  },
+  {
+   "unit_id": "u_f57a923a8479",
+   "class": "markerless-plain",
+   "jp": "鉄の鎧（てつのよろい）\\n装備すると{1A}防御力が\\n·14··15·ポイントあがる",
+   "jp_show": "鉄の鎧（てつのよろい）\\n装備すると 防御力が\\n[14][15]ポイントあがる",
+   "old_en": "Iron Armor\\nWhen equipped, defense power\\nrises by [14][15] points.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "43",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  }
+ ]
+}

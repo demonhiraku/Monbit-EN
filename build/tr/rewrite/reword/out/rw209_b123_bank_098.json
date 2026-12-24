@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw209_b123_bank_098",
+ "fingerprint": "d8c9366b0e2308e1",
+ "units": {
+  "u_e91b6b87be4d": {
+   "old": "Thank you! [11][10][10] gold, right? \\n Soak and warm up slowly.",
+   "new": "Thanks a lot! [11][10][10] gold, eh? \\n Warm up slowly.",
+   "round": 1
+  },
+  "u_5a2a91fa59a2": {
+   "old": "Hey, beyond this sea, \\n they say scary monsters swarm \\n everywhere. Scary, huh?",
+   "new": "Hey, past this sea, \\n they say scary monsters swarm \\n everywhere. Scary, huh?",
+   "round": 1
+  },
+  "u_3afbfddf1704": {
+   "old": "@M's fatigue is gone.",
+   "new": "@M has recovered.",
+   "round": 2
+  },
+  "u_077420b35143": {
+   "old": "@Q's fatigue is gone.",
+   "new": "@Q is rested now.",
+   "round": 2
+  },
+  "u_9f6070fa13c9": {
+   "old": "Oh? Ooooh, it's you? \\n I knew it was you. \\n Look, it's me, Rock. \\n{1E}I heard about the undersea hot spring on my travels. \\n Well now, hot springs are great. \\n They blow all the travel fatigue right away. \\n{1E}Really, thanks to you, \\n I can travel like this. \\n I'm just so happy. \\n{1E}I've been eating tasty moss and mud, you see. \\n I've gotten a little bigger again, haven't I? \\n Heh heh heh heh. \\n{1E}I plan to relax a bit more, then \\n travel on ahead. \\n You take care of yourself too. \\n{1E}Ah, that reminds me, the continent ahead, \\n they say it's been frozen solid in ice. \\n They're in terrible trouble, I hear. \\n{1E}Well, anyway, \\n if fate brings us together, let's meet again. \\n Well then, take care.",
+   "new": "Oh? Ooooh, it's you? \\n Knew it was you. \\n Look, it's me, Rock. \\n{1E}I heard of the undersea hot spring on my trip. \\n Hot springs are nice. \\n They blow away travel fatigue. \\n{1E}Thanks to you, \\n I can travel like this. \\n I'm happy. \\n{1E}I eat tasty moss and mud. \\n I got a bit bigger again, right? \\n Heh heh heh heh. \\n{1E}I'll relax a bit more, then \\n travel on ahead. \\n You take care too. \\n{1E}Ah, the continent ahead \\n is frozen in ice, they say. \\n They're in awful trouble, I hear. \\n{1E}Anyway, \\n if fate allows, we'll meet again. \\n Well then, take care.",
+   "round": 2
+  },
+  "u_8f35d4b6deb6": {
+   "old": "Phew, phew. \\n I got all dizzy! \\n Phew, phew, phew...",
+   "new": "Phew, phew.\\nI'm hot!\\nPhew, phew, phew...",
+   "round": 2
+  },
+  "u_5d77d2b9b1e8": {
+   "old": "In such a dangerous world, \\n a hot spring soak is about the only \\n pleasure left, eh?",
+   "new": "In this dangerous world, \\n a hot spring dip is the only \\n fun left, eh?",
+   "round": 2
+  },
+  "u_5255b9886feb": {
+   "old": "Mmm, ahh, what a deep sigh... \\n \"What a nice bath,\" you say? \\n Whew, hot springs feel so good.",
+   "new": "Mmm, ahh, sigh...\\nNice bath, you say?\\nWhew, hot springs feel great.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

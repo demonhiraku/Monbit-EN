@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw068_b043_bank_034",
+ "fingerprint": "67db1c85a516c072",
+ "units": {
+  "u_f7cd5faedab8": {
+   "old": "Welcome! \\n This is a weapon shop.\\n What can I do for you?",
+   "new": "Welcome! \\n This is a weapon shop.\\n What do you need?",
+   "round": 1
+  },
+  "u_7cb5982d702d": {
+   "old": "Stone Axe\\nWhen equipped, attack power\\nincreases by [11][18] points.",
+   "new": "Stone Axe\\nEquipped, attack power\\nrises by [11][18] points.",
+   "round": 1
+  },
+  "u_658efa8c4b9f": {
+   "old": "Hammer\\nWhen equipped, attack power\\nincreases by [12][12] points.",
+   "new": "Hammer\\nEquipped, attack power\\nrises by [12][12] points.",
+   "round": 1
+  },
+  "u_6a5297e9199a": {
+   "old": "Copper Sword\\nWhen equipped, attack power\\nincreases by [12][17] points.",
+   "new": "Copper Sword\\nEquipped, attack power\\nrises by [12][17] points.",
+   "round": 1
+  },
+  "u_49e607a887e4": {
+   "old": "Hello, welcome! \\n This is the storage shop. \\n What can I do for you?",
+   "new": "Hello, welcome! \\n This is the storage shop. \\n What do you need?",
+   "round": 1
+  },
+  "u_7cb4b58808cc": {
+   "old": "Anything else you'd like to use?",
+   "new": "Anything else you need?",
+   "round": 1
+  },
+  "u_022c3a179c2c": {
+   "old": "This is the storeroom where we keep\\n goods left in our care.",
+   "new": "This room stores goods\\nleft in our care.",
+   "round": 2
+  },
+  "u_5620b8d40a17": {
+   "old": "What would you like to see?\\n \\n",
+   "new": "You wish to see what?\\n \\n",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

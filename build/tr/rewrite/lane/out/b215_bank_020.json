@@ -1,0 +1,27 @@
+{
+ "batch_id": "b215_bank_020",
+ "ok": true,
+ "units": {
+  "u_3ad66b1823ab": {
+   "faithful": "@[10] used Psi. \\n",
+   "final": "@[10] used Psi. \\n"
+  },
+  "u_d7341720c146": {
+   "faithful": "@[10] read the writing on the signpost. \\n",
+   "final": "@[10] read the signpost. \\n"
+  },
+  "u_0ea954477d20": {
+   "faithful": "North: Maranze Village\\n East: Monbit Ruins\\n South: Impassable due to high mountains",
+   "final": "North: Maranze Village\\n East: Monbit Ruins\\n South: Blocked by high mountains"
+  },
+  "u_4e05a1e75045": {
+   "faithful": "@S struck the iceberg with Ice Bomber. Then... \\n",
+   "final": "@S hit the iceberg with Ice Bomber. Then... \\n"
+  },
+  "u_aabae63e2dd3": {
+   "faithful": "The iceberg shattered to pieces. \\nThe road leading inland has opened.",
+   "final": "The iceberg shattered. \\nThe road inland is now open."
+  }
+ },
+ "bad": {}
+}

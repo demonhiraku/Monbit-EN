@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw108_b066_bank_051",
+ "source_batch": "b066_bank_051",
+ "scene": "bank_051",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; つるのロープ = Vine Rope; トビー = Toby; モッコロ = Mokkoro; トルポノ = Torpono; モンビット族 = Monbit",
+ "fingerprint": "27aae32759947647",
+ "rows": [
+  {
+   "unit_id": "u_2d7c8b9da166",
+   "class": "dialogue",
+   "jp": "ほかのも\\n{1A}見てみ",
+   "jp_show": "ほかのも\\n 見てみ",
+   "old_en": "Look at the\\nothers too.",
+   "constraints": "max_slot=10;lines<=3",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "14",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "76",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=10;jp_lines=3"
+   }
+  }
+ ]
+}

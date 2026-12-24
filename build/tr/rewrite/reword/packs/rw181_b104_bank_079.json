@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw181_b104_bank_079",
+ "source_batch": "b104_bank_079",
+ "scene": "bank_079",
+ "names": "雪男 = Ape; エルパ = Elpa; モンビット族 = Monbit",
+ "fingerprint": "4439108dc3cd7fad",
+ "rows": [
+  {
+   "unit_id": "u_4df2118a4135",
+   "class": "dialogue",
+   "jp": "あては{1A}もう悪いことしません\\n{1A}ほんとは{1A}気の弱い雪男やねん\\n{1A}",
+   "jp_show": "あては もう悪いことしません\\n ほんとは 気の弱い雪男やねん\\n",
+   "old_en": "I won't do bad things anymore. Really, I'm a timid Ape.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "39",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d21a6f82c7ed",
+   "class": "record",
+   "jp": "＠·11·の{1A}ＭＰが\\n＠·12·ポイント回復した{1B}",
+   "jp_show": "@[11]の ＭＰが\\n@[12]ポイント回復した",
+   "old_en": "@[11]'s MP recovered by @[12] points.",
+   "constraints": "max_slot=25",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "26",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  }
+ ]
+}

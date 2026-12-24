@@ -1,0 +1,18 @@
+{
+ "batch_id": "b246_bank_134",
+ "scene": "bank_134",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_dcf7c7158dfe",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=19",
+   "jp": "呪いの目は{1A}＠·10·と＠·11·だった{1B}",
+   "jp_show": "呪いの目は @[10]と@[11]だった",
+   "legacy_len": 28
+  }
+ ]
+}

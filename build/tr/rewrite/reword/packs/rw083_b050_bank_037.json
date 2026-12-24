@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw083_b050_bank_037",
+ "source_batch": "b050_bank_037",
+ "scene": "bank_037",
+ "names": "カリアランド = Karialand; ベビードラゴン = Baby Dragon; 邪王エロー = Ero; 邪帝ギール = Gheel; ミルク = Milk; 石像 = Stone Idol (short: Idol); カバチ = Kabachi; マール = Marl; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "8978e9cdd9c42c0c",
+ "rows": [
+  {
+   "unit_id": "u_aac605a693d9",
+   "class": "markerless-plain",
+   "jp": "宝箱には＠·11·が\\n入っていた",
+   "jp_show": "宝箱には@[11]が\\n入っていた",
+   "old_en": "The treasure chest contained @[11].",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "22",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_8f619a00deb1",
+   "class": "dialogue",
+   "jp": "あたし{1A}ミルク大好き{1B}\\n{1A}ちょっと{1A}元気が出るような\\n{1A}気がしちゃうの{1B}\\n{1E}昔は{1A}ドラゴンの赤ちゃんも\\n{1A}お腹がすくと{1A}ミルクを飲んだって\\n{1A}聞いたことが{1A}あるわ",
+   "jp_show": "あたし ミルク大好き \\n ちょっと 元気が出るような\\n 気がしちゃうの \\n{1E}昔は ドラゴンの赤ちゃんも\\n お腹がすくと ミルクを飲んだって\\n 聞いたことが あるわ",
+   "old_en": "I love Milk. It kind of makes me feel a little more energetic.\\n{1E}I've heard that long ago, baby dragons drank Milk when they got hungry, too.",
+   "constraints": "max_slot=92;lines<=6",
+   "fit": {
+    "src": "92",
+    "enc_bytes": "98",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=92;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_3f3e0d3478f4",
+   "class": "dialogue",
+   "jp": "世界の国々には{1A}皆ひとつづつ\\n{1A}その国の平和を守る{1A}神の石像が\\n{1A}ほこらに{1A}安置されているんだ",
+   "jp_show": "世界の国々には 皆ひとつづつ\\n その国の平和を守る 神の石像が\\n ほこらに 安置されているんだ",
+   "old_en": "In every country of the world, one Stone Idol of the god that protects that country's peace is enshrined in a shrine.",
+   "constraints": "max_slot=61;lines<=3",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "78",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bbeee639608a",
+   "class": "dialogue",
+   "jp": "カバチの村の占い師さんだったら\\n{1A}暴れまわっている{1A}コマ要塞の\\n{1A}居場所が{1A}わかるかしら？でも…\\n{1E}それが{1A}わかったからって\\n{1A}邪王エローを{1A}誰が倒せるのかしら\\n{1A}今は{1A}モンビット族も{1A}いないし…",
+   "jp_show": "カバチの村の占い師さんだったら\\n 暴れまわっている コマ要塞の\\n 居場所が わかるかしら？でも…\\n{1E}それが わかったからって\\n 邪王エローを 誰が倒せるのかしら\\n 今は モンビット族も いないし…",
+   "old_en": "Maybe Kabachi Village's fortune-teller knows where the rampaging Koma Fortress is? But...\\n{1E}Even if we knew, who could defeat Evil King Ero?\\nAnd there are no Monbit left now...",
+   "constraints": "max_slot=115;lines<=6",
+   "fit": {
+    "src": "115",
+    "enc_bytes": "122",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "9",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=115;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_363f6c0a899f",
+   "class": "dialogue",
+   "jp": "北の方に{1A}とってもきれいな\\n{1A}ハスの池が{1A}あるんだってね\\n{1A}舟遊びを{1A}してみたいな、",
+   "jp_show": "北の方に とってもきれいな\\n ハスの池が あるんだってね\\n 舟遊びを してみたいな、",
+   "old_en": "They say there's a really pretty lotus pond to the north.\\nI'd like to go boating there.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "54",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e23f0b0b531c",
+   "class": "dialogue",
+   "jp": "村の近くの遺跡は{1A}古代より\\n{1A}モンビットの{1A}大神官様が\\n{1A}ドラゴンを誕生させし場所とか",
+   "jp_show": "村の近くの遺跡は 古代より\\n モンビットの 大神官様が\\n ドラゴンを誕生させし場所とか",
+   "old_en": "The ruins near the village are said to be the place where the Great Priest of the Monbit brought the dragon to life in ancient times.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "88",
+    "overflow_bytes": "31",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_30ec79883504",
+   "class": "dialogue",
+   "jp": "村の近くにあるような遺跡が\\n{1A}世界の{1A}国々にも\\n{1A}あるそうだ",
+   "jp_show": "村の近くにあるような遺跡が\\n 世界の 国々にも\\n あるそうだ",
+   "old_en": "Ruins like the one near the village are said to exist in countries all over the world.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "54",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_426d7fed630e",
+   "class": "markerless-plain",
+   "jp": "ミルク（みるく）\\nベビードラゴンの{1A}食料にもなる\\n牛の乳",
+   "jp_show": "ミルク（みるく）\\nベビードラゴンの 食料にもなる\\n牛の乳",
+   "old_en": "Milk\\nAlso serves as food for the Baby Dragon.\\nCow's milk.",
+   "constraints": "max_slot=34",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "40",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34"
+   }
+  }
+ ]
+}

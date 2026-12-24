@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw248_b143_bank_109",
+ "source_batch": "b143_bank_109",
+ "scene": "bank_109",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; 三日月の盾 = Crescent Shield (short: CrescentS); ドーラの実 = Dora Fruit (short: DoraFruit); 毛皮のマント = Fur Cape; 神火のランプ = Holy Fire Lamp (short: Holy Lamp); 鉄のボーガン = Iron Bowgun (short: Iron Xbow); 正義の盾 = Shield of Justice (short: JustSH); 鋼鉄の剣 = Steel Sword (short: SteelSW); セイドン = Seidon",
+ "fingerprint": "511406643f50b96d",
+ "rows": [
+  {
+   "unit_id": "u_6fc8f70b5fd1",
+   "class": "dialogue",
+   "jp": "いえねっ\\n{1A}タダとは{1A}言いやせんですよ\\n{1A}お礼は{1A}いたしますぜ{1B}",
+   "jp_show": "いえねっ\\n タダとは 言いやせんですよ\\n お礼は いたしますぜ",
+   "old_en": "Well, I'm not saying it's free, you know. I'll give you a thank-you gift.",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "48",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0c3b8c836214",
+   "class": "dialogue",
+   "jp": "そうそう{1B}\\n{1A}ドーラの実を{1A}知ってますかい？\\n{1A}それを{1A}さしあげちゃいましょ{1B}",
+   "jp_show": "そうそう \\n ドーラの実を 知ってますかい？\\n それを さしあげちゃいましょ",
+   "old_en": "That's right, do you know the Dora Fruit? Let's give you that.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "43",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e9a6a16a85e9",
+   "class": "dialogue",
+   "jp": "ね{1B}{1A}んだから{1A}お願いっすよぉ\\n{1A}ね{1B}{1A}一生のお願いっすよぉー\\n{1A}",
+   "jp_show": "ね んだから お願いっすよぉ\\n ね 一生のお願いっすよぉー\\n",
+   "old_en": "Come on, please, I'm begging you. Come on, a once-in-a-lifetime favor!",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "49",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5c3cda9579b3",
+   "class": "dialogue",
+   "jp": "えへへへへっ{1B}\\n{1A}助かりましたぜ\\n{1A}\\n{1E}おっと{1A}いけねえ\\n{1A}お礼は{1A}ドーラの実だったっけ？\\n{1A}\\n{1E}悪い{1B}{1A}ごめんなせぇ{1B}\\n{1A}まちがえちまったよ\\n{1A}\\n{1E}実は{1A}あっしの持ってるのは\\n{1A}＠·11·だったんでさぁ\\n{1A}\\n{1E}かんべんしてくださいよ{1A}ね{1B}\\n{1A}さ{1A}＠·11·を\\n{1A}受け取ってくださいな{1B}",
+   "jp_show": "えへへへへっ \\n 助かりましたぜ\\n \\n{1E}おっと いけねえ\\n お礼は ドーラの実だったっけ？\\n \\n{1E}悪い ごめんなせぇ \\n まちがえちまったよ\\n \\n{1E}実は あっしの持ってるのは\\n @[11]だったんでさぁ\\n \\n{1E}かんべんしてくださいよ ね \\n さ @[11]を\\n 受け取ってくださいな",
+   "old_en": "Ehehehehe, you saved me.\\n{1E}Oops, that's not right. The thank-you gift was the Dora Fruit, wasn't it?\\n{1E}Sorry, forgive me. I got it wrong.\\n{1E}Actually, what I have is @[11], you see.\\n{1E}Please forgive me, come on. Here, please take the @[11].",
+   "constraints": "max_slot=147;lines<=1",
+   "fit": {
+    "src": "147",
+    "enc_bytes": "154",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "11",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=147;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d802dfeba307",
+   "class": "dialogue",
+   "jp": "なにかは{1A}知りませぬが\\n{1A}お困りのご様子\\n{1A}お仲間も復活させましょう{1B}",
+   "jp_show": "なにかは 知りませぬが\\n お困りのご様子\\n お仲間も復活させましょう",
+   "old_en": "I don't know what happened, but you seem to be in trouble. Let's revive your companions too.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "60",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fdedd09c9b74",
+   "class": "dialogue",
+   "jp": "困った時は{1A}おたがいさま\\n{1A}くじけず{1A}旅をお続けくだされ",
+   "jp_show": "困った時は おたがいさま\\n くじけず 旅をお続けくだされ",
+   "old_en": "When in trouble, we help each other. Please keep traveling without losing heart.",
+   "constraints": "max_slot=32;lines<=2",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "51",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_10c661372ee4",
+   "class": "dialogue",
+   "jp": "困った時は{1A}お互いさまさね\\n{1A}では{1A}元気に\\n{1A}旅を{1A}続けてください{1B}",
+   "jp_show": "困った時は お互いさまさね\\n では 元気に\\n 旅を 続けてください",
+   "old_en": "When in trouble, we help each other, you see. Now then, please continue your journey in good spirits.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "66",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6e1d8e52e970",
+   "class": "markerless-plain",
+   "jp": "困った時は{1A}おたがいさま\\nご安心召されい{1A}特別に無料にて\\n復活のまじないを{1A}致しましょう",
+   "jp_show": "困った時は おたがいさま\\nご安心召されい 特別に無料にて\\n復活のまじないを 致しましょう",
+   "old_en": "When in trouble, we help each other. Rest easy, I will perform the Charm of Revival for free, as a special favor.",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "73",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  }
+ ]
+}

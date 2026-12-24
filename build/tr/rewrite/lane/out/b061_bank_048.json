@@ -1,0 +1,71 @@
+{
+ "batch_id": "b061_bank_048",
+ "ok": true,
+ "units": {
+  "u_574d5ce6ade7": {
+   "faithful": "You saved us, big brother, didn't you? Thank you for saving our village.\\n{1E}But you know, to the west there's someone way scarier. They say he's the one who stole the Stone Idol.",
+   "final": "You saved our village, big brother! Thank you!\\n{1E}But to the west there's someone way scarier. They say he stole the Stone Idol."
+  },
+  "u_25cdafece9f8": {
+   "faithful": "The evil one in the cave ahead, Bama, has done such terrible things to the villagers of Mokkoro that they can't even speak... ugh...\\n{1E}Bama is a subordinate of Evil Emperor Gheel, a member of Evil King Redda's army, and a terrifying fellow who uses magic.",
+   "final": "The evil one in the cave ahead, Bama, has left the Mokkoro villagers unable to even speak... ugh...\\n{1E}Bama serves Evil Emperor Gheel in Evil King Redda's army. He uses magic. He's terrifying."
+  },
+  "u_24675783c843": {
+   "faithful": "Because of Evil King Redda, Karialand has been completely laid to waste...\\n{1E}The guardian Stone Idol was stolen, and so the great eruption of Mt. Karia could not be held back.\\n{1E}The evil ones came to our village too... but my family somehow managed to escape and hide.",
+   "final": "Because of Evil King Redda, Karialand is in ruins...\\n{1E}The guardian Stone Idol was stolen, so the great eruption of Mt. Karia couldn't be stopped.\\n{1E}The evil ones came to our village too... but my family managed to escape and hide."
+  },
+  "u_259b25388a94": {
+   "faithful": "I heard it from Taury. So you're one of the Monbit, huh? Hurry and save everyone!",
+   "final": "Taury told me. So you're one of the Monbit! Hurry and save everyone!"
+  },
+  "u_deb240fd6352": {
+   "faithful": "Don't scare me like that! I thought Bama had come again and found us.\\n{1E}If only the Monbit were here... they'd have helped the villagers who can't move.",
+   "final": "Don't scare me like that! I thought Bama came back and found us.\\n{1E}If only the Monbit were here... they'd help the villagers who can't move."
+  },
+  "u_b0a72a1d5918": {
+   "faithful": "My little brother is such a baby. I wonder if I can grow up to be a dependable person like you, big brother...",
+   "final": "My little brother is such a baby. I wonder if I'll ever be as dependable as you, big brother..."
+  },
+  "u_24d06c21724c": {
+   "faithful": "I want to go outside now. But outside is scary, right? Aren't you scared, big brother?\\n{1E}Oh, I see! You're strong, after all. Then I'll give you my treasure. This is called @[11].",
+   "final": "I want to go outside. But it's scary out there, right? Aren't you scared, big brother?\\n{1E}Oh, I see! You're strong! Then I'll give you my treasure. It's called @[11]."
+  },
+  "u_75f09ab86885": {
+   "faithful": "@M received @[11].",
+   "final": "@M received @[11]."
+  },
+  "u_78006123263f": {
+   "faithful": "@M's belongings are full, so @[11] cannot be received.",
+   "final": "@M's pack is full. Can't take @[11]."
+  },
+  "u_17c65762e7c5": {
+   "faithful": "Hee hee, my dad turned this basement into a kids' room for me!",
+   "final": "Hee hee, Dad made this basement into a kids' room for me!"
+  },
+  "u_de5f2eea5d88": {
+   "faithful": "My little brother is such a baby. I wonder if I can grow up to be a dependable person like you, big brother...",
+   "final": "My little brother is such a baby. I wonder if I'll ever be as dependable as you, big brother..."
+  },
+  "u_1a07fb576bf2": {
+   "faithful": "As long as the guardian Stone Idol in the shrine watches over this land, we can live in peace.",
+   "final": "As long as the shrine's guardian Stone Idol watches over this land, we can live in peace."
+  },
+  "u_2766eddd311f": {
+   "faithful": "If only Karialand's guardian Stone Idol could be enshrined in the shrine, the flow of lava would stop too...",
+   "final": "If only Karialand's guardian Stone Idol could be enshrined in the shrine, the lava flow would stop..."
+  },
+  "u_39a22f818432": {
+   "faithful": "Big Vigor Moss\\nA medicinal moss that restores [17][10] HP when used on a wounded body.",
+   "final": "Big Vigor Moss\\nMedicinal moss. Restores [17][10] HP when used on a wounded body."
+  },
+  "u_5119024bcfbb": {
+   "faithful": "Copper Shield\\nWhen equipped, raises defense by [11][17] points.",
+   "final": "Copper Shield\\nWhen equipped, raises defense by [11][17] points."
+  },
+  "u_bf167b2837f9": {
+   "faithful": "To raise @[10]'s level, it must accumulate @[11] more EXP.",
+   "final": "@[10] needs @[11] more EXP to raise level."
+  }
+ },
+ "bad": {}
+}

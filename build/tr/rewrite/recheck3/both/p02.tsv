@@ -1,0 +1,146 @@
+1	A weapon effective against both distant and nearby enemies	OK
+2	@[10](@[12]) Equipping this increases Defense by @[11] points.	OK
+3	@[10](@[12]) Equipping this increases Speed by @[11] points.	OK
+4	@[10](@[12]) Equipping this increases Speed by ? points.	OK
+5	When used as an item during battle, it grants a Magic @[10] effect.	OK
+6	If used during combat	OK
+7	Robust Manto	WRONG	high	JP: The Japanese text refers to a 'sturdy/strong man' (joubu na man) and likely continues with a conjunction ('and'). EN: The English text refers to a 'sturdy cloak'.	Strong man and
+8	Senshi no Manto	OK
+9	Kyuramanto	OK
+10	Hayabusa no Manto	OK
+11	Kegawa no Manto	OK
+12	Travel Hat	OK
+13	Kawano Kabuto	WRONG	high	JP: The player is told the name of an item, which literally translates to 'River Helmet' or 'River Kabuto'. EN: The player is told the item is a 'Leather Helm'.	Kawano Helm
+14	Iron Helmet	OK
+15	Lightning Mask	OK
+16	Strange Mask	OK
+17	Hasha no Tekkamen	OK
+18	Tekkamen	OK
+19	Chie's Helmet	OK
+20	Yuki's Helmet	OK
+21	Daishinkan no Kabuto	OK
+22	White Ribbon	OK
+23	Starry Hair Ornament	OK
+24	Tsukinobeeru	OK
+25	The Crown of Water	OK
+26	The Crown of Light	OK
+27	Traveler's Clothing	OK
+28	sturdy clothes	OK
+29	Kawa no Yoroi	OK
+30	Dō no Yoroi	WRONG	high	JP: The player is told they are wearing or obtaining armor of some unspecified kind. EN: The player is told they are wearing or obtaining Bronze Armor.	Do Armor
+31	Iron Armor	OK
+32	Armor of Darkness	OK
+33	Steel Armor	OK
+34	Powerful Armor	OK
+35	Hero's Armor	OK
+36	Great Shinkan Armor	WRONG	high	JP: The player is told the name of an item, which translates to 'Armor of the Great Shinkan' (or Great Divine Spirit Armor). EN: The player is told the name of an item, which is 'Great Priest Armor'.	Great Shinkan Armor
+37	Tsubasa no Dress	WRONG	high	JP: The player is told the name of an item, which is 'Tsubasa's Dress'. EN: The player is told the name of an item, which is 'Wing Dress'.	Tsubasa's Dress
+38	Kinuno Robe	OK
+39	Kirino Robu	OK
+40	Magic Robe	OK
+41	Hikari no Robe	OK
+42	Kawanotate	OK
+43	Dōnotate	WRONG	high	JP: The Japanese text is likely a typo or a very specific archaic/dialectal term, but it does not mean 'Bronze Shield'. EN: The English tells the player the name of an item (Bronze Shield).	Dōnotate Shield
+44	Iron Shield	OK
+45	Megaro no Tate	OK
+46	Warai no Tate	OK
+47	Steel Plate	OK
+48	Gyaa! Gyaa! Pterad has descended! Gyaa! Who the hell are you?! I'm your food, gyaa! I won't let you snatch it away, gyaa!	WRONG	high	JP: The creature screams that Pterad has descended, asks who the player is, declares the player is its food, and says it won't forgive the player for intruding/snatching it. EN: The creature screams that Pterad swooped down, asks what the player is, declares the player is its prey, and tells the player they CAN steal it.	Gyaa, gyaa! Pterad swooped down. Gyaa! Who are you? You're my prey, gya! Don't you dare take it, gyaa!
+49	Raimei no Tate	OK
+50	Shigi no Tate	OK
+51	The Hero's Shield	OK
+52	Benamasu no Tate	WRONG	high	JP: The player is told the name of an object, which is 'Benamasu no Tate'. EN: The player is told the name of an object, which is 'Venom Shield'.	Benamasu Shield
+53	Staff of Radiance	WRONG	high	JP: The player is told the name of an item, which is a 'Staff of Radiance' or 'Shining Flag'. EN: The player is told the name of an item, which is a 'Radiant Shield'.	Staff of Radiance
+54	Daishinkan no Tate	WRONG	high	JP: The player is told the name of an item, which is 'The Shield of the Great God'. EN: The player is told the name of an item, which is 'Great Priest Shield'.	Great God Shield
+55	Hoshi no Tate	OK
+56	Crescent Moon Stand	WRONG	high	JP: The player is told the name of an object, which is a 'Crescent Moon Stand' or 'Banner'. EN: The player is told the name of an object, which is a 'Crescent Shield'.	Crescent Moon Stand
+57	Mangetsu no Tate	OK
+58	Hikari no Tate	OK
+59	Tabi no Naifu	OK
+60	Exploration	OK
+61	Kinoyumi	OK
+62	Tetsu no Yumi	OK
+63	Kinobogan	WRONG	high	JP: The player is presented with the name of an item or location, 'Kinobogan'. EN: The player is told the name of the item or location is 'Wood Boomerang'.	Climbing wall
+64	Steel Bomber	WRONG	high	JP: The item is a steel boomerang. EN: The item is a steel boomerang.	Steel Boomerang
+65	Ishiono	WRONG	high	JP: The text refers to 'Ishiono', which is likely a proper noun (a name or place) or a specific term. EN: The text tells the player 'Stone Axe'.	Ishiono
+66	Tetsu no Ono	WRONG	high	JP: The player is told the name of an item: 'Iron Hammer'. EN: The player is told the name of an item: 'Iron Axe'.	Iron Hammer
+67	Steel Axe	OK
+68	Tetsunobōgan	WRONG	high	JP: The name of an item or entity is 'Tetsunobōgan'. EN: The name of an item or entity is 'Iron Boomerang'.	Iron Bowgun
+69	Dōnoken	OK
+70	Tetsu no Ken	OK
+71	Steel Sword	OK
+72	Hero's Sword	OK
+73	Megaro no Ken	OK
+74	Gemstone Sword	OK
+75	Legendary Sword	OK
+76	Ryusei no Ken	OK
+77	Phantom Sword	OK
+78	Seien no Ken	WRONG	high	JP: The player is told the name of an item, which translates to 'Sword of the Holy Land' or 'Sword of the Sacred Land'. EN: The player is told the name of an item, which is 'Holy Flame Sword'.	Sword of the Holy Land
+79	Sun Sword	OK
+80	Gekkō no Tate	OK
+81	Daishinkan no Ken	WRONG	high	JP: The player is told the name of an item, which is the 'Sword of the Great God' (or 'Great God's Sword'). EN: The player is told the name of an item, which is the 'Great Priest's Sword'.	Great God's Sword
+82	Suishō no Naifu	WRONG	high	JP: The player is told the name of an item, which is a 'Knife without a crystal'. EN: The player is told the name of an item, which is a 'Crystal Knife'.	Crystal-less Flower
+83	Honoshinaifu	WRONG	high	JP: The player is told the name of an item, which is 'Starless Night'. EN: The player is told the name of an item, which is 'Star Knife'.	Starless Night
+84	Boumeran	OK
+85	Hayabusa Boomerang	OK
+86	Chakuramu	OK
+87	Kaze Chakuramu	OK
+88	Muchi Kawano	WRONG	high	JP: The player is told the name of an item, which is 'Leather Whip'. EN: The player is told the name of an item, which is 'River Whip'.	Leather Whip
+89	thorn whip	OK
+90	Ryusei no Muchi	OK
+91	Maneki-no-tsue	OK
+92	Staff of Healing	OK
+93	Ainotsue	OK
+94	Staff of Genmu	WRONG	high	JP: The item is the Staff of Genmu. EN: The item is the Illusion Staff.	Staff of Genmu
+95	Staff of Light	OK
+96	Hanma	OK
+97	Ohanmaa	OK
+98	Cooperative Hammer	WRONG	high	JP: The player is told the name of an item or move called 'Cooperative Hammer'. EN: The player is told the name of an item or move called 'Mighty Hammer'.	Cooperative Hammer
+99	Koun no Tama	OK
+100	Chōgenkinokoke	OK
+101	Kagerou no Manto	OK
+102	Haja no Manto	OK
+103	Daishinkanmanto	OK
+104	The Princess's Earring	OK
+105	Gensō no Mimikazari	OK
+106	Seductive Ear Ornament	OK
+107	Hikari no Mimikazari	OK
+108	Golden Armor	WRONG	high	JP: The player is told the name of an item, which is 'Armor of Fire'. EN: The player is told the name of an item, which is 'Golden Armor'.	Golden Armor
+109	Flower Necklace	OK
+110	As I thought, it seems the Evil King Ero, a monster of darkness, fears the light and has hidden himself somewhere, along with the Koma Fortress... To defeat Ero, a fierce light will be necessary... That's it! @M-dono! Just past one of the northern mountains lies a lotus pond, where Dewgrass of Light grows! As long as we have Dewgrass of Light, even the Evil King shall stand no chance! Prepare the Dewgrass of Light; by then, I shall divine the location of the Koma Fortress!	WRONG	high	JP: The speaker explains that Evil King Ero is hiding with the Koma Fortress because he fears light, and instructs the player to get Dewgrass of Light from a lotus pond past a northern mountain to defeat him, while the speaker will find the fortress's location. EN: The speaker explains that Evil King Ero is hiding with the Koma Fortress because he fears light, and instructs the player to get Dewgrass from a lotus pond past a southern mountain to defeat him, while the speaker will find the fortress's location.	As I thought, Evil King Ero is a dark creature. Fearing the light, he seems to have hidden somewhere with the whole Koma Fortress... To defeat Ero, strong light is needed... Yes, @M. Past one mountain to the north is a lotus pond, and Dewgrass of Light grows there. With Dewgrass of Light, even the Evil King won't stand a chance. Prepare Dewgrass of Light. By then I'll divine where the Koma Fortress lies.
+111	Hey! @M, there's something I want you to hear! Actually, I... no, I am a member of the Monbit race, just like you. I am Princess @Q of the Monbit race. I'm sorry for keeping this to myself. I was rescued by your father, the Great Priest, raised by my wet nurse, and lived in hiding in Sealand. But I heard a rumor that someone had saved Yourland and Karialand, and I thought—could it be me?	WRONG	high	JP: The speaker reveals they are a Monbit princess named @Q, rescued by the player's father (the Great Priest), raised by a wet nurse, and hidden in Sealand; they then mention hearing rumors of a hero who saved Yourland and Karialand. EN: The speaker reveals they are a Monbit princess named @Q, rescued by the player's brother (the Great Priest), raised by a nurse, and hidden in Sealand; they then mention hearing rumors of a hero who saved Yourland and Karialand.	Hey, @M. There's something I want to tell you. Actually, I... no, I am a Monbit, just like you. I am @Q, Princess of the Monbit. I'm sorry for keeping quiet. I was rescued by your father, the Great Priest, raised by a wet nurse, and hid in Sealand. But I heard a rumor that someone saved Yourland and Karialand, and I wondered—could it be me?
+112	The Man in the Ship's Cabin Was a Spy	OK
+113	The Man Was a Spy!	OK
+114	Quinant assumed a fighting stance.	OK
+115	Gyada assumed a fighting stance.	OK
+116	The Evil King Ero assumed a fighting stance! At the same time, he used his evil power, the Dark Clone.	OK
+117	The Shadow took up a fighting stance.	OK
+118	Bama took up a fighting stance! As soon as Bama was ready, he launched an attack.	OK
+119	Maguda assumed a fighting stance.	OK
+120	The Great Boar assumed a fighting stance.	OK
+121	Brakeel assumed a fighting stance.	OK
+122	The ShadyGuy assumed a fighting stance.	OK
+123	Algoll assumed a fighting stance.	OK
+124	Gozamic has assumed a fighting stance! Gozamic's opening attack!	OK
+125	Heh heh heh. After all, Monbit is only that good!	OK
+126	Guh-ho-ho! It's hopeless... Guh-ho-ho-ho!	OK
+127	Buf! Buhohoho! Redda's strong! Strong! Lord Gheel will be pleased!	OK
+128	Oink! Oink-oink-oink! I can't even—it's a win for me!	OK
+129	To dare challenge me—you fools! Hehe... Hehehehe... Hahahahahaha...	OK
+130	I defeated the Spy.	OK
+131	Defeated Quinant	OK
+132	Guh... Gwaaah! Th-this can't be... L-Lord Gheel, I'm... sor—sorry! I've defeated the Evil King Ero!	OK
+133	Bwah!! Y-you're strong! Th-this... *thud* I defeated the Evil King Redda!	WRONG	high	JP: Bufaaah!! Y-you're strong! Th-this... Buko! I defeated Evil King Redda! EN: Bufaaah! Y-you... strong... Th-this... buko!	Bufaaah!! Y-you're strong! Th-this... *thud* I defeated the Evil King Redda!
+134	Oink! Oink... I... beat... it... I defeated the Great Boar!	OK
+135	Guh... guhoh! To think you lot... possessed such power... I defeated Algoll!	WRONG	high	JP: Guh guho! To think that you all... possessed such power... I defeated Algoll! EN: Gu-guh! To think you had such power...	Gu-guh! To think you had such power... I defeated Algoll!
+136	Defeated Gozamic	OK
+137	Guh! Th-this light is... Gwaaah!	OK
+138	Nunuu! Is that the Dark Clone...?	OK
+139	Customer, you don't have enough money!	WRONG	high	JP: The speaker tells the customer that they do not have enough money. EN: The speaker tells the customer that they do have enough money.	Customer, you don't have enough money!
+140	Bakun has assumed a fighting stance! Bakun's opening attack!	OK
+141	The Ape assumed a fighting stance! The Ape's preemptive strike!	OK
+142	Spider assumed a fighting stance.	OK
+143	Bing, the Evil King, has assumed battle posture!	OK
+144	Onada assumed a fighting stance.	OK
+145	BlkDrg assumed a fighting stance.	OK
+146	Pterad assumed a fighting stance.	OK

@@ -1,0 +1,48 @@
+{
+ "batch_id": "r207_b207_bank_186",
+ "names": "ユーアランド = Yourland; 真実の玉 = Truth Orb (short: TrueOrb); タリア = Talia",
+ "rows": [
+  {
+   "unit_id": "u_478fedc92aa4",
+   "class": "dialogue",
+   "jp": "海を渡って{1A}旅をしているのなら\\n{1A}とっても美しく{1A}いい町があるって\\n{1A}話を{1A}聞いたことがあるだろ？\\n{1E}そいつは{1A}どうも怪しい話さ\\n{1A}真実の玉でもあれば\\n{1A}どんなもんか{1A}わかると思うがね\\n{1E}その真実の玉を\\n{1A}うわさの町で{1A}使ってみると\\n{1A}ナゾも{1A}知れるというものだが…",
+   "jp_show": "海を渡って 旅をしているのなら\\n とっても美しく いい町があるって\\n 話を 聞いたことがあるだろ？\\n{1E}そいつは どうも怪しい話さ\\n 真実の玉でもあれば\\n どんなもんか わかると思うがね\\n{1E}その真実の玉を\\n うわさの町で 使ってみると\\n ナゾも 知れるというものだが…",
+   "en": "If you travel across the sea, you've heard of a very lovely, nice town, right?\\n{1E}That story sounds shady. With the Truth Orb, you'd see what it's like.\\n{1E}Use the Truth Orb in that rumored town to learn the mystery too, though..."
+  },
+  {
+   "unit_id": "u_70bfb283a524",
+   "class": "dialogue",
+   "jp": "やっぱりね…{1A}昔から海には\\n{1A}魔物がすむと{1A}伝えられてますが\\n{1A}まさか{1A}ユートピアの町などと…\\n{1E}うー{1A}ブルブルッ\\n{1A}とんでもねえこってしたなあ\\n{1A}",
+   "jp_show": "やっぱりね… 昔から海には\\n 魔物がすむと 伝えられてますが\\n まさか ユートピアの町などと…\\n{1E}うー ブルブルッ\\n とんでもねえこってしたなあ\\n",
+   "en": "I knew it... Monsters have long been said to live in the sea, but Utopia's town...\\n{1E}Ugh, brrr! What a terrible thing that was."
+  },
+  {
+   "unit_id": "u_e7c227af2f8f",
+   "class": "dialogue",
+   "jp": "あら{1A}旅人さん\\n{1A}\\n{1A}\\n{1E}ユーアランドの{1A}東の海岸にある\\n{1A}タリアの村は{1A}御存知かしら？\\n{1A}\\n{1E}なんでも{1A}その村には\\n{1A}真実の玉という宝を{1A}持つ人が\\n{1A}いるそうだわよ\\n{1E}こんな{1A}お話ししかできなくて\\n{1A}ごめんなさいね\\n{1A}旅のお役に{1A}たちましたかしら",
+   "jp_show": "あら 旅人さん\\n \\n \\n{1E}ユーアランドの 東の海岸にある\\n タリアの村は 御存知かしら？\\n \\n{1E}なんでも その村には\\n 真実の玉という宝を 持つ人が\\n いるそうだわよ\\n{1E}こんな お話ししかできなくて\\n ごめんなさいね\\n 旅のお役に たちましたかしら",
+   "en": "Oh, traveler.\\n \\n \\n{1E}Do you know Talia village on the eastern coast of Yourland?\\n \\n{1E}I hear someone in that village holds a treasure called the Truth Orb.\\n{1E}Sorry I can only tell you stories like this. Did it help your trip?"
+  },
+  {
+   "unit_id": "u_4475bc9db0ed",
+   "class": "dialogue",
+   "jp": "まあ{1A}ほんとですの？\\n{1A}やっぱりねえ…{1A}今の世界に\\n{1A}ユートピアのまちなんてねえ",
+   "jp_show": "まあ ほんとですの？\\n やっぱりねえ… 今の世界に\\n ユートピアのまちなんてねえ",
+   "en": "Really? I knew it... No town of Utopia exists in this world now."
+  },
+  {
+   "unit_id": "u_6ab036fcd22e",
+   "class": "dialogue",
+   "jp": "私たちも{1A}魔物に\\n{1A}だまされたりしないように\\n{1A}気をつけますわ{1B}",
+   "jp_show": "私たちも 魔物に\\n だまされたりしないように\\n 気をつけますわ",
+   "en": "We'll be careful too, so monsters don't trick us."
+  },
+  {
+   "unit_id": "u_933d91994bfa",
+   "class": "dialogue",
+   "jp": "それにしても{1A}旅のお方は\\n{1A}なんて{1A}お強いのでしょう\\n{1A}きっと{1A}名を成されると思うわ{1B}",
+   "jp_show": "それにしても 旅のお方は\\n なんて お強いのでしょう\\n きっと 名を成されると思うわ",
+   "en": "Even so, how strong you travelers are! I'm sure you'll become famous."
+  }
+ ]
+}

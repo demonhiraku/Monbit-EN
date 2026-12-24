@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw272_b157_bank_116",
+ "fingerprint": "6f906b1345a6c1cb",
+ "units": {
+  "u_7b2ad5c91536": {
+   "old": "I hear Linton, to the east,\\n was wiped out completely.\\n How awful...\\n{1E}I wonder if Gasta village,\\n south of Linton,\\n was all right...?",
+   "new": "I hear Linton, to the east,\\n was wiped out completely.\\n How sad...\\n{1E}I wonder if Gasta village,\\n south of Linton,\\n was okay...?",
+   "round": 1
+  },
+  "u_11d8192c706b": {
+   "old": "Chiyoge zaji",
+   "new": "Chiyog",
+   "round": 1
+  },
+  "u_09a41613a4b2": {
+   "old": "Yes, welcome.\\n This is a weapon shop.\\n \\n{1E}Oh! Ah, it's you!\\n \\n \\n{1E}It's me!\\n When I was in trouble in Rolook town,\\n you bought Vigor Moss from me...\\n{1E}Do you remember?\\n You helped me so much then.\\n Thanks to that, I could come home.\\n{1E}That's right.\\n Please let me\\n thank you somehow.",
+   "new": "Yes, welcome.\\n This is a weapon shop.\\n \\n{1E}Oh! Ah, it's you!\\n \\n \\n{1E}It's me!\\n When I was in trouble in Rolook town,\\n you bought Vigor Moss from me...\\n{1E}Do you remember?\\n You helped me so much then.\\n Thanks to that, I got home.\\n{1E}That's right.\\n Please let me\\n thank you somehow.",
+   "round": 1
+  },
+  "u_8460de89d2fb": {
+   "old": "I'll make the shop's items half price.\\n Now, please choose\\n any one you like.",
+   "new": "I'll make the shop's items half price.\\n Now, pick\\n any one you like.",
+   "round": 1
+  },
+  "u_27fff137e747": {
+   "old": "Ah, sorry about that.\\n I went on and on.\\n What can I do for you?",
+   "new": "Sorry, I rambled on.\\n What can I do for you?",
+   "round": 2
+  },
+  "u_33d8d864be81": {
+   "old": "They say Rolook town in Amerirand\\n has a laundry shop.\\n{1E}Wash some dirty lost items,\\n and you might find\\n something surprisingly valuable.",
+   "new": "They say Amerirand's Rolook town\\n has a laundry shop.\\n{1E}Wash dirty lost items;\\n maybe something valuable\\n turns up.",
+   "round": 2
+  },
+  "u_623afc95883c": {
+   "old": "Oh, thank goodness.\\n I'm so glad.\\n \\n{1E}Lately\\n everyone in the village\\n looks brighter.\\n{1E}More and more people think\\n we mustn't lose\\n to the evil one and his lot.",
+   "new": "Oh, thank goodness.\\n I'm so happy.\\n \\n{1E}Lately\\n everyone in the village\\n seems brighter.\\n{1E}More people now feel\\n we mustn't lose\\n to the evil one and his lot.",
+   "round": 2
+  },
+  "u_e6f68e3d9bc8": {
+   "old": "Yes, welcome.\\n This is a weapon shop.\\n \\n{1E}You're a traveler too, aren't you?\\n I met with a terrible time\\n on my travels too.\\n{1E}A fellow named Onada\\n swindled me out of my travel money,\\n and nobody would help me...\\n{1E}Well, in a world like this,\\n you can't expect others\\n to bother with you, I suppose.\\n{1E}Just the other day,\\n I finally managed\\n to get home like this.",
+   "new": "Yes, welcome.\\n We run a weapon shop.\\n \\n{1E}You're a traveler too, right?\\n I had a rough time\\n on my travels too.\\n{1E}Onada swindled me\\n out of my travel money,\\n and nobody helped me...\\n{1E}In a world like this,\\n you can't expect others\\n to care for you, I guess.\\n{1E}Just now,\\n I finally got\\n back home like this.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

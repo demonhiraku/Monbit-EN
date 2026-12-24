@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw099_b061_bank_048",
+ "fingerprint": "b55b10594a122cba",
+ "units": {
+  "u_1a07fb576bf2": {
+   "old": "As long as the shrine's guardian Stone Idol watches over this land, we can live in peace.",
+   "new": "While the shrine's guardian Stone Idol watches this land, we can live in peace.",
+   "round": 1
+  },
+  "u_24d06c21724c": {
+   "old": "I want to go outside. But it's scary out there, right? Aren't you scared, big brother?\\n{1E}Oh, I see! You're strong! Then I'll give you my treasure. It's called @[11].",
+   "new": "I want to go out. But it's scary out there, right? Aren't you scared, big brother?\\n{1E}Oh, I see! You're strong! So take my treasure. It's called @[11].",
+   "round": 2
+  },
+  "u_b0a72a1d5918": {
+   "old": "My little brother is such a baby. I wonder if I'll ever be as dependable as you, big brother...",
+   "new": "My little brother's a baby. Will I be as dependable as you, big brother...",
+   "round": 2
+  },
+  "u_2766eddd311f": {
+   "old": "If only Karialand's guardian Stone Idol could be enshrined in the shrine, the lava flow would stop...",
+   "new": "If the shrine held Karialand's guardian Stone Idol, the lava flow would stop...",
+   "round": 2
+  },
+  "u_de5f2eea5d88": {
+   "old": "My little brother is such a baby. I wonder if I'll ever be as dependable as you, big brother...",
+   "new": "My little brother's a baby. Will I ever be as reliable as you, big brother...",
+   "round": 2
+  },
+  "u_25cdafece9f8": {
+   "old": "The evil one in the cave ahead, Bama, has left the Mokkoro villagers unable to even speak... ugh...\\n{1E}Bama serves Evil Emperor Gheel in Evil King Redda's army. He uses magic. He's terrifying.",
+   "new": "The evil one in the cave ahead, Bama, left Mokkoro's villagers unable to speak... ugh...\\n{1E}Bama serves Evil Emperor Gheel under Evil King Redda. He uses magic and is terrifying.",
+   "round": 3
+  }
+ },
+ "unfit": {}
+}

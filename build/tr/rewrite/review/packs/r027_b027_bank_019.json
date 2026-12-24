@@ -1,0 +1,160 @@
+{
+ "batch_id": "r027_b027_bank_019",
+ "names": "泥人形 = Mud Figure (short: MudFig); ナップル弾 = Napple Bomb (short: Napple); 木の人形 = Wood Doll (short: WoodDoll)",
+ "rows": [
+  {
+   "unit_id": "u_634d298b0382",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n爆弾を{1A}投げてきた",
+   "jp_show": "@[10]は\\n爆弾を 投げてきた",
+   "en": "@[10] threw a bomb."
+  },
+  {
+   "unit_id": "u_9b49d82cbf7f",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n氷を{1A}投げつけた",
+   "jp_show": "@[10]は\\n氷を 投げつけた",
+   "en": "@[10] hurled ice."
+  },
+  {
+   "unit_id": "u_c17ab07c16d0",
+   "class": "record",
+   "jp": "＠·10·の\\n混乱が{1A}なおった{1B}",
+   "jp_show": "@[10]の\\n混乱が なおった",
+   "en": "@[10]'s confusion cleared."
+  },
+  {
+   "unit_id": "u_71a6402c2524",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\n頭が{1A}混乱した",
+   "jp_show": "@[11]は\\n頭が 混乱した",
+   "en": "@[11] is confused."
+  },
+  {
+   "unit_id": "u_4b4f088a8e3c",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n吹雪を{1A}おこした",
+   "jp_show": "@[10]は\\n吹雪を おこした",
+   "en": "@[10] raised a blizzard."
+  },
+  {
+   "unit_id": "u_8967f43b4ca5",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\nナップル弾を{1A}投げた",
+   "jp_show": "@[10]は\\nナップル弾を 投げた",
+   "en": "@[10] flung a Napple."
+  },
+  {
+   "unit_id": "u_e3fb567c3472",
+   "class": "markerless-plain",
+   "jp": "＠·10·は{1A}分裂した",
+   "jp_show": "@[10]は 分裂した",
+   "en": "@[10]\\nhas split."
+  },
+  {
+   "unit_id": "u_2328ea0ca24c",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\n合体に{1A}はいった",
+   "jp_show": "@[11]は\\n合体に はいった",
+   "en": "@[11] began to merge."
+  },
+  {
+   "unit_id": "u_0a27ca2cd94f",
+   "class": "markerless-plain",
+   "jp": "＠·10·の{1A}＠·12·段攻撃",
+   "jp_show": "@[10]の @[12]段攻撃",
+   "en": "@[10]'s\\n@[12]-hit blow"
+  },
+  {
+   "unit_id": "u_ecb0adf8b7b0",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n眠りにおちた",
+   "jp_show": "@[10]は\\n眠りにおちた",
+   "en": "@[10] fell asleep."
+  },
+  {
+   "unit_id": "u_65c598f2a519",
+   "class": "markerless-plain",
+   "jp": "泥人形は\\n邪悪の魔法を{1A}うけた",
+   "jp_show": "泥人形は\\n邪悪の魔法を うけた",
+   "en": "The Mud Figure took evil magic."
+  },
+  {
+   "unit_id": "u_02a269edbdd0",
+   "class": "markerless-plain",
+   "jp": "泥人形はきえた",
+   "jp_show": "泥人形はきえた",
+   "en": "Mud Figure gone"
+  },
+  {
+   "unit_id": "u_8eb1bbced38e",
+   "class": "markerless-plain",
+   "jp": "木の人形は\\n邪悪の攻撃を{1A}うけた",
+   "jp_show": "木の人形は\\n邪悪の攻撃を うけた",
+   "en": "The Wood Doll took the evil attack."
+  },
+  {
+   "unit_id": "u_c6d0242486af",
+   "class": "markerless-plain",
+   "jp": "木の人形はきえた",
+   "jp_show": "木の人形はきえた",
+   "en": "Wood Doll vanished."
+  },
+  {
+   "unit_id": "u_c77301834e3a",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\n呪いにかかった",
+   "jp_show": "@[11]は\\n呪いにかかった",
+   "en": "@[11] was cursed."
+  },
+  {
+   "unit_id": "u_25630c60a84f",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n攻撃を{1A}封じられている",
+   "jp_show": "@[10]は\\n攻撃を 封じられている",
+   "en": "@[10]'s attacks are sealed."
+  },
+  {
+   "unit_id": "u_6361d497343c",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n魔法を{1A}封じられている",
+   "jp_show": "@[10]は\\n魔法を 封じられている",
+   "en": "@[10]'s magic is sealed."
+  },
+  {
+   "unit_id": "u_68fd422dd397",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n行動を{1A}封じられている",
+   "jp_show": "@[10]は\\n行動を 封じられている",
+   "en": "@[10]'s actions are sealed."
+  },
+  {
+   "unit_id": "u_29c1fa9699f6",
+   "class": "markerless-plain",
+   "jp": "＠·11·が{1A}現れた",
+   "jp_show": "@[11]が 現れた",
+   "en": "@[11] appeared."
+  },
+  {
+   "unit_id": "u_9111fe72c00d",
+   "class": "markerless-plain",
+   "jp": "呪いの目は{1A}＠·10·と＠·11·だった",
+   "jp_show": "呪いの目は @[10]と@[11]だった",
+   "en": "The dice: @[10] and @[11]."
+  },
+  {
+   "unit_id": "u_4c7ce161ee9f",
+   "class": "markerless-plain",
+   "jp": "＠·11·の\\n息の根を{1A}とめた",
+   "jp_show": "@[11]の\\n息の根を とめた",
+   "en": "@[11]'s life ended."
+  },
+  {
+   "unit_id": "u_e6c533bf265d",
+   "class": "markerless-plain",
+   "jp": "＠·11·を\\n大地に{1A}封じこめた",
+   "jp_show": "@[11]を\\n大地に 封じこめた",
+   "en": "@[11] was sealed in the earth."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "batch_id": "b200_bank_172",
+ "scene": "bank_172",
+ "prev": [],
+ "next": [],
+ "names": "デムンガ = Demunga; オンアダ = Onada; 王家の証 = Royal Seal (short: RoySeal); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_38c8a622c587",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "よ{1B}{1A}あっしですよ\\n{1A}オンアダで{1A}ござんすよ\\n{1A}覚えてやすかい？",
+   "jp_show": "よ あっしですよ\\n オンアダで ござんすよ\\n 覚えてやすかい？",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_fb09b2de4f4a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "忘れようたって\\n{1A}忘れられねえって？\\n{1A}へへ{1A}こりゃまいったね{1B}{1A}どーも",
+   "jp_show": "忘れようたって\\n 忘れられねえって？\\n へへ こりゃまいったね どーも",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_aa701008a697",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "へっへっへ{1A}まったく\\n{1A}とんで火に入る夏の虫たぁ\\n{1A}よく言ったもんよ",
+   "jp_show": "へっへっへ まったく\\n とんで火に入る夏の虫たぁ\\n よく言ったもんよ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_e61a187c0d16",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "さあ{1A}デムンガ兵よ{1A}出番だぜ{1B}\\n{1A}みんなで{1A}お客さんたちを\\n{1A}おもてなししてやんなーっ{1B}",
+   "jp_show": "さあ デムンガ兵よ 出番だぜ \\n みんなで お客さんたちを\\n おもてなししてやんなーっ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_747a4940780b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=1",
+   "jp": "ちっ{1A}ちっきしょーめっ{1B}\\n{1A}これで勝ったと{1A}思うなよ{1B}\\n{1A}",
+   "jp_show": "ちっ ちっきしょーめっ \\n これで勝ったと 思うなよ \\n",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_22bb9ecd41fb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "ほほう{1A}ここまで来たか\\n{1A}さすが{1A}モンビット族の血を\\n{1A}受けつぐ者たちだわ",
+   "jp_show": "ほほう ここまで来たか\\n さすが モンビット族の血を\\n 受けつぐ者たちだわ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_628a01424a68",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "ドラゴンを{1A}そこまで育て\\n{1A}操る力は{1A}並みではない\\n{1A}敵ながら{1A}たいしたものよ{1B}",
+   "jp_show": "ドラゴンを そこまで育て\\n 操る力は 並みではない\\n 敵ながら たいしたものよ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_98394078b8bb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "その勇気と力を{1A}たたえて\\n{1A}戦いの前に{1A}おまえたちに\\n{1A}渡しておきたいものがある",
+   "jp_show": "その勇気と力を たたえて\\n 戦いの前に おまえたちに\\n 渡しておきたいものがある",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_33ea2e5d543b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "私が{1A}モンビット族より奪って\\n{1A}そこに置いてある{1A}王家の証を\\n{1A}返そうではないか",
+   "jp_show": "私が モンビット族より奪って\\n そこに置いてある 王家の証を\\n 返そうではないか",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_9835f86abec7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "この後{1A}私との戦いに勝てれば\\n{1A}その証をもって{1A}モンビット族の\\n{1A}王家を{1A}再興できるだろうよ",
+   "jp_show": "この後 私との戦いに勝てれば\\n その証をもって モンビット族の\\n 王家を 再興できるだろうよ",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_e5df4f35d1c3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=3",
+   "jp": "さあ{1A}そこにある\\n{1A}王家の証を{1A}取るがよいわ{1B}\\n{1A}",
+   "jp_show": "さあ そこにある\\n 王家の証を 取るがよいわ \\n",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_caeabd897b1c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "その王家の証を\\n{1A}冥土のみやげとして\\n{1A}私と{1A}最後の戦いをするのだ{1B}",
+   "jp_show": "その王家の証を\\n 冥土のみやげとして\\n 私と 最後の戦いをするのだ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_5d4d08b43d58",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=1",
+   "jp": "ふふふふ…\\n{1A}さあ{1B}\\n{1A}えんりょせず{1A}取るがよい{1B}",
+   "jp_show": "ふふふふ…\\n さあ \\n えんりょせず 取るがよい",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_fe0ba9e33722",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=25",
+   "jp": "なんと\\n台の上には\\n＠·11·が{1A}置いてあった",
+   "jp_show": "なんと\\n台の上には\\n@[11]が 置いてあった",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_6bb37f51fa44",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=15",
+   "jp": "それは\\nここでは{1A}使えない{1B}",
+   "jp_show": "それは\\nここでは 使えない",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_96855c254d91",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=8",
+   "jp": "が{1A}足りない{1B}",
+   "jp_show": "が 足りない",
+   "legacy_len": 14
+  }
+ ]
+}

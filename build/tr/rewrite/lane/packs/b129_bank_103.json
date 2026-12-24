@@ -1,0 +1,126 @@
+{
+ "batch_id": "b129_bank_103",
+ "scene": "bank_103",
+ "prev": [
+  {
+   "unit_id": "u_7d7a3cdf6198",
+   "jp": "アメリランドと 南の方にある\\n オースランドの間には\\n トンネルがあるとかって 話よ"
+  },
+  {
+   "unit_id": "u_9dac226ce894",
+   "jp": "う うれしいねえ\\n 昔のように 大陸が緑の大地に… \\n ああ 長生きして よかったよう"
+  }
+ ],
+ "next": [],
+ "names": "アメリランド = Amerirand; オースランド = Ausland; シーラミック = Sheeramic; 水晶のナイフ = Crystal Knife (short: Crystal); カプル = Kaple; セリナ = Selina; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_4e794c75ed59",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "お{1A}おまえさまが\\n{1A}海の悪玉{1A}シーラミックをっ{1B}{1B}\\n{1A}若いのに{1A}たいした勇気だねえ{1B}",
+   "jp_show": "お おまえさまが\\n 海の悪玉 シーラミックをっ \\n 若いのに たいした勇気だねえ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_410e464c2cce",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=112;lines<=6",
+   "jp": "のう{1A}おまえさま\\n{1A}海には{1A}シーラミックとかいう\\n{1A}とても悪い者が{1A}おるそうじゃよ\\n{1E}無理な旅をせんで{1A}命を大事にのう\\n{1A}わたしゃ{1A}これ以上{1A}邪悪の者に\\n{1A}人が傷つけられるのは{1A}見とう無い",
+   "jp_show": "のう おまえさま\\n 海には シーラミックとかいう\\n とても悪い者が おるそうじゃよ\\n{1E}無理な旅をせんで 命を大事にのう\\n わたしゃ これ以上 邪悪の者に\\n 人が傷つけられるのは 見とう無い",
+   "legacy_len": 181
+  },
+  {
+   "unit_id": "u_e9c1997b8731",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "陸沿いに{1A}北の方へ行くと\\n{1A}セリナの村ってのが{1A}あるってよ\\n{1A}ずっと南は{1A}カプルの村だってさ",
+   "jp_show": "陸沿いに 北の方へ行くと\\n セリナの村ってのが あるってよ\\n ずっと南は カプルの村だってさ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_af1e37533ae7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "前には{1A}氷のカベで\\n{1A}囲まれていたなんて\\n{1A}ウソのようだわ{1B}",
+   "jp_show": "前には 氷のカベで\\n 囲まれていたなんて\\n ウソのようだわ",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_0e32e74c3965",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=1",
+   "jp": "氷のカベに\\n{1A}囲まれてしまって\\n{1A}とても{1A}不安だわ{1B}",
+   "jp_show": "氷のカベに\\n 囲まれてしまって\\n とても 不安だわ",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_8666dfd5177d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=14;lines<=3",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは武",
+   "jp_show": "いらっしゃい \\n うちは武",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_a968c204a8be",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "器屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "器屋だよ\\n どんな用事かね？",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_a990070c4104",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=47",
+   "jp": "水晶のナイフ（すいしょうのないふ）\\n装備すると{1A}攻撃力が\\n·13··10·ポイントあがる",
+   "jp_show": "水晶のナイフ（すいしょうのないふ）\\n装備すると 攻撃力が\\n[13][10]ポイントあがる",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_3f38a5837c0f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=97;lines<=6",
+   "jp": "昔から{1A}男たちは\\n{1A}海にあこがれ{1A}旅立ちました\\n{1A}でも{1A}何人が{1A}戻ってきたか…\\n{1E}あなたも{1A}海を渡って\\n{1A}旅を{1A}続けられるのなら\\n{1A}準備だけは{1A}忘れてはなりません",
+   "jp_show": "昔から 男たちは\\n 海にあこがれ 旅立ちました\\n でも 何人が 戻ってきたか…\\n{1E}あなたも 海を渡って\\n 旅を 続けられるのなら\\n 準備だけは 忘れてはなりません",
+   "legacy_len": 155
+  },
+  {
+   "unit_id": "u_675843584234",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=238;lines<=12",
+   "jp": "わしが{1A}旅先で聞いた話だが\\n{1A}モンビットの大神官ならばこそ\\n{1A}身につけられる{1A}品があるとか…\\n{1E}先の戦いでは{1A}あまりに邪悪の者が\\n{1A}疾風の如く攻めて来たもので\\n{1A}装備をする間も{1A}無かったそうだ\\n{1E}ある品は{1A}邪悪の者に持ち去られ\\n{1A}ある品は{1A}どこぞへ隠したとか\\n{1A}それがあれば{1A}邪悪の軍団など…\\n{1E}ふーっ…{1A}とは{1A}言うものの\\n{1A}今さら{1A}それを身につけられる\\n{1A}大神官どのは{1A}この世には…",
+   "jp_show": "わしが 旅先で聞いた話だが\\n モンビットの大神官ならばこそ\\n 身につけられる 品があるとか…\\n{1E}先の戦いでは あまりに邪悪の者が\\n 疾風の如く攻めて来たもので\\n 装備をする間も 無かったそうだ\\n{1E}ある品は 邪悪の者に持ち去られ\\n ある品は どこぞへ隠したとか\\n それがあれば 邪悪の軍団など…\\n{1E}ふーっ… とは 言うものの\\n 今さら それを身につけられる\\n 大神官どのは この世には…",
+   "legacy_len": 404
+  },
+  {
+   "unit_id": "u_fc4887faad0a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "ぼくのつくった\\n{1A}雪ダルマが\\n{1A}溶けちゃったんだ…ぐすっ{1B}",
+   "jp_show": "ぼくのつくった\\n 雪ダルマが\\n 溶けちゃったんだ…ぐすっ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_ac6eb80dc2a9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "入口の{1A}ぼくのつくった\\n{1A}雪ダルマを\\n{1A}見てくれたかい？",
+   "jp_show": "入口の ぼくのつくった\\n 雪ダルマを\\n 見てくれたかい？",
+   "legacy_len": 48
+  }
+ ]
+}

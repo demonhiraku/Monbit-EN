@@ -1,0 +1,72 @@
+{
+ "batch_id": "b208_bank_187",
+ "scene": "bank_187",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_5e0e81ef924f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "ゾ·14·ヂネッ{1E}いらっしゃい{1B}{1A}温泉宿屋です\\n{1A}泊りは＠·10·ゴールド{1A}泊りますか？\\n{1A}",
+   "jp_show": "ゾ[14]ヂネッ{1E}いらっしゃい 温泉宿屋です\\n 泊りは@[10]ゴールド 泊りますか？\\n",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_359cbbf73d6a",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "残念だけどお金が足りませんね",
+   "jp_show": "残念だけどお金が足りませんね",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_78fe48661bf9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=1",
+   "jp": "では＠·10·ゴールド{1A}いただきます\\n{1A}ごゆっくり{1A}どうぞ{1B}",
+   "jp_show": "では@[10]ゴールド いただきます\\n ごゆっくり どうぞ",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_59ea6bbdc26b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=1",
+   "jp": "では{1A}お元気で\\n{1A}旅を{1A}おつづけください{1B}",
+   "jp_show": "では お元気で\\n 旅を おつづけください",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_ac0296069ea1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=19;lines<=2",
+   "jp": "＠·10·ですね{1B}\\n{1A}それで{1A}いいですか？",
+   "jp_show": "@[10]ですね \\n それで いいですか？",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_9dbbafad3de5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "引き出す時は{1A}あずかり代·11··10·Ｇ\\n{1A}いただきますが{1A}いいですか？\\n{1A}",
+   "jp_show": "引き出す時は あずかり代[11][10]Ｇ\\n いただきますが いいですか？\\n",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_5227025db08d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=1",
+   "jp": "では{1A}どうぞ{1B}{1A}あずかり代を\\n{1A}＠·12·Ｇいただきました{1B}",
+   "jp_show": "では どうぞ あずかり代を\\n @[12]Ｇいただきました",
+   "legacy_len": 42
+  }
+ ]
+}

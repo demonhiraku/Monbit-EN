@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw103_b064_bank_050",
+ "source_batch": "b064_bank_050",
+ "scene": "bank_050",
+ "names": "カリアランド = Karialand; マグーダ = Maguda; 邪王レッダ = Redda; まねきの粉 = Lure Powder (short: LurePwd); 石像 = Stone Idol (short: Idol); トビー = Toby; ゴラン = Golan; カバロ = Kabaro; リスカ = Riska; サニア = Sania; トルポノ = Torpono; トイジン族 = Toijin",
+ "fingerprint": "7e38921faec3ec37",
+ "rows": [
+  {
+   "unit_id": "u_51cf1775051d",
+   "class": "dialogue",
+   "jp": "若者よ{1B}{1A}よくサニアの村へ\\n{1A}北西に行けば{1A}ゴランの村じゃよ\\n{1A}",
+   "jp_show": "若者よ よくサニアの村へ\\n 北西に行けば ゴランの村じゃよ\\n",
+   "old_en": "Young one, so you came to Sania Village.\\nGo northwest and you'll reach Golan Village.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "55",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_27ff5d95526b",
+   "class": "dialogue",
+   "jp": "若者よ{1B}{1A}よくサニアの村へ\\n{1A}ここから北西には{1A}ゴランの村が\\n{1A}あるんじゃが{1A}はてしなく遠い\\n{1E}まずは{1A}東のリスカに向かうのじゃ\\n{1A}じじいの助言じゃ\\n{1A}素直にききなされ{1A}ふぉっふぉっ",
+   "jp_show": "若者よ よくサニアの村へ\\n ここから北西には ゴランの村が\\n あるんじゃが はてしなく遠い\\n{1E}まずは 東のリスカに向かうのじゃ\\n じじいの助言じゃ\\n 素直にききなされ ふぉっふぉっ",
+   "old_en": "Young one, so you came to Sania Village.\\nGolan Village lies northwest of here,\\nbut it's endlessly far away.\\n{1E}First, head east to Riska.\\nThat's this old man's advice.\\nTake it to heart, heh heh.",
+   "constraints": "max_slot=104;lines<=6",
+   "fit": {
+    "src": "104",
+    "enc_bytes": "126",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=104;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_486b1b56bf69",
+   "class": "dialogue",
+   "jp": "若者よ{1B}{1A}よくサニアの村へ\\n{1A}ほこらの場所なら\\n{1A}村を南に出て{1A}東の方じゃよ",
+   "jp_show": "若者よ よくサニアの村へ\\n ほこらの場所なら\\n 村を南に出て 東の方じゃよ",
+   "old_en": "Young one, so you came to Sania Village.\\nThe shrine? Leave the village south,\\nthen head east.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "59",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9f057084dd72",
+   "class": "dialogue",
+   "jp": "トルポノの町の人は\\n{1A}みなさん{1A}元気ですってね{1B}\\n{1A}よかったわあ",
+   "jp_show": "トルポノの町の人は\\n みなさん 元気ですってね \\n よかったわあ",
+   "old_en": "I hear everyone in Torpono Town is doing well.\\nOh, I'm so glad.",
+   "constraints": "max_slot=36;lines<=1",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "42",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_421a7c8f0148",
+   "class": "dialogue",
+   "jp": "西の方の{1A}トルポノの町の人は\\n{1A}とっても{1A}かわいそう{1B}\\n{1A}火に囲まれて{1A}熱いでしょうに…\\n{1E}石像様が{1A}見守っていてくだされば\\n{1A}あんな火事も{1A}起きなかったのに\\n{1A}石像様は{1A}どこにあるのかしら？",
+   "jp_show": "西の方の トルポノの町の人は\\n とっても かわいそう \\n 火に囲まれて 熱いでしょうに…\\n{1E}石像様が 見守っていてくだされば\\n あんな火事も 起きなかったのに\\n 石像様は どこにあるのかしら？",
+   "old_en": "The people of Torpono Town to the west\\nare so pitiful.\\nSurrounded by fire, they must be so hot...\\n{1E}If the Stone Idol had watched over us,\\nthat fire would never have started.\\nWhere could the Stone Idol be?",
+   "constraints": "max_slot=115;lines<=1",
+   "fit": {
+    "src": "115",
+    "enc_bytes": "135",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=115;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3f4fdb97e6ea",
+   "class": "dialogue",
+   "jp": "あたしも{1A}旅してみたいわー\\n{1A}でも{1A}かあちゃん許さないだろなー\\n{1A}いいわねー{1A}おにいちゃん{1B}",
+   "jp_show": "あたしも 旅してみたいわー\\n でも かあちゃん許さないだろなー\\n いいわねー おにいちゃん",
+   "old_en": "I want to go traveling too.\\nBut Mom would never allow it.\\nHow nice for you, big brother.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "57",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_549acfd16770",
+   "class": "dialogue",
+   "jp": "邪王レッダが{1A}来る前は\\n{1A}こんなじゃなかったのよ\\n{1A}もっと美しい{1A}国だったんだから{1B}",
+   "jp_show": "邪王レッダが 来る前は\\n こんなじゃなかったのよ\\n もっと美しい 国だったんだから",
+   "old_en": "Before Evil King Redda came,\\nit wasn't like this.\\nIt was a much more beautiful land.",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "57",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4bd446e04605",
+   "class": "dialogue",
+   "jp": "れん金術師の{1A}トビーという人が\\n{1A}溶岩を固める粉を{1A}作れるという\\n{1A}そんな話{1A}聞いたことがあるな\\n{1E}確か{1A}カバロの村に\\n{1A}そういう人がいるという\\n{1A}ことだったと思うが…",
+   "jp_show": "れん金術師の トビーという人が\\n 溶岩を固める粉を 作れるという\\n そんな話 聞いたことがあるな\\n{1E}確か カバロの村に\\n そういう人がいるという\\n ことだったと思うが…",
+   "old_en": "I've heard of an alchemist named Toby\\nwho can make powder that hardens lava.\\nYes, I've heard that story.\\n{1E}If I recall, they say someone like that\\nlives in Kabaro Village.\\nThat's what I heard...",
+   "constraints": "max_slot=100;lines<=6",
+   "fit": {
+    "src": "100",
+    "enc_bytes": "123",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=100;jp_lines=6"
+   }
+  }
+ ]
+}

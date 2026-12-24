@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw222_b129_bank_103",
+ "source_batch": "b129_bank_103",
+ "scene": "bank_103",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; シーラミック = Sheeramic; 水晶のナイフ = Crystal Knife (short: Crystal); カプル = Kaple; セリナ = Selina; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "45eb474a49656d18",
+ "rows": [
+  {
+   "unit_id": "u_675843584234",
+   "class": "dialogue",
+   "jp": "わしが{1A}旅先で聞いた話だが\\n{1A}モンビットの大神官ならばこそ\\n{1A}身につけられる{1A}品があるとか…\\n{1E}先の戦いでは{1A}あまりに邪悪の者が\\n{1A}疾風の如く攻めて来たもので\\n{1A}装備をする間も{1A}無かったそうだ\\n{1E}ある品は{1A}邪悪の者に持ち去られ\\n{1A}ある品は{1A}どこぞへ隠したとか\\n{1A}それがあれば{1A}邪悪の軍団など…\\n{1E}ふーっ…{1A}とは{1A}言うものの\\n{1A}今さら{1A}それを身につけられる\\n{1A}大神官どのは{1A}この世には…",
+   "jp_show": "わしが 旅先で聞いた話だが\\n モンビットの大神官ならばこそ\\n 身につけられる 品があるとか…\\n{1E}先の戦いでは あまりに邪悪の者が\\n 疾風の如く攻めて来たもので\\n 装備をする間も 無かったそうだ\\n{1E}ある品は 邪悪の者に持ち去られ\\n ある品は どこぞへ隠したとか\\n それがあれば 邪悪の軍団など…\\n{1E}ふーっ… とは 言うものの\\n 今さら それを身につけられる\\n 大神官どのは この世には…",
+   "old_en": "A tale I heard on my travels: there is an item only the Great Priest of the Monbit can wear...\\n{1E}In the last battle, the evil one attacked like a gale, so swift there was no time to don equipment, they say.\\n{1E}Some items were carried off by the evil one, and some were hidden somewhere. With that, the army of the evil one would be...\\n{1E}Hmph... that said, the Great Priest who could wear it now... in this world...",
+   "constraints": "max_slot=238;lines<=12",
+   "fit": {
+    "src": "238",
+    "enc_bytes": "260",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "16",
+    "pages": "4",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=238;jp_lines=12"
+   }
+  }
+ ]
+}

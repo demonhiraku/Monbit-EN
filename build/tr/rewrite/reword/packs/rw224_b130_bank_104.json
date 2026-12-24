@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw224_b130_bank_104",
+ "source_batch": "b130_bank_104",
+ "scene": "bank_104",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; アイスボンバ = Ice Bomber (short: IceBomb); 強力ハンマー = Power Hammer (short: PwrHamr); 星の髪飾り = Star Hairpin (short: Star Pin); 星の盾 = Star Shield (short: StarSH); ダオカン = Daokan; セイドン = Seidon; カプル = Kaple; ロールック = Rolook; ターラ = Tara; トレーク = Trek; ゼルス = Zelus; ポコ族 = Poko",
+ "fingerprint": "e11005a7fd8bf80f",
+ "rows": [
+  {
+   "unit_id": "u_1d64fee39ee5",
+   "class": "dialogue",
+   "jp": "ズズ{1A}ズモォーッ\\n{1A}ズルルッ{1A}ブモォ",
+   "jp_show": "ズズ ズモォーッ\\n ズルルッ ブモォ",
+   "old_en": "Sniff, sniiiiff...\\n Snorrrk, mooo...",
+   "constraints": "max_slot=18;lines<=2",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "29",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_020fb68a3078",
+   "class": "dialogue",
+   "jp": "モォ{1A}モモモ{1A}モオックション{1B}\\n{1A}ズルー{1A}ズビビッ",
+   "jp_show": "モォ モモモ モオックション \\n ズルー ズビビッ",
+   "old_en": "Moo, mo mo mo, moo-choo! \\n Snorrrk, snifff...",
+   "constraints": "max_slot=25;lines<=2",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "32",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_fe758aae4dfb",
+   "class": "dialogue",
+   "jp": "邪帝ギールはの{1A}知っとると思うが\\n{1A}妖星ギールの邪悪の光を浴びての\\n{1A}強大な力を{1A}身につけたのじゃよ",
+   "jp_show": "邪帝ギールはの 知っとると思うが\\n 妖星ギールの邪悪の光を浴びての\\n 強大な力を 身につけたのじゃよ",
+   "old_en": "As you surely know, Evil Emperor Gheel\\n bathed in the evil light of the Demon Star Gheel\\n and gained tremendous power.",
+   "constraints": "max_slot=64;lines<=3",
+   "fit": {
+    "src": "64",
+    "enc_bytes": "74",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=64;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e8e495d46ff4",
+   "class": "dialogue",
+   "jp": "妖星ギールは{1A}·13··10··10·年に·11·度\\n{1A}この星に近づくのじゃがな\\n{1A}今は{1A}遠ざかって行くところじゃ",
+   "jp_show": "妖星ギールは [13][10][10]年に[11]度\\n この星に近づくのじゃがな\\n 今は 遠ざかって行くところじゃ",
+   "old_en": "The Demon Star Gheel approaches this planet\\n [11] times every [13][10][10] years,\\n but right now it's moving away.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "73",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b028d8d94359",
+   "class": "dialogue",
+   "jp": "遠ざかるに連れ{1A}邪帝ギールの力も\\n{1A}やがて{1A}弱まるはずなのじゃが\\n{1A}それでも{1A}倒せる者はもうおらん\\n{1E}悲しいことじゃ\\n{1A}もう{1A}ワシらの力では\\n{1A}永遠にギールは{1A}倒せんだろう…",
+   "jp_show": "遠ざかるに連れ 邪帝ギールの力も\\n やがて 弱まるはずなのじゃが\\n それでも 倒せる者はもうおらん\\n{1E}悲しいことじゃ\\n もう ワシらの力では\\n 永遠にギールは 倒せんだろう…",
+   "old_en": "As it moves away, Evil Emperor Gheel's power\\n should weaken before long,\\n but even so, no one is left who can defeat him.\\n{1E}It's a sad thing.\\n With our power, we'll never\\n be able to defeat Gheel...",
+   "constraints": "max_slot=101;lines<=6",
+   "fit": {
+    "src": "101",
+    "enc_bytes": "131",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=101;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_0382c1d4af4f",
+   "class": "dialogue",
+   "jp": "えーとね{1A}東の方の海にね\\n{1A}セイドンの島が{1A}あるんだってさ{1B}\\n{1A}父ちゃんが{1A}言ってたもん",
+   "jp_show": "えーとね 東の方の海にね\\n セイドンの島が あるんだってさ \\n 父ちゃんが 言ってたもん",
+   "old_en": "Um, you know, in the sea to the east,\\n there's an island called Seidon, they say.\\n My dad told me so!",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "66",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3029652d0334",
+   "class": "dialogue",
+   "jp": "ねえねえ{1B}{1A}ロールックの町に\\n{1A}曲芸団が来てるんてすって{1B}？\\n{1A}私も{1A}見物に行ってみたいわあ",
+   "jp_show": "ねえねえ ロールックの町に\\n 曲芸団が来てるんてすって ？\\n 私も 見物に行ってみたいわあ",
+   "old_en": "Hey, hey, a troupe of acrobats has come\\n to the town of Rolook, I hear?\\n I want to go see them too!",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "59",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4de4678852d8",
+   "class": "dialogue",
+   "jp": "世界中に{1A}邪悪な者がうろつくし\\n{1A}気候は{1A}おかしくなってしまうし\\n{1A}こんなことなら{1A}誰だって…\\n{1E}遠く海のどこかに{1A}あるという\\n{1A}美しく平和な町のある島へ\\n{1A}行ってみたいと思うわよね{1B}",
+   "jp_show": "世界中に 邪悪な者がうろつくし\\n 気候は おかしくなってしまうし\\n こんなことなら 誰だって…\\n{1E}遠く海のどこかに あるという\\n 美しく平和な町のある島へ\\n 行ってみたいと思うわよね",
+   "old_en": "Evil ones roam all over the world,\\n and the climate has gone strange.\\n If it's come to this, anyone would...\\n{1E}want to go to the island somewhere far out at sea\\n where a beautiful, peaceful town is said to be,\\n wouldn't they?",
+   "constraints": "max_slot=111;lines<=1",
+   "fit": {
+    "src": "111",
+    "enc_bytes": "141",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=111;jp_lines=1"
+   }
+  }
+ ]
+}

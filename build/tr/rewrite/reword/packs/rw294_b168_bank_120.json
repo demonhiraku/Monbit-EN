@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw294_b168_bank_120",
+ "source_batch": "b168_bank_120",
+ "scene": "bank_120",
+ "names": "カノジ = Kanoji; バニール = Banir; ベラン = Beran",
+ "fingerprint": "da7b66014647e3ea",
+ "rows": [
+  {
+   "unit_id": "u_f0f7313cbee5",
+   "class": "markerless-plain",
+   "jp": "クンクン{1A}ブヒッ？",
+   "jp_show": "クンクン ブヒッ？",
+   "old_en": "Sniff sniff, oink?",
+   "constraints": "max_slot=9",
+   "fit": {
+    "src": "9",
+    "enc_bytes": "15",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "120",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=9"
+   }
+  },
+  {
+   "unit_id": "u_1111a3175689",
+   "class": "markerless-plain",
+   "jp": "ピギー{1A}ピーギー",
+   "jp_show": "ピギー ピーギー",
+   "old_en": "Piggy, piggy!",
+   "constraints": "max_slot=8",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "12",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "87",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8"
+   }
+  },
+  {
+   "unit_id": "u_c7e00a6a83f2",
+   "class": "markerless-plain",
+   "jp": "フゴッ{1A}フゴゴッ",
+   "jp_show": "フゴッ フゴゴッ",
+   "old_en": "Hngo, hngogo!",
+   "constraints": "max_slot=8",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "12",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "90",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8"
+   }
+  },
+  {
+   "unit_id": "u_4e35db09c970",
+   "class": "markerless-plain",
+   "jp": "ブッ{1A}ブッフー",
+   "jp_show": "ブッ ブッフー",
+   "old_en": "Grunt grunt hff!",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "14",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "112",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  },
+  {
+   "unit_id": "u_d5c6e9aee0aa",
+   "class": "dialogue",
+   "jp": "わしの作った薬で\\n{1A}村を荒す{1A}邪悪の化け物どもは\\n{1A}みんな{1A}ブタにしてやったわい{1B}\\n{1E}ただ{1A}そこら中で\\n{1A}ブーブー{1A}ブーブー\\n{1A}うるさくて{1A}かなわんがね",
+   "jp_show": "わしの作った薬で\\n 村を荒す 邪悪の化け物どもは\\n みんな ブタにしてやったわい \\n{1E}ただ そこら中で\\n ブーブー ブーブー\\n うるさくて かなわんがね",
+   "old_en": "With the medicine I made,\\n I turned all the evil monsters\\n ravaging the village into pigs.\\n{1E}Only, they're oinking and oinking\\n all over the place,\\n and it's so noisy I can't stand it.",
+   "constraints": "max_slot=85;lines<=6",
+   "fit": {
+    "src": "85",
+    "enc_bytes": "115",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=85;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_032e26b30569",
+   "class": "dialogue",
+   "jp": "あなたたちには{1A}すまなかったが\\n{1A}おかげで{1A}実験は{1A}大成功{1B}\\n{1A}",
+   "jp_show": "あなたたちには すまなかったが\\n おかげで 実験は 大成功 \\n",
+   "old_en": "Sorry about what happened to you,\\n but thanks to you, the experiment was a huge success.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "55",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0691fab046c2",
+   "class": "dialogue",
+   "jp": "村を荒す{1A}化け物どもは\\n{1A}みーんな{1A}ブタに\\n{1A}してやるつもりですわい{1B}",
+   "jp_show": "村を荒す 化け物どもは\\n みーんな ブタに\\n してやるつもりですわい",
+   "old_en": "I intend to turn every last one of the monsters\\n ravaging the village\\n into pigs.",
+   "constraints": "max_slot=39;lines<=1",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "47",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=39;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f5e0374abf04",
+   "class": "dialogue",
+   "jp": "ほんとに{1A}すまんことでした{1B}\\n{1A}おわびに{1A}元気になる薬も\\n{1A}かけておきましたでな\\n{1E}うちの{1A}悪ガキは\\n{1A}よーく{1A}叱っときますでな{1B}\\n{1A}\\n{1E}おかげで{1A}実験は大成功{1B}\\n{1A}この薬で{1A}村を荒す化け物を\\n{1A}みんな{1A}ブタにしてやれます{1B}\\n{1E}いつか{1A}村に寄ってみてください\\n{1A}きっと{1A}ブタのたくさんいる\\n{1A}村に{1A}なっとるでしょう{1B}{1A}ははは",
+   "jp_show": "ほんとに すまんことでした \\n おわびに 元気になる薬も\\n かけておきましたでな\\n{1E}うちの 悪ガキは\\n よーく 叱っときますでな \\n \\n{1E}おかげで 実験は大成功 \\n この薬で 村を荒す化け物を\\n みんな ブタにしてやれます \\n{1E}いつか 村に寄ってみてください\\n きっと ブタのたくさんいる\\n 村に なっとるでしょう ははは",
+   "old_en": "I'm truly sorry about that.\\n As an apology, I've also sprinkled\\n some medicine to make you feel better.\\n{1E}I'll give my little rascal a good scolding.\\n{1E}Thanks to you, the experiment was a huge success.\\n With this medicine, I can turn all the monsters\\n ravaging the village into pigs.\\n{1E}Please stop by the village sometime.\\n I'm sure it'll be a village\\n with lots of pigs by then. Hahaha.",
+   "constraints": "max_slot=180;lines<=1",
+   "fit": {
+    "src": "180",
+    "enc_bytes": "254",
+    "overflow_bytes": "74",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "19",
+    "pages": "7",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=180;jp_lines=1"
+   }
+  }
+ ]
+}

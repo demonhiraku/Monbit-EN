@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw016_b009_bank_016",
+ "fingerprint": "62e9a74329196e1b",
+ "units": {
+  "u_1873feecb7b5": {
+   "old": "@[10] (Ice Bomber)\\nA magic Hammer said to shatter even a huge iceberg on the spot.",
+   "new": "@[10] (Ice Bomber)\\nA magic Hammer said to smash even a huge iceberg at once.",
+   "round": 1
+  },
+  "u_48c668c7d16c": {
+   "old": "@[10] (Salaman Flute)\\nA magic flute that can control any child who hears its sound.",
+   "new": "@[10] (Salaman Flute)\\nA magic flute that can control any child hearing it.",
+   "round": 2
+  },
+  "u_f917c5c3f2b3": {
+   "old": "@[10] (Gold Pot)\\nA precious pot made of pure gold.",
+   "new": "@[10] Gold Pot\\nA pure gold pot is dear.",
+   "round": 2
+  },
+  "u_3839088a9b78": {
+   "old": "@[10] (Truth Orb)\\nA mysterious orb that exposes false forms and reveals the true one.",
+   "new": "@[10] (Truth Orb)\\nOdd orb reveals the true form behind false ones.",
+   "round": 2
+  },
+  "u_4481d03e328a": {
+   "old": "@[10] (Sea God's Horn)\\nA tool with a sacred carving, said to calm the sea's whirlpool with a woman's loving heart.",
+   "new": "@[10] (Sea God's Horn)\\nA sacred-carved tool calms the sea's eddy by a woman's love.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

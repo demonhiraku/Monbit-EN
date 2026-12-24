@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw205_b120_bank_097",
+ "source_batch": "b120_bank_097",
+ "scene": "bank_097",
+ "names": "ファイヤードラゴン = Fire Dragon; プテラード = Pterad; ブン = Bun; アルマ = Alma; ムスク = Musk; コンダ族 = Konda; タルブ族 = Talb",
+ "fingerprint": "267ad0cbdb5018f7",
+ "rows": [
+  {
+   "unit_id": "u_ba8b1e45032f",
+   "class": "dialogue",
+   "jp": "ちぇっ{1A}なんじゃい\\n{1A}せっかく{1A}ドラゴンを{1A}もっと強く\\n{1A}させてあげられたのにの…たく{1B}",
+   "jp_show": "ちぇっ なんじゃい\\n せっかく ドラゴンを もっと強く\\n させてあげられたのにの…たく",
+   "old_en": "Tch, what a shame. \\n And I could have made the dragon even stronger for you... what a waste.",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "55",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_677c346cd8f5",
+   "class": "dialogue",
+   "jp": "海の冒険は{1A}注意しなせえよ{1B}\\n{1A}昔から{1A}おぼれちまったり\\n{1A}島から{1A}帰れなくなったり",
+   "jp_show": "海の冒険は 注意しなせえよ \\n 昔から おぼれちまったり\\n 島から 帰れなくなったり",
+   "old_en": "Be careful on your sea adventures, you hear. \\n Since long ago, people have gone and drowned, \\n or been unable to get back from the islands.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "89",
+    "overflow_bytes": "39",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4772d1238e31",
+   "class": "dialogue",
+   "jp": "えれえ目に{1A}会った者が\\n{1A}あとを断たねえんだからね{1B}\\n{1A}道具屋さんに{1A}よってくことだ{1B}",
+   "jp_show": "えれえ目に 会った者が\\n あとを断たねえんだからね \\n 道具屋さんに よってくことだ",
+   "old_en": "The ones who've met with terrible trouble never come back, you know. \\n You'd best stop by the item shop.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "66",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  }
+ ]
+}

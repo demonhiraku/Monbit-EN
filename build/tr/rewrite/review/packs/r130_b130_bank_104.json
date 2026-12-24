@@ -1,0 +1,160 @@
+{
+ "batch_id": "r130_b130_bank_104",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; アイスボンバ = Ice Bomber (short: IceBomb); 強力ハンマー = Power Hammer (short: PwrHamr); 星の髪飾り = Star Hairpin (short: Star Pin); 星の盾 = Star Shield (short: StarSH); ダオカン = Daokan; セイドン = Seidon; カプル = Kaple; ロールック = Rolook; ターラ = Tara; トレーク = Trek; ゼルス = Zelus; ポコ族 = Poko",
+ "rows": [
+  {
+   "unit_id": "u_2cf1789e1edc",
+   "class": "dialogue",
+   "jp": "ヘックション{1B}{1B}\\n{1A}まいったなー{1A}暖かくなったてのに\\n{1A}カゼが{1A}なおんねえよ{1A}クション{1B}",
+   "jp_show": "ヘックション \\n まいったなー 暖かくなったてのに\\n カゼが なおんねえよ クション",
+   "en": "Achoo! \\n Man, it's warmer now,\\n but my cold won't go away. Achoo!"
+  },
+  {
+   "unit_id": "u_0c886aa2e36d",
+   "class": "dialogue",
+   "jp": "ヘックション{1B}{1B}\\n{1A}ひー{1A}カゼひいちまったかな？\\n{1A}ヘ{1A}ヘ{1A}ヘ{1A}ヘーックション{1B}{1B}\\n{1E}まったく{1A}なんてこったい\\n{1A}なんだって{1A}こんなに寒いんだろ\\n{1A}前にゃ{1A}氷の山なんて{1A}なかったぜ",
+   "jp_show": "ヘックション \\n ひー カゼひいちまったかな？\\n ヘ ヘ ヘ ヘーックション \\n{1E}まったく なんてこったい\\n なんだって こんなに寒いんだろ\\n 前にゃ 氷の山なんて なかったぜ",
+   "en": "Achoo! \\n Whew... Did I catch a cold?\\n A-a-a-a-choo! \\n{1E}Good grief, what a mess.\\n Why is it so cold?\\n There wasn't any mountain of ice here before."
+  },
+  {
+   "unit_id": "u_68d2876d039b",
+   "class": "dialogue",
+   "jp": "ようこそ{1A}ゼルスの村へ{1B}\\n{1A}おいらたち{1A}カプルの住人と同じ\\n{1A}ポコ族だ{1B}{1A}穴ポコに住んでんだよ",
+   "jp_show": "ようこそ ゼルスの村へ \\n おいらたち カプルの住人と同じ\\n ポコ族だ 穴ポコに住んでんだよ",
+   "en": "Welcome to Zelus Village. \\n We're Poko, same as the folk of Kaple.\\n We live in holes in the ground."
+  },
+  {
+   "unit_id": "u_0d74102541e2",
+   "class": "dialogue",
+   "jp": "どこのどなたかしらねえ？\\n{1A}邪王ブールを{1A}やっつけてくれた人\\n{1A}筋肉モリモリの{1A}戦士かしらね…",
+   "jp_show": "どこのどなたかしらねえ？\\n 邪王ブールを やっつけてくれた人\\n 筋肉モリモリの 戦士かしらね…",
+   "en": "Who might you be, I wonder? \\n Are you the muscular warrior\\n who beat Evil King Buul?"
+  },
+  {
+   "unit_id": "u_fbdab2a14ffb",
+   "class": "dialogue",
+   "jp": "うーブルブルブル{1A}寒いわねえ{1B}\\n{1A}この異変はきっと{1A}あいつよ…\\n{1A}あのギールの奴のせいだわよ{1B}",
+   "jp_show": "うーブルブルブル 寒いわねえ \\n この異変はきっと あいつよ…\\n あのギールの奴のせいだわよ",
+   "en": "Brrr, shiver shiver, it's so cold! \\n This strange turn of events is surely him...\\n It's all that Gheel's doing!"
+  },
+  {
+   "unit_id": "u_aff784751c02",
+   "class": "dialogue",
+   "jp": "なんか{1A}雪が溶けちまうと\\n{1A}また雪合戦とか{1A}やりたくなるなあ\\n{1A}でも{1A}寒いのは{1A}やだしな…ぶつぶつ",
+   "jp_show": "なんか 雪が溶けちまうと\\n また雪合戦とか やりたくなるなあ\\n でも 寒いのは やだしな…ぶつぶつ",
+   "en": "Once the snow melts,\\n I kinda want to have snowball fights again.\\n But I hate the cold... mumble mumble"
+  },
+  {
+   "unit_id": "u_0c40fea759a5",
+   "class": "dialogue",
+   "jp": "もう{1A}雪の世界はあきたよお\\n{1A}雪合戦もスキーもスケートも\\n{1A}みーんな{1A}あきちまったもん{1B}",
+   "jp_show": "もう 雪の世界はあきたよお\\n 雪合戦もスキーもスケートも\\n みーんな あきちまったもん",
+   "en": "I'm so sick of the world of snow already.\\n Snowball fights, skiing, skating...\\n I'm sick of all of them!"
+  },
+  {
+   "unit_id": "u_b672d5bce1aa",
+   "class": "dialogue",
+   "jp": "こないだまでの寒さでよ\\n{1A}うちの牛ときたら{1A}カゼひいて\\n{1A}すつかりハナたらしのままだよ",
+   "jp_show": "こないだまでの寒さでよ\\n うちの牛ときたら カゼひいて\\n すつかりハナたらしのままだよ",
+   "en": "Because of the cold until recently,\\n our cow caught a cold\\n and is still a total runny-nose mess."
+  },
+  {
+   "unit_id": "u_44c6ce8bee6f",
+   "class": "dialogue",
+   "jp": "しょうがねえなぁ\\n{1A}この寒さで{1A}牛のヤツまで\\n{1A}カゼを{1A}ひいちまったらしいや{1B}",
+   "jp_show": "しょうがねえなぁ\\n この寒さで 牛のヤツまで\\n カゼを ひいちまったらしいや",
+   "en": "Can't help it, huh.\\n This cold gave even the cow\\n a cold, it seems."
+  },
+  {
+   "unit_id": "u_1d64fee39ee5",
+   "class": "dialogue",
+   "jp": "ズズ{1A}ズモォーッ\\n{1A}ズルルッ{1A}ブモォ",
+   "jp_show": "ズズ ズモォーッ\\n ズルルッ ブモォ",
+   "en": "Sniff, sniiiiff...\\n Snorrrk, mooo..."
+  },
+  {
+   "unit_id": "u_020fb68a3078",
+   "class": "dialogue",
+   "jp": "モォ{1A}モモモ{1A}モオックション{1B}\\n{1A}ズルー{1A}ズビビッ",
+   "jp_show": "モォ モモモ モオックション \\n ズルー ズビビッ",
+   "en": "Moo, mo mo mo, moo-choo!\\n Snrk, snf"
+  },
+  {
+   "unit_id": "u_fe758aae4dfb",
+   "class": "dialogue",
+   "jp": "邪帝ギールはの{1A}知っとると思うが\\n{1A}妖星ギールの邪悪の光を浴びての\\n{1A}強大な力を{1A}身につけたのじゃよ",
+   "jp_show": "邪帝ギールはの 知っとると思うが\\n 妖星ギールの邪悪の光を浴びての\\n 強大な力を 身につけたのじゃよ",
+   "en": "As you know, Evil Emperor Gheel\\n bathed in Demon Star Gheel's evil light\\n and gained great power."
+  },
+  {
+   "unit_id": "u_e8e495d46ff4",
+   "class": "dialogue",
+   "jp": "妖星ギールは{1A}·13··10··10·年に·11·度\\n{1A}この星に近づくのじゃがな\\n{1A}今は{1A}遠ざかって行くところじゃ",
+   "jp_show": "妖星ギールは [13][10][10]年に[11]度\\n この星に近づくのじゃがな\\n 今は 遠ざかって行くところじゃ",
+   "en": "Demon Star Gheel nears this planet\\n[11] times per [13][10][10] years; now it's going away."
+  },
+  {
+   "unit_id": "u_b028d8d94359",
+   "class": "dialogue",
+   "jp": "遠ざかるに連れ{1A}邪帝ギールの力も\\n{1A}やがて{1A}弱まるはずなのじゃが\\n{1A}それでも{1A}倒せる者はもうおらん\\n{1E}悲しいことじゃ\\n{1A}もう{1A}ワシらの力では\\n{1A}永遠にギールは{1A}倒せんだろう…",
+   "jp_show": "遠ざかるに連れ 邪帝ギールの力も\\n やがて 弱まるはずなのじゃが\\n それでも 倒せる者はもうおらん\\n{1E}悲しいことじゃ\\n もう ワシらの力では\\n 永遠にギールは 倒せんだろう…",
+   "en": "As it moves away, Evil Emperor Gheel's power\\n should weaken before long,\\n but even so, no one is left who can defeat him.\\n{1E}It's a sad thing.\\n With our power, we'll never\\n be able to defeat Gheel..."
+  },
+  {
+   "unit_id": "u_0382c1d4af4f",
+   "class": "dialogue",
+   "jp": "えーとね{1A}東の方の海にね\\n{1A}セイドンの島が{1A}あるんだってさ{1B}\\n{1A}父ちゃんが{1A}言ってたもん",
+   "jp_show": "えーとね 東の方の海にね\\n セイドンの島が あるんだってさ \\n 父ちゃんが 言ってたもん",
+   "en": "Um, you know, in the sea to the east,\\n there's an island called Seidon, they say.\\n My dad told me so!"
+  },
+  {
+   "unit_id": "u_3029652d0334",
+   "class": "dialogue",
+   "jp": "ねえねえ{1B}{1A}ロールックの町に\\n{1A}曲芸団が来てるんてすって{1B}？\\n{1A}私も{1A}見物に行ってみたいわあ",
+   "jp_show": "ねえねえ ロールックの町に\\n 曲芸団が来てるんてすって ？\\n 私も 見物に行ってみたいわあ",
+   "en": "Hey, a troupe of acrobats is in Rolook\\n town, I hear? I want to go see them too."
+  },
+  {
+   "unit_id": "u_4de4678852d8",
+   "class": "dialogue",
+   "jp": "世界中に{1A}邪悪な者がうろつくし\\n{1A}気候は{1A}おかしくなってしまうし\\n{1A}こんなことなら{1A}誰だって…\\n{1E}遠く海のどこかに{1A}あるという\\n{1A}美しく平和な町のある島へ\\n{1A}行ってみたいと思うわよね{1B}",
+   "jp_show": "世界中に 邪悪な者がうろつくし\\n 気候は おかしくなってしまうし\\n こんなことなら 誰だって…\\n{1E}遠く海のどこかに あるという\\n 美しく平和な町のある島へ\\n 行ってみたいと思うわよね",
+   "en": "Evil ones roam all over the world,\\n and the climate has gone strange.\\n If it's come to this, anyone would...\\n{1E}want to go to the island somewhere far out at sea\\n where a beautiful, peaceful town is said to be,\\n wouldn't they?"
+  },
+  {
+   "unit_id": "u_369c5639ee52",
+   "class": "dialogue",
+   "jp": "この間まで{1A}氷の山がかこむ\\n{1A}寒々とした大陸だったなんて\\n{1A}ウソのようだよ{1B}",
+   "jp_show": "この間まで 氷の山がかこむ\\n 寒々とした大陸だったなんて\\n ウソのようだよ",
+   "en": "Not long ago this was a frigid land\\n ringed by ice peaks...\\n It's unreal."
+  },
+  {
+   "unit_id": "u_833e99901af9",
+   "class": "dialogue",
+   "jp": "氷の山のために\\n{1A}北にある{1A}ターラの村へ\\n{1A}行けなくなっちまったんだ…\\n{1E}いったい{1A}どこから\\n{1A}アメリランドの内陸へ\\n{1A}入って行けばいいんだろうな？",
+   "jp_show": "氷の山のために\\n 北にある ターラの村へ\\n 行けなくなっちまったんだ…\\n{1E}いったい どこから\\n アメリランドの内陸へ\\n 入って行けばいいんだろうな？",
+   "en": "Because of the mountains of ice,\\n we can't get to Tara Village\\n in the north anymore...\\n{1E}Just where should we go\\n to get into the interior of Amerirand, I wonder?"
+  },
+  {
+   "unit_id": "u_453f4c2f6e00",
+   "class": "dialogue",
+   "jp": "アメリランドの\\n{1A}西の入江には\\n{1A}トレークの村が{1A}ありますわ\\n{1E}そこには{1A}ダオカンさんという\\n{1A}アイスボンバを{1A}使いこなす\\n{1A}名人が{1A}住んでるそうね{1B}",
+   "jp_show": "アメリランドの\\n 西の入江には\\n トレークの村が ありますわ\\n{1E}そこには ダオカンさんという\\n アイスボンバを 使いこなす\\n 名人が 住んでるそうね",
+   "en": "In the western inlet of Amerirand,\\n there is Trek Village.\\n{1E}I hear that there lives a master named Daokan\\n who wields Ice Bomber with skill."
+  },
+  {
+   "unit_id": "u_a330c46dbedf",
+   "class": "dialogue",
+   "jp": "ほかに\\n{1A}買うものがあるかい？\\n",
+   "jp_show": "ほかに\\n 買うものがあるかい？\\n",
+   "en": "Anything else\\nto buy?\\n"
+  },
+  {
+   "unit_id": "u_f91cb227c5bc",
+   "class": "markerless-plain",
+   "jp": "強力ハンマー（きょうりょくはんまー）\\n装備すると{1A}攻撃力が\\n·15··16·ポイントあがる",
+   "jp_show": "強力ハンマー（きょうりょくはんまー）\\n装備すると 攻撃力が\\n[15][16]ポイントあがる",
+   "en": "Power Hammer\\nEquip: Attack +[15][16]"
+  }
+ ]
+}

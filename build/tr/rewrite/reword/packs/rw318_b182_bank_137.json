@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw318_b182_bank_137",
+ "source_batch": "b182_bank_137",
+ "scene": "bank_137",
+ "names": "邪帝ギール = Gheel",
+ "fingerprint": "c8df835e2bc8e9a1",
+ "rows": [
+  {
+   "unit_id": "u_3196e77d5eb3",
+   "class": "dialogue",
+   "jp": "ふっふっふふふふふ\\n{1A}ついに{1A}来おったか\\n{1A}ここまで{1A}ふふふふ…",
+   "jp_show": "ふっふっふふふふふ\\n ついに 来おったか\\n ここまで ふふふふ…",
+   "old_en": "Fu fu fu fu fu fu fu...\\nSo you finally came.\\nAll the way here... fu fu fu fu...",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "51",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_544e1db78061",
+   "class": "dialogue",
+   "jp": "お会いできて\\n{1A}このギール\\n{1A}とても{1A}うれしいよ",
+   "jp_show": "お会いできて\\n このギール\\n とても うれしいよ",
+   "old_en": "To meet you...\\nI, Gheel,\\nam truly delighted.",
+   "constraints": "max_slot=25;lines<=3",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "30",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5e84fedea5df",
+   "class": "dialogue",
+   "jp": "正直{1A}その勇気は{1A}たいしたものよ\\n{1A}部下どもにも{1A}見習わせたいわ\\n{1A}ふふふふふ…",
+   "jp_show": "正直 その勇気は たいしたものよ\\n 部下どもにも 見習わせたいわ\\n ふふふふふ…",
+   "old_en": "Honestly, that courage of yours is quite something.\\nI would like my underlings to learn from it too.\\nFu fu fu fu fu...",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "81",
+    "overflow_bytes": "32",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_42f690d737f8",
+   "class": "dialogue",
+   "jp": "おまえたちの{1A}生命など\\n{1A}いつでも{1A}奪うことができる…が\\n{1A}今は{1A}見逃してやるわ",
+   "jp_show": "おまえたちの 生命など\\n いつでも 奪うことができる…が\\n 今は 見逃してやるわ",
+   "old_en": "Your lives...\\nI could take them at any time... but\\nI shall let you off for now.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "51",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_571a0233dbe6",
+   "class": "dialogue",
+   "jp": "おまえたちのいう\\n{1A}平和の神とかにでも\\n{1A}感謝することだな{1A}はははは…",
+   "jp_show": "おまえたちのいう\\n 平和の神とかにでも\\n 感謝することだな はははは…",
+   "old_en": "You should give thanks\\nto that God of Peace of yours,\\nor whatever you call him. Ha ha ha ha...",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "63",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_02e17044be66",
+   "class": "dialogue",
+   "jp": "が…せっかく助かった{1A}その生命\\n{1A}長生きしたくば{1A}二度とは\\n{1A}わしの前に{1A}現われぬことだな\\n{1E}言っておくが{1A}わしは隠れはせぬ{1B}\\n{1A}天空の{1A}浮遊大陸に\\n{1A}この身を{1A}移すだけよ{1B}\\n{1E}ふふふ…果して{1A}おまえたちに\\n{1A}浮遊大陸まで{1A}わしを追う\\n{1A}度胸は{1A}あるかな？{1A}はははは…",
+   "jp_show": "が…せっかく助かった その生命\\n 長生きしたくば 二度とは\\n わしの前に 現われぬことだな\\n{1E}言っておくが わしは隠れはせぬ \\n 天空の 浮遊大陸に\\n この身を 移すだけよ \\n{1E}ふふふ…果して おまえたちに\\n 浮遊大陸まで わしを追う\\n 度胸は あるかな？ はははは…",
+   "old_en": "...But... since you were saved, that life of yours...\\nif you wish to live long, never\\nappear before me again.\\n{1E}Let me tell you, I do not hide.\\nI merely move myself\\nto the floating continent in the sky.\\n{1E}Fu fu fu... I wonder if you have\\nthe nerve to pursue me\\nall the way to the floating continent? Ha ha ha ha...",
+   "constraints": "max_slot=164;lines<=1",
+   "fit": {
+    "src": "164",
+    "enc_bytes": "206",
+    "overflow_bytes": "42",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "16",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=164;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a8a4e9c210ad",
+   "class": "dialogue",
+   "jp": "だがな{1A}おまえたちは\\n{1A}それがため{1A}犯したまちがいに\\n{1A}気付くべきよ",
+   "jp_show": "だがな おまえたちは\\n それがため 犯したまちがいに\\n 気付くべきよ",
+   "old_en": "But you ought to realize\\nthe mistake you committed\\nbecause of that.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "44",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2959804cbc67",
+   "class": "dialogue",
+   "jp": "妖星ギールより受けたる\\n{1A}我が{1A}邪悪の力には{1A}とうてい\\n{1A}かなう者は{1A}いないのだとな{1B}",
+   "jp_show": "妖星ギールより受けたる\\n 我が 邪悪の力には とうてい\\n かなう者は いないのだとな",
+   "old_en": "Against the evil power I received\\nfrom the evil star Gheel, there is\\nno one at all who can stand, you see.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "68",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  }
+ ]
+}

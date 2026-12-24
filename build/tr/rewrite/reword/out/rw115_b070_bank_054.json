@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw115_b070_bank_054",
+ "fingerprint": "7b99cd18574ffddd",
+ "units": {
+  "u_20712a46c564": {
+   "old": "The crack split the village in two,\\n so all the shops\\n ended up across the bridge.",
+   "new": "The crack split the village in two,\\n so all the shops\\n went across the bridge.",
+   "round": 1
+  },
+  "u_a968000e79b0": {
+   "old": "Thanks to you and @D,\\n a bridge now spans the crack.\\n All the villagers are grateful.",
+   "new": "Thanks to you and @D,\\n a bridge now spans the crack.\\n All the villagers thank you.",
+   "round": 1
+  },
+  "u_94ba0be95d0e": {
+   "old": "At first I tried to fight the monsters,\\n but [14] against [11] was no contest.",
+   "new": "At first I tried to fight monsters,\\n but [14] vs [11] was no contest.",
+   "round": 1
+  },
+  "u_d2262a358add": {
+   "old": "We built the village bridge,\\n but I've never crossed it myself.\\n I'm afraid of heights... me.",
+   "new": "We built the village bridge,\\n but I've never crossed it myself.\\n I fear heights... me.",
+   "round": 1
+  },
+  "u_55d06ea6e358": {
+   "old": "After all, a bridge of lashed logs\\n is the quickest way\\n to get across.",
+   "new": "Lashed logs really are\\n the quickest bridge across.",
+   "round": 2
+  },
+  "u_37db2471a7a8": {
+   "old": "Traveler, welcome to Golan village.\\n They call it the border village.\\n North of here is Sealand.",
+   "new": "Traveler, welcome to Golan village.\\n It's the border village.\\n Sealand lies north of here.",
+   "round": 2
+  },
+  "u_a035348398f4": {
+   "old": "I've gotten weak.\\n We all build the bridge, and then\\n the monster comes and smashes it.",
+   "new": "I'm weak now.\\n We all built the bridge, then\\n a monster came and broke it.",
+   "round": 2
+  },
+  "u_e7564054be1c": {
+   "old": "Terrible, just terrible.\\n As long as he's around,\\n this village will never know peace.",
+   "new": "Awful, too awful.\\nWith him here,\\nno peace in this village.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

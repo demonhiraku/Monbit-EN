@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw076_b047_bank_036",
+ "fingerprint": "eda13f992d181334",
+ "units": {
+  "u_564663c870ef": {
+   "old": "Oh, traveler.\\n How did you get here through such pitch darkness?",
+   "new": "Oh, traveler.\\n How did you get here in such darkness?",
+   "round": 1
+  },
+  "u_c1b891d4dbed": {
+   "old": "The village fortune-teller keeps an animal called a Tap.\\n I hear it jumps really high.",
+   "new": "The village fortune-teller has a Tap animal.\\n I hear it jumps really high.",
+   "round": 2
+  },
+  "u_d6253d69fa70": {
+   "old": "A horrible monster called Gyada seems to have moved into the cave to the east.\\n{1E}If you go to the cave, take the Danda Ring with you.\\n \\n{1E}It can bring you back to the surface in an instant from deep inside the cave.\\n",
+   "new": "A scary monster named Gyada seems to have moved into the cave to the east.\\n{1E}If you go to the cave, take the Danda Ring.\\n \\n{1E}It can bring you back to the surface instantly from deep in the cave.",
+   "round": 2
+  },
+  "u_1e2f5bdb70fe": {
+   "old": "Oh, traveler. Is that the Stone Idol you carry?\\n{1E}Sorry for mocking you, coming through such pitch darkness.\\n Please place the Stone Idol in the shrine.",
+   "new": "Oh, traveler. Is that the Stone Idol you've?\\n{1E}Sorry for mocking you, coming through such pitch dark.\\n Please set the Stone Idol in the shrine.",
+   "round": 2
+  },
+  "u_c245d6425c21": {
+   "old": "That's really wonderful, isn't it?\\n I hear Eden Town and Doyle Village are rebuilt, with shops open too.",
+   "new": "How great!\\n I hear Eden Town and Doyle Village are back, with shops too.",
+   "round": 2
+  },
+  "u_57ac327d81ab": {
+   "old": "Hey, what's wrong? You look so glum.\\n Don't mind what that woman said.\\n Anyone can get a girlfriend, sure enough.",
+   "new": "Hey, what's up? You look sad.\\n Ignore her words.\\n Anyone can get a girlfriend, sure.",
+   "round": 2
+  },
+  "u_ceaac62c1b53": {
+   "old": "A traveler, huh? Welcome.\\n This is Kabachi Village.",
+   "new": "A traveler? Welcome\\nto Kabachi Village.",
+   "round": 2
+  },
+  "u_2d49d4476479": {
+   "old": "That daughter of this house is a real handful.\\n She won't work, just stares in the mirror,\\n even though times are so hard.",
+   "new": "Our girl's a pain.\\n She won't work, just gazes at mirrors,\\n despite bad times.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

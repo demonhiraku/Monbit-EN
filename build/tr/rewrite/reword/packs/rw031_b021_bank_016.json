@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw031_b021_bank_016",
+ "source_batch": "b021_bank_016",
+ "scene": "bank_016",
+ "names": "バンガー = Banger; 邪王ビング = Bing; 邪黒竜 = BlkDrg; 邪王ブール = Buul; デムンガ = Demunga; 邪帝ギール = Gheel; アイスバク = Icebak; クグツーバ = Kugutuba; メガデムンガ = Mega Demunga; オンアダ = Onada; プテラード = Pterad; サトリメス = Satrimes; シーラミック = Sheeramic; クモ魔道 = Spider; オーロラの鏡 = Aurora Mirror (short: Aurora); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "e0a7375d97844938",
+ "rows": [
+  {
+   "unit_id": "u_3ecca0879e99",
+   "class": "markerless-plain",
+   "jp": "デムンガを{1A}倒した",
+   "jp_show": "デムンガを 倒した",
+   "old_en": "Defeated Demunga",
+   "constraints": "max_slot=11",
+   "fit": {
+    "src": "11",
+    "enc_bytes": "13",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "124",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=11"
+   }
+  },
+  {
+   "unit_id": "u_596d9109ebbb",
+   "class": "markerless-plain",
+   "jp": "メガデムンガを{1A}倒した",
+   "jp_show": "メガデムンガを 倒した",
+   "old_en": "Defeated Mega Demunga",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "17",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  },
+  {
+   "unit_id": "u_96dbb1ac80c5",
+   "class": "dialogue",
+   "jp": "バ{1A}バフッ{1B}\\n{1A}そ{1A}そんなことが……\\n{1A}夢だ{1A}夢にちがいない{1B}\\nアイスバクを{1A}倒した{1B}",
+   "jp_show": "バ バフッ \\n そ そんなことが……\\n 夢だ 夢にちがいない \\nアイスバクを 倒した",
+   "old_en": "B-bwah!\\n S-such a thing...\\n It's a dream, it must be a dream!\\nDefeated Icebak",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "55",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "107",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1c6de435b782",
+   "class": "dialogue",
+   "jp": "ばふふふふ……\\n{1A}残念だったね{1B}\\n{1A}ばふふふふ……\\n{1E}覚めることのない\\n{1A}悪夢の世界を\\n{1A}さまようがいいぜ{1B}",
+   "jp_show": "ばふふふふ……\\n 残念だったね \\n ばふふふふ……\\n{1E}覚めることのない\\n 悪夢の世界を\\n さまようがいいぜ",
+   "old_en": "Bahahahaha...\\n Too bad for you.\\n Bahahahaha...\\n{1E}Wander forever in a\\n nightmare world from which\\n you'll never wake!",
+   "constraints": "max_slot=65;lines<=1",
+   "fit": {
+    "src": "65",
+    "enc_bytes": "71",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=65;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0c11cd68dbfb",
+   "class": "dialogue",
+   "jp": "グモモモ{1A}愚かなり\\n{1A}モンビットの大神官{1B}\\n{1A}\\n{1E}その程度で\\n{1A}我に{1A}たち向かうとは\\n{1A}笑止千万{1B}{1A}グモモモ{1B}",
+   "jp_show": "グモモモ 愚かなり\\n モンビットの大神官 \\n \\n{1E}その程度で\\n 我に たち向かうとは\\n 笑止千万 グモモモ",
+   "old_en": "Gumomomo, how foolish,\\n Great Priest of the Monbit.\\n \\n{1E}To face me with\\n such meager strength\\n is utterly laughable, gumomomo.",
+   "constraints": "max_slot=67;lines<=1",
+   "fit": {
+    "src": "67",
+    "enc_bytes": "83",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "6",
+    "pages": "3",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=67;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_31dee0752e63",
+   "class": "dialogue",
+   "jp": "おまえたちの\\n{1A}愚かしさには\\n{1A}あきれたよ{1A}キヒヒ・・\\n{1E}我らが{1A}偉大なる帝\\n{1A}ギール様に{1A}さからえば\\n{1A}こうなるのさ{1B}",
+   "jp_show": "おまえたちの\\n 愚かしさには\\n あきれたよ キヒヒ・・\\n{1E}我らが 偉大なる帝\\n ギール様に さからえば\\n こうなるのさ",
+   "old_en": "I'm appalled by\\n your foolishness.\\n Kihihi...\\n{1E}This is what happens\\n when you defy our great\\n Emperor Gheel!",
+   "constraints": "max_slot=68;lines<=1",
+   "fit": {
+    "src": "68",
+    "enc_bytes": "70",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=68;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_53ef160b6178",
+   "class": "dialogue",
+   "jp": "よ{1B}{1A}さすがデムンガ{1B}\\n{1A}たいしたもんだねぇ\\n{1A}ギール様も{1A}おお喜びよ{1B}",
+   "jp_show": "よ さすがデムンガ \\n たいしたもんだねぇ\\n ギール様も おお喜びよ",
+   "old_en": "A-as expected of Demunga.\\n What a feat!\\n Lord Gheel will be overjoyed.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "50",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2329b1f937e5",
+   "class": "dialogue",
+   "jp": "けっ{1B}{1A}ざまあねぇや\\n{1A}メガデムンガよ\\n{1A}よく{1A}やったぜっ{1B}",
+   "jp_show": "けっ ざまあねぇや\\n メガデムンガよ\\n よく やったぜっ",
+   "old_en": "Heh, serves you right.\\n Mega Demunga,\\n you did well!",
+   "constraints": "max_slot=30;lines<=3",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "37",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=3"
+   }
+  }
+ ]
+}

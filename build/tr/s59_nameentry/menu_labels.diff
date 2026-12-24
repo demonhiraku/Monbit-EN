@@ -1,0 +1,28 @@
+--- build/tr/menu_labels.tsv	2026-12-14 12:07:52.546469700 -0500
++++ build/tr/s59_nameentry/menu_labels.proposed.tsv	2026-12-14 12:23:14.364489700 -0500
+@@ -8,7 +8,7 @@
+ # Wording is the full English word: 2-cell slots are only used where the word is 3 letters
+ # (Psi, Fly, both 13 px).
+ key	ud	cells	ja	en	mode
+-menu_talk	0x890A4	3	ca c5 bd	Talk	art	1A,CE,C4
++menu_talk	0x890A4	3	ca c5 bd	Talk	art	8C,CE,C4
+ menu_esp	0x890A8	3	c8 dd 27	Psi	art	8D,D8
+ menu_magic	0x890AE	3	cf ce b3	Magic	art	9E,9F,F3
+ menu_fly	0x890BE	3	c4 20 24	Fly	art	01,02
+--- build/menu_labels_patch.py	2026-12-13 00:24:12.337771400 -0500
++++ build/tr/s59_nameentry/menu_labels_patch.proposed.py	2026-12-14 12:23:14.365537800 -0500
+@@ -98,7 +98,13 @@
+ # NEW GAME the place name that owned $80 ("Yourland"'s Y) drew as a solid red block (s56, the user's
+ # screenshot); a save load reloads the page and hid it. `romaji_page_codes()` re-derives this from
+ # the painter's own tables and the gates fail if it is not a subset of this set.
+-RUNTIME_OWNED = {0x1C, 0x1D, 0x1E, 0x1F, 0x80}
++#
++# $1A (tile $09A): the name-entry engine's BLANK code (s59 NAME-ENTRY-1). Bank $85 $A26B fills the name
++# buffer $36B0 with $1A, $A28F tests "empty" against it, the Sp cell types it, and the field drawer
++# $A2C5 draws every typed cell as tile = code + $80 - so the Sp cell draws tile $09A. The JP page holds
++# a blank there; s54's art pool saw a pristine blank no composer row draws and gave it to "Talk"
++# (pin 1A,CE,C4), so Sp drew "Ta" in the name field (build/tr/s59_nameentry/name_entry_bugs.md).
++RUNTIME_OWNED = {0x1A, 0x1C, 0x1D, 0x1E, 0x1F, 0x80}
+ 
+ BAT_WORDS_END = 0x0800      # the BAT is VRAM words $0000-$07FF (64x32); above it a word is tile data
+ 

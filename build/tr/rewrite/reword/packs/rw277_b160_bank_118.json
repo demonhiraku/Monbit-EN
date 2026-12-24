@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw277_b160_bank_118",
+ "source_batch": "b160_bank_118",
+ "scene": "bank_118",
+ "names": "オースランド = Ausland; シーアランド = Sealand; 邪帝ギール = Gheel; 聖なる原石 = Holy Ore; ププ = Pupu; ハナカシ = Hanakashi; バニール = Banir; トレモ = Tremo; モンビット族 = Monbit",
+ "fingerprint": "390a4d9d53907cab",
+ "rows": [
+  {
+   "unit_id": "u_978e49c81309",
+   "class": "dialogue",
+   "jp": "あちしの家は\\n{1A}町一番の{1A}高い家じゃよ\\n{1A}くほほほ\\n{1E}そんなもんで\\n{1A}地中に{1A}町が埋っていた時\\n{1A}一番上が{1A}出てたんじゃとさ{1A}ほほ",
+   "jp_show": "あちしの家は\\n 町一番の 高い家じゃよ\\n くほほほ\\n{1E}そんなもんで\\n 地中に 町が埋っていた時\\n 一番上が 出てたんじゃとさ ほほ",
+   "old_en": "My house is the tallest in town,\\nheh heh heh.\\n{1E}That's why, when the town was\\nburied underground, the very top\\nstuck out, they say. Heh heh.",
+   "constraints": "max_slot=80;lines<=6",
+   "fit": {
+    "src": "80",
+    "enc_bytes": "94",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "6",
+    "pages": "3",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=80;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_f4cd21bd35f5",
+   "class": "dialogue",
+   "jp": "オースランドの{1A}いちばん南の\\n{1A}トレモの村って\\n{1A}だいじょうぶなのかな？\\n{1E}だって{1A}そこから\\n{1A}すぐ西の海へ行くと\\n{1A}ギールの城が{1A}あるって話だよ{1B}",
+   "jp_show": "オースランドの いちばん南の\\n トレモの村って\\n だいじょうぶなのかな？\\n{1E}だって そこから\\n すぐ西の海へ行くと\\n ギールの城が あるって話だよ",
+   "old_en": "I wonder if Tremo Village, the\\nsouthernmost in Ausland, is all right?\\n{1E}They say if you go straight west\\nfrom there to the sea, Gheel's\\ncastle is there.",
+   "constraints": "max_slot=81;lines<=6",
+   "fit": {
+    "src": "81",
+    "enc_bytes": "96",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=81;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_2f35c544ef0f",
+   "class": "dialogue",
+   "jp": "なんと{1A}この部屋は\\n{1A}地下·15·階ではなく\\n{1A}·11·階だったとはな、",
+   "jp_show": "なんと この部屋は\\n 地下[15]階ではなく\\n [11]階だったとはな、",
+   "old_en": "What! This room isn't on\\nbasement floor [15], but\\nfloor [11]!",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "38",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d7e854884644",
+   "class": "dialogue",
+   "jp": "まさか{1A}町ごと\\n{1A}地中に{1A}埋れていたとは\\n{1A}誰が{1A}想像したろうか{1B}",
+   "jp_show": "まさか 町ごと\\n 地中に 埋れていたとは\\n 誰が 想像したろうか",
+   "old_en": "Who could have imagined\\nthe whole town was\\nburied underground?",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "41",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5acb4dd0c21f",
+   "class": "dialogue",
+   "jp": "モンビットの遺跡にゃ\\n{1A}悪い者が{1A}入って来れんように\\n{1A}仕掛けが{1A}してあるそうだ\\n{1E}石板でも読めれば\\n{1A}何か{1A}わかるのだろうが\\n{1A}わしらにゃ{1A}読めねえしな",
+   "jp_show": "モンビットの遺跡にゃ\\n 悪い者が 入って来れんように\\n 仕掛けが してあるそうだ\\n{1E}石板でも読めれば\\n 何か わかるのだろうが\\n わしらにゃ 読めねえしな",
+   "old_en": "They say the Monbit ruins have a trap\\nso evil ones can't get in.\\n{1E}If we could read the stone tablet,\\nwe might learn something,\\nbut we can't read it.",
+   "constraints": "max_slot=90;lines<=6",
+   "fit": {
+    "src": "90",
+    "enc_bytes": "98",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=90;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_52860043799a",
+   "class": "dialogue",
+   "jp": "モンビットって{1A}偉大だったんだね\\n{1A}あれだけの遺跡を\\n{1A}残した種族なんだものね\\n{1E}復活して{1A}ドラゴンを引き連れ\\n{1A}ギールを{1A}倒してくれる…\\n{1A}なんてことは{1A}無いだろうかねぅ",
+   "jp_show": "モンビットって 偉大だったんだね\\n あれだけの遺跡を\\n 残した種族なんだものね\\n{1E}復活して ドラゴンを引き連れ\\n ギールを 倒してくれる…\\n なんてことは 無いだろうかねぅ",
+   "old_en": "The Monbit were great, weren't they?\\nThey left behind ruins like that.\\n{1E}I wonder if they might revive,\\nbring dragons along, and defeat\\nGheel... or something like that.",
+   "constraints": "max_slot=100;lines<=6",
+   "fit": {
+    "src": "100",
+    "enc_bytes": "109",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=100;jp_lines=6"
+   }
+  }
+ ]
+}

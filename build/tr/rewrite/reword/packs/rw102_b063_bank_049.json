@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw102_b063_bank_049",
+ "source_batch": "b063_bank_049",
+ "scene": "bank_049",
+ "names": "カリアランド = Karialand; ベビードラゴン = Baby Dragon; 邪王レッダ = Redda; ハレツキノコ = Burst Shroom (short: BurstShroom); 銅の鎧 = Copper Armor (short: CopML); 鉄の斧 = Iron Axe (short: IronAX); ミルク = Milk; おしゃぶり = Pacifier; 丈夫なマント = Sturdy Cloak (short: Sturdy); 木の弓 = Wooden Bow (short: WoodBW)",
+ "fingerprint": "638dd2cca9d5ef2d",
+ "rows": [
+  {
+   "unit_id": "u_e6447a1ab581",
+   "class": "dialogue",
+   "jp": "南にある{1A}不気味な城が\\n{1A}邪王レッダの城なのよ{1B}",
+   "jp_show": "南にある 不気味な城が\\n 邪王レッダの城なのよ",
+   "old_en": "The eerie castle to the south\\n is Evil King Redda's castle.",
+   "constraints": "max_slot=32;lines<=1",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "38",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=32;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_72e9127e77a2",
+   "class": "dialogue",
+   "jp": "もう{1A}村に\\n{1A}化け物達が{1A}来ることはないのね{1B}\\n{1A}あーよかった{1B}{1A}ありがとう{1B}",
+   "jp_show": "もう 村に\\n 化け物達が 来ることはないのね \\n あーよかった ありがとう",
+   "old_en": "The monsters won't come to the\\n village anymore, right?\\n Ah, what a relief. Thank you.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "56",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7a00563dd42d",
+   "class": "record",
+   "jp": "たがないね\\n{1A}",
+   "jp_show": "たがないね\\n",
+   "old_en": "no help for it.",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "10",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "95",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  },
+  {
+   "unit_id": "u_595c09804c7f",
+   "class": "record",
+   "jp": "木の弓（きのゆみ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·12··14·ポイントあがる",
+   "jp_show": "木の弓（きのゆみ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[12][14]ポイントあがる",
+   "old_en": "Wooden Bow\\nWhen equipped, attack power rises\\nby [12][14] points against both\\nfar and near enemies.",
+   "constraints": "max_slot=56",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "64",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56"
+   }
+  },
+  {
+   "unit_id": "u_303c5b06cd80",
+   "class": "markerless-plain",
+   "jp": "銅の鎧（どうのよろい）\\n装備すると{1A}防御力が\\n·13··10·ポイントあがる",
+   "jp_show": "銅の鎧（どうのよろい）\\n装備すると 防御力が\\n[13][10]ポイントあがる",
+   "old_en": "Copper Armor\\nWhen equipped, defense power\\nrises by [13][10] points.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "43",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  }
+ ]
+}

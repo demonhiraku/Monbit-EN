@@ -1,0 +1,160 @@
+{
+ "batch_id": "r201_b201_bank_173",
+ "names": "邪帝ギール = Gheel",
+ "rows": [
+  {
+   "unit_id": "u_fc4d548e3b95",
+   "class": "dialogue",
+   "jp": "きゃっ{1B}{1A}びっくりしたぁ\\n{1A}もうちょっとで\\n{1A}踏んづけられちゃうとこよ{1B}",
+   "jp_show": "きゃっ びっくりしたぁ\\n もうちょっとで\\n 踏んづけられちゃうとこよ",
+   "en": "Eek! You scared me!\\n I was almost\\n stepped on!"
+  },
+  {
+   "unit_id": "u_6ec59047dc75",
+   "class": "dialogue",
+   "jp": "浮遊城には{1A}約束どおり\\n{1A}あたしたちで{1A}穴を開けたわ{1B}\\n{1A}\\n{1E}城の穴から{1A}忍び込んで\\n{1A}きっと{1A}あの憎い{1A}ギールを\\n{1A}やっつけて{1A}くださいね{1B}{1B}",
+   "jp_show": "浮遊城には 約束どおり\\n あたしたちで 穴を開けたわ \\n \\n{1E}城の穴から 忍び込んで\\n きっと あの憎い ギールを\\n やっつけて くださいね",
+   "en": "As promised, we opened a hole in the Floating Castle.\\n \\n{1E} Sneak in through the hole in the castle and be sure to defeat that hateful Gheel."
+  },
+  {
+   "unit_id": "u_fb60430c418b",
+   "class": "dialogue",
+   "jp": "おっとっと{1B}\\n{1A}気をつけとくれよ\\n{1A}\\n{1E}虫メガネを{1A}持っているなら\\n{1A}そこで{1A}のぞいて\\n{1A}見とくれよ{1B}",
+   "jp_show": "おっとっと \\n 気をつけとくれよ\\n \\n{1E}虫メガネを 持っているなら\\n そこで のぞいて\\n 見とくれよ",
+   "en": "Whoa, whoa!\\n Watch where you step!\\n \\n{1E} If you have a magnifying glass,\\n look through it\\n right there and see."
+  },
+  {
+   "unit_id": "u_a16a2d3656d1",
+   "class": "markerless-plain",
+   "jp": "＠Ｓは\\n＠·11·を{1A}使った",
+   "jp_show": "@Sは\\n@[11]を 使った",
+   "en": "@S used\\n@[11]."
+  },
+  {
+   "unit_id": "u_954a30061e79",
+   "class": "dialogue",
+   "jp": "おれたち{1A}邪帝ギールの呪いで\\n{1A}小さくされちまったんだ\\n{1A}ひどい奴だよ{1A}あのギールは…",
+   "jp_show": "おれたち 邪帝ギールの呪いで\\n 小さくされちまったんだ\\n ひどい奴だよ あのギールは…",
+   "en": "Evil Emperor Gheel's curse shrank us.\\n What a terrible guy that Gheel is..."
+  },
+  {
+   "unit_id": "u_1637c31bfd91",
+   "class": "dialogue",
+   "jp": "そういえば{1A}ギールの奴\\n{1A}いつになく{1A}あわてて\\n{1A}帰ってきたが…",
+   "jp_show": "そういえば ギールの奴\\n いつになく あわてて\\n 帰ってきたが…",
+   "en": "By the way, Gheel came\\nback in a panic, as\\nnever before..."
+  },
+  {
+   "unit_id": "u_85263d7de105",
+   "class": "dialogue",
+   "jp": "そうか{1B}{1A}あんた方\\n{1A}ギールと{1A}戦ったんだね{1B}\\n{1A}そいつは{1A}すごいぜっ{1B}{1B}",
+   "jp_show": "そうか あんた方\\n ギールと 戦ったんだね \\n そいつは すごいぜっ",
+   "en": "I see, so you folks\\n fought Gheel.\\n That's amazing!"
+  },
+  {
+   "unit_id": "u_5005e9c610d6",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}じゃ…じゃあ\\n{1A}あのギールを{1A}倒せるかも…？\\n{1A}あたしたち{1A}助かるのね{1B}？",
+   "jp_show": "まあ じゃ…じゃあ\\n あのギールを 倒せるかも…？\\n あたしたち 助かるのね ？",
+   "en": "Well, then... then\\n maybe you can beat Gheel...?\\n We'll be saved, right?"
+  },
+  {
+   "unit_id": "u_98246f723e51",
+   "class": "dialogue",
+   "jp": "でも…{1A}浮遊城の扉は{1A}固く\\n{1A}閉じられて{1A}とても入ることは…\\n{1A}そ{1A}そうだわ{1B}",
+   "jp_show": "でも… 浮遊城の扉は 固く\\n 閉じられて とても入ることは…\\n そ そうだわ",
+   "en": "But... the Floating Castle's door is shut tight\\n and there's no way in...\\n Oh, that's right!"
+  },
+  {
+   "unit_id": "u_84f20a7dc129",
+   "class": "dialogue",
+   "jp": "あたしたち{1A}みんなで{1A}あなたが\\n{1A}お城に{1A}忍び込めるように\\n{1A}穴を{1A}開けて来ましょう{1B}",
+   "jp_show": "あたしたち みんなで あなたが\\n お城に 忍び込めるように\\n 穴を 開けて来ましょう",
+   "en": "We'll all go together and open a hole\\n so you can sneak\\n into the castle."
+  },
+  {
+   "unit_id": "u_316c1375034c",
+   "class": "dialogue",
+   "jp": "こういう時{1A}小さいと\\n{1A}見つからないで\\n{1A}便利だわよ{1B}",
+   "jp_show": "こういう時 小さいと\\n 見つからないで\\n 便利だわよ",
+   "en": "At times like this, being small\\n means you won't be found,\\n so it's handy!"
+  },
+  {
+   "unit_id": "u_a69855111077",
+   "class": "dialogue",
+   "jp": "では{1A}さっそく…\\n{1A}さあ{1A}みんなーっ{1B}\\n{1A}お城に{1A}穴を開けに行くのよー{1B}{1B}",
+   "jp_show": "では さっそく…\\n さあ みんなーっ \\n お城に 穴を開けに行くのよー",
+   "en": "So right away...\\n Come on, all!\\n We'll go punch a hole in the castle!"
+  },
+  {
+   "unit_id": "u_a68dabbeecbc",
+   "class": "dialogue",
+   "jp": "おーい{1B}{1A}おーい{1B}\\n{1A}ぼくたちですよーっ{1B}\\n{1A}踏んづけないで{1A}くださいね",
+   "jp_show": "おーい おーい \\n ぼくたちですよーっ \\n 踏んづけないで くださいね",
+   "en": "Hey! Hey!\\n It's us!\\n Please don't step on us!"
+  },
+  {
+   "unit_id": "u_b4fe48c2cb36",
+   "class": "dialogue",
+   "jp": "下界へ{1A}行かれるんでしょ{1B}？\\n{1A}だったら{1A}光のエレベーターを\\n{1A}お使いください\\n{1E}ぼくたちが{1A}くずれた岩を\\n{1A}かたづけて{1A}おきましたからね{1B}\\n{1A}早く{1A}ギールを追ってください{1B}\\n{1E}＠·10·さんなら{1A}きっと\\n{1A}ぼくたちを{1A}元の姿に\\n{1A}戻してくれると{1A}期待してます{1B}\\n{1E}頑張って{1A}くださいね{1B}\\n{1A}\\n{1A}",
+   "jp_show": "下界へ 行かれるんでしょ ？\\n だったら 光のエレベーターを\\n お使いください\\n{1E}ぼくたちが くずれた岩を\\n かたづけて おきましたからね \\n 早く ギールを追ってください \\n{1E}@[10]さんなら きっと\\n ぼくたちを 元の姿に\\n 戻してくれると 期待してます \\n{1E}頑張って くださいね \\n \\n",
+   "en": "You're going down to the lower world, right?\\n Then please use the Elevator of Light.\\n{1E}We've cleared away the fallen rocks\\n for you.\\n Hurry and go after Gheel.\\n{1E}We're hoping @[10]\\n will surely return us\\n to our original forms.\\n{1E}Do your best!\\n \\n"
+  },
+  {
+   "unit_id": "u_61783a4b6e8d",
+   "class": "dialogue",
+   "jp": "おーい{1B}{1A}おーい{1B}\\n{1A}気をつけてくれー\\n{1A}踏んづけないでくれよぉ{1B}",
+   "jp_show": "おーい おーい \\n 気をつけてくれー\\n 踏んづけないでくれよぉ",
+   "en": "Hey! Hey!\\n Be careful!\\n Don't step on us!"
+  },
+  {
+   "unit_id": "u_49427e233884",
+   "class": "dialogue",
+   "jp": "ぼくたち{1A}足元にいるんだぜ\\n{1A}虫メガネがあるなら{1A}そこで\\n{1A}よく見て{1A}おくれよぉ{1B}",
+   "jp_show": "ぼくたち 足元にいるんだぜ\\n 虫メガネがあるなら そこで\\n よく見て おくれよぉ",
+   "en": "We're down here at your feet.\\n If you have a magnifying glass,\\n look closely right there."
+  },
+  {
+   "unit_id": "u_e116a4f35324",
+   "class": "dialogue",
+   "jp": "やあ{1B}{1A}見つけてもらえましたね{1B}\\n{1A}ぼくら{1A}ギールのために{1A}こんなに\\n{1A}小さくされちまったんです",
+   "jp_show": "やあ 見つけてもらえましたね \\n ぼくら ギールのために こんなに\\n 小さくされちまったんです",
+   "en": "Hey, you found us!\\n Gheel shrank us\\n down to this size."
+  },
+  {
+   "unit_id": "u_c0b5d92aa207",
+   "class": "dialogue",
+   "jp": "くそおぅ…{1A}くやしいなぁ{1B}\\n{1A}ギールの奴に\\n{1A}浮遊城を{1A}占領されるなんて…",
+   "jp_show": "くそおぅ… くやしいなぁ \\n ギールの奴に\\n 浮遊城を 占領されるなんて…",
+   "en": "Darn it... how frustrating!\\n To think that Gheel\\n would occupy the Floating Castle..."
+  },
+  {
+   "unit_id": "u_b94fb7c73060",
+   "class": "dialogue",
+   "jp": "お願いです{1B}\\n{1A}あたしたちを{1A}助けてください{1B}\\n{1A}ギールは{1A}浮遊城にいます",
+   "jp_show": "お願いです \\n あたしたちを 助けてください \\n ギールは 浮遊城にいます",
+   "en": "Please!\\n Help us!\\n Gheel is in the Floating Castle."
+  },
+  {
+   "unit_id": "u_ef724f857305",
+   "class": "dialogue",
+   "jp": "ギールを{1A}やっつければ\\n{1A}この呪いもとけて{1A}あたしたち\\n{1A}元の姿に{1A}戻れるんです{1B}",
+   "jp_show": "ギールを やっつければ\\n この呪いもとけて あたしたち\\n 元の姿に 戻れるんです",
+   "en": "Beat Gheel to lift the curse,\\nso we can return to our\\noriginal forms."
+  },
+  {
+   "unit_id": "u_a8fd58404d1f",
+   "class": "dialogue",
+   "jp": "はははははは\\n{1A}甘いわ{1A}おまえたち{1B}\\n{1A}",
+   "jp_show": "はははははは\\n 甘いわ おまえたち \\n",
+   "en": "Hahahahaha!\\n You're all so naive!\\n"
+  },
+  {
+   "unit_id": "u_b1a23eee8c45",
+   "class": "dialogue",
+   "jp": "私が{1A}そうたやすく\\n{1A}この浮遊大陸へ{1A}入れるとでも\\n{1A}思うてかっ{1B}{1B}",
+   "jp_show": "私が そうたやすく\\n この浮遊大陸へ 入れるとでも\\n 思うてかっ",
+   "en": "Do you think I would let you\\n enter this floating continent\\n so easily?"
+  }
+ ]
+}

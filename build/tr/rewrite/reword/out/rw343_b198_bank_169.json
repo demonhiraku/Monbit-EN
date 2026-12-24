@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw343_b198_bank_169",
+ "fingerprint": "71d23fb55e53f010",
+ "units": {
+  "u_ed879d1c2568": {
+   "old": "Whether you raise dragons\\n or evolve them,\\n they'll never match my power.",
+   "new": "Whether you raise dragons\\n or evolve them,\\n they can't match my power.",
+   "round": 1
+  },
+  "u_db748383aed1": {
+   "old": "The effect on @[11]\\n has disappeared.",
+   "new": "The effect on @[11]\\n has vanished.",
+   "round": 1
+  },
+  "u_b74b799b9549": {
+   "old": "This power is the source that birthed the army of evil,\\n destroyed the Monbit tribe, and\\n brought the world to its knees.",
+   "new": "This power, source of the evil army,\\ndestroyed the Monbit,\\nand bowed the world.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

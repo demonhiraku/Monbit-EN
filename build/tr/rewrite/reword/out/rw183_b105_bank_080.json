@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw183_b105_bank_080",
+ "fingerprint": "4338cae329d31146",
+ "units": {
+  "u_823f1b3b869c": {
+   "old": "Even talking like this\\n is pretty painful.\\n \\n{1E}If you get your hands on the medicine,\\n come back here again.\\n I'll be waiting.\\n{1E}You're my only hope.\\n Come on, please.\\n Bye... ow, ow ow ow...",
+   "new": "Even talking like this\\n hurts a lot.\\n \\n{1E}If you get the medicine,\\n come back here again.\\n I'll be waiting.\\n{1E}You're my only hope.\\n Come on, please.\\n Bye... ow, ow ow ow...",
+   "round": 1
+  },
+  "u_b52a57e66fdc": {
+   "old": "If you went to that town over there,\\n there'd probably be some medicine\\n that could pull this out.",
+   "new": "If you went to that town,\\nthere'd be medicine\\nto pull this out.",
+   "round": 1
+  },
+  "u_73b151d80404": {
+   "old": "In this body,\\n I'd scare\\n the townsfolk, after all...",
+   "new": "In this body,\\nI'd scare\\nthe townsfolk...",
+   "round": 1
+  },
+  "u_cd9073af4522": {
+   "old": "Sorry to ask, little miss, but\\n if you go to town,\\n could you look for some medicine for me?",
+   "new": "Sorry, little miss, but\\nif you go to town,\\ncould you find me medicine?",
+   "round": 1
+  },
+  "u_cbd8614a9354": {
+   "old": "Even talking like this\\n is pretty painful, so\\n I'll go lie down over there.\\n{1E}If you get your hands on the medicine,\\n come back here again.\\n I'll come out for you.\\n{1E}You're my only hope, little miss.\\n Come on, please.\\n Bye... ow, ow ow ow...",
+   "new": "Talking like this\\n hurts me a lot, so\\n I'll go rest over there.\\n{1E}If you find the medicine,\\n come back here again.\\n I'll come out for you.\\n{1E}You're my only hope, miss.\\n Come on, please.\\n Bye... ow, ow ow ow...",
+   "round": 2
+  },
+  "u_3835b4bc381a": {
+   "old": "I'm called Rock.\\n Though, well, I've grown,\\n so now I'm Rock the rock man.\\n{1E}Little miss, looking closely,\\n you look a lot like\\n a Monbit I know...\\n{1E}Are you one of them?\\n I'm gentle, even if I don't look it.\\n Ha ha ha ha, ha... ow, ow ow ow...\\n{1E}Ohh, it hurts...\\n Laughing makes it throb.\\n \\n{1E}Actually, you see, in my foot\\n something got stuck in it.",
+   "new": "I'm Rock.\\n Well, I've grown,\\n so now I'm Rock the rock man.\\n{1E}Little miss, up close,\\n you look a lot like\\n a Monbit I know...\\n{1E}Are you one of them?\\n I'm gentle, despite my looks.\\n Ha ha ha ha, ha... ow, ow ow ow...\\n{1E}Ohh, it hurts...\\n Laughing makes it throb.\\n \\n{1E}Actually, in my foot\\n something's stuck.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

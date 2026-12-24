@@ -1,0 +1,147 @@
+1	Banger took a battle stance!	OK
+2	Sheeramic took a battle stance.	OK
+3	Satrimes took a battle stance.	OK
+4	Icebak took a battle stance.	OK
+5	Y-you insolent wretch! You will show my true power!	WRONG	high	The Japanese says 'wretch' (やつめ) which is harsher than 'fool'. The Japanese says 'You will show' (implied by context of the speaker being the one showing power, but literally 'give/show my true power'), whereas the English says 'I'll show you'. The Japanese implies the opponent will reveal the speaker's power, or the speaker is commanding the opponent to show it? Actually, re-reading: 'おれさまの 本当の力を みせてくれるわ' -> 'You will show me my true power' (commanding the opponent to reveal the speaker's hidden strength) OR 'I will show you my true power' (if 'くれる' is used reflexively or if the translation interprets the intent). Wait, 'みせてくれる' usually means 'you show me'. So the Japanese means 'You will show me my true power!' (implying the opponent's action reveals the speaker's power). The English says 'I'll show you'. This is a reversal of who is showing what. Also 'やつめ' is 'wretch/scum', 'fool' is softer.	Y-you insolent wretch! You'll show me my true power!
+6	I think this is the real fight!	OK
+7	Kupii! Kupipipii! Wait... wait a minute! Oh... you're not a Monbit person, are you? Then there's no way I could beat you... I did something wrong. Please forgive me!	OK
+8	Such a cruel... Please, forgive me!	OK
+9	Sheeramic is suffering a deep wound!	OK
+10	Why, where did you get such power? What is... a heart that saves people, a heart that loves comrades, to have such power... You, you! I am the Knight of the Demon Sea, Sheeramic!	MISSING	high	The Japanese explicitly states 'I am the Knight of the Demon Sea' (washi wa mukai no kishi) as a self-introduction. The English omits this specific title entirely, replacing it with just 'Curse you, curse you!'. The English also drops the final exclamation of his name.	Why, where did you get such power? What is... a heart that saves people, a heart that loves comrades, to have such power... Curse you, curse you! I am the Knight of the Demon Sea, Sheeramic!
+11	@M forgave Pterad.	OK
+12	Defeated Ape.	OK
+13	Gumo! Gumooo! Th-this... Gumomo... I defeated the Evil King Bing!	MISSING	high	The Japanese ends with 'Defeated the Evil King Bing' (邪王ビングを 倒した). The English ends with 'impossible...' and drops the entire final sentence about defeating the boss.	Gumo! Gumooo! Th-this... Gumomo... I defeated the Evil King Bing!
+14	Gyaaah! ............ Ugh... uuuugh! You lot... such a thing... D-damn... it... I defeated the Evil King Bing!	MISSING	high	The Japanese ends with 'I defeated the Evil King Bing' (邪王ビングを 倒した). The English stops at 'D-damn... it...' and completely omits the final sentence.	Gyaaah! ............ Ugh... uuuugh! You lot... such a thing... D-damn... it... I defeated the Evil King Bing!
+15	First, second... Lord Onada too... Now... I have defeated Onada!	MISSING	high	The Japanese explicitly states the sequence 'First, second...' (implying a second victory or a specific order of events) which is missing in the English. The Japanese says 'I have defeated Onada' (active voice, successful action), while the English 'Defeated Onada' is a fragment that could imply the action is complete but lacks the narrative flow of the Japanese. The Japanese includes an exclamation mark indicating triumph; the English is more fragmented and desperate.	First, second... Lord Onada too... Now... I have defeated Onada!
+16	Defeated the Evil Black Dragon.	OK
+17	Defeated Pterad.	OK
+18	Defeated Banger.	OK
+19	Defeated Sheeramic.	OK
+20	Defeated Satrimes.	OK
+21	At that time, the voices of the souls reached @M's head!	OK
+22	Thank you! Thanks to you, we can go to the true heaven!	OK
+23	Bahahahaha... It was a pity! Bahahahaha... Roam in a world of nightmare where you will never wake up!	WRONG	high	The Japanese says 'It was a pity' (referring to the victim's fate), while the English says 'Too bad for you' (which can imply the speaker is the one suffering or is dismissive). The Japanese explicitly states 'you will never wake up' (覚めることのない), whereas the English says 'where you always wake up', which is the exact opposite meaning.	Bahahahaha... What a pity! Bahahahaha... Roam forever in a nightmare world where you will never wake up!
+24	Evil King Buul! Kugutuba has taken revenge!	OK
+25	Kupipi! Have you realized my true power?	WRONG	high	The Japanese is a question asking if the player has realized the power. The English is a statement declaring that the player now knows it.	Kupipi! Now you know my true power!
+26	Bahahahaha... It's a pity! Bahahahaha...	WRONG	high	The Japanese says 'It's a pity' (regretting the situation or the player's state). The English says 'Too bad for you', which implies the player is the one who is unfortunate, whereas the Japanese is likely mocking the situation or the player's failure to stop him.	Bahahahaha... What a pity! Bahahahaha...
+27	Exposed the truth of Satrimes!	OK
+28	Evil Emperor Gheel took his battle stance.	OK
+29	Icebak took its battle stance! Icebak's preemptive attack.	OK
+30	Guwaaah! Nngh... Against you lot, I, Gheel... Ummgh... I must transform... No help for it. Behold! My true form! Know my hidden power!	OK
+31	Uwooooh! This is the power of Comet Gheel! I have reached the pinnacle of strength! Those who oppose me will be reduced to dust!	MISSING	high	The Japanese says 'reduce to dust' (粉みじんとする). The English says 'pinnacle of strength' for the second part, but the first part matches. Wait, looking closer at the Japanese: '我にはむかう者 粉みじんと してくれよう' (Those who oppose me will be reduced to dust). The English says 'I have reached the pinnacle of strength!' for the second sentence. The Japanese actually says 'I have reached the pinnacle of strength' in the first part? No. Let's re-parse Japanese Row 31: 'これぞ 妖星ギールの力' (This is the power of Comet Gheel), '我は最強を極めたり' (I have reached the pinnacle of strength), '我にはむかう者 粉みじんと してくれよう' (Those who oppose me will be reduced to dust). The English translates the first two parts correctly but misses the threat at the end entirely.	Uwooooh! This is the power of Comet Gheel! I have reached the pinnacle of strength! Those who oppose me will be reduced to dust!
+32	Mm... no good. My power... The evil power I received from Comet Gheel... Mmmh... Guh... No help for it. You lot have barely escaped death. Let's end the game here. Fuhahahaha...	OK
+33	Hahaha... How foolish, Monbit tribe! Even if you lead a dragon, before me they are ultimately equal to nothing. Know that there is no one in this world who can stop me! Hahaha... hahaha!	OK
+34	@[10] used Thought Wave.	MISSING	high	The Japanese says "念波" (nenpa), which translates to "Thought Wave" or "Mind Wave". The English uses "Psi", which is a different term (often implying psychic powers specifically, whereas nenpa is a generic mental wave in this game context).	@[10] used Thought Wave.
+35	However, @[10] has too many items and cannot take @[11].	OK
+36	@[10] obtained @[11].	OK
+37	@[10] used Thought Wave! From the Tree of Life growing in the desert, a gentle wave was felt. The power of life welled up!	MISSING	high	The Japanese says "念波" (Thought Wave), but the English says "Psi". The Japanese specifies the tree is "growing in the desert" (砂漠に生えた), which the English includes. The Japanese says the wave was "felt" (感じた), while the English says it "came from". The Japanese explicitly mentions "power of life" (生きる力), which the English translates as "power to live". The main discrepancy is the translation of 'nenpa' to 'Psi'.	@[10] used Thought Wave! A gentle wave came from the Tree of Life in the desert. The power of life welled up!
+38	Have you ever heard of a very wonderful town on an island somewhere in the sea? I don't trust it much. At this time when the whole world is in a terrible situation for Gheel's sake, I can't imagine such a dreamlike place exists. I told my friends too. But my friends went traveling, and that's all. Hey, you're traveling, right? Then let me give you this Truth Orb. It's a treasure passed down through generations in my family. It's a gem that dispels illusions and knows the truth. If the rumored town exists, it surely should reveal its true identity. Come on, take the Truth Orb!	WRONG	high	The Japanese says "I don't trust it much" (どうも信用できないんだ) and "I can't imagine" (思えないのだよ). The English says "I can trust it" (which is the opposite meaning) and "I doubt". The Japanese says "friends" (友達 - plural implied by context of telling them), English says "friend" (singular). The Japanese says "know the truth" (真実を知る), English says "reveals truth". The Japanese says "Come on, take..." (さあ...持ってけよ), English says "Now take...". The most critical error is the mistranslation of the speaker's trust in the town.	Heard of a wondrous town on an island somewhere at sea? I can't trust it. With the whole world suffering from Gheel now, I doubt a dreamlike place like that exists. I told my friends so. But my friends went traveling, and that's all. You're traveling, right? So take this Truth Orb. It's an heirloom passed on in my family for generations. It dispels illusions and reveals truth. If the rumored town exists, it must expose its identity. Now take the Truth Orb.
+39	That cannot be used here.	OK
+40	@[10]'s attack	OK
+41	Continuous attack of @[10]	OK
+42	The evil one's preemptive attack	OK
+43	@@[11] quickly dodged it	OK
+44	@@[10] started to flee	OK
+45	@@[10] used @[11]	OK
+46	@@[10] used @[11]'s magic	OK
+47	There was no effect on @[11]	OK
+48	The power acting on @[11] disappeared	OK
+49	@M was defeated in the battle	OK
+50	Defeated @[11]	OK
+51	@M won the battle and obtained @[11]G	OK
+52	Accumulated experience of @[12] points	OK
+53	@[11]'s level became @[12]	OK
+54	HP became @[11]! MP became @[12]!	OK
+55	Attack power became @[11]! Defense power became @[12]	OK
+56	Learned @[11] magic	OK
+57	Drank @[11]'s HP.	OK
+58	Drank @[11]'s MP.	OK
+59	@[10] became able to attack.	OK
+60	@[11] had attacks sealed.	OK
+61	@[10] became able to use magic.	OK
+62	@[11] had magic sealed.	OK
+63	@[10] became able to move.	OK
+64	@[11] had movement sealed.	OK
+65	@[10]'s @[11] rose up.	OK
+66	@[10]'s @[11] went down.	OK
+67	@[10]'s @[11] returned.	OK
+68	@[11]'s vision went dark / @ [11] went blind.	OK
+69	@[10] is protecting their body / @ [10] is guarding themselves.	OK
+70	@[10] cannot do anything.	OK
+71	@[10] called for allies.	OK
+72	@[10] spat out formic acid.	OK
+73	@[10] self-destructed	OK
+74	@[11] was affected by poison	OK
+75	@[10] spat out poison	OK
+76	@[10] threw mud	OK
+77	@[10] blew fire	OK
+78	@[10] spat numbing poison	OK
+79	@[10] came wrapping around	OK
+80	@[10] covered from above	OK
+81	@[10] threw a fireball	OK
+82	@[10] came charging in	OK
+83	@[10] fired a Bogan	OK
+84	@[10] threw a bomb	OK
+85	@[10] threw ice	OK
+86	@[10]'s confusion was healed	OK
+87	@[11]'s head became confused	OK
+88	@[10] caused a blizzard	OK
+89	[@10] split.	OK
+90	[@11] went to merge.	OK
+91	[@10]'s @[12]-stage attack.	WRONG	high	The Japanese says 'stage' (dan), implying a level or tier of attack, while the English says 'hit', implying a number of strikes. This changes the mechanic description.	[@10]'s @[12]-stage attack.
+92	[@10] fell into sleep.	OK
+93	The Wood Doll received the evil attack.	OK
+94	[@11] was afflicted by a curse.	OK
+95	[@10] is having attacks sealed.	OK
+96	[@10] is having magic sealed.	OK
+97	@[10] is having their actions sealed.	OK
+98	@[11] appeared.	OK
+99	However, allies did not come.	MISSING	high	The Japanese specifies 'allies' (仲間は), whereas the English says 'no one'. In a fantasy RPG context, 'no one' is a broader and potentially misleading translation if the expectation was specifically for party members or allies to arrive.	But no allies came.
+100	@[10] moved toward @[11].	OK
+101	@[11]'s attack.	OK
+102	@[10]'s @[11] attack.	OK
+103	@D roared loudly.	OK
+104	@D licked @[11].	OK
+105	@D protected @[11].	OK
+106	@[11]'s poison disappeared.	OK
+107	@[11] reduced @[10]'s attack.	WRONG	high	The Japanese 'ふせい' (fusei) means 'reduce' or 'weaken'. The English 'blocked' implies stopping it entirely, which is a slight difference in meaning.	@[11] reduced @[10]'s attack.
+108	@[10] reduced @[11]'s magic.	WRONG	high	The Japanese 'ふせい' (fusei) means 'reduce' or 'weaken'. The English 'blocked' implies stopping it entirely, which is a slight difference in meaning.	@[10] reduced @[11]'s magic.
+109	@[11] repelled @[10]'s attack.	OK
+110	@[10] repelled @[11]'s magic.	OK
+111	@[10] is confused.	OK
+112	@[11] was flung into the distance.	OK
+113	@M was sent flying toward the empty sky beyond.	OK
+114	There is no way. Let's wait for someone else, another traveler, to pass by. Anyway, I'm sorry...	OK
+115	Oh dear, I'm in a fix! The cart's wheel got stuck in a rut and it won't move anymore. I'm sorry, but could you lend me a hand?	OK
+116	That would be a great help! So, could you please push it up from behind for a moment?	OK
+117	Eh?! Ah, no... hehehe. It's, it's quite cold, isn't it? I'll wait for another person to pass by!	MISSING	high	The Japanese explicitly states 'I'll wait for another person to pass by' (ほかに 人が通るのをまちますよ) at the end. The English completely omits this sentence, leaving the player unsure if the NPC is still asking for help or has given up. This is a significant omission of the NPC's reaction to the cold.	Eh? Ah, no... ha ha ha. It's, it's pretty cold, isn't it. I'll wait for someone else to pass by!
+118	The cart moved!	OK
+119	Yahoo! It moved! Thanks to you, I was saved! Thank you very much. I am someone who lives in Alma Village. If you ever come to the village, please be sure to visit! I'm sorry, but I'm in a hurry... You really saved me. Please definitely come to the village!	OK
+120	HP became @[11]! MP became @[12]!	OK
+121	The confusion of @[10] has been healed!	OK
+122	@[10] used Nianba!	MISSING	high	The Japanese spells the move 'Nianba' (likely a specific spell name), while the English translates it as 'Psi', which is a generic term and not the actual name of the move.	@[10] used Nianba!
+123	@[10] read the characters on the standing sign!	OK
+124	@S hit Ice Bomber into the iceberg! Then...	OK
+125	The iceberg shattered! The road leading to the inland opened.	OK
+126	What a surprise, found @[11]!	OK
+127	@[10] put @[11] into @[12]'s tool bag.	OK
+128	@[12] obtained @[11].	OK
+129	By the order of my father, I have hidden my form, become a shadow, and watched over you while gathering your power.	WRONG	high	The Japanese says 'my father' (お父上), while the English says 'your brother'. The Japanese says 'gathering your power' (お力をためして), while the English says 'tested your strength'.	By my father's order, I hid in the shadows, watched over you, and gathered your power.
+130	@[10] repelled @[11]'s magic!	OK
+131	@M used Thought Wave.	MISSING	high	The Japanese says 'Thought Wave' (念波), while the English says 'Psi'.	@M used Thought Wave.
+132	@M used @[11].	OK
+133	Got it!	OK
+134	@[10] is protecting his body!	MISSING	high	The Japanese says 'protecting his body' (身がまえている), while the English says 'bracing'.	@[10] is protecting his body!
+135	However, @Q is dead.	OK
+136	@S used Thought Wave! @S read the sign's writing!	MISSING	high	The Japanese says 'Thought Wave' (念波), while the English says 'Psi'.	@S used Thought Wave! @S read the sign's writing!
+137	Beware of avalanches! Do not shout! - Elpa Village Mayor -	OK
+138	@M received @[11] points of damage.	OK
+139	@Q received @[11] points of damage.	OK
+140	@D received @[11] points of damage.	OK
+141	Yahoo! Yahooi!	OK
+142	It's me! It's Onada!	OK
+143	What a surprise, found @[11]!	OK
+144	Welcome to Torpono Town. To the east is Riska Village, famous for Burst Shrooms.	WRONG	high	The Japanese says 'East' (東), but the English says 'west'. This is a direct contradiction in direction.	Welcome to Torpono Town. To the east is Riska Village, famous for Burst Shrooms.
+145	@M defeated the battle! Obtained @[11]G!	OK
+146	What a surprise, @[11] was found.	OK
+147	@[10] obtained @[11]!	OK

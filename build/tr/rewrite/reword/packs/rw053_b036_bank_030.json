@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw053_b036_bank_030",
+ "source_batch": "b036_bank_030",
+ "scene": "bank_030",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 旅人の服 = Traveler's Clothes (short: Traveler); 旅のナイフ = Trip Knife; 元気のコケ = Vigor Moss (short: Vigor); アゼス = Azes; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "eb747e3e0b5b60aa",
+ "rows": [
+  {
+   "unit_id": "u_8524840b217f",
+   "class": "markerless-plain",
+   "jp": "旅のナイフ（たびのないふ）\\n装備すると{1A}攻撃力が\\n·17·ポイントあがる",
+   "jp_show": "旅のナイフ（たびのないふ）\\n装備すると 攻撃力が\\n[17]ポイントあがる",
+   "old_en": "Trip Knife\\nWhen equipped, raises attack power\\nby [17] points.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "42",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_2f27a5851731",
+   "class": "markerless-plain",
+   "jp": "旅人の服（たびびとのふく）\\n装備すると{1A}防御力が\\n·16·ポイントあがる",
+   "jp_show": "旅人の服（たびびとのふく）\\n装備すると 防御力が\\n[16]ポイントあがる",
+   "old_en": "Traveler's Clothes\\nWhen equipped, raises defense power\\nby [16] points.",
+   "constraints": "max_slot=43",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "48",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43"
+   }
+  },
+  {
+   "unit_id": "u_b1577dfd927b",
+   "class": "dialogue",
+   "jp": "ほかのも\\n{1A}見てみるかい？\\n{1A}",
+   "jp_show": "ほかのも\\n 見てみるかい？\\n",
+   "old_en": "Want to see the others too?\\n",
+   "constraints": "max_slot=16;lines<=3",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "17",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bd1d4e4eb803",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}あなたはモンビット族{1B}\\n{1A}大神官＠Ｍどのの他にも\\n{1A}いらっしゃったとは…",
+   "jp_show": "おお あなたはモンビット族 \\n 大神官@Mどのの他にも\\n いらっしゃったとは…",
+   "old_en": "Oh! Besides the Great Priest @M, there was another of the Monbit people...",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "51",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_084a9edb3615",
+   "class": "dialogue",
+   "jp": "モンビットの大神官{1A}＠Ｍどの\\n{1A}全世界の民は{1A}今や\\n{1A}あなたに{1A}すがる他はありません\\n{1E}·15·人の邪王を{1A}打ち倒し\\n{1A}必ずや{1A}邪帝ギールの野望を\\n{1A}阻止してくだされ{1B}",
+   "jp_show": "モンビットの大神官 @Mどの\\n 全世界の民は 今や\\n あなたに すがる他はありません\\n{1E}[15]人の邪王を 打ち倒し\\n 必ずや 邪帝ギールの野望を\\n 阻止してくだされ",
+   "old_en": "Great Priest @M of the Monbit\\nAll the people of the world now\\nhave no one to rely on but you.\\n{1E}Strike down the [15] Evil Kings\\nand be sure to stop the ambitions\\nof Evil Emperor Gheel.",
+   "constraints": "max_slot=104;lines<=1",
+   "fit": {
+    "src": "104",
+    "enc_bytes": "123",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=104;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f6f0b02367e5",
+   "class": "dialogue",
+   "jp": "モンビット族のかたき{1A}いや\\n{1A}全世界の人々の敵{1A}邪帝ギール{1B}\\n{1A}必ずや{1A}倒してくだされ{1B}",
+   "jp_show": "モンビット族のかたき いや\\n 全世界の人々の敵 邪帝ギール \\n 必ずや 倒してくだされ",
+   "old_en": "The enemy of the Monbit people, no, of all the world's people: Evil Emperor Gheel. Be sure to defeat him.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "69",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_abdc5d7b13af",
+   "class": "dialogue",
+   "jp": "おお{1A}待っとったぞ{1B}\\n{1A}いま{1A}こちらの旅のお方にな\\n{1A}恐しい話を{1A}聞いたとこじゃ",
+   "jp_show": "おお 待っとったぞ \\n いま こちらの旅のお方にな\\n 恐しい話を 聞いたとこじゃ",
+   "old_en": "Oh, I've been waiting for you! I just heard a terrible story from this traveler here.",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "51",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ba3ccdf65863",
+   "class": "dialogue",
+   "jp": "知っての通り{1A}世界の平和は\\n{1A}邪帝ギールと·15·人の邪王に奪われ\\n{1A}民",
+   "jp_show": "知っての通り 世界の平和は\\n 邪帝ギールと[15]人の邪王に奪われ\\n 民",
+   "old_en": "As you know, Evil Emperor Gheel and the [15] Evil Kings stole the world's peace, and the people",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "60",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  }
+ ]
+}

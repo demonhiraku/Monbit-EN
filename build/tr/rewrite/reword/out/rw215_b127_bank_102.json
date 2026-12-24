@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw215_b127_bank_102",
+ "fingerprint": "e5a0fd86defd751e",
+ "units": {
+  "u_7486267f0934": {
+   "old": "are of the Kumara tribe.",
+   "new": "are Kumara folk.",
+   "round": 1
+  },
+  "u_40e510a56532": {
+   "old": "Before, Amerirand wasn't surrounded by ice like this.\\nIt was a warm place, rich in greenery.",
+   "new": "Before, Amerirand wasn't ringed by ice like this.\\nIt was warm and rich in greenery.",
+   "round": 1
+  },
+  "u_e84decfe2615": {
+   "old": "I heard this long ago from someone who crossed the sea,\\nbut do you know of Karialand?\\n{1E}They say that near that continent\\nthere is a small country with a beautiful princess.",
+   "new": "Long ago I heard from someone who crossed the sea,\\nbut do you know Karialand?\\n{1E}They say near that continent\\nthere's a small country with a beautiful princess.",
+   "round": 1
+  },
+  "u_b6c1ee1b8a7e": {
+   "old": "Oh, welcome, traveler.\\nThis village is called Selina's Village.\\nWe",
+   "new": "Oh, welcome, traveler.\\nThis village is named Selina's.\\nWe",
+   "round": 2
+  },
+  "u_916917a73aef": {
+   "old": "Oh, you crossed the sea? \\nAll the way to this frozen land.\\nThis is Selina's Village of the Kumara tribe.",
+   "new": "Oh, you came across the sea \\nto this frozen land.\\nThis is the Kumara Selina's village.",
+   "round": 2
+  },
+  "u_6572de95392c": {
+   "old": "Snorrrrk... I hate this...\\nWho's that, who's there...?\\nMy nose is running... snrk, snorrrrk.",
+   "new": "Snorrrk... I hate it...\\nWho's there...?\\nNose runs... snrk, snorrrk.",
+   "round": 2
+  },
+  "u_5436908fdadf": {
+   "old": "The ice is melting and the snow's gone soft, but...\\nmy cold just won't go away...\\nSniff, snorrrrk, snort.",
+   "new": "Ice melts, snow thaws but...\\nmy cold stays...\\nSniff, snorrk, snort.",
+   "round": 2
+  },
+  "u_9028663e41ca": {
+   "old": "Fwaa, fwaaah... \\nMmm, so nice... warm and cozy... getting sleepy... zzz.",
+   "new": "Fwa, fwaah...\\nMmm, nice... warm, snug.\\ndrowsy... zzz.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

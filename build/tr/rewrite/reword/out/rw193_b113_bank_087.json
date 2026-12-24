@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw193_b113_bank_087",
+ "fingerprint": "cbd8a24ce9ce31fc",
+ "units": {
+  "u_d4286184b5fc": {
+   "old": "Oh, you...\\n Thank you.\\n You came to help me, didn't you?",
+   "new": "Oh, you...\\n Thank you.\\n You came to help me, right?",
+   "round": 1
+  },
+  "u_7b4df4f68749": {
+   "old": "Sorry, don't mind it...\\n It's just that with one missing,\\n I felt uneasy, that's all.",
+   "new": "Sorry, don't mind it...\\n It's just that with one gone,\\n I felt uneasy, that's all.",
+   "round": 1
+  },
+  "u_6075c0e6c7e5": {
+   "old": "Gyaa, gyaa!\\n \\n \\nPterad swooped down.\\n \\n \\n{1E}Gyaa! What's this, gya? You're\\n my prey, gya!\\n I won't let you steal it, gyaa!",
+   "new": "Gyaa, gyaa!\\n \\n \\nPterad swooped down.\\n \\n \\n{1E}Gyaa! What's this, gya? You're\\n my prey, gya!\\n You can't steal it, gyaa!",
+   "round": 1
+  },
+  "u_3a2d3383247d": {
+   "old": "Princess @Q\\njoined @M and @D\\nas a traveling companion.",
+   "new": "Princess @Q\\nnow travels with @M\\nand @D.",
+   "round": 2
+  },
+  "u_699cdf5c0125": {
+   "old": "Ugh... ughhh...",
+   "new": "Uhh...ugh",
+   "round": 2
+  },
+  "u_c95520c2e2b3": {
+   "old": "Gyaa! Genki-gya? You came!\\n Just like I said, the Purple Pearl\\n was on the small southern island, gya?",
+   "new": "Gyaa! Genki-gya? You came!\\nAs I said, PurPearl\\nwas on the south isle, gya?",
+   "round": 2
+  },
+  "u_abcd58e91996": {
+   "old": "Thank you. I won't be bad anymore, gya.\\n As thanks for forgiving me,\\n I'll tell you about the Purple Pearl, gya.",
+   "new": "Thanks gya. I'm good now.\\nForgiven, in thanks I'll\\ntell of PurPearl, gya.",
+   "round": 2
+  },
+  "u_9b82fc12431f": {
+   "old": "You've got courage and strength, gya.\\n There are scary guys in the sea too, gya,\\n so be careful. Stay well, gyaa!",
+   "new": "You're brave and strong, gya\\nSea's got scary ones, gya\\nTake care, stay well, gyaa!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

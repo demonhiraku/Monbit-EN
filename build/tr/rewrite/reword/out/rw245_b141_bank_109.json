@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw245_b141_bank_109",
+ "fingerprint": "f01ef9a6a972613b",
+ "units": {
+  "u_7067c0c01b27": {
+   "old": "Until the day I die,\\n I will never forget\\n you folks.",
+   "new": "Until I die,\\n I'll never forget\\n you folks.",
+   "round": 1
+  },
+  "u_6e98485de0b0": {
+   "old": "a gentle animal, wasn't he?",
+   "new": "a gentle animal, eh?",
+   "round": 1
+  },
+  "u_5396d2dd5229": {
+   "old": "Still, travel is tiring.\\n So, would you rub my shoulders for me?",
+   "new": "Travel's tiring, though.\\n So, rub my shoulders?",
+   "round": 2
+  },
+  "u_2a96307a2615": {
+   "old": "Hee hee hee, I'm only joking.\\n You really are\\n a good person.",
+   "new": "Ha ha, I'm joking.\\n You're a truly\\n good person.",
+   "round": 2
+  },
+  "u_f16d37201084": {
+   "old": "Hee hee hee.\\n I'm saved.\\n Thank you.\\n{1E}I got to see the granddaughter\\n I wanted to see,\\n and I am so very happy.",
+   "new": "Hee hee hee.\\n You saved me.\\n Thanks.\\n{1E}Seeing the granddaughter\\n I wanted to see\\n makes me so happy.",
+   "round": 2
+  },
+  "u_172473ad39d8": {
+   "old": "I wonder if that Seidon\\n and his child, who saved the village,\\n are doing well.",
+   "new": "Are Seidon and his child,\\nvillage saviors, well?",
+   "round": 2
+  },
+  "u_e1c6f0158ac5": {
+   "old": "Thank you for seeing me\\n all the way to my granddaughter's house.\\n I will never forget this kindness.",
+   "new": "Thanks for the ride\\nto my granddaughter's.\\nI'll remember it.",
+   "round": 2
+  },
+  "u_d428e6ebf614": {
+   "old": "Hee hee hee, I'm only joking.\\n Still, you're not as gentle\\n as I thought, are you?\\n{1E}In any case, until the day I die,\\n I will never forget\\n you folks.",
+   "new": "Hee hee, just kidding.\\n But you're not as gentle\\n as I thought, huh?\\n{1E}Anyway, till I die,\\n I won't forget\\n you folks.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

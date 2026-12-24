@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw254_b147_bank_111",
+ "source_batch": "b147_bank_111",
+ "scene": "bank_111",
+ "names": "モンビット族 = Monbit",
+ "fingerprint": "b781f7f6c1bc87f4",
+ "rows": [
+  {
+   "unit_id": "u_4f646ee7e02c",
+   "class": "dialogue",
+   "jp": "町の近くに\\n{1A}レース場が{1A}できたもんで\\n{1A}遊んで{1A}ばかりいるのよ{1B}",
+   "jp_show": "町の近くに\\n レース場が できたもんで\\n 遊んで ばかりいるのよ",
+   "old_en": "They built a racetrack near town,\\nso he does nothing but play.",
+   "constraints": "max_slot=37;lines<=1",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "39",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_aeb4604df8a7",
+   "class": "dialogue",
+   "jp": "おかしいわ…\\n{1A}お店に{1A}人もいないし\\n{1A}他の人は{1A}どうしたのかしら？",
+   "jp_show": "おかしいわ…\\n お店に 人もいないし\\n 他の人は どうしたのかしら？",
+   "old_en": "How strange...\\nThe shops are empty too.\\nWhere did everyone go?",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "40",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8f58f54a8dc1",
+   "class": "dialogue",
+   "jp": "町にも{1A}すっかり\\n{1A}活気が戻って\\n{1A}ほんとに{1A}よかったわ{1B}",
+   "jp_show": "町にも すっかり\\n 活気が戻って\\n ほんとに よかったわ",
+   "old_en": "I'm so glad the town\\nhas its liveliness back\\nat last.",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "35",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8b63100f515c",
+   "class": "dialogue",
+   "jp": "夢の中で{1A}なやましつづけてた\\n{1A}あの化け物がね\\n{1A}退治される{1A}夢を見たんですよ",
+   "jp_show": "夢の中で なやましつづけてた\\n あの化け物がね\\n 退治される 夢を見たんですよ",
+   "old_en": "I dreamed that the monster\\nthat kept haunting my dreams\\nwas finally destroyed.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "53",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a7cb512d8303",
+   "class": "dialogue",
+   "jp": "あなたにも{1A}見せたい夢でしたよ\\n{1A}うーん{1A}…気持ちよく\\n{1A}眠れるという{1A}もんですよ",
+   "jp_show": "あなたにも 見せたい夢でしたよ\\n うーん …気持ちよく\\n 眠れるという もんですよ",
+   "old_en": "I wish you could've seen that dream.\\nMmm... it's the kind of sleep\\nthat feels wonderful.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "58",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ba207d9648fc",
+   "class": "dialogue",
+   "jp": "まあ{1A}聞いてくださいよ\\n{1A}\\n{1A}\\n{1E}ここんとこ{1A}悪夢にうなされ通しで\\n{1A}全然{1A}眠れないんですよ\\n{1A}\\n{1E}もう{1A}恐くて{1A}恐くて…\\n{1A}ほら{1B}\\n{1A}目が{1A}真っ赤でしょ{1B}",
+   "jp_show": "まあ 聞いてくださいよ\\n \\n \\n{1E}ここんとこ 悪夢にうなされ通しで\\n 全然 眠れないんですよ\\n \\n{1E}もう 恐くて 恐くて…\\n ほら \\n 目が 真っ赤でしょ",
+   "old_en": "Oh, listen to this.\\n{1E}Lately I've had nothing but nightmares\\nand can't sleep at all.\\n{1E}I'm so scared, so scared...\\nLook,\\nmy eyes are bright red, aren't they?",
+   "constraints": "max_slot=91;lines<=1",
+   "fit": {
+    "src": "91",
+    "enc_bytes": "104",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=91;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ed6bf6a99acd",
+   "class": "dialogue",
+   "jp": "町長さんの家は\\n{1A}ほらっ\\n{1A}すぐ{1A}そこだよん",
+   "jp_show": "町長さんの家は\\n ほらっ\\n すぐ そこだよん",
+   "old_en": "The mayor's house is\\nright over there,\\nyou know.",
+   "constraints": "max_slot=25;lines<=3",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "30",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ae59eef8bc81",
+   "class": "dialogue",
+   "jp": "うひゃー\\n{1A}ぼくたち{1A}氷の中にいたなんて…\\n{1A}もう{1A}コオリゴリだーなんてね{1B}\\n{1E}えっへへへ…\\n{1A}そこの家が\\n{1A}町長さんの家だよん",
+   "jp_show": "うひゃー\\n ぼくたち 氷の中にいたなんて…\\n もう コオリゴリだーなんてね \\n{1E}えっへへへ…\\n そこの家が\\n 町長さんの家だよん",
+   "old_en": "Whoa!\\nTo think we were inside the ice...\\nWhat an ice-cold gag, huh?\\n{1E}Heh heh heh...\\nThat house over there\\nis the mayor's house, you know.",
+   "constraints": "max_slot=72;lines<=6",
+   "fit": {
+    "src": "72",
+    "enc_bytes": "91",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=72;jp_lines=6"
+   }
+  }
+ ]
+}

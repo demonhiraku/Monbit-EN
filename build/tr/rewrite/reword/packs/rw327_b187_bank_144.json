@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw327_b187_bank_144",
+ "source_batch": "b187_bank_144",
+ "scene": "bank_144",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; ブラキール = Brakeel; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "adf2f17a2d8ac09f",
+ "rows": [
+  {
+   "unit_id": "u_4441f46b26c5",
+   "class": "dialogue",
+   "jp": "海は{1A}恐ろしいところよ\\n{1A}バーブのような{1A}まぬけはおらぬわ\\n{1A}楽しい旅だとよいな{1B}{1A}はははは…",
+   "jp_show": "海は 恐ろしいところよ\\n バーブのような まぬけはおらぬわ\\n 楽しい旅だとよいな はははは…",
+   "old_en": "The sea is a dreadful place.\\nNo fool like Baab will be there.\\nI hope you enjoy the trip. Hahahaha...",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "66",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  }
+ ]
+}

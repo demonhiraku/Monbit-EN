@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw261_b150_bank_111",
+ "fingerprint": "03926dd6dce98c81",
+ "units": {
+  "u_c5b39431b684": {
+   "old": "Huh? What's that? The townsfolk who vanished are in that jar you carry...",
+   "new": "Huh? What? The vanished townsfolk are in the jar you carry...",
+   "round": 1
+  },
+  "u_211140c56019": {
+   "old": "Oh, is that so... A-anyway, set the jar down there and let me see it.\\n@[10] set the Trapped Jar on the floor.",
+   "new": "Oh, is that so... A-anyway, put the jar there and show me.\\n@[10] set the Trapped Jar on the floor.",
+   "round": 1
+  },
+  "u_943b6639589c": {
+   "old": "Everyone, I'm glad you're all well. I'm so...",
+   "new": "Everyone, glad you're all well. I'm so...",
+   "round": 1
+  },
+  "u_b399edf44ae3": {
+   "old": "I've heard of this in old tales.\\n I believe...\\n \\n{1E}Those trapped in the jar can come out\\n when called by a voice they remember,\\n or so they say...\\n{1E}If they're townsfolk,\\n they should know my voice.\\n \\n{1E}All right.\\n Let's call them.\\n \\n{1E}Hey! Hey!\\n It's me, the mayor!\\n Everyone, come on out!",
+   "new": "I've heard this in old tales.\\n I believe...\\n \\n{1E}Those trapped in the jar can come out\\n when a voice they know calls them,\\n they say...\\n{1E}If they're townsfolk,\\n they should know my voice.\\n \\n{1E}All right.\\n Let's call them.\\n \\n{1E}Hey! Hey!\\n It's me, the mayor!\\n Everyone, come on out!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

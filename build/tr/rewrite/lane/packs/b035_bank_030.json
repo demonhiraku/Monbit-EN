@@ -1,0 +1,225 @@
+{
+ "batch_id": "b035_bank_030",
+ "scene": "bank_030",
+ "prev": [
+  {
+   "unit_id": "u_f3b19b548cd7",
+   "jp": "どなたを 復活させるのじゃな？"
+  },
+  {
+   "unit_id": "u_748ee31c4463",
+   "jp": "では @[10]さんに\\n 復活のまじないをしましょう"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_0e4222ddfd3d",
+   "jp": "ほかに何か\\n 売ってくれるかね？\\n"
+  },
+  {
+   "unit_id": "u_e5ba3565b63b",
+   "jp": "何をみたいのかね？\\n \\n"
+  }
+ ],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_5ed31e27d7df",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=1",
+   "jp": "呪われている人は\\n{1A}いないようじゃの{1B}",
+   "jp_show": "呪われている人は\\n いないようじゃの",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_1340a23367cd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "どなたの\\n{1A}呪いを{1A}とくのかな？",
+   "jp_show": "どなたの\\n 呪いを とくのかな？",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_7bd4bee09e1c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=2",
+   "jp": "＠·10·さんですな\\n{1A}では{1A}呪いときの{1A}まじないを…",
+   "jp_show": "@[10]さんですな\\n では 呪いときの まじないを…",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_57b183adcda1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·10·の{1A}呪いは{1A}とかれた",
+   "jp_show": "@[10]の 呪いは とかれた",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_920038330da5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "＠·10·が{1A}レベルを上げるには\\n{1A}あと{1A}＠·11·の経験を\\n{1A}積み重ねて{1A}ゆくことじゃ{1B}",
+   "jp_show": "@[10]が レベルを上げるには\\n あと @[11]の経験を\\n 積み重ねて ゆくことじゃ",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_84bd13f60dc8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "いらっしゃい{1B}\\n{1A}うちはなんでも屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちはなんでも屋だよ\\n どんな用事かね？",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_23103e08f049",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=16;lines<=2",
+   "jp": "ほかに{1A}用事は\\n{1A}あるかね？",
+   "jp_show": "ほかに 用事は\\n あるかね？",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_cbd5b31cd5d6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=15;lines<=3",
+   "jp": "また来てくださいね{1B}\\n{1A}\\n{1A}",
+   "jp_show": "また来てくださいね \\n \\n",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_bf0b410bf1b6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=1",
+   "jp": "旅は{1A}つらいだろうけど\\n{1A}がんばってくださいね\\n{1A}＠Ｍさん{1B}",
+   "jp_show": "旅は つらいだろうけど\\n がんばってくださいね\\n @Mさん",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_a2937fd34ddb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=3",
+   "jp": "どれを買って\\n{1A}もらえるかね？\\n{1A}",
+   "jp_show": "どれを買って\\n もらえるかね？\\n",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_adec5e220df3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=3",
+   "jp": "＠·10·だね\\n{1A}どうもありがとう{1B}\\n{1A}",
+   "jp_show": "@[10]だね\\n どうもありがとう \\n",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_2f924f639575",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=3",
+   "jp": "どなたがこれを\\n{1A}持つのかね？\\n{1A}",
+   "jp_show": "どなたがこれを\\n 持つのかね？\\n",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_010882018f2d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=3",
+   "jp": "＠·11·さんはこれを装備\\n{1A}できないけどいいのかい？\\n{1A}",
+   "jp_show": "@[11]さんはこれを装備\\n できないけどいいのかい？\\n",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_d2915fc25583",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=3",
+   "jp": "では＠·11·さん\\n{1A}これをどうぞ{1B}\\n{1A}",
+   "jp_show": "では@[11]さん\\n これをどうぞ \\n",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_9cd9cbe2ec88",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "＠·11·さんは\\n{1A}持ち物がいっぱいだね\\n{1A}\\n{1E}どれかを売るか\\n{1A}捨ててから\\n{1A}また来てくださいね{1B}",
+   "jp_show": "@[11]さんは\\n 持ち物がいっぱいだね\\n \\n{1E}どれかを売るか\\n 捨ててから\\n また来てくださいね",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_34ba4d88b1fe",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=3",
+   "jp": "＠·10·かい？\\n{1A}残念だけどお金が\\n{1A}足りないようだね",
+   "jp_show": "@[10]かい？\\n 残念だけどお金が\\n 足りないようだね",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_77cb86205ee1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=3",
+   "jp": "ほかに\\n{1A}買うものがあるかい？\\n{1A}",
+   "jp_show": "ほかに\\n 買うものがあるかい？\\n",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_72b6e655a794",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=3",
+   "jp": "どれを売って\\n{1A}くれるのかね？\\n{1A}",
+   "jp_show": "どれを売って\\n くれるのかね？\\n",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_d6ce191ef479",
+   "class": "dialogue",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=29;lines<=3",
+   "jp": "＠·10·なら{1A}買値は\\n{1A}＠·11·ゴールドだけどいいかね\\n{1A}",
+   "jp_show": "@[10]なら 買値は\\n @[11]ゴールドだけどいいかね\\n",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_a70985f96053",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=3",
+   "jp": "うーん{1A}残念だけど\\n{1A}しかたがないね\\n{1A}",
+   "jp_show": "うーん 残念だけど\\n しかたがないね\\n",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_5b7e553dd367",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=13;lines<=3",
+   "jp": "どうもありがとう{1B}\\n{1A}\\n{1A}",
+   "jp_show": "どうもありがとう \\n \\n",
+   "legacy_len": 13
+  },
+  {
+   "unit_id": "u_16472a82eaf0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "悪いけど＠·10·は\\n{1A}買い取ることはできないね{1B}\\n{1A}",
+   "jp_show": "悪いけど@[10]は\\n 買い取ることはできないね \\n",
+   "legacy_len": 35
+  }
+ ]
+}

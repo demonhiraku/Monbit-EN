@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw135_b080_bank_064",
+ "source_batch": "b080_bank_064",
+ "scene": "bank_064",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 鉄の兜 = Iron Helmet (short: IronHL); 石像 = Stone Idol (short: Idol); ビマール = Bimaal; ペノン = Penon; コンダ族 = Konda; モンビット族 = Monbit",
+ "fingerprint": "56cf1c609f626e3f",
+ "rows": [
+  {
+   "unit_id": "u_4c7b3964979b",
+   "class": "dialogue",
+   "jp": "よお{1A}めずらしくお客さんかい\\n{1A}こんな穴ぐらに{1A}よく来たな\\n{1A}ここじゃ{1A}＠·11·を掘ってんだ",
+   "jp_show": "よお めずらしくお客さんかい\\n こんな穴ぐらに よく来たな\\n ここじゃ @[11]を掘ってんだ",
+   "old_en": "Hey, a rare guest, huh?\\n You sure came a long way to a hole like this.\\n We dig @[11] here.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "58",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b76d0e0f0bcc",
+   "class": "dialogue",
+   "jp": "まあ{1A}せっかく来たんだ\\n{1A}＠·11·を{1A}ひとつ持ってくかい？\\n{1A}",
+   "jp_show": "まあ せっかく来たんだ\\n @[11]を ひとつ持ってくかい？\\n",
+   "old_en": "Well, since you came all this way,\\n want to take one @[11] with you?",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "40",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  }
+ ]
+}

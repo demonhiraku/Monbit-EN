@@ -1,0 +1,225 @@
+{
+ "batch_id": "b148_bank_111",
+ "scene": "bank_111",
+ "prev": [
+  {
+   "unit_id": "u_6ace4b1c8be6",
+   "jp": "これからは\\n 自分らの町は\\n 自分で 守らんとな \\n{1E}な \\n あんたも そう思うだろ \\n"
+  },
+  {
+   "unit_id": "u_4b01caebcc1c",
+   "jp": "邪悪の者らめ\\n 今度入って 来やがったら\\n ぶった切って やるぜ \\n{1E}町の守りは\\n この 戦士アーベに\\n おまかせだぜ"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_82f6df590fe6",
+   "jp": "曲芸団は 楽しかったわぁ\\n あなたも ごらんになった？\\n"
+  },
+  {
+   "unit_id": "u_fbad25dd7f5c",
+   "jp": "トゲのムチ（とげのむち）\\n装備すると 攻撃力が\\n[16][17]ポイントあがる"
+  }
+ ],
+ "names": "オースランド = Ausland; 雪男 = Ape; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); トゲのムチ = Thorn Whip (short: ThornWhip); ジンタ = Jinta; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_c952e9a983e4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=14;lines<=1",
+   "jp": "んもーぉ{1B}\\n{1A}んもーぉ{1B}\\n{1A}",
+   "jp_show": "んもーぉ \\n んもーぉ \\n",
+   "legacy_len": 6
+  },
+  {
+   "unit_id": "u_5e5dbb6cc479",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=12;lines<=1",
+   "jp": "もぉー\\n{1A}ももぉー{1B}\\n{1A}",
+   "jp_show": "もぉー\\n ももぉー \\n",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_74775ab43ddb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "昔から{1A}万年雪の下には\\n{1A}雪男が{1A}住んでるって\\n{1A}いい伝えよ{1B}",
+   "jp_show": "昔から 万年雪の下には\\n 雪男が 住んでるって\\n いい伝えよ",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_e1f0eb344b56",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=72;lines<=1",
+   "jp": "なんでも\\n{1A}見上げるような\\n{1A}超大男だそうよ{1B}\\n{1E}巨大な足跡を{1A}見たって人も\\n{1A}いるぐらいよ\\n{1A}あたし{1A}恐くなっちゃうわ",
+   "jp_show": "なんでも\\n 見上げるような\\n 超大男だそうよ \\n{1E}巨大な足跡を 見たって人も\\n いるぐらいよ\\n あたし 恐くなっちゃうわ",
+   "legacy_len": 99
+  },
+  {
+   "unit_id": "u_e1fb07aff989",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=6",
+   "jp": "おいら{1A}もう\\n{1A}ツボを{1A}見るのもやだよ\\n{1A}\\n{1E}あんな中に\\n{1A}とじ込められてたなんて\\n{1A}思い出したくも{1A}ないや{1B}",
+   "jp_show": "おいら もう\\n ツボを 見るのもやだよ\\n \\n{1E}あんな中に\\n とじ込められてたなんて\\n 思い出したくも ないや",
+   "legacy_len": 87
+  },
+  {
+   "unit_id": "u_93c13f9f8ced",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "うちの子ったら\\n{1A}また{1A}曲芸団を見に{1A}行ったわ\\n{1A}困った子ねえ",
+   "jp_show": "うちの子ったら\\n また 曲芸団を見に 行ったわ\\n 困った子ねえ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_fc6ddd92f533",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=81;lines<=6",
+   "jp": "ずっと{1A}南方の岬には\\n{1A}昔から{1A}ぶきみな洞くつがあるのよ\\n{1A}\\n{1E}邪悪の者が{1A}潜むには\\n{1A}おあつらえ向きの{1A}洞くつだわ\\n{1A}おお恐い{1A}恐い{1B}",
+   "jp_show": "ずっと 南方の岬には\\n 昔から ぶきみな洞くつがあるのよ\\n \\n{1E}邪悪の者が 潜むには\\n おあつらえ向きの 洞くつだわ\\n おお恐い 恐い",
+   "legacy_len": 136
+  },
+  {
+   "unit_id": "u_880248e795d7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=69;lines<=6",
+   "jp": "まーったく\\n{1A}うちの{1A}じいさまときたらよ\\n{1A}\\n{1E}帰ったと思うたら\\n{1A}もう{1A}レース場へ行きおってからに\\n{1A}まったく{1A}ブツブツブツ…",
+   "jp_show": "まーったく\\n うちの じいさまときたらよ\\n \\n{1E}帰ったと思うたら\\n もう レース場へ行きおってからに\\n まったく ブツブツブツ…",
+   "legacy_len": 103
+  },
+  {
+   "unit_id": "u_6b0cdf530f78",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=101;lines<=9",
+   "jp": "やれやれ\\n{1A}こんな{1A}年寄りまでも\\n{1A}氷に{1A}とじ込めるとは\\n{1E}邪帝ギールは\\n{1A}ほんとに\\n{1A}血も涙も{1A}ない奴じゃわい\\n{1E}それにしても\\n{1A}うちの{1A}じいさまは\\n{1A}どこ{1A}行っちまったのやら…",
+   "jp_show": "やれやれ\\n こんな 年寄りまでも\\n 氷に とじ込めるとは\\n{1E}邪帝ギールは\\n ほんとに\\n 血も涙も ない奴じゃわい\\n{1E}それにしても\\n うちの じいさまは\\n どこ 行っちまったのやら…",
+   "legacy_len": 103
+  },
+  {
+   "unit_id": "u_f13244dcb996",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "氷山のために\\n{1A}行き来の{1A}できなかった村にも\\n{1A}行けるように{1A}なったそうね",
+   "jp_show": "氷山のために\\n 行き来の できなかった村にも\\n 行けるように なったそうね",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_ce5af307912e",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=44",
+   "jp": "石像様の{1A}ほこらの先の方に\\n{1A}かじやのジンタさんが\\n{1A}住んで{1A}いなさるんだが",
+   "jp_show": "石像様の ほこらの先の方に\\n かじやのジンタさんが\\n 住んで いなさるんだが",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_e5b9cd6ccad1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "邪悪の者が\\n{1A}うろうろしているような所に\\n{1A}·11·人で{1A}大丈夫なのかねー",
+   "jp_show": "邪悪の者が\\n うろうろしているような所に\\n [11]人で 大丈夫なのかねー",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_d995dd43194a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "町にも{1A}顔を出さんが\\n{1A}元気に{1A}していると\\n{1A}いいけどな",
+   "jp_show": "町にも 顔を出さんが\\n 元気に していると\\n いいけどな",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_bcb26f70ff62",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=3",
+   "jp": "あ{1A}あんた\\n{1A}まさか{1A}ドラゴンを\\n{1A}連れて{1A}いなさるのか{1B}",
+   "jp_show": "あ あんた\\n まさか ドラゴンを\\n 連れて いなさるのか",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_c6a66dd5d3ce",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=175;lines<=1",
+   "jp": "おどろいたぞい{1B}\\n{1A}もう{1A}ドラゴンは\\n{1A}この世に{1A}おらんと思っとった{1B}\\n{1E}しかも{1A}そこまで\\n{1A}育てて{1A}いなさるとは…\\n{1A}\\n{1E}なんと{1A}モンビットの方{1B}{1B}\\n{1A}そうで{1A}ございますな？\\n{1A}\\n{1E}ありがたや{1A}ありがたや\\n{1A}また{1A}モンビットの方や\\n{1A}ドラゴンに{1A}お目にかかれるとは\\n{1E}ああ…\\n{1A}長生きした{1A}かいが\\n{1A}あったと{1A}いうもんですじゃ{1B}",
+   "jp_show": "おどろいたぞい \\n もう ドラゴンは\\n この世に おらんと思っとった \\n{1E}しかも そこまで\\n 育てて いなさるとは…\\n \\n{1E}なんと モンビットの方 \\n そうで ございますな？\\n \\n{1E}ありがたや ありがたや\\n また モンビットの方や\\n ドラゴンに お目にかかれるとは\\n{1E}ああ…\\n 長生きした かいが\\n あったと いうもんですじゃ",
+   "legacy_len": 281
+  },
+  {
+   "unit_id": "u_fe3bad080067",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=77;lines<=6",
+   "jp": "あたしゃ\\n{1A}この年まで{1A}生きてきたが\\n{1A}ドラゴンは{1A}見たことがねえ\\n{1E}とは{1A}いうものの\\n{1A}今の世に{1A}いるわきゃねえだし\\n{1A}心残りじゃわいのう",
+   "jp_show": "あたしゃ\\n この年まで 生きてきたが\\n ドラゴンは 見たことがねえ\\n{1E}とは いうものの\\n 今の世に いるわきゃねえだし\\n 心残りじゃわいのう",
+   "legacy_len": 121
+  },
+  {
+   "unit_id": "u_f6438c354686",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=17",
+   "jp": "ねえ{1B}{1A}聞いてください{1B}\\n{1A}\\n{1A}",
+   "jp_show": "ねえ 聞いてください \\n \\n",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_14132a9ac1ec",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=194;lines<=1",
+   "jp": "とっても{1A}ふしぎな夢を見たのよ\\n{1A}あの{1A}伝説の\\n{1A}モンビット族の人が{1A}出てきたの\\n{1E}それでね\\n{1A}いつも{1A}夢に出てきた\\n{1A}花園の{1A}化け物をね\\n{1E}やっつけて{1A}くれたのよー{1B}\\n{1A}かっこ{1A}よかったわぁ{1B}\\n{1A}\\n{1E}おかげで{1A}悪夢にうなされずに\\n{1A}ぐっすり{1A}眠れるわ{1B}\\n{1A}あら…？\\n{1E}あなた{1A}夢に出てきた……\\n{1A}\\n{1A}\\n{1E}まさかねえ\\n{1A}でも{1A}よく似てるわね\\n{1A}",
+   "jp_show": "とっても ふしぎな夢を見たのよ\\n あの 伝説の\\n モンビット族の人が 出てきたの\\n{1E}それでね\\n いつも 夢に出てきた\\n 花園の 化け物をね\\n{1E}やっつけて くれたのよー \\n かっこ よかったわぁ \\n \\n{1E}おかげで 悪夢にうなされずに\\n ぐっすり 眠れるわ \\n あら…？\\n{1E}あなた 夢に出てきた……\\n \\n \\n{1E}まさかねえ\\n でも よく似てるわね\\n",
+   "legacy_len": 318
+  },
+  {
+   "unit_id": "u_fc41ed5fda4d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=3",
+   "jp": "私たちって\\n{1A}氷の中に{1A}固められたんですって{1B}\\n{1A}",
+   "jp_show": "私たちって\\n 氷の中に 固められたんですって \\n",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_a905ce0b6664",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=134;lines<=1",
+   "jp": "なんだか\\n{1A}とっても{1A}信じられないわ\\n{1A}でもね…\\n{1E}いつも{1A}変な夢ばかり見るのよ{1B}\\n{1A}\\n{1A}\\n{1E}花園に{1A}化け物がいてね\\n{1A}私を{1A}とって喰うぞーっ{1B}\\n{1A}なんて{1A}言うのよ\\n{1E}恐くなって\\n{1A}パッて{1A}目が覚めるの\\n{1A}おかげで{1A}不眠症よ{1A}私{1B}",
+   "jp_show": "なんだか\\n とっても 信じられないわ\\n でもね…\\n{1E}いつも 変な夢ばかり見るのよ \\n \\n \\n{1E}花園に 化け物がいてね\\n 私を とって喰うぞーっ \\n なんて 言うのよ\\n{1E}恐くなって\\n パッて 目が覚めるの\\n おかげで 不眠症よ 私",
+   "legacy_len": 164
+  },
+  {
+   "unit_id": "u_9d298c1ed702",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "東の方へ{1A}行ってごらんなさい\\n{1A}オースランドへ行く\\n{1A}地下の通路が{1A}ありますわよ",
+   "jp_show": "東の方へ 行ってごらんなさい\\n オースランドへ行く\\n 地下の通路が ありますわよ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_3b45cedb4f1a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "ちぇっ{1B}\\n{1A}レース場で{1A}すっかり\\n{1A}散財しちまったい…もうやめた{1B}",
+   "jp_show": "ちぇっ \\n レース場で すっかり\\n 散財しちまったい…もうやめた",
+   "legacy_len": 54
+  }
+ ]
+}

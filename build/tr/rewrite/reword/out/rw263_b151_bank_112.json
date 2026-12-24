@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw263_b151_bank_112",
+ "fingerprint": "13e0d8fe29cdc0cf",
+ "units": {
+  "u_d17b400ca0b9": {
+   "old": "Hey there!",
+   "new": "Hi!",
+   "round": 1
+  },
+  "u_df8ccd99b9d0": {
+   "old": "Is that so? Come shop here again, y'hear!",
+   "new": "I see. Come again, y'hear!",
+   "round": 1
+  },
+  "u_c389ef903da6": {
+   "old": "B-but you\\n can't carry any more things, can you?\\n \\n{1E}It can't be helped, right?\\n Just the fact that you said yes\\n makes me happy enough.",
+   "new": "B-but you\\n can't carry any more things, can you?\\n \\n{1E}It can't be helped, right?\\n Just your saying yes\\n makes me happy enough.",
+   "round": 1
+  },
+  "u_acb4f5fe2dfa": {
+   "old": "The forgotten\\n memories of @[10] and the others\\n have come back.\\n They remembered how\\n to use the Hoop Ring.\\n \\n They remembered how\\n to use the Hoop Gem.\\n \\n They remembered how\\n to use the Magic Hoop.\\n",
+   "new": "@[10] and the others\\nremembered what they\\nhad forgotten. They\\nrecalled the Hoop\\nRing's use.\\n \\nThey recalled the\\nHoop Gem's use.\\n \\nThey recalled the\\nMagic Hoop's use.",
+   "round": 2
+  },
+  "u_feda6f53d4e2": {
+   "old": "Oh, thank you!\\n With this money I can\\n return to my village in the country.\\n{1E}I will never, ever\\n forget this kindness\\n you have shown me.",
+   "new": "Oh, thank you!\\n Now I can go home\\n to my village.\\n{1E}I'll never, ever\\n forget what you've\\n done for me.",
+   "round": 2
+  },
+  "u_f80522133f8d": {
+   "old": "Um... I'm happy\\n for the thought, but\\n it seems you don't have enough money...\\n{1E}You must be having\\n a hard time too, really.\\n Let's both do our best.",
+   "new": "Um... I'm glad\\n you thought of me, but\\n you seem short on money...\\n{1E}You've had it hard too,\\n really. Let's both do our best.",
+   "round": 2
+  },
+  "u_95a34c57a4f6": {
+   "old": "Is that so... ohh... ohh\\n The world is harsh, isn't it.\\n It's fine, it's quite fine.\\n{1E}It was my own fault for trying\\n to lean on the kindness\\n of others...",
+   "new": "Is that so... ohh... ohh\\n The world is harsh, isn't it.\\n It's fine, it's quite fine.\\n{1E}It's my own fault for trying\\n to lean on others'\\n kindness...",
+   "round": 2
+  },
+  "u_154e99dfe55e": {
+   "old": "Ohh, I'm in trouble.\\n What am I to do...\\n \\n{1E}I'm from Ausland, but\\n the travel money\\n I had prepared... ohh\\n{1E}A man named Onada\\n swindled me out of all of it...\\n Oh, what shall I do... ohh... ohhh\\n{1E}What do you say, you\\n take this Vigor Moss I have...\\n",
+   "new": "Ohh, I'm in trouble.\\n What can I do...\\n \\n{1E}I'm from Ausland, but\\n the travel money\\n I'd saved... ohh\\n{1E}A man named Onada\\n swindled me out of all of it...\\n Oh, what do I do... ohh... ohhh\\n{1E}What do you say, you\\n take my Vigor Moss...\\n",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

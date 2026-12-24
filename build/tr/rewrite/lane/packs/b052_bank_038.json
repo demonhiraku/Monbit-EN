@@ -1,0 +1,72 @@
+{
+ "batch_id": "b052_bank_038",
+ "scene": "bank_038",
+ "prev": [
+  {
+   "unit_id": "u_5729127110bd",
+   "jp": "これからは 安心して\\n くらすことが できますわ\\n でも世界を思うと 悲しくなります"
+  },
+  {
+   "unit_id": "u_d76ceb91ff1a",
+   "jp": "みんなで 頑張って\\n 村を 復興させたんですよ \\n お店も できたんですの"
+  }
+ ],
+ "next": [],
+ "names": "進化のコケ = Evolution Moss (short: EvoMoss); ミルク = Milk; エーデン = Eden",
+ "rows": [
+  {
+   "unit_id": "u_3d961e04b2c3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "はぁー{1A}もうだめ{1A}だめよ{1B}\\n{1A}光もささない{1A}世の中なんて…\\n{1A}村を復興させる気にも{1A}ならないわ",
+   "jp_show": "はぁー もうだめ だめよ \\n 光もささない 世の中なんて…\\n 村を復興させる気にも ならないわ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_f4394ef9a209",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "わしの{1A}うちの{1A}牛はなぁ\\n{1A}よく{1A}ミルクを出しますんじゃ\\n{1A}おいしいミルクなんじゃ{1A}これが{1B}",
+   "jp_show": "わしの うちの 牛はなぁ\\n よく ミルクを出しますんじゃ\\n おいしいミルクなんじゃ これが",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_cec7a46587e4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "えっ{1B}？{1A}お姉ちゃんは\\n{1A}ぼくらを助けてくれた{1A}兄ちゃんと\\n{1A}お友達なの？{1A}すごいなー{1B}",
+   "jp_show": "えっ ？ お姉ちゃんは\\n ぼくらを助けてくれた 兄ちゃんと\\n お友達なの？ すごいなー",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_538b91ff877b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "すごいなー{1B}{1A}すごいなー{1B}\\n{1A}お兄ちゃんは{1A}勇者だね{1B}\\n{1A}体にさわらせてね{1B}{1A}すごいなー{1B}",
+   "jp_show": "すごいなー すごいなー \\n お兄ちゃんは 勇者だね \\n 体にさわらせてね すごいなー",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_a51fec762a2b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "エーデンの町の\\n{1A}もの知りじいさんは\\n{1A}あいかわらず{1A}釣をしてるのかな",
+   "jp_show": "エーデンの町の\\n もの知りじいさんは\\n あいかわらず 釣をしてるのかな",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_289893d0318d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=89;lines<=6",
+   "jp": "エーデンの町にいる\\n{1A}もの知りじいさんを\\n{1A}訪ねたことは{1A}あるかい？\\n{1E}あの{1A}じいさんときたら{1A}よく\\n{1A}進化のコケとかの話を{1A}してたが\\n{1A}あるのかね{1A}そんなものが…",
+   "jp_show": "エーデンの町にいる\\n もの知りじいさんを\\n 訪ねたことは あるかい？\\n{1E}あの じいさんときたら よく\\n 進化のコケとかの話を してたが\\n あるのかね そんなものが…",
+   "legacy_len": 134
+  }
+ ]
+}

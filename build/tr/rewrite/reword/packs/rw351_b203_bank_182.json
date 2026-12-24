@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw351_b203_bank_182",
+ "source_batch": "b203_bank_182",
+ "scene": "bank_182",
+ "names": "カリアランド = Karialand; 邪王バーブ = Baab; 邪王ビング = Bing; 邪黒竜 = BlkDrg; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "66beac47342fdeb2",
+ "rows": [
+  {
+   "unit_id": "u_261ac3ac3939",
+   "class": "dialogue",
+   "jp": "なんと{1A}なんと\\n{1A}しょうこりも無く{1A}おまえたち\\n{1A}生きて帰ることは{1A}許さぬぞ{1B}",
+   "jp_show": "なんと なんと\\n しょうこりも無く おまえたち\\n 生きて帰ることは 許さぬぞ",
+   "old_en": "How... how dare you!\\nShameless as ever, I won't\\nlet you leave alive!",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "44",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6c4e20663fe7",
+   "class": "dialogue",
+   "jp": "おまえたちだけが\\n{1A}ドラゴンを{1A}操れると思ったら\\n{1A}大きな{1A}まちがいよ",
+   "jp_show": "おまえたちだけが\\n ドラゴンを 操れると思ったら\\n 大きな まちがいよ",
+   "old_en": "If you think only you can\\ncontrol the dragon, you are\\nsorely mistaken!",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "43",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d6cf79183302",
+   "class": "dialogue",
+   "jp": "私のもつ{1A}偉大なる\\n{1A}邪悪の力により\\n{1A}目にものを{1A}見せてくれよう{1B}",
+   "jp_show": "私のもつ 偉大なる\\n 邪悪の力により\\n 目にものを 見せてくれよう",
+   "old_en": "With the great power of evil\\nthat I possess, I shall show\\nyou something.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "46",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_66bc02b61789",
+   "class": "dialogue",
+   "jp": "出でよ{1B}{1A}我がしもべ{1B}\\n{1A}我が命に{1A}従う者たちよ{1B}\\n{1A}我が声に目覚め{1A}蘇るのだっ{1B}{1B}",
+   "jp_show": "出でよ 我がしもべ \\n 我が命に 従う者たちよ \\n 我が声に目覚め 蘇るのだっ",
+   "old_en": "Come forth, my servants!\\nYou who obey my command!\\nAwaken at my voice and rise!",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "54",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4cb6e5a8f1eb",
+   "class": "dialogue",
+   "jp": "レッダ{1A}よみがえった{1B}\\n{1A}レッダ{1A}今度こそ\\n{1A}ギールさまのため{1A}ガンバル{1B}",
+   "jp_show": "レッダ よみがえった \\n レッダ 今度こそ\\n ギールさまのため ガンバル",
+   "old_en": "Redda is revived.\\nThis time Redda will do her\\nbest for Lord Gheel.",
+   "constraints": "max_slot=39;lines<=1",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "42",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_aa4b56a536b9",
+   "class": "dialogue",
+   "jp": "ぐふふふ{1A}ギールさま\\n{1A}このバーブ{1A}更に力を秘めて\\n{1A}蘇りましたぞ{1B}",
+   "jp_show": "ぐふふふ ギールさま\\n このバーブ 更に力を秘めて\\n 蘇りましたぞ",
+   "old_en": "Guhuhuhu, Lord Gheel.\\nThis Baab has revived with\\neven greater power!",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "48",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_375622b58f14",
+   "class": "dialogue",
+   "jp": "ふふふふ…{1A}·15·人の邪王よ\\n{1A}そなたたちの{1A}真の姿を\\n{1A}現す時が{1A}きたようだ",
+   "jp_show": "ふふふふ… [15]人の邪王よ\\n そなたたちの 真の姿を\\n 現す時が きたようだ",
+   "old_en": "Fufufufu... [15] Evil Kings,\\nthe time has come for you\\nto show your true forms.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "51",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c97020b4dbce",
+   "class": "dialogue",
+   "jp": "·15·つの力を合せよ{1B}\\n{1A}結集し{1A}·15·体を成せ{1B}\\n{1A}姿を見せよ{1A}我がドラゴンよ{1B}",
+   "jp_show": "[15]つの力を合せよ \\n 結集し [15]体を成せ \\n 姿を見せよ 我がドラゴンよ",
+   "old_en": "Combine your [15] powers!\\nGather and form [15] bodies!\\nShow yourself, my dragon!",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "53",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  }
+ ]
+}

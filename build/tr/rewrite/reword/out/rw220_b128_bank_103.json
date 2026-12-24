@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw220_b128_bank_103",
+ "fingerprint": "f8821debb279e7f0",
+ "units": {
+  "u_7474be5a4006": {
+   "old": "I heard it from my grandpa long ago.\\n He said any little iceberg\\n goes boom with Ice Bomber.\\n{1E}But he said Ice Bomber\\n is scarce these days.\\n The evil one might have one, though...",
+   "new": "My grandpa told me long ago:\\n any little iceberg goes boom\\n with Ice Bomber.\\n{1E}But he said Ice Bomber is\\n scarce now. The evil one\\n might have one, though...",
+   "round": 1
+  },
+  "u_54ade452da4d": {
+   "old": "Hey, hey, have you ever been there?\\n They say there's a very pretty island\\n somewhere with flowers blooming.",
+   "new": "Hey, hey, ever been there?\\n They say somewhere lies\\n a very pretty flowering island.",
+   "round": 2
+  },
+  "u_9dac226ce894": {
+   "old": "I'm so happy.\\n The continent is a green land again, like long ago... \\n Ah, I'm glad I lived so long.",
+   "new": "Oh joy!\\nThe continent is green land as before...\\nAh, I'm glad I lived long.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw065_b042_bank_034",
+ "source_batch": "b042_bank_034",
+ "scene": "bank_034",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 光のつゆ草 = Dewgrass; ドーラの実 = Dora Fruit (short: DoraFruit); フープの輪 = Hoop Ring; 皮の鎧 = Leather Armor (short: HideML); 皮の兜 = Leather Helm (short: HideHL); 皮の盾 = Leather Shield (short: HideSH); ミルク = Milk; ププ = Pupu; 石像 = Stone Idol (short: Idol); マール = Marl; モンビット族 = Monbit",
+ "fingerprint": "9094f3d21e504ef0",
+ "rows": [
+  {
+   "unit_id": "u_de0d7ce5cee3",
+   "class": "dialogue",
+   "jp": "光の戻った{1A}今こそな\\n{1A}暗闇の邪王エローをな\\n{1A}倒すことが{1A}できるやも知れん{1B}",
+   "jp_show": "光の戻った 今こそな\\n 暗闇の邪王エローをな\\n 倒すことが できるやも知れん",
+   "old_en": "Now that the light has returned,\\nwe may be able to defeat\\nthe Evil King Ero of darkness.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "58",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_802f50f239b5",
+   "class": "dialogue",
+   "jp": "そうですじゃ{1B}\\n{1A}マールの村の{1A}さらに先のな\\n{1A}ハスの池の{1A}岸辺に咲く花こそ…\\n{1E}あの{1A}光のつゆ草の花が{1A}放つ\\n{1A}恵みの光こそが{1A}きっとな\\n{1A}エローをな{1A}倒せるやも知れん{1B}",
+   "jp_show": "そうですじゃ \\n マールの村の さらに先のな\\n ハスの池の 岸辺に咲く花こそ…\\n{1E}あの 光のつゆ草の花が 放つ\\n 恵みの光こそが きっとな\\n エローをな 倒せるやも知れん",
+   "old_en": "Indeed. The flower blooming on the shore\\nof Hasu Pond, beyond Marl's village...\\n{1E}The blessed light of the Dewgrass flower\\nmay surely be able to defeat Ero.",
+   "constraints": "max_slot=102;lines<=1",
+   "fit": {
+    "src": "102",
+    "enc_bytes": "103",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "9",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=102;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_375a28b58f09",
+   "class": "dialogue",
+   "jp": "ねっね{1A}見て{1A}見て{1B}\\n{1A}私のペットのププよ{1B}\\n{1A}かわいいでしょっ{1B}",
+   "jp_show": "ねっね 見て 見て \\n 私のペットのププよ \\n かわいいでしょっ",
+   "old_en": "Hey, hey, look, look!\\nMy pet Pupu! Isn't it cute?",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "37",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0035a0765f1b",
+   "class": "dialogue",
+   "jp": "うちの牛のミルクは{1A}世界一{1B}",
+   "jp_show": "うちの牛のミルクは 世界一",
+   "old_en": "Our cow's Milk is the best in the world.",
+   "constraints": "max_slot=18;lines<=1",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "24",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_143ed05c7dcb",
+   "class": "dialogue",
+   "jp": "邪王エローが{1A}倒れたせいか\\n{1A}邪悪の者どもも\\n{1A}だいぶ{1A}おとなしくなったようだ",
+   "jp_show": "邪王エローが 倒れたせいか\\n 邪悪の者どもも\\n だいぶ おとなしくなったようだ",
+   "old_en": "Maybe because the Evil King Ero fell,\\nthe evil ones have become\\nquite a bit more docile.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "58",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f2ad05c6903a",
+   "class": "dialogue",
+   "jp": "このユーアランドの国へ\\n{1A}攻めて来たのは{1A}邪王エローと\\n{1A}いう奴らしいな{1B}",
+   "jp_show": "このユーアランドの国へ\\n 攻めて来たのは 邪王エローと\\n いう奴らしいな",
+   "old_en": "The one who attacked this country\\nof Yourland seems to be\\na fellow called the Evil King Ero.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "60",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d8966d164c0a",
+   "class": "dialogue",
+   "jp": "ぼくね{1A}お兄ちゃんのこと\\n{1A}日記に{1A}書いたんだよ{1B}{1A}すごいな\\n{1A}お兄ちゃんは{1A}勇者だよね{1B}",
+   "jp_show": "ぼくね お兄ちゃんのこと\\n 日記に 書いたんだよ すごいな\\n お兄ちゃんは 勇者だよね",
+   "old_en": "I wrote about you in my diary,\\nbig brother. You're amazing!\\nYou're a hero, aren't you?",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "62",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5d6a5eb3ea16",
+   "class": "dialogue",
+   "jp": "ぼくね{1A}日記をつけてんだよ{1B}\\n{1A}今{1A}光が戻って{1A}町も{1A}にぎやかに\\n{1A}なったって{1A}書いたとこさ",
+   "jp_show": "ぼくね 日記をつけてんだよ \\n 今 光が戻って 町も にぎやかに\\n なったって 書いたとこさ",
+   "old_en": "I keep a diary, you know. I just wrote\\nthat now the light is back, the town\\nis lively again.",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "64",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw158_b092_bank_070",
+ "source_batch": "b092_bank_070",
+ "scene": "bank_070",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; ブラキール = Brakeel; 影の戦士 = Shadow; 石像 = Stone Idol (short: Idol); アゼス = Azes; ポロッサ = Porossa; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "e48b07e1c5595724",
+ "rows": [
+  {
+   "unit_id": "u_22f0c336128a",
+   "class": "dialogue",
+   "jp": "無念にも{1A}水の守り神の石像を\\n{1A}邪王バーブに{1A}奪われたために\\n{1A}水が汚れ{1A}死の海と化したのです\\n{1E}しかも{1A}ポロッサの町の人びとは\\n{1A}ブラキールという邪悪の者によって\\n{1A}ひどい目に{1A}会っているのです\\n{1E}ブラキールを倒さずして\\n{1A}邪王バーブなど{1A}とても無理なこと\\n{1A}あなたの力を{1A}おかしください{1B}\\n{1E}影の戦士の能力を持つ{1A}あなたなら\\n{1A}きっと{1A}奴の魔法を破れましょう\\n{1A}そして{1A}町の人を救ってください\\n{1E}できることならば\\n{1A}邪王バーブから{1A}守り神の石像を\\n{1A}取り戻していただきたいのです{1B}\\n{1E}ここの{1A}台座に\\n{1A}石像を安置できれば{1A}きっと\\n{1A}海はきれいに{1A}なりましょう{1B}\\n{1E}ポロッサの町へ入るには\\n{1A}ここを{1A}お通りください{1B}\\n{1A}どうか{1A}どうかお願いいたします{1B}",
+   "jp_show": "無念にも 水の守り神の石像を\\n 邪王バーブに 奪われたために\\n 水が汚れ 死の海と化したのです\\n{1E}しかも ポロッサの町の人びとは\\n ブラキールという邪悪の者によって\\n ひどい目に 会っているのです\\n{1E}ブラキールを倒さずして\\n 邪王バーブなど とても無理なこと\\n あなたの力を おかしください \\n{1E}影の戦士の能力を持つ あなたなら\\n きっと 奴の魔法を破れましょう\\n そして 町の人を救ってください\\n{1E}できることならば\\n 邪王バーブから 守り神の石像を\\n 取り戻していただきたいのです \\n{1E}ここの 台座に\\n 石像を安置できれば きっと\\n 海はきれいに なりましょう \\n{1E}ポロッサの町へ入るには\\n ここを お通りください \\n どうか どうかお願いいたします",
+   "old_en": "Sadly, Evil King Baab stole the water guardian's Stone Idol, so the water fouled and became a sea of death.\\n{1E}And the people of Porossa suffer horribly at the hands of an evil one named Brakeel.\\n{1E}You cannot hope to face Evil King Baab without defeating Brakeel. Please lend us your strength.\\n{1E}With the power of Shadow, you can surely break his magic. And please save the town's people.\\n{1E}If you can, we ask that you take back the guardian's Stone Idol from Evil King Baab.\\n{1E}If the Stone Idol is set on the pedestal here, surely the sea will be clean again.\\n{1E}To enter Porossa, please pass through here. Please, I beg you.",
+   "constraints": "max_slot=387;lines<=1",
+   "fit": {
+    "src": "387",
+    "enc_bytes": "402",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "28",
+    "pages": "7",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=387;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_64c14863c7eb",
+   "class": "dialogue",
+   "jp": "おお{1A}あなたは{1A}影の戦士の力を{1B}\\n{1A}じゃが{1A}この先へ行かれるのなら\\n{1A}お仲間を連れた方が…\\n{1E}近くの村で{1A}おさがしなされ\\n{1A}なにせ{1A}先には{1A}とんでもない\\n{1A}化け物が{1A}おりますでな",
+   "jp_show": "おお あなたは 影の戦士の力を \\n じゃが この先へ行かれるのなら\\n お仲間を連れた方が…\\n{1E}近くの村で おさがしなされ\\n なにせ 先には とんでもない\\n 化け物が おりますでな",
+   "old_en": "Oh, you have the power of Shadow. But if you go on ahead, you should bring companions...\\n{1E}Look for them in a nearby village. There is a terrible monster ahead, after all.",
+   "constraints": "max_slot=105;lines<=1",
+   "fit": {
+    "src": "105",
+    "enc_bytes": "109",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=105;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_86e5936e4c95",
+   "class": "dialogue",
+   "jp": "お仲間が{1A}見つかった今\\n{1A}アゼスどのを{1A}さがすのが\\n{1A}邪悪の者を倒す{1A}最上の策\\n{1E}モンビット族{1A}ゆかりの地でも\\n{1A}さがされてみては…\\n{1A}",
+   "jp_show": "お仲間が 見つかった今\\n アゼスどのを さがすのが\\n 邪悪の者を倒す 最上の策\\n{1E}モンビット族 ゆかりの地でも\\n さがされてみては…\\n",
+   "old_en": "Now that you have companions, finding Azes is the best way to defeat the evil one.\\n{1E}Perhaps search in a place tied to the Monbit tribe...",
+   "constraints": "max_slot=82;lines<=6",
+   "fit": {
+    "src": "82",
+    "enc_bytes": "86",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=82;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_43f12ba23d60",
+   "class": "dialogue",
+   "jp": "お{1A}おお{1A}あなたはモンビット{1B}\\n{1A}せっかく来ていただきましたのに\\n{1A}ごらんの通りの{1A}ありさまです\\n{1E}水の守り神様である{1A}石像は\\n{1A}邪王バーブに{1A}持ち去られたため\\n{1A}海は汚れ{1A}死の海と化しました\\n{1E}しかも{1A}ポロッサの町は\\n{1A}邪悪の者のふしぎな能力で…\\n{1A}みな{1A}かわいそうに…\\n{1E}あの邪悪の者の魔法を{1A}破れるのは\\n{1A}昔{1A}大神官様に{1A}つかえていた\\n{1A}アゼスどのの力だけでしょう\\n{1E}なんとか{1A}アゼスどのをさがし\\n{1A}その力を{1A}お借りすることです\\n{1A}でないと{1A}邪悪の者を破れません\\n{1E}また{1A}仲間をさがすのです\\n{1A}ドラゴンだけでは\\n{1A}力がたりないと思われます",
+   "jp_show": "お おお あなたはモンビット \\n せっかく来ていただきましたのに\\n ごらんの通りの ありさまです\\n{1E}水の守り神様である 石像は\\n 邪王バーブに 持ち去られたため\\n 海は汚れ 死の海と化しました\\n{1E}しかも ポロッサの町は\\n 邪悪の者のふしぎな能力で…\\n みな かわいそうに…\\n{1E}あの邪悪の者の魔法を 破れるのは\\n 昔 大神官様に つかえていた\\n アゼスどのの力だけでしょう\\n{1E}なんとか アゼスどのをさがし\\n その力を お借りすることです\\n でないと 邪悪の者を破れません\\n{1E}また 仲間をさがすのです\\n ドラゴンだけでは\\n 力がたりないと思われます",
+   "old_en": "O-oh, you are a Monbit. You came all this way, and things are as you see them.\\n{1E}Evil King Baab carried off the Stone Idol, the water guardian, so the sea fouled and became a sea of death.\\n{1E}And the town of Porossa, by the evil one's strange power... everyone, poor things...\\n{1E}Only the power of Azes, who once served the Great Priest, can break that evil one's magic.\\n{1E}Find Azes somehow and borrow his power. Otherwise, you cannot defeat the evil one.\\n{1E}Also, find companions. A dragon alone is likely not enough.",
+   "constraints": "max_slot=319;lines<=18",
+   "fit": {
+    "src": "319",
+    "enc_bytes": "330",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "23",
+    "pages": "6",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=319;jp_lines=18"
+   }
+  },
+  {
+   "unit_id": "u_a825acb63230",
+   "class": "dialogue",
+   "jp": "シーアランドの石像は{1A}水の守り神\\n{1A}汚れた水は{1A}きよらかにすみ\\n{1A}死の海は{1A}青く輝きましょう{1B}\\n{1E}さあ{1A}外に出て{1A}ごらんください{1B}\\n{1A}＠·10·どのの{1A}勇気と力によって\\n{1A}今{1A}よみがえるこの世界を{1B}",
+   "jp_show": "シーアランドの石像は 水の守り神\\n 汚れた水は きよらかにすみ\\n 死の海は 青く輝きましょう \\n{1E}さあ 外に出て ごらんください \\n @[10]どのの 勇気と力によって\\n 今 よみがえるこの世界を",
+   "old_en": "The Stone Idol of Sealand is the water guardian. The fouled water will be pure again, and the sea of death will shine blue.\\n{1E}Now go outside and see. By the courage and strength of @[10], this world is revived.",
+   "constraints": "max_slot=116;lines<=1",
+   "fit": {
+    "src": "116",
+    "enc_bytes": "132",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "9",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=116;jp_lines=1"
+   }
+  }
+ ]
+}

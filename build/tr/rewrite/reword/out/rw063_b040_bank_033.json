@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw063_b040_bank_033",
+ "fingerprint": "f0adfeac38bc587b",
+ "units": {
+  "u_a5675123d55d": {
+   "old": "But now that there is no light,\\nsearching for it again is impossible.\\nWill the light ever return?",
+   "new": "But with no light now,\\nsearching for it again is hopeless.\\nWill the light ever return?",
+   "round": 1
+  },
+  "u_5362ecf7a77f": {
+   "old": "Welcome.\\nThis is an item shop.\\nWhat can I do for you?",
+   "new": "Welcome.\\nThis is an item shop.\\nWhat do you need?",
+   "round": 1
+  },
+  "u_b8825586b51f": {
+   "old": "Doctor Grass\\nA handy herb that can wipe away\\nall poison, paralysis, and numbness in the body",
+   "new": "Doctor Grass\\nA handy herb that wipes away\\nall poison, paralysis, and numbness in the body",
+   "round": 1
+  },
+  "u_7e2c22a38688": {
+   "old": "Numb Powder\\nA powder that numbs monsters\\nand lowers their attack power. Effective on nearby enemies",
+   "new": "Numb Powder\\nNumbs monsters and cuts\\ntheir attack power.\\nGood on nearby foes.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

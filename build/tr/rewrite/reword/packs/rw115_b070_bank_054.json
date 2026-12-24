@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw115_b070_bank_054",
+ "source_batch": "b070_bank_054",
+ "scene": "bank_054",
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; トモホン = Tomohon; ゴラン = Golan; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "7b99cd18574ffddd",
+ "rows": [
+  {
+   "unit_id": "u_37db2471a7a8",
+   "class": "dialogue",
+   "jp": "旅の方{1A}ゴランの村へようこそ{1B}\\n{1A}ここは国境の村とも{1A}言ってね\\n{1A}北方は{1A}シーアランドなのよ{1B}",
+   "jp_show": "旅の方 ゴランの村へようこそ \\n ここは国境の村とも 言ってね\\n 北方は シーアランドなのよ",
+   "old_en": "Traveler, welcome to Golan village.\\n They call it the border village.\\n North of here is Sealand.",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "58",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_20712a46c564",
+   "class": "dialogue",
+   "jp": "地割れのために{1A}村が別れちゃって\\n{1A}お店は{1A}みーんな\\n{1A}橋向こうに{1A}いっちゃったのよ",
+   "jp_show": "地割れのために 村が別れちゃって\\n お店は みーんな\\n 橋向こうに いっちゃったのよ",
+   "old_en": "The crack split the village in two,\\n so all the shops\\n ended up across the bridge.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "52",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a968000e79b0",
+   "class": "dialogue",
+   "jp": "村の地割れに{1A}橋をかけられたのは\\n{1A}あなたと{1A}＠Ｄさんのおかげ\\n{1A}村人は皆{1A}感謝してます",
+   "jp_show": "村の地割れに 橋をかけられたのは\\n あなたと @Dさんのおかげ\\n 村人は皆 感謝してます",
+   "old_en": "Thanks to you and @D,\\n a bridge now spans the crack.\\n All the villagers are grateful.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "58",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_94ba0be95d0e",
+   "class": "dialogue",
+   "jp": "始めのうちは{1A}化け物を\\n{1A}やっつけようとしたが\\n{1A}·14·対·11·でもかないやしねえ{1B}",
+   "jp_show": "始めのうちは 化け物を\\n やっつけようとしたが\\n [14]対[11]でもかないやしねえ",
+   "old_en": "At first I tried to fight the monsters,\\n but [14] against [11] was no contest.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "46",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a035348398f4",
+   "class": "dialogue",
+   "jp": "弱っちまったよ{1B}\\n{1A}みんなで橋をかけたと思うと\\n{1A}化け物が来て{1A}壊して行きよるんだ",
+   "jp_show": "弱っちまったよ \\n みんなで橋をかけたと思うと\\n 化け物が来て 壊して行きよるんだ",
+   "old_en": "I've gotten weak.\\n We all build the bridge, and then\\n the monster comes and smashes it.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "56",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_55d06ea6e358",
+   "class": "dialogue",
+   "jp": "やっぱり{1A}橋は\\n{1A}丸太で組んで渡すのが\\n{1A}てっとり早いよな{1B}",
+   "jp_show": "やっぱり 橋は\\n 丸太で組んで渡すのが\\n てっとり早いよな",
+   "old_en": "After all, a bridge of lashed logs\\n is the quickest way\\n to get across.",
+   "constraints": "max_slot=36;lines<=1",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "46",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d2262a358add",
+   "class": "dialogue",
+   "jp": "村に橋をかけたものの\\n{1A}自分じゃ{1A}渡ったことねえんだ\\n{1A}だって{1A}高所恐怖症なんだ…俺",
+   "jp_show": "村に橋をかけたものの\\n 自分じゃ 渡ったことねえんだ\\n だって 高所恐怖症なんだ…俺",
+   "old_en": "We built the village bridge,\\n but I've never crossed it myself.\\n I'm afraid of heights... me.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "60",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e7564054be1c",
+   "class": "dialogue",
+   "jp": "ひでえ{1B}{1A}ひどすぎる{1B}\\n{1A}奴がいる限り\\n{1A}この村にゃ平和はこねぅ",
+   "jp_show": "ひでえ ひどすぎる \\n 奴がいる限り\\n この村にゃ平和はこねぅ",
+   "old_en": "Terrible, just terrible.\\n As long as he's around,\\n this village will never know peace.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "53",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  }
+ ]
+}

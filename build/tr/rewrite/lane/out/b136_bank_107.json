@@ -1,0 +1,83 @@
+{
+ "batch_id": "b136_bank_107",
+ "ok": true,
+ "units": {
+  "u_8b66ada99944": {
+   "faithful": "Welcome to Ulba's village. This village has a telescope, you know.",
+   "final": "Welcome to Ulba's village.\\nWe've got a telescope here,\\nyou know!"
+  },
+  "u_a7f77bbc520a": {
+   "faithful": "We're a race called the Poppo.\\nOur homes are inside the trees.",
+   "final": "We're the Poppo race.\\nOur homes are inside the trees."
+  },
+  "u_9cd986685dc1": {
+   "faithful": "They say there's a peaceful town somewhere on an island in this world where the evil one isn't.",
+   "final": "They say there's a peaceful town on some island in this world, with no evil one."
+  },
+  "u_1e50e9774e7b": {
+   "faithful": "Between Amerirand and Ausland, there's a tunnel that connects the seas, you know.",
+   "final": "There's a tunnel linking the seas between Amerirand and Ausland, you know."
+  },
+  "u_122c2027c91e": {
+   "faithful": "The more the dragon's master, the Great Priest, acts with love, the stronger an ally the dragon becomes, right?",
+   "final": "The more its master, the Great Priest, acts with love, the stronger an ally the dragon becomes, right?"
+  },
+  "u_5976c53c00c2": {
+   "faithful": "They say there's a tool called Ice Bomber that shatters ice to pieces, I hear.",
+   "final": "They say there's a tool called Ice Bomber\\nthat shatters ice to pieces, I hear."
+  },
+  "u_11b851a1b49c": {
+   "faithful": "If you go around to the east of Ausland, there's Utal's village.\\nHe lives in a pumpkin house.",
+   "final": "Go around to the east of Ausland and you'll find Utal's village.\\nHe lives in a pumpkin house."
+  },
+  "u_f8bc06d47926": {
+   "faithful": "On the floating continent there was a Bell of Peace, and when it rang out, it was proof that this world was at peace.\\n{1E}But since the Evil Emperor Gheel appeared, the sound of the Bell of Peace has stopped completely.",
+   "final": "The floating continent had a Bell of Peace.\\nWhen it rang out, it proved this world was at peace.\\n{1E}But since the Evil Emperor Gheel appeared,\\nthe Bell of Peace has fallen completely silent."
+  },
+  "u_7a16eeeccd0d": {
+   "faithful": "Well? Were you able to see the floating continent?\\nThe floating continent is floating in the sky over the sea to the southwest.",
+   "final": "Well? Did you see the floating continent?\\nIt floats in the sky over the sea to the southwest."
+  },
+  "u_4d14927a7b59": {
+   "faithful": "Hello. So you've come to look through the telescope.\\nThe fee is [11][10] gold.\\n{1E}Right now, you can see the floating continent floating in the sky.\\nJust put the fee into the slot.\\n{1E}Would you like to take a look?\\n",
+   "final": "Hello. Here to look through the telescope?\\nThe fee is [11][10] gold.\\n{1E}Right now you can see the floating continent in the sky.\\nJust put the fee in the slot.\\n{1E}Want to take a look?\\n"
+  },
+  "u_7a9c041bbb6e": {
+   "faithful": "@[10] put [11][10] gold into the telescope's fee slot.",
+   "final": "@[10] put [11][10] gold into the telescope's fee slot."
+  },
+  "u_79246a8018e8": {
+   "faithful": "Oh, your companion was standing in front of it.\\nWould you like to look [11] more time?",
+   "final": "Oh, your friend was standing in front of it.\\nWant to look [11] more time?"
+  },
+  "u_b03e2aad329f": {
+   "faithful": "However, @[10] did not have the telescope's fee, so could not look through it.",
+   "final": "However, @[10] didn't have the telescope's fee,\\nso couldn't look through it."
+  },
+  "u_5887695f1504": {
+   "faithful": "I see, that's a shame.\\nPlease come again.",
+   "final": "I see, that's a shame.\\nPlease come again."
+  },
+  "u_0dc10f7faf09": {
+   "faithful": "Near Karialand there's a country with a small castle, and wouldn't you know it, the princess there...\\n{1E}By the evil one's curse, she was turned into a black cat, they say.\\nThe king is beside himself with grief.",
+   "final": "Near Karialand is a country with a small castle,\\nand its princess, wouldn't you know...\\n{1E}By the evil one's curse, she was turned into a black cat.\\nThe king is beside himself with grief."
+  },
+  "u_e99847035333": {
+   "faithful": "On my travels, I saw the evil one go to the house [13] doors in, north of the west side of Sealand.\\n{1E}\\nAnd he was leading [11] men, too.\\nHe looked like Kikuji, but someone ought to go rescue him...",
+   "final": "On my travels, I saw the evil one go to the house\\n[13] doors in, north of Sealand's west side.\\n{1E}\\nHe was leading [11] men, too.\\nHe looked like Kikuji. Someone ought to go rescue him..."
+  },
+  "u_083ea6875583": {
+   "faithful": "Have you heard of it too? That there's an island of Utopia somewhere.\\nI reckon it's a fishy story, though...",
+   "final": "Have you heard it too? That there's a Utopia island somewhere.\\nI reckon it's fishy, though..."
+  },
+  "u_e1b95e9cff70": {
+   "faithful": "I know!\\nThe evil star, the Comet Gheel, comes once every [13][10][10] years.",
+   "final": "I know!\\nThe evil star, Comet Gheel, comes once every [13][10][10] years."
+  },
+  "u_784c5edf7b9f": {
+   "faithful": "Because he bathed in that evil star's light, the evil power of that Evil Emperor Gheel grew mighty, right?",
+   "final": "Because he bathed in that evil star's light, the Evil Emperor Gheel's evil power grew mighty, right?"
+  }
+ },
+ "bad": {}
+}

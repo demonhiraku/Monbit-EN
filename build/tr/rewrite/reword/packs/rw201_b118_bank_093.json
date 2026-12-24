@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw201_b118_bank_093",
+ "source_batch": "b118_bank_093",
+ "scene": "bank_093",
+ "names": "アルゴール = Algoll; 邪帝ギール = Gheel; サラマンの笛 = Salaman Flute (short: Salaman); モンビット族 = Monbit",
+ "fingerprint": "271a1f3e939a23f9",
+ "rows": [
+  {
+   "unit_id": "u_cef49363639e",
+   "class": "dialogue",
+   "jp": "うれしいな\\n{1A}ぼくたち{1A}ギール様のために\\n{1A}お役に立てるなんて{1A}夢みたいだ{1B}",
+   "jp_show": "うれしいな\\n ぼくたち ギール様のために\\n お役に立てるなんて 夢みたいだ",
+   "old_en": "I'm so happy. Being of service to Lord Gheel\\nfeels like a dream.",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "43",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b9bd83a9a04f",
+   "class": "dialogue",
+   "jp": "何奴じゃ{1A}おまえは{1B}{1B}\\n{1A}よくもこの{1A}閉ざされた岩山に\\n{1A}入ってこれたものだ……ん？\\n{1E}ほほお…そうか{1B}\\n{1A}おまえが{1A}うわさに聞いた\\n{1A}モンビット族の生残りだな{1B}\\n{1E}残念だが{1A}子供たちの心は{1A}すでに\\n{1A}この私{1A}アルゴールが\\n{1A}サラマンの笛に{1A}封じ込めたわ{1B}\\n{1E}そのかわりに{1A}子供たちには\\n{1A}邪悪の心を{1A}うえつけたのだよ\\n{1A}今や{1A}ギール様の忠実な兵士さ\\n{1E}むほほ{1A}ちょうどよい\\n{1A}子供たちと共に{1A}おまえも\\n{1A}ギール様への{1A}みやげとしよう{1B}{1B}",
+   "jp_show": "何奴じゃ おまえは \\n よくもこの 閉ざされた岩山に\\n 入ってこれたものだ……ん？\\n{1E}ほほお…そうか \\n おまえが うわさに聞いた\\n モンビット族の生残りだな \\n{1E}残念だが 子供たちの心は すでに\\n この私 アルゴールが\\n サラマンの笛に 封じ込めたわ \\n{1E}そのかわりに 子供たちには\\n 邪悪の心を うえつけたのだよ\\n 今や ギール様の忠実な兵士さ\\n{1E}むほほ ちょうどよい\\n 子供たちと共に おまえも\\n ギール様への みやげとしよう",
+   "old_en": "Who are you? How did you get into this sealed mountain... hm?\\n{1E}Ho ho... I see. You're the surviving Monbit I've heard about.\\n{1E}Sadly, I, Algoll, have already sealed the children's hearts inside the Salaman Flute.\\n{1E}In exchange, I planted evil hearts in them. Now they're Lord Gheel's loyal soldiers.\\n{1E}Mu hu hu. How convenient. I'll make you a gift for Lord Gheel, along with the children.",
+   "constraints": "max_slot=256;lines<=1",
+   "fit": {
+    "src": "256",
+    "enc_bytes": "263",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "17",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=256;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0f73d71371e6",
+   "class": "markerless-plain",
+   "jp": "笛の音は{1A}子供たちの\\n邪悪の心を拭い去り\\n吹く者の{1A}正しき心をうえつけた",
+   "jp_show": "笛の音は 子供たちの\\n邪悪の心を拭い去り\\n吹く者の 正しき心をうえつけた",
+   "old_en": "The flute's sound wiped away the children's evil hearts\\nand planted the blower's righteous heart.",
+   "constraints": "max_slot=50",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "62",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50"
+   }
+  }
+ ]
+}

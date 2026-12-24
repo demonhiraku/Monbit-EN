@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw187_b109_bank_084",
+ "source_batch": "b109_bank_084",
+ "scene": "bank_084",
+ "names": "シーラミック = Sheeramic; ナップル弾 = Napple Bomb (short: Napple); キクージ = Kikuji",
+ "fingerprint": "c075610e6853844b",
+ "rows": [
+  {
+   "unit_id": "u_cc446adca753",
+   "class": "dialogue",
+   "jp": "わ{1B}{1A}わ{1B}{1A}わ{1B}{1A}すごい{1B}\\n{1A}こんな所まで{1A}人が来るなんて{1B}\\n{1A}ここは{1A}世界一小さな村だよ{1B}",
+   "jp_show": "わ わ わ すごい \\n こんな所まで 人が来るなんて \\n ここは 世界一小さな村だよ",
+   "old_en": "W-w-wow, amazing! \\n People actually came all the way out here! \\n This is the smallest village in the world!",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "70",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fec876648253",
+   "class": "dialogue",
+   "jp": "そうですか{1B}{1A}あんた方\\n{1A}キクージさんに{1A}お会いなさったか\\n{1A}よかったなあ{1A}無事でいらして…",
+   "jp_show": "そうですか あんた方\\n キクージさんに お会いなさったか\\n よかったなあ 無事でいらして…",
+   "old_en": "I see. So you folks \\n met Kikuji, did you? \\n How good... that you made it here safely...",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "59",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c5564eea454f",
+   "class": "dialogue",
+   "jp": "なんにしても{1A}キクージさんは\\n{1A}目の効く方だ{1B}{1A}あんた方が\\n{1A}シーラミックを{1A}倒したんだから{1B}",
+   "jp_show": "なんにしても キクージさんは\\n 目の効く方だ あんた方が\\n シーラミックを 倒したんだから",
+   "old_en": "In any case, Kikuji has a good eye. \\n After all, it was you folks \\n who defeated Sheeramic.",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "59",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_68db6ab93f2a",
+   "class": "dialogue",
+   "jp": "島の渦を{1A}止める方法は\\n{1A}無いわけじゃ{1A}ないのだがねえ\\n{1A}ただ{1A}それをできるはずのお人が",
+   "jp_show": "島の渦を 止める方法は\\n 無いわけじゃ ないのだがねえ\\n ただ それをできるはずのお人が",
+   "old_en": "It's not that there's no way \\n to stop the whirlpool around the island, \\n but the one who should be able to do it",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "68",
+    "enc_bytes": "70",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=68;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6ef2a6b3c519",
+   "class": "dialogue",
+   "jp": "まあ{1A}あなたが{1A}あの邪悪の者\\n{1A}シーラミックを{1A}倒したとは…{1B}\\n{1A}すごい力を{1A}秘めているのですね{1B}",
+   "jp_show": "まあ あなたが あの邪悪の者\\n シーラミックを 倒したとは… \\n すごい力を 秘めているのですね",
+   "old_en": "My, so you defeated \\n that evil one, Sheeramic... \\n You must hold amazing power within you.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "58",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_565b8145283d",
+   "class": "dialogue",
+   "jp": "まあ{1A}あなた{1A}よくこんな島まで…\\n{1A}私達は{1A}となりの大きな島の者です\\n{1A}でも{1A}邪悪の者がやって来て…\\n{1E}追い出されて{1A}しまったんですの\\n{1A}しかも{1A}島のまわりに渦をおこして\\n{1A}誰も入れないように{1A}したのです{1B}",
+   "jp_show": "まあ あなた よくこんな島まで…\\n 私達は となりの大きな島の者です\\n でも 邪悪の者がやって来て…\\n{1E}追い出されて しまったんですの\\n しかも 島のまわりに渦をおこして\\n 誰も入れないように したのです",
+   "old_en": "My, you came all the way to an island like this...\\n We are from the big island next door.\\n But the evil one came...\\n{1E}and drove us out.\\n What's more, it raised a whirlpool around the island\\n so that no one could get in.",
+   "constraints": "max_slot=121;lines<=1",
+   "fit": {
+    "src": "121",
+    "enc_bytes": "139",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=121;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_22c8f1ccd730",
+   "class": "markerless-plain",
+   "jp": "ロゲ{1A}ギ·16·とダロゾ·16·ぬダ",
+   "jp_show": "ロゲ ギ[16]とダロゾ[16]ぬダ",
+   "old_en": "Roge Gi[16] and Darozo[16]nu Da",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "21",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  }
+ ]
+}

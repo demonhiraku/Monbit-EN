@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw258_b148_bank_111",
+ "source_batch": "b148_bank_111",
+ "scene": "bank_111",
+ "names": "オースランド = Ausland; 雪男 = Ape; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); トゲのムチ = Thorn Whip (short: ThornWhip); ジンタ = Jinta; モンビット族 = Monbit",
+ "fingerprint": "faf82387295fc716",
+ "rows": [
+  {
+   "unit_id": "u_3b45cedb4f1a",
+   "class": "dialogue",
+   "jp": "ちぇっ{1B}\\n{1A}レース場で{1A}すっかり\\n{1A}散財しちまったい…もうやめた{1B}",
+   "jp_show": "ちぇっ \\n レース場で すっかり\\n 散財しちまったい…もうやめた",
+   "old_en": "Tch.\\nI went and blew all my money at the racetrack... I'm done with it.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "44",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  }
+ ]
+}

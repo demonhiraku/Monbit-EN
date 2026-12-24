@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw151_b089_bank_069",
+ "source_batch": "b089_bank_069",
+ "scene": "bank_069",
+ "names": "カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; 邪王バーブ = Baab; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); ビマール = Bimaal; ポロッサ = Porossa; トムス = Tomus; 邪王 = Evil King; モンビット族 = Monbit; ロシル族 = Rosil",
+ "fingerprint": "683decee124c4f1d",
+ "rows": [
+  {
+   "unit_id": "u_bff1e2a5addf",
+   "class": "dialogue",
+   "jp": "耳の長い女の子を{1A}さがしてるの？\\n{1A}さあねえ{1A}昔いたモンビット族は\\n{1A}耳が長かったけどねえ…\\n{1E}モンビット族は{1A}ほろびてしまって\\n{1A}もういないと聞きますしねえ…\\n{1A}あら{1A}あなたも耳が長いのねえ",
+   "jp_show": "耳の長い女の子を さがしてるの？\\n さあねえ 昔いたモンビット族は\\n 耳が長かったけどねえ…\\n{1E}モンビット族は ほろびてしまって\\n もういないと聞きますしねえ…\\n あら あなたも耳が長いのねえ",
+   "old_en": "Looking for a girl with long ears?\\nHmm, I wonder. The Monbit of old\\nhad long ears, though...\\n{1E}I hear the Monbit died out\\nand are gone now...\\nOh, your ears are long too.",
+   "constraints": "max_slot=110;lines<=6",
+   "fit": {
+    "src": "110",
+    "enc_bytes": "112",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=110;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_d9ba8a725016",
+   "class": "dialogue",
+   "jp": "へーっ{1B}{1A}旅をしてるのかい？\\n{1A}そんじゃさあ{1A}つりかごに\\n{1A}乗ったこと{1A}あんだろ？\\n{1E}いいなあー\\n{1A}おいらも{1A}山を越えて\\n{1A}西の国の方へ{1A}行ってみてえなー",
+   "jp_show": "へーっ 旅をしてるのかい？\\n そんじゃさあ つりかごに\\n 乗ったこと あんだろ？\\n{1E}いいなあー\\n おいらも 山を越えて\\n 西の国の方へ 行ってみてえなー",
+   "old_en": "Oh, you're traveling?\\nThen have you ever ridden\\na hanging basket?\\n{1E}Lucky you.\\nI'd like to cross the mountains\\nand see the western country too.",
+   "constraints": "max_slot=85;lines<=6",
+   "fit": {
+    "src": "85",
+    "enc_bytes": "97",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=85;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_c87912a7019a",
+   "class": "dialogue",
+   "jp": "やあ{1B}{1A}君も旅をしているのかい？\\n{1A}ぼくも{1A}旅の途中なんだ\\n{1A}東の方から{1A}来たのさ{1B}",
+   "jp_show": "やあ 君も旅をしているのかい？\\n ぼくも 旅の途中なんだ\\n 東の方から 来たのさ",
+   "old_en": "Hey, are you traveling too?\\nI'm on a journey myself.\\nI came from the east.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "52",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e3196a8be390",
+   "class": "dialogue",
+   "jp": "ふーん{1A}耳の長い女の子の話？\\n{1A}そうかぁ{1A}聞いたことないなぁ…\\n{1A}そうだ{1B}",
+   "jp_show": "ふーん 耳の長い女の子の話？\\n そうかぁ 聞いたことないなぁ…\\n そうだ",
+   "old_en": "Hmm, a girl with long ears?\\nI see... I've never heard of her...\\nOh, I know.",
+   "constraints": "max_slot=44;lines<=1",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "51",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_69fe864c9203",
+   "class": "dialogue",
+   "jp": "ぼくもいっしょに{1A}探してやるよ{1B}\\n{1A}実は{1A}ひとりで旅をするのが{1A}少し\\n{1A}さびしいなって{1A}思ってたんだ",
+   "jp_show": "ぼくもいっしょに 探してやるよ \\n 実は ひとりで旅をするのが 少し\\n さびしいなって 思ってたんだ",
+   "old_en": "I'll search together with you.\\nActually, I was thinking that\\ntraveling alone is a little lonely.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "64",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2159d852beb7",
+   "class": "dialogue",
+   "jp": "ねっ{1B}{1A}いいだろ？\\n{1A}えへへっ{1A}決ーめたっと{1B}\\n{1A}",
+   "jp_show": "ねっ いいだろ？\\n えへへっ 決ーめたっと \\n",
+   "old_en": "Right? That's fine, isn't it?\\nHeh heh, it's decided then.",
+   "constraints": "max_slot=26;lines<=3",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "40",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7330c2f3fce5",
+   "class": "markerless-plain",
+   "jp": "旅の少年が\\n＠Ｍと＠Ｄの\\n仲間に{1A}加わった",
+   "jp_show": "旅の少年が\\n@Mと@Dの\\n仲間に 加わった",
+   "old_en": "The traveling boy joined\\n@M and @D's party.",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "33",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  },
+  {
+   "unit_id": "u_cab0ddade361",
+   "class": "dialogue",
+   "jp": "えーとね{1A}ほ{1A}ほく{1A}ほく…‥そ{1B}\\n{1A}北西の方に{1A}ほこらがあるのよね\\n{1A}そこから{1A}ポロッサの町に入るのよ",
+   "jp_show": "えーとね ほ ほく ほく…‥そ \\n 北西の方に ほこらがあるのよね\\n そこから ポロッサの町に入るのよ",
+   "old_en": "Let me see... n-n-north... north...\\nThere's a shrine to the northwest.\\nFrom there you enter Porossa.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "66",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  }
+ ]
+}

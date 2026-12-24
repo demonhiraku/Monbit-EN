@@ -1,0 +1,72 @@
+{
+ "batch_id": "b159_bank_117",
+ "scene": "bank_117",
+ "prev": [],
+ "next": [],
+ "names": "カヤバシー = Kayabashi; リントン = Linton",
+ "rows": [
+  {
+   "unit_id": "u_9b86cc843b64",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "人に会えて{1A}うれしかったよ\\n{1A}おれは{1A}外に出るのも恐くてな\\n{1A}ここで{1A}生活するつもりだよ",
+   "jp_show": "人に会えて うれしかったよ\\n おれは 外に出るのも恐くてな\\n ここで 生活するつもりだよ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_480076735f27",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "やあ{1A}おれはカヤバシーだ{1B}\\n{1A}また{1A}来てくれたのかい\\n{1A}外のようすは{1A}どうかね？",
+   "jp_show": "やあ おれはカヤバシーだ \\n また 来てくれたのかい\\n 外のようすは どうかね？",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_4b21911ad960",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "おれは{1A}恐くて\\n{1A}もう{1A}外には{1A}出たくないよ\\n{1A}ここで{1A}生活した方がましさ{1B}",
+   "jp_show": "おれは 恐くて\\n もう 外には 出たくないよ\\n ここで 生活した方がましさ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_b42ff5fac0c3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "そうか{1A}残念だなぁ…\\n{1A}また外にでも出て\\n{1A}思い出したら{1A}来てくれよ",
+   "jp_show": "そうか 残念だなぁ…\\n また外にでも出て\\n 思い出したら 来てくれよ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_a8fd61b27343",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "やっぱり{1A}持っていくのかい？\\n{1A}それじゃあ\\n{1A}＠·11·をわたすよ",
+   "jp_show": "やっぱり 持っていくのかい？\\n それじゃあ\\n @[11]をわたすよ",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_33d68ca13d6d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=20;lines<=3",
+   "jp": "うわわっ{1B}\\n{1A}あー{1A}びっくりした…\\n{1A}",
+   "jp_show": "うわわっ \\n あー びっくりした…\\n",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_c8fe35bed221",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=270;lines<=1",
+   "jp": "邪悪の者では{1A}ないようだね\\n{1A}おどかさないで{1A}くれよぉ\\n{1A}\\n{1E}おれは\\n{1A}カヤバシーって{1A}いうんだ\\n{1A}\\n{1E}見た通り{1A}リントンの町は\\n{1A}邪悪の軍団に{1A}やられちまって\\n{1A}残ったのは{1A}おれだけさ\\n{1E}こんな所まで{1A}来るだなんて\\n{1A}あんた{1A}勇気があるんだねえ\\n{1A}それじゃあ…\\n{1E}この{1A}＠·11·を{1A}持ってけよ\\n{1A}村の宝として{1A}伝わってるのだが\\n{1A}おれが持っていてもねえ\\n{1E}邪悪の者らは\\n{1A}これを{1A}奪いに来たらしいんだが…\\n{1A}なぜかは{1A}おれも知らねんだ\\n{1E}さあ{1A}＠·11·を\\n{1A}持って行くがいいよ{1B}\\n{1A}",
+   "jp_show": "邪悪の者では ないようだね\\n おどかさないで くれよぉ\\n \\n{1E}おれは\\n カヤバシーって いうんだ\\n \\n{1E}見た通り リントンの町は\\n 邪悪の軍団に やられちまって\\n 残ったのは おれだけさ\\n{1E}こんな所まで 来るだなんて\\n あんた 勇気があるんだねえ\\n それじゃあ…\\n{1E}この @[11]を 持ってけよ\\n 村の宝として 伝わってるのだが\\n おれが持っていてもねえ\\n{1E}邪悪の者らは\\n これを 奪いに来たらしいんだが…\\n なぜかは おれも知らねんだ\\n{1E}さあ @[11]を\\n 持って行くがいいよ \\n",
+   "legacy_len": 443
+  }
+ ]
+}

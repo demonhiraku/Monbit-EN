@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw088_b053_bank_039",
+ "source_batch": "b053_bank_039",
+ "scene": "bank_039",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 進化のコケ = Evolution Moss (short: EvoMoss); 石像 = Stone Idol (short: Idol); エーデン = Eden; トコス = Tokos; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "0507ba9d204f2298",
+ "rows": [
+  {
+   "unit_id": "u_ecf87ffcb3bc",
+   "class": "dialogue",
+   "jp": "そしたら{1A}あんな邪王エローに\\n{1A}町を{1A}壊されなくたって…\\n{1A}ねっ{1B}{1A}君もそう思うだろ？",
+   "jp_show": "そしたら あんな邪王エローに\\n 町を 壊されなくたって…\\n ねっ 君もそう思うだろ？",
+   "old_en": "Then that Evil King Ero\\n couldn't have wrecked the town...\\n Right? You think so too, don't you?",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "63",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4e6173d52459",
+   "class": "dialogue",
+   "jp": "世界が{1A}闇に閉ざされたのはな\\n{1A}邪悪の者に{1A}守り神たる石像をな\\n{1A}盗まれてしまった{1A}からなんじゃ\\n{1E}この{1A}ユーアランドに攻めてきた\\n{1A}エローという邪悪の者はな\\n{1A}暗闇の邪王なのじゃそうじゃよ{1B}",
+   "jp_show": "世界が 闇に閉ざされたのはな\\n 邪悪の者に 守り神たる石像をな\\n 盗まれてしまった からなんじゃ\\n{1E}この ユーアランドに攻めてきた\\n エローという邪悪の者はな\\n 暗闇の邪王なのじゃそうじゃよ",
+   "old_en": "The world was shut in darkness\\n because the evil one stole away\\n the guardian Stone Idol.\\n{1E}The evil one named Ero, who attacked\\n this Yourland, is\\n the Evil King of Darkness, so they say.",
+   "constraints": "max_slot=116;lines<=6",
+   "fit": {
+    "src": "116",
+    "enc_bytes": "125",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=116;jp_lines=6"
+   }
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw171_b098_bank_072",
+ "source_batch": "b098_bank_072",
+ "scene": "bank_072",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; 鉄の弓 = Iron Bow (short: IronBW); 木のボーガン = Wood Bowgun (short: Wood Xbow); ブン = Bun; ムスク = Musk; ポロッサ = Porossa; トムス = Tomus; モンビット族 = Monbit",
+ "fingerprint": "a921962107d5d78c",
+ "rows": [
+  {
+   "unit_id": "u_7595990e4075",
+   "class": "dialogue",
+   "jp": "よかったあ{1A}美しい海に戻って{1B}\\n{1A}きっと{1A}トムスの村の連中も\\n{1A}昔のように{1A}網を引いてるだろう{1B}",
+   "jp_show": "よかったあ 美しい海に戻って \\n きっと トムスの村の連中も\\n 昔のように 網を引いてるだろう",
+   "old_en": "Thank goodness, the sea is beautiful again.\\nThe folks in Tomus's village must be\\nhauling nets like in the old days.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "74",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d43cc2d09d9b",
+   "class": "dialogue",
+   "jp": "海がこんなに{1A}汚れていては\\n{1A}トムスの村の連中{1A}困ってるだろう\\n{1A}あそこは{1A}漁師の村だからなあ…",
+   "jp_show": "海がこんなに 汚れていては\\n トムスの村の連中 困ってるだろう\\n あそこは 漁師の村だからなあ…",
+   "old_en": "With the sea this dirty, the folks in\\nTomus's village must be in trouble.\\nIt's a fishing village, after all...",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "70",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f3b347d813e4",
+   "class": "dialogue",
+   "jp": "どう？{1A}私の耳飾り{1A}かわいい？\\n{1A}耳飾りを集めるの{1A}しゅみなのよ\\n{1A}そうそう{1A}あなたご存じ？\\n{1E}自分の心を伝える{1A}耳飾りのこと…\\n{1A}昔{1A}モンビット族がしていたらしいの\\n{1A}ほんとに{1A}あったのかしらねえ？",
+   "jp_show": "どう？ 私の耳飾り かわいい？\\n 耳飾りを集めるの しゅみなのよ\\n そうそう あなたご存じ？\\n{1E}自分の心を伝える 耳飾りのこと…\\n 昔 モンビット族がしていたらしいの\\n ほんとに あったのかしらねえ？",
+   "old_en": "Well? Aren't my earrings cute?\\nCollecting them is my hobby.\\nOh, yes, do you know?\\n{1E}About earrings that convey your feelings...\\nLong ago, the Monbit are said to have used them.\\nI wonder if they really existed?",
+   "constraints": "max_slot=116;lines<=6",
+   "fit": {
+    "src": "116",
+    "enc_bytes": "143",
+    "overflow_bytes": "27",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "12",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=116;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_64f62cf50aca",
+   "class": "dialogue",
+   "jp": "海や島にはね{1A}昔っから\\n{1A}いろんな怪物が{1A}住みついてんだと\\n{1A}だからね{1A}海を渡る時はね",
+   "jp_show": "海や島にはね 昔っから\\n いろんな怪物が 住みついてんだと\\n だからね 海を渡る時はね",
+   "old_en": "The seas and islands have had all\\nsorts of monsters living there for ages.\\nSo when you cross the sea,",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "63",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6a8a1f49ee0d",
+   "class": "dialogue",
+   "jp": "みんな{1A}モンビットさんに頼んで\\n{1A}ドラゴンに{1A}守ってもらいながら\\n{1A}島や大陸へ{1A}渡ったそうだよ{1B}",
+   "jp_show": "みんな モンビットさんに頼んで\\n ドラゴンに 守ってもらいながら\\n 島や大陸へ 渡ったそうだよ",
+   "old_en": "Everyone asked the Monbit, and crossed\\nto the islands and continents\\nwith dragons protecting them, they say.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "71",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7eb38952389b",
+   "class": "dialogue",
+   "jp": "でもね{1A}時には{1A}ドラゴンでも\\n{1A}守りきれなくてね{1A}そうなると\\n{1A}みーんな全滅したんだってさ\\n{1E}海って{1A}こわいんだねえ{1B}",
+   "jp_show": "でもね 時には ドラゴンでも\\n 守りきれなくてね そうなると\\n みーんな全滅したんだってさ\\n{1E}海って こわいんだねえ",
+   "old_en": "But sometimes even dragons couldn't\\nprotect them, and then everyone\\nwas wiped out, they say.\\n{1E}The sea sure is scary.",
+   "constraints": "max_slot=64;lines<=1",
+   "fit": {
+    "src": "64",
+    "enc_bytes": "80",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "3",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=64;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d48035d8a055",
+   "class": "dialogue",
+   "jp": "前に{1A}この家に住んでた人はね\\n{1A}ポロッサの町へ\\n{1A}ひっこしていったわ\\n{1E}なんでも{1A}商売を始めるとかで\\n{1A}洗い物屋をやるとか{1A}言ってたけど\\n{1A}元気で{1A}やってるのかしらねえ？",
+   "jp_show": "前に この家に住んでた人はね\\n ポロッサの町へ\\n ひっこしていったわ\\n{1E}なんでも 商売を始めるとかで\\n 洗い物屋をやるとか 言ってたけど\\n 元気で やってるのかしらねえ？",
+   "old_en": "The people who used to live here\\nmoved to the town of Porossa.\\n{1E}They said they'd start a business,\\na dishwashing shop or something.\\nI wonder if they're doing well?",
+   "constraints": "max_slot=99;lines<=6",
+   "fit": {
+    "src": "99",
+    "enc_bytes": "108",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=99;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_bed75e9504eb",
+   "class": "dialogue",
+   "jp": "村から{1A}南の方へ\\n{1A}海を渡って{1A}行くとね\\n{1A}ムスクの村が{1A}あるそうさ{1B}",
+   "jp_show": "村から 南の方へ\\n 海を渡って 行くとね\\n ムスクの村が あるそうさ",
+   "old_en": "If you go south from the village\\nand cross the sea,\\nthere's a village called Musk, they say.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "58",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  }
+ ]
+}

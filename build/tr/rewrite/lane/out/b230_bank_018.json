@@ -1,0 +1,15 @@
+{
+ "batch_id": "b230_bank_018",
+ "ok": true,
+ "units": {
+  "u_5891a1a8a40d": {
+   "faithful": "@[10] used Psi. \\n \\nFrom the Tree of Life growing in the desert,\\na gentle wave was felt.\\nThe power to live welled up.",
+   "final": "@[10] used Psi. \\n \\nA gentle wave came from the Tree of Life\\nin the desert.\\nThe power to live welled up."
+  },
+  "u_769a538f6b25": {
+   "faithful": "HP became @[11]. \\nMP became @[12].",
+   "final": "HP became @[11]. \\nMP became @[12]."
+  }
+ },
+ "bad": {}
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw354_b205_bank_184",
+ "source_batch": "b205_bank_184",
+ "scene": "bank_184",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; ドラズーガ = Drazga; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "5465cb4cec5e51f9",
+ "rows": [
+  {
+   "unit_id": "u_32f452af60f4",
+   "class": "dialogue",
+   "jp": "よくぞ来た\\n{1A}気力も体力も{1A}充分のようじゃな\\n{1A}ならば{1A}ギールに挑むがよい{1B}",
+   "jp_show": "よくぞ来た\\n 気力も体力も 充分のようじゃな\\n ならば ギールに挑むがよい",
+   "old_en": "You have come well.\\n Your spirit and strength both seem sufficient.\\n Then you may challenge Gheel.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "62",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a6f05ce33461",
+   "class": "dialogue",
+   "jp": "邪帝ギールは\\n{1A}カリアランドの{1A}大火山にて\\n{1A}邪悪の力を",
+   "jp_show": "邪帝ギールは\\n カリアランドの 大火山にて\\n 邪悪の力を",
+   "old_en": "Evil Emperor Gheel, in the great volcano of Karialand, is",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "37",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4af97fedad47",
+   "class": "record",
+   "jp": "蓄えていよう",
+   "jp_show": "蓄えていよう",
+   "old_en": "storing up evil power",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "14",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "143",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  },
+  {
+   "unit_id": "u_a52a3c9640e6",
+   "class": "dialogue",
+   "jp": "聖竜となりし{1A}ドラゴンは\\n{1A}大火山を鎮め\\n{1A}火口内へと{1A}舞い降りよう\\n{1E}いざ{1A}行け{1B}\\n{1A}そなたたちの力で\\n{1A}邪帝ギールを{1A}滅ぼすのだ{1B}{1B}",
+   "jp_show": "聖竜となりし ドラゴンは\\n 大火山を鎮め\\n 火口内へと 舞い降りよう\\n{1E}いざ 行け \\n そなたたちの力で\\n 邪帝ギールを 滅ぼすのだ",
+   "old_en": "The dragon that became the Holy Dragon\\n will calm the great volcano\\n and descend into the crater.\\n{1E}Now go.\\n With your power,\\n destroy Evil Emperor Gheel.",
+   "constraints": "max_slot=84;lines<=1",
+   "fit": {
+    "src": "84",
+    "enc_bytes": "96",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=84;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0cc91521e392",
+   "class": "dialogue",
+   "jp": "大神官＠Ｍよ\\n{1A}王女＠Ｑよ{1A}そして\\n{1A}聖竜＠Ｄよ\\n{1E}そなたたちは{1A}ここで\\n{1A}倒れてしまっては\\n{1A}ならんのだ{1B}\\n{1E}邪帝ギールを{1A}倒し\\n{1A}世界の人々を{1A}邪悪の支配より\\n{1A}救わねばならん\\n{1E}今また\\n{1A}カリアランドの{1A}大火山へ行き\\n{1A}邪帝ギールに{1A}挑むことだ{1B}\\n{1E}そして{1A}ギールを滅ぼし\\n{1A}この世界に{1A}永遠なる平和を\\n{1A}築きあげ{1A}守りぬくことだ{1B}\\n{1E}いざ{1A}行け{1B}{1A}大火山へ{1B}\\n{1A}モンビットの力と{1A}その偉大な友\\n{1A}ドラゴンの力で{1A}ギールを倒せ{1B}{1B}",
+   "jp_show": "大神官@Mよ\\n 王女@Qよ そして\\n 聖竜@Dよ\\n{1E}そなたたちは ここで\\n 倒れてしまっては\\n ならんのだ \\n{1E}邪帝ギールを 倒し\\n 世界の人々を 邪悪の支配より\\n 救わねばならん\\n{1E}今また\\n カリアランドの 大火山へ行き\\n 邪帝ギールに 挑むことだ \\n{1E}そして ギールを滅ぼし\\n この世界に 永遠なる平和を\\n 築きあげ 守りぬくことだ \\n{1E}いざ 行け 大火山へ \\n モンビットの力と その偉大な友\\n ドラゴンの力で ギールを倒せ",
+   "old_en": "Great Priest @M,\\n Princess @Q, and\\n Holy Dragon @D.\\n{1E}You must not\\n fall here.\\n{1E}You must defeat Evil Emperor Gheel\\n and save the people of the world\\n from the rule of evil.\\n{1E}Now once more,\\n go to the great volcano of Karialand\\n and challenge Evil Emperor Gheel.\\n{1E}And destroy Gheel,\\n build eternal peace in this world,\\n and protect it forever.\\n{1E}Now go, to the great volcano.\\n With the power of the Monbit and their great friend\\n the dragon, defeat Gheel.",
+   "constraints": "max_slot=271;lines<=1",
+   "fit": {
+    "src": "271",
+    "enc_bytes": "306",
+    "overflow_bytes": "35",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "21",
+    "pages": "9",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=271;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9faa90a83d2e",
+   "class": "dialogue",
+   "jp": "聖竜となりし{1A}＠Ｄは\\n{1A}大火山を鎮め\\n{1A}火口内へと{1A}舞い降りよう\\n{1E}いざ{1A}行け{1B}\\n{1A}そなたたちの力で\\n{1A}邪帝ギールを{1A}滅ぼすのだ{1B}{1B}",
+   "jp_show": "聖竜となりし @Dは\\n 大火山を鎮め\\n 火口内へと 舞い降りよう\\n{1E}いざ 行け \\n そなたたちの力で\\n 邪帝ギールを 滅ぼすのだ",
+   "old_en": "@D, now the Holy Dragon,\\n will calm the great volcano\\n and descend into the crater.\\n{1E}Now go.\\n With your power,\\n destroy Evil Emperor Gheel.",
+   "constraints": "max_slot=84;lines<=1",
+   "fit": {
+    "src": "84",
+    "enc_bytes": "89",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=84;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d0391a35ad20",
+   "class": "markerless-plain",
+   "jp": "今{1A}ドラゴン＠Ｄは\\n平和の神の力により\\n最後の進化を{1A}終えようとしている\\n聖竜\\n伝説に伝え聞く\\nドラゴンの最終形態\\nみごとに生え揃った金色の鱗\\nたくましい四肢には{1A}力が溢れ\\nその瞳には{1A}勇気が燃える\\nそして\\n＠Ｄは{1A}究極の魔法である\\nドラズーガを{1A}覚えた",
+   "jp_show": "今 ドラゴン@Dは\\n平和の神の力により\\n最後の進化を 終えようとしている\\n聖竜\\n伝説に伝え聞く\\nドラゴンの最終形態\\nみごとに生え揃った金色の鱗\\nたくましい四肢には 力が溢れ\\nその瞳には 勇気が燃える\\nそして\\n@Dは 究極の魔法である\\nドラズーガを 覚えた",
+   "old_en": "Now the dragon @D,\\n by the power of the God of Peace,\\n is about to complete its final evolution.\\nHoly Dragon\\nA dragon's final form, heard of in legend.\\nGolden scales, grown in splendid array.\\nIts mighty limbs brim with power,\\n and courage burns in its eyes.\\nAnd\\n@D has learned\\nDrazga, the ultimate magic.",
+   "constraints": "max_slot=170",
+   "fit": {
+    "src": "170",
+    "enc_bytes": "215",
+    "overflow_bytes": "45",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "16",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=170"
+   }
+  },
+  {
+   "unit_id": "u_4e2a68b26919",
+   "class": "dialogue",
+   "jp": "さて{1A}よくぞ来た\\n{1A}大神官＠Ｍよ{1A}そして\\n{1A}王女＠Ｑと聖竜＠Ｄよ{1B}\\n{1E}邪帝ギールは\\n{1A}カリアランドの{1A}大火山にて\\n{1A}邪悪の力を{1A}蓄えていよう\\n{1E}それゆえ{1A}戦いも\\n{1A}なかなかの{1A}困難を\\n{1A}強いられるはず\\n{1E}そなたたち{1A}念のため\\n{1A}ここまでの戦いを{1A}記録するかな？\\n{1A}",
+   "jp_show": "さて よくぞ来た\\n 大神官@Mよ そして\\n 王女@Qと聖竜@Dよ \\n{1E}邪帝ギールは\\n カリアランドの 大火山にて\\n 邪悪の力を 蓄えていよう\\n{1E}それゆえ 戦いも\\n なかなかの 困難を\\n 強いられるはず\\n{1E}そなたたち 念のため\\n ここまでの戦いを 記録するかな？\\n",
+   "old_en": "Well, you have come well,\\n Great Priest @M, and\\n Princess @Q and Holy Dragon @D.\\n{1E}Evil Emperor Gheel\\n is storing up evil power\\n in the great volcano of Karialand.\\n{1E}Therefore, the battle too\\n will surely force\\n considerable hardship on you.\\n{1E}Just to be safe, shall I\\n record your battles up to now?\\n",
+   "constraints": "max_slot=163;lines<=1",
+   "fit": {
+    "src": "163",
+    "enc_bytes": "205",
+    "overflow_bytes": "42",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "15",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=163;jp_lines=1"
+   }
+  }
+ ]
+}

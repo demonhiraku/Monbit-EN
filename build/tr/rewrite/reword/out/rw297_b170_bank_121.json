@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw297_b170_bank_121",
+ "fingerprint": "1c9b923b2fe841ae",
+ "units": {
+  "u_7c98eb2f4954": {
+   "old": "Sorry, but\\n please hold off on that.\\n Come on, dear.",
+   "new": "Sorry, but\\n please refrain.\\n Come on, dear.",
+   "round": 1
+  },
+  "u_eeb732fe50ae": {
+   "old": "So a witch really does live\\n in that castle on the lake...\\n \\n{1E}They say witches have always stolen men's hearts\\n and worked them like puppets.\\n{1E}All the men of the village too...\\n Oh... what a\\n what a sad thing this is.",
+   "new": "So a witch really lives\\n in that lake castle...\\n \\n{1E}Witches have always stolen men's hearts\\n and worked them like puppets, they say.\\n{1E}All the village men too...\\n Oh... how\\n how sad this is.",
+   "round": 2
+  },
+  "u_0b864d8bf40d": {
+   "old": "Heh heh, sorry.\\n First time I've seen my wife in ages.\\n Mind leaving us be?",
+   "new": "Heh heh, sorry.\\n I haven't seen my wife in ages.\\n Could you leave us be?",
+   "round": 2
+  },
+  "u_3f52e7e98670": {
+   "old": "The shrine of the Stone Idol\\n is at the lake\\n to the east... ahh...\\n{1E}I can't bring myself\\n to talk with a traveler\\n any more than this... ahh...",
+   "new": "The Stone Idol's shrine\\n is at the lake\\n to the east... ahh...\\n{1E}I can't talk with\\n a traveler any more...\\n ahh...",
+   "round": 2
+  },
+  "u_dfc821daa16e": {
+   "old": "Banir town has been rebuilt, I hear.\\n They say it was buried\\n underground, of all things.",
+   "new": "Banir's town is rebuilt.\\nThey say it was buried\\nunderground, wow!",
+   "round": 2
+  },
+  "u_4e01a37f9e34": {
+   "old": "They say Banir town's name\\n changed to @M town.\\n That name itself is...\\n{1E}it seems to be hidden, but\\n isn't it... about you?\\n That's what I think, anyway.",
+   "new": "I hear Banir town's now\\n named @M town.\\n That name is...\\n{1E}hidden, I think, but\\n isn't it... about you?\\n That's my guess, though.",
+   "round": 2
+  },
+  "u_443cb5ef2ac1": {
+   "old": "Damn... damn... daaamn!\\n I'll avenge my dad.\\n I'll defeat the castle's monsters!",
+   "new": "Damn, damn, damn!\\nI'll avenge my dad!\\nI'll slay castle monsters!",
+   "round": 2
+  },
+  "u_28d12a0b4778": {
+   "old": "Traveler, you came all this way\\n to Reims village, and yet\\n the village... the village... uuu.\\n{1E}The men marched off to fight\\n at the castle of evil, and still\\n they have not... uu uuu.",
+   "new": "Traveler, you came to Reims,\\nbut the village... the village...\\nuuu.\\n{1E}Men went to war at\\nthe evil castle and still\\nhaven't... uu uuu.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

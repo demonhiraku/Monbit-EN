@@ -1,0 +1,18 @@
+{
+ "batch_id": "b222_bank_150",
+ "scene": "bank_150",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_8de367263a13",
+   "class": "markerless-script",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "入口がふさがっている",
+   "jp_show": "入口がふさがっている",
+   "legacy_len": 20
+  }
+ ]
+}

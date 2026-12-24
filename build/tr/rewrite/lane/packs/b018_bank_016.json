@@ -1,0 +1,225 @@
+{
+ "batch_id": "b018_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_55e824b946fc",
+   "jp": "クククッ しょせんは\\n モンビットなど\\n その程度のものよ"
+  },
+  {
+   "unit_id": "u_9a5ccf76b2db",
+   "jp": "グオッホッホッ \\n たあいも無い……\\n グオッホッホッホッ"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_85c0d970e449",
+   "jp": "グ グワッ \\n こ この光は……\\n グアーッ"
+  },
+  {
+   "unit_id": "u_044fddac9d44",
+   "jp": "ぬぬーっ \\n か 闇分身が……"
+  }
+ ],
+ "names": "アルゴール = Algoll; 邪王バーブ = Baab; バーマ = Bama; ブラキール = Brakeel; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; ゴーザミック = Gozamic; オオツノシシ = Great Boar; ギャダ = Gyada; マグーダ = Maguda; クインアント = Quinant; 邪王レッダ = Redda; スパイの男 = Spy; 邪王 = Evil King; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_f3826d688284",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "ブフッ{1A}ブホッホホウ{1B}\\n{1A}レッダ強い{1B}{1A}強い{1B}\\n{1A}ギール様{1A}よろこぶ{1B}",
+   "jp_show": "ブフッ ブホッホホウ \\n レッダ強い 強い \\n ギール様 よろこぶ",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_1b34c661e772",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=1",
+   "jp": "ブヒッ{1A}ブヒヒヒヒ\\n{1A}ばさけねえ\\n{1A}俺様の{1A}かちだぜ{1B}",
+   "jp_show": "ブヒッ ブヒヒヒヒ\\n ばさけねえ\\n 俺様の かちだぜ",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_4cb46bf9001c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=72;lines<=1",
+   "jp": "ぐふっ{1A}ぐふふふふっ{1B}\\n{1A}エローよ{1B}{1A}レッダよ{1B}\\n{1A}見たか{1A}わが力を{1B}\\n{1E}ゴミ共めがっ{1B}\\n{1A}消えて{1A}なくなれい{1B}\\n{1A}ぐふっ{1A}ぐふふふふふ",
+   "jp_show": "ぐふっ ぐふふふふっ \\n エローよ レッダよ \\n 見たか わが力を \\n{1E}ゴミ共めがっ \\n 消えて なくなれい \\n ぐふっ ぐふふふふふ",
+   "legacy_len": 94
+  },
+  {
+   "unit_id": "u_eed11089f785",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "むほほほほ\\n{1A}所詮{1A}モンビット族など\\n{1A}われらが敵では{1A}ないわ",
+   "jp_show": "むほほほほ\\n 所詮 モンビット族など\\n われらが敵では ないわ",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_35f77c1c2dad",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=25;lines<=3",
+   "jp": "私こそ\\n{1A}邪王の中の邪王\\n{1A}ブールよ{1B}",
+   "jp_show": "私こそ\\n 邪王の中の邪王\\n ブールよ",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_54c1350eb308",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "戦いを挑むとは\\n{1A}バカ者共めがっ{1B}\\n{1A}\\n{1E}フフ……\\n{1A}フフフフフ……\\n{1A}フハハハハハハ……",
+   "jp_show": "戦いを挑むとは\\n バカ者共めがっ \\n \\n{1E}フフ……\\n フフフフフ……\\n フハハハハハハ……",
+   "legacy_len": 85
+  },
+  {
+   "unit_id": "u_28cfb1957b3f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "スパイの男を{1A}倒した",
+   "jp_show": "スパイの男を 倒した",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_6810f32005a8",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "クインアントを{1A}倒した",
+   "jp_show": "クインアントを 倒した",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_6b3026be5b2e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=10",
+   "jp": "ギャダを{1A}倒した",
+   "jp_show": "ギャダを 倒した",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_ca52f0921b89",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=73;lines<=1",
+   "jp": "ググ{1A}グオーッ{1B}\\n{1A}こ{1A}こんなはずは……\\n{1A}\\n{1E}ギ…ギールさま\\n{1A}申しわけ{1A}ご……\\n{1A}ございませ…ぬ{1B}\\n邪王エローを{1A}倒した{1B}",
+   "jp_show": "ググ グオーッ \\n こ こんなはずは……\\n \\n{1E}ギ…ギールさま\\n 申しわけ ご……\\n ございませ…ぬ \\n邪王エローを 倒した",
+   "legacy_len": 104
+  },
+  {
+   "unit_id": "u_95151ed0006a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=10",
+   "jp": "バーマを{1A}倒した",
+   "jp_show": "バーマを 倒した",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_892ea1e623a0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=4",
+   "jp": "グワッ{1B}{1A}こ{1A}これは\\n{1A}この力は……まさか\\n{1A}モ{1A}モン…ゲ{1A}ゲホッ{1B}\\nマグーダを{1A}倒した{1B}",
+   "jp_show": "グワッ こ これは\\n この力は……まさか\\n モ モン…ゲ ゲホッ \\nマグーダを 倒した",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_654127cd2c33",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=4",
+   "jp": "ブファーッ{1B}{1B}\\n{1A}お{1A}おまえ{1A}つ{1A}強い{1B}\\n{1A}こ{1A}こんな…ブコッ\\n邪王レッダを{1A}倒した{1B}",
+   "jp_show": "ブファーッ \\n お おまえ つ 強い \\n こ こんな…ブコッ\\n邪王レッダを 倒した",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_1f0b183eab71",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "ブヒーッ{1A}ブヒ……\\n{1A}ま{1A}まけ…た……\\nオオツノシシを{1A}倒した{1B}",
+   "jp_show": "ブヒーッ ブヒ……\\n ま まけ…た……\\nオオツノシシを 倒した",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_926f8a8599b6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "こ{1A}こやつら\\n{1A}ゆだんが{1A}なりませんぞ\\n{1A}バ{1A}バーブさ…ま……\\nブラキールを{1A}倒した{1B}",
+   "jp_show": "こ こやつら\\n ゆだんが なりませんぞ\\n バ バーブさ…ま……\\nブラキールを 倒した",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_39ef0747294c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=14",
+   "jp": "邪王バーブを{1A}倒した",
+   "jp_show": "邪王バーブを 倒した",
+   "legacy_len": 13
+  },
+  {
+   "unit_id": "u_f521e519f28b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "ぐ{1A}ぐほっ{1B}\\n{1A}おまえらに{1A}こんな力が\\n{1A}あ…あるものとは……\\nアルゴールを{1A}倒した{1B}",
+   "jp_show": "ぐ ぐほっ \\n おまえらに こんな力が\\n あ…あるものとは……\\nアルゴールを 倒した",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_f5134ef29652",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "ゴーザミックを{1A}倒した",
+   "jp_show": "ゴーザミックを 倒した",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_1f89de48b56a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=113;lines<=1",
+   "jp": "こ{1A}こんなバカな……\\n{1A}私こそ{1A}邪王の中の邪王\\n{1A}そ{1A}それが……\\n{1E}邪帝ギール様……\\n{1A}ブ{1A}ブールは……\\n{1A}無{1A}無念で……\\n{1E}ぐ{1A}ぐっ\\n{1A}ぐはーっ{1B}\\n{1A}\\n邪王ブールを{1A}倒した{1B}",
+   "jp_show": "こ こんなバカな……\\n 私こそ 邪王の中の邪王\\n そ それが……\\n{1E}邪帝ギール様……\\n ブ ブールは……\\n 無 無念で……\\n{1E}ぐ ぐっ\\n ぐはーっ \\n \\n邪王ブールを 倒した",
+   "legacy_len": 144
+  },
+  {
+   "unit_id": "u_ebb54a6a1e89",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "村人達が\\nたすけにかけつけた{1B}\\n村人Ａの攻撃",
+   "jp_show": "村人達が\\nたすけにかけつけた \\n村人Ａの攻撃",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_c6c12018bf1c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "スパイの男は\\nふいをくらい\\nふかでを{1A}おった{1B}\\n村人Ｂの攻撃",
+   "jp_show": "スパイの男は\\nふいをくらい\\nふかでを おった \\n村人Ｂの攻撃",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_fb0e218ea74d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=64;lines<=6",
+   "jp": "ギーギギ{1A}ハテ？\\n{1A}ワタシハ\\n{1A}マチガエタ{1A}ヨウダ？\\n{1E}アナタタチハ{1A}ワガシュ\\n{1A}モンビットサマ{1A}デスネ\\n{1A}ギギギー{1A}スミマセン",
+   "jp_show": "ギーギギ ハテ？\\n ワタシハ\\n マチガエタ ヨウダ？\\n{1E}アナタタチハ ワガシュ\\n モンビットサマ デスネ\\n ギギギー スミマセン",
+   "legacy_len": 96
+  }
+ ]
+}

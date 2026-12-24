@@ -1,0 +1,47 @@
+{
+ "name": "reloc boot load (s68)",
+ "steps": [
+  {
+   "op": "boot",
+   "media": "build/monbit_disc.cue",
+   "bios": "build/vendor/stocksys/syscard3.pce",
+   "bios_type": "syscard",
+   "frames": 300
+  },
+  {
+   "op": "input",
+   "name": "press RUN to start disc",
+   "macro": [
+    {
+     "tap": "run"
+    },
+    {
+     "wait": 900
+    }
+   ]
+  },
+  {
+   "op": "read",
+   "name": "card RAM bank $6A = relocated payload",
+   "area": "card_ram",
+   "offset": 16656,
+   "size": 57,
+   "expect": "1e54b4eea4c4d674d854aaa2a56bbfa327640d64bca064656679da65ab45bdde4ba5b842a5672c0d616eac4cadac47cfb3afd859a3eb6fd2f4"
+  },
+  {
+   "op": "read",
+   "name": "card RAM bank $72 still zero",
+   "area": "card_ram",
+   "offset": 81920,
+   "size": 16,
+   "expect": "00000000000000000000000000000000"
+  },
+  {
+   "op": "find",
+   "name": "payload occurs once in card RAM",
+   "area": "card_ram",
+   "hex": "1e54b4eea4c4d674d854aaa2a56bbfa327640d64bca064656679da65ab45bdde4ba5b842a5672c0d616eac4cadac47cfb3afd859a3eb6fd2f4",
+   "expect_count": 1
+  }
+ ]
+}

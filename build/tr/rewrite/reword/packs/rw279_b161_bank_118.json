@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw279_b161_bank_118",
+ "source_batch": "b161_bank_118",
+ "scene": "bank_118",
+ "names": "邪王ビング = Bing; 邪帝ギール = Gheel; 竜のキバ = Dragon Fang (short: DrgnFang); 聖なる原石 = Holy Ore; ププ = Pupu; ハナカシ = Hanakashi; ガスタ = Gasta; ランス = Reims; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "a04f1bc9e0057068",
+ "rows": [
+  {
+   "unit_id": "u_034e8271ab6d",
+   "class": "dialogue",
+   "jp": "これからは{1A}この曲が流れる限り\\n{1A}人々も{1A}勇気をふるい立たせ\\n{1A}町を{1A}邪悪より守りぬきましょう{1B}",
+   "jp_show": "これからは この曲が流れる限り\\n 人々も 勇気をふるい立たせ\\n 町を 邪悪より守りぬきましょう",
+   "old_en": "From now on, as long as this song plays, the people will rouse their courage and protect the town from evil.",
+   "constraints": "max_slot=60;lines<=1",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "71",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_137d335ccbe6",
+   "class": "dialogue",
+   "jp": "できます{1B}{1A}町の曲はできますぞ{1B}\\n{1A}今度{1A}町へいらした時には\\n{1A}町に{1A}音楽が{1A}流れてましょう{1B}\\n{1E}モンビットの大神官様\\n{1A}＠Ｍ様の{1A}勇気と力とその愛を\\n{1A}讃えた{1A}町の曲を作りますぞっ{1B}",
+   "jp_show": "できます 町の曲はできますぞ \\n 今度 町へいらした時には\\n 町に 音楽が 流れてましょう \\n{1E}モンビットの大神官様\\n @M様の 勇気と力とその愛を\\n 讃えた 町の曲を作りますぞっ",
+   "old_en": "I can do it. I can make the town song. Next time you come to town, music will be playing.\\n{1E}Great Priest of the Monbit, @M, I will compose a town song praising your courage, strength, and love!",
+   "constraints": "max_slot=117;lines<=1",
+   "fit": {
+    "src": "117",
+    "enc_bytes": "128",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "9",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=117;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0ae5b0bb46fe",
+   "class": "dialogue",
+   "jp": "なにしろ{1A}早く{1A}人々を勇気づける\\n{1A}町の曲を{1A}作らねばならんのだ\\n{1A}",
+   "jp_show": "なにしろ 早く 人々を勇気づける\\n 町の曲を 作らねばならんのだ\\n",
+   "old_en": "After all, I must quickly compose a town song to encourage the people.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "45",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  }
+ ]
+}

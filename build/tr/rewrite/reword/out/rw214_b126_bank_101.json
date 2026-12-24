@@ -1,0 +1,12 @@
+{
+ "batch_id": "rw214_b126_bank_101",
+ "fingerprint": "3a90c8b8a3279f71",
+ "units": {
+  "u_9933dae2d0d4": {
+   "old": "Wood Bowgun\\nA projectile weapon good against far enemies.\\nAttack power rises by [15][10] points.",
+   "new": "Wood Bowgun\\nA ranged weapon good vs. far enemies.\\nAttack power rises [15][10] points.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

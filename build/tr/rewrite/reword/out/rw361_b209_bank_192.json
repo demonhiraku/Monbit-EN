@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw361_b209_bank_192",
+ "fingerprint": "318febfe9b86b381",
+ "units": {
+  "u_711002d9e05c": {
+   "old": "At this point, men are\\n nothing to me!\\n I have to do my best in the next race too.",
+   "new": "Now men are\\n nothing to me!\\n I must do my best in the next race too.",
+   "round": 1
+  },
+  "u_807a6d2ae1b9": {
+   "old": "My boyfriend is so pathetic!\\n He missed completely\\n and stormed off home in a huff.",
+   "new": "My boyfriend is so sad!\\n He missed completely\\n and went home angry.",
+   "round": 2
+  },
+  "u_3e98ddbf5311": {
+   "old": "Hey, mister, mister!\\n If you're buying a ticket,\\n it's course [13]!\\n{1E}After all,\\n it's the animal I raised!\\n \\n{1E}But...\\n sorry if it loses!\\n Sometimes it's in bad shape.",
+   "new": "Hey, mister, mister!\\n If you're buying a ticket,\\n it's course [13]!\\n{1E}After all,\\n I raised that animal!\\n \\n{1E}But...\\n sorry if it loses!\\n It has off days too.",
+   "round": 2
+  },
+  "u_57293747ea51": {
+   "old": "Did you get something good?\\n Please come again.",
+   "new": "Got something good?\\n Come again.",
+   "round": 2
+  },
+  "u_41be0da95e42": {
+   "old": "This is the exchange counter where\\n you trade race Winning Tickets\\n for goods.\\n{1E}[11] Winning Tickets get you [14] wooden boxes.\\n [13] get you [14] bronze boxes.\\n [15] get you [14] gold boxes.\\n{1E}From the [14] boxes,\\n please choose the box you like.\\n What you win is a surprise.",
+   "new": "Trade race Winning Tickets for goods\\n here at the exchange.\\n{1E}[11] Winning Tickets get [14] wooden boxes.\\n [13] get [14] bronze boxes.\\n [15] get [14] gold boxes.\\n{1E}Pick any of the [14] boxes you like.\\n What you win is a surprise.",
+   "round": 2
+  },
+  "u_da70eccfddba": {
+   "old": "Ho ho ho!\\n I won today!\\n \\n{1E}If I go home now,\\n that nagging old granny will\\n look pleased, I reckon...\\n{1E}But I want to play a bit more,\\n and if I lose, the old granny will...\\n \\n{1E}Hmm hmm hmm.\\n This is a tough call, it is.\\n",
+   "new": "Ho ho ho!\\n I won today!\\n \\n{1E}If I go home now,\\n that nagging old granny will\\n look glad, I bet...\\n{1E}But I want to play more,\\n and if I lose, the granny will...\\n \\n{1E}Hmm hmm hmm.\\n It's a hard call.",
+   "round": 2
+  },
+  "u_a9bde6e2394f": {
+   "old": "But I hit the jackpot,\\n so I'm on cloud nine!\\n",
+   "new": "But I hit the jackpot,\\n I'm so happy!\\n",
+   "round": 2
+  },
+  "u_d6f93af77e5d": {
+   "old": "The racetrack is on the second floor.\\n Go up those stairs and buy your ticket\\n at the ticket booth on your right.\\n{1E}Also,\\n at the exchange counter on the first floor,\\n we exchange Winning Tickets for goods.\\n{1E}Well then, do your best!\\n \\n",
+   "new": "Racetrack's on the second floor.\\nTake those stairs; buy your ticket\\nat the right-hand booth.\\n{1E}Also,\\nthe first-floor exchange desk\\nswaps WinTix for goods.\\n{1E}Well then, do your best!\\n",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

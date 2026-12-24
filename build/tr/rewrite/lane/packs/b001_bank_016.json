@@ -1,0 +1,216 @@
+{
+ "batch_id": "b001_bank_016",
+ "scene": "bank_016",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_d69cb177846f",
+   "jp": "今は 見ることができない"
+  },
+  {
+   "unit_id": "u_44d5a0a0003c",
+   "jp": "@[11]が落ちていた"
+  }
+ ],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_a6545f600e66",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=11",
+   "jp": "＠·10·は{1A}力つきた",
+   "jp_show": "@[10]は 力つきた",
+   "legacy_len": 15
+  },
+  {
+   "unit_id": "u_00b0a478fabe",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠Ｍは念波を使った",
+   "jp_show": "@Mは念波を使った",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_edb2314d9cdb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠Ｑは念波を使った",
+   "jp_show": "@Qは念波を使った",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_c8aff20e5cf7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "しかし……\\n何も{1A}感じられなかった",
+   "jp_show": "しかし……\\n何も 感じられなかった",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_3ccedeceef3f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=11",
+   "jp": "ここでは{1A}乗れない",
+   "jp_show": "ここでは 乗れない",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_f2a4d138d222",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠Ｄに乗り{1A}まい上がった",
+   "jp_show": "@Dに乗り まい上がった",
+   "legacy_len": 15
+  },
+  {
+   "unit_id": "u_21aa248e14f1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠Ｄは{1A}まい降りた",
+   "jp_show": "@Dは まい降りた",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_c0d59683dcf2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "今は{1A}飛ぶことができない",
+   "jp_show": "今は 飛ぶことができない",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_613e4f0b6f1d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "ここには{1A}降りられない",
+   "jp_show": "ここには 降りられない",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_1200a4b82729",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=26",
+   "jp": "聖竜＠Ｄは\\n大いなる翼を{1A}はばたかせた",
+   "jp_show": "聖竜@Dは\\n大いなる翼を はばたかせた",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_a7c500917ea0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=10",
+   "jp": "今は{1A}使えない",
+   "jp_show": "今は 使えない",
+   "legacy_len": 18
+  },
+  {
+   "unit_id": "u_1d0ba1fdb80a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "＠·10·は\\nむだなことを{1A}してしまった",
+   "jp_show": "@[10]は\\nむだなことを してしまった",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_040ee8bd23f6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=28",
+   "jp": "＠·10·は\\n＠·12·に{1A}＠·11·を\\n渡すことができなかった",
+   "jp_show": "@[10]は\\n@[12]に @[11]を\\n渡すことができなかった",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_460725716d34",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠·10·は\\n＠·11·を\\n＠·12·に{1A}渡した",
+   "jp_show": "@[10]は\\n@[11]を\\n@[12]に 渡した",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_f99a71a32319",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=32",
+   "jp": "＠·12·は\\n＠·10·の{1A}道具袋から\\n＠·11·を{1A}取り出した",
+   "jp_show": "@[12]は\\n@[10]の 道具袋から\\n@[11]を 取り出した",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_57f3a4cba1af",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=26",
+   "jp": "＠·10·は\\n＠·11·を\\n＠·12·の{1A}道具袋にいれた",
+   "jp_show": "@[10]は\\n@[11]を\\n@[12]の 道具袋にいれた",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_808e27b81eb0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "＠·12·は\\n＠·11·を\\n道具袋に入れた",
+   "jp_show": "@[12]は\\n@[11]を\\n道具袋に入れた",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_74865a0fe14d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "＠·12·の\\n道具袋がいっぱいで\\nもう道具を持てない",
+   "jp_show": "@[12]の\\n道具袋がいっぱいで\\nもう道具を持てない",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_297917e0033c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "＠·10·の{1A}道具袋から\\n＠·11·をすてた",
+   "jp_show": "@[10]の 道具袋から\\n@[11]をすてた",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_5b03090d1159",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·11·をすてることが\\nできなかった",
+   "jp_show": "@[11]をすてることが\\nできなかった",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_beb0528f0dc8",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "今は{1A}装備することができない",
+   "jp_show": "今は 装備することができない",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_b490d676439f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "なんと\\n＠·11·には\\n呪いが{1A}かかっていた",
+   "jp_show": "なんと\\n@[11]には\\n呪いが かかっていた",
+   "legacy_len": 25
+  }
+ ]
+}

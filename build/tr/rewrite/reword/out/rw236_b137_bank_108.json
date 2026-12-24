@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw236_b137_bank_108",
+ "fingerprint": "10e111e0f41ce81e",
+ "units": {
+  "u_ece27a2d1c58": {
+   "old": "I'm the village watchman.\\n With the evil army out there,\\n you folks sure made it far.",
+   "new": "I'm the village watchman.\\n With the evil army about,\\n you folks sure came far.",
+   "round": 1
+  },
+  "u_87ca90e5bf9e": {
+   "old": "With only [11] of us, I can't do a thing.\\n Still... you folks\\n sure made it far.",
+   "new": "With only [11] of us, I'm helpless.\\n Still... you folks\\n sure came far.",
+   "round": 1
+  },
+  "u_c5bee8ee2317": {
+   "old": "My, I'm glad you're well.\\n The Pretty Dress you brought me\\n is kept safe and sound.",
+   "new": "My, I'm glad you're well.\\n I've kept the Pretty Dress you brought\\n safe and sound.",
+   "round": 1
+  },
+  "u_7816b97ba97c": {
+   "old": "I'm truly grateful!\\n As thanks, I'll give you the Mist Robe.\\n Please accept it.",
+   "new": "I'm truly grateful!\\n As thanks, take the Mist Robe.\\n Please accept it.",
+   "round": 1
+  },
+  "u_4b63a66c6656": {
+   "old": "Oh, what shall I do? I'm in a fluster...\\n It seems I've lost my precious\\n mother's keepsake, a pretty dress.\\n{1E}Or perhaps it was stolen...\\n Oh, what shall I do? I'm in a fluster.\\n Traveler, please hear my request.\\n{1E}If you should ever find a pretty dress\\n on your travels,\\n could you bring it to me...?\\n{1E}Of course, I'll reward you.\\n My favorite Mist Robe,\\n I'll give it to you.",
+   "new": "Oh, what do I do? I'm in a tizzy...\\n I seem to have lost my dear\\n mother's keepsake, a Pretty Dress.\\n{1E}Or maybe it was stolen...?\\n Oh, what do I do? I'm in a tizzy.\\n Traveler, please hear my plea.\\n{1E}If you ever find a Pretty Dress\\n on your travels,\\n could you bring it to me...?\\n{1E}Of course, I'll reward you.\\n My favorite Mist Robe\\n is yours.",
+   "round": 2
+  },
+  "u_e4ca49ff9f08": {
+   "old": "Oh my, the dress I've been looking for...\\n I'm so happy!\\n Please show it to me quickly!\\n{1E}Oh my! How rude of me!\\n My mother's keepsake\\n is not such a dirty dress!\\n{1E}Ah... I'm sorry.\\n You went to all that trouble to bring it,\\n but the one I'm looking for is...\\n{1E}It's not this dirty.\\n It was a pretty dress... sniffle.\\n Oh, what shall I do? Sniffle.\\n{1E}Traveler, please.\\n If you ever see a pretty dress,\\n bring it to me... I'll reward you.",
+   "new": "Oh my, the dress I sought...\\n I'm so glad!\\n Please show me now!\\n{1E}Oh my! Forgive me!\\n My mother's keepsake\\n is no such dirty dress!\\n{1E}Ah... I'm sorry.\\n You took such trouble to bring it,\\n but what I seek is...\\n{1E}It's not so dirty.\\n It was a pretty dress... sniffle.\\n Oh, what can I do? Sniffle.\\n{1E}Traveler, please.\\n If you see a pretty dress,\\n bring it here... I'll pay you.",
+   "round": 2
+  },
+  "u_26ec59c6c77f": {
+   "old": "I'll never forget your kindness.\\n Please don't push yourself,\\n and stay well always.",
+   "new": "I won't forget your kindness\\nPlease don't overdo it\\nAlways be well.",
+   "round": 2
+  },
+  "u_c917f9d4d823": {
+   "old": "I'm so happy! This is the very thing I sought,\\n my mother's keepsake, the Pretty Dress.\\n Thank you, truly, truly!\\n@[10] handed the\\nPretty Dress over\\nto the village girl.",
+   "new": "So glad! I sought this\\nPretty Dress, my mother's keepsake.\\nMany, many thanks!\\n@[10] gave it to\\nthe village girl.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

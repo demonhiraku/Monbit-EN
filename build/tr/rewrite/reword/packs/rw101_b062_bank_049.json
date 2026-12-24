@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw101_b062_bank_049",
+ "source_batch": "b062_bank_049",
+ "scene": "bank_049",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; メガロの盾 = Megaro Shield (short: MegaroSH); リスカ = Riska; 大神官 = Great Priest; モンビット族 = Monbit; タルブ族 = Talb",
+ "fingerprint": "d227a08e5eb09336",
+ "rows": [
+  {
+   "unit_id": "u_e798081cee9a",
+   "class": "dialogue",
+   "jp": "そうだよな{1A}子供のやったことだ\\n{1A}俺も{1A}ついこうふんして悪かったな\\n{1A}ま{1A}今後は{1A}注意してくれや{1B}",
+   "jp_show": "そうだよな 子供のやったことだ\\n 俺も ついこうふんして悪かったな\\n ま 今後は 注意してくれや",
+   "old_en": "You're right, it was a child's doing.\\nI got carried away too, my fault.\\nWell, be more careful from now on.",
+   "constraints": "max_slot=57;lines<=1",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "71",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_323ec222c266",
+   "class": "dialogue",
+   "jp": "じゃあ{1A}キノコひとつやろう{1B}\\n{1A}爆発しないように{1A}気をつけなよ{1B}\\n{1A}",
+   "jp_show": "じゃあ キノコひとつやろう \\n 爆発しないように 気をつけなよ \\n",
+   "old_en": "Then I'll give you one mushroom.\\nBe careful it doesn't explode.\\n",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "42",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ec6341fe8ee8",
+   "class": "dialogue",
+   "jp": "その昔{1A}カリアランドの勇士は\\n{1A}メガロの盾によって{1A}炎から\\n{1A}身を守った{1A}ということです{1B}",
+   "jp_show": "その昔 カリアランドの勇士は\\n メガロの盾によって 炎から\\n 身を守った ということです",
+   "old_en": "Long ago, Karialand's hero\\nprotected himself from flames\\nwith the Megaro Shield.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "55",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3c15039b21bc",
+   "class": "dialogue",
+   "jp": "邪王レッダは\\n{1A}炎をよく使うという{1A}話です\\n{1A}並の盾では{1A}防ぎきれんでしょう\\n{1E}その昔{1A}この国の勇士が使った\\n{1A}メガロの盾が{1A}北の洞くつに\\n{1A}隠されていると{1A}いわれてます\\n{1E}ただ{1A}その北の洞くつも\\n{1A}邪悪の者達に{1A}荒されているはず\\n{1A}盾を手に入れられるかどうか……",
+   "jp_show": "邪王レッダは\\n 炎をよく使うという 話です\\n 並の盾では 防ぎきれんでしょう\\n{1E}その昔 この国の勇士が使った\\n メガロの盾が 北の洞くつに\\n 隠されていると いわれてます\\n{1E}ただ その北の洞くつも\\n 邪悪の者達に 荒されているはず\\n 盾を手に入れられるかどうか……",
+   "old_en": "Evil King Redda is said to\\nuse fire often. An ordinary shield\\nwon't hold it off.\\n{1E}Long ago, the Megaro Shield used by\\nthis land's hero is said to be\\nhidden in the northern cave.\\n{1E}But that northern cave should be\\nravaged by the evil ones too.\\nWhether you can get the shield...",
+   "constraints": "max_slot=161;lines<=9",
+   "fit": {
+    "src": "161",
+    "enc_bytes": "180",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "14",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=161;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_3cc8ebfd4a9a",
+   "class": "dialogue",
+   "jp": "カリアランドを{1A}救ってくれたのは\\n{1A}とても勇気と力のある\\n{1A}耳の長い{1A}旅の少年でしたわ{1B}",
+   "jp_show": "カリアランドを 救ってくれたのは\\n とても勇気と力のある\\n 耳の長い 旅の少年でしたわ",
+   "old_en": "The one who saved Karialand was\\na long-eared traveling boy of\\ngreat courage and strength.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "57",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  }
+ ]
+}

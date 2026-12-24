@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw325_b186_bank_143",
+ "fingerprint": "b1d89f5a47428564",
+ "units": {
+  "u_82ee9abec983": {
+   "old": "@M, my house is\\nin Alma village. Alma village is\\nfar east of Shea's shrine.\\n{1E}@M,\\nI cannot enter the water until I\\nhave done what I must in Alma village.",
+   "new": "@M, my house is\\nin Alma village, far east of Shea's shrine.\\n{1E}@M,\\nI cannot enter the water until I\\nhave done what I must in Alma.",
+   "round": 1
+  },
+  "u_04e0b8e4d9a1": {
+   "old": "Hmph, how pointless.\\nI quit, I quit.",
+   "new": "Hmph, how useless.\\nI quit, I quit.",
+   "round": 1
+  },
+  "u_82bca8af4ec3": {
+   "old": "@M,\\nyour courage and strength are wonderful.\\nI, Toby, am deeply moved.",
+   "new": "@M,\\nyour courage and strength are great.\\nToby is deeply moved.",
+   "round": 2
+  },
+  "u_f75d7fb729e2": {
+   "old": "There, that's mercy!\\nDetaska",
+   "new": "This is mercy!\\nDetaska",
+   "round": 2
+  },
+  "u_634c20b23c00": {
+   "old": "Evil King Redda is gone,\\nand hope and vitality for tomorrow will\\nwell up in the people too.\\n{1E}Thank you very much.\\nI will return to the village at once\\nto set everyone's minds at ease.\\n{1E}I will go on ahead,\\nbut when you come to Kabaro village,\\nplease stop by my house.\\n{1E}Even with Redda gone,\\nthe evil ones still roam about.\\n@M, please take care.",
+   "new": "Evil King Redda is gone,\\nand hope and vitality for tomorrow will\\nwell up in the people too.\\n{1E}Thank you very much.\\nI will return to the village at once\\nto set everyone's minds at ease.\\n{1E}I'll go on ahead,\\nbut when you come to Kabaro village,\\nkindly stop by my house.\\n{1E}Even with Redda gone,\\nthe evil ones still roam about.\\n@M, take care.",
+   "round": 2
+  },
+  "u_4fb5f24fed11": {
+   "old": "And to think @M was that...\\nthe Great Priest of the Monbit!\\nI am doubly delighted.\\n{1E}Now, to defeat this land's evil king,\\nEvil King Redda,\\nlet me help you to the very end.\\n{1E}The Stone Idol's power surely\\nsaved Torpono too.\\nI will go to the town.\\n{1E}With the town's materials, surely\\na medicine to harden the lava can be made.\\nThat should surely help.\\n{1E}Well, I will leave you for now,\\nand meet @M again\\nin the town of Torpono.",
+   "new": "And to think @M was that...\\nthe Monbit Great Priest!\\nI'm doubly delighted.\\n{1E}Now, to defeat this land's evil king,\\nEvil King Redda,\\nlet me help you to the end.\\n{1E}The Stone Idol's power surely\\nsaved Torpono too.\\nI'll go to the town.\\n{1E}With the town's materials, surely\\na medicine to harden the lava can be made.\\nThat should help.\\n{1E}Well, I'll leave you for now,\\nand meet @M again\\nin the town of Torpono.",
+   "round": 2
+  },
+  "u_6856c9f6878f": {
+   "old": "Uwahahaha, we meet again!\\nOr did you forget me?\\nWhat's this? Are you scared?\\n{1E}Dragging around a dragon in name only,\\nyou still mean to go\\nand defeat Evil Emperor Gheel, as ever...\\n{1E}Have you gained a little strength in your arms?\\nWell then, let me test what the\\nMonbit Great Priest is made of.\\n{1E}I cannot face anyone without stamina.\\nCome, let me fill your stamina.\\nDetaska",
+   "new": "Uwahahaha, we meet again!\\nOr did you forget me?\\nWhat, are you scared?\\n{1E}Dragging a dragon in name only,\\nyou still plan to beat\\nEvil Emperor Gheel, as ever...\\n{1E}You got some arm strength?\\nNow, let me test\\nMonbit Great Priest's mettle.\\n{1E}I can't face those with no stamina.\\nCome, I'll fill your stamina.\\nDetaska",
+   "round": 2
+  },
+  "u_55cfa0396d9c": {
+   "old": "You pathetic Great Priest.\\nStop it, stop it. If the master is like that,\\nthe dragon's reputation suffers too. Hahahaha...",
+   "new": "You lousy Great Priest!\\nStop, stop! That master\\nshames the dragon too. Hahahaha...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

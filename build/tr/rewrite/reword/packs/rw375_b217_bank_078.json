@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw375_b217_bank_078",
+ "source_batch": "b217_bank_078",
+ "scene": "bank_078",
+ "names": "シーバ = Sheeba; ドラゴナッツ = Dragon Nuts (short: DragNuts); ナップル弾 = Napple Bomb (short: Napple); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "4be63a8a435dca85",
+ "rows": [
+  {
+   "unit_id": "u_ff82a85d70cb",
+   "class": "dialogue",
+   "jp": "ギーギッ{1A}シーバハ{1A}コレカラモ\\n{1A}オウノセイチヲ{1A}マモリマショウ{1B}\\n{1A}セカイニ{1A}ヘイワガクルヒマデ…",
+   "jp_show": "ギーギッ シーバハ コレカラモ\\n オウノセイチヲ マモリマショウ \\n セカイニ ヘイワガクルヒマデ…",
+   "old_en": "Gii-gi. Sheeba will go on protecting\\nthe king's royal house. \\nUntil peace comes to the world...",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "65",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8ba4d5f5cf1e",
+   "class": "dialogue",
+   "jp": "ギギ{1A}オマエハ{1A}ダレダ{1B}\\n{1A}ギギギ{1A}ココハ{1A}シンセイナル\\n{1A}オウノ{1A}ネムルトコロナリ{1A}ギギ\\n{1E}\\nギーギギ{1A}ワタシハ{1A}シーバ\\n{1A}オマエヲ{1A}タオシ{1A}ギギ\\n{1A}セイチヲ{1A}マモルモノナリ{1B}{1B}",
+   "jp_show": "ギギ オマエハ ダレダ \\n ギギギ ココハ シンセイナル\\n オウノ ネムルトコロナリ ギギ\\n{1E}\\nギーギギ ワタシハ シーバ\\n オマエヲ タオシ ギギ\\n セイチヲ マモルモノナリ",
+   "old_en": "Gigi. Who are you? \\nGigigi. This is where the sacred\\nking sleeps. Gigi.\\n{1E}\\nGii-gigi. I am Sheeba,\\nwho will defeat you, Gigi,\\nand protect the royal house.",
+   "constraints": "max_slot=89;lines<=7",
+   "fit": {
+    "src": "89",
+    "enc_bytes": "111",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=89;jp_lines=7"
+   }
+  },
+  {
+   "unit_id": "u_b6e878ffc170",
+   "class": "dialogue",
+   "jp": "ギギ{1A}ワタシハ{1A}シーバ\\n{1A}セイチヲ{1A}マモルタメ\\n{1A}オウヨリ{1A}ツカサワレタモノデス",
+   "jp_show": "ギギ ワタシハ シーバ\\n セイチヲ マモルタメ\\n オウヨリ ツカサワレタモノデス",
+   "old_en": "Gigi. I am Sheeba,\\nentrusted by the king\\nto protect the royal house.",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "48",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ac9d4d0e4566",
+   "class": "dialogue",
+   "jp": "ナガイアイダ{1A}マモッテキマシタ\\n{1A}ギギ{1A}オウヨリ{1A}アズカリシタカラ\\n{1A}ドウゾ{1A}オモチクダサイ{1A}ギギー",
+   "jp_show": "ナガイアイダ マモッテキマシタ\\n ギギ オウヨリ アズカリシタカラ\\n ドウゾ オモチクダサイ ギギー",
+   "old_en": "I have guarded it for a long time.\\nGigi. The king entrusted it to me,\\nso please take it. Gigi.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "64",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bb34fc1cc2de",
+   "class": "dialogue",
+   "jp": "ギギ{1A}ゴシュジン{1A}モンビットサマ\\n{1A}ジャアクノ{1A}ココロノモノニ\\n{1A}マケテハ{1A}ナリマセヌ{1B}\\n{1E}\\nギギー{1A}シーバハ{1A}コレカラモ\\n{1A}セイチヲ{1A}マモリツヅケマショウ{1B}\\n{1A}セカイノ{1A}ヘイワヲイノリツツ…",
+   "jp_show": "ギギ ゴシュジン モンビットサマ\\n ジャアクノ ココロノモノニ\\n マケテハ ナリマセヌ \\n{1E}\\nギギー シーバハ コレカラモ\\n セイチヲ マモリツヅケマショウ \\n セカイノ ヘイワヲイノリツツ…",
+   "old_en": "Gigi. Master, Lord Monbit,\\nyou must not lose to those\\nof the evil heart. \\n{1E}\\nGigi. Sheeba will go on protecting\\nthe royal house. \\nPraying for peace in the world...",
+   "constraints": "max_slot=96;lines<=7",
+   "fit": {
+    "src": "96",
+    "enc_bytes": "105",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=96;jp_lines=7"
+   }
+  },
+  {
+   "unit_id": "u_202c26ccb414",
+   "class": "markerless-plain",
+   "jp": "＠Ｍの\\n傷が{1A}治った",
+   "jp_show": "@Mの\\n傷が 治った",
+   "old_en": "@M's\\nwounds have healed.",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "17",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  },
+  {
+   "unit_id": "u_b1d784f2faad",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n息を吹きかえした",
+   "jp_show": "@Mは\\n息を吹きかえした",
+   "old_en": "@M\\nhas come back to life.",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "18",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_cd2e362e684c",
+   "class": "markerless-plain",
+   "jp": "＠Ｑの\\n傷が{1A}治った",
+   "jp_show": "@Qの\\n傷が 治った",
+   "old_en": "@Q's\\nwounds have healed.",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "17",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  }
+ ]
+}

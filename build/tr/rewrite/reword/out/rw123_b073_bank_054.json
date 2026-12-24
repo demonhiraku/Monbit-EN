@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw123_b073_bank_054",
+ "fingerprint": "1b6b12cd431fb745",
+ "units": {
+  "u_9f871ff9324f": {
+   "old": "Well, hello there.\\n I'm the village chief of Golan village.\\n Welcome, welcome.",
+   "new": "Well, hello there.\\n I'm the chief of Golan village.\\n Welcome, welcome.",
+   "round": 1
+  },
+  "u_b14ec7263739": {
+   "old": "Drashin Herb should grow on the island in the poisonous swamp north of the village.\\n Hurry, @M.",
+   "new": "Drashin Herb should grow on an isle in a toxic bog north of town.\\n Hurry, @M.",
+   "round": 2
+  },
+  "u_9492a40a2632": {
+   "old": "This illness strikes dragons easily during their growing period.\\n \\n{1E}Their bodies probably can't endure growing faster than usual.\\n To cure it,\\n{1E}you must give the dragon Drashin Herb.\\n Then its body should get used to the fast growth.\\n{1E}Drashin Herb is said to grow only on the island in the poisonous swamp north of the village.\\n It may be hard to find, but...\\n{1E}We can't leave it alone for long.\\n So hurry and get the Drashin Herb...\\n Oh, but first,\\n{1E}Going with [11] people is dangerous,\\n so be sure to ask the Charm user on the right\\n to cast a Charm on you before you go.",
+   "new": "This illness strikes growing dragons easily.\\n \\n{1E}Faster-than-usual growth likely overwhelmed their bodies.\\n To cure it,\\n{1E}give the dragon Drashin.\\n Its body should adapt to the fast growth.\\n{1E}Drashin Herb grows only on the island in the poison swamp north of the village.\\n Finding it may be hard, but...\\n{1E}We can't leave it long.\\n So hurry and get Drashin...\\n Oh, but first,\\n{1E}A party of [11] is risky,\\n so be sure to ask the Charm user on the right\\n to cast a Charm on you first.",
+   "round": 2
+  },
+  "u_48b7555e930f": {
+   "old": "If Tomohon has joined you, that's a relief.\\n \\n{1E}Drashin Herb is on the island in the poisonous swamp.\\n For the dragon's sake,\\n no, for your comrade's sake, hurry.",
+   "new": "Tomohon joined you? I'm relieved.\\n \\n{1E}Drashin's on the poison swamp isle.\\n For the dragon,\\n no, for your friend-hurry.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

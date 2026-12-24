@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw229_b133_bank_106",
+ "fingerprint": "cdba2d1585a8a191",
+ "units": {
+  "u_6d9467bb792e": {
+   "old": "This is Utal Village. We are the Gifuru. We live in pumpkin houses.",
+   "new": "This is Utal Village. We're the Gifuru. We live in pumpkin houses.",
+   "round": 1
+  },
+  "u_f3eb30db1661": {
+   "old": "This is Utal Village. We are the Gifuru. We live in pumpkin houses.\\n{1E}Right now, something strange is happening here. Children are disappearing.",
+   "new": "This is Utal Village. We're the Gifuru. We live in pumpkin houses.\\n{1E}now, something strange is happening here. Kids are disappearing.",
+   "round": 1
+  },
+  "u_8f0b6524f015": {
+   "old": "Mom and the others say it's dangerous, so I can't go out. But I want to play outside!",
+   "new": "Mom and the rest say going out is too dangerous. But I want to play outside!",
+   "round": 2
+  },
+  "u_7b85a14c33e0": {
+   "old": "Lately, strange as it sounds, children keep vanishing. I'm keeping watch like this, but...",
+   "new": "Oddly, kids have been vanishing lately. I'm on watch like this, but...",
+   "round": 2
+  },
+  "u_db2c50c2fc4b": {
+   "old": "@[10] took @[11] from @[12]'s tool bag and handed it over.",
+   "new": "@[10] gave @[11] from @[12]'s tool bag.",
+   "round": 2
+  },
+  "u_8eacc9f06aac": {
+   "old": "What a strange affair. From somewhere, a flute's sound comes...",
+   "new": "How strange. A flute sounds from somewhere...",
+   "round": 2
+  },
+  "u_26c323e8ff37": {
+   "old": "Then our heads went all fuzzy...",
+   "new": "Then our heads got hazy...",
+   "round": 2
+  },
+  "u_dcc0a83dbac6": {
+   "old": "Oh no! I was on watch, and the kids are gone again!",
+   "new": "Ugh!\\nI stood watch,\\nbut the kids left again!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

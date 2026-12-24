@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw140_b084_bank_067",
+ "source_batch": "b084_bank_067",
+ "scene": "bank_067",
+ "names": "邪王バーブ = Baab; 邪帝ギール = Gheel; ビマール = Bimaal; トムス = Tomus; モンビット族 = Monbit",
+ "fingerprint": "12d513af8e635b54",
+ "rows": [
+  {
+   "unit_id": "u_9d5e007672e0",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは{1A}酔いから{1A}覚めた{1B}\\nつけヒゲは{1A}酔って落としたらしい",
+   "jp_show": "@Mは 酔いから 覚めた \\nつけヒゲは 酔って落としたらしい",
+   "old_en": "@M sobered up.\\nSeems the fake mustache got lost while drunk.",
+   "constraints": "max_slot=37",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "44",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37"
+   }
+  },
+  {
+   "unit_id": "u_38631c1ee151",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは{1A}酒場から出た\\n悪いことをしたようで\\nすこし{1A}後悔している",
+   "jp_show": "@Mは 酒場から出た\\n悪いことをしたようで\\nすこし 後悔している",
+   "old_en": "@M seems to have done something bad after leaving the tavern,\\nand feels a little regretful.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "62",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_22ac9fdedcea",
+   "class": "dialogue",
+   "jp": "あらあら{1A}どちらからいらしたの？\\n{1A}たいへんでしたでしょう{1A}旅は{1B}\\n{1A}ここは{1A}ビマールの町ですのよ",
+   "jp_show": "あらあら どちらからいらしたの？\\n たいへんでしたでしょう 旅は \\n ここは ビマールの町ですのよ",
+   "old_en": "Oh my, where did you come from?\\nThe trip must have been hard.\\nThis is the town of Bimaal.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "59",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_69f3515c46c8",
+   "class": "dialogue",
+   "jp": "さすがに{1A}モンビット族のお方{1B}\\n{1A}わかりますとも{1A}あなたさまでしょ\\n{1A}バーブを倒してくださったのは{1B}\\n{1E}ほっほっほっ{1A}ゆかいですなあ\\n{1A}ギールめ{1A}くやしがってましょうな\\n{1A}老体にも{1A}元気がでてきましたわ{1B}",
+   "jp_show": "さすがに モンビット族のお方 \\n わかりますとも あなたさまでしょ\\n バーブを倒してくださったのは \\n{1E}ほっほっほっ ゆかいですなあ\\n ギールめ くやしがってましょうな\\n 老体にも 元気がでてきましたわ",
+   "old_en": "As expected of a Monbit.\\nI can tell, of course. You're the one\\nwho defeated Baab, aren't you?\\n{1E}Ho ho ho, how delightful!\\nThat Gheel must be fuming.\\nEven this old body feels young again.",
+   "constraints": "max_slot=109;lines<=1",
+   "fit": {
+    "src": "109",
+    "enc_bytes": "128",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=109;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c67bf2feb209",
+   "class": "dialogue",
+   "jp": "見ればわかりますじゃよ\\n{1A}あなたさまは{1A}モンビット族ですな\\n{1A}ご一族は{1A}よく戦ってくださった\\n{1E}しかしのう{1A}邪帝ギールの力は\\n{1A}あまりに強大でした…\\n{1A}さすがのドラゴンでさえも…\\n{1E}あ{1A}いやいや{1A}つまらんことをつい\\n{1A}…年をとりますと{1A}弱気でのう\\n{1A}命は{1A}大切にしてくださいませよ{1B}",
+   "jp_show": "見ればわかりますじゃよ\\n あなたさまは モンビット族ですな\\n ご一族は よく戦ってくださった\\n{1E}しかしのう 邪帝ギールの力は\\n あまりに強大でした…\\n さすがのドラゴンでさえも…\\n{1E}あ いやいや つまらんことをつい\\n …年をとりますと 弱気でのう\\n 命は 大切にしてくださいませよ",
+   "old_en": "I can tell just by looking.\\nYou're a Monbit, aren't you?\\nYour people fought well for us.\\n{1E}But the power of Evil Emperor Gheel\\nwas far too great...\\nEven a dragon like that...\\n{1E}Ah, no, no, I've said something pointless.\\nOld age makes a man timid.\\nPlease take good care of your life.",
+   "constraints": "max_slot=160;lines<=1",
+   "fit": {
+    "src": "160",
+    "enc_bytes": "185",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "14",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=160;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5c732038e43a",
+   "class": "dialogue",
+   "jp": "どうでい{1B}{1A}りっぱな{1A}ヒゲだろ？\\n{1A}実はこれ{1A}つけヒゲなんだぜ\\n{1A}ヒゲ屋のおやじから{1A}買ったのさ{1B}",
+   "jp_show": "どうでい りっぱな ヒゲだろ？\\n 実はこれ つけヒゲなんだぜ\\n ヒゲ屋のおやじから 買ったのさ",
+   "old_en": "How about it? A fine mustache, eh?\\nActually, this is a fake mustache.\\nI bought it from the mustache shop owner.",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "75",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_62f53c9fd6af",
+   "class": "dialogue",
+   "jp": "なんでもな{1A}この先ずっと東には\\n{1A}半島があってな{1A}そこには\\n{1A}モンビット族の遺跡が{1A}あるそうだ",
+   "jp_show": "なんでもな この先ずっと東には\\n 半島があってな そこには\\n モンビット族の遺跡が あるそうだ",
+   "old_en": "You see, far to the east from here\\nthere's a peninsula, and they say\\nMonbit ruins are there.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "59",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e6d7684232f4",
+   "class": "markerless-plain",
+   "jp": "ずっとずっと東の海岸に\\n{1A}トムスの村ってのが{1A}あるってさ",
+   "jp_show": "ずっとずっと東の海岸に\\n トムスの村ってのが あるってさ",
+   "old_en": "They say Tomus Village is on the coast\\nfar, far to the east.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "38",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  }
+ ]
+}

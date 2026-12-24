@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw062_b040_bank_033",
+ "fingerprint": "ff299816eb2056b5",
+ "units": {
+  "u_e1284d6d5586": {
+   "old": "Come back for it anytime.\\nIt should be of use to you.\\nI'll be waiting.",
+   "new": "Come get it anytime.\\nIt should help you.\\nI'll be waiting.",
+   "round": 1
+  },
+  "u_032b3f5fbb3d": {
+   "old": "Welcome.\\nThis is a weapon and armor shop.\\nWhat can I do for you?",
+   "new": "Welcome.\\nWe sell weapons and armor.\\nWhat do you need?",
+   "round": 1
+  },
+  "u_56d07e32f01d": {
+   "old": "For @[10], I'll pay\\n@[11] gold. Is that all right?\\n",
+   "new": "For @[10], I'll pay\\n@[11] gold. Okay?\\n",
+   "round": 1
+  },
+  "u_27d5d81e0626": {
+   "old": "Peace is the best thing of all.\\nI hope the whole world\\nreturns to peace...",
+   "new": "Peace is best of all.\\nI hope the entire world\\nreturns to peace...",
+   "round": 1
+  },
+  "u_03a527e69355": {
+   "old": "Welcome to the hot spring inn.\\nA night's stay is @[10] gold. Will you stay?\\n",
+   "new": "Welcome to our hot spring inn.\\n@[10] gold a night. Staying?\\n",
+   "round": 2
+  },
+  "u_b85f027e2127": {
+   "old": "When I traveled the foot of the northern mountains before,\\nI saw a strange moss that shone with light.",
+   "new": "Once, on a trip by the northern mountains,\\nI saw strange moss glowing with light.",
+   "round": 2
+  },
+  "u_4ae6f8c9cedd": {
+   "old": "When I traveled the foot of the northern mountains before,\\nI saw a moss that shone with light,\\nbut what was that?",
+   "new": "Once, traveling the north mountain's foot,\\nI saw light-shining moss.\\nWhat was that?",
+   "round": 2
+  },
+  "u_5b2877304e5e": {
+   "old": "That will be @[10] gold.\\nThank you.\\nPlease relax and enjoy.",
+   "new": "That's @[10] gold.\\nThank you.\\nEnjoy your stay.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

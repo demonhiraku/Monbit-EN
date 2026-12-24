@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw367_b211_bank_192",
+ "fingerprint": "e8dfe24183824f10",
+ "units": {
+  "u_4a86d169eb1e": {
+   "old": "Please \\n lend me some money, you know \\n I'll pay it back doubled...",
+   "new": "Please \\n lend me some money, you know \\n I'll pay back double...",
+   "round": 1
+  },
+  "u_6a77ae4da49a": {
+   "old": "Hey, hey, hey, I'm talking to you! \\n Let me borrow [11][10][10] gold, you know?",
+   "new": "Hey, hey, listen! \\n Lend me [11][10][10] gold, okay?",
+   "round": 2
+  },
+  "u_36c9d2dd521b": {
+   "old": "I'm absolutely certain \\n that next time, Course [11] \\n will be [11]st place, I think \\n{1E}\\nWhy? Because... \\n it's what you'd call \\n a woman's intuition",
+   "new": "I'm sure Course [11] \\n will be [11]st next time, \\n I think \\n{1E}Why? It's just \\n woman's intuition",
+   "round": 2
+  },
+  "u_c998cc248647": {
+   "old": "Hiiin, poor me... \\n I lost again, you know... \\n",
+   "new": "Oh, poor me...\\n I lost again, huh...\\n",
+   "round": 2
+  },
+  "u_ae1c43643c63": {
+   "old": "If I'd known it would come to this, \\n just like my big brother said, \\n I shouldn't have left the island...",
+   "new": "Had I done\\nas my brother said\\nand stayed on the island...",
+   "round": 2
+  },
+  "u_98930f0c1091": {
+   "old": "I even sold my clothes \\n to buy tickets, \\n and every single one was a loser, you know...",
+   "new": "I even sold clothes\\nto buy tickets\\nall missed, eh",
+   "round": 2
+  },
+  "u_fc0658e0af63": {
+   "old": "Just as I thought, \\n being naked is cold, you know \\n *sniffle*",
+   "new": "I knew: naked's cold \\n *sniff*",
+   "round": 2
+  },
+  "u_4b4f79166aa7": {
+   "old": "It's so very sad \\n I can't tell it without tears, you know \\n *sniff* *sniff*... *sniffle*",
+   "new": "I'm so sad I can't\\nsay it without tears\\n*sob*...*sniff*",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

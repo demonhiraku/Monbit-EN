@@ -1,0 +1,83 @@
+{
+ "batch_id": "r063_b063_bank_049",
+ "names": "カリアランド = Karialand; ベビードラゴン = Baby Dragon; 邪王レッダ = Redda; ハレツキノコ = Burst Shroom (short: BurstShroom); 銅の鎧 = Copper Armor (short: CopML); 鉄の斧 = Iron Axe (short: IronAX); ミルク = Milk; おしゃぶり = Pacifier; 丈夫なマント = Sturdy Cloak (short: Sturdy); 木の弓 = Wooden Bow (short: WoodBW)",
+ "rows": [
+  {
+   "unit_id": "u_e6447a1ab581",
+   "class": "dialogue",
+   "jp": "南にある{1A}不気味な城が\\n{1A}邪王レッダの城なのよ{1B}",
+   "jp_show": "南にある 不気味な城が\\n 邪王レッダの城なのよ",
+   "en": "The eerie castle to the south\\n is Evil King Redda's castle."
+  },
+  {
+   "unit_id": "u_72e9127e77a2",
+   "class": "dialogue",
+   "jp": "もう{1A}村に\\n{1A}化け物達が{1A}来ることはないのね{1B}\\n{1A}あーよかった{1B}{1A}ありがとう{1B}",
+   "jp_show": "もう 村に\\n 化け物達が 来ることはないのね \\n あーよかった ありがとう",
+   "en": "The monsters won't come to the\\n village anymore, right?\\n Ah, what a relief. Thank you."
+  },
+  {
+   "unit_id": "u_9a24def70ec5",
+   "class": "dialogue",
+   "jp": "この村ではね\\n{1A}破れつキノコを{1A}使ってね\\n{1A}化け物達を{1A}追払ったのよ{1B}",
+   "jp_show": "この村ではね\\n 破れつキノコを 使ってね\\n 化け物達を 追払ったのよ",
+   "en": "In this village, we used\\n Burst Shroom to drive\\n the monsters away."
+  },
+  {
+   "unit_id": "u_bc1c10de83ca",
+   "class": "dialogue",
+   "jp": "うーん{1A}残念だけど\\n{1A}しか",
+   "jp_show": "うーん 残念だけど\\n しか",
+   "en": "Hmm, that's too bad, but"
+  },
+  {
+   "unit_id": "u_7a00563dd42d",
+   "class": "record",
+   "jp": "たがないね\\n{1A}",
+   "jp_show": "たがないね\\n",
+   "en": "No choice."
+  },
+  {
+   "unit_id": "u_fe7001857319",
+   "class": "markerless-plain",
+   "jp": "おしゃぶり（おしゃぶり）\\nミルクよりも長くベビードラゴンの\\n泣き虫を{1A}抑えられる道具",
+   "jp_show": "おしゃぶり（おしゃぶり）\\nミルクよりも長くベビードラゴンの\\n泣き虫を 抑えられる道具",
+   "en": "Pacifier\\nKeeps the Baby Dragon from crying\\nlonger than Milk."
+  },
+  {
+   "unit_id": "u_4e408caa8c79",
+   "class": "markerless-plain",
+   "jp": "ハレツキノコ（はれつきのこ）\\n邪悪の軍団に投げつけると{1A}破裂し\\nダメージを与えられる",
+   "jp_show": "ハレツキノコ（はれつきのこ）\\n邪悪の軍団に投げつけると 破裂し\\nダメージを与えられる",
+   "en": "Burst Shroom\\nThrow it at the evil army:\\nit bursts and deals damage."
+  },
+  {
+   "unit_id": "u_595c09804c7f",
+   "class": "record",
+   "jp": "木の弓（きのゆみ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·12··14·ポイントあがる",
+   "jp_show": "木の弓（きのゆみ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[12][14]ポイントあがる",
+   "en": "Wooden Bow\\nEquip: Attack +[12][14] against\\nboth far and near enemies."
+  },
+  {
+   "unit_id": "u_fde068e82050",
+   "class": "markerless-plain",
+   "jp": "鉄の斧（てつのおの）\\n装備すると{1A}攻撃力が\\n·13··12·ポイントあがる",
+   "jp_show": "鉄の斧（てつのおの）\\n装備すると 攻撃力が\\n[13][12]ポイントあがる",
+   "en": "Iron Axe\\nEquip: Attack +[13][12]"
+  },
+  {
+   "unit_id": "u_303c5b06cd80",
+   "class": "markerless-plain",
+   "jp": "銅の鎧（どうのよろい）\\n装備すると{1A}防御力が\\n·13··10·ポイントあがる",
+   "jp_show": "銅の鎧（どうのよろい）\\n装備すると 防御力が\\n[13][10]ポイントあがる",
+   "en": "Copper Armor\\nEquip: Defense +[13][10]"
+  },
+  {
+   "unit_id": "u_91f6f82dac56",
+   "class": "markerless-plain",
+   "jp": "丈夫なマント（じょうぶなまんと）\\n装備すると{1A}すばやさが\\n·11··18·ポイントあがる",
+   "jp_show": "丈夫なマント（じょうぶなまんと）\\n装備すると すばやさが\\n[11][18]ポイントあがる",
+   "en": "Sturdy Cloak\\nEquip: Agility +[11][18]"
+  }
+ ]
+}

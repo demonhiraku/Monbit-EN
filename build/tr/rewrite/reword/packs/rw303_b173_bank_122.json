@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw303_b173_bank_122",
+ "source_batch": "b173_bank_122",
+ "scene": "bank_122",
+ "names": "オンアダ = Onada; 破邪の矢じり = Anti-Evil Arrowhead (short: BaneTip); 幸運の玉 = Lucky Orb (short: LuckyOrb); 魔法の玉 = Magic Orb (short: MagicOrb); ププ = Pupu; バスチ = Baschi; バニール = Banir; トレモ = Tremo",
+ "fingerprint": "df80a3d8ad896618",
+ "rows": [
+  {
+   "unit_id": "u_f2d6f3601b6a",
+   "class": "dialogue",
+   "jp": "ね{1B}{1A}思いきって\\n{1A}何か{1A}捨てちまいましょうよ\\n{1A}ね{1A}それがいいっすよ{1B}{1A}さ{1A}早く",
+   "jp_show": "ね 思いきって\\n 何か 捨てちまいましょうよ\\n ね それがいいっすよ さ 早く",
+   "old_en": "Come on, be bold and throw something away. Yeah, that's the way. Come on, hurry.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "49",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e34ebd6e7b60",
+   "class": "markerless-plain",
+   "jp": "しかし{1A}＠·12·は\\n捨てられない{1B}\\n{1A}",
+   "jp_show": "しかし @[12]は\\n捨てられない \\n",
+   "old_en": "However, @[12] cannot be thrown away.",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "24",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  },
+  {
+   "unit_id": "u_3ccdebcb3fdb",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n＠·11·を\\n受け取るのを{1A}やめた",
+   "jp_show": "@[10]は\\n@[11]を\\n受け取るのを やめた",
+   "old_en": "@[10] stopped trying to receive @[11].",
+   "constraints": "max_slot=23",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "25",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23"
+   }
+  },
+  {
+   "unit_id": "u_8ab64ecd172a",
+   "class": "dialogue",
+   "jp": "あっしは{1A}この通り\\n{1A}心を洗って{1A}素直にわびてぇんすよ\\n{1A}そいつを{1A}察してくださいよ",
+   "jp_show": "あっしは この通り\\n 心を洗って 素直にわびてぇんすよ\\n そいつを 察してくださいよ",
+   "old_en": "As you can see, I've turned over a new leaf and want to apologize sincerely. Please understand that.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "63",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_98b96e683b25",
+   "class": "dialogue",
+   "jp": "今を逃したら{1A}この幸運の玉という\\n{1A}魔法の玉は{1A}手に入りませんぜ\\n{1A}信じて{1A}受け取ってくださいよ{1B}",
+   "jp_show": "今を逃したら この幸運の玉という\\n 魔法の玉は 手に入りませんぜ\\n 信じて 受け取ってくださいよ",
+   "old_en": "If you miss this chance, you won't get this magic orb called the Lucky Orb. Trust me and take it, please.",
+   "constraints": "max_slot=62;lines<=3",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "67",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=62;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_793dc786204c",
+   "class": "dialogue",
+   "jp": "へっへへへ{1A}へっ{1B}\\n{1A}あんたは{1A}得しましたぜ{1B}\\n{1A}へへっ",
+   "jp_show": "へっへへへ へっ \\n あんたは 得しましたぜ \\n へへっ",
+   "old_en": "Heh heh heh, heh. You came out ahead, you did. Heh heh.",
+   "constraints": "max_slot=29;lines<=1",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "41",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=29;jp_lines=1"
+   }
+  }
+ ]
+}

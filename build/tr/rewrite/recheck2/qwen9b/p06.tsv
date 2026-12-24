@@ -1,0 +1,150 @@
+1	シーアランドはもともととてもきれいな水の国なのに、すっかり汚れてしまった。これはやっぱり邪帝ギールとその軍団がこういうことをしたからで、ほんとに悪い奴らだ。	MISSING	high	The Japanese explicitly states Sealand was originally a land of clean water before being polluted. The English says it 'is a land of very clean water' (present tense), omitting the contrast with its current polluted state and the original condition.	Sealand used to be a land of very clean water, but it's all polluted now... It seems Evil Emperor Gheel and his army did this. What awful people they are.
+2	よかった、薬が見つかった。私はここに残る。あなたには私にない勇気と能力があるようだ、きっと旅の目的を果たせるだろう。	OK
+3	ああ、これはこれはお嬢さん！私はせっ者、トモホンと申します。旅をなさるとは、勇気がありますな。	OK
+4	ああ、これは@Mどの！元気そうで何よりですな。ハハハ、風の便りに活躍を聞いとりますぞ。	OK
+5	@Mどのはどうされました？ドラゴンがいっしょとはいえ、お嬢さんお[11]人ではたいへんじゃ。	OK
+6	@Mどのはどうされました？しかもドラゴンすらいないとは…お嬢さん[11]人では危険すぎますぞ！	OK
+7	@Mどのの勇気と愛情、そしてドラゴンの持つ力を合わせれば、必ずやギールを倒せますじゃ！	OK
+8	おお、たいへんでしたじゃろう！よくドラシンの草を……これでドラゴンは助かりますぞ！	OK
+9	This is... terrible! These are the symptoms of a disease unique to dragons, passed down since ancient times.	OK
+10	This disease is easy to catch during a dragon's growth period. Because the body cannot endure growth faster than usual, this happens. To cure this disease, give Drashin Herb. Then the dragon's body should get used to the fast growth. Drashin Herb grows only on the island in the poison swamp north of the village. Finding it might be difficult, but... leaving it for a long time is bad. So hurry and get Drashin Herb... Oh, but before that, since it is dangerous for [11] people to go, you must ask the spellcaster on the right to cast a spell on you!	OK
+11	If Tomohon has joined you, that is a great relief. Drashin Herb is on the island in the poison swamp. For the dragon's sake, no, for your comrade's sake, hurry!	OK
+12	Drashin Herb should grow on the island in the poison swamp north of the village. Hurry, @M!	OK
+13	Hello! I am the chief of Golan village. Welcome, welcome.	OK
+14	Who goes there?! Hm? You are... the Monbit @M-sama who saved Taury-san!	MISSING	high	The Japanese says 'Who goes there?!' (Nanimono ja!), English 'Who goes there?'. The Japanese says 'Hm?' (n?), English 'Hm?'. The Japanese says 'You are... the Monbit @M-sama who saved Taury-san!', English 'You're...'. The English cuts off the sentence 'You're...' and does not mention 'Taury-san' or 'saved'. This is a significant omission of the reason for recognition.	Who goes there? Hm? You're... the Monbit @M who saved Taury-san!
+15	Who's there?! You shady scum! This is the Monbit ruins! Even though I am old, I still... I won't lose to a brat like you! So if you understand, hurry up and go home!	WRONG	high	The Japanese says 'You shady scum' (ayashii yatsu me), English 'You look shady'. The Japanese is an insult ('scum'), the English is a description ('look shady'). The Japanese says 'Even though I am old, I still... I won't lose', English 'I'm old, but still... I won't lose'. The Japanese says 'brat' (kozokko), English 'brat'. The Japanese says 'So if you understand' (shittara), English 'So if you get it'. The Japanese says 'hurry up and go home', English 'hurry up and go home'.	Who's there?! You shady scum! This is the Monbit ruins! I'm old, but still... I won't lose to a brat like you! So if you get it, hurry up and go home!
+16	@[10] used Thought Wave! Then, strangely, letters rose on the stone tablet! Our Monbit mission is to protect people from any calamity. Sickness is also a great calamity that plagues people. Sickness is born from evil energy. Because there are those suffering from evil energy, we must give the medicine placed here. We will surely cut off evil energy!	NAME	high	The Japanese says 'Thought Wave' (nenba), English 'Psi'. This is a name/class difference. The Japanese says 'strangely' (fushigi na koto ni), English 'oddly'. The Japanese says 'protect people', English 'guard the people'. The Japanese says 'Sickness is also a great calamity', English 'Sickness is a great calamity too'. The Japanese says 'Sickness is born from evil energy', English 'Sickness comes from evil energy'. The Japanese says 'Because there are those suffering from evil energy', English 'If any suffer from evil energy'. The Japanese says 'we must give', English 'give them'. The Japanese says 'cut off' (tachikiru), English 'end'.	@[10] used Thought Wave! Then, oddly, letters rose on the stone tablet. Our Monbit mission is to protect people from any calamity. Sickness is a great calamity too that plagues them. Sickness comes from evil energy. If any suffer from evil energy, give them the medicine kept here. We will surely cut off evil energy.
+17	[@10] used Thought Wave! Then, strangely, letters floated up on the stone tablet! To the one who guides the Dragon, Great Priest! When holding [12] seals, face the Dragon and shine the God's light that begins to glow from the seal! When wrapped in light, the great Dragon's hidden power will awaken! At that time, if you hold the Dora Fruit, give it to strengthen courage!	MISSING	high	The Japanese explicitly addresses the player as 'the one who guides the Dragon' (ドラゴンを導く者). The English omits this title entirely. The Japanese says 'give it to strengthen courage' (勇気をつけるべし), while the English says 'give it to it to hearten it' (slightly awkward phrasing but similar meaning). The Japanese mentions the light 'begins to glow from the seal' (印より輝き出す), whereas the English says 'cast their divine light' (implies the player casts it, not that it emanates from the seal).	To the one who guides the Dragon, Great Priest! When holding [12] seals, face the Dragon and shine the God's light that glows from the seal! When wrapped in light, the great Dragon's hidden power will awaken! At that time, if you hold the Dora Fruit, give it to strengthen courage!
+18	[@10] used Thought Wave! Then, strangely, letters floated up on the stone tablet! Our great friend the Dragon, while a baby, does not know how to fight; it mostly guards itself and hides. When it finally evolves into a Child Dragon, there is something not to be forgotten: give it the Dora Fruit! The Dora Fruit itself will surely awaken the Dragon's wisdom, courage, and the power of love!	OK
+19	[@10] used Thought Wave! Then, strangely, letters floated up on the stone tablet! To those who come seeking medicine! If you are a person with ability, use it before the statue! If the request comes from a person with a pure heart, we will give it!	OK
+20	[@10] used Thought Wave! Then, strangely, letters floated up on the stone tablet! Our great friend the Dragon: when horns grow, mystic power will also awaken! It will desire food and cease crying. At that time, you who raise and guide the Dragon, hold the Dora Fruit and give it, in order to draw out the mystic power! You who would raise and guide the Dragon, be careful and act with love and courage! The Dragon will become an even greater friend!	OK
+21	What a surprise! Inside the statue, @[11] was contained.	OK
+22	The inside of the statue was empty.	OK
+23	Wh-what? Evil King Suha! How dare you, Suha, come in, Suha!	OK
+24	You too, Suha... shall I have Barma here freeze you, Suha, so you can't move? Or, Suha... shall I turn you into a Stone Idol like that one, Suha, Suha? There, Suha... like this! Suha!	OK
+25	Ah, I've been in a terrible predicament! I was turned into a Stone Idol by Bama's curse.	OK
+26	I am the village chief of Mokkoro Village, named Taury. Thanks to you, I was saved!	OK
+27	Um... by the way, you... might you perhaps be one of the Monbit people?	OK
+28	What! Just as I thought! This is a joyful thing! I must give thanks to the gods...	OK
+29	Actually, to save the people of Mokkoro Village, we want the Monbit medicine. I hear it is in the ruins...	OK
+30	However, only the Monbit people can enter the Monbit ruins. So I ask this of you.	OK
+31	Could you investigate the ruins for us? And if there is medicine there, could you please give it to us?	OK
+32	I beg you, please. Please help the people of Mokkoro Village!	OK
+33	Let us convey this matter to the guardian who protects the ruins.	OK
+34	I will return to Mokkoro Village, pray to the gods that the medicine is found, and wait for you!	OK
+35	[@11] receives [@12] damage!	OK
+36	Guoh! Who are you? Did you come to take back the Stone Idol I stole? Guohohoho, just in time...	OK
+37	I will knock you and the man here into the lava pool! Guohohoho!	OK
+38	Hah, hah, haa... phew... Th-thanks a lot...	OK
+39	Thank you very much! I was about to be dropped into the lava pool just a moment ago!	OK
+40	I am from Kabaro Village. My name is Toby, an alchemist.	OK
+41	They stole the green land to make a continent they could live in easily!	OK
+42	I tried to make medicine to harden the lava, to at least stop the flowing lava, but...	OK
+43	I was captured by Maguda, one of Evil King Redda's underlings... I was truly saved!	OK
+44	I can't stand letting them do as they please with the continent we live on!	OK
+45	In that treasure chest there should be the Stone Idol of the continent's guardian deity, which Maguda stole. First, take it to the shrine...	OK
+46	If we enshrine the Stone Idol in the shrine, the lost greenery should be restored as well.	OK
+47	Is that so? I cannot be of help...	OK
+48	Many volunteers went to the cave near the village. But none of them... ohh, ohh. My master did not come back either. Ohh, ohhh...	WRONG	high	The English says 'My master always came back either' which is the opposite of the Japanese 'My master did not come back either'.	Many volunteers went to the cave near the village. But none of them... ohh, ohh. My master did not come back either. Ohh, ohhh...
+49	Heh heh heh! Fool! You saw Porossa town, didn't you? So you came here to be swallowed by the shadows!	WRONG	high	The Japanese says 'swallowed by the shadows' (影にされに来たか), implying a trap or being consumed. The English says 'shadowed like that', which is vague and misses the threat of being consumed/overwhelmed.	Kukukukuku! You fool! You saw Porossa town, didn't you? So you came here to be swallowed by the shadows!
+50	Heh heh! For a brat like you to come defeat Brakeel... you've been underestimated! Heh heh! Brat, if you regret it, do it now. Once you're dead, you can't regret anything! Ku, heh heh heh heh!	OK
+51	Oh my, oh my! What... The Monbit princess, all alone[11]? What happened to @M?	OK
+52	The Drashin Herb is a precious herb that cures the dragon's illness. It grows only on this island. Old I may be, but I am not done yet... This island's pure pond, I shall surely guard to the very end.	OK
+53	Oh my! You've come! It's been ages since I saw anyone. What? Looking for the Drashin Herb?	OK
+54	A dragon lives in this world? What a shock! So you are of the Monbit...?	MISSING	high	The Japanese says 'A dragon lives in this world? What a shock!' (この世に まだドラゴンが 生きておったとは びっくりじゃ!). The English says 'A dragon lives in this world? What a shock.' The Japanese uses 'まだ' (still) which implies surprise that a dragon *still* exists. The English misses 'still'. The question 'So you are of the Monbit...?' matches 'すると モンビット族のお方…?'.	A dragon lives in this world? What a shock! So you are of the Monbit...?
+55	I see... that is worrying. Decades ago, the Great Priest came to take the Drashin Herb...	MISSING	high	The Japanese says 'I see... that is worrying. Decades ago, the Great Priest came to take the Drashin Herb...' (そうですか…それは心配なことじゃ 何十年前だか ドラシンの草を 大神官様が 取りに来られたが…). The English only says 'I see... that is worrying.' The entire sentence about the Great Priest and the past event is missing from the English translation.	I see... that is worrying. Decades ago, the Great Priest came to take the Drashin Herb...
+56	That Great Priest's son, eh. To crush Evil Emperor Gheel's ambition, the dragon's power is absolutely necessary.	OK
+57	Search the shore of this island's pure pond! The Drashin Herb must be there!	OK
+58	But guarding the pure pond is the job of only one old man[11]! @M, heal the dragon as soon as possible and use its power to bring peace to the world!	OK
+59	Well, well, hello, traveler! You've come all the way to Yamp village. We are the Kokuru people!	OK
+60	Across the river is also a village: Penon, where the Konda people live.	OK
+61	Well, well, travelers! I hear Evil King Baab was defeated. Traveling must be much easier now, right?	OK
+62	Well, well, travelers? In that case, don't say I didn't warn you: be sure to carry Doctor Grass. After all, the monsters in this country seem to have terrible poison. So gear up well and travel!	OK
+63	To cross the eastern mountain range, you must be carried in a fishing basket from the hut below!	OK
+64	Hi, hi, what joy! The river, lake, and sea are clean now. We can live as before.	OK
+65	Hello, hello, it's a terrible situation. The rivers, lakes, and even the sea are all polluted, and it's all the work of Evil King Baab. Now Evil King Baab has built a grand tower on the island in the lake. The King of Sealand is a fool. We are managing to live somehow, but we are worried about when those evil monsters will attack us.	MISSING	high	The Japanese explicitly states the King of Sealand is a 'fool' (きどりさね). The English omits this insult entirely. The Japanese says 'those evil monsters' (referring to the villagers' fear), while the English says 'those evil monsters will attack us' (similar, but the Japanese implies the villagers are the ones fearing the monsters, whereas the English phrasing is slightly ambiguous about who 'us' refers to, though likely the same).	Well, well, it's awful, I tell you. The river, lake, even the sea are fouled, and it's all Evil King Baab's doing. Now Evil King Baab has built a grand tower on the island in the lake, and fancies himself king of Sealand. We manage to get by somehow, but we can't rest easy wondering when those evil monsters will attack us.
+66	Hello, hello, I am the village chief. As you can see, it is exactly as it appears. Every drop of water is polluted... This is all due to the curse of Evil King Baab, subordinate of Evil Emperor Gheel. What will become of the world from now on...	OK
+67	Honestly, if it's my husband, whatever he talks about is about women. Just the other day, he was talking about town gossip.	OK
+68	He said there is a girl in town with long ears, who is young and cute. He was talking about such nonsense!	OK
+69	A human with long ears, no, a Monbit... but all of them now serve Gheel! Oh? Yours are long too!	OK
+70	Hello, hello, what is it? Need something? Something worth telling a traveler... ...Oh, that's right, did you know? Cross the mountains to the east and there is a town, and I heard a rumor that there is a long-eared girl there. And they say she is awfully cute. I'd love to see her once, I would. Oh? Your ears are long too, aren't they?	OK
+71	Hello, hello, hello there. Go east and there is a path through the forest, and they say you can see the tower on the lake's island.	OK
+72	When the Iron Bow is equipped, attack power increases by [13][16] points against both far and near enemies.	OK
+73	It is @[10]. Many thanks!	OK
+74	In Penon village across the river, they say there is a strange stone that makes iron stick to it!	OK
+75	I saw the evil one take [11] men to the row of [13] houses located on the north coast of Sealand.	WRONG	high	The Japanese specifies the location as the 'north coast' (北の海岸), while the English says 'south coast'. This is a direct contradiction in direction.	I saw the evil one take [11] men to the row of [13] houses on Sealand's north coast.
+76	What? Are you folks travelers? How about seeing the mine as a souvenir for coming to the village? This is the mine entrance. If you like, please go in!	OK
+77	In the great desert surrounded by the northern mountains grows the Tree of Life. They say that if someone lost in the desert prays before the Tree of Life, they regain their strength!	OK
+78	If you ride the hanging basket at the foot of the eastern mountains and cross the mountain range, you will find the town of Bimaal. They say a woman with long ears lives there. Could it be... maybe she is one of the Monbit people?	OK
+79	The lake's beautiful water flows into this village too. It is very clear and feels good!	OK
+80	In the past, very clean water flowed from the lake. Now it is terrible, isn't it? Fish cannot survive in it!	OK
+81	Ah! It was truly wonderful! The water has become clean again, just as before! God, please protect us forever!	OK
+82	The water became dirty because something happened to the Stone Idol, the guardian deity of Sealand! It must be! After all, since ancient times, Sealand's guardian deity has been the god of water!	OK
+83	What is this? You've attached rabbit-like ears. Is there a costume contest or something?	OK
+84	Welcome to Penon, a village of the Konda tribe. This village has a mine. The gatekeeper of the mine is located to the north of us.	OK
+85	You came to see the mine, did you? Then it would be good to talk to the gatekeeper fellow.	OK
+86	Well, that's a happy thing! The water is clean again, and the children are glad they can play in it again!	OK
+87	Do you know that there is a tower of Evil King Baab on the island in the lake? Surely no one would think of going there, but even if someone thought of it, you can't swim in this filthy water, so they couldn't reach the island anyway!	OK
+88	They say the big town has been rebuilt! That's wonderful. I'd like to go there too.	OK
+89	It is said that there are two towns beyond the eastern mountain range. If nothing happens, that would be fine.	OK
+90	The shrine of the Stone Idol, the guardian deity who protects this country, is located beyond the eastern mountain range.	OK
+91	If a pebble like this is okay, I will give you one as a souvenir anytime. Come back again!	OK
+92	Hey, a rare guest! You came far to such a hole. We dig @[11] here.	OK
+93	Well, since you came all this way, would you like to take one @[11] with you?	OK
+94	Drop by whenever you feel like it! I'll be waiting.	OK
+95	It sucked something in... What is it? It's an empty can! @[10] threw away the empty can.	OK
+96	It sucked something in...	OK
+97	[@10] used [@11]! However, nothing stuck to it.	OK
+98	Did I not say something rude to you before? Somehow, I seemed strangely irritated before... I don't remember it myself. It was as if my will was being controlled by someone.	WRONG	high	The Japanese says 'I do not remember' (joeteinai), while the English says 'I do remember it myself'. This is a direct contradiction in meaning.	Did I say something rude to you before? Somehow, I seemed strangely irritated before... I don't remember it myself. It was as if my will was being controlled by someone.
+99	Ah, customer, hello! Eh? Magnet Stone? I see! With that, the Metal Bolt would clink...! Sorry, customer. It's in the grass below. The one I dropped. Please, I beg you, give me that Metal Bolt!	OK
+100	Ah, hello, welcome! You came all this way down a dangerous road. You want to ride the gondola, right? Sorry! Actually... I dropped the important Metal Bolt that moves the gondola somewhere. Without it, it won't move. I think I dropped it in the grass below, but the grass is deep and I can't find it. Traveler, is there no way to find the Metal Bolt? I'm really stuck.	OK
+101	O-oh, that's the gondola's [@10]! Customer! Thank you! Now I can move the gondola! [@M] handed [@10] to the man!	OK
+102	That Magnet Stone is so convenient. What if I sell it for [15][10][10] gold...?	OK
+103	S-sir, please, just this once, [15][10][10] gold for Magnet Stone!	OK
+104	Hmm, I see... no deal, huh? I'm a man too. I'll give up. Yes, I've given up.	OK
+105	No, is that so! This is a thank you! Here, [15][10][10] gold, please! @M received [15][10][10] gold and handed @[10] to the man!	OK
+106	Now then, customer, please [go into] the fishing basket. Over mountains and valleys, I will carry you to the eastern hut. The fare is free this time! It's a gift!	OK
+107	Yes, you've come well! This is the eastern fishing basket hut. If it's Bimaal town, it's just ahead.	OK
+108	Yes, customer, you've come well! The basket is [11][10] gold! Shall I ride?	MISSING	high	The Japanese says 'Shall I ride?' (のるかね?), which is a question asking if the player wants to ride. The English says 'Riding?', which is a fragment and less clear. The Japanese is more polite and clear.	Yes, welcome, traveler. The gondola is [11][10] gold. Shall I ride?
+109	Yes! Please go into the fishing basket! I've received the [11][10] gold fare. Well then, it's moving, so be careful...	OK
+110	Oh, it's a bother, customer. You have [11][10] gold, please come back again!	OK
+111	Is that so? I'll stop it then. If you think about trying to ride again, please come by anytime!	WRONG	high	The Japanese says 'I'll stop it then' (やめとくかね), which is a decision to stop the gondola. The English says 'I see, you'll pass?', which is a misunderstanding of the Japanese. The Japanese is asking if the player wants to stop, while the English is asking if the player will pass. The meaning is different.	I see. I'll stop it then. If you want to ride again, please come by anytime!
+112	Yes, hard work! We've arrived at the western hut. Please get down carefully.	OK
+113	Yes, then, the fishing basket's departure!	OK
+114	This is the west side of Sealand! Be careful and travel, customer!	WRONG	high	The Japanese says 'west side' (西側), but the English says 'east side'. This is a direct contradiction.	This is the west side of Sealand. Travel carefully, customer.
+115	Then, customer, please step into the fishing basket. The fare is only [11][10] gold. The fishing basket's departure!	OK
+116	Customer! It's troublesome... I am a merchant after all! Come back with money!	OK
+117	Yes, customer, we have arrived! It is the east side of Sealand! Please get down carefully.	OK
+118	@M is sober from the drunkenness! It seems he lost a fake mustache while drunk.	OK
+119	@M did something wrong after leaving the tavern and seems to be feeling a little regret.	OK
+120	Oh my, where are you from? It must have been hard, the journey! This is Bimaal town.	OK
+121	Surely you are a Monbit! I understand, you are the one who defeated Baab! Ho ho ho, you are delightful. Gheel, you must be regretting it. Even my old body feels energetic again!	WRONG	high	The Japanese explicitly states the speaker is a 'Monbit' (モンビット族のお方) and says 'you are the one' (あなたさまでしょ). The English says 'As a Monbit, you surely know' (implying the player is a Monbit) and 'You're the one who beat Baab, aren't you?' (questioning it). The Japanese says Gheel is 'regretting' (くやしがってましょうな), while the English says 'fuming'. The Japanese says the old body feels 'energetic' (元気がでてきましたわ), while the English says 'young again'.	Surely you are a Monbit! I understand, you are the one who defeated Baab! Ho ho ho, you are delightful. Gheel, you must be regretting it. Even my old body feels energetic again!
+122	You can tell by looking, you are a Monbit. Your family fought well. However, the Evil Emperor Gheel's power was far too great... Even a dragon like that... Ah, no, I've said something silly. Old age makes one timid. Please treasure your life!	OK
+123	How about it? A fine mustache, right? Actually, this is a fake mustache. I bought it from the mustache shop owner.	OK
+124	You see, far to the east from here there's a peninsula, and they say Monbit ruins are there.	OK
+125	They say Tomus Village lies far east on the coast.	OK
+126	Oh, welcome! What a splendid mustache, sir. Come, come, right this way inside.	OK
+127	Oh, welcome! Oh no, you can't come in. This is a tavern. Kids, go home, go home.	OK
+128	That's what I like to hear! Right away, sir, I'll take care of you.	OK
+129	Here is [13][10] gold. Maido! @M drank the alcohol and became sick! @M's mood changed! @M got drunk!	OK
+130	What is it, sir? Are you not drinking? This is a tavern. If so, come again!	OK
+131	Hee hee hee hee! Hyah hah gya ha ha ha! Sorry, I had a laugh fit, ke ke ke.	OK
+132	Yo-yo, missy! I love you! So, dance, dance-yo!	MISSING	high	The Japanese explicitly commands the character to 'dance' (おどれ). The English translation 'I love you!' captures the affection but completely omits the instruction to dance.	Hey, hey, missy! I love you! So, dance, dance-yo!
+133	What's the matter, old man? You put on a dirty fake beard. Are you saying women shouldn't drink?	OK
+134	I'm done for... This is the thing... My mom has a bad drinking habit. Usually, she is a good mom.	OK
+135	Ooh, hey, those ears of yours... Heh heh, 'Your ears are so long,' huh? You look just like a girl from the shop, heh heh heh.	OK
+136	Gurgle, burp, gurgle! Ugh! It feels bad! Gurgle, gulp! Ugh!	OK
+137	The girl in this shop is quite a drinker, isn't she? Does her husband come here often?	WRONG	high	The English says 'girls' (plural) and 'lookers' (attractive), while the Japanese says 'girl' (singular) and 'drinker' (gozzun). The English asks if 'you' come often; the Japanese asks if the 'husband' comes often.	The girl in this shop is quite a drinker, isn't she? Does her husband come here often?
+138	I got drunk, you see... Today I'll drink until the end! Will you keep me company?	WRONG	high	The Japanese says 'I got drunk' (furarecha), while the English says 'I just got dumped'. The rest matches.	I got drunk, you see... Today I'll drink until the end! Will you keep me company?
+139	Just kidding. Sorry, but bearded men aren't my type! Ah, isn't there any good man around?	OK
+140	What is it, old man? Don't touch the dancers!	OK
+141	Oh, oh, no, mister! If you climb onto the stage...	OK
+142	Oh, your ears, sir, match ours... but they look like the real thing!	OK
+143	What is it! Don't stop me if you have no business!	OK
+144	I am bunny girl Amy. I will surely become the world's number one dancer!	OK
+145	How about it, this tune? Did you like it?	OK
+146	Hmph! What about Monbit? What about the dragon? Everyone has been finished off!	WRONG	high	The Japanese explicitly names 'Monbit' and 'dragon' as the subjects who were defeated. The English says 'what Monbit, what dragon' which sounds like a rhetorical question or confusion, rather than identifying them as the defeated parties. The tone is also slightly different (rhetorical vs. accusatory statement).	Hmph! What about Monbit? What about the dragon? They've all been finished off!
+147	Damn you, Gheel! Take this to hell with such a world! What has become of us?	WRONG	high	The Japanese says 'Kuso kurae dai' (Take this [curse] to hell / Eat this hell), which is an active curse directed at the world or the situation. The English says 'To hell with a world like this!', which is a dismissal of the world, not necessarily a curse directed *at* it in the same aggressive way, though close. The main issue is the first line: 'Gheel, you bastard' adds 'you bastard' which isn't in the Japanese (just 'Gheel'). The last sentence 'What's going to become of us' is a future prediction, while Japanese 'Dounacchimau nda' is 'What has become of us' (past/present state of confusion).	Damn you, Gheel! Take this to hell with such a world! What has become of us?
+148	Welcome... What is it, miss? We are a fake beard shop, you know. Badly, but we don't have anything for girls.	OK
+149	Yes, it's okay, it's okay. It fits well. That fake beard, from any angle, you look like an adult!	OK
+150	Welcome, young one! We are a fake beard shop. Do you want to attach a beard and be popular?	OK

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw109_b067_bank_052",
+ "source_batch": "b067_bank_052",
+ "scene": "bank_052",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; バーマ = Bama; 邪帝ギール = Gheel; 邪王レッダ = Redda; フープの輪 = Hoop Ring; ミルク = Milk; アルジ = Arji; モッコロ = Mokkoro; コルボク族 = Kolbok; モンビット族 = Monbit",
+ "fingerprint": "e2f49a6c3d6479da",
+ "rows": [
+  {
+   "unit_id": "u_045118005075",
+   "class": "dialogue",
+   "jp": "ねえ{1A}おねえちゃん\\n{1A}おねえちゃんって{1A}もてるでしょう\\n{1A}だって{1A}とってもやさしそうだもん",
+   "jp_show": "ねえ おねえちゃん\\n おねえちゃんって もてるでしょう\\n だって とってもやさしそうだもん",
+   "old_en": "Hey, big sister.\\nYou're popular, right?\\nYou look so kind, after all.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "47",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_150025be519d",
+   "class": "dialogue",
+   "jp": "おにいちゃん{1A}欲しかったら\\n{1A}ミルクと{1A}取りかえてあげるよ{1B}\\n{1A}",
+   "jp_show": "おにいちゃん 欲しかったら\\n ミルクと 取りかえてあげるよ \\n",
+   "old_en": "Big brother, if you want it,\\nI'll trade it for Milk.",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "36",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_97d8b054891e",
+   "class": "markerless-plain",
+   "jp": "ングングングッ{1A}ぷわーっ",
+   "jp_show": "ングングングッ ぷわーっ",
+   "old_en": "Glug glug glug, pwaah!",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "19",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  },
+  {
+   "unit_id": "u_391724f644be",
+   "class": "dialogue",
+   "jp": "あの邪帝ギールを\\n{1A}倒さないことには\\n{1A}とても{1A}平和は望めねえや{1B}",
+   "jp_show": "あの邪帝ギールを\\n 倒さないことには\\n とても 平和は望めねえや",
+   "old_en": "Unless we defeat Evil Emperor Gheel,\\nthere's no hope for peace.",
+   "constraints": "max_slot=39;lines<=1",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "42",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6873c2e018bc",
+   "class": "dialogue",
+   "jp": "フープの輪を{1A}知ってるかい？\\n{1A}それを使うと{1A}行ったことのある\\n{1A}町や村へ{1A}一瞬で帰れるぞ{1B}",
+   "jp_show": "フープの輪を 知ってるかい？\\n それを使うと 行ったことのある\\n 町や村へ 一瞬で帰れるぞ",
+   "old_en": "Know the Hoop Ring? Use it and\\nreturn in a flash to any town\\nor village you've visited.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "58",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_96ec366253c1",
+   "class": "dialogue",
+   "jp": "北にある遺跡では{1A}その昔\\n{1A}モンビット族が{1A}人々のために\\n{1A}お薬を{1A}つくってたんですって",
+   "jp_show": "北にある遺跡では その昔\\n モンビット族が 人々のために\\n お薬を つくってたんですって",
+   "old_en": "In the ruins to the north, long ago,\\nthe Monbit made medicine\\nfor the people, they say.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "56",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_37e6dbc74e22",
+   "class": "dialogue",
+   "jp": "モッコロの村なら\\n{1A}北東にあるわ\\n{1A}でも{1A}邪悪の者が…",
+   "jp_show": "モッコロの村なら\\n 北東にあるわ\\n でも 邪悪の者が…",
+   "old_en": "Mokkoro Village is\\nto the northeast.\\nBut the evil one...",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "35",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b2eecc400c56",
+   "class": "record",
+   "jp": "モッコロの村も\\n{1A}なんとか{1A}やってるらしいな\\n{1A}早く{1A}世界が平和になるといいが…",
+   "jp_show": "モッコロの村も\\n なんとか やってるらしいな\\n 早く 世界が平和になるといいが…",
+   "old_en": "Mokkoro Village seems to be\\nmanaging somehow.\\nI hope the world finds peace soon...",
+   "constraints": "max_slot=47",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "55",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47"
+   }
+  }
+ ]
+}

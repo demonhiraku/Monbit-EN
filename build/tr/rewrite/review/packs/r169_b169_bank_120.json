@@ -1,0 +1,62 @@
+{
+ "batch_id": "r169_b169_bank_120",
+ "names": "輝きの盾 = Shining Shield (short: ShineSH); カノジ = Kanoji; バニール = Banir; ベラン = Beran",
+ "rows": [
+  {
+   "unit_id": "u_29fec8b996cb",
+   "class": "dialogue",
+   "jp": "まあ{1A}旅の方ね{1B}\\n{1A}よく{1A}こんな所まで…\\n{1A}\\n{1E}ずーっと{1A}西の方には\\n{1A}ベランの村が{1A}あるわよ\\n{1A}だけど…\\n{1E}無事かどうかは{1A}わかんないわ\\n{1A}この村だって\\n{1A}こんななんだもの",
+   "jp_show": "まあ 旅の方ね \\n よく こんな所まで…\\n \\n{1E}ずーっと 西の方には\\n ベランの村が あるわよ\\n だけど…\\n{1E}無事かどうかは わかんないわ\\n この村だって\\n こんななんだもの",
+   "en": "Oh, you're a traveler? To come all this way...\\n{1E}Far to the west lies the village of Beran.\\nBut...\\n{1E}I don't know if it's still safe.\\nLook at this village."
+  },
+  {
+   "unit_id": "u_5e5cb27b7006",
+   "class": "dialogue",
+   "jp": "北西の方に{1A}町があるよ\\n{1A}バニールの町って{1A}いうんだ\\n{1A}やられてなきゃ{1A}いいけどなー",
+   "jp_show": "北西の方に 町があるよ\\n バニールの町って いうんだ\\n やられてなきゃ いいけどなー",
+   "en": "Northwest is a town\\nnamed Banir.\\nI hope it hasn't been hit."
+  },
+  {
+   "unit_id": "u_306625b2c8ae",
+   "class": "record",
+   "jp": "恐かったわー{1B}\\n{1A}あの頃は{1A}見る物はみな\\n{1A}化け物に{1A}見えたもの…",
+   "jp_show": "恐かったわー \\n あの頃は 見る物はみな\\n 化け物に 見えたもの…",
+   "en": "It was so scary...\\nBack then, all I saw\\nlooked like a monster..."
+  },
+  {
+   "unit_id": "u_dd8a13e40d90",
+   "class": "dialogue",
+   "jp": "きゃー{1B}{1A}きゃー{1B}\\n{1A}化けものおーっ{1B}\\n{1A}こっち来ないでっ{1B}{1B}",
+   "jp_show": "きゃー きゃー \\n 化けものおーっ \\n こっち来ないでっ",
+   "en": "Kyaa! Kyaa!\\nA monster! Ohh!\\nDon't come over here!"
+  },
+  {
+   "unit_id": "u_5ce1368d9d83",
+   "class": "markerless-plain",
+   "jp": "輝きの盾（かがやきのたて）\\n装備すると{1A}防御力が\\n·16··18·ポイントあがる",
+   "jp_show": "輝きの盾（かがやきのたて）\\n装備すると 防御力が\\n[16][18]ポイントあがる",
+   "en": "Shining Shield\\nEquip: Defense +[16][18]"
+  },
+  {
+   "unit_id": "u_13848adaec32",
+   "class": "dialogue",
+   "jp": "ヤア{1B}{1A}すごいぜ\\n{1A}カノジさんの薬で\\n{1A}化け物は{1A}みんなブタになった{1B}",
+   "jp_show": "ヤア すごいぜ\\n カノジさんの薬で\\n 化け物は みんなブタになった",
+   "en": "Hey, amazing!\\nWith Kanoji's medicine,\\nall the monsters turned into pigs!"
+  },
+  {
+   "unit_id": "u_fa22edb26211",
+   "class": "dialogue",
+   "jp": "薬剤師の{1A}カノジさん\\n{1A}化け物を{1A}退治できるような\\n{1A}薬を{1A}作れんのかなあ…",
+   "jp_show": "薬剤師の カノジさん\\n 化け物を 退治できるような\\n 薬を 作れんのかなあ…",
+   "en": "Kanoji the apothecary...\\nI wonder if he can make a medicine\\nthat can get rid of the monsters..."
+  },
+  {
+   "unit_id": "u_9f34682325f0",
+   "class": "dialogue",
+   "jp": "いつ{1A}化け物が入って来るやら\\n{1A}もう{1A}恐くて{1A}恐くて\\n{1A}生きたここちが{1A}しないわっ",
+   "jp_show": "いつ 化け物が入って来るやら\\n もう 恐くて 恐くて\\n 生きたここちが しないわっ",
+   "en": "A monster could come in any moment.\\nI'm so scared, so scared,\\nI don't feel alive at all!"
+  }
+ ]
+}

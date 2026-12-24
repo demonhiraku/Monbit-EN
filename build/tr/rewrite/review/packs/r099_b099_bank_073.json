@@ -1,0 +1,146 @@
+{
+ "batch_id": "r099_b099_bank_073",
+ "names": "ゴーザミック = Gozamic; 神火のランプ = Holy Fire Lamp (short: Holy Lamp); マランゼ = Maranze; ターラ = Tara",
+ "rows": [
+  {
+   "unit_id": "u_e53843460376",
+   "class": "dialogue",
+   "jp": "オイ{1A}コラッ{1B}\\n{1A}何者だ{1A}おまえはっ{1B}{1B}\\n{1A}",
+   "jp_show": "オイ コラッ \\n 何者だ おまえはっ \\n",
+   "en": "Hey, you! \\n Who are you? \\n"
+  },
+  {
+   "unit_id": "u_452d0b94159d",
+   "class": "dialogue",
+   "jp": "助けてくれ{1B}{1A}俺は村の勇者だ{1B}\\n{1A}ゴーザミックという{1A}邪悪の者に\\n{1A}捕まってしまったのだ{1B}",
+   "jp_show": "助けてくれ 俺は村の勇者だ \\n ゴーザミックという 邪悪の者に\\n 捕まってしまったのだ",
+   "en": "Help me! I'm the village hero. \\n An evil one named Gozamic \\n captured me."
+  },
+  {
+   "unit_id": "u_02fdf7a5369a",
+   "class": "dialogue",
+   "jp": "塔のどこぞに{1A}この牢のカギが\\n{1A}おいてあるという{1A}話だ\\n{1A}もしかしたら屋上",
+   "jp_show": "塔のどこぞに この牢のカギが\\n おいてあるという 話だ\\n もしかしたら屋上",
+   "en": "I hear this cell's key's\\nsomewhere in the tower.\\nMaybe the roof..."
+  },
+  {
+   "unit_id": "u_48c962e1ad52",
+   "class": "record",
+   "jp": "かも…",
+   "jp_show": "かも…",
+   "en": "maybe."
+  },
+  {
+   "unit_id": "u_9ac3c1a9bb63",
+   "class": "dialogue",
+   "jp": "とにかく{1A}早く出してくれ{1B}\\n{1A}そして{1A}いっしょに\\n{1A}ゴーザミックを倒そうじゃないか{1B}",
+   "jp_show": "とにかく 早く出してくれ \\n そして いっしょに\\n ゴーザミックを倒そうじゃないか",
+   "en": "Hurry and get me out! \\n Then let's go \\n defeat Gozamic together!"
+  },
+  {
+   "unit_id": "u_72b4beb6a018",
+   "class": "markerless-plain",
+   "jp": "＠Ｓは\\n＠·11·を使った",
+   "jp_show": "@Sは\\n@[11]を使った",
+   "en": "@S used \\n@[11]."
+  },
+  {
+   "unit_id": "u_aafbd39faab5",
+   "class": "markerless-plain",
+   "jp": "かぎが{1A}開いた",
+   "jp_show": "かぎが 開いた",
+   "en": "Lock opened."
+  },
+  {
+   "unit_id": "u_79bde6622046",
+   "class": "dialogue",
+   "jp": "ありがとうよ{1B}\\n{1A}さあ{1A}邪悪の者どもを\\n{1A}やっつけに{1A}行こうぜ{1B}",
+   "jp_show": "ありがとうよ \\n さあ 邪悪の者どもを\\n やっつけに 行こうぜ",
+   "en": "Thanks! \\n Now let's go \\n beat up those evil ones!"
+  },
+  {
+   "unit_id": "u_e76d4adaff2e",
+   "class": "dialogue",
+   "jp": "と{1A}言いたいところだが…\\n{1A}\\n{1A}\\n{1E}\\nムフフフフッ{1A}だまされたな\\n{1A}俺様が{1A}ゴーザミックよ{1B}\\n{1A}おろか者めっ{1A}こうだ{1B}{1B}",
+   "jp_show": "と 言いたいところだが…\\n \\n \\n{1E}\\nムフフフフッ だまされたな\\n 俺様が ゴーザミックよ \\n おろか者めっ こうだ",
+   "en": "I'd love to say that, but...\\n \\n \\n{1E}\\nMufufufu! You got fooled!\\n I'm Gozamic! \\n You fool! Take this!"
+  },
+  {
+   "unit_id": "u_211b77cc0092",
+   "class": "markerless-plain",
+   "jp": "勇者のお婆さんが\\n仲間に{1A}加わった{1B}\\n{1A}",
+   "jp_show": "勇者のお婆さんが\\n仲間に 加わった \\n",
+   "en": "The hero's grandma \\n joined the party. \\n"
+  },
+  {
+   "unit_id": "u_0158637a8351",
+   "class": "dialogue",
+   "jp": "うひゃひゃ{1B}{1A}あんた強いのう\\n{1A}あちしは{1A}マランゼの村の婆じゃ\\n{1A}皆は{1A}勇者のお婆と呼んどるわ",
+   "jp_show": "うひゃひゃ あんた強いのう\\n あちしは マランゼの村の婆じゃ\\n 皆は 勇者のお婆と呼んどるわ",
+   "en": "Uhyahya! You're a strong one! \\n I'm the old woman from Maranze village. \\n Everyone calls me the hero's grandma."
+  },
+  {
+   "unit_id": "u_523674e71182",
+   "class": "dialogue",
+   "jp": "ゴーザミックは{1A}汚い手を使うの\\n{1A}あちしも{1A}だまされて捕まったんよ\\n{1A}やっつけたんで{1A}スッキリしたわ",
+   "jp_show": "ゴーザミックは 汚い手を使うの\\n あちしも だまされて捕まったんよ\\n やっつけたんで スッキリしたわ",
+   "en": "Gozamic plays dirty tricks. \\n I was tricked and captured too. \\n Now that he's beaten, I feel so much better."
+  },
+  {
+   "unit_id": "u_c3d593a504d8",
+   "class": "dialogue",
+   "jp": "あちしは{1A}神火のランプを\\n{1A}取り返しに{1A}来たんじゃがの\\n{1A}どうも{1A}この上にあるらしいんよ",
+   "jp_show": "あちしは 神火のランプを\\n 取り返しに 来たんじゃがの\\n どうも この上にあるらしいんよ",
+   "en": "I came to get the Holy Fire Lamp back, \\n but it seems to be \\n up above here."
+  },
+  {
+   "unit_id": "u_4fd76f8ee7ee",
+   "class": "dialogue",
+   "jp": "神火のランプは{1A}吹雪から\\n{1A}身を守ってくれるという\\n{1A}大事な{1A}お宝なんさ{1A}けんど…",
+   "jp_show": "神火のランプは 吹雪から\\n 身を守ってくれるという\\n 大事な お宝なんさ けんど…",
+   "en": "The Holy Fire Lamp is said to shield you \\n from blizzards. \\n It's an important treasure, but..."
+  },
+  {
+   "unit_id": "u_cc1bd1e63c73",
+   "class": "dialogue",
+   "jp": "あんた{1A}ほしかったら\\n{1A}持ってっても{1A}ええわい\\n{1A}婆を{1A}助けてくれたしのう",
+   "jp_show": "あんた ほしかったら\\n 持ってっても ええわい\\n 婆を 助けてくれたしのう",
+   "en": "Take it if you want it. \\n You saved this old woman, \\n so it's yours."
+  },
+  {
+   "unit_id": "u_6aa35187d420",
+   "class": "dialogue",
+   "jp": "うひゃひゃ{1B}{1A}ただし{1A}ひとつだけ\\n{1A}願いを{1A}聞いてもらいたいのじゃわ\\n{1A}あちしを{1A}仲間にしてほしいんよ",
+   "jp_show": "うひゃひゃ ただし ひとつだけ\\n 願いを 聞いてもらいたいのじゃわ\\n あちしを 仲間にしてほしいんよ",
+   "en": "Uhyahya! But there's just one thing \\n I'd like to ask of you. \\n I want you to take me along as a companion."
+  },
+  {
+   "unit_id": "u_c6a7adf0d0c9",
+   "class": "dialogue",
+   "jp": "ターラの村にいる{1A}孫娘の所へ\\n{1A}あちしを{1A}連れてってくれんかの\\n{1A}勇者とはいえ{1A}婆は婆じゃ",
+   "jp_show": "ターラの村にいる 孫娘の所へ\\n あちしを 連れてってくれんかの\\n 勇者とはいえ 婆は婆じゃ",
+   "en": "Could you take me to my granddaughter \\n in Tara village? \\n Hero or not, an old woman is still an old woman."
+  },
+  {
+   "unit_id": "u_0abca4c9b863",
+   "class": "dialogue",
+   "jp": "昔のようには{1A}旅もままならんでの\\n{1A}えーじゃろ？{1A}の{1B}\\n{1A}さ{1A}ターラの村まで行きまひょ{1B}",
+   "jp_show": "昔のようには 旅もままならんでの\\n えーじゃろ？ の \\n さ ターラの村まで行きまひょ",
+   "en": "I can't travel as I did. \\n That's OK, eh? \\n Come on, let's go to Tara village."
+  },
+  {
+   "unit_id": "u_04ba88e58b5f",
+   "class": "dialogue",
+   "jp": "な{1A}なんだ{1B}\\n{1A}怪しい{1A}奴めっ{1B}\\n{1A}ここは{1A}ゴーザミック様の塔だ{1B}",
+   "jp_show": "な なんだ \\n 怪しい 奴めっ \\n ここは ゴーザミック様の塔だ",
+   "en": "Wh-what? \\n You shady man! \\n This is Lord Gozamic's tower."
+  },
+  {
+   "unit_id": "u_51eac8104342",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n泥を{1A}かけた{1B}",
+   "jp_show": "@[10]は\\n泥を かけた",
+   "en": "@[10]\\nthrew mud"
+  }
+ ]
+}

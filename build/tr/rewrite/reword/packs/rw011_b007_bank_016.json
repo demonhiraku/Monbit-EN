@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw011_b007_bank_016",
+ "source_batch": "b007_bank_016",
+ "scene": "bank_016",
+ "names": "(none)",
+ "fingerprint": "1eda5cc89f40ce0e",
+ "rows": [
+  {
+   "unit_id": "u_7c9a7f6705ff",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n戦いから{1A}確実に退却できる魔法\\nしかし{1A}効かない敵もいるらしい",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n戦いから 確実に退却できる魔法\\nしかし 効かない敵もいるらしい",
+   "old_en": "<@[10]> MP cost @[11]\\nMagic that reliably lets you flee battle\\nBut some enemies seem immune",
+   "constraints": "max_slot=61",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "63",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61"
+   }
+  }
+ ]
+}

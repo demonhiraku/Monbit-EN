@@ -1,0 +1,90 @@
+{
+ "batch_id": "r266_extra_copies",
+ "names": "",
+ "rows": [
+  {
+   "unit_id": "u_85e15969098f",
+   "class": "markerless-plain",
+   "jp": "＊＊{1A}警告{1B}{1B}{1A}＊＊\\nバックアップＲＡＭが\\n初期化されていません{1B}\\n一度リセットして\\nバックアップＲＡＭを初期化してから\\nゲームをスタートして下さい",
+   "jp_show": "＊＊ 警告 ＊＊\\nバックアップＲＡＭが\\n初期化されていません\\n一度リセットして\\nバックアップＲＡＭを初期化してから\\nゲームをスタートして下さい",
+   "en": "** WARNING **\\nBackup RAM is not\\ninitialized. Reset,\\ninitialize backup RAM,\\nthen start the game."
+  },
+  {
+   "unit_id": "u_c496ec47ce6e",
+   "class": "dialogue",
+   "jp": "ププ{1A}プペ{1A}プウン",
+   "jp_show": "ププ プペ プウン",
+   "en": "Pupu, pupupunnn..."
+  },
+  {
+   "unit_id": "u_13e454bf8cc2",
+   "class": "markerless-plain",
+   "jp": "ブウ",
+   "jp_show": "ブウ",
+   "en": "Oi"
+  },
+  {
+   "unit_id": "u_1dd0c4cc1166",
+   "class": "markerless-plain",
+   "jp": "ピギー",
+   "jp_show": "ピギー",
+   "en": "Wee"
+  },
+  {
+   "unit_id": "u_6b169000e45c",
+   "class": "ui-string",
+   "jp": "毒沼でのダメージを\\n減らすことができる",
+   "jp_show": "毒沼でのダメージを\\n減らすことができる",
+   "en": "Reduces poison swamp damage"
+  },
+  {
+   "unit_id": "u_9306530b48ac",
+   "class": "ui-string",
+   "jp": "ツノ",
+   "jp_show": "ツノ",
+   "en": "Horn"
+  },
+  {
+   "unit_id": "u_951dc6e009f3",
+   "class": "ui-string",
+   "jp": "キック",
+   "jp_show": "キック",
+   "en": "Kick"
+  },
+  {
+   "unit_id": "u_9dc0bd2d5b54",
+   "class": "ui-string",
+   "jp": "パンチ",
+   "jp_show": "パンチ",
+   "en": "Punch"
+  },
+  {
+   "unit_id": "u_9ee67bd63cba",
+   "class": "ui-string",
+   "jp": "ツメ",
+   "jp_show": "ツメ",
+   "en": "Claw"
+  },
+  {
+   "unit_id": "u_a8eb37969631",
+   "class": "ui-string",
+   "jp": "ＭＰ",
+   "jp_show": "ＭＰ",
+   "en": "MP"
+  },
+  {
+   "unit_id": "u_c317455a1041",
+   "class": "ui-string",
+   "jp": "ＨＰ",
+   "jp_show": "ＨＰ",
+   "en": "HP"
+  },
+  {
+   "unit_id": "u_e97aa2bff454",
+   "class": "ui-string",
+   "jp": "しっぽ",
+   "jp_show": "しっぽ",
+   "en": "Tail"
+  }
+ ]
+}

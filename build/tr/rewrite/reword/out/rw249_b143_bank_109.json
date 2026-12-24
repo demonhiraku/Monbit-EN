@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw249_b143_bank_109",
+ "fingerprint": "3d44010185d0ad2c",
+ "units": {
+  "u_8c1dfae3ef1d": {
+   "old": "Oh, what a terrible thing. This must be the work of Evil King Buul.",
+   "new": "Oh, how awful. Evil King Buul must be behind this.",
+   "round": 1
+  },
+  "u_c6019ac46b6c": {
+   "old": "The men of the village caught a suspicious person, or so I hear...",
+   "new": "Village men caught a shady one, I hear...",
+   "round": 2
+  },
+  "u_552de3b65214": {
+   "old": "Oh, oh, we meet again, I see.\\n{1E}What a remarkable thing. To think you're still continuing your journey.\\n{1E}As for me, I was even afraid to go outside, so I gave up traveling, I did.",
+   "new": "Oh, oh, we meet again, I see.\\n{1E}Amazing, that you're still traveling on.\\n{1E}I was too scared to even go out, so I quit traveling.",
+   "round": 2
+  },
+  "u_2c345ea95961": {
+   "old": "A magic ring that lets you escape upward.",
+   "new": "A magic ring to escape up.",
+   "round": 2
+  },
+  "u_44ac8c20dfad": {
+   "old": "If you meet that man, you might learn something, though...\\n{1E}Buul, Buul! I'm too scared, I don't even want to meet him.",
+   "new": "Meeting that man might reveal something...\\n{1E}Buul, Buul! I'm too scared to want to meet him.",
+   "round": 2
+  },
+  "u_e5a28a513522": {
+   "old": "It seems Evil Emperor Gheel sent Evil King Buul to Amerirand.\\n{1E}Evil King Buul is said to have the power to raise a tremendous blizzard.\\n{1E}With ordinary equipment, you wouldn't stand a chance, I'd say. But...\\n{1E}If you had the Holy Fire Lamp, there might be a way to ward it off...\\n{1E}In any case, the army of evil are terrifying fellows.",
+   "new": "Evil Emperor Gheel seems to have sent Evil King Buul to Amerirand.\\n{1E}Evil King Buul is said to raise a huge blizzard.\\n{1E}Plain gear couldn't match it, I'd say. But...\\n{1E}The Holy Fire Lamp may offer a way to stop it...\\n{1E}Anyway, the evil army are scary fellows.",
+   "round": 2
+  },
+  "u_75e1d2051ed2": {
+   "old": "What's visible outside the village is... isn't that Evil King Buul's ice castle?\\n{1E}Wh-what a thing. Just when I thought we were saved...",
+   "new": "Past the village... it's Evil King Buul's ice castle, no?\\n{1E}Wh-what a shock! I thought we were saved...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

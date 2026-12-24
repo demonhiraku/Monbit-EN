@@ -1,0 +1,156 @@
+{
+ "after_boundary": 192,
+ "blocks": [
+  {
+   "bank": null,
+   "chain": [],
+   "count": 16,
+   "first_seq": 63846,
+   "hi": 279,
+   "key": [
+    "word",
+    "??:????"
+   ],
+   "kind": "word",
+   "last_seq": 63876,
+   "lo": 264,
+   "mpr": [
+    "?",
+    "?",
+    "?",
+    "?",
+    "82",
+    "85",
+    "86",
+    "?"
+   ],
+   "pc": null,
+   "routine": null,
+   "shape": "fill",
+   "values": 1
+  },
+  {
+   "bank": null,
+   "chain": [],
+   "count": 160,
+   "first_seq": 68365,
+   "hi": 6735,
+   "key": [
+    "word",
+    "??:????"
+   ],
+   "kind": "word",
+   "last_seq": 68695,
+   "lo": 6576,
+   "mpr": [
+    "?",
+    "?",
+    "?",
+    "?",
+    "82",
+    "85",
+    "86",
+    "?"
+   ],
+   "pc": null,
+   "routine": null,
+   "shape": "copy/stamp",
+   "values": 82
+  },
+  {
+   "bank": null,
+   "chain": [],
+   "count": 16,
+   "first_seq": 84499,
+   "hi": 279,
+   "key": [
+    "word",
+    "??:????"
+   ],
+   "kind": "word",
+   "last_seq": 84529,
+   "lo": 264,
+   "mpr": [
+    "?",
+    "?",
+    "?",
+    "?",
+    "82",
+    "85",
+    "86",
+    "?"
+   ],
+   "pc": null,
+   "routine": null,
+   "shape": "copy/stamp",
+   "values": 15
+  }
+ ],
+ "boundary": {
+  "vce-color": 1415,
+  "vce-nonblack": 1417
+ },
+ "boundary_seq": 1417,
+ "candidates": [],
+ "first": {
+  "bank": null,
+  "chain": [],
+  "cycles": 952326615,
+  "kind": "word",
+  "mpr": [
+   "?",
+   "?",
+   "?",
+   "?",
+   "82",
+   "85",
+   "86",
+   "?"
+  ],
+  "pc": null,
+  "pc_seq": null,
+  "routine": null,
+  "seq": 63846,
+  "value": 61600,
+  "vdc": "VDC1",
+  "vram": 264
+ },
+ "in_range": 192,
+ "last": {
+  "bank": null,
+  "chain": [],
+  "cycles": 963445278,
+  "kind": "word",
+  "mpr": [
+   "?",
+   "?",
+   "?",
+   "?",
+   "82",
+   "85",
+   "86",
+   "?"
+  ],
+  "pc": null,
+  "pc_seq": null,
+  "routine": null,
+  "seq": 84529,
+  "value": 422,
+  "vdc": "VDC1",
+  "vram": 279
+ },
+ "last_before": null,
+ "last_seq": 151822,
+ "lines": 151823,
+ "per_pc": {
+  "??:????": 192
+ },
+ "ranges": [
+  "0108-0117",
+  "19B0-1A4F",
+  "1000-100F"
+ ],
+ "trace": "build/scratch/gg_runs/name_banner_vdc_20261208_114823/name_banner_vdc.txt",
+ "until": "vce-nonblack",
+ "vram_writes_total": 84672
+}

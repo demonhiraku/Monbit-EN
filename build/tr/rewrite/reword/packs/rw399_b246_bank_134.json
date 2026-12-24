@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw399_b246_bank_134",
+ "source_batch": "b246_bank_134",
+ "scene": "bank_134",
+ "names": "(none)",
+ "fingerprint": "02d28736ccacae2d",
+ "rows": [
+  {
+   "unit_id": "u_dcf7c7158dfe",
+   "class": "record",
+   "jp": "呪いの目は{1A}＠·10·と＠·11·だった{1B}",
+   "jp_show": "呪いの目は @[10]と@[11]だった",
+   "old_en": "The Cursed Eye was @[10] and @[11].",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "24",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "130",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  }
+ ]
+}

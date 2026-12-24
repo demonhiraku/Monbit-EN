@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw128_b076_bank_058",
+ "source_batch": "b076_bank_058",
+ "scene": "bank_058",
+ "names": "カリアランド = Karialand; マグーダ = Maguda; 邪王レッダ = Redda; 石像 = Stone Idol (short: Idol); トビー = Toby; カバロ = Kabaro",
+ "fingerprint": "1cfd418ab72aa140",
+ "rows": [
+  {
+   "unit_id": "u_d798b2520b95",
+   "class": "dialogue",
+   "jp": "自分たちの住む{1A}この大陸を\\n{1A}奴らの自由に{1A}させておくなど\\n{1A}がまんがなりません{1B}",
+   "jp_show": "自分たちの住む この大陸を\\n 奴らの自由に させておくなど\\n がまんがなりません",
+   "old_en": "I cannot stand by and let them do as they please with this continent where we live.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "50",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f8a91f503ab3",
+   "class": "dialogue",
+   "jp": "そこの宝箱には{1A}マグーダの奪った\\n{1A}大陸の{1A}守り神の石像があるはず\\n{1A}まずは{1A}それを持ってほこらへ…",
+   "jp_show": "そこの宝箱には マグーダの奪った\\n 大陸の 守り神の石像があるはず\\n まずは それを持ってほこらへ…",
+   "old_en": "In that treasure chest there should be the Stone Idol of the continent's guardian deity, which Maguda stole. First, take it to the shrine...",
+   "constraints": "max_slot=61;lines<=3",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "91",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_030d5f0a74b4",
+   "class": "dialogue",
+   "jp": "ほこらに{1A}石像を安置すれば\\n{1A}失なわれた緑も\\n{1A}よみがえって{1A}まいりましょう",
+   "jp_show": "ほこらに 石像を安置すれば\\n 失なわれた緑も\\n よみがえって まいりましょう",
+   "old_en": "If we enshrine the Stone Idol in the shrine, the lost greenery should be restored as well.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "56",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  }
+ ]
+}

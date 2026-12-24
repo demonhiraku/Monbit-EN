@@ -1,0 +1,62 @@
+{
+ "batch_id": "r237_b237_bank_032",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_33172218104d",
+   "class": "markerless-plain",
+   "jp": "＊＊{1A}警告{1B}{1B}{1A}＊＊\\nファイルをセーブする\\n容量が足りません{1B}\\n一度リセットして\\nいらないファイルを消してから\\nゲームをスタートして下さい",
+   "jp_show": "＊＊ 警告 ＊＊\\nファイルをセーブする\\n容量が足りません \\n一度リセットして\\nいらないファイルを消してから\\nゲームをスタートして下さい",
+   "en": "** WARNING **\\nNot enough space to save the file.\\nReset once, delete unneeded files,\\nthen start the game."
+  },
+  {
+   "unit_id": "u_93e603556871",
+   "class": "markerless-plain",
+   "jp": "ロードするファイルを\\n選んでください",
+   "jp_show": "ロードするファイルを\\n選んでください",
+   "en": "Choose the file to load."
+  },
+  {
+   "unit_id": "u_aa4728ea37ff",
+   "class": "record",
+   "jp": "少々お待ちください",
+   "jp_show": "少々お待ちください",
+   "en": "Please wait."
+  },
+  {
+   "unit_id": "u_14886af62748",
+   "class": "markerless-plain",
+   "jp": "ロードしました",
+   "jp_show": "ロードしました",
+   "en": "Loaded."
+  },
+  {
+   "unit_id": "u_05567d8f25e0",
+   "class": "markerless-plain",
+   "jp": "ロードできません",
+   "jp_show": "ロードできません",
+   "en": "Cannot load."
+  },
+  {
+   "unit_id": "u_bfe544d0add1",
+   "class": "markerless-plain",
+   "jp": "その後\\n不安と恐怖の支配する\\n暗黒の時は{1A}流れた",
+   "jp_show": "その後\\n不安と恐怖の支配する\\n暗黒の時は 流れた",
+   "en": "After that,\\nthe dark age of unease and fear\\npassed by."
+  },
+  {
+   "unit_id": "u_162e827e5e94",
+   "class": "markerless-plain",
+   "jp": "だが{1A}世界の人々は{1A}いつか\\nいつの日にか{1A}邪悪の魔族を倒し\\n平和の時を{1A}とり戻してくれる",
+   "jp_show": "だが 世界の人々は いつか\\nいつの日にか 邪悪の魔族を倒し\\n平和の時を とり戻してくれる",
+   "en": "But the world's people hoped someday\\nthey'd beat evil demons\\nand win back peaceful times."
+  },
+  {
+   "unit_id": "u_32621349fd0e",
+   "class": "markerless-plain",
+   "jp": "大いなる人が{1A}現れることを信じ\\n希望の灯を{1A}失うことは無かった\\nそして{1A}今…",
+   "jp_show": "大いなる人が 現れることを信じ\\n希望の灯を 失うことは無かった\\nそして 今…",
+   "en": "Trusting a great one would come,\\nthey kept hope's light alive.\\nAnd now..."
+  }
+ ]
+}

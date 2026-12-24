@@ -1,0 +1,35 @@
+{
+ "batch_id": "b159_bank_117",
+ "ok": true,
+ "units": {
+  "u_9b86cc843b64": {
+   "faithful": "I'm glad I got to meet someone.\\n I'm too scared to go outside either,\\n so I plan to live here.",
+   "final": "I'm glad to meet someone.\\n I'm too scared to go out,\\n so I'll live here."
+  },
+  "u_480076735f27": {
+   "faithful": "Hey, I'm Kayabashi.\\n So you've come again?\\n How are things outside?",
+   "final": "Hey, I'm Kayabashi.\\n You came back again?\\n How's it look outside?"
+  },
+  "u_4b21911ad960": {
+   "faithful": "I'm scared,\\n so I don't want to go outside anymore.\\n It's better to live here.",
+   "final": "I'm scared,\\n so I don't want to go out anymore.\\n Better to live here."
+  },
+  "u_b42ff5fac0c3": {
+   "faithful": "I see, that's a shame...\\n If you go outside again\\n and remember me, come back.",
+   "final": "I see... that's a shame.\\n If you go out again\\n and think of me, come back."
+  },
+  "u_a8fd61b27343": {
+   "faithful": "So you're taking it after all?\\n Then here,\\n I'll give you the @[11].",
+   "final": "So you'll take it after all?\\n Then here,\\n take the @[11]."
+  },
+  "u_33d68ca13d6d": {
+   "faithful": "Whoa!\\n Ah, you startled me...",
+   "final": "Whoa!\\n Ah, you scared me..."
+  },
+  "u_c8fe35bed221": {
+   "faithful": "You don't seem to be the evil one.\\n Don't scare me like that!\\n \\n{1E}My name is\\n Kayabashi.\\n \\n{1E}As you can see, Linton town\\n was destroyed by the evil army,\\n and I'm the only one left.\\n{1E}Coming all the way here...\\n You sure are brave.\\n Well then...\\n{1E}Take this @[11] with you.\\n It's been passed down as the village treasure,\\n but it's no use to me.\\n{1E}The evil ones\\n seem to have come to steal it...\\n but I don't know why either.\\n{1E}Now, take the @[11]\\n and go.\\n",
+   "final": "You're not the evil one, are you?\\n Don't scare me like that!\\n \\n{1E}My name is\\n Kayabashi.\\n \\n{1E}As you can see, Linton town\\n was destroyed by the evil army.\\n I'm the only one left.\\n{1E}Coming all the way here...\\n You sure are brave.\\n Well then...\\n{1E}Take this @[11] with you.\\n It's the village treasure,\\n but it's no use to me.\\n{1E}The evil ones\\n came to steal it, it seems...\\n but I don't know why either.\\n{1E}Now, take the @[11]\\n and go.\\n"
+  }
+ },
+ "bad": {}
+}

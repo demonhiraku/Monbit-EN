@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw079_b048_bank_036",
+ "fingerprint": "621d0c82ba429212",
+ "units": {
+  "u_93194c3dda8f": {
+   "old": "Hey, hey, hey, miss!\\nYou're not a Monbit, are you?",
+   "new": "Hey, hey, hey, miss!\\nYou're no Monbit, are you?",
+   "round": 1
+  },
+  "u_73eba975a75a": {
+   "old": "You can control a dragon...\\nSo you're a Monbit, boy.\\nPlease, raise a strong dragon.\\n{1E}And be sure to defeat Evil Emperor Gheel!\\nI'm begging you, boy, with all my heart!",
+   "new": "You can control a dragon...\\nSo you're a Monbit, boy.\\nPlease raise a strong dragon.\\n{1E}And be sure to beat Evil Emperor Gheel!\\nI beg you, boy, with all my heart!",
+   "round": 2
+  },
+  "u_8bbea05a7b7a": {
+   "old": "Have you ever gone far north?\\nThere's the Lotus Pond Forest, and beyond it\\nis the entrance to Karialand.",
+   "new": "Ever gone far north?\\nThere's Lotus Pond Forest, and past it\\nis the way into Karialand.",
+   "round": 2
+  },
+  "u_6ce7c0c9bde8": {
+   "old": "My divination says Ero hides underground\\nin the plateau northeast of Doyle Village.\\nFor all the suffering he has caused...\\nI leave it to you, son of the Great Priest, @M.",
+   "new": "My divination says Ero hides beneath\\nthe plateau northeast of Doyle Village.\\nFor all the suffering he caused...\\nI leave it to you, Great Priest's son @M.",
+   "round": 2
+  },
+  "u_8ce93bd8d384": {
+   "old": "My divination says Ero hides underground\\nin the plateau northeast of Doyle Village.\\nFor all the suffering he has caused...\\nI leave it to you, son of the Great Priest, @M.",
+   "new": "My divination says Ero hides under the plateau\\nnortheast of Doyle Village.\\nFor all the pain he caused...\\nI leave it to you, Great Priest's son, @M.",
+   "round": 3
+  },
+  "u_3777458b3c92": {
+   "old": "Oh, @M!\\n{1E}Now that you hold Yua's seal,\\nhead to the Monbit ruins\\nand bring the dragon to life.\\n{1E}Only with the dragon as your ally\\ncan you succeed. As Great Priest\\nof the Monbit, I leave it to you.",
+   "new": "Oh, @M!\\n{1E}With Yua's seal in hand,\\nstop at the Monbit ruins\\nand birth the dragon.\\n{1E}Only with the dragon as ally\\ncan you win. As Great Priest\\nof the Monbit, I trust you.",
+   "round": 3
+  },
+  "u_1ea2b8068fdd": {
+   "old": "The monster in the eastern cave\\nis said to control lightning.\\nHeaven forbid, heaven forbid.",
+   "new": "East cave beast\\ncasts lightning-I hear.\\nHeaven forbid twice!",
+   "round": 2
+  },
+  "u_d9e5a3240643": {
+   "old": "As I thought, my divination was right.\\nYou are the Monbit princess, aren't you?\\nThen...",
+   "new": "My divination was indeed right.\\nYou're the Monbit princess?\\nThen...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

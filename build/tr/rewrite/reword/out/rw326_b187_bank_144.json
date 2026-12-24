@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw326_b187_bank_144",
+ "fingerprint": "7921d0c885be38cb",
+ "units": {
+  "u_5f96ed15b63f": {
+   "old": "Defeated by the likes of you...\\nBrakeel, what a pitiful fool...\\nAnd Ero and Redda too.",
+   "new": "Beaten by you...\\nBrakeel, what a pitiful fool...\\nAnd Ero and Redda too.",
+   "round": 1
+  },
+  "u_6ffa68c11163": {
+   "old": "Gufufu... You want Sealand's guardian Stone Idol\\nand Shia's seal, don't you?",
+   "new": "Gufufu... You want Sealand's guardian Stone Idol\\nand Shia's seal, right?",
+   "round": 1
+  },
+  "u_0b3a6c79f63c": {
+   "old": "This Baab holds both of them...\\nBut you will never get your hands on them.",
+   "new": "This Baab holds both...\\nBut you'll never get your hands on them.",
+   "round": 1
+  },
+  "u_2680532b4c3f": {
+   "old": "Gufufu... Because you'll fall right here,\\nby the hand of Baab himself!",
+   "new": "Gufufu... Because you'll fall right here,\\nby Baab's own hand!",
+   "round": 1
+  },
+  "u_1b3c5a2de195": {
+   "old": "Gufufufu... I've been waiting.\\nSo you're the one with the Great Priest's blood?\\nWhy, you're still just a brat!",
+   "new": "Gufufufu... I've waited.\\nSo you have the Great Priest's blood?\\nWhy, still a brat!",
+   "round": 2
+  },
+  "u_343a34e26aaf": {
+   "old": "I'm looking forward to it.\\nBut can you even reach my castle?\\nYou'll have to cross the sea...",
+   "new": "I'm eager to see it.\\nBut can you even reach my castle?\\nYou must cross the sea...",
+   "round": 2
+  },
+  "u_79bc214a6d7f": {
+   "old": "You've grown quite a bit stronger.\\nFufufu, I'm relieved.\\nSo you're not a good-for-nothing after all.",
+   "new": "You're stronger.\\nFufufu, I'm relieved.\\nYou're no fool.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_95c677c6dd6d": {
+   "old": "It is I, Evil Emperor Gheel.\\nGood to see you again.\\nYes, you whelp of the Great Priest.",
+   "draft": "I'm Evil Emperor Gheel.\\nGlad you're back!\\nYes-Great Priest's cur.",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

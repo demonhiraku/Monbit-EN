@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw288_b166_bank_119",
+ "fingerprint": "643b4f08ba3100f1",
+ "units": {
+  "u_a674e62053ab": {
+   "old": "So you saved everyone\\nfrom the curse of the evil flame.",
+   "new": "So you saved everyone\\nfrom the evil flame's curse.",
+   "round": 1
+  },
+  "u_8e69ac283c00": {
+   "old": "How terrible...\\nSo the world will indeed\\nbelong to Gheel after all...",
+   "new": "How awful...\\nSo the world will really\\nbelong to Gheel after all...",
+   "round": 2
+  },
+  "u_ddfc9670c67d": {
+   "old": "I hardly know how\\nto thank you.\\nI'm at a loss for words.\\n{1E}So, as a token of my gratitude,\\nplease accept\\nthis Aurora Mirror.\\n{1E}When a comrade has their heart\\nstolen by the evil one,\\nthis mirror will help.\\n{1E}However, the Aurora Mirror is\\na mirror that reflects a woman's love.\\nPlease have a woman carry it.\\n{1E}Please let it serve you\\non your journey.\\n",
+   "new": "I hardly know how\\nto thank you.\\nWords fail me.\\n{1E}So, as a token of thanks,\\nplease accept\\nthis Aurora Mirror.\\n{1E}When a comrade's heart\\nis stolen by the evil one,\\nthis mirror will help.\\n{1E}However, the Aurora Mirror\\nreflects a woman's love.\\nPlease have a woman carry it.\\n{1E}Please let it aid you\\non your journey.\\n",
+   "round": 2
+  },
+  "u_8f51561ac43f": {
+   "old": "Oh dear, what a problem...\\nThen please stop by again.\\nI'll give it to you then.",
+   "new": "Oh dear, what a problem...\\nPlease come back again.\\nI'll give it to you then.",
+   "round": 2
+  },
+  "u_9385a1be73c3": {
+   "old": "I am the chief of Beran village.\\nYou are the ev",
+   "new": "I'm Beran village head.\\nYou're the ev",
+   "round": 2
+  },
+  "u_9e41168a5a6c": {
+   "old": "Th-thank goodness!\\nTo meet someone still in their right mind...\\n{1E}The villagers of Beran have all been bewitched by the evil flame\\nand lost their senses.\\n{1E}The evil flame can't be put out\\nunless Spirit Water is poured on it.\\n{1E}I hear Spirit Water is\\na treasure handed down in the town of Linton.\\n{1E}Even if the town was destroyed,\\nsurely someone took the Spirit Water\\nand hid somewhere underground...\\n{1E}If you have the courage and strength\\nto make it this far...\\nplease, I beg you.\\n{1E}Go to the town of Linton,\\nget the Spirit Water,\\nand put out the evil flame.\\n{1E}Please bring the villagers of Beran\\nback to their senses.\\n",
+   "new": "Th-thank goodness!\\nTo meet someone still sane...\\n{1E}Beran's villagers all fell under the evil flame\\nand lost their senses.\\n{1E}The evil flame won't go out\\nunless Spirit Water is poured on it.\\n{1E}I hear Linton is home\\nto a treasure: Spirit Water.\\n{1E}Even if the town fell,\\nsurely someone took the Spirit Water\\nand hid underground...\\n{1E}If your courage and strength\\ngot you this far...\\nplease, I beg you.\\n{1E}Go to Linton,\\nget Spirit Water,\\nand put out the evil flame.\\n{1E}Please restore Beran's villagers\\nto their senses.\\n",
+   "round": 2
+  },
+  "u_241bc5811ca4": {
+   "old": "The Aurora Mirror is a magic mirror that shows its power\\nwhen a comrade has their heart stolen by the evil one.\\n{1E}But it has no effect unless a woman holds it.\\nI hope it helps you on your journey.",
+   "new": "The Aurora Mirror is a magic mirror that works\\nwhen the evil one steals a comrade's heart.\\n{1E}But it has no effect unless a woman holds it.\\nMay it aid your journey.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_3b986e8f2d7e": {
+   "old": "Roge Gi[16] yo darozo[16] re da",
+   "draft": "Roge Gi[16][16]!",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

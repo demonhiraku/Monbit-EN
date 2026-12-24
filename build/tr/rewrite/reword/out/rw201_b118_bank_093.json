@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw201_b118_bank_093",
+ "fingerprint": "271a1f3e939a23f9",
+ "units": {
+  "u_cef49363639e": {
+   "old": "I'm so happy. Being of service to Lord Gheel\\nfeels like a dream.",
+   "new": "I'm so happy. Serving Lord Gheel\\nfeels like a dream.",
+   "round": 1
+  },
+  "u_b9bd83a9a04f": {
+   "old": "Who are you? How did you get into this sealed mountain... hm?\\n{1E}Ho ho... I see. You're the surviving Monbit I've heard about.\\n{1E}Sadly, I, Algoll, have already sealed the children's hearts inside the Salaman Flute.\\n{1E}In exchange, I planted evil hearts in them. Now they're Lord Gheel's loyal soldiers.\\n{1E}Mu hu hu. How convenient. I'll make you a gift for Lord Gheel, along with the children.",
+   "new": "Who are you? How did you enter this sealed mountain... hm?\\n{1E}Ho ho... I see. You're the surviving Monbit I've heard of.\\n{1E}Sadly, I, Algoll, have already sealed the children's hearts in the Salaman Flute.\\n{1E}Instead, I planted evil hearts in them. Now they're Lord Gheel's loyal soldiers.\\n{1E}Mu hu hu. How convenient. I'll make you a gift for Lord Gheel, with the children.",
+   "round": 1
+  },
+  "u_0f73d71371e6": {
+   "old": "The flute's sound wiped away the children's evil hearts\\nand planted the blower's righteous heart.",
+   "new": "The flute wiped children's evil hearts\\nand planted the piper's just heart.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

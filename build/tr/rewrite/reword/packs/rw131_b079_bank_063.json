@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw131_b079_bank_063",
+ "source_batch": "b079_bank_063",
+ "scene": "bank_063",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 邪帝ギール = Gheel; ドクトリ草 = Doctor Grass (short: Doctgrass); 鉄の弓 = Iron Bow (short: IronBW); ペノン = Penon; ヤンプ = Yamp; コクル族 = Kokuru; コンダ族 = Konda; モンビット族 = Monbit",
+ "fingerprint": "db101741406fc1ed",
+ "rows": [
+  {
+   "unit_id": "u_13d5bcdeda3e",
+   "class": "dialogue",
+   "jp": "やあやあ{1A}これはこれは{1A}旅の人\\n{1A}よくまあ{1A}ヤンプの村へきましたな\\n{1A}わしら{1A}コクル族のもんですわい",
+   "jp_show": "やあやあ これはこれは 旅の人\\n よくまあ ヤンプの村へきましたな\\n わしら コクル族のもんですわい",
+   "old_en": "Well, well, hello, traveler!\\nHow nice of you to come to Yamp village.\\nWe're the Kokuru folk, you see.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "68",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_69dd4b96342c",
+   "class": "dialogue",
+   "jp": "川のむこう岸にも{1A}村がありますわ\\n{1A}コンダ族の住む{1A}ペノンの村よ",
+   "jp_show": "川のむこう岸にも 村がありますわ\\n コンダ族の住む ペノンの村よ",
+   "old_en": "There's a village across the river too.\\nPenon village, where the Konda live.",
+   "constraints": "max_slot=38;lines<=2",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "47",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_faccc34330b0",
+   "class": "dialogue",
+   "jp": "やあやあ{1A}旅の人たち{1B}\\n{1A}邪王バーブが{1A}やられたそうだね\\n{1A}だいぶ{1A}旅もしやすくなったろうよ",
+   "jp_show": "やあやあ 旅の人たち \\n 邪王バーブが やられたそうだね\\n だいぶ 旅もしやすくなったろうよ",
+   "old_en": "Well, well, travelers!\\nI hear Evil King Baab was defeated.\\nTraveling must be much easier now, eh?",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "67",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b83c497076ea",
+   "class": "dialogue",
+   "jp": "やあやあ{1A}旅の人たちかい？\\n{1A}それじゃ{1A}悪いことはいわん\\n{1A}ドクトリ草を{1A}必ず持っときなよ\\n{1E}なんせ{1A}この国の化け物ときたら\\n{1A}やたら毒を持ってるらしいからね\\n{1A}充分装備して{1A}旅しなせえよ",
+   "jp_show": "やあやあ 旅の人たちかい？\\n それじゃ 悪いことはいわん\\n ドクトリ草を 必ず持っときなよ\\n{1E}なんせ この国の化け物ときたら\\n やたら毒を持ってるらしいからね\\n 充分装備して 旅しなせえよ",
+   "old_en": "Well, well, are you travelers?\\nThen take my advice:\\nalways carry Doctor Grass.\\n{1E}After all, the monsters in this country\\nare said to be terribly poisonous.\\nSo equip yourselves well before you travel.",
+   "constraints": "max_slot=110;lines<=6",
+   "fit": {
+    "src": "110",
+    "enc_bytes": "133",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=110;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_929dee12f885",
+   "class": "dialogue",
+   "jp": "東の山脈をこえるにはね\\n{1A}ふもとの小屋から\\n{1A}つりかごに{1A}乗せてもらうのよ{1B}",
+   "jp_show": "東の山脈をこえるにはね\\n ふもとの小屋から\\n つりかごに 乗せてもらうのよ",
+   "old_en": "To cross the eastern mountains,\\nride the rope basket\\nfrom the hut at their foot.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "55",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_52e2d2371da5",
+   "class": "dialogue",
+   "jp": "やあやあ{1A}うれしいこった{1B}\\n{1A}川も湖も海も{1A}きれいになってな\\n{1A}わしら{1A}昔のように生活できますわ",
+   "jp_show": "やあやあ うれしいこった \\n 川も湖も海も きれいになってな\\n わしら 昔のように生活できますわ",
+   "old_en": "Well, well, what a joy!\\nThe river, lake, and sea are clean again.\\nWe can live as we did long ago.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "65",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8d6950dfe550",
+   "class": "dialogue",
+   "jp": "やあやあ{1A}ひでえもんですわい\\n{1A}川も湖も海でさえも{1A}汚れちまって\\n{1A}みんな{1A}邪王バーブのしわざでな\\n{1E}今じゃ{1A}邪王バーブは\\n{1A}湖の島に{1A}たいそうな搭を築いてな\\n{1A}シーアランドの{1A}王様きどりさね\\n{1E}わしら{1A}なんとか生活しとるものの\\n{1A}いつ{1A}あの邪悪な化け物らに\\n{1A}おそわれるか{1A}気が気じゃねえです",
+   "jp_show": "やあやあ ひでえもんですわい\\n 川も湖も海でさえも 汚れちまって\\n みんな 邪王バーブのしわざでな\\n{1E}今じゃ 邪王バーブは\\n 湖の島に たいそうな搭を築いてな\\n シーアランドの 王様きどりさね\\n{1E}わしら なんとか生活しとるものの\\n いつ あの邪悪な化け物らに\\n おそわれるか 気が気じゃねえです",
+   "old_en": "Well, well, it's awful, I tell you.\\nThe river, lake, even the sea are fouled,\\nand it's all Evil King Baab's doing.\\n{1E}Now Evil King Baab has built a grand tower\\non the island in the lake,\\nand fancies himself king of Sealand.\\n{1E}We manage to get by somehow,\\nbut we can't rest easy wondering\\nwhen those evil monsters will attack us.",
+   "constraints": "max_slot=170;lines<=9",
+   "fit": {
+    "src": "170",
+    "enc_bytes": "218",
+    "overflow_bytes": "48",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "16",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=170;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_3d2f1878e561",
+   "class": "dialogue",
+   "jp": "やあやあ{1A}わしは村長ですわい\\n{1A}まったく{1A}ごらんの通りですわい\\n{1A}水という水は{1A}みな汚れてのう…\\n{1E}これもみな{1A}邪帝ギールの配下\\n{1A}邪王バーブの呪いの{1A}せいですわい\\n{1A}この先{1A}世界はどうなることやら…",
+   "jp_show": "やあやあ わしは村長ですわい\\n まったく ごらんの通りですわい\\n 水という水は みな汚れてのう…\\n{1E}これもみな 邪帝ギールの配下\\n 邪王バーブの呪いの せいですわい\\n この先 世界はどうなることやら…",
+   "old_en": "Well, well, I'm the village chief.\\nAs you can see, it's a sorry state.\\nEvery drop of water is fouled...\\n{1E}All of it is the curse of Evil King Baab,\\nservant of Evil Emperor Gheel.\\nWhat will become of the world now...",
+   "constraints": "max_slot=118;lines<=6",
+   "fit": {
+    "src": "118",
+    "enc_bytes": "141",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=118;jp_lines=6"
+   }
+  }
+ ]
+}

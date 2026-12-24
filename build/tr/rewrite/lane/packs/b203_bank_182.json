@@ -1,0 +1,216 @@
+{
+ "batch_id": "b203_bank_182",
+ "scene": "bank_182",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_8bc2dc2441d3",
+   "jp": "私は 平和を見守る神として\\n 二度と再び 邪帝ギールが\\n その姿を 見せること無きよう\\n{1E}このカリアランドの大火山を\\n 封印することとしよう \\n \\n{1E}そなたたちは 地上へ戻り\\n 世界の人々に 平和の訪れを\\n 一刻も早く 伝えるのだ \\n{1E}そして この後も 人々を助け\\n 永遠に平和がつづくよう 努力し\\n 見守ってゆくことだ\\n{1E}この かけがえのない平和な世界を\\n 守りつづけることこそ 残されし\\n モンビット族のつとめ\\n{1E}聖竜@Dと 力を合せ\\n 互いの信頼を忘れず 人々を愛し\\n 知恵と勇気にて 平和を守れ \\n{1E}さあ 行くがよい \\n ほどなく この火山は\\n 封印されよう"
+  },
+  {
+   "unit_id": "u_085da4a93dd1",
+   "jp": "息絶え 倒れたる者よ \\n 我が力にて 復活せよ \\n 再び 力を与えん"
+  }
+ ],
+ "names": "カリアランド = Karialand; 邪王バーブ = Baab; 邪王ビング = Bing; 邪黒竜 = BlkDrg; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; 邪王 = Evil King; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_261ac3ac3939",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "なんと{1A}なんと\\n{1A}しょうこりも無く{1A}おまえたち\\n{1A}生きて帰ることは{1A}許さぬぞ{1B}",
+   "jp_show": "なんと なんと\\n しょうこりも無く おまえたち\\n 生きて帰ることは 許さぬぞ",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_6c4e20663fe7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "おまえたちだけが\\n{1A}ドラゴンを{1A}操れると思ったら\\n{1A}大きな{1A}まちがいよ",
+   "jp_show": "おまえたちだけが\\n ドラゴンを 操れると思ったら\\n 大きな まちがいよ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_d6cf79183302",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "私のもつ{1A}偉大なる\\n{1A}邪悪の力により\\n{1A}目にものを{1A}見せてくれよう{1B}",
+   "jp_show": "私のもつ 偉大なる\\n 邪悪の力により\\n 目にものを 見せてくれよう",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_0f5c8c53c38e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=1",
+   "jp": "邪悪の恐怖を\\n{1A}たっぷりと\\n{1A}味わうがよいわっ{1B}{1B}",
+   "jp_show": "邪悪の恐怖を\\n たっぷりと\\n 味わうがよいわっ",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_b6465d69b2b6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=1",
+   "jp": "ふははははっ{1A}おまえたち\\n{1A}もはや{1A}逃げようも\\n{1A}無いことを{1A}知れ{1B}",
+   "jp_show": "ふははははっ おまえたち\\n もはや 逃げようも\\n 無いことを 知れ",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_66bc02b61789",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "出でよ{1B}{1A}我がしもべ{1B}\\n{1A}我が命に{1A}従う者たちよ{1B}\\n{1A}我が声に目覚め{1A}蘇るのだっ{1B}{1B}",
+   "jp_show": "出でよ 我がしもべ \\n 我が命に 従う者たちよ \\n 我が声に目覚め 蘇るのだっ",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_a80d91325a7c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "ギールさま\\n{1A}エローにて{1A}ございます\\n{1A}二度と再び{1A}遅れは取りませぬ{1B}",
+   "jp_show": "ギールさま\\n エローにて ございます\\n 二度と再び 遅れは取りませぬ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_4cb6e5a8f1eb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=1",
+   "jp": "レッダ{1A}よみがえった{1B}\\n{1A}レッダ{1A}今度こそ\\n{1A}ギールさまのため{1A}ガンバル{1B}",
+   "jp_show": "レッダ よみがえった \\n レッダ 今度こそ\\n ギールさまのため ガンバル",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_aa4b56a536b9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "ぐふふふ{1A}ギールさま\\n{1A}このバーブ{1A}更に力を秘めて\\n{1A}蘇りましたぞ{1B}",
+   "jp_show": "ぐふふふ ギールさま\\n このバーブ 更に力を秘めて\\n 蘇りましたぞ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_4db8909d0840",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "ブール{1A}参上いたしました\\n{1A}今こそ{1A}ギールさまのため\\n{1A}我ら{1A}力を合せ戦いましょうぞ{1B}",
+   "jp_show": "ブール 参上いたしました\\n 今こそ ギールさまのため\\n 我ら 力を合せ戦いましょうぞ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_44fbb5522c69",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "ほほほほ…{1A}ビングでございます\\n{1A}ここな虫けらどもは{1A}我ら\\n{1A}·15·人の邪王に{1A}おまかせあれ{1B}",
+   "jp_show": "ほほほほ… ビングでございます\\n ここな虫けらどもは 我ら\\n [15]人の邪王に おまかせあれ",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_375622b58f14",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "ふふふふ…{1A}·15·人の邪王よ\\n{1A}そなたたちの{1A}真の姿を\\n{1A}現す時が{1A}きたようだ",
+   "jp_show": "ふふふふ… [15]人の邪王よ\\n そなたたちの 真の姿を\\n 現す時が きたようだ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_c97020b4dbce",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "·15·つの力を合せよ{1B}\\n{1A}結集し{1A}·15·体を成せ{1B}\\n{1A}姿を見せよ{1A}我がドラゴンよ{1B}",
+   "jp_show": "[15]つの力を合せよ \\n 結集し [15]体を成せ \\n 姿を見せよ 我がドラゴンよ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_4782c8a63a64",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=59;lines<=1",
+   "jp": "その力{1A}大地を引き裂き\\n{1A}その声{1A}雷鳴の如く天にとどろけ\\n{1A}邪悪のドラゴン{1A}邪黒竜よ{1B}{1B}",
+   "jp_show": "その力 大地を引き裂き\\n その声 雷鳴の如く天にとどろけ\\n 邪悪のドラゴン 邪黒竜よ",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_ab187141d80a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "我を恐れぬ{1A}そやつらをうて{1B}\\n{1A}モンビット族を{1A}滅ぼせ{1B}\\n{1A}それに従う{1A}ドラゴンを倒すのだ{1B}",
+   "jp_show": "我を恐れぬ そやつらをうて \\n モンビット族を 滅ぼせ \\n それに従う ドラゴンを倒すのだ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_75d2c9428eac",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=13;lines<=1",
+   "jp": "行け{1B}{1A}邪黒竜よ{1B}",
+   "jp_show": "行け 邪黒竜よ",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_b6f2e96fd5bd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "ぬぬっぬおおおおーっ{1B}\\n{1A}おまえたち{1A}あくまでも\\n{1A}このギールに{1A}挑むのかぁっ{1B}",
+   "jp_show": "ぬぬっぬおおおおーっ \\n おまえたち あくまでも\\n このギールに 挑むのかぁっ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_3b96c6b9c603",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=1",
+   "jp": "許せぬっ{1B}\\n{1A}許しては{1A}おけぬ{1B}",
+   "jp_show": "許せぬっ \\n 許しては おけぬ",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_d90793cd422a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=25;lines<=1",
+   "jp": "打ち倒し\\n{1A}八ツ裂きに{1A}してくれるわっ{1B}{1B}",
+   "jp_show": "打ち倒し\\n 八ツ裂きに してくれるわっ",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_03a7c838513a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=30",
+   "jp": "＠Ｍたちは\\n平和の神の声に{1A}呼び止められた",
+   "jp_show": "@Mたちは\\n平和の神の声に 呼び止められた",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_4d26260e7657",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "おお{1A}我が意志に{1A}従う者たちよ{1B}\\n{1A}よくぞ{1A}邪悪の帝王ギールを\\n{1A}倒してくれた{1B}",
+   "jp_show": "おお 我が意志に 従う者たちよ \\n よくぞ 邪悪の帝王ギールを\\n 倒してくれた",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_9bf326d6e3a4",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=28",
+   "jp": "ゾは{1A}壊滅した\\n{1A}今{1A}平和はよみがえったのだ{1B}",
+   "jp_show": "ゾは 壊滅した\\n 今 平和はよみがえったのだ",
+   "legacy_len": 35
+  }
+ ]
+}

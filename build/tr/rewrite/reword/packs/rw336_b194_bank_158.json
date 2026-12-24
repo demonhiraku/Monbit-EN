@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw336_b194_bank_158",
+ "source_batch": "b194_bank_158",
+ "scene": "bank_158",
+ "names": "邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; トビー = Toby; ダンダ = Danda; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "772b5b212975d5a2",
+ "rows": [
+  {
+   "unit_id": "u_ec4f7d7eaa66",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1B}\\n右の溶岩を{1A}固めますか？\\n{1A}",
+   "jp_show": "@M様 \\n右の溶岩を 固めますか？\\n",
+   "old_en": "@M, sir.\\n Harden the lava on the right?\\n",
+   "constraints": "max_slot=26;lines<=3",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "27",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_49ee96551590",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1B}\\n左の溶岩を{1A}固めますか？\\n{1A}",
+   "jp_show": "@M様 \\n左の溶岩を 固めますか？\\n",
+   "old_en": "@M, sir.\\n Harden the lava on the left?\\n",
+   "constraints": "max_slot=26;lines<=3",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "27",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26;jp_lines=3"
+   }
+  }
+ ]
+}

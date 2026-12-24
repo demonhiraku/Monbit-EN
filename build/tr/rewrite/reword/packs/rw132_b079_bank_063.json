@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw132_b079_bank_063",
+ "source_batch": "b079_bank_063",
+ "scene": "bank_063",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 邪帝ギール = Gheel; ドクトリ草 = Doctor Grass (short: Doctgrass); 鉄の弓 = Iron Bow (short: IronBW); ペノン = Penon; ヤンプ = Yamp; コクル族 = Kokuru; コンダ族 = Konda; モンビット族 = Monbit",
+ "fingerprint": "cf13261c2d6d3445",
+ "rows": [
+  {
+   "unit_id": "u_c078ca82efd0",
+   "class": "dialogue",
+   "jp": "まったく{1A}うちの人ときたら\\n{1A}何話すにも{1A}女の話だよ\\n{1A}この間も{1A}町のうわさだってね",
+   "jp_show": "まったく うちの人ときたら\\n 何話すにも 女の話だよ\\n この間も 町のうわさだってね",
+   "old_en": "Honestly, my husband talks about nothing\\nbut women, whatever the subject.\\nJust the other day, he was on about town gossip.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "82",
+    "overflow_bytes": "33",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_266865afdde9",
+   "class": "dialogue",
+   "jp": "町にゃ{1A}耳が長くて\\n{1A}若くて{1A}かわいい娘がいるそうだと\\n{1A}くだらないこと{1A}いってたよ{1B}",
+   "jp_show": "町にゃ 耳が長くて\\n 若くて かわいい娘がいるそうだと\\n くだらないこと いってたよ",
+   "old_en": "He was saying there's a girl in town\\nwith long ears, young and cute.\\nWhat nonsense he talks.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "59",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1b2b0a5b7fab",
+   "class": "dialogue",
+   "jp": "耳が長い人間ていや{1A}モンビット族\\n{1A}…でも{1A}みんなギールにねえ{1B}\\n{1A}おや？{1A}あんたも耳が長いんだねえ",
+   "jp_show": "耳が長い人間ていや モンビット族\\n …でも みんなギールにねえ \\n おや？ あんたも耳が長いんだねえ",
+   "old_en": "A long-eared human, no, a Monbit...\\n...but they all serve Gheel now.\\nOh? Your ears are long too, aren't they?",
+   "constraints": "max_slot=58;lines<=1",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "74",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_60ea236e717c",
+   "class": "dialogue",
+   "jp": "やあやあ{1A}なんだい{1A}用かね？\\n{1A}旅の人に話してやれるようなこと…\\n{1A}…そういや{1A}知っとるかね{1B}\\n{1E}東の山をこえると{1A}町があってな\\n{1A}うわさに{1A}聞いたんだが\\n{1A}耳の長い女の子が{1A}いるそうだよ\\n{1E}それがまた{1A}とびきりかわいいとか\\n{1A}一度{1A}見てみてえもんよ{1A}な{1B}\\n{1A}おや？{1A}あんたも耳が長いんだね",
+   "jp_show": "やあやあ なんだい 用かね？\\n 旅の人に話してやれるようなこと…\\n …そういや 知っとるかね \\n{1E}東の山をこえると 町があってな\\n うわさに 聞いたんだが\\n 耳の長い女の子が いるそうだよ\\n{1E}それがまた とびきりかわいいとか\\n 一度 見てみてえもんよ な \\n おや？ あんたも耳が長いんだね",
+   "old_en": "Well, well, what is it? Need something?\\nSomething worth telling a traveler...\\n...Oh, that's right, did you know?\\n{1E}Cross the mountains to the east and there's a town,\\nand I heard a rumor that\\nthere's a long-eared girl there.\\n{1E}And they say she's awfully cute.\\nI'd love to see her once, I would.\\nOh? Your ears are long too, aren't they?",
+   "constraints": "max_slot=165;lines<=1",
+   "fit": {
+    "src": "165",
+    "enc_bytes": "220",
+    "overflow_bytes": "55",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "16",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=165;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2d6593871ffc",
+   "class": "dialogue",
+   "jp": "やあやあ{1A}こんちは{1B}\\n{1A}東へ行くと{1A}森の中に道があってね\\n{1A}湖の島の搭が{1A}見えるんだってさ",
+   "jp_show": "やあやあ こんちは \\n 東へ行くと 森の中に道があってね\\n 湖の島の搭が 見えるんだってさ",
+   "old_en": "Well, well, hello there.\\nGo east and there's a path through the forest,\\nand they say you can see the tower on the lake's island.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "81",
+    "overflow_bytes": "27",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3263ce103f14",
+   "class": "record",
+   "jp": "鉄の弓（てつのゆみ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·13··16·ポイントあがる",
+   "jp_show": "鉄の弓（てつのゆみ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[13][16]ポイントあがる",
+   "old_en": "Iron Bow\\nWhen equipped, raises attack power by [13][16] points\\nagainst both distant and close enemies.",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "66",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  },
+  {
+   "unit_id": "u_c667089c453f",
+   "class": "dialogue",
+   "jp": "＠·10·だね。\\n{1A}どうもありがとう{1B}\\n{1A}",
+   "jp_show": "@[10]だね。\\n どうもありがとう \\n",
+   "old_en": "It's @[10], right?\\nThank you very much.",
+   "constraints": "max_slot=20;lines<=3",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "25",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_26f925eda419",
+   "class": "dialogue",
+   "jp": "川むこうのペノンの村ではね\\n{1A}鉄がくっついちゃう\\n{1A}ふしぎな石が{1A}とれるんだって{1B}",
+   "jp_show": "川むこうのペノンの村ではね\\n 鉄がくっついちゃう\\n ふしぎな石が とれるんだって",
+   "old_en": "In Penon village across the river, they say\\nyou can dig up a strange stone\\nthat makes iron stick to it.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "66",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  }
+ ]
+}

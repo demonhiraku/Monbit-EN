@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw352_b203_bank_182",
+ "source_batch": "b203_bank_182",
+ "scene": "bank_182",
+ "names": "カリアランド = Karialand; 邪王バーブ = Baab; 邪王ビング = Bing; 邪黒竜 = BlkDrg; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "c99a3d74a84f8e9a",
+ "rows": [
+  {
+   "unit_id": "u_4782c8a63a64",
+   "class": "dialogue",
+   "jp": "その力{1A}大地を引き裂き\\n{1A}その声{1A}雷鳴の如く天にとどろけ\\n{1A}邪悪のドラゴン{1A}邪黒竜よ{1B}{1B}",
+   "jp_show": "その力 大地を引き裂き\\n その声 雷鳴の如く天にとどろけ\\n 邪悪のドラゴン 邪黒竜よ",
+   "old_en": "That power tears the earth;\\nthat voice roars like thunder\\nthrough the sky. Evil dragon, BlkDrg!",
+   "constraints": "max_slot=59;lines<=1",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "66",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ab187141d80a",
+   "class": "dialogue",
+   "jp": "我を恐れぬ{1A}そやつらをうて{1B}\\n{1A}モンビット族を{1A}滅ぼせ{1B}\\n{1A}それに従う{1A}ドラゴンを倒すのだ{1B}",
+   "jp_show": "我を恐れぬ そやつらをうて \\n モンビット族を 滅ぼせ \\n それに従う ドラゴンを倒すのだ",
+   "old_en": "Strike down those who do not\\nfear me! Destroy the Monbit!\\nDefeat the dragon that serves them!",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "62",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3b96c6b9c603",
+   "class": "dialogue",
+   "jp": "許せぬっ{1B}\\n{1A}許しては{1A}おけぬ{1B}",
+   "jp_show": "許せぬっ \\n 許しては おけぬ",
+   "old_en": "Unforgivable!\\nI will never forgive this!",
+   "constraints": "max_slot=18;lines<=1",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "29",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d90793cd422a",
+   "class": "dialogue",
+   "jp": "打ち倒し\\n{1A}八ツ裂きに{1A}してくれるわっ{1B}{1B}",
+   "jp_show": "打ち倒し\\n 八ツ裂きに してくれるわっ",
+   "old_en": "I will strike you down\\nand tear you to pieces!",
+   "constraints": "max_slot=25;lines<=1",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "31",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_03a7c838513a",
+   "class": "markerless-plain",
+   "jp": "＠Ｍたちは\\n平和の神の声に{1A}呼び止められた",
+   "jp_show": "@Mたちは\\n平和の神の声に 呼び止められた",
+   "old_en": "@M and the others were\\nstopped by the voice of the\\nGod of Peace.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "43",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_9bf326d6e3a4",
+   "class": "record",
+   "jp": "ゾは{1A}壊滅した\\n{1A}今{1A}平和はよみがえったのだ{1B}",
+   "jp_show": "ゾは 壊滅した\\n 今 平和はよみがえったのだ",
+   "old_en": "Zo was annihilated.\\nPeace has now been restored.",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "32",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  }
+ ]
+}

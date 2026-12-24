@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw105_b065_bank_051",
+ "fingerprint": "f55af9a432b1ae4d",
+ "units": {
+  "u_254588992053": {
+   "old": "@M's\\nWisdom rose by [11].",
+   "new": "@M's\\nWisdom gained [11].",
+   "round": 1
+  },
+  "u_bce324f89e0a": {
+   "old": "@Q's\\nWisdom rose by [11].",
+   "new": "@Q's\\nWisdom gained [11].",
+   "round": 1
+  },
+  "u_a2524e2a5d9e": {
+   "old": "@D's\\nWisdom rose by [11].",
+   "new": "@D's\\nWisdom gained [11].",
+   "round": 1
+  },
+  "u_51ef1cbabd8b": {
+   "old": "@M's\\nStrength rose by [11].",
+   "new": "@M gained\\n[11] Strength.",
+   "round": 2
+  },
+  "u_0c2c04caa9b8": {
+   "old": "@Q's\\nStrength rose by [11].",
+   "new": "@Q gained\\n[11] Strength.",
+   "round": 2
+  },
+  "u_d799b89e83c7": {
+   "old": "The hot spring medicine worked.\\n",
+   "new": "The spring drug worked.\\n",
+   "round": 2
+  },
+  "u_85378d3820a9": {
+   "old": "@D's\\nStrength rose by [11].",
+   "new": "@D's\\nStrength grew [11].",
+   "round": 2
+  },
+  "u_d08dec701af5": {
+   "old": "This is the Toijin village\\n of Kabaro.\\n Folks also call it the hot spring village.",
+   "new": "Kabaro is a Toijin village.\\n It's also the hot spring village.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw213_b125_bank_101",
+ "fingerprint": "721e041f7f0335d3",
+ "units": {
+  "u_aec42a438b6e": {
+   "old": "Then defense rises\\nby [12][10] points.",
+   "new": "Defense gains\\n[12][10] points then.",
+   "round": 2
+  },
+  "u_a741fc40e3c9": {
+   "old": "Some people don't believe it,\\nbut I want to believe in the island\\nwith the beautiful town.",
+   "new": "Some don't believe,\\nbut I want to believe\\nin an isle with a lovely town.",
+   "round": 2
+  },
+  "u_9d8e2051cf59": {
+   "old": "In the lake beyond the mountain\\nbehind here is the town of Eden.",
+   "new": "A lake past the back mountain\\nhas Eden town",
+   "round": 2
+  },
+  "u_95153bfada9a": {
+   "old": "Huh? Weird, your ears are long.\\nAnd isn't the one in back hot?\\nWearing a stuffed animal like that.",
+   "new": "Huh? You've odd long ears.\\nAnd one in back isn't hot?\\nYou're wearing a plushie?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

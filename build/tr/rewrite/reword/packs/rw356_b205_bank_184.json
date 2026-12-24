@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw356_b205_bank_184",
+ "source_batch": "b205_bank_184",
+ "scene": "bank_184",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; ドラズーガ = Drazga; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "25e8de14b1752c15",
+ "rows": [
+  {
+   "unit_id": "u_3e9b7bdd438f",
+   "class": "dialogue",
+   "jp": "だが{1A}世界の危機は変らぬ\\n{1A}邪悪の根源たる{1A}邪帝ギールを倒し\\n{1A}世界に{1A}平和をもたらせねば…",
+   "jp_show": "だが 世界の危機は変らぬ\\n 邪悪の根源たる 邪帝ギールを倒し\\n 世界に 平和をもたらせねば…",
+   "old_en": "But the world's crisis remains unchanged.\\n You must defeat Evil Emperor Gheel, the root of evil,\\n and bring peace to the world...",
+   "constraints": "max_slot=63;lines<=3",
+   "fit": {
+    "src": "63",
+    "enc_bytes": "82",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=63;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ce5ceb5ccf55",
+   "class": "dialogue",
+   "jp": "平和こそは{1A}大切なもの\\n{1A}永遠に{1A}失ってはならぬ\\n{1A}かけがえのないものだ",
+   "jp_show": "平和こそは 大切なもの\\n 永遠に 失ってはならぬ\\n かけがえのないものだ",
+   "old_en": "Peace itself is what is precious,\\n something that must never be lost,\\n an irreplaceable thing.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "59",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  }
+ ]
+}

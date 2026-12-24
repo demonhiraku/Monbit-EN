@@ -1,0 +1,216 @@
+{
+ "batch_id": "b047_bank_036",
+ "scene": "bank_036",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_93194c3dda8f",
+   "jp": "ねっねっねっ お姉さん\\n モンビット族の人じゃない ？\\n"
+  },
+  {
+   "unit_id": "u_e028cd6f4393",
+   "jp": "それじゃ\\n ドラゴンを連れてた お兄ちゃんと\\n お友達なのね"
+  }
+ ],
+ "names": "邪帝ギール = Gheel; ギャダ = Gyada; ダンダの輪 = Danda Ring (short: Danda); ハス舟の種 = Lotus Seed (short: LotusSd); 石像 = Stone Idol (short: Idol); ドイル = Doyle; エーデン = Eden; カバチ = Kabachi; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_ceaac62c1b53",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=28",
+   "jp": "旅の人かい？{1A}よく来たね\\n{1A}ここは{1A}カバチの村だ",
+   "jp_show": "旅の人かい？ よく来たね\\n ここは カバチの村だ",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_c1b891d4dbed",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "村の占い師さんはね\\n{1A}タップという動物を{1A}飼ってるのよ\\n{1A}とても高くジャンプするんだって{1B}",
+   "jp_show": "村の占い師さんはね\\n タップという動物を 飼ってるのよ\\n とても高くジャンプするんだって",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_d6253d69fa70",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=121;lines<=9",
+   "jp": "東にある洞くつにね\\n{1A}とっても恐い{1A}ギャダっていう\\n{1A}化け物が{1A}住んじゃったみたいよ\\n{1E}もしも{1A}洞くつへ行くなら\\n{1A}ダンダの輪を{1A}お持ちなさいな\\n{1A}\\n{1E}深い洞くつの奥から\\n{1A}一瞬にして{1A}地上へ戻れるわよ\\n{1A}",
+   "jp_show": "東にある洞くつにね\\n とっても恐い ギャダっていう\\n 化け物が 住んじゃったみたいよ\\n{1E}もしも 洞くつへ行くなら\\n ダンダの輪を お持ちなさいな\\n \\n{1E}深い洞くつの奥から\\n 一瞬にして 地上へ戻れるわよ\\n",
+   "legacy_len": 167
+  },
+  {
+   "unit_id": "u_1e2f5bdb70fe",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=88;lines<=6",
+   "jp": "あら{1B}{1A}旅の方\\n{1A}お持ちになっているのは\\n{1A}もしかして{1A}石像？\\n{1E}まっ暗な中{1A}よく来れたなんて\\n{1A}ばかにして{1A}ごめんなさい\\n{1A}石像をほこらに{1A}おねがいします",
+   "jp_show": "あら 旅の方\\n お持ちになっているのは\\n もしかして 石像？\\n{1E}まっ暗な中 よく来れたなんて\\n ばかにして ごめんなさい\\n 石像をほこらに おねがいします",
+   "legacy_len": 134
+  },
+  {
+   "unit_id": "u_80e243938a5f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "あら{1B}{1A}旅の方\\n{1A}よく{1A}カバチの村へ\\n{1A}いらっしゃいました{1B}",
+   "jp_show": "あら 旅の方\\n よく カバチの村へ\\n いらっしゃいました",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_c245d6425c21",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "ほんとに{1A}良かったわねえ\\n{1A}エーデンの町もドイルの村も\\n{1A}復興して{1A}お店もできたとか",
+   "jp_show": "ほんとに 良かったわねえ\\n エーデンの町もドイルの村も\\n 復興して お店もできたとか",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_564663c870ef",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "あら{1B}{1A}旅の方\\n{1A}こんな{1A}まっ暗な中\\n{1A}よく{1A}来れたわねえ{1B}",
+   "jp_show": "あら 旅の方\\n こんな まっ暗な中\\n よく 来れたわねえ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_be8e3190ed25",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "よーっ{1A}よーっ{1B}{1A}色男{1B}\\n{1A}ほっぺたによー\\n{1A}口紅が{1A}ついてんぞー{1B}",
+   "jp_show": "よーっ よーっ 色男 \\n ほっぺたによー\\n 口紅が ついてんぞー",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_57ac327d81ab",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=1",
+   "jp": "おい{1A}どうした{1A}さえねえ顔してさ\\n{1A}あんな女の言うこと{1A}気にすんなよ\\n{1A}彼女なんて{1A}誰でも必ずできるさ{1B}",
+   "jp_show": "おい どうした さえねえ顔してさ\\n あんな女の言うこと 気にすんなよ\\n 彼女なんて 誰でも必ずできるさ",
+   "legacy_len": 101
+  },
+  {
+   "unit_id": "u_2d49d4476479",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=1",
+   "jp": "この家の娘にゃ{1A}困ったもんさ\\n{1A}仕事もせんで{1A}鏡とにらめっこ{1B}\\n{1A}世の中が{1A}たいへんだというのにな",
+   "jp_show": "この家の娘にゃ 困ったもんさ\\n 仕事もせんで 鏡とにらめっこ \\n 世の中が たいへんだというのにな",
+   "legacy_len": 85
+  },
+  {
+   "unit_id": "u_bdd667258a38",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "エーデンの東に住む{1A}石男ってのは\\n{1A}ハス舟の種とかいう\\n{1A}珍しいものを{1A}持ってるそうだ",
+   "jp_show": "エーデンの東に住む 石男ってのは\\n ハス舟の種とかいう\\n 珍しいものを 持ってるそうだ",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_569be3b1ee58",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "聞いたこと{1A}あるかい？\\n{1A}東のエーデンの町より{1A}もっと東\\n{1A}岩山の石男が{1A}旅に出たってな",
+   "jp_show": "聞いたこと あるかい？\\n 東のエーデンの町より もっと東\\n 岩山の石男が 旅に出たってな",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_d287b6023872",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "聞いたこと{1A}あるかい？\\n{1A}東のエーデンの町より{1A}もっと東\\n{1A}岩山に石男ってのがいるそうだな",
+   "jp_show": "聞いたこと あるかい？\\n 東のエーデンの町より もっと東\\n 岩山に石男ってのがいるそうだな",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_3a83178d6b44",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "村の占い師さんは\\n{1A}光を使って\\n{1A}占いをするそうだぜ",
+   "jp_show": "村の占い師さんは\\n 光を使って\\n 占いをするそうだぜ",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_4a5d3042cf63",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "海がすっかり{1A}汚れちまった{1B}\\n{1A}これも{1A}きっとギールのせいさ{1B}\\n{1A}おまけに光まで…なんてことだ",
+   "jp_show": "海がすっかり 汚れちまった \\n これも きっとギールのせいさ \\n おまけに光まで…なんてことだ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_47739c570726",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=12",
+   "jp": "クルッ{1A}クク{1A}クルックー",
+   "jp_show": "クルッ クク クルックー",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_603acc3a4321",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "南の山の向うにね\\n{1A}光にあたると{1A}キラキラ輝く\\n{1A}岩場が{1A}ある",
+   "jp_show": "南の山の向うにね\\n 光にあたると キラキラ輝く\\n 岩場が ある",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_e94e322c4fc2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "ぼく{1A}見たんだ\\n{1A}石像をもった化け物が\\n{1A}東の洞くつへ行くのを",
+   "jp_show": "ぼく 見たんだ\\n 石像をもった化け物が\\n 東の洞くつへ行くのを",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_39528b0a71ab",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=2",
+   "jp": "ねっ{1B}ねっ{1B}ねっ{1B}\\n{1A}私って{1A}きれいでしょっ{1B}",
+   "jp_show": "ねっ ねっ ねっ \\n 私って きれいでしょっ",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_95182cc2bfb4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "まあ{1B}{1A}あなたって\\n{1A}正直で{1A}かわいいわね{1B}\\n{1A}キスしてあげちゃうわ{1A}ちゅっ{1B}",
+   "jp_show": "まあ あなたって\\n 正直で かわいいわね \\n キスしてあげちゃうわ ちゅっ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_6ded55d44216",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "まあ{1B}{1A}あなたって\\n{1A}かわいげのない子\\n{1A}彼女なんて{1A}できないからね{1B}",
+   "jp_show": "まあ あなたって\\n かわいげのない子\\n 彼女なんて できないからね",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_f16cf04c61cc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=1",
+   "jp": "やだわ{1A}こんな闇の世界は{1B}\\n{1A}私って{1A}こんなに美しくしてるのに\\n{1A}誰も{1A}気付いてくれないんだもの{1B}",
+   "jp_show": "やだわ こんな闇の世界は \\n 私って こんなに美しくしてるのに\\n 誰も 気付いてくれないんだもの",
+   "legacy_len": 84
+  }
+ ]
+}

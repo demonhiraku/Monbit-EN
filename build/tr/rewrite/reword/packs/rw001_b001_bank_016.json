@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw001_b001_bank_016",
+ "source_batch": "b001_bank_016",
+ "scene": "bank_016",
+ "names": "(none)",
+ "fingerprint": "e7c7cec463ef749e",
+ "rows": [
+  {
+   "unit_id": "u_f2a4d138d222",
+   "class": "markerless-plain",
+   "jp": "＠Ｄに乗り{1A}まい上がった",
+   "jp_show": "@Dに乗り まい上がった",
+   "old_en": "@D got on and soared up.",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "19",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_1200a4b82729",
+   "class": "markerless-plain",
+   "jp": "聖竜＠Ｄは\\n大いなる翼を{1A}はばたかせた",
+   "jp_show": "聖竜@Dは\\n大いなる翼を はばたかせた",
+   "old_en": "The holy dragon @D\\nbeat its great wings.",
+   "constraints": "max_slot=26",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "28",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "147",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26"
+   }
+  },
+  {
+   "unit_id": "u_a7c500917ea0",
+   "class": "markerless-plain",
+   "jp": "今は{1A}使えない",
+   "jp_show": "今は 使えない",
+   "old_en": "Can't use it now.",
+   "constraints": "max_slot=10",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "11",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "109",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=10"
+   }
+  },
+  {
+   "unit_id": "u_1d0ba1fdb80a",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\nむだなことを{1A}してしまった",
+   "jp_show": "@[10]は\\nむだなことを してしまった",
+   "old_en": "@[10]\\ndid something pointless.",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "20",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  },
+  {
+   "unit_id": "u_297917e0033c",
+   "class": "markerless-plain",
+   "jp": "＠·10·の{1A}道具袋から\\n＠·11·をすてた",
+   "jp_show": "@[10]の 道具袋から\\n@[11]をすてた",
+   "old_en": "Threw away @[11]\\nfrom @[10]'s item bag.",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "25",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  }
+ ]
+}

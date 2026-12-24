@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw235_b136_bank_107",
+ "source_batch": "b136_bank_107",
+ "scene": "bank_107",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; カリアランド = Karialand; シーアランド = Sealand; 邪帝ギール = Gheel; アイスボンバ = Ice Bomber (short: IceBomb); キクージ = Kikuji; ウルバ = Ulba; ウタル = Utal; 大神官 = Great Priest; ポッポ族 = Poppo",
+ "fingerprint": "b5ea37aed6c8ad7a",
+ "rows": [
+  {
+   "unit_id": "u_79246a8018e8",
+   "class": "dialogue",
+   "jp": "あら{1A}お仲間が前に立ってたのね\\n{1A}もう·11·度{1A}ごらんになります？\\n{1A}",
+   "jp_show": "あら お仲間が前に立ってたのね\\n もう[11]度 ごらんになります？\\n",
+   "old_en": "Oh, your friend was standing in front of it.\\nWant to look [11] more time?",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "46",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b03e2aad329f",
+   "class": "markerless-plain",
+   "jp": "しかし{1A}＠·10·は\\n望遠鏡の{1A}料金が無かったので\\n見ることが{1A}できなかった",
+   "jp_show": "しかし @[10]は\\n望遠鏡の 料金が無かったので\\n見ることが できなかった",
+   "old_en": "However, @[10] didn't have the telescope's fee,\\nso couldn't look through it.",
+   "constraints": "max_slot=44",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "52",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44"
+   }
+  },
+  {
+   "unit_id": "u_0dc10f7faf09",
+   "class": "dialogue",
+   "jp": "カリアランドの近くにな\\n{1A}小さなお城のある国が{1A}あってな\\n{1A}なんと{1A}そこの王女さまがな…\\n{1E}邪悪の者の呪いでな\\n{1A}黒いネコに{1A}されてしまったんだと\\n{1A}王様は{1A}悲しみにくれとるとさ",
+   "jp_show": "カリアランドの近くにな\\n 小さなお城のある国が あってな\\n なんと そこの王女さまがな…\\n{1E}邪悪の者の呪いでな\\n 黒いネコに されてしまったんだと\\n 王様は 悲しみにくれとるとさ",
+   "old_en": "Near Karialand is a country with a small castle,\\nand its princess, wouldn't you know...\\n{1E}By the evil one's curse, she was turned into a black cat.\\nThe king is beside himself with grief.",
+   "constraints": "max_slot=104;lines<=6",
+   "fit": {
+    "src": "104",
+    "enc_bytes": "117",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=104;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_e99847035333",
+   "class": "dialogue",
+   "jp": "旅先で{1A}邪悪の者が\\n{1A}シーアランドの西側の北にある\\n{1A}·13·軒家へ{1A}行くのを見たぞ\\n{1E}\\nそれも{1A}·11·人の男を連れてな\\n{1A}キクージさんに{1A}似ていたが\\n{1A}誰か{1A}助けに行ってやらんと…",
+   "jp_show": "旅先で 邪悪の者が\\n シーアランドの西側の北にある\\n [13]軒家へ 行くのを見たぞ\\n{1E}\\nそれも [11]人の男を連れてな\\n キクージさんに 似ていたが\\n 誰か 助けに行ってやらんと…",
+   "old_en": "On my travels, I saw the evil one go to the house\\n[13] doors in, north of Sealand's west side.\\n{1E}\\nHe was leading [11] men, too.\\nHe looked like Kikuji. Someone ought to go rescue him...",
+   "constraints": "max_slot=105;lines<=7",
+   "fit": {
+    "src": "105",
+    "enc_bytes": "118",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "9",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=105;jp_lines=7"
+   }
+  },
+  {
+   "unit_id": "u_083ea6875583",
+   "class": "dialogue",
+   "jp": "あんたも{1A}聞いたことはないかな？\\n{1A}どこぞに{1A}ユートピアの島があると\\n{1A}ワシは{1A}クサイと見とるんじゃが…",
+   "jp_show": "あんたも 聞いたことはないかな？\\n どこぞに ユートピアの島があると\\n ワシは クサイと見とるんじゃが…",
+   "old_en": "Have you heard it too? That there's a Utopia island somewhere.\\nI reckon it's fishy, though...",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "59",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_784c5edf7b9f",
+   "class": "dialogue",
+   "jp": "その妖星の光を浴びたもんで\\n{1A}あの邪帝ギールの{1A}邪悪の気が\\n{1A}強大に{1A}なってしまったんでしょ{1B}",
+   "jp_show": "その妖星の光を浴びたもんで\\n あの邪帝ギールの 邪悪の気が\\n 強大に なってしまったんでしょ",
+   "old_en": "Because he bathed in that evil star's light, the Evil Emperor Gheel's evil power grew mighty, right?",
+   "constraints": "max_slot=58;lines<=1",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "64",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=58;jp_lines=1"
+   }
+  }
+ ]
+}

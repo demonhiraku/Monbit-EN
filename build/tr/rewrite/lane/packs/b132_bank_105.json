@@ -1,0 +1,180 @@
+{
+ "batch_id": "b132_bank_105",
+ "scene": "bank_105",
+ "prev": [],
+ "next": [],
+ "names": "アメリランド = Amerirand; オースランド = Ausland; カリアランド = Karialand; 邪王ブール = Buul; 邪帝ギール = Gheel; シーラミック = Sheeramic; フープの玉 = Hoop Gem; ムラサキ真珠 = Purple Pearl (short: PurPearl); ダオカン = Daokan; カプル = Kaple; ロールック = Rolook; タリア = Talia; トレーク = Trek; ポコ族 = Poko",
+ "rows": [
+  {
+   "unit_id": "u_1ad49fdabf95",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=10",
+   "jp": "ぢ·12·うロケはチ{1A}？け",
+   "jp_show": "ぢ[12]うロケはチ ？け",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_1b55b9502b62",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "いい{1A}おひよりですねー\\n{1A}よく{1A}カプルの村まで来ましたね\\n{1A}私達{1A}ポコ族の村に{1A}ようこそ{1B}",
+   "jp_show": "いい おひよりですねー\\n よく カプルの村まで来ましたね\\n 私達 ポコ族の村に ようこそ",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_adfaebeed6e6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "ひえー{1A}この寒い中\\n{1A}よく{1A}カプルの村まで来ましたねえ\\n{1A}私達{1A}ポコ族の村に{1A}ようこそ{1B}",
+   "jp_show": "ひえー この寒い中\\n よく カプルの村まで来ましたねえ\\n 私達 ポコ族の村に ようこそ",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_5964e70c5de7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "邪王ブールを{1A}どなたかが\\n{1A}やっつけてくれたらしいのだが\\n{1A}なんて勇かんな人も{1A}いたもんだ{1B}",
+   "jp_show": "邪王ブールを どなたかが\\n やっつけてくれたらしいのだが\\n なんて勇かんな人も いたもんだ",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_973ca09e4a1a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "前は{1A}氷山など無かったんだぜ\\n{1A}だから{1A}北にあるロールックの町へ\\n{1A}買い出しにも{1A}行けたんだがね",
+   "jp_show": "前は 氷山など無かったんだぜ\\n だから 北にあるロールックの町へ\\n 買い出しにも 行けたんだがね",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_ebf70920d452",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=98;lines<=6",
+   "jp": "知っとったかい？{1A}トンネルをさ\\n{1A}このアメリランドと{1A}となりの\\n{1A}オースランドとの間に{1A}あるんだ\\n{1E}この海のトンネルを{1A}くぐればよ\\n{1A}アメリランドの東へまわるにゃ\\n{1A}とても近いはずだぜ{1B}",
+   "jp_show": "知っとったかい？ トンネルをさ\\n このアメリランドと となりの\\n オースランドとの間に あるんだ\\n{1E}この海のトンネルを くぐればよ\\n アメリランドの東へまわるにゃ\\n とても近いはずだぜ",
+   "legacy_len": 142
+  },
+  {
+   "unit_id": "u_7cfa99b4ad47",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "カリアランドの近くに\\n{1A}小さなお城のある国が{1A}あるそうよ\\n{1A}行ってみたことあるの？",
+   "jp_show": "カリアランドの近くに\\n 小さなお城のある国が あるそうよ\\n 行ってみたことあるの？",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_c4083287d610",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "氷山が{1A}大陸を囲んどった時は\\n{1A}道もなくて{1A}えらい苦労したぜ\\n{1A}暖かくなって{1A}よかったよなあ",
+   "jp_show": "氷山が 大陸を囲んどった時は\\n 道もなくて えらい苦労したぜ\\n 暖かくなって よかったよなあ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_9b429f1e534d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "トレークの村じゃ{1A}氷山を砕いて\\n{1A}なんとか道を{1A}開こうと\\n{1A}ダオカンさんが{1A}頑張っとるそうだ",
+   "jp_show": "トレークの村じゃ 氷山を砕いて\\n なんとか道を 開こうと\\n ダオカンさんが 頑張っとるそうだ",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_3075b22bef84",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "あたいの{1A}毛糸のパンツ\\n{1A}かわいいでしょん{1B}？\\n{1A}母ちゃんが{1A}あんでくれたんよ{1B}",
+   "jp_show": "あたいの 毛糸のパンツ\\n かわいいでしょん ？\\n 母ちゃんが あんでくれたんよ",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_7875a7cd53fe",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "邪帝ギールは{1A}海や島にまで\\n{1A}邪悪の軍団を{1A}送ってるらしいぞ\\n{1A}シーラミックとかが頭らしいな{1B}",
+   "jp_show": "邪帝ギールは 海や島にまで\\n 邪悪の軍団を 送ってるらしいぞ\\n シーラミックとかが頭らしいな",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_b52706348fcf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=104;lines<=6",
+   "jp": "遠くの海のどこかの{1A}ある島には\\n{1A}とても言葉には{1A}つくせない\\n{1A}すてきな島が{1A}あるんですってね\\n{1E}その島へ近づくと\\n{1A}どこからともなく{1A}とても美しい\\n{1A}歌声が{1A}聞こえてくるといいますわ",
+   "jp_show": "遠くの海のどこかの ある島には\\n とても言葉には つくせない\\n すてきな島が あるんですってね\\n{1E}その島へ近づくと\\n どこからともなく とても美しい\\n 歌声が 聞こえてくるといいますわ",
+   "legacy_len": 108
+  },
+  {
+   "unit_id": "u_aa8380634e80",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "わーい{1B}{1A}わーい{1B}\\n{1A}うれしいな{1A}うれしいなったら\\n{1A}うれしいな{1A}暖くなってよかったな",
+   "jp_show": "わーい わーい \\n うれしいな うれしいなったら\\n うれしいな 暖くなってよかったな",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_ee632476f013",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "外は{1A}氷の世界で{1A}めちゃ寒いけど\\n{1A}ぼくらの穴ぽこの家の中は\\n{1A}とっても{1A}暖いんだよん",
+   "jp_show": "外は 氷の世界で めちゃ寒いけど\\n ぼくらの穴ぽこの家の中は\\n とっても 暖いんだよん",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_36035fa2cdc1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "どうしたわけか{1A}暖くなりましての\\n{1A}氷も溶けちまいましたんじゃ\\n{1A}おかげで{1A}風邪もなおりましたわい",
+   "jp_show": "どうしたわけか 暖くなりましての\\n 氷も溶けちまいましたんじゃ\\n おかげで 風邪もなおりましたわい",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_2afb43410382",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=95;lines<=6",
+   "jp": "ゴホ{1A}ゴホッ{1A}ゴホン\\n{1A}あ{1A}失礼しましたですじゃ\\n{1A}ちと{1A}風邪をひきましての{1A}ゴホ\\n{1E}前は{1A}こんなに寒いことは\\n{1A}ありませんでしたんじゃがの\\n{1A}いったい{1A}どうなっちまったのか…",
+   "jp_show": "ゴホ ゴホッ ゴホン\\n あ 失礼しましたですじゃ\\n ちと 風邪をひきましての ゴホ\\n{1E}前は こんなに寒いことは\\n ありませんでしたんじゃがの\\n いったい どうなっちまったのか…",
+   "legacy_len": 134
+  },
+  {
+   "unit_id": "u_4e0c439a12cb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=118;lines<=6",
+   "jp": "おいら{1A}以前に{1A}海の島でな\\n{1A}フープの玉も持たずに{1A}旅に出てよ\\n{1A}家に帰えれねえっていう兵士をな\\n{1E}助けてやったことがあるでよ\\n{1A}兵士のくせに{1A}泣きべそかいててな\\n{1A}タリアの村の者だとか{1A}言ってたぜ",
+   "jp_show": "おいら 以前に 海の島でな\\n フープの玉も持たずに 旅に出てよ\\n 家に帰えれねえっていう兵士をな\\n{1E}助けてやったことがあるでよ\\n 兵士のくせに 泣きべそかいててな\\n タリアの村の者だとか 言ってたぜ",
+   "legacy_len": 160
+  },
+  {
+   "unit_id": "u_43ffb5766485",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=59;lines<=3",
+   "jp": "東にある大陸は{1A}オースランドじゃ\\n{1A}南へ下ると{1A}大きな湾があってな\\n{1A}そこの島ではな……オッホン{1B}",
+   "jp_show": "東にある大陸は オースランドじゃ\\n 南へ下ると 大きな湾があってな\\n そこの島ではな……オッホン",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_5d73a8be2492",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "なんと{1A}あの珍しい\\n{1A}ムラサキ真珠が{1A}ある{1B}\\n{1A}かもしれないんじゃとよ{1A}ムホホッ",
+   "jp_show": "なんと あの珍しい\\n ムラサキ真珠が ある \\n かもしれないんじゃとよ ムホホッ",
+   "legacy_len": 55
+  }
+ ]
+}

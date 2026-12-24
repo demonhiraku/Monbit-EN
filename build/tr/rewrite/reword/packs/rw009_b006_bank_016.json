@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw009_b006_bank_016",
+ "source_batch": "b006_bank_016",
+ "scene": "bank_016",
+ "names": "(none)",
+ "fingerprint": "4ee18433efef18c0",
+ "rows": [
+  {
+   "unit_id": "u_f60eb9a6f80e",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近い敵·11·匹に{1A}·12··15··10·ポイント前後\\n遠くの敵全員に{1A}·11··12··15·ポイント前後の\\n＠·12·貫光の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近い敵[11]匹に [12][15][10]ポイント前後\\n遠くの敵全員に [11][12][15]ポイント前後の\\n@[12]貫光の魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nAbout [12][15][10] points to [11] nearby enemies\\nAbout [11][12][15] points to all distant enemies\\n@[12] piercing light magic",
+   "constraints": "max_slot=80",
+   "fit": {
+    "src": "80",
+    "enc_bytes": "87",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=80"
+   }
+  },
+  {
+   "unit_id": "u_e554ae7359b6",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近くの全敵に{1A}·18··15·ポイント前後の\\n＠·12·真空斬りの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近くの全敵に [18][15]ポイント前後の\\n@[12]真空斬りの魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nAbout [18][15] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "constraints": "max_slot=58",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "60",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "134",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58"
+   }
+  },
+  {
+   "unit_id": "u_ed7c0cfbca1a",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近くの全敵に{1A}·11··13··15·ポイント前後の\\n＠·12·真空斬りの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近くの全敵に [11][13][15]ポイント前後の\\n@[12]真空斬りの魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nAbout [11][13][15] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "constraints": "max_slot=59",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "61",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "134",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59"
+   }
+  },
+  {
+   "unit_id": "u_2e1b1701d8b7",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n遠くにいて{1A}近づく気配のない\\n敵·11·匹を{1A}近くへおびき寄せる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n遠くにいて 近づく気配のない\\n敵[11]匹を 近くへおびき寄せる魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nLures [11] distant enemies that show no sign of approaching closer to you",
+   "constraints": "max_slot=62",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "65",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62"
+   }
+  },
+  {
+   "unit_id": "u_1ad39575a97d",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近くの全敵に{1A}·11··19··10·ポイント前後の\\n＠·12·真空斬りの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近くの全敵に [11][19][10]ポイント前後の\\n@[12]真空斬りの魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "constraints": "max_slot=59",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "61",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "134",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59"
+   }
+  },
+  {
+   "unit_id": "u_8617f7fee127",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n戦いの間{1A}仲間·11·人の攻撃力を\\n·12·倍に高める魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n戦いの間 仲間[11]人の攻撃力を\\n[12]倍に高める魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nRaises the attack power of [11] party members to [12] times for the battle",
+   "constraints": "max_slot=56",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "63",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56"
+   }
+  },
+  {
+   "unit_id": "u_6dc0b8fd9c29",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n·11·人の体を{1A}光のミラーが包み{1A}敵の\\n魔法攻撃をそのまま{1A}はね返す魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n[11]人の体を 光のミラーが包み 敵の\\n魔法攻撃をそのまま はね返す魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nWraps [11] people in a mirror of light that reflects enemy magic attacks right back",
+   "constraints": "max_slot=67",
+   "fit": {
+    "src": "67",
+    "enc_bytes": "71",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=67"
+   }
+  },
+  {
+   "unit_id": "u_32a314c718e0",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵の魔法攻撃から{1A}仲間全員を守る\\nシャボンを作り出す魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵の魔法攻撃から 仲間全員を守る\\nシャボンを作り出す魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nCreates a bubble protecting all party members from enemy magic attacks",
+   "constraints": "max_slot=63",
+   "fit": {
+    "src": "63",
+    "enc_bytes": "67",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=63"
+   }
+  }
+ ]
+}

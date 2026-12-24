@@ -1,0 +1,162 @@
+{
+ "batch_id": "b194_bank_158",
+ "scene": "bank_158",
+ "prev": [],
+ "next": [],
+ "names": "邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; トビー = Toby; ダンダ = Danda; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_d4e098fe41f9",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=46",
+   "jp": "ブフフ{1A}エロー倒した{1A}おまえか？\\n{1A}おやじのあだ討ち{1A}来たか？\\n{1A}ブフッ{1A}ブホホホホッ",
+   "jp_show": "ブフフ エロー倒した おまえか？\\n おやじのあだ討ち 来たか？\\n ブフッ ブホホホホッ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_84fa6cacce69",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "わしら{1A}奪った{1A}あの\\n{1A}カリアの印{1A}取り返したいか？\\n{1A}ブホッホッホ",
+   "jp_show": "わしら 奪った あの\\n カリアの印 取り返したいか？\\n ブホッホッホ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_311b8e945791",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "おまえ{1A}ここ来たのまちがい\\n{1A}わし{1A}邪王レッダ\\n{1A}ブホッ{1A}ブホホッ",
+   "jp_show": "おまえ ここ来たのまちがい\\n わし 邪王レッダ\\n ブホッ ブホホッ",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_5a01c3a96fc5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "エロー弱い{1B}{1A}レッダ強い{1B}\\n{1A}わかる{1A}か{1B}？{1A}ブフフフフッ\\n{1A}おまえ{1A}黒コゲね{1A}覚悟しろ{1B}",
+   "jp_show": "エロー弱い レッダ強い \\n わかる か ？ ブフフフフッ\\n おまえ 黒コゲね 覚悟しろ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_d35f80c3cc9b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=59",
+   "jp": "モンビットの印の輪が\\n光りかがやいた{1B}\\n{1A}\\nカリアの印は{1A}みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "jp_show": "モンビットの印の輪が\\n光りかがやいた \\n \\nカリアの印は みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "legacy_len": 87
+  },
+  {
+   "unit_id": "u_159a0a1f21e4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "＠·10·は\\nカリアの印を\\n手に入れた",
+   "jp_show": "@[10]は\\nカリアの印を\\n手に入れた",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_204428ac7d10",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "ふふふ…{1A}私だ{1A}ギールだよ{1B}\\n{1A}なかなか{1A}おもしろかったよ\\n{1A}さすがは{1A}大神官の血を引く者…",
+   "jp_show": "ふふふ… 私だ ギールだよ \\n なかなか おもしろかったよ\\n さすがは 大神官の血を引く者…",
+   "legacy_len": 87
+  },
+  {
+   "unit_id": "u_1c8f4eabdce8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "と{1A}いうところか…ははははは{1B}\\n{1A}どこまで{1A}その元気がつづくやら\\n{1A}せいぜい旅を{1A}楽しむことだな",
+   "jp_show": "と いうところか…ははははは \\n どこまで その元気がつづくやら\\n せいぜい旅を 楽しむことだな",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_f57e98635266",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "長く{1A}そしてつらい旅をな…\\n{1A}ふふふ{1A}ふふ\\n{1A}ふははははは…",
+   "jp_show": "長く そしてつらい旅をな…\\n ふふふ ふふ\\n ふははははは…",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_2a134c3d93b3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=60",
+   "jp": "トビーが{1A}話しかけてきた{1B}\\n{1A}\\n{1A}\\n",
+   "jp_show": "トビーが 話しかけてきた \\n \\n \\n",
+   "legacy_len": 18
+  },
+  {
+   "unit_id": "u_73ca210b2b58",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=7",
+   "jp": "＠Ｍどの{1B}\\n{1A}一刻も早く\\n{1A}外に出ましょう{1B}\\n{1E}\\nダンダ{1B}{1B}\\n{1A}\\n{1A}",
+   "jp_show": "@Mどの \\n 一刻も早く\\n 外に出ましょう \\n{1E}\\nダンダ \\n \\n",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_63fbd58cc2ba",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=3",
+   "jp": "＠Ｍ様{1B}\\n上の溶岩を{1A}固めますか？\\n{1A}",
+   "jp_show": "@M様 \\n上の溶岩を 固めますか？\\n",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_d1e954b850bf",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "そうですか\\nお役に立てませんで…\\n{1A}",
+   "jp_show": "そうですか\\nお役に立てませんで…\\n",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_2ee26a7408d0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=3",
+   "jp": "＠Ｍ様{1B}\\n下の溶岩を{1A}固めますか？\\n{1A}",
+   "jp_show": "@M様 \\n下の溶岩を 固めますか？\\n",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_ec4f7d7eaa66",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=3",
+   "jp": "＠Ｍ様{1B}\\n右の溶岩を{1A}固めますか？\\n{1A}",
+   "jp_show": "@M様 \\n右の溶岩を 固めますか？\\n",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_49ee96551590",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=3",
+   "jp": "＠Ｍ様{1B}\\n左の溶岩を{1A}固めますか？\\n{1A}",
+   "jp_show": "@M様 \\n左の溶岩を 固めますか？\\n",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_fbdc7a6bd643",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=15",
+   "jp": "しかし{1A}仲間はこなかった{1B}",
+   "jp_show": "しかし 仲間はこなかった",
+   "legacy_len": 24
+  }
+ ]
+}

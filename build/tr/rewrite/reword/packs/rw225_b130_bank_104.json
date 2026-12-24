@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw225_b130_bank_104",
+ "source_batch": "b130_bank_104",
+ "scene": "bank_104",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; アイスボンバ = Ice Bomber (short: IceBomb); 強力ハンマー = Power Hammer (short: PwrHamr); 星の髪飾り = Star Hairpin (short: Star Pin); 星の盾 = Star Shield (short: StarSH); ダオカン = Daokan; セイドン = Seidon; カプル = Kaple; ロールック = Rolook; ターラ = Tara; トレーク = Trek; ゼルス = Zelus; ポコ族 = Poko",
+ "fingerprint": "4c9215eed80872f9",
+ "rows": [
+  {
+   "unit_id": "u_369c5639ee52",
+   "class": "dialogue",
+   "jp": "この間まで{1A}氷の山がかこむ\\n{1A}寒々とした大陸だったなんて\\n{1A}ウソのようだよ{1B}",
+   "jp_show": "この間まで 氷の山がかこむ\\n 寒々とした大陸だったなんて\\n ウソのようだよ",
+   "old_en": "That until recently this was a frigid continent\\n surrounded by mountains of ice...\\n It's hard to believe.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "68",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_833e99901af9",
+   "class": "dialogue",
+   "jp": "氷の山のために\\n{1A}北にある{1A}ターラの村へ\\n{1A}行けなくなっちまったんだ…\\n{1E}いったい{1A}どこから\\n{1A}アメリランドの内陸へ\\n{1A}入って行けばいいんだろうな？",
+   "jp_show": "氷の山のために\\n 北にある ターラの村へ\\n 行けなくなっちまったんだ…\\n{1E}いったい どこから\\n アメリランドの内陸へ\\n 入って行けばいいんだろうな？",
+   "old_en": "Because of the mountains of ice,\\n we can't get to Tara Village\\n in the north anymore...\\n{1E}Just where should we go\\n to get into the interior of Amerirand, I wonder?",
+   "constraints": "max_slot=84;lines<=6",
+   "fit": {
+    "src": "84",
+    "enc_bytes": "106",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=84;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_453f4c2f6e00",
+   "class": "dialogue",
+   "jp": "アメリランドの\\n{1A}西の入江には\\n{1A}トレークの村が{1A}ありますわ\\n{1E}そこには{1A}ダオカンさんという\\n{1A}アイスボンバを{1A}使いこなす\\n{1A}名人が{1A}住んでるそうね{1B}",
+   "jp_show": "アメリランドの\\n 西の入江には\\n トレークの村が ありますわ\\n{1E}そこには ダオカンさんという\\n アイスボンバを 使いこなす\\n 名人が 住んでるそうね",
+   "old_en": "In the western inlet of Amerirand,\\n there is Trek Village.\\n{1E}I hear that there lives a master named Daokan\\n who wields Ice Bomber with skill.",
+   "constraints": "max_slot=83;lines<=6",
+   "fit": {
+    "src": "83",
+    "enc_bytes": "89",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=83;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_a330c46dbedf",
+   "class": "dialogue",
+   "jp": "ほかに\\n{1A}買うものがあるかい？\\n",
+   "jp_show": "ほかに\\n 買うものがあるかい？\\n",
+   "old_en": "Anything else\\nyou'd like to buy?\\n",
+   "constraints": "max_slot=17;lines<=3",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "21",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=3"
+   }
+  }
+ ]
+}

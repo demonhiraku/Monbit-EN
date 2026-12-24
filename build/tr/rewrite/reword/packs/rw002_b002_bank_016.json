@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw002_b002_bank_016",
+ "source_batch": "b002_bank_016",
+ "scene": "bank_016",
+ "names": "マスーラ = Masura",
+ "fingerprint": "d72557cb4228a6c2",
+ "rows": [
+  {
+   "unit_id": "u_44d5a0a0003c",
+   "class": "markerless-plain",
+   "jp": "＠·11·が落ちていた",
+   "jp_show": "@[11]が落ちていた",
+   "old_en": "@[11] was lying there.",
+   "constraints": "max_slot=10",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "13",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "118",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=10"
+   }
+  },
+  {
+   "unit_id": "u_ff47b0bf83b5",
+   "class": "markerless-plain",
+   "jp": "＠·10·の道具袋から\\n＠·12·をすてた",
+   "jp_show": "@[10]の道具袋から\\n@[12]をすてた",
+   "old_en": "Threw @[12] from @[10]'s item bag.",
+   "constraints": "max_slot=21",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "22",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21"
+   }
+  },
+  {
+   "unit_id": "u_80b28f605595",
+   "class": "markerless-plain",
+   "jp": "＠·12·はすてることが\\nできません",
+   "jp_show": "@[12]はすてることが\\nできません",
+   "old_en": "@[12] can't be thrown away.",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "18",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "147",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_a2c0e719eb7f",
+   "class": "record",
+   "jp": "ブタになってしまったので\\n何も{1A}することが{1A}できない{1B}",
+   "jp_show": "ブタになってしまったので\\n何も することが できない",
+   "old_en": "You've turned into a pig,\\nso you can't do anything.",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "33",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  },
+  {
+   "unit_id": "u_7eff326338ed",
+   "class": "markerless-plain",
+   "jp": "今は{1A}つかえない",
+   "jp_show": "今は つかえない",
+   "old_en": "Can't use it now.",
+   "constraints": "max_slot=9",
+   "fit": {
+    "src": "9",
+    "enc_bytes": "11",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "106",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=9"
+   }
+  },
+  {
+   "unit_id": "u_6189dc822b0e",
+   "class": "markerless-plain",
+   "jp": "＠·12·のＨＰが＠·13·回復した",
+   "jp_show": "@[12]のＨＰが@[13]回復した",
+   "old_en": "@[12]'s HP recovered by @[13].",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "21",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "110",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  },
+  {
+   "unit_id": "u_25cd801ee0bd",
+   "class": "markerless-plain",
+   "jp": "＠·12·の毒が消えた",
+   "jp_show": "@[12]の毒が消えた",
+   "old_en": "@[12]'s poison is gone.",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "15",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_01884905d29c",
+   "class": "markerless-plain",
+   "jp": "＠·12·のＭＰが＠·13·回復した",
+   "jp_show": "@[12]のＭＰが@[13]回復した",
+   "old_en": "@[12]'s MP recovered by @[13].",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "21",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "110",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw294_b168_bank_120",
+ "fingerprint": "da7b66014647e3ea",
+ "units": {
+  "u_f0f7313cbee5": {
+   "old": "Sniff sniff, oink?",
+   "new": "Sniff oink?",
+   "round": 1
+  },
+  "u_1111a3175689": {
+   "old": "Piggy, piggy!",
+   "new": "Piggy pig",
+   "round": 1
+  },
+  "u_0691fab046c2": {
+   "old": "I intend to turn every last one of the monsters\\n ravaging the village\\n into pigs.",
+   "new": "I intend to turn all the monsters\\n ravaging the village\\n into pigs.",
+   "round": 1
+  },
+  "u_c7e00a6a83f2": {
+   "old": "Hngo, hngogo!",
+   "new": "Hng hngog",
+   "round": 2
+  },
+  "u_4e35db09c970": {
+   "old": "Grunt grunt hff!",
+   "new": "Huff hff",
+   "round": 2
+  },
+  "u_d5c6e9aee0aa": {
+   "old": "With the medicine I made,\\n I turned all the evil monsters\\n ravaging the village into pigs.\\n{1E}Only, they're oinking and oinking\\n all over the place,\\n and it's so noisy I can't stand it.",
+   "new": "My medicine turned every evil\\n monster ravaging the village\\n into a pig.\\n{1E}But they oink and oink\\n all over, so noisy\\n I can't stand it.",
+   "round": 2
+  },
+  "u_032e26b30569": {
+   "old": "Sorry about what happened to you,\\n but thanks to you, the experiment was a huge success.",
+   "new": "Sorry to both; your aid made\\n the test a huge success.",
+   "round": 2
+  },
+  "u_f5e0374abf04": {
+   "old": "I'm truly sorry about that.\\n As an apology, I've also sprinkled\\n some medicine to make you feel better.\\n{1E}I'll give my little rascal a good scolding.\\n{1E}Thanks to you, the experiment was a huge success.\\n With this medicine, I can turn all the monsters\\n ravaging the village into pigs.\\n{1E}Please stop by the village sometime.\\n I'm sure it'll be a village\\n with lots of pigs by then. Hahaha.",
+   "new": "Sorry, truly.\\nI also left\\nmedicine to cure you.\\n{1E}I'll scold my brat well.\\n{1E}Thanks to you, the experiment was a big success.\\nThis medicine turns all monsters\\nravaging the village into pigs.\\n{1E}Please visit the village one day.\\nIt'll surely be\\nfull of pigs by then. Hahaha.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

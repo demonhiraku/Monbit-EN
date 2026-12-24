@@ -1,0 +1,225 @@
+{
+ "batch_id": "b028_bank_019",
+ "scene": "bank_019",
+ "prev": [
+  {
+   "unit_id": "u_4c7ce161ee9f",
+   "jp": "@[11]の\\n息の根を とめた"
+  },
+  {
+   "unit_id": "u_e6c533bf265d",
+   "jp": "@[11]を\\n大地に 封じこめた"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_b6f47c6c8f97",
+   "jp": "ながちゃん"
+  },
+  {
+   "unit_id": "u_fa4aa3b4ab6c",
+   "jp": "さんちゃん"
+  }
+ ],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_d03900e73579",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "しかし{1A}仲間はこなかった",
+   "jp_show": "しかし 仲間はこなかった",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_08f0f83d98ab",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·10·は\\n＠·11·へ{1A}動いた",
+   "jp_show": "@[10]は\\n@[11]へ 動いた",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_62bc2e51b4df",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·11·は\\n入れ歯をとばした",
+   "jp_show": "@[11]は\\n入れ歯をとばした",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_ccc072c28ef5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=10",
+   "jp": "＠·11·の{1A}攻撃",
+   "jp_show": "@[11]の 攻撃",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_e0064e31bea2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·11·の\\n覆いかぶさりが{1A}とけた",
+   "jp_show": "@[11]の\\n覆いかぶさりが とけた",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_7a263078efce",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·11·は\\n金縛りが{1A}とけた",
+   "jp_show": "@[11]は\\n金縛りが とけた",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_7113aa3044fd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠·11·は\\n息きを{1A}ふき返した",
+   "jp_show": "@[11]は\\n息きを ふき返した",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_3ae68343922d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠·10·の{1A}＠·11·攻撃",
+   "jp_show": "@[10]の @[11]攻撃",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_be99f7558939",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠Ｄは\\n大声で{1A}ほえた",
+   "jp_show": "@Dは\\n大声で ほえた",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_f3f2678c14c8",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠Ｄは\\n＠·11·を{1A}なめた",
+   "jp_show": "@Dは\\n@[11]を なめた",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_a620b4f53b81",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠Ｄは\\n＠·11·を{1A}かばった",
+   "jp_show": "@Dは\\n@[11]を かばった",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_a88d3b98db23",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·11·の\\n毒が{1A}きえさった",
+   "jp_show": "@[11]の\\n毒が きえさった",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_e2b6af7f1f9f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "＠·11·は\\n＠·10·の\\n攻撃を{1A}ふせいだ",
+   "jp_show": "@[11]は\\n@[10]の\\n攻撃を ふせいだ",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_446ed966966c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠·10·は\\n＠·11·の魔法を\\nふせいだ",
+   "jp_show": "@[10]は\\n@[11]の魔法を\\nふせいだ",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_eaf7c5e659e5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "＠·11·は\\n＠·10·の攻撃を\\nはね返した",
+   "jp_show": "@[11]は\\n@[10]の攻撃を\\nはね返した",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_2ae86d5b36c2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "＠·10·は\\n＠·11·の魔法を\\nはね返した",
+   "jp_show": "@[10]は\\n@[11]の魔法を\\nはね返した",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_13b7f6a5f74a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=14",
+   "jp": "＠·10·は\\n混乱している",
+   "jp_show": "@[10]は\\n混乱している",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_e403d4997ef2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠·11·は\\n空の彼方へ{1A}とばされた",
+   "jp_show": "@[11]は\\n空の彼方へ とばされた",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_48c037ff05b3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "＠Ｍは\\n空の彼方へ{1A}とばされた",
+   "jp_show": "@Mは\\n空の彼方へ とばされた",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_65f46d5011da",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "わかちゃん　　",
+   "jp_show": "わかちゃん",
+   "legacy_len": 4
+  },
+  {
+   "unit_id": "u_8482f00d2161",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "うりちゃん　　",
+   "jp_show": "うりちゃん",
+   "legacy_len": 3
+  },
+  {
+   "unit_id": "u_e059fa105fed",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "おかちゃん　　",
+   "jp_show": "おかちゃん",
+   "legacy_len": 3
+  }
+ ]
+}

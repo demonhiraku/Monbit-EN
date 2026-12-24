@@ -1,0 +1,146 @@
+1	Zo[10]	OK
+2	Waka-chan	OK
+3	Uri-chan	OK
+4	Older sister	WRONG	high	Our English uses a name/nickname ('Oka') instead of a kinship term ('Older sister'). The Japanese 'Oka-chan' is a familiar way to address an older sister or an older female friend, not a proper name.	Sis
+5	Naga-chan	OK
+6	San-chan	OK
+7	Yon-chan	OK
+8	Gon-chan	OK
+9	Escape	OK
+10	Toby	OK
+11	Tomohon	OK
+12	The Hero's Barsan	WRONG	high	The reference uses 'Barsan' (a proper name), while our English uses 'Old Woman'. The Japanese 'バーサン' is a phonetic transcription of a name, not the word for an elderly woman.	Hero's Barsan
+13	Bite	OK
+14	Attack power	OK
+15	Defense power	OK
+16	Speed	OK
+17	Ring of the Seal	OK
+18	The mark of Yua	OK
+19	The Mark of Karia	OK
+20	Seal of Shea	OK
+21	Ameli's mark	OK
+22	The Mark of Ous	NAME	high	Our English uses 'Aus' instead of 'Ous' and 'seal' instead of 'Mark'.	The Mark of Ous
+23	Message	OK
+24	World map	OK
+25	You did it, customer! Congratulations! Well then, in exchange for the race ticket, I shall give you the Winning Ticket!	MISSING	high	Our English leaves out the entire second sentence regarding the exchange of the race ticket for the Winning Ticket.	You did it, sir! Congratulations! I'll trade your race ticket for a Winning Ticket!
+26	I have one request. Please open it quickly. Hehehe, I'm happy...	MISSING	low	Our English replaces 'I'm happy' with 'for me'.	One favor: open it quickly. Hehehe, I'm happy...
+27	This is our Tosk village. I am called Dale. On the peninsula located in the southeast direction, there is a village of Tara that is larger than this one. In that village of Tara, it is said that the grandchild of the hero grandmother of Maranze's village lives.	WRONG	high	Our English says the village is called Dale, but the Japanese says the speaker is called Dale. Our English also omits the final sentence regarding the grandchild of the hero grandmother from Maranze's village.	This is our Tosk village. I am Dale. On the peninsula to the southeast, there is a village of Tara larger than this one. I heard the grandchild of the hero grandmother from Maranze's village lives there.
+28	Ah, Daokan is me, but... certainly, I tried hard to break the iceberg and make a path. But, the iceberg is very thick, and my hands get frozen, so I gave up recently. Just east of the village, in the back of the bay, there is an iceberg that I broke and became a little thin... Good grief, any further is completely impossible. It would be different if I used an Ice Bomber... but I probably won't be able to get such a thing.	WRONG	high	The reference says 'east' (東), but our English says 'west'.	Just east of the village
+29	Wander through the world of nightmares that never wake up!	WRONG	high	The reference and Japanese say the nightmares 'never wake up' (eternal/persistent), but our English says 'you'll always wake from' (temporary/ending). This is an opposite meaning.	Roam a world of endless nightmares!
+30	In places everywhere, the Koma Fortresses are running wild, and in the southern caves, monsters have settled down, and what will happen to this country?	WRONG	high	Our English says 'north cave' while the Japanese and reference say 'southern caves'. The Japanese uses the plural 'caves' (洞くつ), while our English uses the singular 'cave'.	Koma Fortresses rampage everywhere; monsters live in the southern caves. What will become of this country?
+31	They say Torpono's town was saved! According to the rumors, a traveling boy defeated an evil one. It's amazing, isn't it? You also do your best.	MISSING	low	Our English leaves out the final sentence 'You also do your best.'	I hear Torpono was saved. Rumor has it a traveling boy defeated the evil one. Amazing, right? You do your best too.
+32	Phew! It's so cold, *cough*, it's tough for an old man's body. A little while ago, there was no such thing as this... *cough* *cough*. If you go south along the coast, there is Trek's village. Before, you could go from the inland, though.	WRONG	high	Our English says 'north' while the Japanese says 'south' (南). Our English says 'a village called Trek' while the Japanese says 'Trek's village' (トレークの村).	Phew... when it's this cold, *cough* it's hard on an old body like mine. Not long ago, it wasn't like this... Cough, cough. If you go south along the coast, there's Trek's village. Before, you could get there from inland, though.
+33	@[10] ran out of strength.	WRONG	high	Our English says @[10] has fallen, whereas the Japanese and reference specify that @[10] ran out of strength/exhausted their power.	@[10] is exhausted.
+34	@M used nenha.	OK
+35	@Q used a thought wave.	OK
+36	However... nothing could be felt.	OK
+37	Cannot ride here.	OK
+38	@D did not descend.	WRONG	high	Our English says the opposite of the Japanese and the reference. The Japanese 'まい降りた' (mai orita) indicates a negative (did not descend), while our English says they did descend.	@D did not descend.
+39	Now, [10]..[19] cannot fly.	MISSING	low	Our English omits the subject [10]..[19].	 [10]..[19] can't fly now.
+40	Cannot descend here.	OK
+41	@[10] was unable to hand @[11] to @[12].	OK
+42	@[10] gave @[11] to @[12].	OK
+43	@[12] took out @[11] from @[10]'s tool bag.	OK
+44	@[10] put @[11] into @[12]'s tool bag.	OK
+45	@[12] put @[11] into the tool bag.	OK
+46	@[12]'s tool bag is full and can no longer hold tools.	OK
+47	Could not discard @[11].	OK
+48	Now it cannot be equipped.	OK
+49	To my surprise, @[11] was under a curse.	OK
+50	Now, it cannot be seen.	OK
+51	The item bag is full. Do you discard something?	OK
+52	Is it okay to discard @[11]?	OK
+53	Put @[11] into @[10]'s tool bag.	OK
+54	It is the Music Room. Will you change the data?	OK
+55	Music will change to @[10].	OK
+56	EFFECT NO.@[11]	OK
+57	MUSIC NO.@[11]	OK
+58	@M is having magic sealed.	OK
+59	There is no one to revive.	WRONG	high	The Japanese says 'no one to revive' (passive/general), while our English says 'no one can revive you' (active/specific target). The Japanese does not specify 'you' as the object.	No one is here to revive you.
+60	MP is not enough.	OK
+61	@[10] used @[11]'s magic.	OK
+62	However... it had no meaning at all.	OK
+63	@[10] has been resurrected.	OK
+64	It cannot be used here.	OK
+65	@[10] read @[11].	OK
+66	@[10] used @[11]	OK
+67	@M-sama! Please save me! I am captured there, on the island to the east of Alma's village... Hurry!	OK
+68	Heh! @M-sama, even if you do not do such a thing, I will be here by your side like this!	OK
+69	@D's mood became better and stopped crying.	OK
+70	Is the actual sorting okay with this?	OK
+71	@D learned Melzod's magic.	OK
+72	@D learned Simabu's magic.	OK
+73	Please sort @[11].	WRONG	high	The reference uses 'sort', while our English uses 'divide'. The Japanese 'ふり分けて' (furiwakete) specifically means to sort, categorize, or separate into groups, rather than to split into parts.	Please sort @[11].
+74	@[12] has been resurrected.	OK
+75	The Ice Tent appeared!	OK
+76	What! @[10] has forgotten how to use it due to the shock of hitting their head.	OK
+77	Now it cannot be used!	OK
+78	Cannot see here.	OK
+79	Monbit's ring has not been obtained.	OK
+80	@M used Monbit's mark.	OK
+81	However, nothing happened.	OK
+82	Now, by the power of the mark of Ous, @D evolved into the Sky Dragon! @D grew wings! @D became able to fly through the sky carrying @M and @Q! @D's wounds healed! Power surged into @D's body.	OK
+83	Learned @[11]'s magic.	OK
+84	Aura, do you call Shadow?	OK
+85	Aura summoned Shadow!	WRONG	high	Our English changes the sentence from active voice (Aura summoned Shadow) to passive voice (Shadow was summoned). It also removes the subject 'Aura' as the one performing the action.	Aura summoned Shadow!
+86	To summon, the aura is not enough.	OK
+87	〈@[10]〉 MP consumed. A magic that restores [13][10] points of HP to @[11] [11] people.	OK
+88	〈@[10]〉 MP consumed. A magic that restores [19][10] points of HP to @[11] [11] people.	OK
+89	〈@[10]〉 MP consumed. A magic that fully restores the HP of @[11] [11] people.	OK
+90	〈@[10]〉 MP consumed @[11] To enemies in a horizontal row, @[12] Aurora magic of around [16][15] points	OK
+91	〈@[10]〉 MP consumed @[11] To enemies in a horizontal row, @[12] Aurora magic of around [19][10] points	OK
+92	〈@[10]〉 MP consumed @[11] To enemies in a horizontal row, @[12] Aurora magic of around [11][17][10] points	OK
+93	〈@[10]〉 MP consumed @[11] A magic that lowers the defense of enemies in a horizontal row by half.	OK
+94	〈@[10]〉 MP Consumption @[11] From inside towers or the depths of caves, with all comrades, a magic that can escape outside in an instant.	OK
+95	〈@[10]〉 MP consumed. A magic that restores [11][18][10] points of HP to @[11] [11] people.	OK
+96	〈@[10]〉 MP Consumption @[11] A magic that recovers [12][10][10] points of HP for all allies.	OK
+97	〈@[10]〉 MP Consumption @[11] A magic that fully restores the HP of all allies.	OK
+98	〈@[10]〉 MP Consumption @[11] The fallen comrade [11] people with HP half recovery resurrection magic	OK
+99	@[10]〉 MP Consumption @[11] The comrades who have breathed their last [11] people with the magic to revive with full HP recovery.	OK
+100	〈@[10]〉 MP Consumption @[11] A magic that erases the effects of magic or abilities cast on the enemy.	OK
+101	〈@[10]〉 MP Consumption @[11] A magic that removes toxins from a body afflicted by poison and cures it.	OK
+102	〈@[10]〉 MP Consumption @[11] A magic that steals the enemy's HP and recovers your own HP by that amount.	OK
+103	〈@[10]〉 MP Consumption @[11] A magic that divides and gives up to half of the MP one possesses to allies.	OK
+104	〈@[10]〉 MP consumed @[11] A magic that takes away the enemy's MP and recovers your own MP by that amount.	OK
+105	〈@[10]〉 MP Consumption @[11] A magic that seals away all the magic power held by the enemies using magic.	OK
+106	〈@[10]〉 MP consumed @[11] A finishing magic that can certainly defeat [11] enemies. However, it seems there are also enemies it does not work on.	OK
+107	〈@[10]〉 MP Consumption @[11] During battle, a magic that increases the defense of all allies by [12] times.	OK
+108	〈@[10]〉 MP consumed @[11] To all enemies, around [11][11][10] points of @[12] atmosphere explosion magic	OK
+109	〈@[10]〉 MP consumed @[11] To all enemies, around [11][16][10] points of @[12] atmosphere explosion magic	OK
+110	〈@[10]〉 MP Consumption @[11] A magic that blinds the enemy's eyes and causes a miss in attack.	OK
+111	〈@[10]〉 MP consumed @[11] To [11] enemies @[12] Flame Bullet magic of around [13][10][10] points	OK
+112	〈@[10]〉 MP consumed @[11] To [11] enemies @[12] Flame Bullet magic of around [13][16][10] points	OK
+113	〈@[10]〉 MP consumed @[11] To [11] enemies @[12] Flame Bullet magic of around [14][10][10] points	OK
+114	〈@[10]〉 MP consumed @[11] To all enemies, around [11][10][10] points of @[12] flame magic	OK
+115	〈@[10]〉 MP consumed @[11] To all enemies, around [11][13][15] points of @[12] flame magic	OK
+116	〈@[10]〉 MP consumed @[11] To all enemies, around [11][18][10] points of @[12] flame magic	OK
+117	〈@[10]〉 MP consumed @[11] To the distant enemies [18][10] points around @[12]ultrasonic magic	OK
+118	〈@[10]〉 MP Consumption @[11] A magic that puts the enemy to sleep and seals all actions for as long as the effect lasts.	OK
+119	〈@[10]〉 MP Consumption @[11] A magic that causes confusion among the enemies and triggers them to fight each other.	OK
+120	〈@[10]〉 MP Consumption @[11] A magic that causes a fissure in the earth and seals the nearby enemies deep underground.	OK
+121	〈@[10]〉 MP consumed @[11] To all enemies, around [11][13][15] points of @[12] lightning magic	OK
+122	〈@[10]〉 MP consumed @[11] To all enemies, around [11][16][15] points of @[12] lightning magic	OK
+123	〈@[10]〉 MP consumed @[11] To all enemies, around [13][10][10] points of @[12] lightning magic	OK
+124	〈@[10]〉 MP consumed @[11] To all enemies [12][10][10] points around @[12] whirlwind magic	WRONG	low	Our English changes 'whirlwind' to 'tornado'. The reference includes 'magic' which our English omits.	<@[10]> MP cost @[11] @[12] whirlwind: about [12][10][10] points to all enemies
+125	〈@[10]〉 MP consumed @[11] To all enemies [15][10][10] points around @[12] Ultimate Great Calamity Magic	WRONG	high	Our English changes the structure from 'points around [12] Ultimate Great Calamity Magic' to '[12] ultimate great calamity: about [15][10][10] points'. The reference implies the points are 'around' the magic (perhaps a range or area), while our English treats the points as the value of the magic.	<@[10]> MP cost @[11] @[12] Ultimate Great Calamity Magic: approx. [15][10][10] points to all enemies
+126	〈@[10]〉 MP consumed @[11] To the distant enemies [16][10] points around @[12]ultrasonic magic	OK
+127	Inflict damage	OK
+128	@[10](Hikari no Tsuyukusa) A holy grass that releases the stored sunlight all at once.	OK
+129	@[10](Evolution Moss) A mysterious glowing moss that is said to be able to evolve living things.	OK
+130	@[10](Magic Die) A mysterious die that deals damage to the enemy equal to the number of faces shown on [12] dice.	WRONG	high	Our English uses 'product' (multiplication) instead of 'sum' (addition). The Japanese 'かけた数' (sum of the numbers) refers to the total of the faces shown, whereas 'product' implies multiplying the numbers together.	Magic Dice. Deals damage equal to the sum of [12] dice rolls.
+131	@[10](Father's Letter) The letter that the father, who is the Great Priest of the Monbit tribe, left for his son.	OK
+132	@[10](Dokutori-so) A convenient medicinal herb that can erase all of the poison within the body.	OK
+133	@[10](Pupu) Because it is cute, it is a rare animal that women prefer to keep as a pet.	OK
+134	@[10](Genkin no Koke) When used on an injured body, it recovers [12][15] points of stamina. Medicine moss.	OK
+135	@[10](daigenkinoko) When used on an injured body, it restores [17][10] points of stamina. Medicine moss.	OK
+136	@[10](Awakening Pollen) Pollen that will always awaken even those who are sleeping deeply.	OK
+137	@[10](Mud Doll) A magic doll made of red clay that receives magic attacks in place of one's own body.	OK
+138	@[10](Fukkatsu no Hoshi Zuna) Magic sand that can revive comrades who died unhappily with complete bodies.	OK
+139	@[10](Wooden Doll) A magic doll made of hard wood that receives attacks in place of one's own body.	OK
+140	@[10](はれつきのこ) When thrown at the army of evil, it bursts and deals damage.	OK
+141	Strong against ice-type attack magic.	OK
+142	@[14]MP recovers a little.	OK
+143	@[14] flames come out	WRONG	high	Our English uses 'Casts fire' (implying a spell or action) while the reference and Japanese use 'flames come out' (describing an effect or occurrence).	@[14] flames appear
+144	@[14]HP is restored.	OK
+145	@[14] everyone's HP is restored.	OK
+146	When you equip @[10](@[12]), attack power increases by @[11] points.	OK

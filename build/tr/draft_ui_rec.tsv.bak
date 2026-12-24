@@ -1,0 +1,499 @@
+offset	src_bytes	en
+0X084130	32	Hudson Co., Ltd. owns
+0X084151	32	All rights reserved. Copying
+0X084172	32	otherwise using any part
+0X084193	32	program without Hudson Co
+0X0841B4	32	written permission prohibited
+0X0841D5	28	copyright law.
+0X084217	16	by copyright law
+0X084231	25	Continuation of previous
+0X084254	32	message. Please read
+0X08427E	25	Do not copy or distribute
+0X0842A1	13	without permi
+0X0842B8	10	Thank you.
+0X0842CC	14	Please enter y
+0X0842E4	18	Press Enter
+0X084300	12	Invalid inpu
+0X084316	16	Please try again
+0X084330	12	Press Enter
+0X084346	16	Invalid input.
+0X090220	13	Press Enter t
+0X0903E6	16	continue.
+0X09040E	22	Invalid input. Press
+0X090425	26	continue.
+0X090440	22	Invalid input. Press
+0X0904DD	24	continue.
+0X0904F6	23	Invalid input. Press
+0X090539	14	continue.
+0X090548	12	continue.
+0X090623	21	Invalid input. Press
+0X090646	28	continue.
+0X090663	20	continue.
+0X090678	18	continue.
+0X09068B	30	continue.
+0X0906AA	30	continue.
+0X0906C9	22	continue.
+0X0906F7	25	continue.
+0X090718	32	continue.
+0X0907BC	26	continue.
+0X0907D7	22	continue.
+0X0907EE	18	continue.
+0X090801	14	Saving now.
+0X090867	31	Abandoning save of current
+0X090887	30	Editing of current text
+0X0908A6	19	Abandoning current
+0X0908BA	30	Continue editing of current
+0X0908D9	30	Continue editing of all text.
+0X0908F8	31	Ending editor.
+0X090918	26	Ending save of all text.
+0X090933	28	Forcibly ending save of all
+0X090950	31	Operation of blocks.
+0X090970	21	Reading file.
+0X090986	29	Writing block buffer.
+0X0909A4	29	Printing block buffer.
+0X090B50	12	MENU, 2.
+0X090B5D	30	Changing settings.
+0X090B7C	30	BOX cut and paste.
+0X090B9B	30	Free cursor.
+0X090BBA	30	Display of line breaks.
+0X090BD9	30	Display of line numbers.
+0X090BF8	30	Display of column gauge.
+0X090C17	30	Display of tabs.
+0X090C36	30	Display of EOF.
+0X090C55	30	Display of underline.
+0X090C74	30	Auto indent.
+0X090C93	30	Scroll speed.
+0X090CB2	30	Changing screen split
+0X090D4E	23	MENU, 3.
+0X090D66	34	Changing target text.
+0X090D89	27	Editing new text.
+0X090DA5	34	1.
+0X090DC8	34	2.
+0X090DEB	34	3.
+0X090E0E	34	4.
+0X090E31	34	5.
+0X090E54	34	6.
+0X090E77	34	7.
+0X090E9A	34	8.
+0X090EBD	34	9.
+0X090EE0	34	10.
+0X090F6E	31	Starting OS command.
+0X090F8E	31	System mode.
+0X090FAE	27	Displaying directory.
+0X090FCA	29	Displaying directory.
+0X090FE8	31	Starting child process.
+0X091008	28	Starting compiler.
+0X091025	19	Press other command
+0X091039	31	Press other, attack, other
+0X091059	25	Change current text
+0X0910C2	20	Press jump, attack
+0X0910D7	20	Go to file end
+0X0910EC	20	Go to file top
+0X091101	20	Go to specified line
+0X091116	20	Go to marked line
+0X09112B	20	Press tag jump
+0X091197	32	Press search text, attack
+0X0911B8	23	Go forward search text
+0X0911D0	23	Go backward search text
+0X0911E8	32	Press search cursor text
+0X091209	32	Go forward search cursor
+0X09122A	32	Go backward search cursor
+0X09124B	32	Press replace all text
+0X09126C	30	Press replace all text, no
+0X09128B	30	Replace all text, check.
+0X0912AA	30	Replace text, range.
+0X0912C9	32	Search again, attack, other.
+0X0912EA	25	Re-run previous search
+0X091304	32	Press grep, attack, other
+0X091325	32	Execute grep
+0X0914DA	35	Press margin change, attack
+0X0914FE	34	Right margin change
+0X091521	34	Left margin change
+0X091566	40	Mark line, other, other
+0X09158F	40	1, other, other, other
+0X0915B8	40	2, other, other, other
+0X0915E1	40	3, other, other, other
+0X09160A	40	4, other, other, other
+0X091633	40	5, other, other, other
+0X0916BD	30	Cannot add more files
+0X0916F3	28	Already opened
+0X091710	10	Right marg
+0X091761	18	Is document file
+0X091774	28	Is not document file
+0X091791	41	Enter command, other, other
+0X0917BC	42	Press any key to return
+0X0917E7	52	Invalid file settings
+0X09181C	16	Press other, oth
+0X0918C8	35	Press other, other, other
+0X091910	35	Press other, other, other
+0X091934	35	Press other, other, other
+0X09197C	35	Press other, other, other
+0X092046	48	Abnormal state detected
+0X092077	48	Temporary file overflow
+0X0920A8	48	Processing interrupted. Take
+0X0920D9	48	Press ESC after confirming.
+0X0A3480	14	waka-chan
+0X0A348F	14	uri-chan
+0X0A349E	14	oka-chan
+0X0A34AD	14	naga-chan
+0X0A34BC	14	san-chan
+0X0A34CB	14	yon-chan
+0X0A34DA	14	gon-chan
+0X0B5D4D	14	Hero's Barzan
+0X0B6ACD	10	Yua's Seal
+0X0B6AD8	10	Karia's Se
+0X0B6AE3	10	Shia's Sea
+0X0B6AEE	10	Ameri's Se
+0X0B6AF9	10	Aus's Seal
+0X0B6C9D	10	Message
+0X12A3BA	10	@[11]dropped
+0X12A3C5	27	Drop something?
+0X12A3E1	16	OK to drop @[11]?
+0X12A41A	20	@[11]put in\n@[10]bag
+0X12A453	16	Now playing @[10]
+0X12A464	12	playing Effu
+0X12A471	46	@[12]for Sound Start\n@[12]for Exit
+0X131A7A	54	<@[10]>MP@[11]\n@[11]group@[17][10]pts\n@[12]thunder spell
+0X131AB1	54	<@[10]>MP@[11]\n@[11]group@[11][12][10]pts\n@[12]thunder spell
+0X131AE8	48	<@[10]>MP@[11]\n@[11]HP@[13][10]pts\nheal spell
+0X131B19	48	<@[10]>MP@[11]\n@[11]HP@[19][10]pts\nheal spell
+0X131B4A	43	<@[10]>MP@[11]\n@[11]HPfull heal spell
+0X131B76	54	<@[10]>MP@[11]\nvisitedvillages or towns\ninstant return spell
+0X131BAD	56	<@[10]>MP@[11]\n@[11]row@[16][15]pts\n@[12]aurora spell
+0X131BE6	56	<@[10]>MP@[11]\n@[11]row@[19][10]pts\n@[12]aurora spell
+0X131C1F	57	<@[10]>MP@[11]\n@[11]row@[11][17][10]pts\n@[12]aurora spell
+0X131EBC	49	<@[10]>MP@[11]\n@[11]HP@[11][18][10]pts\nheal spell
+0X131EEE	54	<@[10]>MP@[11]\n@[11]all allies@[12][10][10]pts\nheal spell
+0X131F25	48	<@[10]>MP@[11]\n@[11]all alliesfull heal
+0X132108	56	<@[10]>MP@[11]\n@[11]spellseffectserase spell
+0X132141	57	@[10]>MP@[11]\npoisoned bodycure spell
+0X1323F2	57	@[10]>MP@[11]
+0X13242C	56	<@[10]>MP@[11]\n@[11]all enemies@[11][11][10]pts\n@[12]airburst spell
+0X132465	56	<@[10]>MP@[11]\n@[11]all enemies@[11][16][10]pts\n@[12]airburst spell
+0X13249E	52	@[10]>MP@[11]
+0X1324D3	55	<@[10]>MP@[11]\n@[11]enemies@[13][10][10]pts\n@[12]fireball spell
+0X13250B	55	<@[10]>MP@[11]\n@[11]enemies@[13][16][10]pts\n@[12]fireball spell
+0X132543	55	<@[10]>MP@[11]\n@[11]enemies@[14][10][10]pts\n@[12]fireball spell
+0X13257B	52	<@[10]>MP@[11]\n@[11]all enemies@[11][10][10]pts\n@[12]fire spell
+0X1325B0	52	<@[10]>MP@[11]\n@[11]all enemies@[11][13][15]pts\n@[12]fire spell
+0X1325E5	52	<@[10]>MP@[11]\n@[11]all enemies@[11][18][10]pts\n@[12]fire spell
+0X13261A	57	<@[10]>MP@[11]\n@[11]distant enemies@[18][10]pts\n@[12]sonic spell
+0X132719	54	<@[10]>MP@[11]\n@[11]all enemies@[11][13][15]pts\n@[12]lightning spell
+0X132750	54	<@[10]>MP@[11]\n@[11]all enemies@[11][16][15]pts\n@[12]lightning spell
+0X132787	54	<@[10]>MP@[11]\n@[11]all enemies@[13][10][10]pts\n@[12]lightning spell
+0X1327BE	53	<@[10]>MP@[11]\n@[11]all enemies@[12][10][10]pts\n@[12]tornado spell
+0X132D19	47	@[11]evolvebeastsmysterious\nshining moss
+0X132D49	45	@[10](lotus seed)\n@[11]thrownpondbecomesboat
+0X132D77	55	@[10](magic die)\n@[11]rolleyesdamageenemies\nmysterious die
+0X132DAF	51	@[11]Monbithigh priestfather\nletterson
+0X132DE3	54	@[11]Monbithigh priestalone\nlegendarydragon egg
+0X132E1A	34	@[10](milk)\n@[11]babydragonfoodcow milk
+0X132E3D	49	@[10](poison grass)\n@[11]bodypoisonallerase\nusefulherb
+0X132E6F	58	legendaryguardian
+0X132EAA	45	@[10](pupu)\n@[11]cutewomenlovepet\nrareanimal
+0X132ED8	50	magicring
+0X132F0B	51	medicinalmoss
+0X132F3F	53	medicinalmoss
+0X132F75	50	holyfruit
+0X132FA8	55	@[11]monstersnumbattacklower
+0X132FE0	48	@[11]milklongerbabydragon\ncriersuppresstool
+0X133011	52	@[10](vine rope)\nUsing itmakes vine
+0X133046	50	@[10](awakening pollen)\nWillbe awakened
+0X133079	41	@[10](paper)\nWhere Bimaal resides
+0X1330A3	41	@[10](secret medicine)
+0X1330CD	58	@[10](magic ring)\nmagicring that escapesto\nFrom towe
+0X133108	41	@[10](dragon scale)\nUsing itin battledoubles
+0X133132	38	@[10](dragon claw)
+0X133159	56	@[10](charm powder)\nLures distantmonster
+0X133192	59	@[10](mud doll)\nmagicdoll made of red
+0X1331CE	54	@[10](dragon herb)\nFound onlyon poison
+0X133205	37	@[10](magnetite)
+0X133360	35	(dragon tooth)\nIn battleattack x[12]
+0X133384	32	@[10](hook)\nHookmoves hanging cage
+0X1333A5	30	@[10](dirty stone)
+0X1333C4	28	@[10](dirty pot)\nolddirty pot
+0X1333E1	41	@[10](crest)\nMonbit royal familycrest
+0X13340B	50	@[10]
+0X13343E	38	@[10]
+0X133465	28	@[10](gem)
+0X133482	58	@[10]
+0X1334BD	57	@[10]
+0X1334F7	59	@[10]
+0X133533	52	@[10]
+0X133568	28	@[10]\nPure goldpot [wide 26
+0X133585	49	@[10]
+0X1335B7	48	@[10]
+0X133666	30	@[10](dirty dress)\nolddirty dress
+0X133685	33	@[10]\nDirtygemno luster [wide 31
+0X1336A7	56	@[10]
+0X13371F	54	@[10]
+0X133756	41	@[10]
+0X133780	31	@[10]
+0X1337A0	40	@[10]
+0X1337F6	33	@[10]
+0X133818	29	@[10]\nHolebulgingbroken pot
+0X133836	33	@[10]
+0X133858	56	@[10]
+0X133891	52	@[10]
+0X1338C6	49	@[10]
+0X1338F8	56	@[10]
+0X133F97	49	@[10](@[12])
+0X133FC9	12	Antacid atta
+0X133FD6	22	Reduces damagepoison s
+0X133FED	17	Resistant to ice
+0X133FFF	35	Using itmagicmay restoresome
+0X134023	36	Equipping itdamagemay restoresome
+0X134048	17	@[14]MP restored lit
+0X13405A	25	Strong againstfirelightni
+0X134074	15	Easily dodgesat
+0X134094	12	Strong again
+0X1340AA	11	Resists poi
+0X1340B6	32	Lightning strikeeasybut dodged
+0X134119	11	@[14]Fire appe
+0X134125	12	Sells forhig
+0X134132	18	Lightning strikeea
+0X134145	13	Chain attacks
+0X134153	10	@[14]Fire app
+0X13415E	20	@[14]Firelightningice b
+0X134181	14	@[14]HP restored
+0X134190	19	@[14]Restores all HP
+0X1341A4	12	@[14]Damage all
+0X1341D1	15	Calms princess'
+0X1341FB	37	@[10](@[12])\nEquipping it raises\n@[11]points
+0X134221	28	Effective vs distant
+0X13423E	37	@[10](@[12])\nEquipping it raises\n@[11]points
+0X134264	36	@[10](@[12])\nEquipping it raises\n@[11]points
+0X134289	34	@[10](@[12])\nEquipping it raises\n?points
+0X1343EC	16	Sturdy helmet
+0X1343FD	14	Sage's helmet
+0X13440C	12	Charm helmet
+0X134419	16	Hayabusa helmet
+0X13442A	14	Keikawa helmet
+0X134439	12	Traveler's h
+0X134446	12	River helmet
+0X134453	12	Iron helmet
+0X134460	14	Lightning mask
+0X13446F	12	Strange mask
+0X13447C	18	Shasha's mask
+0X1345CA	12	Wisdom helme
+0X1345D7	14	Courage helmet
+0X1345E6	20	Great Priest's helme
+0X1345FB	12	White ribbon
+0X134608	16	Star necklace
+0X134619	12	Moon pearl
+0X134626	20	Prince's crown
+0X13463B	16	Light crown
+0X13464C	14	Traveler's clo
+0X13465B	14	Sturdy clothes
+0X13466A	12	River armor
+0X134677	12	Dragon armor
+0X134684	12	iron armor
+0X134691	16	black armor
+0X1346A2	14	steel armor
+0X1346B1	16	dragon armor
+0X1346C2	16	hero armor
+0X1346D3	20	great priest armor
+0X1346E8	14	winged robe
+0X1346F7	12	linen robe
+0X134704	12	ice robe
+0X134711	14	magic robe
+0X134720	14	light robe
+0X13472F	10	river shie
+0X13473A	10	stone shie
+0X134745	10	iron shiel
+0X134750	12	eye shield
+0X13475D	12	laugh shield
+0X13476A	12	steel shield
+0X134777	14	eye shield
+0X134786	12	justice shie
+0X134793	14	hero shield
+0X1347A2	14	bean shield
+0X1347B1	14	shine shield
+0X1347C0	18	great priest shiel
+0X1347D3	10	star shiel
+0X1347DE	14	moon shield
+0X1347ED	14	full moon shie
+0X1347FC	12	light shield
+0X134809	12	foot bag
+0X134828	10	iron bow
+0X134833	12	wood bomb
+0X134840	16	steel bomb
+0X13485A	10	iron axe
+0X134865	12	steel axe
+0X134872	14	iron bomb
+0X134881	10	stone swor
+0X13488C	10	iron sword
+0X134897	12	steel sword
+0X1348A4	14	hero sword
+0X1348B3	12	eye sword
+0X1348C0	14	stone sword
+0X1348CF	14	steel sword
+0X1348DE	16	dragon sword
+0X1348EF	12	empty sword
+0X1348FC	14	phantom sword
+0X13490B	14	ghost sword
+0X13491A	14	Sun's Sword
+0X134929	14	Silver's Shiel
+0X134938	18	Great Sword
+0X13495E	18	No Water
+0X134971	12	No Star
+0X13497E	10	Bomb
+0X134989	18	Fast Bomb
+0X13499C	10	Tea Cup
+0X1349A7	14	Wind Tea Cup
+0X1349B6	10	River Whip
+0X1349C1	10	Thorn Whip
+0X1349CC	16	Dragon Whip
+0X1349DD	12	Greeting Sta
+0X1349EA	14	Recovery Staff
+0X1349F9	10	Love Staff
+0X134A04	12	Mana Staff
+0X134A11	12	Light Staff
+0X134A27	12	Grand Hammer
+0X134A34	20	Power Hammer
+0X134A49	14	Unicorn Egg
+0X134A58	18	Mana Moss
+0X134A7A	16	Shadow Mantle
+0X134A8B	14	Beast Mantle
+0X134A9A	18	Great Sword Mantle
+0X134AAD	20	Princess Earrings
+0X134AC2	20	Mana Earrings
+0X134AD7	18	Mist Earrings
+0X134AEA	18	Light Earrings
+0X134AFD	16	Gold Armor
+0X134B0E	16	Flower Necklace
+0X232BD0	20	@[11]Gold, but okay?
+0X232C50	55	Mana Moss. Use on wounded
+0X232C88	41	Travel Knife. Equip to raise
+0X232CB2	43	Traveler's Clothes. Equip
+0X250B51	10	Piba, Biba
+0X269941	38	Dagger. Equip to raise
+0X269968	41	Travel Hat. Equip to raise
+0X2699BE	39	Travel Mantle. Equip
+0X281DD4	40	Leather Helm. Equip to raise
+0X281DFD	41	Leather Armor. Equip
+0X281E27	39	Leather Shield. Equip
+0X2823A3	58	Numb Powder. Makes
+0X2823DE	53	Hoop. Instantly move
+0X2828E0	15	What do you
+0X282917	40	Stone axe. Equip to raise
+0X282940	38	Hammer. Equip to raise
+0X282967	40	Copper sword. Equip to raise
+0X2A1900	13	Cannot do any
+0X2A1DAD	44	Durable clothes. Equip
+0X2AF68C	34	Milk. Also food for baby
+0X2F5975	11	Beep Bi bee
+0X2F5981	34	with Yura's seal\nfinal dragon born
+0X2F59A4	42	Give your baby\nname\ncompanion
+0X307D2C	34	However, @[10]\nand must drop
+0X307D4F	14	@M\nused @[11]
+0X307D5E	19	before your eyes
+0X37ED89	59	Moss of Great Vitality. Use\nrestore 17-10 HP.
+0X37EF4B	40	Copper shield. Equip
+0X3910C7	50	Pacifier. Suppresses baby\nthan milk.
+0X3915B9	56	Wooden bow. Equip to raise\nagainst all.
+0X3915F2	40	Iron axe. Equip to raise
+0X3916D6	41	Copper armor. Equip to raise
+0X391729	44	Durable cloak. Equip
+0X3B6560	19	Pity but there
+0X3C6FD0	19	Cannot buy back
+0X3DB636	42	Great Hammer. Equip to raise
+0X3E3EEE	25	Uuu bu bu bu\njo fu te zu
+0X3E3F0D	20	Bu bu bu\nzu zu zu zu
+0X3EE090	19	And defense
+0X3EE0A4	40	Iron shield (tetsu\nEquip it defense
+0X3FC0D0	37	@[10]\nThought Wave\nStatue inside\nempty
+0X440C9B	19	\ncannot help you..
+0X48FC72	57	Iron bow (tetsu\nEquip it attack\n+13-16 pts. vs\nenemies.
+0X490052	52	Haretsu no Ko\nThrow at evil\nexplodes, deals damage.
+0X4A3D76	41	Iron helmet (tetsu\nEquip it defense
+0X4DDA15	43	Steel axe (hagane no\nEquip it attack +14-17
+0X4DDA6A	40	Iron sword (tetsu\nEquip it attack +14-13
+0X4DDB4D	41	Iron armor (tetsu\nEquip it defense +14-15
+0X5299FD	43	Steel shield (hagane\nEquip it defense
+0X539325	56	Effective vs distant\nenemies. Attack +13-16
+0X53935E	57	Effective vs distant\nenemies. Attack +15-10
+0X639223	47	Crystal knife (suishou\nEquip it attack +12-15
+0X639253	59	Boomerang (bu-me-ran)\nEquip it vs\nenemies. Attack +12-12
+0X63928F	42	Star knife (hoshi\nEquip it attack +13-15
+0X6392BA	43	Steel axe (hagane no\nEquip it attack +14-15
+0X639DB8	42	Moon veil (tsuki\nEquip it defense +12-10
+0X639DE3	43	Wing dress (tsubasa\nEquip it defense +13-17
+0X639E0F	41	Iron mask (tetsu\nEquip it defense +12-10
+0X639E39	40	Star shield (hoshi\nEquip it defense
+0X6C8204	10	Lojelo shi
+0X6C821C	10	Lojelo udz
+0X6C8234	10	Lojelo kud
+0X6C824C	10	Lojelo mid
+0X6C8264	10	Lojelo yod
+0X6C82AC	10	Lojelo kad
+0X6C830C	10	Lojelo ded
+0X6C8354	10	Lojelo tsu
+0X6C836C	10	Lojelo zed
+0X6C83B4	10	Lojelo tad
+0X6C83CC	10	Lojelo idz
+0X6C83E4	10	Lojelo uzu
+0X6C83FC	10	Lojelo tsu
+0X6C8474	10	Lojelo pud
+0X703141	42	Equipping it raises\nyour defense
+0X70316C	43	Equipping it raises\nyour defense
+0X74BF00	20	your defense
+0X74C2FA	42	Equipping it raises\nyour attack
+0X74C325	59	Boomerang (Buumeran)\nyour attack\nagainst far
+0X74C38D	59	Raises your attack\nagainst distant foes.
+0X771F10	47	Equipping it raises\nattack by 13
+0X782870	48	Equipping it raises\nattack by 15
+0X782CFD	42	Equipping it raises\ndefense by 12
+0X782D28	46	Equipping it raises\ndefense by 12
+0X782D57	40	Equipping it raises\ndefense by 13
+0X782D80	44	Equipping it raises\ndefense by 16
+0X7E3F17	46	Equipping it raises\ndefense by 14
+0X7E3F46	43	Equipping it raises\ndefense by 14
+0X80893D	43	Equipping it raises\nattack by 16
+0X808AA0	42	Equipping it raises\ndefense by 15
+0X88A804	42	Equipping it raises\ndefense by 17
+0X88A82F	44	Equipping it raises\ndefense by 15
+0X88A85C	45	Equipping it raises\ndefense by 17
+0X88A88A	44	Equipping it raises\ndefense by 16
+0X8AA0FB	43	Equipping it raises\ndefense by 16
+0X8BA4A0	34	Equipping it raises\ndefense by 16
+0X8BA51B	45	Equipping it raises\ndefense by 18
+0X8CD949	37	However @[10] full\nand cannot receive @[11]
+0X8CD9CD	15	Throw something
+0X8CD9DD	15	What to throw ?
+0X8CD9ED	15	@[12]withokay?
+0X8E09CF	49	Dragon Claw (Ryu\nUsing it\nfor short time speed
+0X8E0A01	47	Dragon Jaw (Ryu\nUse in battle\nfor short time
+0X8E0A31	53	Dragon Scales (Ryu no\nUse in battle\ndefense [12]x.
+0X8E1560	12	12\nno way
+0XA25D50	26	whispering sound of wind
+0XA25D70	16	shine of water
+0XB12950	41	@[10]\nstone statue hadswitch
+0XB1297A	17	press the switch?
+0XB1BADC	17	help Onada?
+0XB1BB57	21	Onada ispowerful fell
+0XB5BF7F	21	so\nI can't help you..
+0XC00A64	26	Production/Direction Kudo
+0XC00A7F	41	producerAoyamaHideji\nKoyamaToshinori
+0XC00AA9	21	directorKajinoRyutaro
+0XC00ABF	50	character design\nSuzukiJunichi\n(Seiproject)
+0XC00AF2	47	map design\nHonmaTomoki\n(Seiproject)
+0XC00B22	49	scenario message\nEnomotoKazuo\n(Seiproject)
+0XC00B54	30	chief programmer\nKikuchiKenji
+0XC00B73	41	programmerAbeRiye\nWakabayashiTetsuya
+0XC00BDC	41	designerItoMaki\nMukaiYumi
+0XC00C06	32	technical advisor\nTodaMasahiro
+0XC00C27	31	sound director\nTakimotoRiichiro
+0XC00D3B	36	burning publishers\nIPA
+0XC00D60	53	title logo design\nShimadaHideaki\n(BGS)
+0XC00D96	43	assistantNakamuraNanae\nNishinoMiho
+0XC00DC2	41	assistantNakazawaEimi\nKanazawaMasako
+0XC00DEC	21	Cooperation
+0XC00E02	42	(GaramelMama)
+0XC00E2D	47	special thanks\nsaku maohira\nMasudaShoji
+0XC00EDB	51	special thanks\nYasudaKeigo\nWakiMasanori
+0XC00FB6	50	special thanks\nFujiiYasuharu\nKobayashiIsamu
+0XC0103D	37	executive producer\nNakamotoShinichi
+0XC01063	18	planSeiproject
+0XCD2221	14	me [11]cheek [11]
+0XCDB6D3	11	<11>ro [11] no

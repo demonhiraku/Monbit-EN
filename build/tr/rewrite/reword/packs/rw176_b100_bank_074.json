@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw176_b100_bank_074",
+ "source_batch": "b100_bank_074",
+ "scene": "bank_074",
+ "names": "邪王ブール = Buul; オンアダ = Onada",
+ "fingerprint": "41d09c6eb26af71c",
+ "rows": [
+  {
+   "unit_id": "u_cb32e9144761",
+   "class": "dialogue",
+   "jp": "よお{1B}{1A}あっしですよ\\n{1A}オンアダで{1A}ござんすよ{1B}\\n{1A}へへへ{1A}この前はどうも…",
+   "jp_show": "よお あっしですよ\\n オンアダで ござんすよ \\n へへへ この前はどうも…",
+   "old_en": "Hey, it's me!\\n Onada, at your service!\\n Heh heh, thanks for before...",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "47",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_37d25eae1837",
+   "class": "dialogue",
+   "jp": "城ん中にゃあ\\n{1A}とんでもねえ{1A}邪悪の化け物が\\n{1A}いっぱい{1A}いるって話だ",
+   "jp_show": "城ん中にゃあ\\n とんでもねえ 邪悪の化け物が\\n いっぱい いるって話だ",
+   "old_en": "They say inside the castle\\n there are tons of\\n terrible evil monsters!",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "45",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8e5319fd27bc",
+   "class": "dialogue",
+   "jp": "どうだい？\\n{1A}この前のお礼によ\\n{1A}あっしも{1A}手伝ったろうかい{1B}？",
+   "jp_show": "どうだい？\\n この前のお礼によ\\n あっしも 手伝ったろうかい ？",
+   "old_en": "How about it?\\n To repay you for before,\\n shall I lend a hand too?",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "40",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_270ee9f5775d",
+   "class": "dialogue",
+   "jp": "いやなに{1A}お互いさまよ\\n{1A}ひとりでも多い方が\\n{1A}心強いってもんでやんすよ",
+   "jp_show": "いやなに お互いさまよ\\n ひとりでも多い方が\\n 心強いってもんでやんすよ",
+   "old_en": "No, no, it's mutual!\\n The more of us there are,\\n the more reassuring it is!",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "44",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2da6f2af4db7",
+   "class": "dialogue",
+   "jp": "なんだい{1A}あんた\\n{1A}あんがい{1A}弱虫じゃねーかよ\\n{1A}\\n{1E}また{1A}冒険する気になったら来なよ\\n{1A}あっしは{1A}いつでも\\n{1A}手助けさせて{1A}もらうからよ{1B}",
+   "jp_show": "なんだい あんた\\n あんがい 弱虫じゃねーかよ\\n \\n{1E}また 冒険する気になったら来なよ\\n あっしは いつでも\\n 手助けさせて もらうからよ",
+   "old_en": "What's this, you\\n aren't such a coward after all!\\n \\n{1E}Come again when you feel like adventuring.\\n I'll always be\\n glad to lend a hand!",
+   "constraints": "max_slot=78;lines<=1",
+   "fit": {
+    "src": "78",
+    "enc_bytes": "85",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "6",
+    "pages": "3",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=78;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_49a165f0e054",
+   "class": "dialogue",
+   "jp": "まいったな\\n{1A}変な所に{1A}迷いこんじゃったよ\\n{1A}\\n{1E}この城の地下に\\n{1A}山脈を越えて{1A}南へぬける\\n{1A}トンネルが{1A}あると聞いたが…\\n{1E}この地下の奥にある\\n{1A}小部屋が{1A}怪しいと思うけど\\n{1A}どうやって{1A}いけばいいのかなあ\\n{1E}まさか\\n{1A}上の方から\\n{1A}まわってくるなんて{1A}ことは…",
+   "jp_show": "まいったな\\n 変な所に 迷いこんじゃったよ\\n \\n{1E}この城の地下に\\n 山脈を越えて 南へぬける\\n トンネルが あると聞いたが…\\n{1E}この地下の奥にある\\n 小部屋が 怪しいと思うけど\\n どうやって いけばいいのかなあ\\n{1E}まさか\\n 上の方から\\n まわってくるなんて ことは…",
+   "old_en": "Oh no,\\n I've wandered into a strange place.\\n \\n{1E}I heard there's a tunnel under this castle\\n that crosses the mountains\\n and leads south, but...\\n{1E}That small room deep\\n underground seems suspicious,\\n but how do I get there?\\n{1E}Surely there's no way\\n to come around\\n from above...",
+   "constraints": "max_slot=156;lines<=12",
+   "fit": {
+    "src": "156",
+    "enc_bytes": "176",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "12",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=156;jp_lines=12"
+   }
+  },
+  {
+   "unit_id": "u_0a509294581a",
+   "class": "markerless-plain",
+   "jp": "壁の氷は{1A}溶けかかり\\nうすくなっている{1B}\\n{1A}",
+   "jp_show": "壁の氷は 溶けかかり\\nうすくなっている \\n",
+   "old_en": "The ice on the wall is half-melted\\n and growing thin.",
+   "constraints": "max_slot=25",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "33",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "139",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  },
+  {
+   "unit_id": "u_9198ade8fe6f",
+   "class": "markerless-plain",
+   "jp": "炎をはく{1A}ドラゴンならば\\n穴をあけることが{1A}できそうだ{1B}\\n{1A}",
+   "jp_show": "炎をはく ドラゴンならば\\n穴をあけることが できそうだ \\n",
+   "old_en": "A fire-breathing dragon\\n could probably make a hole here.",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "39",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  }
+ ]
+}

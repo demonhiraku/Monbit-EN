@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw299_b171_bank_121",
+ "fingerprint": "ec5733d2b35e1644",
+ "units": {
+  "u_f0129a46b8f0": {
+   "old": "Do you know that among the [15] Evil Kings there's a witch named Bing?\\n{1E}My dad and the others went to defeat her.",
+   "new": "Do you know a witch named Bing is among the [15] Evil Kings?\\n{1E}My dad and the others went to defeat her.",
+   "round": 1
+  },
+  "u_d0c17371e85c": {
+   "old": "Go to the island in the lake south of the shrine and you'll find Tark Village.",
+   "new": "The lake island south of the shrine is Tark Village.",
+   "round": 1
+  },
+  "u_d0d43ea61695": {
+   "old": "This is my fiancee. Thanks to you, we can marry as promised. Thank you so much.",
+   "new": "This is my fiancee. Thanks to you, we can marry as promised. Many thanks.",
+   "round": 1
+  },
+  "u_241616f86ea5": {
+   "old": "The shopkeepers have returned and are running their shops like before.",
+   "new": "The shopkeepers came back and run their shops as before.",
+   "round": 1
+  },
+  "u_9a65c1d1ec9b": {
+   "old": "Dragon Scale\\nUsed in battle, defense rises to [12] times its value for a short time.",
+   "new": "Dragon Scale\\nIn battle, defense rises to [12] times its value briefly.",
+   "round": 1
+  },
+  "u_a4e38e4879f1": {
+   "old": "Let me introduce you.\\n\\n",
+   "new": "I'll introduce.\\n\\n",
+   "round": 2
+  },
+  "u_2f4060f868d9": {
+   "old": "Shield of the Moon\\nWhen equipped, defense rises by [16][10] points.",
+   "new": "Moon Shield\\nEquipping it boosts defense by [16][10].",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

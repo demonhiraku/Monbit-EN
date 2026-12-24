@@ -1,0 +1,91 @@
+jp	en	note
+＠Ｍ / @M	@M	the hero's name slot: keep every @-slot exactly as in the current English; never type a name
+大神官	Great Priest	86 uses; 'Great Priest of the Monbit tribe' for モンビット族の大神官
+モンビット族	Monbit tribe	43 uses
+邪王	Evil King	before a name: 'Evil King Bing'; alone in battle lines the bare name is fine
+邪帝ギール	Evil Emperor Gheel	'Gheel' alone after first mention
+エロー	Ero	corpus majority (25); not Elo/Elow
+バーブ	Baab	
+ブール	Buul	
+レッダ	Redda	
+ビング	Bing	
+念波	Psi	the menu command; 'used Psi' (not 'used the wave'/'psychic power')
+まじない	spell	dialogue: 'save spell', 'revival spell' (menu label is Charm - open with the user, do not change it)
+勇者	hero	lowercase unless a title
+魔物	monsters	
+邪悪の軍団	evil army	
+石板	tablet	
+宿屋	inn	
+浮遊大陸	floating continent	
+浮遊城	floating castle	
+封印	seal	
+村長	elder	
+ゴールド	gold	lowercase in prose ('100 gold'); 'G' only where the JP uses G
+経験値 / 経験	EXP	battle lines
+先制攻撃	strikes first	'X strikes first!'
+戦いのかまえをとった	took a battle stance	one wording for every enemy: 'X took a battle stance!'
+ダメージ	damage	not 'dmg' where it fits
+ユーアランド	Yourland	place name, canon (gate name_canon)
+シーアランド	Sealand	place name, canon (gate name_canon)
+アメリランド	Amerirand	place name, canon (gate name_canon)
+カリアランド	Karialand	place name, canon (gate name_canon)
+オースランド	Ausland	place name, canon (gate name_canon)
+フユウ	Fuyuu	place name, canon (gate name_canon)
+バニール	Banir	place name, canon (gate name_canon)
+ベラン	Beran	place name, canon (gate name_canon)
+マランゼ	Maranze	place name, canon (gate name_canon)
+ドイル	Doyle	place name, canon (gate name_canon)
+トコス	Tokos	place name, canon (gate name_canon)
+トスク	Tosk	place name, canon (gate name_canon)
+ハナカシ	Hanakashi	place name, canon (gate name_canon)
+ダオカン	Daokan	place name, canon (gate name_canon)
+ナッカ	Nakka	place name, canon (gate name_canon)
+カヤバシー	Kayabashi	place name, canon (gate name_canon)
+バンガー	Banger	place name, canon (gate name_canon)
+メガデムンガ	Mega Demunga	place name, canon (gate name_canon)
+デムンガ	Demunga	place name, canon (gate name_canon)
+デタスカ	Detaska	place name, canon (gate name_canon)
+シーバ	Sheeba	place name, canon (gate name_canon)
+ブラキール	Brakeel	place name, canon (gate name_canon)
+キクージ	Kikuji	place name, canon (gate name_canon)
+カノジ	Kanoji	place name, canon (gate name_canon)
+ゴーザミック	Gozamic	place name, canon (gate name_canon)
+ノール	Noor	place name, canon (gate name_canon)
+エーデン	Eden	place name, canon (gate name_canon)
+マール	Marl	place name, canon (gate name_canon)
+トレーク	Trek	place name, canon (gate name_canon)
+デール	Dale	place name, canon (gate name_canon)
+ターラ	Tara	place name, canon (gate name_canon)
+ロールック	Rolook	place name, canon (gate name_canon)
+オーガ	Oga	place name, canon (gate name_canon)
+ノートン	Norton	place name, canon (gate name_canon)
+ビマール	Bimaal	place name, canon (gate name_canon)
+カプル	Kaple	place name, canon (gate name_canon)
+ムスク	Musk	place name, canon (gate name_canon)
+トムス	Tomus	place name, canon (gate name_canon)
+ゼルス	Zelus	place name, canon (gate name_canon)
+リスカ	Riska	place name, canon (gate name_canon)
+ガスタ	Gasta	place name, canon (gate name_canon)
+カバロ	Kabaro	place name, canon (gate name_canon)
+カバチ	Kabachi	place name, canon (gate name_canon)
+モッコロ	Mokkoro	place name, canon (gate name_canon)
+トルポノ	Torpono	place name, canon (gate name_canon)
+ポロッサ	Porossa	place name, canon (gate name_canon)
+ランダ	Randa	place name, canon (gate name_canon)
+リントン	Linton	place name, canon (gate name_canon)
+セリナ	Selina	place name, canon (gate name_canon)
+ヤンプ	Yamp	place name, canon (gate name_canon)
+ペノン	Penon	place name, canon (gate name_canon)
+アルマ	Alma	place name, canon (gate name_canon)
+タリア	Talia	place name, canon (gate name_canon)
+ゴラン	Golan	place name, canon (gate name_canon)
+アルジ	Arji	place name, canon (gate name_canon)
+サニア	Sania	place name, canon (gate name_canon)
+ウタル	Utal	place name, canon (gate name_canon)
+ウルバ	Ulba	place name, canon (gate name_canon)
+エルパ	Elpa	place name, canon (gate name_canon)
+トレモ	Tremo	place name, canon (gate name_canon)
+タルク	Tark	place name, canon (gate name_canon)
+ランス	Reims	place name, canon (gate name_canon)
+monster names	see tr/enemy_names.tsv	the battle data ships these spellings
+item names	see item_names_patch.NAMES	the menu shows short forms (EvoMoss); prose may spell them out (Evolution Moss) but must be recognisably the same item

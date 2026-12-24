@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw313_b179_bank_130",
+ "fingerprint": "10347b85df4328ab",
+ "units": {
+  "u_c97f74a39214": {
+   "old": "I live in the floating castle\\n and tend the Bell of Peace,\\n which announces peace to the lower world.",
+   "new": "I live in the floating castle\\n and tend the Bell of Peace,\\n announcing peace to the lower world.",
+   "round": 1
+  },
+  "u_9a26fbc2134d": {
+   "old": "But the floating castle\\n was attacked by Evil Emperor Gheel,\\n so I fled underground.",
+   "new": "But Evil Emperor Gheel\\n attacked the floating castle,\\n and I fled underground.",
+   "round": 1
+  },
+  "u_793ec094ced7": {
+   "old": "Gheel is a terrible fellow.\\n With his curse, he turned my attendants\\n into small forms... uuu...",
+   "new": "Gheel is awful.\\n His curse shrank my attendants\\n into small forms... uuu...",
+   "round": 2
+  },
+  "u_801bb29cca7c": {
+   "old": "If you defeat Evil Emperor Gheel, the curse on my attendants\\n will be lifted and peace restored\\n to the world, but...\\n{1E}From now on, when you come from the lower world,\\n please come using Hoop.\\n You can return here easily, you see.",
+   "new": "Beat Evil Emperor Gheel and my attendants'\\n curse lifts, world peace returns...\\n{1E}When you come from the lower world,\\n please use Hoop.\\n You can get back here easily.",
+   "round": 2
+  },
+  "u_79fcf8f4961e": {
+   "old": "Ah... that's right.\\n From now on, when you come from the lower world,\\n please use Hoop.\\n{1E}You can come to this Floating Sage's room\\n in no time at all, you see.",
+   "new": "Ah... yes.\\n From now on, when you come from below,\\n please use Hoop.\\n{1E}You can reach this Floating Sage's room\\n in no time at all, you see.",
+   "round": 2
+  },
+  "u_db341213b3f3": {
+   "old": "Oh, those ears... the Monbit tribe.\\n How good of you to come\\n all the way to the floating continent.",
+   "new": "Oh, those ears... Monbit!\\nHow good of you to reach\\nour floating continent.",
+   "round": 2
+  },
+  "u_463bbcb05f92": {
+   "old": "Gheel's aim is the fragment of the Demon Star Gheel\\n that lies here,\\n the In Stone that hides the source of evil.",
+   "new": "Gheel seeks the Demon Star Gheel shard here,\\n the In Stone hiding evil's source.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_c1f4c822affe": {
+   "old": "Oh... ohh!\\n At last, the dragon has become\\n a Holy Dragon...\\n{1E}Until now, the Holy Dragon\\n was only heard of in legend.\\n Its power is said to shake heaven and earth...\\n{1E}If so, then defeating Evil Emperor Gheel\\n and building a peaceful world again\\n is no longer a dream.",
+   "draft": "Oh... ohh!\\n The dragon finally\\n became a Holy Dragon...\\n{1E}The Holy Dragon was till now\\n only legend.\\n Its power shakes heaven and earth, they say...\\n{1E}So beating Evil Emperor Gheel\\n and rebuilding a peaceful world\\n is no dream.",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

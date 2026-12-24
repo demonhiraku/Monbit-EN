@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw156_b091_bank_070",
+ "fingerprint": "990e84a805da5376",
+ "units": {
+  "u_d2fa8b428731": {
+   "old": "Hey, @M.\\n There's something I want to tell you. \\n{1E}Actually, I... no, I am\\n a Monbit, just like you.\\n{1E}My name is @Q,\\n princess of the Monbit.\\n I'm sorry for hiding it.\\n{1E}Your father, the Great Priest,\\n saved me. My nurse raised me\\n and hid me away in Sealand.\\n{1E}But I heard a rumor that someone\\n had saved Yourland and Karialand,\\n and I wondered if it might be you.",
+   "new": "Hey, @M.\\n There's something I want to tell you. \\n{1E}Actually, I... no, I am\\n a Monbit, just like you.\\n{1E}My name is @Q,\\n princess of the Monbit.\\n I'm sorry for hiding it.\\n{1E}Your father, the Great Priest,\\n saved me. My nurse raised me\\n and hid me in Sealand.\\n{1E}But I heard a rumor that someone\\n had saved Yourland and Karialand,\\n and I wondered if it was you.",
+   "round": 1
+  },
+  "u_981650d0e769": {
+   "old": "Welcome, you have come.\\n Oh? That sword is the Great Priest's Sword.\\n Aha... I understand.",
+   "new": "Welcome, you have come.\\n Oh? That sword is the Great Priest's Sword.\\n Aha... I see.",
+   "round": 1
+  },
+  "u_031e1d8107e3": {
+   "old": "But when I learned it was a fellow Monbit,\\n and the Great Priest's son at that,\\n I was astonished. But... if",
+   "new": "I was shocked to learn it was a Monbit\\n and the Great Priest's son, too. But... if",
+   "round": 2
+  },
+  "u_8af4ebd560ba": {
+   "old": "I hear the Temple of Peace\\n hides its form within the desert.\\n{1E}When the power of the Great Priest's Sword is revived,\\n surely the temple will reveal itself\\n before you.",
+   "new": "I hear the Temple of Peace\\n hides itself in the desert.\\n{1E}When the Great Priest's Sword's power returns,\\n the temple will surely show itself\\n before you.",
+   "round": 2
+  },
+  "u_757a2a2cf10d": {
+   "old": "If that person truly had the courage\\n the rumors spoke of,\\n they should lend me their strength.",
+   "new": "If that person really has the courage\\n the rumors tell of,\\n they should help me.",
+   "round": 2
+  },
+  "u_2006a928ef07": {
+   "old": "Thinking that, I ignored my nurse's protests\\n and set out myself, so I could\\n meet you a day sooner.",
+   "new": "Thinking so, I ignored my nurse and left\\n to meet you a day sooner.",
+   "round": 2
+  },
+  "u_42d8c9074936": {
+   "old": "If your courage and strength were not as the rumors said,\\n lending you my power and defeating Gheel\\n would be utterly impossible.\\n{1E}So I followed you this far without revealing\\n who I was. But you are truly\\n a person of great courage. \\n{1E}The Evil Emperor Gheel is the enemy of the Monbit...\\n no, of all the people of the world.\\n Please let me lend you my strength... no,\\n{1E}please let me join your journey.\\n With the royal magic, I can help\\n you and the dragon. \\n{1E}Would you go to Alma Village, where I lived?\\n I want to greet my nurse.\\n{1E}Alma Village is far east of the shrine.\\n I must get my things ready too...\\n Come, let's go.",
+   "new": "If your courage and strength aren't as rumored,\\nmy power couldn't help you beat Gheel\\nat all.\\n{1E}So I came here hiding\\nwho I am. But you're truly\\nbrave.\\n{1E}Evil Emperor Gheel is the Monbit's enemy...\\nno, the enemy of all the world's people.\\nPlease let me lend my strength... no,\\n{1E}please let me travel with you.\\nWith royal magic, I can help\\nyou and the dragon.\\n{1E}Will you go to Alma Village where I lived?\\nI want to greet my nurse.\\n{1E}Alma Village is far east of the shrine.\\nI must ready my things too...\\nCome, let's go.",
+   "round": 2
+  },
+  "u_d5cad965f622": {
+   "old": "The Stone Idol of Sealand is the guardian of water.\\n It will bestow the power of the pure water spirit\\n upon your sword.\\n{1E}You have cleansed the water's filth.\\n Surely the Stone Idol will answer\\n your request.",
+   "new": "Sealand's Idol is water's guardian.\\nIt will lend your sword pure\\nwater spirit's power.\\n{1E}You cleansed the water's dirt.\\nThe Idol too should surely answer\\nyour plea.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

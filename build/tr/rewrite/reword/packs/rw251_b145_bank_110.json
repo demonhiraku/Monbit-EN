@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw251_b145_bank_110",
+ "source_batch": "b145_bank_110",
+ "scene": "bank_110",
+ "names": "神火のランプ = Holy Fire Lamp (short: Holy Lamp); ププ = Pupu; マランゼ = Maranze; ターラ = Tara; モンビット族 = Monbit; ノス族 = Nos",
+ "fingerprint": "2ce981b6474d3b60",
+ "rows": [
+  {
+   "unit_id": "u_c2ebea7cf04b",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}村の勇者様を…\\n{1A}よかったわ{1A}ご無事で{1B}\\n{1A}ありがとう{1A}ございました{1B}",
+   "jp_show": "まあ 村の勇者様を…\\n よかったわ ご無事で \\n ありがとう ございました",
+   "old_en": "Oh, the village hero...\\nThank goodness you're safe.\\nThank you so much.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "47",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_38f4e8301330",
+   "class": "dialogue",
+   "jp": "村に住む勇者様が\\n{1A}神火のランプを{1A}取り返すために\\n{1A}西にある塔へ{1A}向かわれたのです\\n{1E}ですが…どうなされたのか\\n{1A}なかなか{1A}戻ってこられませんの\\n{1A}勇者様が{1A}心配ですわ{1B}",
+   "jp_show": "村に住む勇者様が\\n 神火のランプを 取り返すために\\n 西にある塔へ 向かわれたのです\\n{1E}ですが…どうなされたのか\\n なかなか 戻ってこられませんの\\n 勇者様が 心配ですわ",
+   "old_en": "The hero who lives in the village\\nwent to the tower to the west\\nto take back the Holy Fire Lamp.\\n{1E}But... I wonder what happened to him.\\nHe just won't come back.\\nI'm so worried about him.",
+   "constraints": "max_slot=105;lines<=1",
+   "fit": {
+    "src": "105",
+    "enc_bytes": "120",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=105;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_424df7a1e9c7",
+   "class": "dialogue",
+   "jp": "あー{1A}この辺は{1A}雪ばかりでのう\\n{1A}これといって{1A}珍しいもんは…\\n{1A}あーそうじゃの…\\n{1E}東の方の森を{1A}越えて行くとな\\n{1A}モンビット族の{1A}遺跡があったのう\\n{1A}ただし{1A}ふつうの人は入れんがの",
+   "jp_show": "あー この辺は 雪ばかりでのう\\n これといって 珍しいもんは…\\n あーそうじゃの…\\n{1E}東の方の森を 越えて行くとな\\n モンビット族の 遺跡があったのう\\n ただし ふつうの人は入れんがの",
+   "old_en": "Ah, there's nothing but snow around here.\\nNothing especially rare to speak of...\\nAh, that's right...\\n{1E}If you go past the forest to the east,\\nthere was a Monbit ruin, you know.\\nBut ordinary folk can't get in.",
+   "constraints": "max_slot=107;lines<=6",
+   "fit": {
+    "src": "107",
+    "enc_bytes": "137",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=107;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_1652df2a632c",
+   "class": "dialogue",
+   "jp": "雪と氷が消えちゃったら\\n{1A}なんだか{1A}さみしーなー\\n{1A}かき氷が{1A}食べたくなっちゃった",
+   "jp_show": "雪と氷が消えちゃったら\\n なんだか さみしーなー\\n かき氷が 食べたくなっちゃった",
+   "old_en": "Once the snow and ice are gone,\\nit feels kinda lonely.\\nNow I'm craving shaved ice.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "53",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f6669e572661",
+   "class": "dialogue",
+   "jp": "ぼくもう{1A}あきちゃったよ\\n{1A}おうちの中ばかりで遊んでんの…\\n{1A}でも{1A}お外は寒いし{1A}うーん",
+   "jp_show": "ぼくもう あきちゃったよ\\n おうちの中ばかりで遊んでんの…\\n でも お外は寒いし うーん",
+   "old_en": "I'm bored already.\\nI only ever play inside the house...\\nBut it's cold outside, so hmm.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "61",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d46678c0c5e3",
+   "class": "dialogue",
+   "jp": "勇者のお婆ちゃんは\\n{1A}ターラの村で{1A}孫娘さんと\\n{1A}くらしてるんだってね{1B}",
+   "jp_show": "勇者のお婆ちゃんは\\n ターラの村で 孫娘さんと\\n くらしてるんだってね",
+   "old_en": "I hear the hero's grandma\\nlives with her granddaughter\\nin Tara Village.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "49",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_81c76e9d6c74",
+   "class": "dialogue",
+   "jp": "勇者様{1A}だいじょうぶかなあ…\\n{1A}西の塔の化け者に\\n{1A}勝てるんだろうか？",
+   "jp_show": "勇者様 だいじょうぶかなあ…\\n 西の塔の化け者に\\n 勝てるんだろうか？",
+   "old_en": "I wonder if the hero is all right...\\nCan he beat the monster\\nin the western tower?",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "51",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c8cc49e2a2af",
+   "class": "dialogue",
+   "jp": "ずーっと北の方にね\\n{1A}旅人のための{1A}山小屋があるわよ\\n{1A}その少し南に{1A}ターラの村があるの",
+   "jp_show": "ずーっと北の方にね\\n 旅人のための 山小屋があるわよ\\n その少し南に ターラの村があるの",
+   "old_en": "Way up to the north,\\nthere's a mountain hut for travelers.\\nA little south of that is Tara Village.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "64",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw361_b209_bank_192",
+ "source_batch": "b209_bank_192",
+ "scene": "bank_192",
+ "names": "当たり券 = Winning Ticket (short: WinTix)",
+ "fingerprint": "318febfe9b86b381",
+ "rows": [
+  {
+   "unit_id": "u_da70eccfddba",
+   "class": "dialogue",
+   "jp": "おっほっほ\\n{1A}今日は{1A}勝ったぞぉ{1B}\\n{1A}\\n{1E}これで{1A}帰りゃあ\\n{1A}あの{1A}口うるさい{1A}ばあさまも\\n{1A}ええ顔すんじゃろ…\\n{1E}じゃが{1A}も少し{1A}遊びたいし\\n{1A}もし{1A}負けたら{1A}ばあさまが…\\n{1A}\\n{1E}うーむむむ\\n{1A}思案の{1A}しどころじゃわい\\n{1A}",
+   "jp_show": "おっほっほ\\n 今日は 勝ったぞぉ \\n \\n{1E}これで 帰りゃあ\\n あの 口うるさい ばあさまも\\n ええ顔すんじゃろ…\\n{1E}じゃが も少し 遊びたいし\\n もし 負けたら ばあさまが…\\n \\n{1E}うーむむむ\\n 思案の しどころじゃわい\\n",
+   "old_en": "Ho ho ho!\\n I won today!\\n \\n{1E}If I go home now,\\n that nagging old granny will\\n look pleased, I reckon...\\n{1E}But I want to play a bit more,\\n and if I lose, the old granny will...\\n \\n{1E}Hmm hmm hmm.\\n This is a tough call, it is.\\n",
+   "constraints": "max_slot=125;lines<=12",
+   "fit": {
+    "src": "125",
+    "enc_bytes": "137",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=125;jp_lines=12"
+   }
+  },
+  {
+   "unit_id": "u_807a6d2ae1b9",
+   "class": "dialogue",
+   "jp": "私の彼ったら{1A}情けないわー\\n{1A}すっかり{1A}はずれて\\n{1A}怒って{1A}帰っちゃったのよ",
+   "jp_show": "私の彼ったら 情けないわー\\n すっかり はずれて\\n 怒って 帰っちゃったのよ",
+   "old_en": "My boyfriend is so pathetic!\\n He missed completely\\n and stormed off home in a huff.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "55",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a9bde6e2394f",
+   "class": "dialogue",
+   "jp": "でも{1A}私は{1A}大当りーで\\n{1A}ほっくほくよ{1B}\\n{1A}",
+   "jp_show": "でも 私は 大当りーで\\n ほっくほくよ \\n",
+   "old_en": "But I hit the jackpot,\\n so I'm on cloud nine!\\n",
+   "constraints": "max_slot=25;lines<=3",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "30",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "141",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_711002d9e05c",
+   "class": "dialogue",
+   "jp": "こうなったら{1A}男なんて\\n{1A}目じゃないわ{1B}\\n{1A}次のレースも{1A}がんばらなきゃ{1B}",
+   "jp_show": "こうなったら 男なんて\\n 目じゃないわ \\n 次のレースも がんばらなきゃ",
+   "old_en": "At this point, men are\\n nothing to me!\\n I have to do my best in the next race too.",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "51",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3e98ddbf5311",
+   "class": "dialogue",
+   "jp": "お客さん{1A}お客さん{1B}\\n{1A}券を{1A}買うんだったら\\n{1A}第·13·コースだぜ{1B}\\n{1E}なんたって\\n{1A}俺が{1A}育てた動物だからね{1B}\\n{1A}\\n{1E}でも…\\n{1A}はずれたら{1A}ゴメンよ\\n{1A}調子の悪い時も{1A}あるでよ",
+   "jp_show": "お客さん お客さん \\n 券を 買うんだったら\\n 第[13]コースだぜ \\n{1E}なんたって\\n 俺が 育てた動物だからね \\n \\n{1E}でも…\\n はずれたら ゴメンよ\\n 調子の悪い時も あるでよ",
+   "old_en": "Hey, mister, mister!\\n If you're buying a ticket,\\n it's course [13]!\\n{1E}After all,\\n it's the animal I raised!\\n \\n{1E}But...\\n sorry if it loses!\\n Sometimes it's in bad shape.",
+   "constraints": "max_slot=101;lines<=1",
+   "fit": {
+    "src": "101",
+    "enc_bytes": "106",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=101;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d6f93af77e5d",
+   "class": "dialogue",
+   "jp": "レース場でしたら{1A}二階です\\n{1A}そちらの階段をのぼって{1A}右手の\\n{1A}券売所で{1A}券をお求めください\\n{1E}また\\n{1A}一階の交換所にて{1A}当り券と\\n{1A}物品の交換を行なっております\\n{1E}それでは{1A}がんばってください\\n{1A}\\n{1A}",
+   "jp_show": "レース場でしたら 二階です\\n そちらの階段をのぼって 右手の\\n 券売所で 券をお求めください\\n{1E}また\\n 一階の交換所にて 当り券と\\n 物品の交換を行なっております\\n{1E}それでは がんばってください\\n \\n",
+   "old_en": "The racetrack is on the second floor.\\n Go up those stairs and buy your ticket\\n at the ticket booth on your right.\\n{1E}Also,\\n at the exchange counter on the first floor,\\n we exchange Winning Tickets for goods.\\n{1E}Well then, do your best!\\n \\n",
+   "constraints": "max_slot=125;lines<=9",
+   "fit": {
+    "src": "125",
+    "enc_bytes": "154",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "10",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=125;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_57293747ea51",
+   "class": "dialogue",
+   "jp": "良いものが入ってましたか？\\n{1A}また{1A}どうぞ{1B}",
+   "jp_show": "良いものが入ってましたか？\\n また どうぞ",
+   "old_en": "Did you get something good?\\n Please come again.",
+   "constraints": "max_slot=24;lines<=2",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "30",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_41be0da95e42",
+   "class": "dialogue",
+   "jp": "ここは{1A}レースの当り券と\\n{1A}品物を交換する\\n{1A}交換所です\\n{1E}当り券·11·枚で{1A}·14·つの木の箱\\n{1A}·13·枚で{1A}·14·つの銅の箱\\n{1A}·15·枚で{1A}·14·つの金の箱が出ます\\n{1E}·14·つの箱の中から\\n{1A}好きな箱を{1A}選んでくださいね\\n{1A}何が当るかは{1A}お楽しみ{1B}",
+   "jp_show": "ここは レースの当り券と\\n 品物を交換する\\n 交換所です\\n{1E}当り券[11]枚で [14]つの木の箱\\n [13]枚で [14]つの銅の箱\\n [15]枚で [14]つの金の箱が出ます\\n{1E}[14]つの箱の中から\\n 好きな箱を 選んでくださいね\\n 何が当るかは お楽しみ",
+   "old_en": "This is the exchange counter where\\n you trade race Winning Tickets\\n for goods.\\n{1E}[11] Winning Tickets get you [14] wooden boxes.\\n [13] get you [14] bronze boxes.\\n [15] get you [14] gold boxes.\\n{1E}From the [14] boxes,\\n please choose the box you like.\\n What you win is a surprise.",
+   "constraints": "max_slot=140;lines<=1",
+   "fit": {
+    "src": "140",
+    "enc_bytes": "170",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "12",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=140;jp_lines=1"
+   }
+  }
+ ]
+}

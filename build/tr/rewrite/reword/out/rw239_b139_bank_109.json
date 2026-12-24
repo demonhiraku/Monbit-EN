@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw239_b139_bank_109",
+ "fingerprint": "2a622fd74f220646",
+ "units": {
+  "u_8aab3db232aa": {
+   "old": "Well now, we've arrived at Amerirand.\\n \\n{1E}We'll be heading back to the island now.\\n \\n{1E}Stand firm against the evil ones\\n and defeat them, I pray.",
+   "new": "Here we are at Amerirand.\\n \\n{1E}We'll head back to the island now.\\n \\n{1E}Stand firm against the evil ones\\n and defeat them, I pray.",
+   "round": 1
+  },
+  "u_f6b06c8e3445": {
+   "old": "Earthquake!",
+   "new": "Quake!",
+   "round": 1
+  },
+  "u_71ea02a97167": {
+   "old": "As bad luck would have it,\\n@[10] and the others\\nslipped and fell down.",
+   "new": "Sadly,\\n@[10] and the rest\\nslipped and fell.",
+   "round": 1
+  },
+  "u_2d9678594961": {
+   "old": "@[10] and the others\\nfainted.",
+   "new": "@[10] and the rest\\nfainted.",
+   "round": 1
+  },
+  "u_8d39e8ccc757": {
+   "old": "Welcome, welcome.\\nThis here's Tara village.",
+   "new": "Welcome!\\nThis is Tara village.",
+   "round": 1
+  },
+  "u_a28b5251e9b1": {
+   "old": "Oh, thank goodness!\\nI don't know how, but we made it to land.\\nFor a while there, I thought we were done for.",
+   "new": "Oh, thank goodness!\\nSomehow we made land.\\nI thought we were finished.",
+   "round": 1
+  },
+  "u_c9ead7613a97": {
+   "old": "H-hey, are you all right?\\n It's me, do you know me?\\n It's @Q.\\n{1E}Please,\\n wake up quickly.\\n \\n{1E}The village...\\n Tara's village is in trouble.\\n Please wake up.\\n@M woke up\\nat the voice of Princess @Q.",
+   "new": "H-hey, are you okay?\\n It's me, remember me?\\n It's @Q.\\n{1E}Please,\\n wake up now.\\n \\n{1E}The village...\\n Tara's village is in danger.\\n Please wake up.\\n@M woke up\\nhearing Princess @Q.",
+   "round": 2
+  },
+  "u_63f440f93105": {
+   "old": "Good heavens!\\nThe shock of the earthquake\\nset the island adrift!",
+   "new": "Oh!\\nThe quake shock\\nset the isle adrift!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

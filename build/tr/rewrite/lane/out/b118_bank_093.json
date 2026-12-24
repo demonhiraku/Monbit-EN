@@ -1,0 +1,71 @@
+{
+ "batch_id": "b118_bank_093",
+ "ok": true,
+ "units": {
+  "u_5a348c94c1f9": {
+   "faithful": "You... What have you done with Lord Algoll? I won't let you go home!",
+   "final": "You... What did you do to Lord Algoll?\\nI won't let you go home!"
+  },
+  "u_5b3d8894c190": {
+   "faithful": "What are you? Where did you come from? You're a face I've never seen before.",
+   "final": "Who are you? Where did you come from?\\nI've never seen you before."
+  },
+  "u_068a5d9d5e19": {
+   "faithful": "The only one who can give us orders is Lord Algoll, who holds the Salaman Flute.",
+   "final": "Only Lord Algoll, who holds the Salaman Flute,\\ncan give us orders."
+  },
+  "u_afe3a223174f": {
+   "faithful": "If you think I'm just a girl and go easy on me, you'll be sorry. Even if I look like this, I'm an evil female soldier.",
+   "final": "If you think I'm just a girl and go easy on me,\\nyou'll regret it. I'm an evil female soldier, you know."
+  },
+  "u_23e776ffc3c5": {
+   "faithful": "I won't let you go home. Don't underestimate the evil soldiers just because I'm a kid.",
+   "final": "I won't let you go home.\\nDon't underestimate evil soldiers just because I'm a kid."
+  },
+  "u_ecb99a1016f3": {
+   "faithful": "Heh heh heh! The grown-ups are all shaking in their boots over Lord Gheel!",
+   "final": "Heh heh heh! The grown-ups are all\\nscared stiff of Lord Gheel!"
+  },
+  "u_96415ed4c4ea": {
+   "faithful": "I'm sure I'll become a fine evil soldier that Lord Gheel takes a liking to!",
+   "final": "I'll become a fine evil soldier\\nthat Lord Gheel takes a liking to!"
+  },
+  "u_e1afad6ee0be": {
+   "faithful": "We fight for Lord Gheel. I won't let you go home!",
+   "final": "We fight for Lord Gheel.\\nI won't let you go home!"
+  },
+  "u_6561de1cccc8": {
+   "faithful": "I've woken up. Lord Gheel is the true great king of this world. The Monbit are nothing to me.",
+   "final": "I've woken up. Lord Gheel is this world's true great king.\\nThe Monbit are nothing to me."
+  },
+  "u_80ffbe7f67ef": {
+   "faithful": "I'm a proud evil soldier. I'm Lord Gheel's loyal subordinate.",
+   "final": "I'm a proud evil soldier.\\nI'm Lord Gheel's loyal subordinate."
+  },
+  "u_38418cbaf1a3": {
+   "faithful": "What are you doing, chatting so leisurely? We're about to go conquer the world.",
+   "final": "What are you doing, chatting so leisurely?\\nWe're about to go conquer the world."
+  },
+  "u_cef49363639e": {
+   "faithful": "I'm so happy. To think we can be of service to Lord Gheel... it's like a dream.",
+   "final": "I'm so happy. Being of service to Lord Gheel\\nfeels like a dream."
+  },
+  "u_b9bd83a9a04f": {
+   "faithful": "Who are you? How did you manage to get into this sealed rocky mountain... hm?\\n{1E}Ho ho... I see. You're the surviving Monbit I've heard rumors about.\\n{1E}Unfortunately, the children's hearts have already been sealed inside the Salaman Flute by me, Algoll.\\n{1E}In exchange, I planted evil hearts in the children. Now they are Lord Gheel's loyal soldiers.\\n{1E}Mu hu hu. How convenient. Along with the children, I'll make you a gift for Lord Gheel.",
+   "final": "Who are you? How did you get into this sealed mountain... hm?\\n{1E}Ho ho... I see. You're the surviving Monbit I've heard about.\\n{1E}Sadly, I, Algoll, have already sealed the children's hearts inside the Salaman Flute.\\n{1E}In exchange, I planted evil hearts in them. Now they're Lord Gheel's loyal soldiers.\\n{1E}Mu hu hu. How convenient. I'll make you a gift for Lord Gheel, along with the children."
+  },
+  "u_5bbb675136dd": {
+   "faithful": "@S blew @[11].",
+   "final": "@S blew @[11]."
+  },
+  "u_0f73d71371e6": {
+   "faithful": "The sound of the flute wiped away the evil hearts of the children and planted the righteous heart of the one who blew it.",
+   "final": "The flute's sound wiped away the children's evil hearts\\nand planted the blower's righteous heart."
+  },
+  "u_f0cd37c0b4fd": {
+   "faithful": "@[10] fell asleep.",
+   "final": "@[10] fell asleep."
+  }
+ },
+ "bad": {}
+}

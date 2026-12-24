@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw386_b226_bank_125",
+ "source_batch": "b226_bank_125",
+ "scene": "bank_125",
+ "names": "邪帝ギール = Gheel; バニール = Banir",
+ "fingerprint": "17473427a119506a",
+ "rows": [
+  {
+   "unit_id": "u_de5bf95b79bd",
+   "class": "dialogue",
+   "jp": "無人の{1A}·11·軒家だけとはなぁ\\n{1A}まさか{1A}邪帝ギールには\\n{1A}町を無にする力が{1A}あるのか…",
+   "jp_show": "無人の [11]軒家だけとはなぁ\\n まさか 邪帝ギールには\\n 町を無にする力が あるのか…",
+   "old_en": "Only [11] empty houses...\\n Could Evil Emperor Gheel really\\n have the power to wipe out a town...",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "58",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  }
+ ]
+}

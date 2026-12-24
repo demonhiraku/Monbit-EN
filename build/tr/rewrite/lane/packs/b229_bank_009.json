@@ -1,0 +1,117 @@
+{
+ "batch_id": "b229_bank_009",
+ "scene": "bank_009",
+ "prev": [],
+ "next": [],
+ "names": "トビー = Toby",
+ "rows": [
+  {
+   "unit_id": "u_90029324d3df",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=6",
+   "jp": "ァπギぞぁ",
+   "jp_show": "ァπギぞぁ",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_28baf6e36462",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=6",
+   "jp": "ァπノぞぁ",
+   "jp_show": "ァπノぞぁ",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_8f25684412f6",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=6",
+   "jp": "ァπロぞぁ",
+   "jp_show": "ァπロぞぁ",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_6796239673ce",
+   "class": "fullscan-candidate",
+   "role": "inline-candidate",
+   "constraints": "max_slot=6",
+   "jp": "トビー",
+   "jp_show": "トビー",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_7b245bccb8db",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=8",
+   "jp": "印の輪　",
+   "jp_show": "印の輪",
+   "legacy_len": 6
+  },
+  {
+   "unit_id": "u_821e287c6570",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "ユーアの印",
+   "jp_show": "ユーアの印",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_0fc151d09611",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "カリアの印",
+   "jp_show": "カリアの印",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_07436eee34e6",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "シーアの印",
+   "jp_show": "シーアの印",
+   "legacy_len": 9
+  },
+  {
+   "unit_id": "u_bf83d5347371",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "アメリの印",
+   "jp_show": "アメリの印",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_d3f2703d11ac",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "オースの印",
+   "jp_show": "オースの印",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_6640e4a39293",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "メッセージ",
+   "jp_show": "メッセージ",
+   "legacy_len": 7
+  },
+  {
+   "unit_id": "u_77a668549022",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=8",
+   "jp": "世界地図",
+   "jp_show": "世界地図",
+   "legacy_len": 9
+  }
+ ]
+}

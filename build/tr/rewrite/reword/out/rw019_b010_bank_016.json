@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw019_b010_bank_016",
+ "fingerprint": "dfa4a2c4964228e8",
+ "units": {
+  "u_03712962daa9": {
+   "old": "@[10] (Aurora Mirror)\\nA holy mirror with the power to restore\\nsanity to a comrade hit by Marineo magic.",
+   "new": "@[10] (Aurora Mirror)\\nA sacred mirror curing a friend\\ncrazed by Marineo magic.",
+   "round": 2
+  },
+  "u_1db92e045322": {
+   "old": "@[10] (Tattered Umbrella)\\nA ragged umbrella with a hole in it.",
+   "new": "@[10] Ragged Umbrella\\nIt's holey.",
+   "round": 2
+  },
+  "u_8a141635f9a6": {
+   "old": "@[10] (Holy Ore)\\nA mysterious ore handed down among the Monbit.\\nWorked into a weapon, it gains the power to banish evil.",
+   "new": "@[10] (Holy Ore)\\nThe Monbit hand down this mystic ore.\\nAs a weapon, it gains power to banish evil.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

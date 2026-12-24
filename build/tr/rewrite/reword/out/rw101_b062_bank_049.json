@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw101_b062_bank_049",
+ "fingerprint": "d227a08e5eb09336",
+ "units": {
+  "u_ec6341fe8ee8": {
+   "old": "Long ago, Karialand's hero\\nprotected himself from flames\\nwith the Megaro Shield.",
+   "new": "Long ago, Karialand's hero\\nshielded himself from flames\\nwith the Megaro Shield.",
+   "round": 1
+  },
+  "u_3cc8ebfd4a9a": {
+   "old": "The one who saved Karialand was\\na long-eared traveling boy of\\ngreat courage and strength.",
+   "new": "Karialand was saved by a\\nlong-eared traveling boy of\\ngreat courage and strength.",
+   "round": 1
+  },
+  "u_e798081cee9a": {
+   "old": "You're right, it was a child's doing.\\nI got carried away too, my fault.\\nWell, be more careful from now on.",
+   "new": "Right, a child did it.\\nI got too excited, my fault.\\nWell, watch out from now on.",
+   "round": 2
+  },
+  "u_323ec222c266": {
+   "old": "Then I'll give you one mushroom.\\nBe careful it doesn't explode.\\n",
+   "new": "Take a mushroom, then.\\nMind that it doesn't explode.\\n",
+   "round": 2
+  },
+  "u_3c15039b21bc": {
+   "old": "Evil King Redda is said to\\nuse fire often. An ordinary shield\\nwon't hold it off.\\n{1E}Long ago, the Megaro Shield used by\\nthis land's hero is said to be\\nhidden in the northern cave.\\n{1E}But that northern cave should be\\nravaged by the evil ones too.\\nWhether you can get the shield...",
+   "new": "Evil King Redda is said to\\nuse fire often. A normal shield\\ncan't stop it.\\n{1E}Long ago, this land's hero used\\nthe Megaro Shield, said to lie\\nin the northern cave.\\n{1E}But that northern cave should be\\nravaged by the evil ones too.\\nCan you get the shield...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

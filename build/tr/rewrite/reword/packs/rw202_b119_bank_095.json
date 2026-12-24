@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw202_b119_bank_095",
+ "source_batch": "b119_bank_095",
+ "scene": "bank_095",
+ "names": "破邪の矢じり = Anti-Evil Arrowhead (short: BaneTip); バスチ = Baschi; エナ = Ena",
+ "fingerprint": "86ccd6d16f2936b9",
+ "rows": [
+  {
+   "unit_id": "u_a2619986047e",
+   "class": "markerless-plain",
+   "jp": "すると…\\n歌にこたえて\\n洞くつの入口が{1A}開いた",
+   "jp_show": "すると…\\n歌にこたえて\\n洞くつの入口が 開いた",
+   "old_en": "Then... answering the song, the cave entrance opened.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "32",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_d8264bf3df9d",
+   "class": "dialogue",
+   "jp": "私の名は{1A}バスチ\\n{1A}破邪の矢じりを\\n{1A}手にせし者に{1A}告げる\\n{1E}その矢じり{1A}最強にして\\n{1A}何ものをも{1A}貫くものなれば\\n{1A}邪悪なる結界も{1A}打ち破ろう{1B}\\n{1E}勇気ある{1A}心正しき者よ\\n{1A}邪悪の扉の前にて{1A}迷うことなく\\n{1A}破邪の矢じりを{1A}打ちおろすのだ{1B}",
+   "jp_show": "私の名は バスチ\\n 破邪の矢じりを\\n 手にせし者に 告げる\\n{1E}その矢じり 最強にして\\n 何ものをも 貫くものなれば\\n 邪悪なる結界も 打ち破ろう \\n{1E}勇気ある 心正しき者よ\\n 邪悪の扉の前にて 迷うことなく\\n 破邪の矢じりを 打ちおろすのだ",
+   "old_en": "My name is Baschi.\\n I speak to the one who holds the Anti-Evil Arrowhead.\\n{1E}That arrowhead is the strongest of all,\\n and since it pierces anything,\\n it will also break through the evil barrier.\\n{1E}O one of courage and a righteous heart,\\n before the door of evil, without hesitation,\\n strike down with the Anti-Evil Arrowhead.",
+   "constraints": "max_slot=154;lines<=1",
+   "fit": {
+    "src": "154",
+    "enc_bytes": "210",
+    "overflow_bytes": "56",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "15",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=154;jp_lines=1"
+   }
+  }
+ ]
+}

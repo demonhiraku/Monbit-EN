@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw295_b168_bank_120",
+ "fingerprint": "f430ba0a7841d51c",
+ "units": {
+  "u_8462396bbaf9": {
+   "old": "I'm Kanoji...\\n Sorry, but I'm in the middle of research\\n and very busy right now.\\n{1E}I can't talk or anything.\\n Sorry, but please leave.",
+   "new": "I'm Kanoji...\\n Sorry, I'm researching\\n and very busy now.\\n{1E}I can't talk or anything.\\n Sorry, but please leave.",
+   "round": 1
+  },
+  "u_5479b02f66bb": {
+   "old": "Nuhyohyo!\\n Even monsters\\n are cute once they're pigs.",
+   "new": "Nuhyohyo!\\n Even monsters\\n are cute as pigs.",
+   "round": 1
+  },
+  "u_50df4366d3fd": {
+   "old": "Oh my... help me...\\n I'm old, so\\n I wouldn't taste good even if you ate me...\\n{1E}What's this, are you travelers?\\n Don't scare me like that.\\n You've shortened my lifespan!",
+   "new": "Oh my, help me...\\n I'm old, so I'd taste bad\\n if eaten...\\n{1E}So you're travelers?\\n Don't scare me.\\n You've shortened my life!",
+   "round": 2
+  },
+  "u_ba2a67d46632": {
+   "old": "Oh my...\\n@[10] and the others\\nreturned to their original forms.",
+   "new": "Wow...\\n@[10] and the rest\\nare restored.",
+   "round": 2
+  },
+  "u_57c7b5301a08": {
+   "old": "Wh-what, what!\\n So you folks\\n have turned into pigs?\\n{1E}I thought I was one bottle short of medicine...\\n I see.\\n It was my little rascal.\\n{1E}He did a bad thing, that one.\\n I'll turn you back right away.\\n Just stay as you are, stay as you are...\\n{1E}R-right away, right away.\\n If I just sprinkle this medicine on you...\\n \\nKanoji sprinkled medicine on @[10] and the others.\\nSprinkle, sprinkle, sprinkle, sprinkle.",
+   "new": "Wh-what, what!\\nYou folks\\nare pigs now?\\n{1E}One bottle short, I thought...\\nI see.\\nMy bad kid did it.\\n{1E}He did wrong.\\nI'll turn you back now.\\nStay as is, stay as is...\\n{1E}S-s-soon, right away.\\nIf I sprinkle this...\\nKanoji sprinkled medicine\\non @[10] and others.\\nSprinkle, sprinkle, sprinkle.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

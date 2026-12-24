@@ -1,0 +1,160 @@
+{
+ "batch_id": "r008_b008_bank_016",
+ "names": "ベビードラゴン = Baby Dragon; バーマ = Bama; ドラゴンの卵 = Dragon Egg (short: DragonEgg); ミルク = Milk; おしゃぶり = Pacifier; 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_29d98f03d98e",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n効力の続く間は{1A}旅の途中にいる\\n敵たちを{1A}出にくくさせる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n効力の続く間は 旅の途中にいる\\n敵たちを 出にくくさせる魔法",
+   "en": "<@[10]> MP @[11]\\nWhile it lasts, foes appear\\nless on your travels."
+  },
+  {
+   "unit_id": "u_f6a692969375",
+   "class": "fullscan-candidate",
+   "jp": "ダメージを与える　",
+   "jp_show": "ダメージを与える",
+   "en": "Deals damage"
+  },
+  {
+   "unit_id": "u_4c7744efe1f8",
+   "class": "fullscan-candidate",
+   "jp": "＠·10·（ひかりのつゆくさ）\\nたくわえた{1A}太陽の光を\\n一度に放出するという{1A}聖なる草",
+   "jp_show": "@[10]（ひかりのつゆくさ）\\nたくわえた 太陽の光を\\n一度に放出するという 聖なる草",
+   "en": "Dewgrass\\nSacred grass that frees all\\nits stored sunlight at once."
+  },
+  {
+   "unit_id": "u_71ed8113d3ef",
+   "class": "markerless-plain",
+   "jp": "＠·10·（しんかのこけ）\\n生き物を進化させられると\\n伝えられる{1A}ふしぎな光るコケ",
+   "jp_show": "@[10]（しんかのこけ）\\n生き物を進化させられると\\n伝えられる ふしぎな光るコケ",
+   "en": "Evolution Moss\\nAn odd glowing moss said to make living things evolve."
+  },
+  {
+   "unit_id": "u_f627bf2fcb4a",
+   "class": "markerless-plain",
+   "jp": "＠·10·（はすぶねのたね）\\n池に投げ入れると{1A}舟になるという\\nふしぎなハスの種",
+   "jp_show": "@[10]（はすぶねのたね）\\n池に投げ入れると 舟になるという\\nふしぎなハスの種",
+   "en": "Lotus Seed\\nBecomes a boat when tossed\\ninto a pond. How odd!"
+  },
+  {
+   "unit_id": "u_31d6f44b3112",
+   "class": "markerless-plain",
+   "jp": "＠·10·（まほうのだいす）\\n·12·コのダイスの出た目をかけた数だけ\\n敵にダメージを与えるふしぎなダイス",
+   "jp_show": "@[10]（まほうのだいす）\\n[12]コのダイスの出た目をかけた数だけ\\n敵にダメージを与えるふしぎなダイス",
+   "en": "Magic Dice\\nOdd dice. Damage is the product of [12] dice rolls."
+  },
+  {
+   "unit_id": "u_0dd4cfae31de",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ちちのてがみ）\\nモンビット族の{1A}大神官である父が\\nその息子にのこした手紙",
+   "jp_show": "@[10]（ちちのてがみ）\\nモンビット族の 大神官である父が\\nその息子にのこした手紙",
+   "en": "Father's Letter\\nLeft to his son by the Monbit Great Priest."
+  },
+  {
+   "unit_id": "u_7ee75d247b49",
+   "class": "markerless-plain",
+   "jp": "＠·10·（どらごんのたまご）\\nモンビット族の大神官だけが\\nかえせるという{1A}伝説のドラゴンの卵",
+   "jp_show": "@[10]（どらごんのたまご）\\nモンビット族の大神官だけが\\nかえせるという 伝説のドラゴンの卵",
+   "en": "Dragon Egg\\nLegend says only a Monbit\\nGreat Priest can hatch it."
+  },
+  {
+   "unit_id": "u_e2e32da6133e",
+   "class": "markerless-plain",
+   "jp": "＠·10·（みるく）\\nベビードラゴンの{1A}食料にもなる\\n牛の乳",
+   "jp_show": "@[10]（みるく）\\nベビードラゴンの 食料にもなる\\n牛の乳",
+   "en": "Milk\\nCow's milk, also food for the Baby Dragon."
+  },
+  {
+   "unit_id": "u_90d4b58cb6c6",
+   "class": "markerless-plain",
+   "jp": "＠·10·（どくとりそう）\\n体内の毒を{1A}すべて\\n消し去ることができる{1A}便利な薬草",
+   "jp_show": "@[10]（どくとりそう）\\n体内の毒を すべて\\n消し去ることができる 便利な薬草",
+   "en": "Doctor Grass\\nHandy herb that removes all poison from the body."
+  },
+  {
+   "unit_id": "u_d1e8d7074e10",
+   "class": "markerless-plain",
+   "jp": "＠·10·（せきぞう）\\n古くから{1A}大地とそこに住む人々を\\n守ると伝えられている{1A}守り神の石像",
+   "jp_show": "@[10]（せきぞう）\\n古くから 大地とそこに住む人々を\\n守ると伝えられている 守り神の石像",
+   "en": "Stone Idol\\nGuardian idol said to guard\\nthe land and its people."
+  },
+  {
+   "unit_id": "u_29a74e1d54d1",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ぷぷ）\\nかわいいので{1A}女性が好んで\\nペットにしている{1A}めずらしい動物",
+   "jp_show": "@[10]（ぷぷ）\\nかわいいので 女性が好んで\\nペットにしている めずらしい動物",
+   "en": "Pupu\\nA rare, cute animal that women love to keep as a pet."
+  },
+  {
+   "unit_id": "u_82abd4cf4fd5",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ふーぷのわ）\\n行ったことのある{1A}村や町へ\\n瞬時に移動できる{1A}魔法の輪",
+   "jp_show": "@[10]（ふーぷのわ）\\n行ったことのある 村や町へ\\n瞬時に移動できる 魔法の輪",
+   "en": "Hoop Ring\\nMagic ring that takes you at once to any visited town."
+  },
+  {
+   "unit_id": "u_63de6674e288",
+   "class": "markerless-plain",
+   "jp": "＠·10·（げんきのこけ）\\n傷ついた体に使うと{1A}体力を\\n·12··15·ポイント回復する{1A}薬のコケ",
+   "jp_show": "@[10]（げんきのこけ）\\n傷ついた体に使うと 体力を\\n[12][15]ポイント回復する 薬のコケ",
+   "en": "Vigor Moss\\nHealing moss that restores [12][15] HP to a wounded body."
+  },
+  {
+   "unit_id": "u_71cad6e11455",
+   "class": "markerless-plain",
+   "jp": "＠·10·（だいげんきのこけ）\\n傷ついた体に使うと{1A}体力を\\n·17··10·ポイント回復する{1A}薬のコケ",
+   "jp_show": "@[10]（だいげんきのこけ）\\n傷ついた体に使うと 体力を\\n[17][10]ポイント回復する 薬のコケ",
+   "en": "Big Vigor Moss\\nHealing moss that restores [17][10] HP to a wounded body."
+  },
+  {
+   "unit_id": "u_fc85094b9892",
+   "class": "markerless-plain",
+   "jp": "＠·10·（どーらのみ）\\nドラゴンに{1A}食べさせると\\n性格や能力があがる{1A}聖なる木の実",
+   "jp_show": "@[10]（どーらのみ）\\nドラゴンに 食べさせると\\n性格や能力があがる 聖なる木の実",
+   "en": "Dora Fruit\\nSacred fruit that boosts a dragon's nature and skills."
+  },
+  {
+   "unit_id": "u_2014393dec75",
+   "class": "markerless-plain",
+   "jp": "＠·10·（しびれのこな）\\n魔物たちを{1A}シビレさせ\\n攻撃力を下げる粉・近い敵たちに有効",
+   "jp_show": "@[10]（しびれのこな）\\n魔物たちを シビレさせ\\n攻撃力を下げる粉・近い敵たちに有効",
+   "en": "Numb Powder\\nNumbs nearby foes and lowers their attack."
+  },
+  {
+   "unit_id": "u_ed976fa8c93e",
+   "class": "markerless-plain",
+   "jp": "＠·10·（おしゃぶり）\\nミルクよりも長くベビードラゴンの\\n泣き虫を{1A}抑えられる道具",
+   "jp_show": "@[10]（おしゃぶり）\\nミルクよりも長くベビードラゴンの\\n泣き虫を 抑えられる道具",
+   "en": "Pacifier\\nStops the Baby Dragon's crying longer than Milk."
+  },
+  {
+   "unit_id": "u_f99cdda46f99",
+   "class": "markerless-plain",
+   "jp": "＠·10·（つるのろーぷ）\\n世界に一つしかない{1A}ふしぎな植物\\n使うと{1A}つるがみるみる伸びる",
+   "jp_show": "@[10]（つるのろーぷ）\\n世界に一つしかない ふしぎな植物\\n使うと つるがみるみる伸びる",
+   "en": "Vine Rope\\nWorld's only such plant. Its\\nvine grows fast when used."
+  },
+  {
+   "unit_id": "u_a482b0052324",
+   "class": "markerless-plain",
+   "jp": "＠·10·（めざめのかふん）\\nどんなに{1A}深く眠っている者でも\\n必ず{1A}目覚めさせる花粉",
+   "jp_show": "@[10]（めざめのかふん）\\nどんなに 深く眠っている者でも\\n必ず 目覚めさせる花粉",
+   "en": "Awakening Pollen\\nPollen that wakes even the\\nvery deepest sleeper."
+  },
+  {
+   "unit_id": "u_0d0ad88b525f",
+   "class": "markerless-plain",
+   "jp": "＠·10·（かみきれ）\\nバーマのいる{1A}洞くつの秘密が\\n書かれている紙片",
+   "jp_show": "@[10]（かみきれ）\\nバーマのいる 洞くつの秘密が\\n書かれている紙片",
+   "en": "Scrap of Paper\\nTells the secret of Bama's cave."
+  },
+  {
+   "unit_id": "u_1167e7ab96b6",
+   "class": "markerless-plain",
+   "jp": "＠·10·（いせきのくすり）\\nモンビット族に{1A}古くから伝わる\\n秘伝の薬",
+   "jp_show": "@[10]（いせきのくすり）\\nモンビット族に 古くから伝わる\\n秘伝の薬",
+   "en": "Ruin Medicine\\nA secret medicine passed down by the Monbit."
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw079_b048_bank_036",
+ "source_batch": "b048_bank_036",
+ "scene": "bank_036",
+ "names": "カリアランド = Karialand; 邪王エロー = Ero; 邪帝ギール = Gheel; 光のつゆ草 = Dewgrass; 丈夫な服 = Sturdy Clothes (short: Sturdy); ドイル = Doyle; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "621d0c82ba429212",
+ "rows": [
+  {
+   "unit_id": "u_93194c3dda8f",
+   "class": "dialogue",
+   "jp": "ねっねっねっ{1A}お姉さん\\n{1A}モンビット族の人じゃない{1B}？\\n{1A}",
+   "jp_show": "ねっねっねっ お姉さん\\n モンビット族の人じゃない ？\\n",
+   "old_en": "Hey, hey, hey, miss!\\nYou're not a Monbit, are you?",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "34",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_73eba975a75a",
+   "class": "dialogue",
+   "jp": "ドラゴンを{1A}あやつれるなんて…\\n{1A}お兄ちゃんは{1A}モンビットさんね{1B}\\n{1A}お願いよ{1A}強いドラゴンを育てて\\n{1E}きっと{1A}邪帝ギールを\\n{1A}やっつけてくださいね{1B}\\n{1A}一生のお願いよ{1B}{1A}お兄ちゃん{1B}",
+   "jp_show": "ドラゴンを あやつれるなんて…\\n お兄ちゃんは モンビットさんね \\n お願いよ 強いドラゴンを育てて\\n{1E}きっと 邪帝ギールを\\n やっつけてくださいね \\n 一生のお願いよ お兄ちゃん",
+   "old_en": "You can control a dragon...\\nSo you're a Monbit, boy.\\nPlease, raise a strong dragon.\\n{1E}And be sure to defeat Evil Emperor Gheel!\\nI'm begging you, boy, with all my heart!",
+   "constraints": "max_slot=103;lines<=1",
+   "fit": {
+    "src": "103",
+    "enc_bytes": "111",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=103;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8bbea05a7b7a",
+   "class": "dialogue",
+   "jp": "ずっと{1A}北には{1A}行ってみたかい？\\n{1A}ハスの池の森があって{1A}その先には\\n{1A}カリアランドへの入口があるんだ",
+   "jp_show": "ずっと 北には 行ってみたかい？\\n ハスの池の森があって その先には\\n カリアランドへの入口があるんだ",
+   "old_en": "Have you ever gone far north?\\nThere's the Lotus Pond Forest, and beyond it\\nis the entrance to Karialand.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "67",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1ea2b8068fdd",
+   "class": "dialogue",
+   "jp": "東の洞くつにいる{1A}化け物は\\n{1A}雷をあやつるそうだ\\n{1A}くわばら{1A}くわばら",
+   "jp_show": "東の洞くつにいる 化け物は\\n 雷をあやつるそうだ\\n くわばら くわばら",
+   "old_en": "The monster in the eastern cave\\nis said to control lightning.\\nHeaven forbid, heaven forbid.",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "57",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8ce93bd8d384",
+   "class": "markerless-plain",
+   "jp": "{1A}わしの占いでは\\n{1A}エローは{1A}ドイルの村の北東\\n{1A}台地の地下に{1A}隠れとるはずじゃ\\n{1A}さんざん人々を苦しめた報いを…\\n{1A}よろしく頼みますぞ\\n{1A}大神官の息子{1A}＠Ｍどの",
+   "jp_show": "わしの占いでは\\n エローは ドイルの村の北東\\n 台地の地下に 隠れとるはずじゃ\\n さんざん人々を苦しめた報いを…\\n よろしく頼みますぞ\\n 大神官の息子 @Mどの",
+   "old_en": "My divination says Ero hides underground\\nin the plateau northeast of Doyle Village.\\nFor all the suffering he has caused...\\nI leave it to you, son of the Great Priest, @M.",
+   "constraints": "max_slot=104",
+   "fit": {
+    "src": "104",
+    "enc_bytes": "117",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=104"
+   }
+  },
+  {
+   "unit_id": "u_6ce7c0c9bde8",
+   "class": "record",
+   "jp": "わしの占いでは\\n{1A}エローは{1A}ドイルの村の北東\\n{1A}台地の地下に{1A}隠れとるはずじゃ\\n{1A}さんざん人々を苦しめた報いを…\\n{1A}よろしく頼みますぞ\\n{1A}大神官の息子{1A}＠Ｍどの{1B}",
+   "jp_show": "わしの占いでは\\n エローは ドイルの村の北東\\n 台地の地下に 隠れとるはずじゃ\\n さんざん人々を苦しめた報いを…\\n よろしく頼みますぞ\\n 大神官の息子 @Mどの",
+   "old_en": "My divination says Ero hides underground\\nin the plateau northeast of Doyle Village.\\nFor all the suffering he has caused...\\nI leave it to you, son of the Great Priest, @M.",
+   "constraints": "max_slot=103",
+   "fit": {
+    "src": "103",
+    "enc_bytes": "117",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=103"
+   }
+  },
+  {
+   "unit_id": "u_d9e5a3240643",
+   "class": "dialogue",
+   "jp": "やはり{1A}わしの占いは{1A}当りました\\n{1A}モンビット族の{1A}王女さまですな{1B}\\n{1A}ならば…",
+   "jp_show": "やはり わしの占いは 当りました\\n モンビット族の 王女さまですな \\n ならば…",
+   "old_en": "As I thought, my divination was right.\\nYou are the Monbit princess, aren't you?\\nThen...",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "58",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3777458b3c92",
+   "class": "dialogue",
+   "jp": "おお{1A}＠Ｍどの{1B}\\n{1A}\\n{1A}\\n{1E}ユーアの印を{1A}手に入れた今\\n{1A}モンビットの遺跡にたちより\\n{1A}ドラゴンを誕生させる事です{1B}\\n{1E}ドラゴンを仲間にしてこそ\\n{1A}モンビット族の大神官\\n{1A}よろしく頼みますぞ{1B}",
+   "jp_show": "おお @Mどの \\n \\n \\n{1E}ユーアの印を 手に入れた今\\n モンビットの遺跡にたちより\\n ドラゴンを誕生させる事です \\n{1E}ドラゴンを仲間にしてこそ\\n モンビット族の大神官\\n よろしく頼みますぞ",
+   "old_en": "Oh, @M!\\n{1E}Now that you hold Yua's seal,\\nhead to the Monbit ruins\\nand bring the dragon to life.\\n{1E}Only with the dragon as your ally\\ncan you succeed. As Great Priest\\nof the Monbit, I leave it to you.",
+   "constraints": "max_slot=114;lines<=1",
+   "fit": {
+    "src": "114",
+    "enc_bytes": "132",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "10",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=114;jp_lines=1"
+   }
+  }
+ ]
+}

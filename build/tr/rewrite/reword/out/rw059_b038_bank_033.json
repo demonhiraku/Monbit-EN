@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw059_b038_bank_033",
+ "fingerprint": "4793c212bb65468a",
+ "units": {
+  "u_bd8221b2a688": {
+   "old": "my legs.",
+   "new": "my leg",
+   "round": 1
+  },
+  "u_15382b940476": {
+   "old": "Traveler, if... if you have @[11],\\ncould you give it to me?",
+   "new": "Traveler, if you have @[11],\\ncould you give it to me?",
+   "round": 1
+  },
+  "u_7c0cdc4c6f41": {
+   "old": "@[10] handed @[11] to the soldier.",
+   "new": "@[10] gave @[11] to the soldier.",
+   "round": 1
+  },
+  "u_de3f9c6441e2": {
+   "old": "I-is that so... What a shame.\\nSo I'll die here after all...\\nI wanted to see my wife once more.",
+   "new": "I-is that so... Too bad.\\nSo I'll die here...\\nI wanted to see my wife once more.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

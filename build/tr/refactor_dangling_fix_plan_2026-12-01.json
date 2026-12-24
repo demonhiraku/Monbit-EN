@@ -1,0 +1,64 @@
+{
+  "plan_path": "C:/AIProject/build/tr/refactor_dangling_fix_plan_2026-12-01.md",
+  "issues": [
+    {
+      "title": "Dangling live reference to archived draft_short_records.tsv — CONFIRMED FIXED",
+      "evidence": "build/rec_assemble.sh:214 calls short_record_apply with --draft build/tr/draft_short_records.tsv; build/dte_gate.py:41 defaults --short-draft to same; grep for archive_superseded_2026-12-01 in live scripts returns no matches; ls confirms build/tr/draft_short_records.tsv exists (5 rows: Hi!, Moo!, Moo[1A])",
+      "fix": "None needed. Parent already restored the file. Confirm it holds.",
+      "files": [],
+      "risk": "None.",
+      "verify": "python build/selftest_build_tools.py",
+      "priority": "P0"
+    },
+    {
+      "title": "Two competing marker-less ledgers consumed by different tools",
+      "evidence": "markerless_enum.tsv (11,696 rows, 2026-12-01 regen) consumed by coverage_gate.py:45, coverage_inventory.py:58, markerless_expand.py:44, markerless_runs.py:142, subst_gate.py:381, untranslated_scan.py:122, vm_isa.py:39, pointer_crawl.py:30, slab_measure.py:40, disc_only_assemble.sh:141, outside_record_work.py:57, audit_leftover_ja3.py:55, code_embedded_scan.py:62; markerless_ledger.tsv (28,244 rows, 2026-11-28 stale) consumed by markerless_scan.py:132, fact_check.py:124, fit_repair.py:219, marker_repair.py:85, name_consistency.py:56, name_normalize.py:67, wordloss_queue.py:22",
+      "fix": "Add authoritative-split comment + mtime guard: markerless_enum.tsv = per-copy occurrence ledger (structure gates); markerless_ledger.tsv = full JP text catalog (content tools). Prepend 2-line header comment to each ledger. Update --ledger help text in 7 consumers. Optional: add .stamp + check_stamp() helper.",
+      "files": ["build/tr/markerless_enum.tsv", "build/tr/markerless_ledger.tsv", "build/markerless_scan.py", "build/tr/fact_check.py", "build/tr/fit_repair.py", "build/tr/marker_repair.py", "build/tr/name_consistency.py", "build/tr/name_normalize.py", "build/tr/wordloss_queue.py"],
+      "risk": "Low. No gate logic changes — only documentation + optional mtime guard. Stale ledger could still be read if guard skipped, but contract becomes explicit.",
+      "verify": "python build/verify_outputs.py; python build/tr/wordloss_queue.py",
+      "priority": "P1"
+    },
+    {
+      "title": "Stale word-loss sidecars contradict current fit",
+      "evidence": "wordloss_queue_analysis.tsv (175 data rows) and en_all_rec.cfit.damage.wordloss.tsv (1,458 data rows) report old numbers; current fit via wordloss_queue.py produces 1,384 rows; parent rewrote 895 rows via draft_manual_zzzzzzz_s18_wordloss.tsv; wordloss_filter.py docstring references missing drafts",
+      "fix": "Delete wordloss_queue_analysis.tsv (stale artifact). Regenerate or delete en_all_rec.cfit.damage.wordloss.tsv. Update wordloss_filter.py docstring lines 12-14 to reference current files: --damage build/tr/en_all_rec.cfit.damage.tsv, --keep-in build/tr/draft_manual_zzzz_wordloss2.tsv.",
+      "files": ["build/tr/wordloss_queue_analysis.tsv", "build/tr/en_all_rec.cfit.damage.wordloss.tsv", "build/tr/wordloss_filter.py"],
+      "risk": "Low. Deleting stale sidecars removes confusion; live pipeline uses current data. If en_all_rec.cfit.damage.wordloss.tsv consumed elsewhere (grep shows only docstring), deletion safe.",
+      "verify": "python build/tr/wordloss_queue.py; python build/tr/wordloss_filter.py --damage build/tr/en_all_rec.cfit.damage.tsv --keep-in build/tr/draft_manual_zzzz_wordloss2.tsv --out-a build/tr/_keep_wordloss.tsv",
+      "priority": "P1"
+    },
+    {
+      "title": "Dead tool defaults point to missing/archived drafts",
+      "evidence": "wordloss_filter.py docstring lines 12-14 references draft_manual_zzzz_wordloss.tsv and _keep_wordloss.tsv (both absent); mt_local.py:128 defaults to m9_draft.tsv (folded into draft_manual_zzzzz_orphans.tsv); m9_merge.py:25 DRAFT = m9_draft.tsv; m9_review_pack.py:48 reads m9_draft.tsv",
+      "fix": "wordloss_filter.py: update docstring example only (CLI requires all args). mt_local.py:128 change default to draft_manual_zzzzz_orphans.tsv + deprecation comment. m9_merge.py:25 change DRAFT default + comment. m9_review_pack.py:48 change default + comment.",
+      "files": ["build/tr/wordloss_filter.py", "build/mt_local.py", "build/tr/m9_merge.py", "build/tr/m9_review_pack.py"],
+      "risk": "Low. Only defaults and docstrings change; all CLIs accept explicit args. Existing scripts relying on defaults now point to correct current draft.",
+      "verify": "python build/mt_local.py --help; python build/tr/m9_merge.py --help; python build/tr/wordloss_filter.py --help",
+      "priority": "P1"
+    },
+    {
+      "title": "Intentional absence — subst_allow.tsv must NOT be created",
+      "evidence": "subst_gate.py:34 states allowlist stays empty and is not a place to park work; subst_gate.py:385 defaults --allow to build/tr/subst_allow.tsv; scanner_notes.md:525-531 §9.6 policy: every lost call restored, allowlisting hides content bugs; ls confirms file absent",
+      "fix": "Do nothing. Document explicitly so future agent does not create it. Gate is fail-closed by design: missing file -> empty allowlist -> every lost call fails -> forces retranslation (correct).",
+      "files": [],
+      "risk": "None if left alone. Creating it would weaken gate (P0 — never weaken a gate).",
+      "verify": "python build/subst_gate.py --allow build/tr/subst_allow.tsv (exits non-zero if lost calls exist; intended behavior)",
+      "priority": "P0"
+    }
+  ],
+  "do_not_touch": [
+    "build/tr/dte_dict_rec96.bin",
+    "build/dte_table_rec.bin",
+    "build/tr/corpus.tsv",
+    "build/tr/en_all_rec.tsv",
+    "build/tr/PINS.tsv",
+    "build/rec_assemble.sh",
+    "build/disc_only_assemble.sh"
+  ],
+  "unverified": [
+    "markerless_ledger.tsv regeneration path — unknown if derivable from markerless_enum.tsv or needs separate scan",
+    "Whether en_all_rec.cfit.damage.wordloss.tsv consumed by any script outside wordloss_filter.py docstring",
+    "Exact row count '563' for current fit word-loss — parent reported; not independently measured"
+  ]
+}

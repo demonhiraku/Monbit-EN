@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw362_b209_bank_192",
+ "fingerprint": "e6b06859d61e3112",
+ "units": {
+  "u_aec12d865f4d": {
+   "old": "So, an exchange for [13] tickets?\\n \\n",
+   "new": "So, exchanging for [13] tickets?\\n \\n",
+   "round": 1
+  },
+  "u_c5532e42dcaa": {
+   "old": "My goodness!\\n An exchange for [15] tickets?\\n",
+   "new": "My!\\n [15] tickets, then?\\n",
+   "round": 1
+  },
+  "u_9a09ec646886": {
+   "old": "Oh dear, mister.\\n You don't have enough Winning Tickets.\\n Come back again with your Winning Tickets.",
+   "new": "Oh dear, mister.\\n Not enough Winning Tickets.\\n Come back with them.",
+   "round": 1
+  },
+  "u_f943eef91868": {
+   "old": "Yes, an exchange for [11] tickets.\\n Now, from the [14] wooden boxes,\\n please choose the box you like.",
+   "new": "Yes, [11] tickets.\\n From the [14] wooden boxes,\\n pick the one you like.",
+   "round": 1
+  },
+  "u_84fe2477fca2": {
+   "old": "Yes, an exchange for [13] tickets.\\n Now, from the [14] bronze boxes,\\n please choose the box you like.",
+   "new": "Yes, [13] tickets.\\n From the [14] bronze boxes,\\n pick the one you like.",
+   "round": 1
+  },
+  "u_0da45d16ade5": {
+   "old": "Yes, an exchange for [15] tickets.\\n Now, from the [14] gold boxes,\\n please choose the box you like.",
+   "new": "Yes, [15] tickets.\\n From the [14] gold boxes,\\n pick the one you like.",
+   "round": 1
+  },
+  "u_ee700f55bdc7": {
+   "old": "Come back again with your Winning Tickets.",
+   "new": "Bring a WinTix again.",
+   "round": 2
+  },
+  "u_33adac964b21": {
+   "old": "Right this way.\\n Please go down to the treasure chest room\\n below.",
+   "new": "Now please go down\\nto the treasure chest room\\nbelow.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

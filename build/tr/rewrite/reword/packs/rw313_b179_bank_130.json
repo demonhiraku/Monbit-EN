@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw313_b179_bank_130",
+ "source_batch": "b179_bank_130",
+ "scene": "bank_130",
+ "names": "邪帝ギール = Gheel; フープ = Hoop; モンビット族 = Monbit",
+ "fingerprint": "10347b85df4328ab",
+ "rows": [
+  {
+   "unit_id": "u_c1f4c822affe",
+   "class": "dialogue",
+   "jp": "おお…{1A}おおーっ{1B}\\n{1A}ついに{1A}ドラゴンは\\n{1A}聖竜にまで…{1B}{1B}\\n{1E}聖竜のことは{1A}今だかつて\\n{1A}伝説に聞くのみ\\n{1A}その力は{1A}天地もゆるがすとか…\\n{1E}なれば{1A}邪帝ギールを倒し\\n{1A}再び{1A}平和な世界を築くことも\\n{1A}夢では{1A}ありませんのう",
+   "jp_show": "おお… おおーっ \\n ついに ドラゴンは\\n 聖竜にまで… \\n{1E}聖竜のことは 今だかつて\\n 伝説に聞くのみ\\n その力は 天地もゆるがすとか…\\n{1E}なれば 邪帝ギールを倒し\\n 再び 平和な世界を築くことも\\n 夢では ありませんのう",
+   "old_en": "Oh... ohh!\\n At last, the dragon has become\\n a Holy Dragon...\\n{1E}Until now, the Holy Dragon\\n was only heard of in legend.\\n Its power is said to shake heaven and earth...\\n{1E}If so, then defeating Evil Emperor Gheel\\n and building a peaceful world again\\n is no longer a dream.",
+   "constraints": "max_slot=137;lines<=1",
+   "fit": {
+    "src": "137",
+    "enc_bytes": "180",
+    "overflow_bytes": "43",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=137;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_801bb29cca7c",
+   "class": "dialogue",
+   "jp": "邪帝ギールを倒せば{1A}わしの従者の\\n{1A}呪いもとけ{1A}世界の平和も\\n{1A}取り戻せますのじゃが…\\n{1E}この後{1A}下界より来られる時は\\n{1A}フープを使って{1A}おいでくだされ\\n{1A}たやすく{1A}ここに戻れますでな",
+   "jp_show": "邪帝ギールを倒せば わしの従者の\\n 呪いもとけ 世界の平和も\\n 取り戻せますのじゃが…\\n{1E}この後 下界より来られる時は\\n フープを使って おいでくだされ\\n たやすく ここに戻れますでな",
+   "old_en": "If you defeat Evil Emperor Gheel, the curse on my attendants\\n will be lifted and peace restored\\n to the world, but...\\n{1E}From now on, when you come from the lower world,\\n please come using Hoop.\\n You can return here easily, you see.",
+   "constraints": "max_slot=112;lines<=6",
+   "fit": {
+    "src": "112",
+    "enc_bytes": "146",
+    "overflow_bytes": "34",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=112;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_79fcf8f4961e",
+   "class": "dialogue",
+   "jp": "あ…{1A}そうですじゃ\\n{1A}この後{1A}下界より来られる時は\\n{1A}フープを{1A}お使いくだされ\\n{1E}この{1A}浮遊仙人めの{1A}部屋へ\\n{1A}たちどころに{1A}来れましょうでな\\n{1A}",
+   "jp_show": "あ… そうですじゃ\\n この後 下界より来られる時は\\n フープを お使いくだされ\\n{1E}この 浮遊仙人めの 部屋へ\\n たちどころに 来れましょうでな\\n",
+   "old_en": "Ah... that's right.\\n From now on, when you come from the lower world,\\n please use Hoop.\\n{1E}You can come to this Floating Sage's room\\n in no time at all, you see.",
+   "constraints": "max_slot=87;lines<=6",
+   "fit": {
+    "src": "87",
+    "enc_bytes": "100",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=87;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_db341213b3f3",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}その耳は…モンビット族{1B}\\n{1A}よくぞ{1A}浮遊大陸まで\\n{1A}いらしてくださいましたのう",
+   "jp_show": "おお その耳は…モンビット族 \\n よくぞ 浮遊大陸まで\\n いらしてくださいましたのう",
+   "old_en": "Oh, those ears... the Monbit tribe.\\n How good of you to come\\n all the way to the floating continent.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "62",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c97f74a39214",
+   "class": "dialogue",
+   "jp": "わしは{1A}浮遊城に住まい\\n{1A}下界の人々に{1A}平和の時を告げる\\n{1A}平和の鐘を{1A}司ってきた者です",
+   "jp_show": "わしは 浮遊城に住まい\\n 下界の人々に 平和の時を告げる\\n 平和の鐘を 司ってきた者です",
+   "old_en": "I live in the floating castle\\n and tend the Bell of Peace,\\n which announces peace to the lower world.",
+   "constraints": "max_slot=61;lines<=3",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "65",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9a26fbc2134d",
+   "class": "dialogue",
+   "jp": "じゃが{1A}浮遊城は\\n{1A}邪帝ギールに{1A}攻められましての\\n{1A}地下へと{1A}逃げて来ましたのじゃ",
+   "jp_show": "じゃが 浮遊城は\\n 邪帝ギールに 攻められましての\\n 地下へと 逃げて来ましたのじゃ",
+   "old_en": "But the floating castle\\n was attacked by Evil Emperor Gheel,\\n so I fled underground.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "56",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_793ec094ced7",
+   "class": "dialogue",
+   "jp": "ギールは{1A}ひどい奴じゃ\\n{1A}わしの従者たちを{1A}その呪いで\\n{1A}小さな姿に変えて…{1A}うううっ…",
+   "jp_show": "ギールは ひどい奴じゃ\\n わしの従者たちを その呪いで\\n 小さな姿に変えて… うううっ…",
+   "old_en": "Gheel is a terrible fellow.\\n With his curse, he turned my attendants\\n into small forms... uuu...",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "60",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_463bbcb05f92",
+   "class": "dialogue",
+   "jp": "ギールの狙いは{1A}ここにある\\n{1A}妖星ギールのかけら\\n{1A}邪悪の源を秘めし{1A}イン石なのじゃ",
+   "jp_show": "ギールの狙いは ここにある\\n 妖星ギールのかけら\\n 邪悪の源を秘めし イン石なのじゃ",
+   "old_en": "Gheel's aim is the fragment of the Demon Star Gheel\\n that lies here,\\n the In Stone that hides the source of evil.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "72",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  }
+ ]
+}

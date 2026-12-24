@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw284_b164_bank_119",
+ "fingerprint": "27fc46471e174bd0",
+ "units": {
+  "u_cdfdfde8ebef": {
+   "old": "The flame of evil is eternal-\\n Ooh-la, ooh-la-la,\\n Lord Gheel...",
+   "new": "Evil's flame is eternal-\\n Ooh-la, ooh-la-la,\\n Lord Gheel...",
+   "round": 1
+  },
+  "u_b4fc9e486a40": {
+   "old": "Ooh-la, ooh-la",
+   "new": "Ooh-la ooh-la",
+   "round": 1
+  },
+  "u_e28dcb49240c": {
+   "old": "Who are you?\\n You're a heretic, aren't you?",
+   "new": "Who are you?\\n You're a heretic, right?",
+   "round": 1
+  },
+  "u_03ee349433c2": {
+   "old": "We are followers of the Evil Emperor Gheel.\\n Outsiders must not enter the village.\\n{1E}Everyone!\\n There's a heretic here!\\n \\n{1E}Go away, go away!\\n Get out of the village!",
+   "new": "We follow the Evil Emperor Gheel.\\n Outsiders must not enter the village.\\n{1E}Everyone!\\n There's a heretic here!\\n \\n{1E}Go away, go away!\\n Get out of the village!",
+   "round": 1
+  },
+  "u_66ffb77a8a72": {
+   "old": "Huh...\\n What's going on?\\n My head feels fuzzy...",
+   "new": "Huh...\\n What's going on?\\n My head is fuzzy...",
+   "round": 1
+  },
+  "u_9f705b797a8c": {
+   "old": "Huh...\\n What on earth happened?\\n I was supposed to be in the shop...",
+   "new": "Huh...\\n What's going on?\\n I was in the shop...",
+   "round": 2
+  },
+  "u_a620987cc02e": {
+   "old": "Ah, could you be... that...\\n \\n \\n{1E}As I thought, you're the one who saved\\n the continent, and the town...\\n Forgive my rudeness.\\n{1E}Yes, that's it!\\n Won't you please give your name\\n to this town?\\n{1E}The name of the one who saved the town!\\n The people will be overjoyed,\\n and it will give them courage.\\n{1E}@M Town... Yes.\\n No matter what, this is the name.\\n @M Town... Yes, yes.\\n{1E}From now on, we'll call it @M Town.\\n \\n{1E}@M, thank you so much for the fine name.\\n Please visit @M Town again.",
+   "new": "Ah, are you... that...\\n{1E}I knew it, you're the one who saved\\nthe continent and town...\\nPardon my rudeness.\\n{1E}Yes, indeed!\\nWon't you lend your name\\nto this town?\\n{1E}The name of the town's savior!\\nPeople will be overjoyed,\\nand it will give them courage.\\n{1E}@M Town... Yes.\\nNo matter what, this is the name.\\n@M Town... Yes, yes.\\n{1E}From now on, we'll call it @M Town.\\n{1E}@M, thank you so much for the fine name.\\nPlease come to @M Town again.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

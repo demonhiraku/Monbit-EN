@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw288_b166_bank_119",
+ "source_batch": "b166_bank_119",
+ "scene": "bank_119",
+ "names": "邪帝ギール = Gheel; オーロラの鏡 = Aurora Mirror (short: Aurora); 隼ブーメラン = Falcon Boomerang (short: Falcon); 精霊の水 = Spirit Water (short: SpritWtr); トゲのムチ = Thorn Whip (short: ThornWhip); バニール = Banir; ベラン = Beran; リントン = Linton",
+ "fingerprint": "643b4f08ba3100f1",
+ "rows": [
+  {
+   "unit_id": "u_9e41168a5a6c",
+   "class": "dialogue",
+   "jp": "た{1A}助かりました\\n{1A}正気の方に\\n{1A}お会いできるとは\\n{1E}この{1A}ベランの村人たちは\\n{1A}すっかり{1A}邪悪の炎に魅せられ\\n{1A}気がふれて{1A}しまいました\\n{1E}邪悪の炎は\\n{1A}精霊の水を{1A}かけなければ\\n{1A}消すことは{1A}できないのです\\n{1E}精霊の水は\\n{1A}リントンの町に伝わる\\n{1A}宝だと{1A}聞いてます\\n{1E}町は{1A}破壊されても\\n{1A}きっと誰かが{1A}精霊の水を持って\\n{1A}地下にでも{1A}隠れているのでは…\\n{1E}あなたに{1A}ここまで来られた\\n{1A}勇気と力が{1A}おありならば…\\n{1A}お願いします{1B}\\n{1E}リントンの町で\\n{1A}精霊の水を{1A}手に入れて\\n{1A}邪悪の炎を{1A}消してください{1B}\\n{1E}ベランの村人を\\n{1A}正気に{1A}戻してください{1B}\\n{1A}",
+   "jp_show": "た 助かりました\\n 正気の方に\\n お会いできるとは\\n{1E}この ベランの村人たちは\\n すっかり 邪悪の炎に魅せられ\\n 気がふれて しまいました\\n{1E}邪悪の炎は\\n 精霊の水を かけなければ\\n 消すことは できないのです\\n{1E}精霊の水は\\n リントンの町に伝わる\\n 宝だと 聞いてます\\n{1E}町は 破壊されても\\n きっと誰かが 精霊の水を持って\\n 地下にでも 隠れているのでは…\\n{1E}あなたに ここまで来られた\\n 勇気と力が おありならば…\\n お願いします \\n{1E}リントンの町で\\n 精霊の水を 手に入れて\\n 邪悪の炎を 消してください \\n{1E}ベランの村人を\\n 正気に 戻してください \\n",
+   "old_en": "Th-thank goodness!\\nTo meet someone still in their right mind...\\n{1E}The villagers of Beran have all been bewitched by the evil flame\\nand lost their senses.\\n{1E}The evil flame can't be put out\\nunless Spirit Water is poured on it.\\n{1E}I hear Spirit Water is\\na treasure handed down in the town of Linton.\\n{1E}Even if the town was destroyed,\\nsurely someone took the Spirit Water\\nand hid somewhere underground...\\n{1E}If you have the courage and strength\\nto make it this far...\\nplease, I beg you.\\n{1E}Go to the town of Linton,\\nget the Spirit Water,\\nand put out the evil flame.\\n{1E}Please bring the villagers of Beran\\nback to their senses.\\n",
+   "constraints": "max_slot=341;lines<=1",
+   "fit": {
+    "src": "341",
+    "enc_bytes": "397",
+    "overflow_bytes": "56",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "29",
+    "pages": "10",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=341;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8e69ac283c00",
+   "class": "dialogue",
+   "jp": "おそろしいことじゃ…\\n{1A}やはり{1A}世界は\\n{1A}ギールのものに{1A}なり申すのか…",
+   "jp_show": "おそろしいことじゃ…\\n やはり 世界は\\n ギールのものに なり申すのか…",
+   "old_en": "How terrible...\\nSo the world will indeed\\nbelong to Gheel after all...",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "42",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_241bc5811ca4",
+   "class": "dialogue",
+   "jp": "オーロラの鏡は{1A}お仲間が\\n{1A}邪悪の者に{1A}心を奪われるような時\\n{1A}力をみせる{1A}魔法の鏡です\\n{1E}ただし{1A}女の方が持たなければ\\n{1A}何も{1A}効果はありませんわ\\n{1A}旅のお役にたてば{1A}幸いです",
+   "jp_show": "オーロラの鏡は お仲間が\\n 邪悪の者に 心を奪われるような時\\n 力をみせる 魔法の鏡です\\n{1E}ただし 女の方が持たなければ\\n 何も 効果はありませんわ\\n 旅のお役にたてば 幸いです",
+   "old_en": "The Aurora Mirror is a magic mirror that shows its power\\nwhen a comrade has their heart stolen by the evil one.\\n{1E}But it has no effect unless a woman holds it.\\nI hope it helps you on your journey.",
+   "constraints": "max_slot=111;lines<=6",
+   "fit": {
+    "src": "111",
+    "enc_bytes": "128",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=111;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_9385a1be73c3",
+   "class": "dialogue",
+   "jp": "私が{1A}ベランの村の村長です\\n{1A}あなたが{1A}邪",
+   "jp_show": "私が ベランの村の村長です\\n あなたが 邪",
+   "old_en": "I am the chief of Beran village.\\nYou are the ev",
+   "constraints": "max_slot=26;lines<=3",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "30",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=26;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a674e62053ab",
+   "class": "record",
+   "jp": "悪の炎による呪いから\\n{1A}皆を{1A}救ってくださったのですね",
+   "jp_show": "悪の炎による呪いから\\n 皆を 救ってくださったのですね",
+   "old_en": "So you saved everyone\\nfrom the curse of the evil flame.",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "33",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  },
+  {
+   "unit_id": "u_ddfc9670c67d",
+   "class": "dialogue",
+   "jp": "なんと{1A}お礼を\\n{1A}申し上げてよいのやら\\n{1A}ことばも{1A}みつかりませんわ\\n{1E}そこで{1A}お礼の気持ちとして\\n{1A}この{1A}オーロラの鏡を\\n{1A}お受け取り{1A}いただきたいのです\\n{1E}お仲間が{1A}邪悪の者に\\n{1A}心を奪われるような時\\n{1A}この鏡が{1A}お役に立ちましょう\\n{1E}ただし{1A}オーロラの鏡は\\n{1A}女性の愛情を{1A}うつし出す鏡\\n{1A}女の方が{1A}お持ちください\\n{1E}どうぞ{1A}旅のお役に\\n{1A}たててください\\n{1A}",
+   "jp_show": "なんと お礼を\\n 申し上げてよいのやら\\n ことばも みつかりませんわ\\n{1E}そこで お礼の気持ちとして\\n この オーロラの鏡を\\n お受け取り いただきたいのです\\n{1E}お仲間が 邪悪の者に\\n 心を奪われるような時\\n この鏡が お役に立ちましょう\\n{1E}ただし オーロラの鏡は\\n 女性の愛情を うつし出す鏡\\n 女の方が お持ちください\\n{1E}どうぞ 旅のお役に\\n たててください\\n",
+   "old_en": "I hardly know how\\nto thank you.\\nI'm at a loss for words.\\n{1E}So, as a token of my gratitude,\\nplease accept\\nthis Aurora Mirror.\\n{1E}When a comrade has their heart\\nstolen by the evil one,\\nthis mirror will help.\\n{1E}However, the Aurora Mirror is\\na mirror that reflects a woman's love.\\nPlease have a woman carry it.\\n{1E}Please let it serve you\\non your journey.\\n",
+   "constraints": "max_slot=214;lines<=15",
+   "fit": {
+    "src": "214",
+    "enc_bytes": "231",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "16",
+    "pages": "8",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=214;jp_lines=15"
+   }
+  },
+  {
+   "unit_id": "u_8f51561ac43f",
+   "class": "dialogue",
+   "jp": "まあ{1A}困りましたわ…\\n{1A}ではまた{1A}忘れずに寄ってください\\n{1A}その時に{1A}お渡ししましょう{1B}",
+   "jp_show": "まあ 困りましたわ…\\n ではまた 忘れずに寄ってください\\n その時に お渡ししましょう",
+   "old_en": "Oh dear, what a problem...\\nThen please stop by again.\\nI'll give it to you then.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "52",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3b986e8f2d7e",
+   "class": "markerless-plain",
+   "jp": "ロゲ{1A}ギ·16·よダロゾ·16·れダ",
+   "jp_show": "ロゲ ギ[16]よダロゾ[16]れダ",
+   "old_en": "Roge Gi[16] yo darozo[16] re da",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "20",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  }
+ ]
+}

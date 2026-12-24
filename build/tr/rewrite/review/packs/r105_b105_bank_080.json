@@ -1,0 +1,132 @@
+{
+ "batch_id": "r105_b105_bank_080",
+ "names": "やわらか粉 = Soft Powder (short: SoftPwd); 石男のロック = Rock",
+ "rows": [
+  {
+   "unit_id": "u_85fa4bed2821",
+   "class": "dialogue",
+   "jp": "おまえさんだけが{1A}頼りだよ\\n{1A}なっ{1B}{1A}頼むよ{1B}\\n{1A}じゃあな…たたっ{1A}あいたたた…",
+   "jp_show": "おまえさんだけが 頼りだよ\\n なっ 頼むよ \\n じゃあな…たたっ あいたたた…",
+   "en": "You're my only hope.\\n Come on, please.\\n Bye... ow, ow ow ow..."
+  },
+  {
+   "unit_id": "u_0a33a1ce2c4c",
+   "class": "dialogue",
+   "jp": "よおっ{1B}\\n{1A}どうだったい{1B}\\n{1A}薬は{1A}あったのかい？",
+   "jp_show": "よおっ \\n どうだったい \\n 薬は あったのかい？",
+   "en": "Hey.\\n How'd it go?\\n Did you find the medicine?"
+  },
+  {
+   "unit_id": "u_38de9cb984dd",
+   "class": "dialogue",
+   "jp": "え？{1A}そ{1A}そうか…\\n{1A}持っては{1A}いないんだね\\n{1A}ううっ{1A}がっくし…\\n{1E}なんだか{1A}よけい\\n{1A}痛くなつちまった{1A}気がするよ\\n{1A}あいたた{1A}いたたたた…\\n{1E}頼むよぉ\\n{1A}そこの町になら{1A}きっと\\n{1A}あると{1A}思うんだよぉ\\n{1E}おらの体を{1A}やわらかくして\\n{1A}とげを{1A}ひっこぬけるような\\n{1A}薬がよ{1B}{1A}あいた{1A}いたたた…\\n{1E}おら{1A}きっと\\n{1A}役に立って{1A}みせるからよぉ\\n{1A}な{1A}だから{1A}薬を頼むよぉ\\n{1E}いたっ{1A}いたたた…\\n{1A}じゃ{1A}じゃあな\\n{1A}待ってるからよ{1B}",
+   "jp_show": "え？ そ そうか…\\n 持っては いないんだね\\n ううっ がっくし…\\n{1E}なんだか よけい\\n 痛くなつちまった 気がするよ\\n あいたた いたたたた…\\n{1E}頼むよぉ\\n そこの町になら きっと\\n あると 思うんだよぉ\\n{1E}おらの体を やわらかくして\\n とげを ひっこぬけるような\\n 薬がよ あいた いたたた…\\n{1E}おら きっと\\n 役に立って みせるからよぉ\\n な だから 薬を頼むよぉ\\n{1E}いたっ いたたた…\\n じゃ じゃあな\\n 待ってるからよ",
+   "en": "Huh? I-I see...\\n You don't have it.\\n Ugh, I'm crushed...\\n{1E}It hurts even more\\n now, it seems.\\n Ow, ow ow ow...\\n{1E}Please, I beg you.\\n I'm sure that town\\n would have it.\\n{1E}Medicine to soften my body\\n and pull out the thorn.\\n Ow, ow ow...\\n{1E}I'll surely make\\n myself useful to you.\\n So please get me that medicine.\\n{1E}Ow, ow ow...\\n Well, well, bye.\\n I'll be waiting."
+  },
+  {
+   "unit_id": "u_588e81a6e50c",
+   "class": "dialogue",
+   "jp": "よおっ{1B}\\n{1A}やっぱり{1A}おまえさんかい{1B}\\n{1A}",
+   "jp_show": "よおっ \\n やっぱり おまえさんかい \\n",
+   "en": "Hey.\\n So it's you after all.\\n"
+  },
+  {
+   "unit_id": "u_4ef58fe6a4dc",
+   "class": "dialogue",
+   "jp": "おらだよ{1A}おら{1B}\\n{1A}ほれ{1A}石男のロックだよ{1B}\\n{1A}\\n{1E}旅をしながらよ\\n{1A}うめえ{1A}コケやら泥を\\n{1A}もりもり{1A}喰って歩いてたもんで\\n{1E}こーんなに{1A}でっかく育ってよぉ\\n{1A}今じゃ{1A}ごらんの通りの\\n{1A}岩男に{1A}なっちまったのさ{1B}\\n{1E}おかげで{1A}近頃じゃ\\n{1A}歩くのも{1A}しんどいぜっ{1B}\\n{1A}はは{1A}ははは…{1A}あっ{1A}いたた…\\n{1E}あー{1A}いてえよお…\\n{1A}笑うと{1A}ひびいてなぁ\\n{1A}\\n{1E}実はよ{1A}足にな\\n{1A}何か{1A}さしちまったんだよ\\n{1A}",
+   "jp_show": "おらだよ おら \\n ほれ 石男のロックだよ \\n \\n{1E}旅をしながらよ\\n うめえ コケやら泥を\\n もりもり 喰って歩いてたもんで\\n{1E}こーんなに でっかく育ってよぉ\\n 今じゃ ごらんの通りの\\n 岩男に なっちまったのさ \\n{1E}おかげで 近頃じゃ\\n 歩くのも しんどいぜっ \\n はは ははは… あっ いたた…\\n{1E}あー いてえよお…\\n 笑うと ひびいてなぁ\\n \\n{1E}実はよ 足にな\\n 何か さしちまったんだよ\\n",
+   "en": "It's me, me.\\n Look, it's Rock.\\n \\n{1E}As I traveled,\\n I kept munching\\n lots of moss and mud,\\n{1E}and I got this big.\\n Now I'm a rock man,\\n as you can see.\\n{1E}Thanks to that, lately\\n even walking is a chore.\\n Ha ha, ha ha ha... ow, ow ow...\\n{1E}Ahh, it hurts...\\n Laughing makes it throb.\\n \\n{1E}Actually, you see, in my foot\\n something got stuck."
+  },
+  {
+   "unit_id": "u_a6832a051871",
+   "class": "dialogue",
+   "jp": "これが{1A}なかなか{1A}ぬけなくてな\\n{1A}どうにも{1A}痛くて\\n{1A}弱っちまってんだよ",
+   "jp_show": "これが なかなか ぬけなくてな\\n どうにも 痛くて\\n 弱っちまってんだよ",
+   "en": "And it just won't come out.\\n It hurts so bad\\n I've gotten all weak."
+  },
+  {
+   "unit_id": "u_ead1846622c2",
+   "class": "dialogue",
+   "jp": "そこの町へでも行きゃ\\n{1A}こいつを{1A}ぬくような\\n{1A}薬でも{1A}あるんだろうが",
+   "jp_show": "そこの町へでも行きゃ\\n こいつを ぬくような\\n 薬でも あるんだろうが",
+   "en": "If you went to that town over there,\\n there'd probably be some medicine\\n that could pull this out."
+  },
+  {
+   "unit_id": "u_2b75e421c5e1",
+   "class": "dialogue",
+   "jp": "この体じゃ\\n{1A}町の人を\\n{1A}おどろかしちまうしな、",
+   "jp_show": "この体じゃ\\n 町の人を\\n おどろかしちまうしな、",
+   "en": "In this body,\\n I'd scare\\n the townsfolk, after all."
+  },
+  {
+   "unit_id": "u_19e4e43c2509",
+   "class": "dialogue",
+   "jp": "おまえさん{1A}悪いけどよ\\n{1A}町にでも{1A}行ったなら\\n{1A}薬を{1A}探しちゃもらえんかね？",
+   "jp_show": "おまえさん 悪いけどよ\\n 町にでも 行ったなら\\n 薬を 探しちゃもらえんかね？",
+   "en": "Sorry, but if you go\\nto town, could you find\\nsome medicine for me?"
+  },
+  {
+   "unit_id": "u_f94c4d506dd8",
+   "class": "dialogue",
+   "jp": "おらの{1A}固い体から\\n{1A}とげを{1A}ひっこぬけるような\\n{1A}薬をよ{1B}{1A}あっ{1A}あたたたた…",
+   "jp_show": "おらの 固い体から\\n とげを ひっこぬけるような\\n 薬をよ あっ あたたたた…",
+   "en": "A medicine to pull the thorn\\n from my hard body.\\n Ow, ow ow ow ow..."
+  },
+  {
+   "unit_id": "u_823f1b3b869c",
+   "class": "dialogue",
+   "jp": "こうして{1A}話してても\\n{1A}けっこう{1A}つらいんさ\\n{1A}\\n{1E}もし{1A}薬が{1A}手に入ったら\\n{1A}また{1A}ここへ{1A}来てくれよ\\n{1A}おら{1A}まってるでよ\\n{1E}おまえさんだけが{1A}たよりだよ\\n{1A}なっ{1B}{1A}頼むよ{1B}\\n{1A}じゃあな…たたっ{1A}あいたたた…",
+   "jp_show": "こうして 話してても\\n けっこう つらいんさ\\n \\n{1E}もし 薬が 手に入ったら\\n また ここへ 来てくれよ\\n おら まってるでよ\\n{1E}おまえさんだけが たよりだよ\\n なっ 頼むよ \\n じゃあな…たたっ あいたたた…",
+   "en": "Even talking like this\\n hurts a lot.\\n \\n{1E}If you get the medicine,\\n come back here again.\\n I'll be waiting.\\n{1E}You're my only hope.\\n Come on, please.\\n Bye... ow, ow ow ow..."
+  },
+  {
+   "unit_id": "u_e5f8e878a602",
+   "class": "dialogue",
+   "jp": "よおっ{1B}\\n{1A}おどろかせて{1A}ごめんよ\\n{1A}かわいい{1A}おじょうさん{1B}",
+   "jp_show": "よおっ \\n おどろかせて ごめんよ\\n かわいい おじょうさん",
+   "en": "Hey.\\n Sorry for startling you,\\n little miss."
+  },
+  {
+   "unit_id": "u_3835b4bc381a",
+   "class": "dialogue",
+   "jp": "おら{1A}石男のロックつうもんだ\\n{1A}と{1A}言っても{1A}成長して\\n{1A}今じゃ{1A}岩男のロックだけどな{1B}\\n{1E}おじょうさん{1A}よく見ると\\n{1A}おらの知ってる{1A}モンビトに\\n{1A}よく似た姿を{1A}しているが…\\n{1E}お仲間かね？\\n{1A}おら{1A}こう見えても{1A}やさしんだぜ\\n{1A}はははは{1A}は…あっ{1A}いたたた…\\n{1E}おー{1A}いてえよぉ…\\n{1A}笑うと{1A}ひびくんだよぉ\\n{1A}\\n{1E}実はよ{1A}足にな\\n{1A}何か{1A}さしちまったんだよ\\n{1A}",
+   "jp_show": "おら 石男のロックつうもんだ\\n と 言っても 成長して\\n 今じゃ 岩男のロックだけどな \\n{1E}おじょうさん よく見ると\\n おらの知ってる モンビトに\\n よく似た姿を しているが…\\n{1E}お仲間かね？\\n おら こう見えても やさしんだぜ\\n はははは は…あっ いたたた…\\n{1E}おー いてえよぉ…\\n 笑うと ひびくんだよぉ\\n \\n{1E}実はよ 足にな\\n 何か さしちまったんだよ\\n",
+   "en": "I'm Rock.\\n Well, I've grown,\\n so now I'm Rock the rock man.\\n{1E}Little miss, up close,\\n you look a lot like\\n a Monbit I know...\\n{1E}Are you one of them?\\n I'm gentle, despite my looks.\\n Ha ha ha ha, ha... ow, ow ow ow...\\n{1E}Ohh, it hurts...\\n Laughing makes it throb.\\n \\n{1E}Actually, in my foot\\n something's stuck."
+  },
+  {
+   "unit_id": "u_b52a57e66fdc",
+   "class": "dialogue",
+   "jp": "そこの町へでも{1A}行きゃ\\n{1A}こいつを{1A}ぬくような\\n{1A}薬も{1A}あるんだろうが",
+   "jp_show": "そこの町へでも 行きゃ\\n こいつを ぬくような\\n 薬も あるんだろうが",
+   "en": "If you went to that town over there,\\n there'd probably be some medicine\\n that could pull this out."
+  },
+  {
+   "unit_id": "u_73b151d80404",
+   "class": "dialogue",
+   "jp": "この体じゃ\\n{1A}町の人を\\n{1A}おどろかしちまうしなぁ…",
+   "jp_show": "この体じゃ\\n 町の人を\\n おどろかしちまうしなぁ…",
+   "en": "In this body,\\n I'd scare\\n the townsfolk, after all..."
+  },
+  {
+   "unit_id": "u_cd9073af4522",
+   "class": "dialogue",
+   "jp": "おじょうさん{1A}悪いけどよ\\n{1A}町にでも{1A}行ったなら\\n{1A}薬を{1A}探しちゃ{1A}もらえんかね？",
+   "jp_show": "おじょうさん 悪いけどよ\\n 町にでも 行ったなら\\n 薬を 探しちゃ もらえんかね？",
+   "en": "Sorry to ask, little miss, but\\n if you go to town,\\n could you look for some medicine for me?"
+  },
+  {
+   "unit_id": "u_cbd8614a9354",
+   "class": "dialogue",
+   "jp": "こうして{1A}話してても\\n{1A}けっこう{1A}つらいんでよ\\n{1A}あっちで{1A}ねてるよ\\n{1E}もし{1A}薬が{1A}手に入ったら\\n{1A}また{1A}ここへ来てくれよ\\n{1A}おら{1A}出てくっからよ{1B}\\n{1E}おじょうさんだけが{1A}頼りだよ\\n{1A}なっ{1B}{1A}頼むよ{1B}\\n{1A}じゃあな…たたっ{1A}あいたたた…",
+   "jp_show": "こうして 話してても\\n けっこう つらいんでよ\\n あっちで ねてるよ\\n{1E}もし 薬が 手に入ったら\\n また ここへ来てくれよ\\n おら 出てくっからよ \\n{1E}おじょうさんだけが 頼りだよ\\n なっ 頼むよ \\n じゃあな…たたっ あいたたた…",
+   "en": "Talking like this\\n hurts me a lot, so\\n I'll go rest over there.\\n{1E}If you find the medicine,\\n come back here again.\\n I'll come out for you.\\n{1E}You're my only hope, miss.\\n Come on, please.\\n Bye... ow, ow ow ow..."
+  },
+  {
+   "unit_id": "u_d12935f8b09b",
+   "class": "dialogue",
+   "jp": "よおっ{1B}\\n{1A}待っていたよ{1B}\\n{1A}",
+   "jp_show": "よおっ \\n 待っていたよ \\n",
+   "en": "Hey.\\n I've been waiting.\\n"
+  }
+ ]
+}

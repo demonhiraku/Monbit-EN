@@ -1,0 +1,216 @@
+{
+ "batch_id": "b032_bank_030",
+ "scene": "bank_030",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_860951600203",
+   "jp": "んモーッ"
+  },
+  {
+   "unit_id": "u_8ec1a04587e6",
+   "jp": "わあ お姉ちゃん\\n もしかして モンビットさん？\\n お耳が すてきなのねー"
+  }
+ ],
+ "names": "邪帝ギール = Gheel; ノール = Noor; 大神官 = Great Priest; モンビット族 = Monbit; トンテ族 = Tonte",
+ "rows": [
+  {
+   "unit_id": "u_c59efe069fa8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "君の家には\\n{1A}宝箱が{1A}あるんだってね\\n{1A}何が{1A}しまってあるんだい？",
+   "jp_show": "君の家には\\n 宝箱が あるんだってね\\n 何が しまってあるんだい？",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_5dd9eafd1bc6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=2",
+   "jp": "北のほこらに{1A}いくんだろ？\\n{1A}おいらに{1A}ついてこいよ{1B}",
+   "jp_show": "北のほこらに いくんだろ？\\n おいらに ついてこいよ",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_530e4a31b26c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=1",
+   "jp": "ここが{1A}北のほこらだぜ\\n{1A}おらあ{1A}ここで\\n{1A}待っててやるよ{1B}",
+   "jp_show": "ここが 北のほこらだぜ\\n おらあ ここで\\n 待っててやるよ",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_d93ea5e86a9a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=67;lines<=1",
+   "jp": "へー{1A}そいつが\\n{1A}ドラゴンのタマゴか…\\n{1A}\\n{1E}探していたんだぜ{1B}\\n{1A}ギール様の{1A}ご命令でよ\\n{1A}悪いが{1A}タマゴはいただくぜ{1B}",
+   "jp_show": "へー そいつが\\n ドラゴンのタマゴか…\\n \\n{1E}探していたんだぜ \\n ギール様の ご命令でよ\\n 悪いが タマゴはいただくぜ",
+   "legacy_len": 91
+  },
+  {
+   "unit_id": "u_7bd7cdd217bc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "おいらたち{1A}長老様に言われてね\\n{1A}＠Ｍさんのようすを\\n{1A}見に行ってこいって",
+   "jp_show": "おいらたち 長老様に言われてね\\n @Mさんのようすを\\n 見に行ってこいって",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_35cbebfbb62e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=2",
+   "jp": "よし{1A}この事を長老様に報告だ{1B}\\n{1A}先に{1A}帰ってますね",
+   "jp_show": "よし この事を長老様に報告だ \\n 先に 帰ってますね",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_b6d82543e5f6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "村人の中に{1A}スパイがいたとは…\\n{1A}我々も{1A}うかうかしてられません{1B}\\n{1A}＠Ｍどのも{1A}気をつけて",
+   "jp_show": "村人の中に スパイがいたとは…\\n 我々も うかうかしてられません \\n @Mどのも 気をつけて",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_c42ea74dd163",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=12;lines<=1",
+   "jp": "オーイ{1B}{1A}まってくれよー",
+   "jp_show": "オーイ まってくれよー",
+   "legacy_len": 12
+  },
+  {
+   "unit_id": "u_be03386d5b20",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "やぁ{1A}＠Ｍか{1B}\\n{1A}君の{1A}念波っていう能力は\\n{1A}箱の中も見通せるんだろ？",
+   "jp_show": "やぁ @Mか \\n 君の 念波っていう能力は\\n 箱の中も見通せるんだろ？",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_d59a140c5e74",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "やぁ{1A}＠Ｍよ{1B}\\n{1A}長老様が{1A}探してたんだぜ\\n{1A}ついておいでよ",
+   "jp_show": "やぁ @Mよ \\n 長老様が 探してたんだぜ\\n ついておいでよ",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_e9dd638d942f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=2",
+   "jp": "村の外は{1A}とても危険なんだ\\n{1A}長老様の許しが無いと出せないよ",
+   "jp_show": "村の外は とても危険なんだ\\n 長老様の許しが無いと出せないよ",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_e42d2c937ebc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "村の外には\\n{1A}化物たちが{1A}うようよいるぜ\\n{1A}気をつけて{1A}旅をするんだよ{1B}",
+   "jp_show": "村の外には\\n 化物たちが うようよいるぜ\\n 気をつけて 旅をするんだよ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_c91f3d14bcee",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "いかん{1B}{1A}いかん{1B}\\n{1A}外は{1A}あぶないぞ{1B}\\n{1A}出ては{1A}いかんのだ{1B}",
+   "jp_show": "いかん いかん \\n 外は あぶないぞ \\n 出ては いかんのだ",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_ba8b4b276cab",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "おお{1A}これはモンビット族のお方{1B}\\n{1A}長老様から{1A}聞いてます\\n{1A}どうぞ{1A}お通りください{1B}",
+   "jp_show": "おお これはモンビット族のお方 \\n 長老様から 聞いてます\\n どうぞ お通りください",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_bc31dff6315d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=1",
+   "jp": "世界には{1A}いろいろな種族が\\n{1A}いろいろな家に{1A}住んでいるんだ\\n{1A}ノールの村は{1A}トンテ族の村さ{1B}",
+   "jp_show": "世界には いろいろな種族が\\n いろいろな家に 住んでいるんだ\\n ノールの村は トンテ族の村さ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_fdc6ce6ee6a6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "旅をするんなら\\n{1A}なんでも屋によってみな\\n{1A}いろんな道具が{1A}おいてあるからさ",
+   "jp_show": "旅をするんなら\\n なんでも屋によってみな\\n いろんな道具が おいてあるからさ",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_732c662cc0d4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=72;lines<=6",
+   "jp": "お帰りなさい{1B}{1A}…あら\\n{1A}大神官さまじゃなかったのね\\n{1A}\\n{1E}お耳が長くて\\n{1A}似ていらっしゃったもので\\n{1A}まちがえてしまいましたわ",
+   "jp_show": "お帰りなさい …あら\\n 大神官さまじゃなかったのね\\n \\n{1E}お耳が長くて\\n 似ていらっしゃったもので\\n まちがえてしまいましたわ",
+   "legacy_len": 91
+  },
+  {
+   "unit_id": "u_d7c68f9a4eb4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "今{1A}世界は{1A}邪帝ギールと\\n{1A}その邪悪の軍団のために\\n{1A}滅ぼされようとしています",
+   "jp_show": "今 世界は 邪帝ギールと\\n その邪悪の軍団のために\\n 滅ぼされようとしています",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_019d1205bca2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "きゃあ{1A}どうしたっていうの\\n{1A}こんなに{1A}真っ暗になってしまって\\n{1A}助けて{1A}恐いわ{1A}恐いわ{1B}",
+   "jp_show": "きゃあ どうしたっていうの\\n こんなに 真っ暗になってしまって\\n 助けて 恐いわ 恐いわ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_4b0a0e0cf7ce",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=73;lines<=1",
+   "jp": "お帰りなさい{1B}\\n{1A}モンビット族の大神官\\n{1A}＠Ｍ様{1B}\\n{1E}きっと{1A}＠Ｍ様のお力で\\n{1A}邪帝ギールを{1A}倒してくださいね{1B}\\n{1A}",
+   "jp_show": "お帰りなさい \\n モンビット族の大神官\\n @M様 \\n{1E}きっと @M様のお力で\\n 邪帝ギールを 倒してくださいね \\n",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_bfabb35cd376",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "あれれえ{1A}お耳が長いんだね\\n{1A}全滅しちゃったっていう\\n{1A}モンビット族みたいだね{1B}",
+   "jp_show": "あれれえ お耳が長いんだね\\n 全滅しちゃったっていう\\n モンビット族みたいだね",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_863580293075",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=9;lines<=1",
+   "jp": "モーッ{1B}{1A}モーッ{1B}",
+   "jp_show": "モーッ モーッ",
+   "legacy_len": 9
+  }
+ ]
+}

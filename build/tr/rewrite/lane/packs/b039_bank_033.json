@@ -1,0 +1,225 @@
+{
+ "batch_id": "b039_bank_033",
+ "scene": "bank_033",
+ "prev": [
+  {
+   "unit_id": "u_de3f9c6441e2",
+   "jp": "そ そうですか…残念です\\n ワシも ここでくち果てるのか… \\n 今一度 妻に会いたかった"
+  },
+  {
+   "unit_id": "u_7c0cdc4c6f41",
+   "jp": "@[10]は 兵士に\\n@[11]を 渡した"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_3524c98e2e87",
+   "jp": "お役に立てば 幸いです\\n どうぞ お持ちください \\n"
+  },
+  {
+   "unit_id": "u_e1284d6d5586",
+   "jp": "いつでも とりにきて下さい\\n あなたの お役に立つはずです\\n 待ってますよ"
+  }
+ ],
+ "names": "邪帝ギール = Gheel; 戦士のマント = Warrior's Cape (short: WarCape)",
+ "rows": [
+  {
+   "unit_id": "u_00d8f36275f8",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "兵士は{1A}＠·11·を\\n使った{1B}\\n{1A}",
+   "jp_show": "兵士は @[11]を\\n使った \\n",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_ffba208d7f26",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "あ{1A}ありがとう{1A}ございます{1B}\\n{1A}元気が{1A}出てまいりました{1B}\\n{1A}これで村へ帰れます{1B}",
+   "jp_show": "あ ありがとう ございます \\n 元気が 出てまいりました \\n これで村へ帰れます",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_319a7773c053",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=23",
+   "jp": "しかし{1A}＠·10·は\\n＠·11·を{1A}持っていなかった",
+   "jp_show": "しかし @[10]は\\n@[11]を 持っていなかった",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_c75f2a5dc931",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "旅のお方{1B}\\n{1A}お礼を{1A}させていただきたい\\n{1A}どうぞ{1A}ついて来てください{1B}",
+   "jp_show": "旅のお方 \\n お礼を させていただきたい\\n どうぞ ついて来てください",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_1ca6f97f6248",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=2",
+   "jp": "お兄ちゃん{1A}強そうだね{1B}\\n{1A}ぼくも{1A}強い人になりたいな{1B}",
+   "jp_show": "お兄ちゃん 強そうだね \\n ぼくも 強い人になりたいな",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_6be74ca494b5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=17;lines<=1",
+   "jp": "外は{1A}まっ暗で{1A}こわいよーっ{1B}",
+   "jp_show": "外は まっ暗で こわいよーっ",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_cbc82e02fe3f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "あたし{1A}大きくなったらね\\n{1A}お兄ちゃんみたいにね\\n{1A}強い人の{1A}お嫁さんになりたいな{1B}",
+   "jp_show": "あたし 大きくなったらね\\n お兄ちゃんみたいにね\\n 強い人の お嫁さんになりたいな",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_943f9ccc45b3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=78;lines<=1",
+   "jp": "えーん{1A}えーん{1B}\\n{1A}お母さんに{1A}おこられちゃったの\\n{1A}\\n{1E}悪い子だと\\n{1A}アリの搭の化け物に食べさせるよ{1B}\\n{1A}なんて言うんだもん{1A}こわいよー{1B}",
+   "jp_show": "えーん えーん \\n お母さんに おこられちゃったの\\n \\n{1E}悪い子だと\\n アリの搭の化け物に食べさせるよ \\n なんて言うんだもん こわいよー",
+   "legacy_len": 102
+  },
+  {
+   "unit_id": "u_45b193232727",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "まだまだ{1A}たくさんの人々が\\n{1A}ギールのために{1A}ひどい目に\\n{1A}会っているのでしょうね{1B}",
+   "jp_show": "まだまだ たくさんの人々が\\n ギールのために ひどい目に\\n 会っているのでしょうね",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_19547d927acd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "アリの化け物共が\\n{1A}退治されたんですってね{1B}\\n{1A}アリの搭も{1A}壊れたとか…{1B}",
+   "jp_show": "アリの化け物共が\\n 退治されたんですってね \\n アリの搭も 壊れたとか…",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_491ff59ccb3b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "東にある塔の{1A}アリの化け物を\\n{1A}退治しないことには\\n{1A}流砂も{1A}消えることはないわ",
+   "jp_show": "東にある塔の アリの化け物を\\n 退治しないことには\\n 流砂も 消えることはないわ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_1221f6587bdd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=72;lines<=6",
+   "jp": "あなたは{1A}村の恩人＠Ｍさん{1B}\\n{1A}\\n{1A}\\n{1E}と{1A}思ったら{1A}女の子でしたか\\n{1A}いやいや{1A}失礼\\n{1A}お耳が{1A}似てらしたもんじゃから",
+   "jp_show": "あなたは 村の恩人@Mさん \\n \\n \\n{1E}と 思ったら 女の子でしたか\\n いやいや 失礼\\n お耳が 似てらしたもんじゃから",
+   "legacy_len": 101
+  },
+  {
+   "unit_id": "u_28a15baafd0c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "あなたは{1A}村の恩人＠Ｍさん{1B}\\n{1A}ますます{1A}たくましく\\n{1A}なられましたな{1B}",
+   "jp_show": "あなたは 村の恩人@Mさん \\n ますます たくましく\\n なられましたな",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_71fbe3ba2307",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=1",
+   "jp": "よくぞ{1A}村を\\n{1A}お救い{1A}くださいました{1B}",
+   "jp_show": "よくぞ 村を\\n お救い くださいました",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_29174176123b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "なんでも{1A}兵士が持つという\\n{1A}戦士のマントは\\n{1A}アリのギ酸に{1A}強いらしいですな{1B}",
+   "jp_show": "なんでも 兵士が持つという\\n 戦士のマントは\\n アリのギ酸に 強いらしいですな",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_22b946fa1ddc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=87;lines<=1",
+   "jp": "私の主人は{1A}兵士ですの\\n{1A}以前{1A}戦いに傷ついた時\\n{1A}旅の方に{1A}助けていただいたのよ\\n{1E}あなたのように{1A}耳の長い\\n{1A}勇敢な{1A}少年でしたわ{1B}",
+   "jp_show": "私の主人は 兵士ですの\\n 以前 戦いに傷ついた時\\n 旅の方に 助けていただいたのよ\\n{1E}あなたのように 耳の長い\\n 勇敢な 少年でしたわ",
+   "legacy_len": 130
+  },
+  {
+   "unit_id": "u_e53abd9921e4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "主人を{1A}助けていただき\\n{1A}ほんとに{1A}ありがとうございました\\n{1A}主人も{1A}すっかり元気です{1B}",
+   "jp_show": "主人を 助けていただき\\n ほんとに ありがとうございました\\n 主人も すっかり元気です",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_dcea54394484",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=59;lines<=3",
+   "jp": "主人は{1A}この村の{1A}兵士です\\n{1A}外のようすを見に{1A}出かけましたが\\n{1A}無事帰ってくるか{1A}心配です",
+   "jp_show": "主人は この村の 兵士です\\n 外のようすを見に 出かけましたが\\n 無事帰ってくるか 心配です",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_9f6855baceb2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "や{1B}{1A}あなたのその長い耳{1B}\\n{1A}うーん…\\n{1A}思い出します",
+   "jp_show": "や あなたのその長い耳 \\n うーん…\\n 思い出します",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_00aed1be9b53",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "私を{1A}助けてくださった\\n{1A}勇気ある{1A}あの旅の少年を{1B}\\n{1A}元気に{1A}旅をされてれば良いが…",
+   "jp_show": "私を 助けてくださった\\n 勇気ある あの旅の少年を \\n 元気に 旅をされてれば良いが…",
+   "legacy_len": 88
+  },
+  {
+   "unit_id": "u_586b3afa5a0c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "あなたに{1A}助けていただいたことは\\n{1A}一生忘れません{1B}\\n{1A}気をつけて{1A}旅をしてください{1B}",
+   "jp_show": "あなたに 助けていただいたことは\\n 一生忘れません \\n 気をつけて 旅をしてください",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_2978a8cf39a6",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=33",
+   "jp": "これは{1A}私の父が{1A}その昔\\n{1A}戦さで使った\\n{1A}＠·11·です{1B}",
+   "jp_show": "これは 私の父が その昔\\n 戦さで使った\\n @[11]です",
+   "legacy_len": 62
+  }
+ ]
+}

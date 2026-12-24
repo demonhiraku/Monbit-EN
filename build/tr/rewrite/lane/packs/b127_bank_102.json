@@ -1,0 +1,189 @@
+{
+ "batch_id": "b127_bank_102",
+ "scene": "bank_102",
+ "prev": [],
+ "next": [],
+ "names": "アメリランド = Amerirand; カリアランド = Karialand; 邪王ブール = Buul; 邪帝ギール = Gheel; セリナ = Selina; トレーク = Trek; ゼルス = Zelus; クマラ族 = Kumara",
+ "rows": [
+  {
+   "unit_id": "u_9028663e41ca",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "ふぁ{1A}ふぁーっと{1B}\\n{1A}んー{1A}いいねえ{1A}あたたかくてよ\\n{1A}ねむくなっちまあな{1B}{1A}ね{1B}",
+   "jp_show": "ふぁ ふぁーっと \\n んー いいねえ あたたかくてよ\\n ねむくなっちまあな ね",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_fae0f92e8ed6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "うーっ{1A}さぶい{1A}さぶい{1B}\\n{1A}まったく{1A}この寒さはなんなんだ{1B}\\n{1A}ヘ{1A}ヘッ{1A}ヘーックショイッ{1B}{1B}",
+   "jp_show": "うーっ さぶい さぶい \\n まったく この寒さはなんなんだ \\n ヘ ヘッ ヘーックショイッ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_b6c1ee1b8a7e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "あら{1A}よく来たわね旅の方\\n{1A}この村は{1A}セリナの村といいます\\n{1A}私達",
+   "jp_show": "あら よく来たわね旅の方\\n この村は セリナの村といいます\\n 私達",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_7486267f0934",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=13",
+   "jp": "は{1A}クマラ族の者ですわ",
+   "jp_show": "は クマラ族の者ですわ",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_916917a73aef",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "あら{1A}よく海を越えてきたものね{1B}\\n{1A}こんな{1A}凍りついた寒い国まで\\n{1A}ここは{1A}クマラ族のセリナの村よ{1B}",
+   "jp_show": "あら よく海を越えてきたものね \\n こんな 凍りついた寒い国まで\\n ここは クマラ族のセリナの村よ",
+   "legacy_len": 87
+  },
+  {
+   "unit_id": "u_4735b176e923",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "よかったねー{1A}アメリランドも\\n{1A}陸地を通って{1A}旅ができるように\\n{1A}なったもんね{1B}",
+   "jp_show": "よかったねー アメリランドも\\n 陸地を通って 旅ができるように\\n なったもんね",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_40e510a56532",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "前はね{1A}このアメリランドは\\n{1A}こんなに{1A}氷に囲まれてなかったよ\\n{1A}緑ゆたかな{1A}あったかい所だったよ",
+   "jp_show": "前はね このアメリランドは\\n こんなに 氷に囲まれてなかったよ\\n 緑ゆたかな あったかい所だったよ",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_5436908fdadf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "氷も溶げで{1A}雪もなぐなっだのにー\\n{1A}あだじの{1A}ガゼば{1A}なぼんないよー\\n{1A}ズビッ{1A}ズルルーウ{1A}ズルッ",
+   "jp_show": "氷も溶げで 雪もなぐなっだのにー\\n あだじの ガゼば なぼんないよー\\n ズビッ ズルルーウ ズルッ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_6572de95392c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "ズルーッ{1B}{1A}あだ{1A}やだあー\\n{1A}あだじ{1A}おバナ{1A}ダレぢゃっだー{1B}\\n{1A}ばずがじい{1A}ズル{1A}ズルルーッ",
+   "jp_show": "ズルーッ あだ やだあー\\n あだじ おバナ ダレぢゃっだー \\n ばずがじい ズル ズルルーッ",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_e84decfe2615",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=101;lines<=6",
+   "jp": "ずうっと前に{1A}海を渡って来た人に\\n{1A}聞いたことがありますけど\\n{1A}カリアランドを{1A}ごぞんじ？\\n{1E}なんでも{1A}その大陸の近くに\\n{1A}美しいお姫さまのいる\\n{1A}小さな国が{1A}あるそうですわよ",
+   "jp_show": "ずうっと前に 海を渡って来た人に\\n 聞いたことがありますけど\\n カリアランドを ごぞんじ？\\n{1E}なんでも その大陸の近くに\\n 美しいお姫さまのいる\\n 小さな国が あるそうですわよ",
+   "legacy_len": 173
+  },
+  {
+   "unit_id": "u_6fbe3d3c2fc2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "海岸沿いに{1A}東の方へまわってくと\\n{1A}ゼルスの村があるとか…\\n{1A}確か{1A}聞いたことがあるぜ",
+   "jp_show": "海岸沿いに 東の方へまわってくと\\n ゼルスの村があるとか…\\n 確か 聞いたことがあるぜ",
+   "legacy_len": 89
+  },
+  {
+   "unit_id": "u_6a97004b0d61",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "あたし{1A}とってもうれしい{1B}\\n{1A}だって{1A}邪王ブールがやられて\\n{1A}この国も{1A}あたたかくなって…",
+   "jp_show": "あたし とってもうれしい \\n だって 邪王ブールがやられて\\n この国も あたたかくなって…",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_2b8c46c97401",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "天国のお父さんも\\n{1A}きっと{1A}よろこんでくれてるわ{1B}\\n{1A}全世界が平和になるのも{1A}近いわね",
+   "jp_show": "天国のお父さんも\\n きっと よろこんでくれてるわ \\n 全世界が平和になるのも 近いわね",
+   "legacy_len": 83
+  },
+  {
+   "unit_id": "u_75465f380511",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=178;lines<=9",
+   "jp": "うちのお父さん{1A}戦士だったのよ\\n{1A}でも{1A}ギール達にやられちゃったの\\n{1A}お父さん{1A}かわいそう…\\n{1E}邪悪の者の中には{1A}合体したり\\n{1A}分裂したり{1A}連続技を使ったりして\\n{1A}とても強い奴が{1A}いたりするって\\n{1E}でも{1A}おまえ達を守るためだ\\n{1A}怖いけど{1A}勇気を出し戦ってくると\\n{1A}そう言って{1A}出かけたけど…ううう",
+   "jp_show": "うちのお父さん 戦士だったのよ\\n でも ギール達にやられちゃったの\\n お父さん かわいそう…\\n{1E}邪悪の者の中には 合体したり\\n 分裂したり 連続技を使ったりして\\n とても強い奴が いたりするって\\n{1E}でも おまえ達を守るためだ\\n 怖いけど 勇気を出し戦ってくると\\n そう言って 出かけたけど…ううう",
+   "legacy_len": 254
+  },
+  {
+   "unit_id": "u_bbfbd8d83ad4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "やれ{1A}うれしいことじゃわい\\n{1A}前のように{1A}このアメリランドも\\n{1A}ほんに{1A}あたたかくなりましたわい",
+   "jp_show": "やれ うれしいことじゃわい\\n 前のように このアメリランドも\\n ほんに あたたかくなりましたわい",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_ee891002db3d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=116;lines<=6",
+   "jp": "ふーっ{1B}{1A}こう寒いと{1A}ゴホッ\\n{1A}年寄りの身には{1A}しんどいわい\\n{1A}少し前は{1A}こんな事無かったに…\\n{1E}ゴホ{1A}ゴホッ{1A}陸沿いに南へ行くと\\n{1A}トレークの村が{1A}ありますでな\\n{1A}前は{1A}内陸から行けましたがのう",
+   "jp_show": "ふーっ こう寒いと ゴホッ\\n 年寄りの身には しんどいわい\\n 少し前は こんな事無かったに…\\n{1E}ゴホ ゴホッ 陸沿いに南へ行くと\\n トレークの村が ありますでな\\n 前は 内陸から行けましたがのう",
+   "legacy_len": 183
+  },
+  {
+   "unit_id": "u_8d76fceefc51",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=2",
+   "jp": "よかったあ{1B}{1A}あたたかくなって\\n{1A}やっと{1A}外で{1A}遊べるもんね{1B}",
+   "jp_show": "よかったあ あたたかくなって\\n やっと 外で 遊べるもんね",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_d65b20910f61",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=101;lines<=1",
+   "jp": "やだよー{1B}{1A}寒くてやだよー{1B}\\n{1A}どこかに{1A}天国のような島が\\n{1A}あるんだってよー{1B}\\n{1E}ぼくは{1A}そこに行きたいよー{1B}\\n{1A}あったかい島で{1A}おいしい物食べて\\n{1A}思いっきり{1A}遊びたいよーっ{1B}{1B}",
+   "jp_show": "やだよー 寒くてやだよー \\n どこかに 天国のような島が\\n あるんだってよー \\n{1E}ぼくは そこに行きたいよー \\n あったかい島で おいしい物食べて\\n 思いっきり 遊びたいよーっ",
+   "legacy_len": 142
+  },
+  {
+   "unit_id": "u_5994c8022ad4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=1",
+   "jp": "ねえ{1A}あなた{1A}旅をしてるのなら\\n{1A}知ってるでしょ？{1A}あの伝説の島\\n{1A}本当は{1A}化け物の島だったそうね{1B}",
+   "jp_show": "ねえ あなた 旅をしてるのなら\\n 知ってるでしょ？ あの伝説の島\\n 本当は 化け物の島だったそうね",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_a845c3978c5e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=106;lines<=1",
+   "jp": "伝説によるとね{1A}海のどこかに\\n{1A}とっても住み良い{1A}美しい島が\\n{1A}あるんですって{1B}\\n{1E}その島へ渡った者達は{1A}楽しくて\\n{1A}帰ることも{1A}忘れてしまうそうよ\\n{1A}私も{1A}海を渡れたらなあ…",
+   "jp_show": "伝説によるとね 海のどこかに\\n とっても住み良い 美しい島が\\n あるんですって \\n{1E}その島へ渡った者達は 楽しくて\\n 帰ることも 忘れてしまうそうよ\\n 私も 海を渡れたらなあ…",
+   "legacy_len": 133
+  }
+ ]
+}

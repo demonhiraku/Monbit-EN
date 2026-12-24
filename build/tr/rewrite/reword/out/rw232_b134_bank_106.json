@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw232_b134_bank_106",
+ "fingerprint": "966661d2724e79e2",
+ "units": {
+  "u_01179aa881c6": {
+   "old": "So you're the one who saved\\nmy grandchild.\\nWhat a brave person you are.",
+   "new": "So you saved my grandchild.\\nWhat a brave person you are.",
+   "round": 1
+  },
+  "u_5b41bf66aa51": {
+   "old": "You're the one who saved the children\\nfrom the monsters, aren't you?\\nHow can I ever thank you enough?",
+   "new": "You're the one who saved the children\\nfrom the monsters? How can I thank you?",
+   "round": 1
+  },
+  "u_ca0db63b746b": {
+   "old": "I'm so worried. That child of mine\\nwouldn't listen when I tried to stop them\\nand went out to play again...",
+   "new": "I'm so worried. My child ignored me\\nand went out to play again...",
+   "round": 1
+  },
+  "u_68638a89d004": {
+   "old": "My grandchild is doing very well and is playing right beside me now. Thank you very much.",
+   "new": "My grandchild is well and playing\\nbeside me now. Thanks so much.",
+   "round": 2
+  },
+  "u_c97ec01e18d8": {
+   "old": "What is going on? What is going on? My grandchild has vanished somewhere.",
+   "new": "What now?\\nWhat now?\\nMy grandchild is gone somewhere.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

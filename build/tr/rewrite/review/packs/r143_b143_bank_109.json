@@ -1,0 +1,160 @@
+{
+ "batch_id": "r143_b143_bank_109",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; 三日月の盾 = Crescent Shield (short: CrescentS); ドーラの実 = Dora Fruit (short: DoraFruit); 毛皮のマント = Fur Cape; 神火のランプ = Holy Fire Lamp (short: Holy Lamp); 鉄のボーガン = Iron Bowgun (short: Iron Xbow); 正義の盾 = Shield of Justice (short: JustSH); 鋼鉄の剣 = Steel Sword (short: SteelSW); セイドン = Seidon",
+ "rows": [
+  {
+   "unit_id": "u_a7e957fe905a",
+   "class": "dialogue",
+   "jp": "その{1A}扉の{1A}かんぬきを\\n{1A}はずして{1A}くださいませんかねぇ\\n{1A}",
+   "jp_show": "その 扉の かんぬきを\\n はずして くださいませんかねぇ\\n",
+   "en": "Could you please remove the bolt on that door?"
+  },
+  {
+   "unit_id": "u_6fc8f70b5fd1",
+   "class": "dialogue",
+   "jp": "いえねっ\\n{1A}タダとは{1A}言いやせんですよ\\n{1A}お礼は{1A}いたしますぜ{1B}",
+   "jp_show": "いえねっ\\n タダとは 言いやせんですよ\\n お礼は いたしますぜ",
+   "en": "Well, I'm not saying it's free, you know. I'll give you a thank-you gift."
+  },
+  {
+   "unit_id": "u_0c3b8c836214",
+   "class": "dialogue",
+   "jp": "そうそう{1B}\\n{1A}ドーラの実を{1A}知ってますかい？\\n{1A}それを{1A}さしあげちゃいましょ{1B}",
+   "jp_show": "そうそう \\n ドーラの実を 知ってますかい？\\n それを さしあげちゃいましょ",
+   "en": "Oh yes, do you know the Dora Fruit?\\nLet's give it to you."
+  },
+  {
+   "unit_id": "u_e9a6a16a85e9",
+   "class": "dialogue",
+   "jp": "ね{1B}{1A}んだから{1A}お願いっすよぉ\\n{1A}ね{1B}{1A}一生のお願いっすよぉー\\n{1A}",
+   "jp_show": "ね んだから お願いっすよぉ\\n ね 一生のお願いっすよぉー\\n",
+   "en": "Please, I'm begging you!\\nCome on, I'm begging you!\\n"
+  },
+  {
+   "unit_id": "u_5c3cda9579b3",
+   "class": "dialogue",
+   "jp": "えへへへへっ{1B}\\n{1A}助かりましたぜ\\n{1A}\\n{1E}おっと{1A}いけねえ\\n{1A}お礼は{1A}ドーラの実だったっけ？\\n{1A}\\n{1E}悪い{1B}{1A}ごめんなせぇ{1B}\\n{1A}まちがえちまったよ\\n{1A}\\n{1E}実は{1A}あっしの持ってるのは\\n{1A}＠·11·だったんでさぁ\\n{1A}\\n{1E}かんべんしてくださいよ{1A}ね{1B}\\n{1A}さ{1A}＠·11·を\\n{1A}受け取ってくださいな{1B}",
+   "jp_show": "えへへへへっ \\n 助かりましたぜ\\n \\n{1E}おっと いけねえ\\n お礼は ドーラの実だったっけ？\\n \\n{1E}悪い ごめんなせぇ \\n まちがえちまったよ\\n \\n{1E}実は あっしの持ってるのは\\n @[11]だったんでさぁ\\n \\n{1E}かんべんしてくださいよ ね \\n さ @[11]を\\n 受け取ってくださいな",
+   "en": "Heheheh, you saved me!\\n \\n{1E}Oops, my bad.\\nThe thank-you gift was Dora Fruit, right?\\n \\n{1E}Sorry, forgive me.\\nI got it wrong.\\n \\n{1E}Truth is, what I have\\nis @[11].\\n \\n{1E}Please forgive me, eh?\\nHere, take @[11]."
+  },
+  {
+   "unit_id": "u_bfd9d2eb9e43",
+   "class": "dialogue",
+   "jp": "えへへっ{1B}\\n{1A}悪いねえ{1A}ドーラの実じゃなくて…\\n{1A}\\n{1E}もしも{1A}いい物を手に入れたら\\n{1A}必ず{1A}あんたに{1A}あげるよ{1B}\\n{1A}\\n{1E}じゃあなっ{1B}\\n{1A}\\n{1A}おっと…\\n{1E}村を{1A}助けたかったら\\n{1A}セイドンに{1A}聞いてみな{1B}\\n{1A}ただし…\\n{1E}喰われちまっても{1A}知らねーがよ\\n{1A}えへへへへへっ\\n{1A}あーばよっ{1B}",
+   "jp_show": "えへへっ \\n 悪いねえ ドーラの実じゃなくて…\\n \\n{1E}もしも いい物を手に入れたら\\n 必ず あんたに あげるよ \\n \\n{1E}じゃあなっ \\n \\n おっと…\\n{1E}村を 助けたかったら\\n セイドンに 聞いてみな \\n ただし…\\n{1E}喰われちまっても 知らねーがよ\\n えへへへへへっ\\n あーばよっ",
+   "en": "Ehehe, sorry, it's not the Dora Fruit...\\n{1E}If I ever get something good, I'll be sure to give it to you.\\n{1E}See ya.\\nOops...\\n{1E}If you want to save the village, go ask Seidon.\\nBut...\\n{1E}Don't blame me if you get eaten.\\nEhehehehehe.\\nBye-bye."
+  },
+  {
+   "unit_id": "u_d802dfeba307",
+   "class": "dialogue",
+   "jp": "なにかは{1A}知りませぬが\\n{1A}お困りのご様子\\n{1A}お仲間も復活させましょう{1B}",
+   "jp_show": "なにかは 知りませぬが\\n お困りのご様子\\n お仲間も復活させましょう",
+   "en": "I don't know what happened, but you seem to be in trouble. Let's revive your companions too."
+  },
+  {
+   "unit_id": "u_fdedd09c9b74",
+   "class": "dialogue",
+   "jp": "困った時は{1A}おたがいさま\\n{1A}くじけず{1A}旅をお続けくだされ",
+   "jp_show": "困った時は おたがいさま\\n くじけず 旅をお続けくだされ",
+   "en": "When in trouble, we help each other. Please keep traveling without losing heart."
+  },
+  {
+   "unit_id": "u_10c661372ee4",
+   "class": "dialogue",
+   "jp": "困った時は{1A}お互いさまさね\\n{1A}では{1A}元気に\\n{1A}旅を{1A}続けてください{1B}",
+   "jp_show": "困った時は お互いさまさね\\n では 元気に\\n 旅を 続けてください",
+   "en": "When in trouble, we help each other, you see. Now then, please continue your journey in good spirits."
+  },
+  {
+   "unit_id": "u_6e1d8e52e970",
+   "class": "markerless-plain",
+   "jp": "困った時は{1A}おたがいさま\\nご安心召されい{1A}特別に無料にて\\n復活のまじないを{1A}致しましょう",
+   "jp_show": "困った時は おたがいさま\\nご安心召されい 特別に無料にて\\n復活のまじないを 致しましょう",
+   "en": "In trouble, we aid each other.\\nRest easy-I'll give a free\\nRevival Charm, just once."
+  },
+  {
+   "unit_id": "u_552de3b65214",
+   "class": "dialogue",
+   "jp": "おや{1A}おや\\n{1A}また{1A}お目にかかりましたな\\n{1A}\\n{1E}えらいことですな\\n{1A}まだ{1A}旅をつづけられてるとは\\n{1A}\\n{1E}私など\\n{1A}外へ出るのも{1A}恐くて\\n{1A}旅は{1A}やめましたわい",
+   "jp_show": "おや おや\\n また お目にかかりましたな\\n \\n{1E}えらいことですな\\n まだ 旅をつづけられてるとは\\n \\n{1E}私など\\n 外へ出るのも 恐くて\\n 旅は やめましたわい",
+   "en": "Oh, oh, we meet again, I see.\\n{1E}What a remarkable thing. To think you're still continuing your journey.\\n{1E}As for me, I was even afraid to go outside, so I gave up traveling, I did."
+  },
+  {
+   "unit_id": "u_085e90196c4c",
+   "class": "dialogue",
+   "jp": "ゲゲッ{1B}\\n{1A}あんたたち{1A}見たか{1B}？\\n{1A}",
+   "jp_show": "ゲゲッ \\n あんたたち 見たか ？\\n",
+   "en": "Gegeh! Did you all see it?"
+  },
+  {
+   "unit_id": "u_75e1d2051ed2",
+   "class": "dialogue",
+   "jp": "村の外に{1A}見えるのは…\\n{1A}ありゃ{1A}邪王ブールの\\n{1A}氷の城じゃ{1A}ないか{1B}？\\n{1E}な{1A}なんてことだ\\n{1A}助かったと{1A}思ったら…",
+   "jp_show": "村の外に 見えるのは…\\n ありゃ 邪王ブールの\\n 氷の城じゃ ないか ？\\n{1E}な なんてことだ\\n 助かったと 思ったら…",
+   "en": "What's visible outside the village is... isn't that Evil King Buul's ice castle?\\n{1E}Wh-what a thing. Just when I thought we were saved..."
+  },
+  {
+   "unit_id": "u_8c1dfae3ef1d",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}なんということだ\\n{1A}邪王ブールの仕業に\\n{1A}ちがいない{1B}",
+   "jp_show": "おお なんということだ\\n 邪王ブールの仕業に\\n ちがいない",
+   "en": "Oh, how awful. Evil King Buul must be behind this."
+  },
+  {
+   "unit_id": "u_410847d8198f",
+   "class": "dialogue",
+   "jp": "村ひとつ{1A}海へ流してしまうとは\\n{1A}なんて{1A}恐しい奴なんだ\\n{1A}邪王ブールは{1B}{1B}",
+   "jp_show": "村ひとつ 海へ流してしまうとは\\n なんて 恐しい奴なんだ\\n 邪王ブールは",
+   "en": "To send an entire village out to sea... what a terrifying fellow Evil King Buul is."
+  },
+  {
+   "unit_id": "u_c6019ac46b6c",
+   "class": "record",
+   "jp": "村の男たちが\\n{1A}怪しい者を{1A}捕えたとか…",
+   "jp_show": "村の男たちが\\n 怪しい者を 捕えたとか…",
+   "en": "Village men caught a shady one, I hear..."
+  },
+  {
+   "unit_id": "u_44ac8c20dfad",
+   "class": "dialogue",
+   "jp": "その男に{1A}会えば\\n{1A}何か{1A}判るかもしれないがな…\\n{1A}\\n{1E}ブル{1A}ブルッ\\n{1A}おれは{1A}恐くて\\n{1A}会いたくも{1A}ないがな",
+   "jp_show": "その男に 会えば\\n 何か 判るかもしれないがな…\\n \\n{1E}ブル ブルッ\\n おれは 恐くて\\n 会いたくも ないがな",
+   "en": "Meeting that man might reveal something...\\n{1E}Brr, brrr! I'm too scared to want to meet him."
+  },
+  {
+   "unit_id": "u_e5a28a513522",
+   "class": "dialogue",
+   "jp": "邪帝ギールは\\n{1A}アメリランドに\\n{1A}邪王ブールを{1A}送りこんだようだ\\n{1E}邪王ブールは\\n{1A}ものすごい{1A}吹雪を\\n{1A}おこす力が{1A}あるそうだぜ\\n{1E}並の装備じゃ\\n{1A}たちうちできんだろうなあ\\n{1A}ただ…\\n{1E}神火のランプがあれば\\n{1A}防ぎようも{1A}あるのだろうが…\\n{1A}\\n{1E}なんにしても\\n{1A}邪悪の軍団は\\n{1A}恐しい{1A}奴らだよ{1B}",
+   "jp_show": "邪帝ギールは\\n アメリランドに\\n 邪王ブールを 送りこんだようだ\\n{1E}邪王ブールは\\n ものすごい 吹雪を\\n おこす力が あるそうだぜ\\n{1E}並の装備じゃ\\n たちうちできんだろうなあ\\n ただ…\\n{1E}神火のランプがあれば\\n 防ぎようも あるのだろうが…\\n \\n{1E}なんにしても\\n 邪悪の軍団は\\n 恐しい 奴らだよ",
+   "en": "It seems Evil Emperor Gheel sent Evil King Buul to Amerirand.\\n{1E}Evil King Buul is said to have the power to raise a tremendous blizzard.\\n{1E}With ordinary equipment, you wouldn't stand a chance, I'd say. But...\\n{1E}If you had the Holy Fire Lamp, there might be a way to ward it off...\\n{1E}In any case, the army of evil are terrifying fellows."
+  },
+  {
+   "unit_id": "u_45825ea3d516",
+   "class": "markerless-plain",
+   "jp": "毛皮のマント（けがわのまんと）\\n装備すると{1A}すばやさが\\n·14··10·ポイントあがる\\n雪と氷系の攻撃や魔法に強くなれる{1B}\\n{1A}\\n{1A}",
+   "jp_show": "毛皮のマント（けがわのまんと）\\n装備すると すばやさが\\n[14][10]ポイントあがる\\n雪と氷系の攻撃や魔法に強くなれる \\n \\n",
+   "en": "Fur Cape\\nEquip: Agility +[14][10].\\nResists snow and ice."
+  },
+  {
+   "unit_id": "u_e9735b525400",
+   "class": "markerless-plain",
+   "jp": "三日月の盾（みかづきのたて）\\n装備すると{1A}防御力が\\n·14··15·ポイントあがる",
+   "jp_show": "三日月の盾（みかづきのたて）\\n装備すると 防御力が\\n[14][15]ポイントあがる",
+   "en": "Crescent Shield\\nEquip: Defense +[14][15]"
+  },
+  {
+   "unit_id": "u_bfb29aa80866",
+   "class": "markerless-plain",
+   "jp": "正義の盾（せいぎのたて）\\n装備すると{1A}防御力が\\n·14··15·ポイントあがる",
+   "jp_show": "正義の盾（せいぎのたて）\\n装備すると 防御力が\\n[14][15]ポイントあがる",
+   "en": "Shield of Justice\\nEquip: Defense +[14][15]"
+  },
+  {
+   "unit_id": "u_2c345ea95961",
+   "class": "markerless-plain",
+   "jp": "上へ脱出できる{1A}魔法の輪",
+   "jp_show": "上へ脱出できる 魔法の輪",
+   "en": "A magic ring to escape up."
+  }
+ ]
+}

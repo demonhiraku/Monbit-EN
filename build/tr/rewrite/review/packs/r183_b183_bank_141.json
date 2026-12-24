@@ -1,0 +1,118 @@
+{
+ "batch_id": "r183_b183_bank_141",
+ "names": "邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 王家の証 = Royal Seal (short: RoySeal); ストーク = Stoke; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_d2f7dda39d6e",
+   "class": "record",
+   "jp": "＠·10·は\\n念波を使った\\n{1A}\\nすると…\\nふしぎなことに\\n石板の文字が{1A}浮き出てきた{1B}\\n訪れし者よ{1B}{1A}このほこらは\\n偉大にして{1A}神聖なる\\nモンビットが{1A}王家のほこらなり\\n心汚れたる者{1A}入るを禁ず\\n死して魂となりし者の\\n来るべき所にも{1A}あらず\\n勇気もちて{1A}心正しく生きたる者\\nモンビットが{1A}ゆかりの者なれば\\nほこらの{1A}扉は開かれよう{1B}",
+   "jp_show": "@[10]は\\n念波を使った\\n \\nすると…\\nふしぎなことに\\n石板の文字が 浮き出てきた \\n訪れし者よ このほこらは\\n偉大にして 神聖なる\\nモンビットが 王家のほこらなり\\n心汚れたる者 入るを禁ず\\n死して魂となりし者の\\n来るべき所にも あらず\\n勇気もちて 心正しく生きたる者\\nモンビットが ゆかりの者なれば\\nほこらの 扉は開かれよう",
+   "en": "@[10] used Psi.\\n \\nThen...\\nOddly, the stone tablet's letters appeared.\\nVisitor, this shrine is the royal shrine of great, sacred Monbit.\\nImpure hearts may not enter.\\nNor is it for those who died and became souls.\\nThose who lived with courage and a righteous heart, if kin to Monbit, shall see its door opened."
+  },
+  {
+   "unit_id": "u_38e1c43f6396",
+   "class": "dialogue",
+   "jp": "こうして{1A}お目にかかれるとは\\n{1A}我ら{1A}光栄に存じます\\n{1A}\\n{1E}何年も{1A}何十年も\\n{1A}ほこらを{1A}守ってきた\\n{1A}かいがあると{1A}いうものです{1B}",
+   "jp_show": "こうして お目にかかれるとは\\n 我ら 光栄に存じます\\n \\n{1E}何年も 何十年も\\n ほこらを 守ってきた\\n かいがあると いうものです",
+   "en": "To meet you like this\\n is our great honor.\\n \\n{1E}All the years, all the decades\\n we guarded this shrine-\\n it was worth it."
+  },
+  {
+   "unit_id": "u_b7cfca7874f1",
+   "class": "record",
+   "jp": "まて{1B}{1A}何者だ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "まて 何者だ \\n \\n",
+   "en": "Wait! Who goes there?\\n \\n"
+  },
+  {
+   "unit_id": "u_f2873a7043b6",
+   "class": "dialogue",
+   "jp": "ここは{1A}ストークのほこら\\n{1A}めったな者は\\n{1A}通さんぞ{1B}{1B}\\n{1E}やっ{1B}？{1A}あなた方は\\n{1A}モンビットの大神官様{1A}そっそれに\\n{1A}王女様に{1A}なんとドラゴンまで{1B}\\n{1E}我らは{1A}モンビットの王家に\\n{1A}仕えていた者です\\n{1A}ほこらを{1A}守ってまいりました\\n{1E}まさか{1A}こうして\\n{1A}お会いできるとは{1A}夢にも…\\n{1A}さあ{1A}お通りください{1B}",
+   "jp_show": "ここは ストークのほこら\\n めったな者は\\n 通さんぞ \\n{1E}やっ ？ あなた方は\\n モンビットの大神官様 そっそれに\\n 王女様に なんとドラゴンまで \\n{1E}我らは モンビットの王家に\\n 仕えていた者です\\n ほこらを 守ってまいりました\\n{1E}まさか こうして\\n お会いできるとは 夢にも…\\n さあ お通りください",
+   "en": "This is Stoke's shrine.\\nNo idle folk\\nmay pass.\\n{1E}Wh-? You are...\\nthe Monbit Great Priest, and... and\\nthe Princess, and even a dragon!\\n{1E}We served\\nthe Monbit royal house.\\nWe guarded this shrine.\\n{1E}To meet you here...\\nnot even in my dreams...\\nNow, please pass through."
+  },
+  {
+   "unit_id": "u_9e27f5dae355",
+   "class": "dialogue",
+   "jp": "くうーっ{1A}奇跡です{1B}{1A}本当に\\n{1A}お目にかかれるとは…{1A}ううう\\n{1A}うれしい{1A}かぎりでございます",
+   "jp_show": "くうーっ 奇跡です 本当に\\n お目にかかれるとは… ううう\\n うれしい かぎりでございます",
+   "en": "Ooh... It's a miracle, truly.\\n To meet you like this... sob sob\\n I'm so happy."
+  },
+  {
+   "unit_id": "u_875729021c88",
+   "class": "dialogue",
+   "jp": "おい{1A}まて{1B}\\n{1A}何者だ{1B}\\n{1A}\\n{1E}ここは{1A}モンビット族に\\n{1A}ゆかりのほこら\\n{1A}怪しい者は{1A}通せぬぞ{1B}\\n{1E}おっ{1B}？{1A}おおおー{1B}\\n{1A}だっ大神官様{1B}{1A}王女様{1B}\\n{1A}そ{1A}そしてドラゴン…{1B}{1B}\\n{1E}そうとは知らず{1A}失礼を…\\n{1A}ここは{1A}モンビットの秘められし\\n{1A}宝を隠す{1A}ほこらです\\n{1E}どうぞ\\n{1A}お通りください{1B}\\n{1A}",
+   "jp_show": "おい まて \\n 何者だ \\n \\n{1E}ここは モンビット族に\\n ゆかりのほこら\\n 怪しい者は 通せぬぞ \\n{1E}おっ ？ おおおー \\n だっ大神官様 王女様 \\n そ そしてドラゴン… \\n{1E}そうとは知らず 失礼を…\\n ここは モンビットの秘められし\\n 宝を隠す ほこらです\\n{1E}どうぞ\\n お通りください \\n",
+   "en": "Hey, wait!\\n Who are you?\\n \\n{1E}This shrine belongs\\n to the Monbit.\\n No suspicious ones may pass.\\n{1E}Oh? Ooooh-\\n Th-the Great Priest! The Princess!\\n A-and a dragon...\\n{1E}Forgive me, I didn't know...\\n This shrine hides\\n the Monbit's secret treasure.\\n{1E}Please,\\n go through.\\n"
+  },
+  {
+   "unit_id": "u_b2de991dbe06",
+   "class": "dialogue",
+   "jp": "大神官の剣の力は\\n{1A}石板に{1A}記されていた通りです\\n{1A}\\n{1E}大神官の剣は\\n{1A}大神官＠Ｍ様{1A}お一人しか\\n{1A}扱うことが{1A}できません\\n{1E}ドラゴンの力と{1A}剣の力を合わせ\\n{1A}きっと{1A}邪帝ギールと{1A}その軍団を\\n{1A}討ち滅ぼして{1A}ください{1B}\\n{1E}どうか{1A}人々のために\\n{1A}モンビットの{1A}平和な世界を\\n{1A}よみがえらせ給え{1B}{1B}",
+   "jp_show": "大神官の剣の力は\\n 石板に 記されていた通りです\\n \\n{1E}大神官の剣は\\n 大神官@M様 お一人しか\\n 扱うことが できません\\n{1E}ドラゴンの力と 剣の力を合わせ\\n きっと 邪帝ギールと その軍団を\\n 討ち滅ぼして ください \\n{1E}どうか 人々のために\\n モンビットの 平和な世界を\\n よみがえらせ給え",
+   "en": "The power of the Great Priest's Sword\\n is just as written on the stone tablet.\\n \\n{1E}The Great Priest's Sword\\n can be wielded by none\\n but the Great Priest @M alone.\\n{1E}Join the dragon's power with the sword's power,\\n and surely destroy the Evil Emperor Gheel\\n and his army.\\n{1E}Please, for the people's sake,\\n restore the peaceful world\\n of the Monbit."
+  },
+  {
+   "unit_id": "u_927342d941fb",
+   "class": "dialogue",
+   "jp": "さあ{1A}この階段を降り\\n{1A}大神官の剣を{1A}封印せし扉を\\n{1A}王家の証にて{1A}開かれよ{1B}",
+   "jp_show": "さあ この階段を降り\\n 大神官の剣を 封印せし扉を\\n 王家の証にて 開かれよ",
+   "en": "Now, go down these stairs,\\n and open the door sealing the Great Priest's Sword\\n with the Royal Seal."
+  },
+  {
+   "unit_id": "u_8a2af772b055",
+   "class": "dialogue",
+   "jp": "大神官＠Ｍ様{1B}\\n{1A}王女＠Ｑ様{1B}\\n{1A}そして{1A}ドラゴン＠Ｄ{1B}\\n{1E}苦難の道を{1A}よく来られました\\n{1A}神よ{1A}モンビットの神よ\\n{1A}この方々に{1A}祝福あれー{1B}{1B}",
+   "jp_show": "大神官@M様 \\n 王女@Q様 \\n そして ドラゴン@D \\n{1E}苦難の道を よく来られました\\n 神よ モンビットの神よ\\n この方々に 祝福あれー",
+   "en": "Great Priest @M\\n Princess @Q\\n and dragon @D\\n{1E}You have come far along a hard road.\\n O God, God of the Monbit,\\n bless these people-"
+  },
+  {
+   "unit_id": "u_4ea720560b5d",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1B}{1A}王女＠Ｑ様{1B}\\n{1A}ギールより{1A}王家の証を奪い返し\\n{1A}このほこらへ{1A}いらしてください",
+   "jp_show": "@M様 王女@Q様 \\n ギールより 王家の証を奪い返し\\n このほこらへ いらしてください",
+   "en": "@M, Princess @Q,\\n take back the Royal Seal from Gheel\\n and come to this shrine."
+  },
+  {
+   "unit_id": "u_0e746fa3e46c",
+   "class": "dialogue",
+   "jp": "その時にこそ{1A}地下への入口を\\n{1A}ご案内いたしましょう{1B}\\n{1A}",
+   "jp_show": "その時にこそ 地下への入口を\\n ご案内いたしましょう \\n",
+   "en": "Then I will guide you\\n to the underground entrance.\\n"
+  },
+  {
+   "unit_id": "u_241fe852800a",
+   "class": "markerless-plain",
+   "jp": "＠Ｍの{1A}傷がいえた{1B}\\n＠Ｍの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Mの 傷がいえた \\n@Mの体に\\n力が みなぎった",
+   "en": "@M's wounds healed.\\nPower filled @M's body."
+  },
+  {
+   "unit_id": "u_390c9733a859",
+   "class": "markerless-plain",
+   "jp": "王女＠Ｑの{1A}傷がいえた{1B}\\n王女＠Ｑの体に\\n力が{1A}みなぎった",
+   "jp_show": "王女@Qの 傷がいえた \\n王女@Qの体に\\n力が みなぎった",
+   "en": "Princess @Q's wounds healed;\\npower fills\\n@Q's body."
+  },
+  {
+   "unit_id": "u_7b8e955e27db",
+   "class": "markerless-plain",
+   "jp": "＠Ｄの{1A}傷がいえた{1B}\\n＠Ｄの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Dの 傷がいえた \\n@Dの体に\\n力が みなぎった",
+   "en": "@D's wounds heal.\\nPower fills @D's\\nbody."
+  },
+  {
+   "unit_id": "u_dac0c881b49a",
+   "class": "dialogue",
+   "jp": "おお{1A}あなたは…{1B}\\n{1A}大神官＠Ｍ様ですな\\n{1A}お父様に{1A}生き写しじゃ{1B}\\n{1E}なんと{1A}王女＠Ｑ様も\\n{1A}ごいっしょとは…{1B}{1A}それに\\n{1A}ドラゴンを{1A}ここまで育てられて\\n{1E}よかった{1A}本当に{1A}よかった{1B}\\n{1A}辛抱してきた{1A}かいがありました\\n{1A}ご苦労なさったでしょう…\\n{1E}神よ{1A}平和の神たる\\n{1A}モンビットの神よ\\n{1A}この方々に{1A}祝福をー{1B}{1B}",
+   "jp_show": "おお あなたは… \\n 大神官@M様ですな\\n お父様に 生き写しじゃ \\n{1E}なんと 王女@Q様も\\n ごいっしょとは… それに\\n ドラゴンを ここまで育てられて\\n{1E}よかった 本当に よかった \\n 辛抱してきた かいがありました\\n ご苦労なさったでしょう…\\n{1E}神よ 平和の神たる\\n モンビットの神よ\\n この方々に 祝福をー",
+   "en": "Oh, you are...\\n the Great Priest @M, I see.\\n You look just like your father.\\n{1E}And Princess @Q\\n is with you too... and you have\\n raised the dragon this far.\\n{1E}Good, truly good.\\n Your patience has paid off.\\n It must have been hard...\\n{1E}O God, God of the Monbit,\\n God of peace,\\n bless these people-"
+  },
+  {
+   "unit_id": "u_73a90e09219e",
+   "class": "dialogue",
+   "jp": "おっ{1B}？{1A}そっそれは…\\n{1A}王家の証では{1A}ございませんか{1B}\\n{1A}",
+   "jp_show": "おっ ？ そっそれは…\\n 王家の証では ございませんか \\n",
+   "en": "Oh? Th-that is...\\n isn't that the Royal Seal?\\n"
+  }
+ ]
+}

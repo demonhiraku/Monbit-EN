@@ -1,0 +1,36 @@
+{
+ "batch_id": "b226_bank_125",
+ "scene": "bank_125",
+ "prev": [],
+ "next": [],
+ "names": "邪帝ギール = Gheel; バニール = Banir",
+ "rows": [
+  {
+   "unit_id": "u_2ef2f8987ab9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "おかしい…\\n{1A}非常に{1A}ふしぎだ…\\n{1A}この地下室は{1A}なんだろう？",
+   "jp_show": "おかしい…\\n 非常に ふしぎだ…\\n この地下室は なんだろう？",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_ceec071baef0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "ここには\\n{1A}バニールの町があると\\n{1A}聞いて{1A}来たのだが…",
+   "jp_show": "ここには\\n バニールの町があると\\n 聞いて 来たのだが…",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_de5bf95b79bd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "無人の{1A}·11·軒家だけとはなぁ\\n{1A}まさか{1A}邪帝ギールには\\n{1A}町を無にする力が{1A}あるのか…",
+   "jp_show": "無人の [11]軒家だけとはなぁ\\n まさか 邪帝ギールには\\n 町を無にする力が あるのか…",
+   "legacy_len": 66
+  }
+ ]
+}

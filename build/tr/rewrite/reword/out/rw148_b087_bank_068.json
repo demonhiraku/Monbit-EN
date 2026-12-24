@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw148_b087_bank_068",
+ "fingerprint": "dac942196f0352cc",
+ "units": {
+  "u_df3738d7512a": {
+   "old": "Please forgive my rudeness until now.\\nThe truth is, I am Azes, who once\\nserved your father, the Great Priest.",
+   "new": "Forgive my rudeness so far.\\nI am Azes, who once served\\nyour father, the Great Priest.\\n",
+   "round": 1
+  },
+  "u_a5ce494301ee": {
+   "old": "It was I, Azes, who asked\\nthe elder of Noor village\\nto take care of you when you were small.",
+   "new": "I, Azes, asked the elder of\\nNoor village to care for you\\nwhen you were small.\\n",
+   "round": 1
+  },
+  "u_5c74c7f0bea4": {
+   "old": "By your father's command, I hid myself,\\nwatched over you from the shadows,\\nand tested your strength.",
+   "new": "By your father's command I hid,\\nwatched you in shadow, and\\ntested your strength.\\n",
+   "round": 1
+  },
+  "u_58eeea2a143a": {
+   "old": "Go wash your face and come back.\\nI'll wait right here for you.\\n...Hmph, you're not worth my time.\\nThere, that's my mercy!\\n",
+   "new": "Wash your face and come back.\\nI'll wait here for you.\\n...Hmph, you're hopeless.\\nThat's my mercy!\\n",
+   "round": 2
+  },
+  "u_e56bc69d8301": {
+   "old": "O-oh, splendid!\\nHow strong you've grown!\\nThen now I shall reveal everything.",
+   "new": "O-oh, splendid!\\nYou've grown so strong!\\nNow I'll reveal all.\\n",
+   "round": 2
+  },
+  "u_06682fec54b8": {
+   "old": "You fool!\\nNot yet, not nearly!\\n\\n{1E}Go wash your face and come back.\\nI'll wait right here for you.\\n...Hmph, you're not worth my time.\\nThere, that's my mercy!\\n",
+   "new": "Fool!\\nNot yet, not nearly!\\n\\n{1E}Go wash your face and return.\\nI'll wait here.\\n...Hmph, you're no match.\\nThat's my mercy!\\n",
+   "round": 2
+  },
+  "u_7c52b3547dfb": {
+   "old": "When that aura gathers the power of shadow\\nand its radiance grows, you can\\nsummon Shadow at any time.",
+   "new": "As that aura gathers shadow power\\nand brightens, you can\\nalways call Shadow.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_6fd847861ac2": {
+   "old": "And how splendidly you've\\ncome this far and grown strong. But... however,\\nthe power of Evil Emperor Gheel is far too great.",
+   "draft": "Well done, well done! You got so\\nstrong. But... Evil Emperor Gheel is\\ntoo powerful. (82 characters)",
+   "why": "still 12 B over slot (encoded 69 > slot 57)",
+   "round": 2
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw168_b097_bank_072",
+ "source_batch": "b097_bank_072",
+ "scene": "bank_072",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; アルマ = Alma; トムス = Tomus; 大神官 = Great Priest; モンビット族 = Monbit; ロシル族 = Rosil",
+ "fingerprint": "5a0ab0eb5a6d492b",
+ "rows": [
+  {
+   "unit_id": "u_53938e417996",
+   "class": "dialogue",
+   "jp": "おお{1A}よくご無事で戻られました{1B}\\n{1A}いつも愛の心を忘れず{1A}信じあい\\n{1A}助けあって{1A}旅をおつづけなさい{1B}",
+   "jp_show": "おお よくご無事で戻られました \\n いつも愛の心を忘れず 信じあい\\n 助けあって 旅をおつづけなさい",
+   "old_en": "Oh, how good that you returned safely.\\nNever forget a heart of love. Believe in\\none another, help one another, and journey on.",
+   "constraints": "max_slot=60;lines<=1",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "82",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_77f0ab1eaeee",
+   "class": "dialogue",
+   "jp": "あややー{1B}{1A}あなたさまは{1B}\\n{1A}モンビット族のお方ではっ{1B}\\n{1A}\\n{1E}まあ{1B}{1A}王女さまもごいっしょで{1B}\\n{1A}このババ{1A}心配してましたんですよ\\n{1A}もしや{1A}ギールの手の者にと…\\n{1E}そうですか{1B}{1A}あの大神官どのの…\\n{1A}そういえば{1A}よく似てらっしゃる\\n{1A}よ{1A}よかったのお…ううううっ…\\n王女＠Ｑが\\n話しかけた{1B}\\n{1A}\\n{1E}おバアちゃん{1A}私{1A}旅に出るわ{1B}\\n{1A}＠Ｍさまならば{1A}きっと\\n{1A}邪帝ギールを{1A}倒してくださるわ\\n{1E}私も{1A}モンビット族の王女です\\n{1A}＠Ｍさまと共に{1A}必ず\\n{1A}平和を{1A}とり戻せると思うの{1B}\\n{1E}では{1A}私{1A}家の中で\\n{1A}旅のしたくを{1A}ととのえてきます\\n{1A}そこで{1A}待ってらしてください{1B}",
+   "jp_show": "あややー あなたさまは \\n モンビット族のお方ではっ \\n \\n{1E}まあ 王女さまもごいっしょで \\n このババ 心配してましたんですよ\\n もしや ギールの手の者にと…\\n{1E}そうですか あの大神官どのの…\\n そういえば よく似てらっしゃる\\n よ よかったのお…ううううっ…\\n王女@Qが\\n話しかけた \\n \\n{1E}おバアちゃん 私 旅に出るわ \\n @Mさまならば きっと\\n 邪帝ギールを 倒してくださるわ\\n{1E}私も モンビット族の王女です\\n @Mさまと共に 必ず\\n 平和を とり戻せると思うの \\n{1E}では 私 家の中で\\n 旅のしたくを ととのえてきます\\n そこで 待ってらしてください",
+   "old_en": "Oh my, oh my, you're one of\\nthe Monbit people, aren't you?\\n{1E}My, the Princess is with you too.\\nThis old granny was so worried.\\nI feared Gheel's men had taken you...\\n{1E}Is that so? That Great Priest...\\nNow that you mention it, you look\\njust like him. Th-thank goodness...\\nboo hoo hoo...\\nPrincess @Q spoke to her.\\n{1E}Granny, I'm going on a journey.\\nIf it's @M, I'm sure he'll defeat\\nEvil Emperor Gheel.\\n{1E}I too am a princess of the Monbit.\\nTogether with @M, I'm sure we can\\nbring back peace.\\n{1E}Then I'll go inside and get my things\\nready for the journey.\\nPlease wait for me there.",
+   "constraints": "max_slot=331;lines<=1",
+   "fit": {
+    "src": "331",
+    "enc_bytes": "387",
+    "overflow_bytes": "56",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "28",
+    "pages": "12",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=331;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f9bb7db21b9f",
+   "class": "dialogue",
+   "jp": "もう{1A}何も{1A}言いますまい{1B}\\n{1A}愛の心を忘れず{1A}はげましあい\\n{1A}助けあって{1A}旅をするようにの{1B}",
+   "jp_show": "もう 何も 言いますまい \\n 愛の心を忘れず はげましあい\\n 助けあって 旅をするようにの",
+   "old_en": "I'll say no more. Never forget a heart of love.\\nEncourage one another, help one another,\\nand journey on.",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "68",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ca4145aa748b",
+   "class": "record",
+   "jp": "おバアさんが\\n話しかけてきた{1B}\\n{1A}",
+   "jp_show": "おバアさんが\\n話しかけてきた \\n",
+   "old_en": "The old granny spoke to them.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "21",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_edb09e89000c",
+   "class": "dialogue",
+   "jp": "＠Ｍさま{1A}もちろん\\n{1A}王女さまも{1A}モンビット族の方\\n{1A}さまざまな力を{1A}お持ちです",
+   "jp_show": "@Mさま もちろん\\n 王女さまも モンビット族の方\\n さまざまな力を お持ちです",
+   "old_en": "@M, of course the Princess too,\\nas one of the Monbit, has\\nvarious powers.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "51",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_10def7976b93",
+   "class": "dialogue",
+   "jp": "ですが{1A}このババから見れば\\n{1A}まだまだ{1A}こどもなのですわ\\n{1A}お願いです{1A}＠Ｍさま…",
+   "jp_show": "ですが このババから見れば\\n まだまだ こどもなのですわ\\n お願いです @Mさま…",
+   "old_en": "But to this old granny's eyes,\\nshe's still just a child.\\nPlease, @M...",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "48",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_61eaf2bcd3a7",
+   "class": "record",
+   "jp": "その力ですよ{1B}\\n{1A}りっぱな大神官であればこそ…",
+   "jp_show": "その力ですよ \\n りっぱな大神官であればこそ…",
+   "old_en": "That power is precisely because\\nhe is a fine Great Priest...",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "38",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "125",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  },
+  {
+   "unit_id": "u_bd35279f4ec4",
+   "class": "dialogue",
+   "jp": "ドラゴンも{1A}同じように\\n{1A}とても強く{1A}頼れる友となります\\n{1A}愛情を忘れないでください\\n{1E}愛する心が{1A}あればこそ\\n{1A}お互いが信じあえ{1A}勇気もみなぎり\\n{1A}力が{1A}発揮できるものです{1B}\\n{1E}そして{1A}愛の心こそが\\n{1A}邪悪の心を{1A}打ち滅ぼすでしょう{1B}\\n{1A}どうか{1A}どうか{1A}ギールを…",
+   "jp_show": "ドラゴンも 同じように\\n とても強く 頼れる友となります\\n 愛情を忘れないでください\\n{1E}愛する心が あればこそ\\n お互いが信じあえ 勇気もみなぎり\\n 力が 発揮できるものです \\n{1E}そして 愛の心こそが\\n 邪悪の心を 打ち滅ぼすでしょう \\n どうか どうか ギールを…",
+   "old_en": "A dragon, too, will become a very\\nstrong and reliable friend.\\nDo not forget love.\\n{1E}With a loving heart, you can believe\\nin each other, courage fills you,\\nand your power shines forth.\\n{1E}And a heart of love is what will\\nstrike down an evil heart.\\nPlease, please, Gheel...",
+   "constraints": "max_slot=157;lines<=1",
+   "fit": {
+    "src": "157",
+    "enc_bytes": "176",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "12",
+    "pages": "6",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=157;jp_lines=1"
+   }
+  }
+ ]
+}

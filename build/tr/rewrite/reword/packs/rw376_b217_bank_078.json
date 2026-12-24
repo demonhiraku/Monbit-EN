@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw376_b217_bank_078",
+ "source_batch": "b217_bank_078",
+ "scene": "bank_078",
+ "names": "シーバ = Sheeba; ドラゴナッツ = Dragon Nuts (short: DragNuts); ナップル弾 = Napple Bomb (short: Napple); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "a8ef06f152343e4b",
+ "rows": [
+  {
+   "unit_id": "u_1665b637bf94",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\n息を吹きかえした",
+   "jp_show": "@Qは\\n息を吹きかえした",
+   "old_en": "@Q\\nhas come back to life.",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "18",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_355297575dd7",
+   "class": "markerless-plain",
+   "jp": "＠Ｄの\\n傷が{1A}治った",
+   "jp_show": "@Dの\\n傷が 治った",
+   "old_en": "@D's\\nwounds have healed.",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "17",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  },
+  {
+   "unit_id": "u_103cc432b1c1",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは\\n息を吹きかえした",
+   "jp_show": "@Dは\\n息を吹きかえした",
+   "old_en": "@D\\nhas come back to life.",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "18",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  }
+ ]
+}

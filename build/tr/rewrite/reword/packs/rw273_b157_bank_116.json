@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw273_b157_bank_116",
+ "source_batch": "b157_bank_116",
+ "scene": "bank_116",
+ "names": "アメリランド = Amerirand; オンアダ = Onada; 竜のツメ = Dragon Claw (short: DrgnClaw); 勇者の剣 = Hero's Sword (short: HeroSW); 元気のコケ = Vigor Moss (short: Vigor); カヤバシー = Kayabashi; ガスタ = Gasta; リントン = Linton; ロールック = Rolook",
+ "fingerprint": "4fb4754d1dfe4293",
+ "rows": [
+  {
+   "unit_id": "u_3aae14e26c76",
+   "class": "dialogue",
+   "jp": "＠·10·ですね？\\n{1A}では{1A}半額で\\n{1A}＠·11·ゴールドです{1B}",
+   "jp_show": "@[10]ですね？\\n では 半額で\\n @[11]ゴールドです",
+   "old_en": "@[10], right?\\n Then at half price,\\n it's @[11] gold.",
+   "constraints": "max_slot=29;lines<=1",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "31",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=29;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ffc8cf126543",
+   "class": "dialogue",
+   "jp": "せっかく{1A}選んでいただいたのに\\n{1A}それ以上{1A}持てないようですね\\n{1A}\\n{1E}何か{1A}捨てるか{1A}売ってから\\n{1A}いらしては{1A}どうですか？\\n{1A}半額に{1A}いたしますよ",
+   "jp_show": "せっかく 選んでいただいたのに\\n それ以上 持てないようですね\\n \\n{1E}何か 捨てるか 売ってから\\n いらしては どうですか？\\n 半額に いたしますよ",
+   "old_en": "You went to the trouble of choosing it,\\n but it seems you can't carry any more.\\n \\n{1E}How about coming back after\\n throwing something away or selling it?\\n I'll make it half price.",
+   "constraints": "max_slot=83;lines<=6",
+   "fit": {
+    "src": "83",
+    "enc_bytes": "108",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=83;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_145a3faaf02b",
+   "class": "dialogue",
+   "jp": "うーん…\\n{1A}お金が{1A}足りないようですね\\n{1A}",
+   "jp_show": "うーん…\\n お金が 足りないようですね\\n",
+   "old_en": "Hmm...\\n It seems you don't have enough money.\\n",
+   "constraints": "max_slot=24;lines<=3",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "27",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=24;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0ae1670cb0a3",
+   "class": "record",
+   "jp": "ますもので",
+   "jp_show": "ますもので",
+   "old_en": "keep up, you see.",
+   "constraints": "max_slot=5",
+   "fit": {
+    "src": "5",
+    "enc_bytes": "13",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "112",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=5"
+   }
+  },
+  {
+   "unit_id": "u_ee7063a2f3fd",
+   "class": "dialogue",
+   "jp": "どうでしょう\\n{1A}また{1A}お金を持って{1A}来られては？\\n{1A}半額にさせて{1A}いただきますよ",
+   "jp_show": "どうでしょう\\n また お金を持って 来られては？\\n 半額にさせて いただきますよ",
+   "old_en": "How about it?\\n Why not come back with some money?\\n I'll make it half price for you.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "52",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  }
+ ]
+}

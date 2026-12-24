@@ -1,0 +1,111 @@
+{
+ "batch_id": "r088_b088_bank_068",
+ "names": "邪帝ギール = Gheel; 影の戦士 = Shadow; デタスカ = Detaska (short: Detask); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_3324fd92a925",
+   "class": "dialogue",
+   "jp": "この先{1A}お伴できればよいのですが\\n{1A}これ迄の力が{1A}せいいっぱい…\\n{1A}足手まといとなるだけでしょう",
+   "jp_show": "この先 お伴できればよいのですが\\n これ迄の力が せいいっぱい…\\n 足手まといとなるだけでしょう",
+   "en": "I wish I could go with you from here,\\n but my strength is gone...\\n I'd just be a burden."
+  },
+  {
+   "unit_id": "u_19c767fa61da",
+   "class": "dialogue",
+   "jp": "くれぐれも{1A}ゆだんはきんもつ{1B}\\n{1A}りっぱなドラゴンを{1A}育てあげ\\n{1A}更に{1A}力をつけなされよ{1B}",
+   "jp_show": "くれぐれも ゆだんはきんもつ \\n りっぱなドラゴンを 育てあげ\\n 更に 力をつけなされよ",
+   "en": "Always stay on your guard.\\n Raise a fine dragon\\n and grow even stronger."
+  },
+  {
+   "unit_id": "u_d6b1477144e6",
+   "class": "dialogue",
+   "jp": "この地は{1A}古よりモンビット族が\\n{1A}世界の平和を祈りし{1A}祭だ",
+   "jp_show": "この地は 古よりモンビット族が\\n 世界の平和を祈りし 祭だ",
+   "en": "Since ancient times, this land has been where the Monbit pray for world peace."
+  },
+  {
+   "unit_id": "u_c8c910fc2298",
+   "class": "dialogue",
+   "jp": "あなたさまの{1A}ご武運と\\n{1A}世界に一日も早く{1A}平和のくるよう\\n{1A}祈りつづけることにいたします",
+   "jp_show": "あなたさまの ご武運と\\n 世界に一日も早く 平和のくるよう\\n 祈りつづけることにいたします",
+   "en": "I will keep praying for your good fortune\\n and for peace to come to the world soon."
+  },
+  {
+   "unit_id": "u_887d929af21d",
+   "class": "dialogue",
+   "jp": "さあ{1B}{1A}行きなされ{1B}{1A}大神官どの{1B}\\n{1A}皆{1A}あなたさまを待ち望んでいます\\n{1A}世界に平和を{1A}とり戻せるのは…",
+   "jp_show": "さあ 行きなされ 大神官どの \\n 皆 あなたさまを待ち望んでいます\\n 世界に平和を とり戻せるのは…",
+   "en": "Now go, Great Priest.\\n Everyone awaits you.\\n Only you can bring peace back to the world..."
+  },
+  {
+   "unit_id": "u_1a8202e8a6d6",
+   "class": "dialogue",
+   "jp": "邪帝ギールを{1A}打ち倒せるのは\\n{1A}大神官のもつ勇気と知恵{1A}そして\\n{1A}ドラゴンの力です",
+   "jp_show": "邪帝ギールを 打ち倒せるのは\\n 大神官のもつ勇気と知恵 そして\\n ドラゴンの力です",
+   "en": "Only the Great Priest's courage and wisdom,\\n and the dragon's power,\\n can strike down Evil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_928c2d80fcf4",
+   "class": "dialogue",
+   "jp": "平和とは{1A}かけがえのないもの\\n{1A}どうか必ず{1A}あなたさまの手で\\n{1A}平和な世界を復活させてください{1B}",
+   "jp_show": "平和とは かけがえのないもの\\n どうか必ず あなたさまの手で\\n 平和な世界を復活させてください",
+   "en": "Peace is irreplaceable.\\n Please, with your own hands,\\n restore a peaceful world."
+  },
+  {
+   "unit_id": "u_f56824d7560f",
+   "class": "dialogue",
+   "jp": "デタスカ{1B}",
+   "jp_show": "デタスカ",
+   "en": "Detask"
+  },
+  {
+   "unit_id": "u_616b51d7a086",
+   "class": "markerless-plain",
+   "jp": "＠ＭのＨＰが\\n回復した",
+   "jp_show": "@MのＨＰが\\n回復した",
+   "en": "@M's HP\\nwas restored."
+  },
+  {
+   "unit_id": "u_04f7661fae23",
+   "class": "markerless-plain",
+   "jp": "＠ＱのＨＰが\\n回復した",
+   "jp_show": "@QのＨＰが\\n回復した",
+   "en": "@Q's HP\\nwas restored."
+  },
+  {
+   "unit_id": "u_6b3c1e96a61d",
+   "class": "markerless-plain",
+   "jp": "＠ＤのＨＰが\\n回復した",
+   "jp_show": "@DのＨＰが\\n回復した",
+   "en": "@D's HP\\nwas restored."
+  },
+  {
+   "unit_id": "u_dc03170f1c88",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n平和こそ{1A}世の民の{1A}よろこびなり\\n平和を守ることこそ\\n我ら{1A}モンビットの{1A}つとめなり{1B}\\n平和を{1A}おびやかす者あらば\\n我らが{1A}神より{1A}さずかりし\\n偉大なる友{1A}ドラゴンの力を借りよ\\n大神官の能力と{1A}ドラゴンの力\\nそして{1A}人々の平和を望む祈りあらば\\n邪悪なるものを{1A}打ち滅ぼさん{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n平和こそ 世の民の よろこびなり\\n平和を守ることこそ\\n我ら モンビットの つとめなり \\n平和を おびやかす者あらば\\n我らが 神より さずかりし\\n偉大なる友 ドラゴンの力を借りよ\\n大神官の能力と ドラゴンの力\\nそして 人々の平和を望む祈りあらば\\n邪悪なるものを 打ち滅ぼさん",
+   "en": "@[10] used\\nPsi.\\n \\nThen, oddly,\\nletters rose on the stone tablet.\\n \\nPeace is the world's joy.\\nTo guard peace\\nis our Monbit duty.\\nIf any threaten peace,\\nborrow the power of our great friend\\nfrom God: the dragon.\\nWith the Great Priest's power, the dragon's might,\\nand the people's prayers for peace,\\nthe evil one shall be struck down."
+  },
+  {
+   "unit_id": "u_0c4c6fc14aa9",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nドラゴン{1A}·13·種の印にて光を受ける時\\n水竜となりて{1A}大海を渡らん{1B}\\n我らも{1A}大海を行くこと{1A}易し{1B}\\n邪悪の芽は{1A}海洋にもあるを知るべし\\nモンビットの民は{1A}海洋をも始め\\n安全をはかることも{1A}つとめなり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nドラゴン [13]種の印にて光を受ける時\\n水竜となりて 大海を渡らん \\n我らも 大海を行くこと 易し \\n邪悪の芽は 海洋にもあるを知るべし\\nモンビットの民は 海洋をも始め\\n安全をはかることも つとめなり",
+   "en": "@[10] used\\nPsi.\\nOddly,\\nletters rose on a tablet.\\nAs [13] kinds' seal lights a dragon,\\nit becomes a water dragon crossing the great sea.\\nWe too cross the sea easily.\\nKnow evil's seeds lie in the sea too.\\nMonbit must keep even\\nthe seas safe."
+  },
+  {
+   "unit_id": "u_27fbe33319e3",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nモンビットの神は{1A}邪悪を封ずるため\\n·15·つの神器を{1A}この世に与え給う\\n選ばれし大神官ならば{1A}探せよう…\\n世界に封印されし{1A}·15·つの神器を{1B}\\nそれを備えし時こそ{1A}真の大神官なり\\n神なる力をもちて{1A}邪悪を滅ぼせん",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nモンビットの神は 邪悪を封ずるため\\n[15]つの神器を この世に与え給う\\n選ばれし大神官ならば 探せよう…\\n世界に封印されし [15]つの神器を \\nそれを備えし時こそ 真の大神官なり\\n神なる力をもちて 邪悪を滅ぼせん",
+   "en": "@[10] used\\nPsi.\\nThen, oddly,\\nletters rose on the stone slab.\\nTo seal evil, Monbit's god\\ngave the world [15] holy treasures.\\nThe chosen Great Priest can find them...\\nThe [15] sacred treasures sealed in the world.\\nOnly with them are you the true Great Priest.\\nBy divine power, banish evil."
+  },
+  {
+   "unit_id": "u_d0b0b2ff81b1",
+   "class": "record",
+   "jp": "＠·11·は\\n攻撃を{1A}ふうじられた{1B}",
+   "jp_show": "@[11]は\\n攻撃を ふうじられた",
+   "en": "@[11]'s\\nattacks were sealed."
+  }
+ ]
+}

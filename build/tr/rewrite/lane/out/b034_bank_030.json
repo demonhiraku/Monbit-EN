@@ -1,0 +1,95 @@
+{
+ "batch_id": "b034_bank_030",
+ "ok": true,
+ "units": {
+  "u_8e74285b137b": {
+   "faithful": "@M read Father's Letter.",
+   "final": "@M read Father's Letter."
+  },
+  "u_e4b4cb555333": {
+   "faithful": "Welcome to the hot spring inn.\\n A night's stay is [13] gold. Will you stay?\\n",
+   "final": "Welcome to the hot spring inn.\\n A night is [13] gold. Will you stay?\\n"
+  },
+  "u_36d2047b8370": {
+   "faithful": "I see.\\n Please come again when you are tired.",
+   "final": "I see.\\n Come again when you're tired."
+  },
+  "u_a0000b389992": {
+   "faithful": "Oh dear.\\n You don't have enough money.",
+   "final": "Oh dear.\\n You don't have enough money."
+  },
+  "u_2cff596a29d0": {
+   "faithful": "Oh, if you are a Monbit,\\n the hot spring is free. Will you stay?\\n",
+   "final": "Oh, for a Monbit,\\n the hot spring is free. Will you stay?\\n"
+  },
+  "u_1602114679e0": {
+   "faithful": "Then\\n please take your time and relax.",
+   "final": "Then\\n please relax and enjoy."
+  },
+  "u_8b87414828b0": {
+   "faithful": "Have you shaken off your fatigue?\\n Then please continue your journey\\n in good spirits.",
+   "final": "Are you rested?\\n Then please continue your journey\\n in good spirits."
+  },
+  "u_ea5b64a18f4e": {
+   "faithful": "Oh, @M.\\n What a shame.\\n I shall revive you with my Charm.",
+   "final": "Oh, @M.\\n What a shame.\\n I'll revive you with my Charm."
+  },
+  "u_d497504747d5": {
+   "faithful": "@M is the star of final hope.\\n Do not yield to the evil one.\\n Continue your journey without giving up.",
+   "final": "@M is the star of final hope.\\n Do not yield to the evil one.\\n Keep going and never give up."
+  },
+  "u_08e1bd70d8c4": {
+   "faithful": "I am a Charm master.\\n What have you come for?",
+   "final": "I am a Charm master.\\n What brings you here?"
+  },
+  "u_41fa0505b539": {
+   "faithful": "If I cast a Charm, you can return\\n here again. Is that all right?\\n",
+   "final": "With a Charm, you can return\\n here again. Is that all right?\\n"
+  },
+  "u_3b16a4206fa7": {
+   "faithful": "If you want the Charm of Revival,\\n it is @[10] gold. Is that all right?",
+   "final": "The Charm of Revival costs\\n @[10] gold. Is that all right?"
+  },
+  "u_135ea4f85c34": {
+   "faithful": "If you want the Charm to lift the curse,\\n it is @[10] gold. Is that all right?",
+   "final": "The Charm to lift the curse costs\\n @[10] gold. Is that all right?"
+  },
+  "u_86e0a1426a17": {
+   "faithful": "I see. Then\\n let me teach you.",
+   "final": "I see. Then\\n let me teach you."
+  },
+  "u_2d5e05483854": {
+   "faithful": "Then come again\\n when you have business with me.",
+   "final": "Then come again\\n when you need me."
+  },
+  "u_b2f5f1c592bf": {
+   "faithful": "Then, before I cast the Charm,\\n where shall I place\\n the mark of the Charm?",
+   "final": "Before I cast the Charm,\\n where shall I put\\n the mark of the Charm?"
+  },
+  "u_24a0d82cedff": {
+   "faithful": "The Charm of Saving has\\n certainly been cast.",
+   "final": "The Charm of Saving has\\n certainly been cast."
+  },
+  "u_9845293429fd": {
+   "faithful": "Hmm, the Charm of Saving\\n does not seem to work.",
+   "final": "Hmm, the Charm of Saving\\n doesn't seem to work."
+  },
+  "u_734d5cbf9dff": {
+   "faithful": "Sorry, but to cast the Charm,\\n you don't seem to have enough money.\\n Will you come again?",
+   "final": "Sorry, but you don't have enough\\n money to cast the Charm.\\n Will you come again?"
+  },
+  "u_f7af30a9317d": {
+   "faithful": "There seems to be no one\\n to revive.",
+   "final": "There seems to be no one\\n to revive."
+  },
+  "u_f3b19b548cd7": {
+   "faithful": "Who shall I revive?",
+   "final": "Who shall I revive?"
+  },
+  "u_748ee31c4463": {
+   "faithful": "Then I shall cast the Charm of Revival\\n on @[10].",
+   "final": "Then I'll cast the Charm of Revival\\n on @[10]."
+  }
+ },
+ "bad": {}
+}

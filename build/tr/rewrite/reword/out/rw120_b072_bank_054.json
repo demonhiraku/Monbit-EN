@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw120_b072_bank_054",
+ "fingerprint": "2c3238c4dd737259",
+ "units": {
+  "u_0b20e6828ed9": {
+   "old": "Huh? No way...\\nYou look just like the wonderful\\nprince who appears in my dreams.",
+   "new": "Huh? No way...\\nYou look just like the wonderful\\nprince from my dreams.",
+   "round": 1
+  },
+  "u_28f276f20e5a": {
+   "old": "Naana will always, forever\\npray for @M's safety.\\nI'd be so happy to meet again.",
+   "new": "Naana always prays for\\n@M's safety, forever.\\nI'd love to meet again.",
+   "round": 2
+  },
+  "u_1466530e6aa3": {
+   "old": "It's thanks to @M and the others\\nthat a bridge was built to this village.",
+   "new": "This bridge was built\\nthanks to @M and others.",
+   "round": "fix"
+  },
+  "u_27f911dfacb6": {
+   "old": "I built a sturdy fence around the village\\nso those evil ones can't get in.\\nWell? Pretty cool, huh?\\n{1E}...Oh?\\nIf you won't take it,\\nI'll be ever so sad...",
+   "new": "I put a sturdy fence around the village\\nso those evil ones can't get in.\\nWell? Pretty cool, huh?\\n{1E}...Oh?\\nIf you won't take it,\\nI'll be so sad...",
+   "round": 2
+  },
+  "u_4f24949bb97b": {
+   "old": "I hear Evil Emperor Gheel has many\\nformidable subordinates.\\nPlease do take the utmost care.",
+   "new": "I hear Evil Emperor Gheel has many\\nmighty subordinates.\\nPlease be very careful.",
+   "round": 2
+  },
+  "u_fceac7010fa2": {
+   "old": "Oh, you're the ones who defeated\\nEvil King Baab! How dependable.\\nBut never let your guard down on a journey.",
+   "new": "Oh, you beat Evil King Baab!\\nHow dependable.\\nBut never be careless while traveling.",
+   "round": 2
+  },
+  "u_3feb4ee86d78": {
+   "old": "My, my... It's like a dream. \\n@M, how nice of you to come see me...\\nNaana is so happy! *smooch*\\n@M felt a little better somehow.",
+   "new": "My, my... It's dreamlike.\\n@M, how nice you came to see me...\\nNaana is so happy! *smooch*\\n@M felt a bit better.",
+   "round": 2
+  },
+  "u_f4db0c0cc201": {
+   "old": "Ah... I'm sorry. I'm Naana.\\nStill, what a surprise!\\nSo it wasn't a dream... my heart's pounding...\\n{1E}I see you're a traveler.\\nOh, what should I do... my heart's pounding...\\nI'd be so happy to meet again.\\n{1E}My name is Naana.\\nDon't forget it.\\nI'll pray for your safe travels.",
+   "new": "Sorry... I'm Naana.\\nWhat a shock!\\nIt's not a dream... my heart's racing...\\n{1E}You're a traveler, I see.\\nOh, what to do... my heart races...\\nI hope we meet again.\\n{1E}I'm Naana.\\nDon't forget me.\\nI pray for your safety.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

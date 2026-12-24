@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw191_b111_bank_086",
+ "fingerprint": "0b1f503e13a55789",
+ "units": {
+  "u_04bdaa964bdf": {
+   "old": "I wish I'd never come to this island. I want to see my mother back home... Mother, forgive me.",
+   "new": "I wish I'd never come here. I want to see my mother back home... Mother, forgive me.",
+   "round": 1
+  },
+  "u_01aa79e53211": {
+   "old": "Won't someone\\n defeat Satrimes for us?\\n Otherwise we're stuck forever...",
+   "new": "Won't someone\\n beat Satrimes for us?\\n Otherwise we're stuck forever...",
+   "round": 1
+  },
+  "u_b24918e15749": {
+   "old": "If I'd known,\\n I should have listened\\n to my friend. Oh, what a shame...",
+   "new": "Had I known,\\n I'd have heeded\\n my friend. Oh, what a shame...",
+   "round": 2
+  },
+  "u_a688f19c1e42": {
+   "old": "It's cold and lonely.\\n I've had enough of this place.\\n What's utopian about this island?",
+   "new": "It's cold and lonely.\\n I hate this place.\\n How is this island utopian?",
+   "round": 2
+  },
+  "u_3cb80b152f50": {
+   "old": "Since I came to this town,\\n strangely I never get hungry.\\n Anyway, it's a good town.",
+   "new": "Since I got here,\\n oddly I'm never hungry.\\n Anyway, it's a nice town.",
+   "round": 2
+  },
+  "u_49491b57615f": {
+   "old": "My, traveling to defeat the evil one...\\n how admirable.\\n But this town is pure peace.",
+   "new": "My, traveling to defeat the evil one...\\n how noble.\\n But this town is all peace.",
+   "round": 2
+  },
+  "u_6e50340e72d3": {
+   "old": "Hee hee hee hee. Sorry, you lot,\\n you can't go home. It's a problem\\n if you tell the truth.\\n{1E}\\nBecome spirits and live happily\\n on this island. Plenty of friends\\n here. Hee hee hee.",
+   "new": "Hee hee! Sorry, you can't go home.\\nIt's trouble if the truth is told.\\n{1E}\\nBecome spirits and live happily\\non this island. Many friends\\nare here. Hee hee!",
+   "round": 2
+  },
+  "u_466d6372a600": {
+   "old": "You saw through the illusion well.\\n Everyone else became bait\\n without even knowing they were fooled.",
+   "new": "You saw through the illusion!\\nAll, unknowingly duped,\\nbecame meek bait.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

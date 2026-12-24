@@ -1,0 +1,27 @@
+{
+ "batch_id": "b054_bank_040",
+ "ok": true,
+ "units": {
+  "u_543c85ee5461": {
+   "faithful": "Hey, is that you, mister? Th-that's Evolution Moss, right? Thanks a lot. Hurry up and use it on me.",
+   "final": "Hey, is that you? Th-that's Evolution Moss, right?\\nThanks a lot. Hurry and use it on me."
+  },
+  "u_94697e791cf7": {
+   "faithful": "Hey, the name's Stone Man. Don't you go looking down on me just because I'm a rock.",
+   "final": "Hey, I'm Stone Man.\\nDon't look down on me just 'cause I'm a rock."
+  },
+  "u_0460be2c34cc": {
+   "faithful": "I may look like this, but I'm strong, you know. And besides, I'm real knowledgeable.\\n{1E}But, sadly, I'm a rock, so I can't walk.\\n{1E}So I've got a favor to ask of you. Somewhere out there, there's something called Evolution Moss, or so I hear.\\n{1E}I heard from a traveling man that if I eat Evolution Moss, I'll be able to walk too.\\n{1E}If you bring me Evolution Moss, I'll give you something that's sure to be useful to you. Please, I'm begging you, huh?",
+   "final": "I may look like this, but I'm strong, you know.\\nAnd I'm real knowledgeable, too.\\n{1E}But sadly, I'm a rock, so I can't walk.\\n{1E}So I've got a favor to ask. Somewhere out there,\\nthere's something called Evolution Moss, I hear.\\n{1E}A traveling man told me that if I eat Evolution Moss,\\nI'll be able to walk too.\\n{1E}Bring me Evolution Moss, and I'll give you something\\nthat's sure to be useful to you. Please, I'm begging you!"
+  },
+  "u_56c4f62294ff": {
+   "faithful": "Thank you. Ugh... I'm really so happy. I can finally go on the journey I've dreamed of.\\n{1E}Oops, I have to give you a thank-you gift. This is called @[11]. Try using it at the pond to the northwest.",
+   "final": "Thank you. Ugh... I'm so happy.\\nI can finally go on the journey I've dreamed of.\\n{1E}Oops, I have to give you a thank-you gift.\\nThis is called @[11].\\nTry using it at the pond to the northwest."
+  },
+  "u_261f8592a450": {
+   "faithful": "@M received @[11].",
+   "final": "@M received @[11]."
+  }
+ },
+ "bad": {}
+}

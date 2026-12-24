@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw203_b120_bank_097",
+ "source_batch": "b120_bank_097",
+ "scene": "bank_097",
+ "names": "ファイヤードラゴン = Fire Dragon; プテラード = Pterad; ブン = Bun; アルマ = Alma; ムスク = Musk; コンダ族 = Konda; タルブ族 = Talb",
+ "fingerprint": "e4052dea48ced183",
+ "rows": [
+  {
+   "unit_id": "u_bab73e1d5432",
+   "class": "dialogue",
+   "jp": "おれは{1A}武器屋をさがしてるのだが\\n{1A}どうも{1A}この村には{1A}ないようだ\\n{1A}\\n{1E}アルマの村には{1A}あるそうだが\\n{1A}おれは{1A}海は苦手でな…\\n{1A}はてさて{1A}どうしたものか",
+   "jp_show": "おれは 武器屋をさがしてるのだが\\n どうも この村には ないようだ\\n \\n{1E}アルマの村には あるそうだが\\n おれは 海は苦手でな…\\n はてさて どうしたものか",
+   "old_en": "I'm looking for a weapon shop, but this village doesn't seem to have one.\\n \\n{1E}They say Alma Village has one, but I'm no good with the sea...\\n Hmm, what should I do?",
+   "constraints": "max_slot=87;lines<=6",
+   "fit": {
+    "src": "87",
+    "enc_bytes": "102",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=87;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_ba187de39245",
+   "class": "dialogue",
+   "jp": "昔から{1A}アルマの村の東の島には\\n{1A}プテラードという怪鳥の\\n{1A}巣があるという話よ{1B}",
+   "jp_show": "昔から アルマの村の東の島には\\n プテラードという怪鳥の\\n 巣があるという話よ",
+   "old_en": "They say since long ago, a strange bird called Pterad has its nest on the island east of Alma Village.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "67",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f6eaa8fd38ce",
+   "class": "dialogue",
+   "jp": "オッス{1B}{1A}もう·11·回{1A}オッス{1B}{1B}\\n{1A}元気いいでしょ{1A}ぼく\\n{1A}ここは{1A}ムスクの村だよ{1B}",
+   "jp_show": "オッス もう[11]回 オッス \\n 元気いいでしょ ぼく\\n ここは ムスクの村だよ",
+   "old_en": "Yo! That's [11] times now, yo! \\n I'm full of energy, aren't I? \\n This is Musk Village!",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "56",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f05a0bec92ef",
+   "class": "dialogue",
+   "jp": "あたしたちは{1A}コンダ族っていうの\\n{1A}お花のぼうしが{1A}かわいいでしょ{1B}\\n{1A}タルブ族は{1A}私たちの仲間よ",
+   "jp_show": "あたしたちは コンダ族っていうの\\n お花のぼうしが かわいいでしょ \\n タルブ族は 私たちの仲間よ",
+   "old_en": "We're called the Konda tribe. \\n Our flower hats are cute, aren't they? \\n The Talb tribe are our friends.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "66",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_32dc0d5730d9",
+   "class": "dialogue",
+   "jp": "村のはかせの{1A}ブンさんはね\\n{1A}薬の研究は{1A}もうこりごりだとか\\n{1A}言ってたよ",
+   "jp_show": "村のはかせの ブンさんはね\\n 薬の研究は もうこりごりだとか\\n 言ってたよ",
+   "old_en": "The village scholar, Bun, said he's had quite enough of medicine research.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "46",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e7032c0d5731",
+   "class": "dialogue",
+   "jp": "この村にはね{1A}ブンさんていう\\n{1A}はかせがいるんだよ\\n{1A}なんとかって薬を{1A}研究してるよ",
+   "jp_show": "この村にはね ブンさんていう\\n はかせがいるんだよ\\n なんとかって薬を 研究してるよ",
+   "old_en": "There's a scholar named Bun in this village. \\n He's researching some kind of medicine.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "51",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_28468d82c08c",
+   "class": "dialogue",
+   "jp": "ひえーっ{1B}{1A}なんてこっちゃ\\n{1A}こんな目に会うとは\\n{1A}こっちが{1A}びっくりじゃい{1B}",
+   "jp_show": "ひえーっ なんてこっちゃ\\n こんな目に会うとは\\n こっちが びっくりじゃい",
+   "old_en": "Yikes! What a mess! \\n To think I'd meet with this! \\n I'm the one who's shocked!",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "51",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b967458c4e3b",
+   "class": "dialogue",
+   "jp": "うっほん{1B}{1A}ああ{1A}あんたかい\\n{1A}わしゃ{1A}もうこりこりじゃよ\\n{1A}進化の薬なんか{1A}もうやめじゃ{1B}",
+   "jp_show": "うっほん ああ あんたかい\\n わしゃ もうこりこりじゃよ\\n 進化の薬なんか もうやめじゃ",
+   "old_en": "Ahem! Oh, it's you. \\n I've had quite enough. \\n I'm done with evolution medicine and the like.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "59",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  }
+ ]
+}

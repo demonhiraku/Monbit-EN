@@ -1,0 +1,146 @@
+1	A weapon effective against both distant and nearby enemies	OK
+2	@[10](@[12]) Equipping this increases Defense by @[11] points.	OK
+3	@[10](@[12]) Equipping this increases Speed by @[11] points.	WRONG	high	Our English uses 'Agility' instead of 'Speed'.	@[12] Equip: Speed +@[11]
+4	@[10](@[12]) Equipping this increases Speed by ? points.	WRONG	high	Our English uses 'Agility' instead of 'Speed'. The reference uses 'Equipping this', while our English uses 'Equip:'.	@[10](@[12]) Equip: Speed +?
+5	When used as an item during battle, it grants a Magic @[10] effect.	OK
+6	If used during combat	OK
+7	Robust Manto	OK
+8	Senshi no Manto	OK
+9	Kyuramanto	WRONG	high	Our English translates the name as 'Kyura Cloak' instead of the phonetic 'Kyuramanto'.	Kyuramanto
+10	Hayabusa no Manto	OK
+11	Kegawa no Manto	OK
+12	Travel Hat	OK
+13	Kawano Kabuto	WRONG	high	The reference uses a proper noun 'Kawano', whereas our English translates 'Kawano' as 'Leather'.	Kawano Helm
+14	Iron Helmet	OK
+15	Lightning Mask	WRONG	high	Our English uses 'Raiga' instead of 'Lightning'.	Lightning Mask
+16	Strange Mask	OK
+17	Hasha no Tekkamen	OK
+18	Tekkamen	OK
+19	Chie's Helmet	WRONG	high	Our English changes the possessive 'Chie's' to a descriptive name 'Wisdom'.	Chie's Helmet
+20	Yuki's Helmet	WRONG	high	Our English changes the name from 'Yuki's' (a possessive name) to 'Courage'.	Yuki's Helmet
+21	Daishinkan no Kabuto	OK
+22	White Ribbon	OK
+23	Starry Hair Ornament	WRONG	low	Our English changes 'Starry' to 'Star' and 'Hair Ornament' to 'Hairpin'.	Starry Hair Ornament
+24	Tsukinobeeru	OK
+25	The Crown of Water	WRONG	high	Our English uses 'Crystal' instead of 'Water'.	Water Crown
+26	The Crown of Light	OK
+27	Traveler's Clothing	OK
+28	sturdy clothes	OK
+29	Kawa no Yoroi	OK
+30	Dō no Yoroi	WRONG	high	The reference is a transliteration of the Japanese (Dō no Yoroi), while our English translates it as 'Bronze Armor'. The Japanese 'Dō' refers to a 'Do' (a type of armor), but 'Bronze' is not explicitly in the text.	Do Armor
+31	Iron Armor	OK
+32	Armor of Darkness	OK
+33	Steel Armor	OK
+34	Powerful Armor	WRONG	low	Our English uses 'Strongman' (implying a person or a specific type of strength) instead of 'Powerful' (implying high power/potency).	Powerful Armor
+35	Hero's Armor	OK
+36	Great Shinkan Armor	WRONG	high	The reference uses 'Shinkan' (a specific title/rank), while our English uses 'Priest'.	Great Shinkan Armor
+37	Tsubasa no Dress	OK
+38	Kinuno Robe	OK
+39	Kirino Robu	OK
+40	Magic Robe	OK
+41	Hikari no Robe	OK
+42	Kawanotate	OK
+43	Dōnotate	WRONG	high	The Japanese 'どうのたて' (Dōnotate) refers to a specific type of shield (often a 'Dō' or 'Tate' style), but 'Bronze Shield' specifies a material (Bronze) not explicitly stated in the Japanese text.	Dōnotate Shield
+44	Iron Shield	OK
+45	Megaro no Tate	NAME	high	The reference uses 'Megaro', while our English uses 'Megalo'.	Megaro Shield
+46	Warai no Tate	OK
+47	Steel Plate	WRONG	high	Our English uses 'Shield' instead of 'Plate'.	Steel Plate
+48	Gyaa! Gyaa! Pterad has descended! Gyaa! Who the hell are you?! I'm your food, gyaa! I won't let you snatch it away, gyaa!	WRONG	high	Our English says 'You can steal it' while the Japanese 'よこどりは ゆるさんギャー' means 'I won't let you snatch it away' (refusing to let the player take the prey). The reference translation also incorrectly says 'I'm your food' instead of 'You are my food'.	Gyaa, gyaa! Pterad swooped down. Gyaa! Who are you? You're my prey, gya! Don't you dare take it, gyaa!
+49	Raimei no Tate	OK
+50	Shigi no Tate	OK
+51	The Hero's Shield	OK
+52	Benamasu no Tate	WRONG	high	The reference uses a phonetic transcription ('Benamasu'), while our English translates the name as 'Venom'.	Benamasu Shield
+53	Staff of Radiance	WRONG	high	Our English changes the object from a 'Staff' to a 'Shield'.	Staff of Radiance
+54	Daishinkan no Tate	OK
+55	Hoshi no Tate	OK
+56	Crescent Moon Stand	WRONG	high	Our English uses 'Shield' instead of 'Stand'.	Crescent Moon Stand
+57	Mangetsu no Tate	OK
+58	Hikari no Tate	OK
+59	Tabi no Naifu	OK
+60	Exploration	OK
+61	Kinoyumi	WRONG	high	The reference treats 'Kinoyumi' as a proper noun (name), while our English translates it as a common noun (Wood Bow).	Kinoyumi
+62	Tetsu no Yumi	OK
+63	Kinobogan	OK
+64	Steel Bomber	WRONG	high	Our English says 'Boomerang' while the reference says 'Bomber'. The Japanese 'ぼーがん' (Bōgan) is a phonetic transcription of 'Boomerang'.	Steel Boomerang
+65	Ishiono	WRONG	high	Our English translates the word as 'Stone Axe', whereas the reference treats it as a proper noun 'Ishiono'.	Ishiono
+66	Tetsu no Ono	OK
+67	Steel Axe	OK
+68	Tetsunobōgan	OK
+69	Dōnoken	OK
+70	Tetsu no Ken	OK
+71	Steel Sword	OK
+72	Hero's Sword	OK
+73	Megaro no Ken	OK
+74	Gemstone Sword	OK
+75	Legendary Sword	OK
+76	Ryusei no Ken	OK
+77	Phantom Sword	OK
+78	Seien no Ken	OK
+79	Sun Sword	OK
+80	Gekkō no Tate	OK
+81	Daishinkan no Ken	OK
+82	Suishō no Naifu	OK
+83	Honoshinaifu	OK
+84	Boumeran	OK
+85	Hayabusa Boomerang	OK
+86	Chakuramu	NAME	high	The spelling is different (Chakram vs. Chakuramu).	Chakuramu
+87	Kaze Chakuramu	OK
+88	Muchi Kawano	OK
+89	thorn whip	OK
+90	Ryusei no Muchi	OK
+91	Maneki-no-tsue	OK
+92	Staff of Healing	OK
+93	Ainotsue	OK
+94	Staff of Genmu	WRONG	high	Our English changes the name from 'Genmu' to 'Illusion'.	Staff of Genmu
+95	Staff of Light	OK
+96	Hanma	WRONG	high	Our English translates the word as a tool (Hammer) instead of a name (Hanma).	Hanma
+97	Ohanmaa	OK
+98	Cooperative Hammer	WRONG	high	Our English changes 'Cooperative' to 'Mighty'.	Cooperative Hammer
+99	Koun no Tama	OK
+100	Chōgenkinokoke	OK
+101	Kagerou no Manto	OK
+102	Haja no Manto	WRONG	high	The reference is a transliteration of the Japanese name (Haja no Manto), whereas our English translates the meaning of the name. The Japanese 'Haja' (破邪) means 'destroying evil'.	Haja no Manto
+103	Daishinkanmanto	OK
+104	The Princess's Earring	OK
+105	Gensō no Mimikazari	OK
+106	Seductive Ear Ornament	OK
+107	Hikari no Mimikazari	OK
+108	Golden Armor	OK
+109	Flower Necklace	OK
+110	As I thought, it seems the Evil King Ero, a monster of darkness, fears the light and has hidden himself somewhere, along with the Koma Fortress... To defeat Ero, a fierce light will be necessary... That's it! @M-dono! Just past one of the northern mountains lies a lotus pond, where Dewgrass of Light grows! As long as we have Dewgrass of Light, even the Evil King shall stand no chance! Prepare the Dewgrass of Light; by then, I shall divine the location of the Koma Fortress!	WRONG	high	The reference and Japanese say 'northern mountains' (北の山), but our English says 'south'. The Japanese says 'Dewgrass of Light' (光のつゆ草), but our English just says 'Dewgrass'.	As I thought, Evil King Ero is a dark creature. Fearing the light, he seems to have hidden somewhere with the whole Koma Fortress... To defeat Ero, strong light is needed... Yes, @M. Past one mountain to the north is a lotus pond, and Dewgrass of Light grows there. With Dewgrass of Light, even the Evil King won't stand a chance. Prepare Dewgrass of Light. By then I'll divine where the Koma Fortress lies.
+111	Hey! @M, there's something I want you to hear! Actually, I... no, I am a member of the Monbit race, just like you. I am Princess @Q of the Monbit race. I'm sorry for keeping this to myself. I was rescued by your father, the Great Priest, raised by my wet nurse, and lived in hiding in Sealand. But I heard a rumor that someone had saved Yourland and Karialand, and I thought—could it be me?	WRONG	high	The reference and Japanese say the Great Priest is @M's father (お父さま), but our English says 'brother'. The Japanese says the Great Priest rescued her (助けていただき), but our English says he saved her (which is correct, but the subject/object relationship is slightly shifted). The Japanese says she was raised by a wet nurse (うば), but our English says 'nurse'. The Japanese says she wondered 'could it be me?' (もしやと思った), but our English says 'I wondered if it was you' (opposite meaning).	Hey, @M. There's something I want to tell you. Actually, I... no, I am a Monbit, just like you. I am @Q, Princess of the Monbit. I'm sorry for keeping quiet. I was rescued by your father, the Great Priest, raised by a wet nurse, and hid in Sealand. But I heard a rumor that someone saved Yourland and Karialand, and I wondered—could it be me?
+112	The Man in the Ship's Cabin Was a Spy	MISSING	low	Our English leaves out the location 'in the ship's cabin'.	The man in the cabin was a spy.
+113	The Man Was a Spy!	OK
+114	Quinant assumed a fighting stance.	OK
+115	Gyada assumed a fighting stance.	OK
+116	The Evil King Ero assumed a fighting stance! At the same time, he used his evil power, the Dark Clone.	OK
+117	The Shadow took up a fighting stance.	OK
+118	Bama took up a fighting stance! As soon as Bama was ready, he launched an attack.	OK
+119	Maguda assumed a fighting stance.	OK
+120	The Great Boar assumed a fighting stance.	OK
+121	Brakeel assumed a fighting stance.	OK
+122	The ShadyGuy assumed a fighting stance.	OK
+123	Algoll assumed a fighting stance.	OK
+124	Gozamic has assumed a fighting stance! Gozamic's opening attack!	OK
+125	Heh heh heh. After all, Monbit is only that good!	OK
+126	Guh-ho-ho! It's hopeless... Guh-ho-ho-ho!	WRONG	high	Our English uses 'How dull' instead of 'It's hopeless'.	Guoh hoh hoh! It's hopeless... Guoh hoh hoh hoh!
+127	Buf! Buhohoho! Redda's strong! Strong! Lord Gheel will be pleased!	MISSING	high	The mention of Lord Gheel being pleased is missing.	Redda's so strong! Lord Gheel will be pleased!
+128	Oink! Oink-oink-oink! I can't even—it's a win for me!	WRONG	high	Our English changes 'I can't even' (a frustrated exclamation) to 'You can't beat me' (a direct challenge). The reference implies the speaker is overwhelmed/frustrated, while our English makes it a statement of superiority.	Buhi, buhihihihi! I can't even—I win!
+129	To dare challenge me—you fools! Hehe... Hehehehe... Hahahahahaha...	WRONG	high	Our English uses 'us' instead of 'me'.	You dare challenge me, you fools!
+130	I defeated the Spy.	OK
+131	Defeated Quinant	OK
+132	Guh... Gwaaah! Th-this can't be... L-Lord Gheel, I'm... sor—sorry! I've defeated the Evil King Ero!	OK
+133	Bwah!! Y-you're strong! Th-this... *thud* I defeated the Evil King Redda!	MISSING	high	Our English leaves out 'I defeated the Evil King Redda!'	Bufaaah!! Y-you're strong! Th-this... *thud* I defeated the Evil King Redda!
+134	Oink! Oink... I... beat... it... I defeated the Great Boar!	WRONG	high	Our English says 'lost' while the Japanese 'まけ...た' (lost) is followed by 'オオツノシシを 倒した' (defeated the Great Boar). The reference translation interprets the first part as 'beat it' (referring to the opponent), but the Japanese structure implies the speaker is admitting defeat (perhaps to a larger threat) while acknowledging they did manage to kill the Great Boar.	Buhii! Buhi... I lost... but I defeated the Great Boar.
+135	Guh... guhoh! To think you lot... possessed such power... I defeated Algoll!	MISSING	high	The sentence 'アルゴールを 倒した!' (I defeated Algoll!) is completely missing from our English.	Gu-guh! To think you had such power... I defeated Algoll!
+136	Defeated Gozamic	OK
+137	Guh! Th-this light is... Gwaaah!	OK
+138	Nunuu! Is that the Dark Clone...?	OK
+139	Customer, you don't have enough money!	WRONG	high	Our English says the opposite of the Japanese. The Japanese says 'you don't have enough money' (たりません), while our English says 'you do have enough money'.	Customer, you don't have enough money!
+140	Bakun has assumed a fighting stance! Bakun's opening attack!	OK
+141	The Ape assumed a fighting stance! The Ape's preemptive strike!	OK
+142	Spider assumed a fighting stance.	OK
+143	Bing, the Evil King, has assumed battle posture!	OK
+144	Onada assumed a fighting stance.	OK
+145	BlkDrg assumed a fighting stance.	OK
+146	Pterad assumed a fighting stance.	OK

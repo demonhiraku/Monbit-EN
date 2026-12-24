@@ -1,0 +1,20 @@
+{
+ "batch_id": "r230_b230_bank_018",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_5891a1a8a40d",
+   "class": "record",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\n砂漠に生えた生命の木から\\nやさしい波を{1A}感じた\\n生きる力が{1A}湧いてきた{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\n砂漠に生えた生命の木から\\nやさしい波を 感じた\\n生きる力が 湧いてきた",
+   "en": "@[10] used Psi. \\n \\nA gentle wave came from the Tree of Life\\nin the desert.\\nThe power to live welled up."
+  },
+  {
+   "unit_id": "u_769a538f6b25",
+   "class": "record",
+   "jp": "ＨＰが＠·11·になった{1B}\\nＭＰが＠·12·になった{1B}",
+   "jp_show": "ＨＰが@[11]になった \\nＭＰが@[12]になった",
+   "en": "HP became @[11]. \\nMP became @[12]."
+  }
+ ]
+}

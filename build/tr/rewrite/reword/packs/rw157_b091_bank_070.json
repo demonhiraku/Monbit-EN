@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw157_b091_bank_070",
+ "source_batch": "b091_bank_070",
+ "scene": "bank_070",
+ "names": "カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; 邪王バーブ = Baab; ブラキール = Brakeel; 邪帝ギール = Gheel; 影の戦士 = Shadow; 大神官の剣 = Great Priest's Sword (short: PriestSW); 石像 = Stone Idol (short: Idol); アゼス = Azes; アルマ = Alma; ポロッサ = Porossa; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "946386e4c69d4830",
+ "rows": [
+  {
+   "unit_id": "u_abc1df34e068",
+   "class": "dialogue",
+   "jp": "それぞれの国に{1A}神の石像があり\\n{1A}私たちの世界を{1A}守っているのです\\n{1A}\\n{1E}また{1A}石像が奪われては\\n{1A}＠Ｍどのに{1A}申しわけがない\\n{1A}みんなで守りつづけていきます{1B}",
+   "jp_show": "それぞれの国に 神の石像があり\\n 私たちの世界を 守っているのです\\n \\n{1E}また 石像が奪われては\\n @Mどのに 申しわけがない\\n みんなで守りつづけていきます",
+   "old_en": "Each country has a Stone Idol of God,\\n and they protect our world.\\n \\n{1E}If the Stone Idol were taken again,\\n I could not face @M.\\n We will all keep protecting them.",
+   "constraints": "max_slot=95;lines<=1",
+   "fit": {
+    "src": "95",
+    "enc_bytes": "110",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=95;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2943b02754bd",
+   "class": "dialogue",
+   "jp": "おお{1A}正にそれこそは{1A}石像では{1B}\\n{1A}ありがとうございます\\n{1A}さあどうぞ{1B}{1A}石像を台座に{1B}",
+   "jp_show": "おお 正にそれこそは 石像では \\n ありがとうございます\\n さあどうぞ 石像を台座に",
+   "old_en": "Oh, that is indeed the Stone Idol!\\n Thank you so much.\\n Now then, please place the Stone Idol on the pedestal.",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "71",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_020f4a2fe09f",
+   "class": "dialogue",
+   "jp": "シーアランドの石像は{1A}水の守り神\\n{1A}汚れた水は{1A}きよらかにすみ\\n{1A}死の海は{1A}青く輝きましょう{1B}\\n{1E}さあ{1A}外に出て{1A}ごらんください{1B}\\n{1A}＠Ｍどのの{1A}勇気と力によって\\n{1A}今{1A}よみがえるこの世界を{1B}",
+   "jp_show": "シーアランドの石像は 水の守り神\\n 汚れた水は きよらかにすみ\\n 死の海は 青く輝きましょう \\n{1E}さあ 外に出て ごらんください \\n @Mどのの 勇気と力によって\\n 今 よみがえるこの世界を",
+   "old_en": "The Stone Idol of Sealand is the guardian of water.\\n The fouled water will be made pure,\\n and the Sea of Death will shine blue.\\n{1E}Now, go outside and see.\\n By the courage and strength of @M,\\n this world is now reborn.",
+   "constraints": "max_slot=117;lines<=1",
+   "fit": {
+    "src": "117",
+    "enc_bytes": "142",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=117;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6e4f570d075e",
+   "class": "dialogue",
+   "jp": "町の人々を{1A}救っていただき\\n{1A}ありがとう{1A}ございました\\n{1A}しかし{1A}水は汚れたままなのです\\n{1E}邪王バーブを倒し{1A}石像を取り戻し\\n{1A}この台座に{1A}安置しないことには\\n{1A}死の海はきれいになりません{1B}\\n{1E}どうか{1A}あなたの持つ\\n{1A}大神官の知恵と{1A}ドラゴンの力で\\n{1A}石像を{1A}手に入れてください{1B}",
+   "jp_show": "町の人々を 救っていただき\\n ありがとう ございました\\n しかし 水は汚れたままなのです\\n{1E}邪王バーブを倒し 石像を取り戻し\\n この台座に 安置しないことには\\n 死の海はきれいになりません \\n{1E}どうか あなたの持つ\\n 大神官の知恵と ドラゴンの力で\\n 石像を 手に入れてください",
+   "old_en": "Thank you for saving the townspeople.\\n However, the water is still fouled.\\n{1E}Unless you defeat the Evil King Baab, recover the Stone Idol,\\n and enshrine it on this pedestal,\\n the Sea of Death will not be cleansed. \\n{1E}Please, with the wisdom of the Great Priest\\n and the power of the dragon that you hold,\\n obtain the Stone Idol.",
+   "constraints": "max_slot=170;lines<=1",
+   "fit": {
+    "src": "170",
+    "enc_bytes": "206",
+    "overflow_bytes": "36",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=170;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c64e829cb022",
+   "class": "record",
+   "jp": "や{1B}{1A}あなたを包む{1A}そのオーラは\\n{1A}伝えきく{1A}アゼスどのと同じ\\n{1A}影の戦士を持てる者のオーラ{1B}",
+   "jp_show": "や あなたを包む そのオーラは\\n 伝えきく アゼスどのと同じ\\n 影の戦士を持てる者のオーラ",
+   "old_en": "Oh, the aura surrounding you is\\n the same as the one I was told of, the same as Azes:\\n the aura of one who bears Shadow.",
+   "constraints": "max_slot=55",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "76",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55"
+   }
+  },
+  {
+   "unit_id": "u_6149f44d0e18",
+   "class": "dialogue",
+   "jp": "そうですか…{1A}アゼスどのが…{1B}\\n{1A}モンビット族の{1A}大神官ならばこそ\\n{1A}その能力も{1A}生かせましょう{1B}",
+   "jp_show": "そうですか… アゼスどのが… \\n モンビット族の 大神官ならばこそ\\n その能力も 生かせましょう",
+   "old_en": "I see... Azes...\\n Since you are the Monbit's Great Priest,\\n you can make use of that ability too.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "62",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  }
+ ]
+}

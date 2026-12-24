@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw277_b160_bank_118",
+ "fingerprint": "390a4d9d53907cab",
+ "units": {
+  "u_978e49c81309": {
+   "old": "My house is the tallest in town,\\nheh heh heh.\\n{1E}That's why, when the town was\\nburied underground, the very top\\nstuck out, they say. Heh heh.",
+   "new": "My house is the tallest in town,\\nheh heh heh.\\n{1E}So when the town was buried,\\nthe very top stuck out,\\nthey say. Heh heh.",
+   "round": 1
+  },
+  "u_2f35c544ef0f": {
+   "old": "What! This room isn't on\\nbasement floor [15], but\\nfloor [11]!",
+   "new": "What! This room is on\\nfloor [11], not\\nbasement floor [15]!",
+   "round": 1
+  },
+  "u_d7e854884644": {
+   "old": "Who could have imagined\\nthe whole town was\\nburied underground?",
+   "new": "Who could imagine the whole\\ntown was buried\\nunderground?",
+   "round": 1
+  },
+  "u_5acb4dd0c21f": {
+   "old": "They say the Monbit ruins have a trap\\nso evil ones can't get in.\\n{1E}If we could read the stone tablet,\\nwe might learn something,\\nbut we can't read it.",
+   "new": "They say the Monbit ruins have a trap\\nso evil ones can't get in.\\n{1E}Reading the stone tablet might\\ntell us something, but\\nwe can't read it.",
+   "round": 1
+  },
+  "u_52860043799a": {
+   "old": "The Monbit were great, weren't they?\\nThey left behind ruins like that.\\n{1E}I wonder if they might revive,\\nbring dragons along, and defeat\\nGheel... or something like that.",
+   "new": "The Monbit were great, weren't they?\\nThey left ruins like that.\\n{1E}Might they revive, bring dragons,\\nand defeat Gheel...\\nor something like that?",
+   "round": 1
+  },
+  "u_f4cd21bd35f5": {
+   "old": "I wonder if Tremo Village, the\\nsouthernmost in Ausland, is all right?\\n{1E}They say if you go straight west\\nfrom there to the sea, Gheel's\\ncastle is there.",
+   "new": "Is Tremo Village, the southernmost\\nin Ausland, really safe?\\n{1E}They say just west of there,\\nby the sea, sits Gheel's castle.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

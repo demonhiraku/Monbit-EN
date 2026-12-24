@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw295_b168_bank_120",
+ "source_batch": "b168_bank_120",
+ "scene": "bank_120",
+ "names": "カノジ = Kanoji; バニール = Banir; ベラン = Beran",
+ "fingerprint": "f430ba0a7841d51c",
+ "rows": [
+  {
+   "unit_id": "u_57c7b5301a08",
+   "class": "dialogue",
+   "jp": "な{1A}なんと{1A}なんと{1B}\\n{1A}あんたたちゃ\\n{1A}ブタに{1A}なっちまったのかい{1B}？\\n{1E}薬が{1A}ひとびん足らんと思ったが…\\n{1A}そうかい\\n{1A}うちの{1A}悪ガキが{1B}\\n{1E}そいつは{1A}悪いことをしましたな\\n{1A}すぐ{1A}元に戻しますからな\\n{1A}そのまま{1A}そのままですぞ…\\n{1E}す…すぐじゃ{1A}すぐ{1B}\\n{1A}この薬を{1A}かけてあげれば…\\n{1A}\\nカノジは{1A}＠·10·たちに\\n薬を{1A}ふりかけた{1B}\\nパラパラ{1A}パラ{1A}パラパラ",
+   "jp_show": "な なんと なんと \\n あんたたちゃ\\n ブタに なっちまったのかい ？\\n{1E}薬が ひとびん足らんと思ったが…\\n そうかい\\n うちの 悪ガキが \\n{1E}そいつは 悪いことをしましたな\\n すぐ 元に戻しますからな\\n そのまま そのままですぞ…\\n{1E}す…すぐじゃ すぐ \\n この薬を かけてあげれば…\\n \\nカノジは @[10]たちに\\n薬を ふりかけた \\nパラパラ パラ パラパラ",
+   "old_en": "Wh-what, what!\\n So you folks\\n have turned into pigs?\\n{1E}I thought I was one bottle short of medicine...\\n I see.\\n It was my little rascal.\\n{1E}He did a bad thing, that one.\\n I'll turn you back right away.\\n Just stay as you are, stay as you are...\\n{1E}R-right away, right away.\\n If I just sprinkle this medicine on you...\\n \\nKanoji sprinkled medicine on @[10] and the others.\\nSprinkle, sprinkle, sprinkle, sprinkle.",
+   "constraints": "max_slot=193;lines<=1",
+   "fit": {
+    "src": "193",
+    "enc_bytes": "264",
+    "overflow_bytes": "71",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "23",
+    "pages": "7",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=193;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ba2a67d46632",
+   "class": "markerless-plain",
+   "jp": "なんと…\\n＠·10·たちは\\n元の姿に{1A}戻った{1B}\\n",
+   "jp_show": "なんと…\\n@[10]たちは\\n元の姿に 戻った \\n",
+   "old_en": "Oh my...\\n@[10] and the others\\nreturned to their original forms.",
+   "constraints": "max_slot=207",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "39",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  },
+  {
+   "unit_id": "u_8462396bbaf9",
+   "class": "dialogue",
+   "jp": "わしゃ{1A}カノジじゃが…\\n{1A}悪いな{1A}今は{1A}研究中でな\\n{1A}とても{1A}忙しいんじや{1B}\\n{1E}話など{1A}しておれんよ\\n{1A}すまんが{1A}出て行っておくれ{1B}\\n{1A}",
+   "jp_show": "わしゃ カノジじゃが…\\n 悪いな 今は 研究中でな\\n とても 忙しいんじや \\n{1E}話など しておれんよ\\n すまんが 出て行っておくれ \\n",
+   "old_en": "I'm Kanoji...\\n Sorry, but I'm in the middle of research\\n and very busy right now.\\n{1E}I can't talk or anything.\\n Sorry, but please leave.",
+   "constraints": "max_slot=78;lines<=1",
+   "fit": {
+    "src": "78",
+    "enc_bytes": "83",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=78;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5479b02f66bb",
+   "class": "dialogue",
+   "jp": "ぬひょひょ\\n{1A}化け物どもでも\\n{1A}ブタになると{1A}かわいいもんよの",
+   "jp_show": "ぬひょひょ\\n 化け物どもでも\\n ブタになると かわいいもんよの",
+   "old_en": "Nuhyohyo!\\n Even monsters\\n are cute once they're pigs.",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "38",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_50df4366d3fd",
+   "class": "dialogue",
+   "jp": "あやや…{1A}お助けを…\\n{1A}あちしは{1A}年寄りゆえ\\n{1A}喰っても{1A}まずいですえ…\\n{1E}なんじゃい{1A}旅の人かい\\n{1A}おどかさんでくりょ\\n{1A}寿命が{1A}ちぢまったわいな",
+   "jp_show": "あやや… お助けを…\\n あちしは 年寄りゆえ\\n 喰っても まずいですえ…\\n{1E}なんじゃい 旅の人かい\\n おどかさんでくりょ\\n 寿命が ちぢまったわいな",
+   "old_en": "Oh my... help me...\\n I'm old, so\\n I wouldn't taste good even if you ate me...\\n{1E}What's this, are you travelers?\\n Don't scare me like that.\\n You've shortened my lifespan!",
+   "constraints": "max_slot=85;lines<=6",
+   "fit": {
+    "src": "85",
+    "enc_bytes": "110",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=85;jp_lines=6"
+   }
+  }
+ ]
+}

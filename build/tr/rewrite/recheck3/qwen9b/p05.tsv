@@ -1,0 +1,147 @@
+1	The Great Priest of the Monbit tribe is the last hope that will save us!	OK
+2	Eh-eh! You are a Monbit! How happy that is! Please protect us!	OK
+3	My grandpa has been guarding the ruins for generations.	OK
+4	Thanks to that, this village lives in peace!	OK
+5	Evil King Ero vanished when the light returned! That guy must hate light!	WRONG	high	The English says 'He must be weak against light' while the Japanese says 'He must hate light'. 'Hate' implies a stronger aversion than just being 'weak'.	Evil King Ero vanished when the light returned! He must hate light!
+6	Ugh... We were defeated by Koma Fortress... The village is in shambles.	OK
+7	Have you been to Marl's village to the west? I hear there is a Monbit ruin there!	OK
+8	Damn that giant Koma Fortress... So that was Evil King Ero's castle! We can't fight back against them!	OK
+9	Moo, moo!	OK
+10	What a thing! The village is in a mess, the cow has also run away!	MISSING	high	The English omits the specific mention that the cow has run away ('牛も 逃げちまったわい'). It only mentions the village being ruined.	What a mess! The village is ruined, and the cow has run away!
+11	Ow, ow, owww! My leg has been injured!	OK
+12	Ugh... My house was destroyed by Koma Fortress.	OK
+13	Do you know Lotus Pond? If you go west from here, Marl's village is there, so ask around there.	OK
+14	From now on, we can live without worry. But thinking of the world makes me sad.	OK
+15	Everyone worked hard and rebuilt the village! We even made a shop!	OK
+16	My cow, you see, often gives out Milk. It is delicious Milk, this one!	OK
+17	The town that we finally built with people of various races... oh, what a thing!	WRONG	high	The Japanese expresses shock at the town's existence or state ("what a thing!") with a tone of awe or disbelief. The English translates this as "how awful!", implying the town is terrible or the situation is bad, which contradicts the likely positive context of "finally built" and the subsequent lines about monsters wrecking it later. The Japanese does not explicitly say "awful"; it says "what a thing!" (often implying surprise or "what a state!" in this context).	We worked so hard with all the races to build this town... Oh, what a thing!
+18	It was scary! The monsters came and wrecked the town!	OK
+19	Eh? You're a Monbit? Great! Raise the dragon quickly and surely make the world peaceful!	OK
+20	Damn it! If only the Monbit and a dragon were here...	OK
+21	Then that Evil King Ero wouldn't have wrecked the town... Right? You think so too, don't you?	OK
+22	@M received @[11].	OK
+23	@D joined the party!	OK
+24	Pee! Pi, pee!	OK
+25	@[10] used Thought Wave. The stone tablet is missing a piece.	OK
+26	Each Stone Idol is the guardian deity of its respective country; moreover, my Stone Idol is the guardian deity of light that illuminates the entire world, so I will cooperate with everyone to firmly protect the Stone Idol so it is not taken away again!	MISSING	high	The English version is a severe truncation. It omits the specific identity of the speaker ('my Stone Idol'), the purpose of the protection ('so it is not taken away again'), and the commitment to cooperate with everyone ('cooperate with everyone to firmly protect'). It reduces a declaration of duty to a simple statement of fact.	Each Stone Idol guards its land. Mine is the guardian of light for the whole world. I will cooperate with everyone to protect me from being taken again!
+27	However, @M is dead.	OK
+28	@Q cannot use the Great Priest's Sword.	OK
+29	Gii... Gi-hi-hi-hi... This way!	OK
+30	The chest contained @[11].	OK
+31	The chest contained @[11] gold.	OK
+32	@[10] obtained @[11] gold.	OK
+33	Giggle-hi-hi... Bad luck, I'll steal your egg! After all, our queen loves eggs very much. Giggle-hi, giggle-hi-hi!	OK
+34	What...! @M had the precious @[11] stolen!	OK
+35	Your opponent is this one (me).	OK
+36	@M took back the Dragon Egg from Quinant.	OK
+37	Inside the egg was @[11].	OK
+38	Inside the treasure chest was @[11] gold.	OK
+39	Inside the treasure chest was @[11]!	OK
+40	@[10] used Thought Wave!	WRONG	high	The Japanese says '念波' (nenpa), which translates to 'Thought Wave' or 'Mind Wave'. The English says 'Psi'. 'Psi' is a specific term often used in RPGs for psychic powers, but it is not a direct translation of 'Thought Wave'. This could be a localization choice, but strictly speaking, the meaning differs slightly (general psychic power vs specific 'Psi' ability).	@[10] used Thought Wave!
+41	@[10] has applied poison!	WRONG	high	The Japanese uses 'haita' (applied/poisoned), while the English uses 'spat' (projected with mouth). The action is different.	@[10] applied poison.
+42	I have heard from Taury-san. Thank you very much! Please travel carefully!	WRONG	high	The Japanese says the speaker heard from Taury ('I have heard from Taury-san'), whereas the English says Taury told the speaker about the player ('Taury told me about you'). The direction of information is reversed.	I heard from Taury-san. Thank you so much! Please travel safely!
+43	I used to travel too, but I got scared and quit. You are impressive, for a girl!	OK
+44	To the northwest direction, there is a big valley. Beyond that, there is an eerie cave!	OK
+45	Oh-oh! That is @[11]. Ah, how should I thank the gods? Lord @M, truly, thank you very much...	MISSING	high	The Japanese explicitly addresses 'Lord @M' and thanks the gods, while the English only identifies the item and asks how to thank the gods without addressing Lord @M or completing the thanks.	Oh-oh, it's @[11]. Ah, how to thank the gods? Lord @M, truly, thank you very much...
+46	@M handed @[11] to Taury.	OK
+47	Thank you very much. I will immediately give this medicine to the villagers!	OK
+48	Thank you for saving Village Chief Taury-san! By the way, have you found the medicine to cure the villagers?	OK
+49	There may be medicine in the Monbit ruins that can cure the villagers, right?	OK
+50	I started wanting a rabbit doll after watching my big sister!	OK
+51	I started wanting a rabbit doll after watching my big brother!	OK
+52	You saved our village, big brother! Thank you! But there are scarier things to the west. They say someone stole the Stone Idol!	OK
+53	Because of Evil King Redda, Karialand has completely fallen into ruin... The guardian Stone Idol was stolen, so the great eruption of Mt. Karia couldn't be suppressed! Evil people also came to our village... but my family managed to escape and hide.	OK
+54	I heard it from Taury! You were a Monbit person, right? Please save everyone quickly!	OK
+55	Don't scare me like that! I thought Bama came back and found us! If only the Monbit were here... they would have helped the villagers who couldn't move!	OK
+56	@M received @[11].	OK
+57	@M has too many items to receive @[11].	OK
+58	Hee hee, I got this basement made into a kids' room by my dad!	OK
+59	Big Vigor Moss: A medicinal moss that restores [17][10] HP when used on a wounded body.	OK
+60	Copper Shield: Defense rises by [11][17] points when equipped.	OK
+61	To raise @[10]'s level, one must accumulate @[11] more EXP!	OK
+62	We are the Talb. Welcome to Riska's village, traveler!	OK
+63	Oh! It's the Great Priest! Thank you very much. Karialand is saved!	OK
+64	Moreover, the dragon is alive too! Those who were desperate will surely be revived! It seems Evil King Redda is hiding Karia's seal needed to evolve the dragon. Great Priest of Monbit, please! Raise a splendid dragon and defeat Evil Emperor Gheel!	OK
+65	Will you scold @D?	OK
+66	@M scolded @D! @D started crying!	OK
+67	However, @[10] has too many items and cannot receive @[11].	OK
+68	I see. I don't mind at all. Anyway, the most important thing is that the child is healthy! Be careful and travel safely, that's all!	OK
+69	Are you going towards Redda's castle? It might be unnecessary to say, but is your equipment properly prepared? It is better to be careful of enemies that attack from a distance!	OK
+70	You saved Karialand, didn't you? Thank you very much!	OK
+71	In this village, we used Burst Shrooms to drive away the monsters!	OK
+72	Hmm, that's a pity, but...	OK
+73	A tool that can suppress the Baby Dragon's cry longer than milk.	OK
+74	Throw at the evil army, it will burst and deal damage.	OK
+75	When equipped, attack power rises by [13][12] points.	OK
+76	When equipped, agility rises by [11][18] points.	OK
+77	We are called the Toijin tribe. And this is Sania's village. The Stone Idol's dust (ash) is in the east of the village.	OK
+78	As long as the guardian Stone Idol watches over us from the shrine, this country's land is safe!	OK
+79	In front of the western cave has become a huge valley! You can't cross without tying a rope or something.	WRONG	high	The Japanese says '渡れないよ' (watarenai yo), meaning 'you cannot cross'. The English says 'You can cross without a rope or something', which is the exact opposite meaning. This is a critical error.	In front of the western cave is a huge valley. You can't cross without a rope or something.
+80	If you go east, it's Riska's village. From there, if you go south, it's Evil King Redda's castle, you know!	WRONG	high	The Japanese says '東にいきゃ' (east if you go) -> Riska. Then 'そこから南にゃ' (from there, if you go south) -> Redda's castle. The English says 'From there, north... is Redda's castle'. The direction is wrong (North vs South).	Go east and you'll reach Riska Village. From there, south is Evil King Redda's castle!
+81	Lure Powder (Lure Powder) A powder that emits a scent monsters like. It lures distant monsters to come nearby.	OK
+82	@M's Agility rose by [11].	OK
+83	@Q's Agility rose by [11].	OK
+84	@D's Agility rose by [11].	OK
+85	Alchemist Toby is Kabaro Village's treasure. All the villagers respect him!	OK
+86	Thank you for saving our treasure, Toby.	OK
+87	Oh no, oh no! The alchemist Toby living in our village was taken away to the cave in the west. He was trying to make a powder to harden the flowing lava. Oh, what should we do, what should we do!	OK
+88	The alchemist Toby's house is the Tool Shop's second floor.	OK
+89	Thank you very much. Thanks to you, it seems I can live a little longer!	OK
+90	Oh, you are!	OK
+91	You are a Monbit, same as @M! I am a person named Toby. @M was very helpful to me.	OK
+92	This is a welcome to Lord @M! Thank you for coming to ask [for help/information]. Your good health is the greatest thing.	OK
+93	Understand?	WRONG	high	The Japanese 'るかい' is a colloquial contraction of 'わかるかい' (wakaru kai), meaning 'Do you understand?' or 'Got it?'. The English 'Shall I?' is a complete opposite meaning. 'Shall I' asks for permission to do something, whereas the Japanese asks for confirmation of understanding.	Do you understand?
+94	Hi, big brother! The Milk I got from big brother was very delicious!	OK
+95	Big brother, big brother! I picked this up outside. There is writing on it, but... it's too hard for me. It looks like a letter... and like a Charm... (spell)...	OK
+96	Yes, so I will give this to you! I really love Milk.	OK
+97	@[10] received @[11].	OK
+98	Aah! You're being sneaky! Big brother, you don't have any Milk, do you!	OK
+99	If you bring me Milk, I'll trade anytime! As for me, I really love Milk.	OK
+100	Cheh, too bad. I really love Milk, too...	OK
+101	A traveler? Have you seen what Karialand has come to? It's awful... Evil King Redda, a servant of Evil Emperor Gheel, came and did all this.	OK
+102	Welcome to Arji Village, traveler. This is the village where the Kolbok people live!	OK
+103	Hot, so hot. The volcano makes it unbearable, eh.	OK
+104	Mokkoro Village has suffered badly from an evil one named Bama. Bama took the village chief to the cave where he lives. We want to help, but we can't...	MISSING	high	The Japanese says '助けてやりたくても とても わしらにはなぁ…' (We want to help, but we can't...). The English omits this last sentence entirely, leaving the reason for not helping unclear.	Mokkoro Village has suffered badly from an evil one named Bama. Bama took the village chief to the cave where he lives. We want to help, but we can't...
+105	Among the evil ones, there are those who are far away and attack; if you travel, it would be better if you also had a weapon with more power against distant enemies.	OK
+106	You came from Yourland? How wonderful! I have heard it is a country where holy light shines!	OK
+107	The fellow named Bama who is in the northern cave can turn people into stone, they say! It's scary.	OK
+108	What brave and splendid people you are! You are just like the legendary Monbit tribe!	OK
+109	The person who saved our town is a very brave individual.	OK
+110	It was your courage that saved our town! Please do not lose that courage!	OK
+111	Wow! Big sister's ears are long and fluffy and very cute!	OK
+112	Preparations are complete. Now I will go with you too. Come, let's defeat Evil King Redda!	OK
+113	Alchemist Toby has joined the party again!	OK
+114	It seems you went on a journey to defeat Evil Emperor Gheel... Oh... Is it a dragon with you? Could it be the Monbit Great Priest! That is rude of me. Please be careful on your journey.	OK
+115	When equipped, the Great Hammer raises attack power by [13][16] points.	OK
+116	@[11]-san, your belongings are full.	OK
+117	Sell or discard one of them, then come back.	OK
+118	It seems that the Monbit Great Priest evolves the dragon by using a seal!	OK
+119	Are you a traveler? That's bad. It seems impossible to go to the other side of the crack for a while!	UNCLEAR	high	The Japanese says 'You a traveler?' (旅の人かい？) which is a question. The English says 'You a traveler?' which is grammatically broken (missing 'are'). More importantly, the Japanese says '地割れの向こうへ' (to the other side of the crack), implying a specific direction/location. The English says 'across the crack', which is slightly less specific but acceptable. The main issue is the broken grammar in the English which makes it hard to read, though the meaning is clear.	Are you a traveler? Sorry. It looks like there's no way across the crack for now.
+120	Excuse me! Please move aside!	MISSING	high	The Japanese is a command/request ('どいてくださーい' - please move aside). The English says 'Coming through!', which is an announcement of movement rather than a request for others to move. The Japanese is more polite and direct in asking for space; the English is more casual and self-referential.	Excuse me! Please move aside!
+121	Bwee! What is that...? Grow horns shamelessly! Hurry up, challenge me!	WRONG	high	The Japanese says "grow horns shamelessly" (na-mai-ki ni), while the English says "Growing horns so cheekily!". The Japanese is a command to the enemy to grow horns, whereas the English is an observation of the enemy already having them. The Japanese also includes "Hurry up" (o-shi), which is missing in the English.	Bwee! What is that...? Grow horns shamelessly! Hurry up and challenge me!
+122	Tomohon joined @M's party.	OK
+123	Please, Monbit! Feed the dragon lots of Dora Fruit! And raise it into a bigger, stronger dragon, and beat bad Gheel and his lot!	OK
+124	Ee! Poor thing! So the dragon really was sick? Please cure it soon!	OK
+125	Look, look, the dragon seems a bit low on energy. Isn't it sick?	OK
+126	Our village chief is very knowledgeable. I need to study more too.	OK
+127	Gah... Naana-chan says you're a prince? No way, no way... snif.	NAME	low	The Japanese says "Naana-chan" (Naana-chan), while the English says "Naana". The Japanese also includes "-chan" (cute/diminishive suffix) which is dropped in the English. The rest matches.	Gah... Naana-chan says you're a prince? No way, no way... snif.
+128	I made a sturdy fence around the village so those evil ones can't get in. Well? Pretty cool, huh? ...Oh? If you won't accept it, I'll be so sad...	WRONG	high	The Japanese says "I put a sturdy fence... so those evil ones can't get in" (yotte ko-re-n you). The English says "so those evil ones can get in" (can get in), which is the opposite meaning. The Japanese says "won't accept it" (uke-te ita-ke-na-i), while the English says "won't take it". The meaning is slightly different but the opposite meaning of the fence is a major error.	I put a sturdy fence around the village so those evil ones can't get in. Well? Pretty cool, huh? ...Oh? If you won't accept it, I'll be so sad...
+129	Defense power rises by [11][17] points.	OK
+130	If you equip the Iron Shield, defense power rises by [12][17] points.	OK
+131	The elder gave the Drashin Herb to @D! @D's illness was cured! @D became healthy!	OK
+132	Indeed, the Charm of saving is 'yes' (available).	MISSING	high	The English cuts off mid-sentence ('is n') and fails to convey the positive confirmation ('yes' or 'available') implied by 'はい' (hai).	Indeed, the Charm of saving is available.
+133	Oh, you are a Monbit... You came to the ruins very well. Is @M-sama healthy?	OK
+134	Ah, @M-sama. Regarding that time, I apologize for the rudeness. Please visit anytime.	OK
+135	Who is it?! Huh? You are... @M-sama of the Monbit who saved Taury-san!	OK
+136	Oh, this is rude of me. Because I am an old person, please forgive me... Now, please pass through!	OK
+137	@[10] used Thought Wave!	WRONG	high	The Japanese says 'Thought Wave' (念波 - nenpa), while the English says 'Psi'. 'Psi' is a specific term often implying psychic powers, whereas 'Thought Wave' is more literal and generic in this context. The meaning is slightly different in tone and specificity.	@[10] used Thought Wave!
+138	Then a staircase appeared!	OK
+139	@[10] used Thought Wave! Then, strangely, letters rose on the stone tablet! You who came to the Monbit holy altar! If you have power, use it at the altar once more! If you stand at the altar with a heart of love to save the people, the entrance shall open by your power!	WRONG	high	The Japanese uses 'Thought Wave' (念波) instead of 'Psi'. The English translation is otherwise accurate and captures the full meaning of the Japanese text, including the conditional logic about saving the people and opening the entrance.	@[10] used Thought Wave! Then, strangely, letters rose on the stone tablet. You who came to the Monbit holy altar: if you have power, use it at the altar once more. If you stand at the altar with a heart of love to save the people, the entrance shall open by your power.
+140	@[10] used Thought Wave! The inside of the statue was empty!	WRONG	high	The Japanese uses 'Thought Wave' (念波) instead of 'Psi'. The rest of the sentence is identical in meaning.	@[10] used Thought Wave! The inside of the statue was empty!
+141	@[10] obtained @[11] in @[12]'s tool bag.	OK
+142	I think you have come to see, but this Karialand is in a very terrible state with volcanoes and lava.	OK
+143	This was all the doing of the evil one, Evil King Redda.	OK
+144	I also have some skill of my own. Please let me join your party!	OK
+145	And if we do not defeat Evil King Redda and save Karialand... Come, let us go together!	OK
+146	Renjin the alchemist Toby joined the party.	MISSING	high	The Japanese includes the name 'Renjin' (れん金術師) as part of the title/description, which is completely omitted in the English version. The English just says 'Toby the alchemist'.	Renjin the alchemist Toby joined the party.
+147	S-stop it! H-help me!	OK

@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw088_b053_bank_039",
+ "fingerprint": "0507ba9d204f2298",
+ "units": {
+  "u_4e6173d52459": {
+   "old": "The world was shut in darkness\\n because the evil one stole away\\n the guardian Stone Idol.\\n{1E}The evil one named Ero, who attacked\\n this Yourland, is\\n the Evil King of Darkness, so they say.",
+   "new": "The world fell into darkness\\n because the evil one stole\\n the guardian Stone Idol.\\n{1E}The evil one Ero, who attacked\\n this Yourland, is the Evil King\\n of Darkness, so they say.",
+   "round": 1
+  },
+  "u_ecf87ffcb3bc": {
+   "old": "Then that Evil King Ero\\n couldn't have wrecked the town...\\n Right? You think so too, don't you?",
+   "new": "So Evil King Ero wouldn't\\nraze the town...\\nRight? You think so too?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw304_b174_bank_122",
+ "fingerprint": "72df3c2e0be87c89",
+ "units": {
+  "u_582aa30615ec": {
+   "old": "Everyone who knows it\\n breaks the law and calls it the\\n cursed orb... heh heh heh.",
+   "new": "All who know it break the law\\n and call it the cursed orb...\\n heh heh.",
+   "round": 1
+  },
+  "u_26dc0b331396": {
+   "old": "I got it wrong before, I did.\\n For a good person it moos [11] times, for a bad one [13] times.\\n That's how my cow moos, ha ha ha.",
+   "new": "I got it wrong before, I did.\\n A good person gets [11] moos,\\n a bad one [13]. Ha ha ha.",
+   "round": 1
+  },
+  "u_331e81f4b9fe": {
+   "old": "I hear the town of Banir\\n has come to be called\\n the town of @M.\\n{1E}The town of @M, huh...\\n Hmm, that's a nice name, isn't it...\\n It makes you think of a hero.",
+   "new": "I hear the town of Banir\\n is now called the town of @M.\\n{1E}The town of @M, huh...\\n Hmm, that's a nice name...\\n It makes you think of a hero.",
+   "round": 1
+  },
+  "u_df0b322010e2": {
+   "old": "The Lucky Orb is a magic orb.\\n In battle, good luck will surely\\n follow you around.",
+   "new": "The Lucky Orb is a magic orb.\\nIn battle, luck will surely\\nbe with you.",
+   "round": 2
+  },
+  "u_112ac3318530": {
+   "old": "Come to think of it, a while back,\\n when a fellow named Onada came by,\\n it mooed [13] times, it did.",
+   "new": "Say, when that Onada fellow came\\n by before, it mooed [13] times, eh.",
+   "round": 2
+  },
+  "u_d9be1106e1c5": {
+   "old": "My cow here\\n moos [11] times for a good person and [13] times for a bad one.\\n Ha ha ha.\\n{1E}Come to think of it, a while back,\\n when a fellow named Onada came by,\\n it mooed [13] times, it did.",
+   "new": "My cow moos [11] times for a good soul and [13] for a bad one.\\n Ha ha ha.\\n{1E}Speaking of which, when Onada\\n came by before, it mooed\\n [13] times, it did.",
+   "round": 2
+  },
+  "u_28d9fa094fc8": {
+   "old": "My cow here\\n is a clever cow, it is.\\n After all, when a bad one comes\\n{1E}it moos [11] times, and when a good one comes it moos [13] times.\\n Clever, isn't it? Ha ha ha.",
+   "new": "My cow here\\n is a clever cow, it is.\\n After all, a bad one coming\\n{1E}gets [11] moos, a good one coming gets [13] moos.\\n Clever, eh? Ha ha ha.",
+   "round": 2
+  },
+  "u_4e550f35a1a6": {
+   "old": "If fate allows,\\n we'll meet again. But...\\n only if you're still alive. Heh heh heh.",
+   "new": "If fated, we'll meet again.\\n But only if you live.\\n Heh heh heh.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

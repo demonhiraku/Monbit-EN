@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw087_b053_bank_039",
+ "source_batch": "b053_bank_039",
+ "scene": "bank_039",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 進化のコケ = Evolution Moss (short: EvoMoss); 石像 = Stone Idol (short: Idol); エーデン = Eden; トコス = Tokos; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "5793aa81df1bb66d",
+ "rows": [
+  {
+   "unit_id": "u_cc7d24040e93",
+   "class": "dialogue",
+   "jp": "ここは{1A}エーデンの町{1A}……しかし\\n{1A}闇の邪王エローのために\\n{1A}このような{1A}ありさまに…",
+   "jp_show": "ここは エーデンの町 ……しかし\\n 闇の邪王エローのために\\n このような ありさまに…",
+   "old_en": "This is Eden... but Ero, the Evil King of Darkness,\\n has left it in this sorry state...",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "55",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_91df31205c73",
+   "class": "dialogue",
+   "jp": "ああ{1A}なんということか{1B}\\n{1A}光を{1A}奪われてしまうとは…\\n{1A}守り神の石像を{1A}取り返さんと{1B}\\n{1E}湖の対岸にある{1A}ほこらに\\n{1A}石像を{1A}安置しないことには\\n{1A}光を{1A}取り戻すことは{1A}できん\\n{1E}誰か{1A}勇気と力のある{1A}お方が\\n{1A}石像を{1A}取り返して\\n{1A}ほこらに{1A}戻してくれないかな？",
+   "jp_show": "ああ なんということか \\n 光を 奪われてしまうとは…\\n 守り神の石像を 取り返さんと \\n{1E}湖の対岸にある ほこらに\\n 石像を 安置しないことには\\n 光を 取り戻すことは できん\\n{1E}誰か 勇気と力のある お方が\\n 石像を 取り返して\\n ほこらに 戻してくれないかな？",
+   "old_en": "Oh, what a disaster, losing the light...\\n Unless we take back the guardian Stone Idol\\n{1E}and enshrine it in the shrine across the lake,\\n we can never get the light back.\\n{1E}Won't someone brave and strong\\n take back the Stone Idol\\n and return it to the shrine?",
+   "constraints": "max_slot=162;lines<=1",
+   "fit": {
+    "src": "162",
+    "enc_bytes": "165",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "13",
+    "pages": "4",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=162;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3318b3764177",
+   "class": "dialogue",
+   "jp": "おれは{1A}見たぜ{1B}\\n{1A}石像を持った{1A}化けもんをよ{1B}\\n{1A}おっかねえ{1A}顔をしてたぜ\\n{1E}そいつはよぉ{1A}石像のほこらの\\n{1A}向こうの{1A}岩山の洞くつの方へ\\n{1A}走って行ったんだ{1B}",
+   "jp_show": "おれは 見たぜ \\n 石像を持った 化けもんをよ \\n おっかねえ 顔をしてたぜ\\n{1E}そいつはよぉ 石像のほこらの\\n 向こうの 岩山の洞くつの方へ\\n 走って行ったんだ",
+   "old_en": "I saw it!\\n The monster carrying the Stone Idol!\\n What a scary face it had!\\n{1E}It ran off toward the cave\\n in the rocky mountain past\\n the Stone Idol's shrine!",
+   "constraints": "max_slot=96;lines<=1",
+   "fit": {
+    "src": "96",
+    "enc_bytes": "103",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=96;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1236c3e5f45d",
+   "class": "dialogue",
+   "jp": "あのね\\n{1A}ちゃわんをもつのは{1A}ひだりだから\\n{1A}うんと…{1A}にしだから\\n{1E}ひがしのほうに\\n{1A}しゃべるいしが\\n{1A}いるんだって",
+   "jp_show": "あのね\\n ちゃわんをもつのは ひだりだから\\n うんと… にしだから\\n{1E}ひがしのほうに\\n しゃべるいしが\\n いるんだって",
+   "old_en": "You know,\\n you hold the bowl in your left hand,\\n so... that's west.\\n{1E}They say there's a talking stone\\n over to the east.",
+   "constraints": "max_slot=60;lines<=6",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "74",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_9125ad28618b",
+   "class": "dialogue",
+   "jp": "私は{1A}旅の者です\\n{1A}あちこちと{1A}旅をしてきましたが\\n{1A}変な{1A}奴も{1A}いるものですな\\n{1E}東にある{1A}岩山で会ったんですが\\n{1A}もの言う{1A}石なんですよ\\n{1A}石がしゃべるなんて{1A}変でしょ？\\n{1E}その石は{1A}誰から聞いたのか\\n{1A}進化のコケさえあれば\\n{1A}と{1A}言ってましたよ\\n{1E}旅にでるのが{1A}夢だと言ってました\\n{1A}できれば\\n{1A}かなえてやりたいのですが…",
+   "jp_show": "私は 旅の者です\\n あちこちと 旅をしてきましたが\\n 変な 奴も いるものですな\\n{1E}東にある 岩山で会ったんですが\\n もの言う 石なんですよ\\n 石がしゃべるなんて 変でしょ？\\n{1E}その石は 誰から聞いたのか\\n 進化のコケさえあれば\\n と 言ってましたよ\\n{1E}旅にでるのが 夢だと言ってました\\n できれば\\n かなえてやりたいのですが…",
+   "old_en": "I'm a traveler.\\n I've been all over,\\n and there are some odd folk about.\\n{1E}I met one in the rocky mountain to the east:\\n a stone that talks!\\n A talking stone is strange, isn't it?\\n{1E}That stone said, though I don't know who told it,\\n that if only there were Evolution Moss,\\n then...\\n{1E}It said its dream was to go on a journey.\\n If I could,\\n I'd like to make that dream come true...",
+   "constraints": "max_slot=188;lines<=12",
+   "fit": {
+    "src": "188",
+    "enc_bytes": "238",
+    "overflow_bytes": "50",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "17",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=188;jp_lines=12"
+   }
+  },
+  {
+   "unit_id": "u_060953179986",
+   "class": "dialogue",
+   "jp": "どうしましょう{1B}\\n{1A}こんなに{1A}まっ暗では\\n{1A}なにも{1A}できないわ…",
+   "jp_show": "どうしましょう \\n こんなに まっ暗では\\n なにも できないわ…",
+   "old_en": "What can we do?\\n It's so dark\\n we can't do anything...",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "35",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a835cb48af1a",
+   "class": "dialogue",
+   "jp": "しーっ{1B}\\n{1A}釣りのじゃまを{1A}せんでくれ{1B}",
+   "jp_show": "しーっ \\n 釣りのじゃまを せんでくれ",
+   "old_en": "Shh!\\n Don't scare off the fish.",
+   "constraints": "max_slot=21;lines<=2",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "22",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_d8158e5edab8",
+   "class": "dialogue",
+   "jp": "あたしね{1A}トコスの村から来たの\\n{1A}あそこも大変だったけど\\n{1A}エーデンの町は{1A}もっと大変ね",
+   "jp_show": "あたしね トコスの村から来たの\\n あそこも大変だったけど\\n エーデンの町は もっと大変ね",
+   "old_en": "I came from Tokos village.\\n Things were bad there,\\n but Eden town is even worse.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "52",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  }
+ ]
+}

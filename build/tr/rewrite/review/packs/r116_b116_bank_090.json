@@ -1,0 +1,160 @@
+{
+ "batch_id": "r116_b116_bank_090",
+ "names": "ムラサキ真珠 = Purple Pearl (short: PurPearl); 復活の像 = Revival Idol (short: RevIdol); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_08dca652cbb6",
+   "class": "dialogue",
+   "jp": "おっ{1B}{1A}おお{1B}{1B}{1A}そなた\\n{1A}",
+   "jp_show": "おっ おお そなた\\n",
+   "en": "Oh, oh, you..."
+  },
+  {
+   "unit_id": "u_bbf2d3127c78",
+   "class": "markerless-plain",
+   "jp": "ムラサキ真珠を{1A}·14·つお持ちか{1B}\\n{1A}なんと{1A}ありがたい\\n",
+   "jp_show": "ムラサキ真珠を [14]つお持ちか \\n なんと ありがたい\\n",
+   "en": "You have [14] Purple Pearls? How wonderful!"
+  },
+  {
+   "unit_id": "u_dc0e3fd01173",
+   "class": "dialogue",
+   "jp": "それがあれば{1A}ネコになった姫が\\n{1A}人間に{1A}もどることができる…\\n{1A}ああ{1A}うれしや{1A}うううう…っ",
+   "jp_show": "それがあれば ネコになった姫が\\n 人間に もどることができる…\\n ああ うれしや うううう…っ",
+   "en": "That lets the cat princess\\nbe human again...\\nAh, so happy, boo hoo..."
+  },
+  {
+   "unit_id": "u_4ecfd6d7d8da",
+   "class": "dialogue",
+   "jp": "では{1A}旅のお方よ\\n{1A}その·14·つの真珠と{1A}城の宝と\\n{1A}ひきかえじゃ{1B}",
+   "jp_show": "では 旅のお方よ\\n その[14]つの真珠と 城の宝と\\n ひきかえじゃ",
+   "en": "Traveler, I'll swap the castle's treasure for those [14] pearls."
+  },
+  {
+   "unit_id": "u_8d7991fc150f",
+   "class": "dialogue",
+   "jp": "さあ{1A}これが城の宝\\n{1A}＠·11·じゃ{1B}\\n{1A}\\n{1E}\\nもしも{1A}皆が\\n{1A}戦いに{1A}敗れるようなことがあれば\\n{1A}この像が{1A}奇跡をおこすじゃろう{1B}\\n＠·10·は\\nムラサキ真珠を{1A}·14·つ\\n王様に手渡した{1B}\\nそして\\n復活の像を受け取った{1B}\\n{1A}",
+   "jp_show": "さあ これが城の宝\\n @[11]じゃ \\n \\n{1E}\\nもしも 皆が\\n 戦いに 敗れるようなことがあれば\\n この像が 奇跡をおこすじゃろう \\n@[10]は\\nムラサキ真珠を [14]つ\\n王様に手渡した \\nそして\\n復活の像を受け取った \\n",
+   "en": "Here, this is the castle's treasure, @[11].\\n\\n{1E}\\nIf everyone should be defeated in battle, this idol will work a miracle.\\n@[10] gave [14] Purple Pearls to the King.\\nAnd got the Revival Idol."
+  },
+  {
+   "unit_id": "u_fd2c7163e8af",
+   "class": "dialogue",
+   "jp": "おお{1A}わしのかわいい姫が\\n{1A}海から来た{1A}邪悪の者の呪いで\\n{1A}ネコに{1A}されてしまったのじゃ\\n{1E}\\nましてや{1A}海を渡り{1A}真珠を求め\\n{1A}世界をめぐるほどの\\n{1A}勇気のある者が{1A}いるものやら…\\n{1E}\\n·14·つ集まった時\\n{1A}姫は{1A}人間にもどれるのじゃ\\n{1A}おお{1A}姫よ{1A}かわいそうに…\\n{1E}\\nお願いじゃ{1A}もしも真珠を·14·つ\\n{1A}手に入れたなら{1A}譲ってもらえんか\\n{1A}お礼に{1A}城の宝をさしあげよう{1B}",
+   "jp_show": "おお わしのかわいい姫が\\n 海から来た 邪悪の者の呪いで\\n ネコに されてしまったのじゃ\\n{1E}\\nましてや 海を渡り 真珠を求め\\n 世界をめぐるほどの\\n 勇気のある者が いるものやら…\\n{1E}\\n[14]つ集まった時\\n 姫は 人間にもどれるのじゃ\\n おお 姫よ かわいそうに…\\n{1E}\\nお願いじゃ もしも真珠を[14]つ\\n 手に入れたなら 譲ってもらえんか\\n お礼に 城の宝をさしあげよう",
+   "en": "Oh, my dear princess was turned into a cat by the curse of an evil one from the sea.\\n{1E}\\nTo lift the curse, [14] purple pearls must be gathered and placed on a magic circle.\\n{1E}\\nBut which island in the sea might have them? I've no idea at all.\\n{1E}\\nAnd is there anyone brave enough to cross the sea and travel the world for pearls...\\n{1E}\\nIf you're a traveler, have you heard any rumors? If only there were [14] purple pearls...\\n{1E}\\nWhen [14] are gathered, the princess can be human again. Oh, my poor princess...\\n{1E}\\nI beg you, if you get [14] pearls, won't you give them to me? I'll give you the castle's treasure."
+  },
+  {
+   "unit_id": "u_6ee9d5a725e7",
+   "class": "dialogue",
+   "jp": "おおー{1A}感謝いたしますぞ{1B}\\n{1A}これさえあれば{1A}かわいい姫が\\n{1A}人間にもどれるのじゃ",
+   "jp_show": "おおー 感謝いたしますぞ \\n これさえあれば かわいい姫が\\n 人間にもどれるのじゃ",
+   "en": "Oh, I thank you! With this, my dear princess can be human again."
+  },
+  {
+   "unit_id": "u_bd39f797e185",
+   "class": "dialogue",
+   "jp": "やっ{1A}やったあー{1B}{1B}\\n{1A}姫よ{1A}わしのかわいい姫よ\\n{1A}さぞ{1A}つらかったであろうのお{1B}",
+   "jp_show": "やっ やったあー \\n 姫よ わしのかわいい姫よ\\n さぞ つらかったであろうのお",
+   "en": "We... we did it!\\nMy dear princess,\\nYou must have had it so tough."
+  },
+  {
+   "unit_id": "u_3c132d8e5986",
+   "class": "dialogue",
+   "jp": "ニャーオ{1B}\\n{1A}ニャーオ{1B}",
+   "jp_show": "ニャーオ \\n ニャーオ",
+   "en": "Meow! Meow!"
+  },
+  {
+   "unit_id": "u_bd248c51d0ee",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}うれしいわ\\n{1A}よく{1A}いらしてくださいました\\n{1A}",
+   "jp_show": "まあ うれしいわ\\n よく いらしてくださいました\\n",
+   "en": "Oh, how wonderful! Thank you so much for coming."
+  },
+  {
+   "unit_id": "u_bb4d65611473",
+   "class": "dialogue",
+   "jp": "あなたのおかげで\\n{1A}人間に{1A}もどれたんですもの\\n{1A}感謝の心は{1A}忘れませんわ{1B}",
+   "jp_show": "あなたのおかげで\\n 人間に もどれたんですもの\\n 感謝の心は 忘れませんわ",
+   "en": "Thanks to you, I'm human again. I'll never forget my gratitude."
+  },
+  {
+   "unit_id": "u_17213ce4af5d",
+   "class": "dialogue",
+   "jp": "それにしても\\n{1A}あなたは{1A}勇気のある女の子ね\\n{1A}旅ができて{1A}うらやましいわ",
+   "jp_show": "それにしても\\n あなたは 勇気のある女の子ね\\n 旅ができて うらやましいわ",
+   "en": "Even so, you're a brave girl. I envy you for being able to travel."
+  },
+  {
+   "unit_id": "u_8ff619b21435",
+   "class": "dialogue",
+   "jp": "くれぐれも{1A}気をつけて\\n{1A}旅をなさってね\\n{1A}無事を{1A}祈ってるわ{1B}",
+   "jp_show": "くれぐれも 気をつけて\\n 旅をなさってね\\n 無事を 祈ってるわ",
+   "en": "Do be very careful on your trip. I pray you stay safe."
+  },
+  {
+   "unit_id": "u_65b669372b97",
+   "class": "dialogue",
+   "jp": "私{1A}なんだかあなたに\\n{1A}とっても{1A}心を\\n{1A}ひかれてしまいますの",
+   "jp_show": "私 なんだかあなたに\\n とっても 心を\\n ひかれてしまいますの",
+   "en": "I somehow find my heart drawn to you so very much."
+  },
+  {
+   "unit_id": "u_5e104478997b",
+   "class": "dialogue",
+   "jp": "あなたのように{1A}勇気のある方\\n{1A}世界中さがしたって\\n{1A}きっと{1A}いませんわ{1B}",
+   "jp_show": "あなたのように 勇気のある方\\n 世界中さがしたって\\n きっと いませんわ",
+   "en": "Someone as brave as you surely doesn't exist anywhere in the world."
+  },
+  {
+   "unit_id": "u_1720cc0b6fb4",
+   "class": "dialogue",
+   "jp": "私{1A}あなたへの{1A}感謝の心\\n{1A}いつまでも{1A}忘れません{1B}\\n{1A}",
+   "jp_show": "私 あなたへの 感謝の心\\n いつまでも 忘れません \\n",
+   "en": "I'll never forget my gratitude to you."
+  },
+  {
+   "unit_id": "u_28fc4bd33a99",
+   "class": "dialogue",
+   "jp": "どうか{1A}気をつけて\\n{1A}旅を{1A}おつづたくださいね\\n{1A}ご無事を{1A}祈ってますわ",
+   "jp_show": "どうか 気をつけて\\n 旅を おつづたくださいね\\n ご無事を 祈ってますわ",
+   "en": "Please be careful on your journey. I'm praying for your safety."
+  },
+  {
+   "unit_id": "u_6538a41bbb14",
+   "class": "dialogue",
+   "jp": "まあ{1B}\\n{1A}あなたが{1A}私を…{1B}\\n{1A}",
+   "jp_show": "まあ \\n あなたが 私を… \\n",
+   "en": "Oh my, you... me..."
+  },
+  {
+   "unit_id": "u_851d912a6049",
+   "class": "dialogue",
+   "jp": "ああ{1A}よかったわ\\n{1A}人間に{1A}もどることができて\\n{1A}お礼のことばも{1A}ありませんわ",
+   "jp_show": "ああ よかったわ\\n 人間に もどることができて\\n お礼のことばも ありませんわ",
+   "en": "Ah, thank goodness. I'm human again. I can't thank you enough."
+  },
+  {
+   "unit_id": "u_3293fc238bf5",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました\\n{1A}心から{1A}感謝いたします\\n{1A}それに…",
+   "jp_show": "ありがとう ございました\\n 心から 感謝いたします\\n それに…",
+   "en": "Thank you very much. I thank you from the bottom of my heart. And..."
+  },
+  {
+   "unit_id": "u_57608f3e0040",
+   "class": "dialogue",
+   "jp": "あなたのような{1A}勇気のある\\n{1A}すてきな方に{1A}助けていただいて\\n{1A}とても{1A}うれしく思いますわ{1B}",
+   "jp_show": "あなたのような 勇気のある\\n すてきな方に 助けていただいて\\n とても うれしく思いますわ",
+   "en": "I'm so happy to have been saved by a wonderful person as brave as you."
+  },
+  {
+   "unit_id": "u_8bdb7e7a6f1a",
+   "class": "dialogue",
+   "jp": "どうか{1A}くれぐれも気をつけて\\n{1A}旅をされて{1A}くださいね\\n{1A}",
+   "jp_show": "どうか くれぐれも気をつけて\\n 旅をされて くださいね\\n",
+   "en": "Please be very careful and continue your journey."
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "batch_id": "b103_bank_077",
+ "scene": "bank_077",
+ "prev": [],
+ "next": [],
+ "names": "ジンタ = Jinta",
+ "rows": [
+  {
+   "unit_id": "u_6002aa2d307e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "この{1A}かじやのジンタ\\n{1A}一生{1A}あなたさまの\\n{1A}ご恩は{1A}忘れません{1B}",
+   "jp_show": "この かじやのジンタ\\n 一生 あなたさまの\\n ご恩は 忘れません",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_45c2547695c9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=1",
+   "jp": "た{1A}助けてくださいっ{1B}\\n{1A}邪悪の者が…\\n{1A}",
+   "jp_show": "た 助けてくださいっ \\n 邪悪の者が…\\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_deaec4edd3b7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=174;lines<=1",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}ありがとう{1A}ございました{1B}\\n{1A}\\n{1E}私は\\n{1A}かじやの\\n{1A}ジンタという者です\\n{1E}邪悪の者たちに\\n{1A}武器を作るように\\n{1A}おどされて{1A}いたのです\\n{1E}危うい所を{1A}助かりました{1B}\\n{1A}\\n{1A}\\n{1E}どうか\\n{1A}このジンタのために\\n{1A}お礼を{1A}させてください{1B}\\n{1E}すいませんが\\n{1A}ちょいと{1A}そのまま\\n{1A}お待ちください{1B}",
+   "jp_show": "ありがとう ございました \\n ありがとう ございました \\n \\n{1E}私は\\n かじやの\\n ジンタという者です\\n{1E}邪悪の者たちに\\n 武器を作るように\\n おどされて いたのです\\n{1E}危うい所を 助かりました \\n \\n \\n{1E}どうか\\n このジンタのために\\n お礼を させてください \\n{1E}すいませんが\\n ちょいと そのまま\\n お待ちください",
+   "legacy_len": 270
+  },
+  {
+   "unit_id": "u_2de397ebff3d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=3",
+   "jp": "これは\\n{1A}私の作りました\\n{1A}＠·11·です",
+   "jp_show": "これは\\n 私の作りました\\n @[11]です",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_eb61c237e454",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "助けていただいた{1A}お礼です\\n{1A}受け取って{1A}いただけますか？\\n{1A}",
+   "jp_show": "助けていただいた お礼です\\n 受け取って いただけますか？\\n",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_fbf86e35e000",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "うっ{1B}{1A}ううう…\\n{1A}こ{1A}これも\\n{1A}気に入っては{1A}いただけませんか",
+   "jp_show": "うっ ううう…\\n こ これも\\n 気に入っては いただけませんか",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_e992c0c7d7d9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=168;lines<=1",
+   "jp": "申しわけありません\\n{1A}このジンタ{1A}未熟者ゆえ\\n{1A}これ以上の物は{1A}作れませぬ\\n{1E}何か{1A}お礼をと\\n{1A}思いましたのに…\\n{1A}誠に{1A}恥かしいことです\\n{1E}この上は{1A}ジンタにできますことは\\n{1A}あなたさまの\\n{1A}旅のご無事を{1A}祈るだけです\\n{1E}この{1A}かじやのジンタ\\n{1A}一生{1A}あなたさまの\\n{1A}ご恩は{1A}忘れません{1B}",
+   "jp_show": "申しわけありません\\n このジンタ 未熟者ゆえ\\n これ以上の物は 作れませぬ\\n{1E}何か お礼をと\\n 思いましたのに…\\n 誠に 恥かしいことです\\n{1E}この上は ジンタにできますことは\\n あなたさまの\\n 旅のご無事を 祈るだけです\\n{1E}この かじやのジンタ\\n 一生 あなたさまの\\n ご恩は 忘れません",
+   "legacy_len": 193
+  },
+  {
+   "unit_id": "u_5bfd42ec0727",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "うっ{1B}\\n{1A}そ{1A}そうですか…\\n{1A}気に入って{1A}いただけませんか？",
+   "jp_show": "うっ \\n そ そうですか…\\n 気に入って いただけませんか？",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_99e7a8ab6278",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=1",
+   "jp": "では{1A}すいませんが\\n{1A}ちょいと{1A}そのまま\\n{1A}お待ちください{1B}",
+   "jp_show": "では すいませんが\\n ちょいと そのまま\\n お待ちください",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_f53aeb6bb493",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=75;lines<=1",
+   "jp": "また{1A}後できて下さい\\n{1A}最高の技をもって\\n{1A}剣を鍛えておきましょう{1B}\\n{1E}では{1A}さっそく\\n{1A}とりかかりたいと{1A}思います\\n{1A}失礼します",
+   "jp_show": "また 後できて下さい\\n 最高の技をもって\\n 剣を鍛えておきましょう \\n{1E}では さっそく\\n とりかかりたいと 思います\\n 失礼します",
+   "legacy_len": 108
+  },
+  {
+   "unit_id": "u_ce8fa343084a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=17;lines<=3",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}\\n{1A}",
+   "jp_show": "ありがとう ございました \\n \\n",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_412cc4fcd85e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "それでは{1A}さっそく\\n{1A}修行に{1A}はげみたいと思います\\n{1A}これにて{1A}失礼いたします",
+   "jp_show": "それでは さっそく\\n 修行に はげみたいと思います\\n これにて 失礼いたします",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_356beed6899e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=3",
+   "jp": "グワーオ{1B}\\n{1A}ガルルッ{1A}ガルルル\\n{1A}",
+   "jp_show": "グワーオ \\n ガルルッ ガルルル\\n",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_4aa84edc4fbd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=1",
+   "jp": "う{1A}うわーっ{1B}\\n{1A}\\n{1A}\\n{1E}だ{1A}誰かーっ{1B}\\n{1A}誰か{1A}助けてくれーっ{1B}{1B}\\n{1A}",
+   "jp_show": "う うわーっ \\n \\n \\n{1E}だ 誰かーっ \\n 誰か 助けてくれーっ \\n",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_52442d02d6b7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "むさくるしい所で{1A}すみません\\n{1A}ここが{1A}私の仕事場です\\n{1A}これから{1A}一所懸命やりますぞ{1B}",
+   "jp_show": "むさくるしい所で すみません\\n ここが 私の仕事場です\\n これから 一所懸命やりますぞ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_12d4e0e39e42",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=143;lines<=1",
+   "jp": "こ{1A}これは\\n{1A}私の命の{1A}恩人どの{1B}\\n{1A}\\n{1E}その節は\\n{1A}ありがとう{1A}ございました\\n{1A}\\n{1E}せっかく{1A}助かった命です{1B}\\n{1A}\\n{1A}\\n{1E}このジンタ\\n{1A}世界一の{1A}かじやを目指して\\n{1A}がんばります{1B}\\n{1E}あなたさまも\\n{1A}どうぞ{1A}がんばって\\n{1A}旅の目的を{1A}果たしてください{1B}",
+   "jp_show": "こ これは\\n 私の命の 恩人どの \\n \\n{1E}その節は\\n ありがとう ございました\\n \\n{1E}せっかく 助かった命です \\n \\n \\n{1E}このジンタ\\n 世界一の かじやを目指して\\n がんばります \\n{1E}あなたさまも\\n どうぞ がんばって\\n 旅の目的を 果たしてください",
+   "legacy_len": 210
+  },
+  {
+   "unit_id": "u_23a1df8f4cdd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=1",
+   "jp": "こ{1A}これは\\n{1A}私の命の{1A}恩人どの{1B}\\n{1A}お待ちしておりましたぞ{1B}",
+   "jp_show": "こ これは\\n 私の命の 恩人どの \\n お待ちしておりましたぞ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_ebbff6f7048d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "これは\\n{1A}私の作りました\\n{1A}＠·11·です\\n{1E}どうぞ\\n{1A}お受取り下さい{1B}\\n{1A}",
+   "jp_show": "これは\\n 私の作りました\\n @[11]です\\n{1E}どうぞ\\n お受取り下さい \\n",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_bece7101e5bf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "また{1A}後できて下さい\\n{1A}最高の技をもって\\n{1A}剣を鍛えておきましょう{1B}",
+   "jp_show": "また 後できて下さい\\n 最高の技をもって\\n 剣を鍛えておきましょう",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_c9319e9a58ac",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=1",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}\\n{1A}\\n{1E}この{1A}かじやのジンタ\\n{1A}一生{1A}あなたさまの\\n{1A}ご恩は{1A}忘れません{1B}",
+   "jp_show": "ありがとう ございました \\n \\n \\n{1E}この かじやのジンタ\\n 一生 あなたさまの\\n ご恩は 忘れません",
+   "legacy_len": 82
+  }
+ ]
+}

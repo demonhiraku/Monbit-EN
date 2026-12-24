@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw005_b004_bank_016",
+ "source_batch": "b004_bank_016",
+ "scene": "bank_016",
+ "names": "アメリランド = Amerirand; カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; ベビードラゴン = Baby Dragon; チャイルドドラゴン = Child Dragon; ファイヤードラゴン = Fire Dragon; シードラゴン = Sea Dragon; スカイドラゴン = Sky Dragon; ドーラの実 = Dora Fruit (short: DoraFruit); ドラゴンの卵 = Dragon Egg (short: DragonEgg); 氷のテント = Ice Tent; ミルク = Milk; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "c70fc603d31b342c",
+ "rows": [
+  {
+   "unit_id": "u_bdf577645470",
+   "class": "markerless-plain",
+   "jp": "ロゾミグ今は{1A}つかえない",
+   "jp_show": "ロゾミグ今は つかえない",
+   "old_en": "Rozomig can't be used now",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "17",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  },
+  {
+   "unit_id": "u_9a6b9743df4e",
+   "class": "markerless-plain",
+   "jp": "印には{1A}古い文字がきざまれています\\nどれを{1A}見ますか？",
+   "jp_show": "印には 古い文字がきざまれています\\nどれを 見ますか？",
+   "old_en": "Old letters are carved on the seals.\\nWhich one will you look at?",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "39",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  },
+  {
+   "unit_id": "u_d3e1cd7e2d18",
+   "class": "markerless-plain",
+   "jp": "この輪は{1A}モンビットの大神官の証\\nモンビットの印を{1A}おさめる輪なり\\n·15·大陸の象徴たる{1A}·15·つの印をもって\\nモンビットの印は{1A}成されるものなり\\n印の力は{1A}ドラゴンを導くものなり\\n大神官の血をひきし者\\n印の輪を持つとき{1A}それに呼応して\\n北のほこらの{1A}扉は開かれよう",
+   "jp_show": "この輪は モンビットの大神官の証\\nモンビットの印を おさめる輪なり\\n[15]大陸の象徴たる [15]つの印をもって\\nモンビットの印は 成されるものなり\\n印の力は ドラゴンを導くものなり\\n大神官の血をひきし者\\n印の輪を持つとき それに呼応して\\n北のほこらの 扉は開かれよう",
+   "old_en": "This ring is proof of the Monbit Great Priest.\\nIt bears the Monbit seal.\\nWith the [15] seals, symbols of the [15] continents,\\nthe Monbit seal is made.\\nThe seal's power guides the dragon.\\nOne of the Great Priest's blood,\\nholding the ring of seals, shall find\\nthat the northern shrine's door opens in answer.",
+   "constraints": "max_slot=159",
+   "fit": {
+    "src": "159",
+    "enc_bytes": "200",
+    "overflow_bytes": "41",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "17",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=159"
+   }
+  },
+  {
+   "unit_id": "u_3a815c677d54",
+   "class": "markerless-plain",
+   "jp": "ユーアの印は{1A}ユーアランドの象徴\\n天の恵たる{1A}光を守る神を\\nあらわすものなり\\nユーアの印の力を{1A}祭だんにて使う時\\nドラゴンの卵は割れ{1A}その姿を\\n地上に現わそう",
+   "jp_show": "ユーアの印は ユーアランドの象徴\\n天の恵たる 光を守る神を\\nあらわすものなり\\nユーアの印の力を 祭だんにて使う時\\nドラゴンの卵は割れ その姿を\\n地上に現わそう",
+   "old_en": "Yua's seal is the symbol of Yourland.\\nIt represents the god who guards light,\\nheaven's blessing.\\nWhen the power of Yua's seal is used at the altar,\\nthe dragon's egg will break and its form\\nwill appear on the earth.",
+   "constraints": "max_slot=99",
+   "fit": {
+    "src": "99",
+    "enc_bytes": "142",
+    "overflow_bytes": "43",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "12",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=99"
+   }
+  },
+  {
+   "unit_id": "u_a59d74fd307f",
+   "class": "markerless-plain",
+   "jp": "カリアの印は{1A}カリアランドの象徴\\n緑の大地を守る神を\\nあらわすものなり\\n大神官が{1A}カリアの印の力を使う時\\nベビードラゴンは{1A}進化し\\nチャイルドドラゴンとなろう",
+   "jp_show": "カリアの印は カリアランドの象徴\\n緑の大地を守る神を\\nあらわすものなり\\n大神官が カリアの印の力を使う時\\nベビードラゴンは 進化し\\nチャイルドドラゴンとなろう",
+   "old_en": "Karia's seal is the symbol of Karialand.\\nIt represents the god who guards the green earth.\\nWhen the Great Priest uses Karia's seal's power,\\nthe Baby Dragon will evolve\\ninto a Child Dragon.",
+   "constraints": "max_slot=97",
+   "fit": {
+    "src": "97",
+    "enc_bytes": "125",
+    "overflow_bytes": "28",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=97"
+   }
+  },
+  {
+   "unit_id": "u_84ac781eda26",
+   "class": "markerless-plain",
+   "jp": "シーアの印は{1A}シーアランドの象徴\\n清らかなる水を守る神を\\nあらわすものなり\\n大神官が{1A}シーアの印の力を使う時\\nチャイルドドラゴンは{1A}進化し\\nシードラゴンとなろう",
+   "jp_show": "シーアの印は シーアランドの象徴\\n清らかなる水を守る神を\\nあらわすものなり\\n大神官が シーアの印の力を使う時\\nチャイルドドラゴンは 進化し\\nシードラゴンとなろう",
+   "old_en": "Shia's seal is the symbol of Sealand.\\nIt represents the god who guards the pure water.\\nWhen the Great Priest uses the power of Shia's seal,\\nthe Child Dragon will evolve\\ninto a Sea Dragon.",
+   "constraints": "max_slot=97",
+   "fit": {
+    "src": "97",
+    "enc_bytes": "123",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=97"
+   }
+  },
+  {
+   "unit_id": "u_97a4776cfd1f",
+   "class": "markerless-plain",
+   "jp": "アメリの印は{1A}アメリランドの象徴\\n大自然の温もりを守る神を\\nあらわすものなり\\n大神官が{1A}アメリの印の力を使う時\\nシードラゴンは{1A}進化し\\nファイヤードラゴンとなろう",
+   "jp_show": "アメリの印は アメリランドの象徴\\n大自然の温もりを守る神を\\nあらわすものなり\\n大神官が アメリの印の力を使う時\\nシードラゴンは 進化し\\nファイヤードラゴンとなろう",
+   "old_en": "Ameri's seal is the symbol of Amerirand.\\nIt represents the god who guards nature's warmth.\\nWhen the Great Priest uses Ameri's seal's power,\\nthe Sea Dragon evolves\\ninto a Fire Dragon.",
+   "constraints": "max_slot=100",
+   "fit": {
+    "src": "100",
+    "enc_bytes": "123",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=100"
+   }
+  },
+  {
+   "unit_id": "u_1397f5050578",
+   "class": "markerless-plain",
+   "jp": "む官が{1A}オースの印の力を使う時\\nファイヤードラゴンは{1A}進化し\\n大なる{1A}スカイドラゴンとなろう{1B}",
+   "jp_show": "む官が オースの印の力を使う時\\nファイヤードラゴンは 進化し\\n大なる スカイドラゴンとなろう",
+   "old_en": "When the Great Priest uses the Aus's seal's power,\\nthe Fire Dragon will evolve\\ninto the great Sky Dragon.",
+   "constraints": "max_slot=55",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "68",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55"
+   }
+  }
+ ]
+}

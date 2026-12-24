@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw069_b043_bank_034",
+ "fingerprint": "d9ebf837f9656b3a",
+ "units": {
+  "u_da8b010d0fca": {
+   "old": "What shall we store for you?",
+   "new": "What will you store here?",
+   "round": 1
+  },
+  "u_05bd0173b72a": {
+   "old": "Customer, it seems you can't\\n carry any more money than that...",
+   "new": "Customer, it seems you can't\\n hold any more money...",
+   "round": 1
+  },
+  "u_b79c9f0b2fc3": {
+   "old": "What will you leave with us?",
+   "new": "What'll you deposit?",
+   "round": 2
+  },
+  "u_08361a3468d4": {
+   "old": "How much\\n shall we store for you?",
+   "new": "How much\\n shall we keep?",
+   "round": 2
+  },
+  "u_96ede7176f75": {
+   "old": "Here you go.",
+   "new": "Go ahead.",
+   "round": 2
+  },
+  "u_c9a3535b2ea7": {
+   "old": "Then we've certainly taken it into our care.",
+   "new": "We've surely got it now.",
+   "round": 2
+  },
+  "u_4b4de34a1e3a": {
+   "old": "Customer,\\n you don't have enough money.",
+   "new": "Customer,\\n you need cash.",
+   "round": 2
+  },
+  "u_5f16e388c4c8": {
+   "old": "Sorry, the storehouse is full,\\n so we can't take it.",
+   "new": "Sorry, storage's full;\\n it won't fit.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

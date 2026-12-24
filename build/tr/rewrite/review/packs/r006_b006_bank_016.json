@@ -1,0 +1,160 @@
+{
+ "batch_id": "r006_b006_bank_016",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_f60eb9a6f80e",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近い敵·11·匹に{1A}·12··15··10·ポイント前後\\n遠くの敵全員に{1A}·11··12··15·ポイント前後の\\n＠·12·貫光の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近い敵[11]匹に [12][15][10]ポイント前後\\n遠くの敵全員に [11][12][15]ポイント前後の\\n@[12]貫光の魔法",
+   "en": "<@[10]> MP @[11]\\nHits [11] near foe for about [12][15][10],\\nall far foes for about [11][12][15].\\n@[12] Piercing Light"
+  },
+  {
+   "unit_id": "u_e554ae7359b6",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近くの全敵に{1A}·18··15·ポイント前後の\\n＠·12·真空斬りの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近くの全敵に [18][15]ポイント前後の\\n@[12]真空斬りの魔法",
+   "en": "<@[10]> MP @[11]\\nHits near foes for ~[18][15].\\n@[12] Vacuum Slash"
+  },
+  {
+   "unit_id": "u_ed7c0cfbca1a",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近くの全敵に{1A}·11··13··15·ポイント前後の\\n＠·12·真空斬りの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近くの全敵に [11][13][15]ポイント前後の\\n@[12]真空斬りの魔法",
+   "en": "<@[10]> MP @[11]\\nHits near foes for ~[11][13][15].\\n@[12] Vacuum Slash"
+  },
+  {
+   "unit_id": "u_2e1b1701d8b7",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n遠くにいて{1A}近づく気配のない\\n敵·11·匹を{1A}近くへおびき寄せる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n遠くにいて 近づく気配のない\\n敵[11]匹を 近くへおびき寄せる魔法",
+   "en": "<@[10]> MP @[11]\\nLures [11] far foe that keeps\\nits distance."
+  },
+  {
+   "unit_id": "u_3eb3e906fe99",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n横一列の敵を{1A}防御力を\\n半分に{1A}下げてしまう魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n横一列の敵を 防御力を\\n半分に 下げてしまう魔法",
+   "en": "<@[10]> MP @[11]\\nCuts the defense of a row of enemies in half."
+  },
+  {
+   "unit_id": "u_1ad39575a97d",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近くの全敵に{1A}·11··19··10·ポイント前後の\\n＠·12·真空斬りの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近くの全敵に [11][19][10]ポイント前後の\\n@[12]真空斬りの魔法",
+   "en": "<@[10]> MP @[11]\\nHits near foes for ~[11][19][10].\\n@[12] Vacuum Slash"
+  },
+  {
+   "unit_id": "u_1afd2d66b2c4",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n塔の中や洞くつの奥から{1A}仲間全員で\\n一瞬にして{1A}外へ脱出できる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n塔の中や洞くつの奥から 仲間全員で\\n一瞬にして 外へ脱出できる魔法",
+   "en": "<@[10]> MP @[11]\\nAll allies escape a tower or\\ndeep cave in an instant."
+  },
+  {
+   "unit_id": "u_d0f533bc1297",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n·11·人のＨＰを{1A}·11··18··10·ポイント\\n回復する魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n[11]人のＨＰを [11][18][10]ポイント\\n回復する魔法",
+   "en": "<@[10]> MP @[11]\\nHeals [11] person's HP by [11][18][10]."
+  },
+  {
+   "unit_id": "u_5b7525babbcd",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n仲間全員のＨＰを{1A}·12··10··10·ポイント\\n回復する魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n仲間全員のＨＰを [12][10][10]ポイント\\n回復する魔法",
+   "en": "<@[10]> MP @[11]\\nRestores all allies' HP by [12][10][10]."
+  },
+  {
+   "unit_id": "u_be723847d78f",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n仲間全員のＨＰを{1A}全回復する魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n仲間全員のＨＰを 全回復する魔法",
+   "en": "<@[10]> MP @[11]\\nFully restores all allies' HP."
+  },
+  {
+   "unit_id": "u_c19c62cae3fd",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n息絶えてしまった仲間·11·人を\\nＨＰ半分回復で{1A}復活させる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n息絶えてしまった仲間[11]人を\\nＨＰ半分回復で 復活させる魔法",
+   "en": "<@[10]> MP @[11]\\nRevives [11] fallen ally with half HP."
+  },
+  {
+   "unit_id": "u_aff710b1075b",
+   "class": "fullscan-candidate",
+   "jp": "＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n息絶えてしまった仲間·11·人を\\nＨＰ全回復で{1A}復活させる魔法",
+   "jp_show": "@[10]〉 消費ＭＰ @[11]\\n息絶えてしまった仲間[11]人を\\nＨＰ全回復で 復活させる魔法",
+   "en": "@[10]> MP @[11]\\nRevives [11] fallen ally with full HP."
+  },
+  {
+   "unit_id": "u_bf06e3c5d44b",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵にかけられた\\n魔法や能力の効力を{1A}消し去る魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵にかけられた\\n魔法や能力の効力を 消し去る魔法",
+   "en": "<@[10]> MP @[11]\\nErases the effects of magic and abilities cast on foes."
+  },
+  {
+   "unit_id": "u_455838b650cc",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n毒に犯された体から\\n毒素を消し去り{1A}治してしまう魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n毒に犯された体から\\n毒素を消し去り 治してしまう魔法",
+   "en": "<@[10]> MP @[11]\\nRemoves the poison from a poisoned body and cures it."
+  },
+  {
+   "unit_id": "u_cd50c8db8cf3",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵のＨＰを奪い取り{1A}その分だけ\\n自分のＨＰを{1A}回復できる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵のＨＰを奪い取り その分だけ\\n自分のＨＰを 回復できる魔法",
+   "en": "<@[10]> MP @[11]\\nSteals enemy HP to restore\\nyour own by that much."
+  },
+  {
+   "unit_id": "u_8617f7fee127",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n戦いの間{1A}仲間·11·人の攻撃力を\\n·12·倍に高める魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n戦いの間 仲間[11]人の攻撃力を\\n[12]倍に高める魔法",
+   "en": "<@[10]> MP @[11]\\nRaises [11] ally's attack [12]x for the battle."
+  },
+  {
+   "unit_id": "u_c206c4cca9e5",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n自分の持つＭＰの半分までを\\n仲間に分け与える魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n自分の持つＭＰの半分までを\\n仲間に分け与える魔法",
+   "en": "<@[10]> MP @[11]\\nGives an ally up to half of your own MP."
+  },
+  {
+   "unit_id": "u_6d41ac412748",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵のＭＰを奪い取り{1A}その分だけ\\n自分のＭＰを{1A}回復できる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵のＭＰを奪い取り その分だけ\\n自分のＭＰを 回復できる魔法",
+   "en": "<@[10]> MP @[11]\\nSteals enemy MP to restore\\nyour own by that much."
+  },
+  {
+   "unit_id": "u_6dc0b8fd9c29",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n·11·人の体を{1A}光のミラーが包み{1A}敵の\\n魔法攻撃をそのまま{1A}はね返す魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n[11]人の体を 光のミラーが包み 敵の\\n魔法攻撃をそのまま はね返す魔法",
+   "en": "<@[10]> MP @[11]\\nWraps [11] person in a mirror\\nthat reflects enemy magic."
+  },
+  {
+   "unit_id": "u_32a314c718e0",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵の魔法攻撃から{1A}仲間全員を守る\\nシャボンを作り出す魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵の魔法攻撃から 仲間全員を守る\\nシャボンを作り出す魔法",
+   "en": "<@[10]> MP @[11]\\nMakes a bubble that shields all allies from enemy magic."
+  },
+  {
+   "unit_id": "u_cc736a37a0b6",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵の攻撃から{1A}仲間全員を守る\\n見えない壁を{1A}作り出す魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵の攻撃から 仲間全員を守る\\n見えない壁を 作り出す魔法",
+   "en": "<@[10]> MP @[11]\\nUnseen wall that shields\\nall allies from attack."
+  },
+  {
+   "unit_id": "u_a810dbb5c3b4",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n魔法を使う敵たちの持つ{1A}魔力を\\nすべて{1A}封じてしまう魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n魔法を使う敵たちの持つ 魔力を\\nすべて 封じてしまう魔法",
+   "en": "<@[10]> MP @[11]\\nSeals all the magic power of foes who use magic."
+  }
+ ]
+}

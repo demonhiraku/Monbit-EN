@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw336_b194_bank_158",
+ "fingerprint": "772b5b212975d5a2",
+ "units": {
+  "u_ec4f7d7eaa66": {
+   "old": "@M, sir.\\n Harden the lava on the right?\\n",
+   "new": "@M, sir.\\nHarden the right lava?\\n",
+   "round": 1
+  },
+  "u_49ee96551590": {
+   "old": "@M, sir.\\n Harden the lava on the left?\\n",
+   "new": "@M, sir.\\nHarden the left lava?\\n",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

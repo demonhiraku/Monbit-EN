@@ -1,0 +1,23 @@
+{
+ "batch_id": "b101_bank_075",
+ "ok": true,
+ "units": {
+  "u_7af4d614d862": {
+   "faithful": "Oh! The Holy Fire Lamp... Are you saying you actually defeated the rumored Gozamic?",
+   "final": "Oh! The Holy Fire Lamp...\\nYou mean you defeated the rumored Gozamic?"
+  },
+  "u_c233bdddeb38": {
+   "faithful": "This is amazing! A most reliable person has come. Now, please come through.",
+   "final": "Amazing! A most reliable one has come.\\nNow, please come in."
+  },
+  "u_fcc937cb3180": {
+   "faithful": "Good day to you. Please come to Tara Village anytime.",
+   "final": "Good day. Please visit Tara Village anytime."
+  },
+  "u_ee554491d2a3": {
+   "faithful": "Hm? An unfamiliar face. Are you a comrade of Gozamic, the monster of the western tower of Maranze Village?\\n{1E}If not... then what do you say? Bring the Holy Fire Lamp as proof and show it to me.\\n{1E}Otherwise, I cannot let you into Tara Village.",
+   "final": "Hm? You're not from here.\\nAre you with Gozamic, the monster in the western tower of Maranze Village?\\n{1E}If not... then prove it. Bring me the Holy Fire Lamp and show it.\\n{1E}Otherwise, I can't let you into Tara Village."
+  }
+ },
+ "bad": {}
+}

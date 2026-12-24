@@ -1,0 +1,147 @@
+1	The Great Priest of the Monbit tribe is the final hope that will save us!	OK
+2	Eh! You are Monbit! What a joyful thing this is! Please protect us!	OK
+3	My grandfather, you see, has been serving as the guardian of the ruins for generations.	OK
+4	Thanks to that, this village also everyone lives in peace!	WRONG	high	Our English changes 'Thanks to that' to 'Thanks to you'. It also adds 'now' which is not in the Japanese.	Thanks to that, everyone in this village lives in peace!
+5	That guy Ero, the Evil King, vanished once the light returned! That guy, he must be bad at light!	OK
+6	Ugh, I was defeated by the [10] Fortress... The village is a mess.	OK
+7	Did you go to Marl's village in the west? They say Monbit's ruins are there!	OK
+8	Damn. In the fortress of the giant pieces... was that the castle of Evil King Ero! For us, it is completely out of reach!	WRONG	high	Our English changes 'fortress of the giant pieces' to 'giant Koma Fortress'. The reference implies the fortress is made of pieces, while our English treats 'Koma' as a proper name.	Damn, the fortress of giant pieces... So that was Evil King Ero's castle. We don't stand a chance.
+9	Moo moo!	OK
+10	What a thing. The village is a mess. The cows have also run away.	MISSING	high	Our English changes 'The cows have also run away' to 'The village is ruined!', which replaces a specific detail about the livestock with a more general description of the village's state. The reference includes 'What a thing' (an exclamation of dismay), which our English captures as 'What a mess!'.	What a mess! The village is ruined, and the cows have fled.
+11	Ouch, ouchie! My leg got hit.	OK
+12	Ugh, my house was destroyed by the Koma Fortress.	OK
+13	Do you know about the lotus pond? If you go west from here, there is Marl's village, so ask there.	OK
+14	From now on, you can live peacefully. But when I think of the world, I become sad.	WRONG	high	Our English changes 'you' to 'we'.	Now you can live without worry. But thinking of the world makes me sad.
+15	Everyone worked hard and made the village reconstruct! Shops were also made!	MISSING	low	Our English changes 'Shops were also made' (plural) to 'a shop' (singular).	We even got shops now.
+16	My house's cow, well, it produces milk, it is. It is delicious milk, this is!	OK
+17	The town that I finally built with people of various races... Oh, what a thing!	WRONG	high	Our English changes 'finally built' to 'worked so hard to build'. It also changes 'what a thing' (an exclamation of shock/disbelief) to 'how awful' (a specific negative emotion).	The town we finally built with all the races... Oh, what a disaster!
+18	It was scary—the monsters came and destroyed the town!	OK
+19	Eh <8540?><855E?> Are you a person of the Monbit tribe? Yay <8540?><8540?> Quickly raise the dragon and surely make it a peaceful world <8540?><8540?>	OK
+20	Damn it! If only the Monbit and the dragon were here...	OK
+21	Then, even if the town wasn't destroyed by that Evil King Ero... Right! You think so too, don't you?	WRONG	high	Our English changes 'wasn't destroyed' (passive/state) to 'couldn't have wrecked' (possibility/ability). The Japanese '壊されなくたって' is a concessive form ('even if it wasn't destroyed'), whereas 'couldn't have' implies a lack of ability or opportunity.	Even if that Evil King Ero didn't destroy the town... Right? You think so too, don't you?
+22	@M received @[11]	OK
+23	@[10] joined the travel companions!	OK
+24	Beep! Beep beep!	WRONG	high	Our English uses 'Pee' and 'Pi' instead of 'Beep'.	Beep! Beep beep!
+25	@[10] used a psychic wave! The stone tablet is chipped!	OK
+26	The Stone Idols are the guardian gods of each country, and moreover, my Stone Idol is the guardian god of light that illuminates the entire world. Again, so that it will not be stolen, everyone will cooperate and firmly protect the Stone Idol!	MISSING	high	Our English omits the final sentence regarding cooperating with everyone to firmly protect the Stone Idol from being stolen again.	Each Stone Idol guards its land. Mine is the guardian of light for the whole world. Let's work together to keep it safe from being stolen again!
+27	However @M is dead.	OK
+28	@Q cannot use the Great Priest's Sword.	OK
+29	Gee... Gihihihii... It's this way!	OK
+30	Inside the treasure chest, @[11] was inside.	OK
+31	Inside the treasure chest, @[11] gold was inside.	OK
+32	@[10] obtained @[11] gold.	OK
+33	Gihihixi... Sorry, but I'm going to let myself steal your egg! After all, our queen is the type who loves eggs. Gihi, gihihixixix.	OK
+34	What... @M had their precious @[11] stolen.	OK
+35	Your opponent is this me.	OK
+36	@M took the Dragon Egg back from Quinant.	OK
+37	Inside the egg, @[11] was inside.	OK
+38	In the treasure chest, @[11] gold was inside.	OK
+39	In the treasure chest, @[11] was inside!	OK
+40	@[10] used a psychic wave!	OK
+41	@[10] spat poison!	OK
+42	I have heard from Taury. Thank you very much! Please travel safely!	OK
+43	I also used to travel before, but I got scared and quit. You are admirable, even though you are a girl!	OK
+44	To the northwest, there is a large valley. Beyond that, there is an eerie cave!	OK
+45	Oh oh! That is @[11], isn't it. Ah, how should I give thanks to God? Lord @M, thank you very much truly...	MISSING	low	Our English leaves out 'Lord' before @M and the final 'thank you very much truly' (ほんとにどうも).	O-oh, it's @[11]. How can I thank the gods? Lord @M, thank you so much...
+46	@M handed @[11] to Taury.	OK
+47	Thank you very much. I will give this medicine to the villagers immediately!	OK
+48	Thank you very much for helping Village Head Taury! By the way, was the medicine for healing the villagers found?	OK
+49	In the ruins of the Monbit tribe, there might be medicine that can cure villagers, is that right?	OK
+50	I was watching big sister and I ended up wanting the rabbit doll!	OK
+51	I was watching you, big brother, and I ended up wanting a rabbit doll!	OK
+52	Big brother saved us, right! Our village! Thank you. But, you know, over toward the west, they say there is a much scarier guy. Apparently, he's the one who stole the stone statue!	NAME	low	Our English changes 'stone statue' to 'Stone Idol'. The Japanese 'せきぞう' (sekizou) literally means 'stone statue'.	They say he stole the stone statue.
+53	For the sake of Evil King Redda, Karialand has completely become a wasteland... The Stone Idol of the guardian deity was stolen, and they could not suppress the great eruption of Karial's mountain! Evil ones also came to the village... Our family somehow managed to escape and was able to hide.	OK
+54	I heard from Taury! It was a person from Monbit! Hurry and save everyone!	OK
+55	Don't surprise me! I thought Bama had come again and been found! If Monbit and the others were here... they would have helped the villagers who became unable to move!	WRONG	high	Our English says 'found us' while the Japanese says 'thought [Bama] was found' (passive). Our English says 'the Monbit' (plural/group) while the Japanese says 'Monbit and the others'. Our English says 'can't move' (present state) while the Japanese says 'became unable to move' (past state/result of an event).	Don't scare me! I thought Bama came back and was found. If only Monbit and the others were here... they'd have helped the villagers who were paralyzed!
+56	@M received @[11]	OK
+57	@M's inventory is full and cannot receive @[11].	OK
+58	Ehehe, I had my father turn this basement into a children's room!	OK
+59	Big Vigor Moss. If used on an injured body, it restores [17][10] points of stamina. Medicine Moss.	OK
+60	Copper Shield. When equipped, defense power rises by [11][17] points.	OK
+61	To raise the level, @[10] must continue to accumulate @[11] more experience points!	OK
+62	We are the Talb tribe. Welcome to Riska's village, traveler!	OK
+63	Oh! This is this Great Priest thank you very much Karialand was saved!	OK
+64	Moreover, that the dragon also lived, even the people who were in despair will all become animated! The mark of Karia for the purpose of evolving the dragon, it seems that Evil King Redda is hiding it! Great Priest of Monbit, I beg of you, please raise a magnificent dragon and defeat Evil Emperor Gheel!	OK
+65	Do you scold @D?	OK
+66	@M scolded @D! @D started crying!	OK
+67	However, @[10] has a full inventory and cannot receive @[11].	OK
+68	I see. It doesn't matter particularly, though. Well, for children, being healthy is the best! Take care, it is a journey!	OK
+69	Are you going toward Redda's castle? It might be unnecessary, but is your equipment properly set? You should be careful of the ones who attack from a distance!	WRONG	low	Our English changes 'It might be unnecessary' to 'Maybe it's none of my business'.	Heading for Redda's castle? It might be unnecessary, but is your equipment in order? Best be careful of foes that attack from far away.
+70	You saved Karialand, didn't you! Thank you very much!	OK
+71	In this village, you see, by using the broken mushrooms, they drove away the monsters!	WRONG	high	Our English changes the subject from 'they' to 'we'. It also uses 'Burst Shroom' instead of 'broken mushrooms'.	In this village, they used Burst Shroom to drive away the monsters!
+72	Hmm, it's a pity, but...	OK
+73	Pacifier (pacifier) a tool that can suppress the Baby Dragon's cry longer than milk.	OK
+74	If you throw Burst Shroom at the army of evil, it will burst and deal damage.	OK
+75	Iron Axe when equipping attack power [13][12] points go up	OK
+76	Equipping Sturdy Cloak increases speed by [11][18] points.	OK
+77	We are called the Toijin. And this is Sania's village. The Stone Idol's area is the east side of the village.	OK
+78	As long as the Stone Idol of the guardian deity is watching over us in the shrine, the land of this country is safe!	OK
+79	The area in front of the cave in the west has become a huge valley! You cannot cross it unless you set up a rope.	WRONG	high	Our English says the opposite of the Japanese regarding the rope. The Japanese says you 'cannot cross unless you set up a rope' (渡れないよ), while our English says 'You can cross without a rope or something.'	You need a rope to cross the valley in front of the western cave.
+80	If you go east, it's Riska's village. From there, to the south, what, it's the Evil King Redda's castle!	WRONG	high	Our English says 'north' while the Japanese and reference say 'south'.	Go east to Riska's village. From there, south is the Evil King Redda's castle!
+81	Lure Powder. Powder that produces a scent that monsters like. It lures monsters from far away to nearby.	OK
+82	@M's speed increased by [11].	OK
+83	@Q's speed increased by [11].	OK
+84	@D's speed increased by [11].	OK
+85	The alchemist Toby-san is the treasure of Kabaro's village. All the villagers respect him!	OK
+86	Thank you very much for helping Toby, the village's treasure!	WRONG	high	Our English changes 'helping' to 'saving'. It also changes 'the village's treasure' to 'our treasure'.	Thank you for helping Toby, the village's treasure!
+87	It is a disaster! It is a disaster! The alchemy master Toby who lives in the village was taken away to the cave in the west. Toby was trying to make the powder that solidifies the flowing lava. Ah, what should I do, what should I do!	OK
+88	If it were the house of the alchemist Toby-chama, it would be the second floor of the tool shop.	OK
+89	Thank you very much. Thanks to you, it seems I will be able to live a little longer!	OK
+90	Oh, you are!	OK
+91	You are the same Monbit person as @M! I am a person named Toby, and I have been very much in your care, @M.	OK
+92	This is welcome, Lord @M! Thank you for coming to visit, it is good that you are well.	OK
+93	Understand?	WRONG	high	Our English changes the meaning from a question of comprehension ('Understand?') to a question of intent or permission ('Shall I?').	Understand?
+94	Hi, big brother! The Milk I received from big brother was very delicious!	OK
+95	Older brother, older brother! I, outside, picked this up. Something is written in characters, but... it is difficult and I don't understand. It looks like a letter, but... it's like a spell...	OK
+96	Yes, then I will give you this! As for me, I love Milk very much.	OK
+97	@[10] received @[11].	OK
+98	Ah! That's unfair! Big brother, you don't have Milk!	OK
+99	If you bring Milk to me, I will exchange it with you anytime! I really love Milk.	OK
+100	Tch, that's a shame—I really love Milk...	WRONG	high	Our English adds the word 'too' at the end, which is not present in the Japanese or the reference.	Cheh, too bad. I really love Milk...
+101	Are you a traveler? Look at the state of this Karialand! It is a terrible thing... That Evil Emperor Gheel's subordinate, the guy called Evil King Redda, came here and did it like this!	OK
+102	Welcome to Arji's village, traveler! This is the village where the Kolbok people live!	OK
+103	It's hot— It's hot— Thanks to the volcano, it's hot and I can't take it! Right?	OK
+104	Mokkoro's village is apparently suffering a terrible fate because of an evil person named Bama. It seems Bama took the village head away to the cave where he lives. Even if we want to save him, for us...	MISSING	high	Our English leaves out 'apparently' (らしい) for both the suffering and the kidnapping. It also omits the final fragment 'Even if we want to save him, for us...' (助けてやりたくても とても わしらにはなぁ…).	Mokkoro Village is apparently suffering because of an evil one named Bama. Bama took the village chief to his cave. We'd love to help, but...
+105	Among the evil ones, there are also those who are in the distance and attack; if you are going to travel, it would be better for you to carry weapons with more power against distant enemies.	OK
+106	Did you come from Yourland? My, how wonderful! I have heard it is a country where the holy light shines!	OK
+107	The guy called Bama who is in the northern cave is said to be able to turn people into stone! It's scary.	OK
+108	What brave and splendid people they are. It is just as if they are of the legendary Monbit!	WRONG	high	Our English changes the subject from 'they' to 'you'.	What brave, splendid people they are! Just like the legendary Monbit.
+109	The person who saved our town is a very brave person!	OK
+110	It was your courage that saved our town! Please do not lose that courage!	OK
+111	Wow! Big sister's ears are long and fluffy and very cute, aren't they!	WRONG	high	Our English changes 'Big sister's' to 'your'.	Wow, your big sister's ears are long and fluffy and really cute!
+112	Preparations are complete. Now, I shall also go with you. Now, let us defeat Evil King Redda!	OK
+113	The alchemy master Toby has joined the party again!	OK
+114	It is said that [10]..[19] set out on a journey in order to defeat Evil Emperor Gheel... Oh... Is the one who is together a dragon? Could it be Monbit's Great Priest! This is rude, I apologize. Please take care and travel.	OK
+115	Equipping Great Hammer increases attack power by [13][16] points.	OK
+116	@[11] has a lot of items.	WRONG	high	Our English changes 'has a lot of items' to 'your bag is full'. It also changes the subject from @[11] having items to @[11]'s bag being full.	@[11] has a lot of items.
+117	Sell one of them or discard it and come again.	OK
+118	It is said that by the Great Priest of the Monbit tribe using the seal, the dragon will evolve!	OK
+119	Are you a traveler? Sorry, but it seems it is impossible to go beyond the fissure for the time being!	OK
+120	Excuse me! Please move!	OK
+121	Bukii! What is that guy... How dare you grow horns! O-sh! Fight me!	WRONG	high	Our English changes 'How dare you grow horns!' (an expression of indignation/scolding) to 'Growing horns so cheekily!' (a descriptive observation). It also changes 'O-sh!' (a battle cry/exclamation) to 'All right!' (an agreement/readiness).	Bwee! What is that...? How dare you grow horns! O-sh! Fight me!
+122	Tomohon joined @M's party.	OK
+123	I beg of you, Monbit-san! Please feed a lot of Dora Fruit to the dragon! And then, raise it into a much, much bigger and stronger dragon and defeat the evil Gheel ones!	OK
+124	Eh! How pitiful. Was the dragon after all sick? Please cure it quickly.	OK
+125	Look, look, the dragon seems a little lacking in energy. Is it not sick?	OK
+126	Our village's village head is very knowledgeable. I also must study more.	OK
+127	Geget... Naana-chan said that you are the prince! ? No way, that's impossible!	OK
+128	They built a sturdy fence around the village so that the evil guys couldn't come in! How is it? It's cool, right! ...Oh? If you don't laugh, I will be very sad...	WRONG	high	Our English says 'can get in' while the Japanese says 'couldn't come in' (opposite meaning). Our English says 'If you won't take it' while the Japanese says 'If you don't laugh' (different action). Our English says 'I put' while the Japanese is 'They built' (subject change).	They built a sturdy fence around the village so the evil ones couldn't get in! Cool, right? ...Oh? If you don't laugh, I'll be so sad...
+129	and defense power increases by [11][17] points	OK
+130	Iron Shield. When equipped, defense power increases by [12][17] points.	OK
+131	The elder gave Drashin Herb to @D! @D's illness was cured! @D became healthy!	OK
+132	Certainly, the save spell is	OK
+133	Oh, and you are of the Monbit...! You have often come to the ruins. Is Lord @M well?	MISSING	low	Our English changes 'often come' to 'Good of you to visit' (changing frequency to a polite expression). It also omits 'Lord' before @M.	Oh, you're a Monbit...! You've visited the ruins often. Is Lord @M well?
+134	Ah, this is @M-sama. I apologize for that time. Please feel free to stop by anytime.	OK
+135	Who is it! Hm? You are... the Monbit of the Monbit tribe, @M-sama, who helped Taury-san!	OK
+136	Ah, this was rude of me. Because of my old age, please forgive me... Now, please pass through!	OK
+137	@[10] used a念波!	OK
+138	Then, the stairs appeared!	OK
+139	@[10] used nenha! Then, mysteriously, letters floated out on the stone tablet! O thou who hast come to Monbit's holy altar! If thou hast ability, try using ability again at the altar. If thou art one who stands at the altar with a heart of love in order to save people, the entrance shall be opened by ability.	OK
+140	@[10] used a psychic wave! Inside the statue was empty!	OK
+141	@[10] put @[11] into @[12]'s tool bag.	WRONG	high	Our English uses 'got' (which can mean 'obtained' or 'placed') instead of 'put' (the action of placing). The Japanese '手に入れた' (te ni ireta) literally means 'obtained' or 'acquired', while the reference translation 'put' actually contradicts the Japanese verb. However, 'got' is slightly ambiguous compared to 'put'.	@[10] got @[11] for @[12]'s tool bag.
+142	I think you have seen it, but this Karialand is in a very terrible state with volcanoes and lava.	OK
+143	That it became like this is also the deed of the evil one, Evil King Redda.	OK
+144	I also have a little bit of skill in my arms. Please let me join your party!	OK
+145	And you must defeat the Evil King Redda and save Karialand... Now, let's go together!	OK
+146	The alchemist Toby joined the travel companions.	OK
+147	Stop it—! Please help me—!	OK

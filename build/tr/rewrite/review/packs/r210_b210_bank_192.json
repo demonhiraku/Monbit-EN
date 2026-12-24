@@ -1,0 +1,160 @@
+{
+ "batch_id": "r210_b210_bank_192",
+ "names": "当たり券 = Winning Ticket (short: WinTix)",
+ "rows": [
+  {
+   "unit_id": "u_1be9e4c4355f",
+   "class": "dialogue",
+   "jp": "·11·等を{1A}当てれば\\n{1A}すてきな品物と{1A}交換できる\\n{1A}当たり券を{1A}さしあげますよ{1B}\\n{1E}さあ{1A}さあ\\n{1A}レースも{1A}今や最高潮だ{1B}\\n{1A}券·11·枚{1A}·11··10··10·ゴールドだよ{1B}",
+   "jp_show": "[11]等を 当てれば\\n すてきな品物と 交換できる\\n 当たり券を さしあげますよ \\n{1E}さあ さあ\\n レースも 今や最高潮だ \\n 券[11]枚 [11][10][10]ゴールドだよ",
+   "en": "Guess [11] or better and I'll give you a winning ticket\\nyou can trade for a lovely item.\\n{1E}Come one, come all! The race is at its peak!\\nA ticket is [11] for [11][10][10] gold!"
+  },
+  {
+   "unit_id": "u_e25b6fbe73d8",
+   "class": "dialogue",
+   "jp": "どうだね\\n{1A}お客さんも{1A}券を買うかね？\\n{1A}",
+   "jp_show": "どうだね\\n お客さんも 券を買うかね？\\n",
+   "en": "How about it?\\nWill you buy a ticket too, sir?"
+  },
+  {
+   "unit_id": "u_502daa198ab3",
+   "class": "dialogue",
+   "jp": "そうかね\\n{1A}遊びたくなったら\\n{1A}また{1A}来なさいな{1B}",
+   "jp_show": "そうかね\\n 遊びたくなったら\\n また 来なさいな",
+   "en": "I see.\\nIf you want to play,\\ncome again."
+  },
+  {
+   "unit_id": "u_93379d00646a",
+   "class": "dialogue",
+   "jp": "だめ{1A}だめ{1A}お客さん\\n{1A}券は{1A}·11··10··10·ゴールドだよ{1B}\\n{1A}お金を{1A}持ってからおいでよ{1B}",
+   "jp_show": "だめ だめ お客さん\\n 券は [11][10][10]ゴールドだよ \\n お金を 持ってからおいでよ",
+   "en": "No, no, sir.\\nA ticket is [11][10][10] gold.\\nCome back when you have the money."
+  },
+  {
+   "unit_id": "u_97e5decf01b8",
+   "class": "dialogue",
+   "jp": "お客さん{1A}券も持てないほど\\n{1A}持ち物が{1A}いっぱいのようだね\\n{1A}\\n{1E}何かを{1A}売ってくるか\\n{1A}捨てるか{1A}してから\\n{1A}また{1A}来なさいな{1B}",
+   "jp_show": "お客さん 券も持てないほど\\n 持ち物が いっぱいのようだね\\n \\n{1E}何かを 売ってくるか\\n 捨てるか してから\\n また 来なさいな",
+   "en": "Sir, your belongings are so full\\nyou can't even hold a ticket.\\n{1E}Sell or throw something away,\\nthen come again."
+  },
+  {
+   "unit_id": "u_1cc56e29c88a",
+   "class": "dialogue",
+   "jp": "どのコースの券を買うかね？",
+   "jp_show": "どのコースの券を買うかね？",
+   "en": "Which course's ticket will you buy?"
+  },
+  {
+   "unit_id": "u_b23f595a7a4e",
+   "class": "dialogue",
+   "jp": "＠·10·コ−スの券だね{1B}\\n{1A}では{1A}·11··10··10·ゴールド\\n{1A}いただきますよ{1B}",
+   "jp_show": "@[10]コ−スの券だね \\n では [11][10][10]ゴールド\\n いただきますよ",
+   "en": "A ticket for the @[10] course, then.\\nThat will be [11][10][10] gold."
+  },
+  {
+   "unit_id": "u_fcd6ebddf26e",
+   "class": "dialogue",
+   "jp": "さあ{1A}さあ\\n{1A}レースが{1A}始まるよ{1B}\\n{1A}当たると{1A}いいね{1B}",
+   "jp_show": "さあ さあ\\n レースが 始まるよ \\n 当たると いいね",
+   "en": "Here it comes!\\nThe race begins!\\nHope you win."
+  },
+  {
+   "unit_id": "u_2d0dd64b25ca",
+   "class": "markerless-plain",
+   "jp": "レース結果発表",
+   "jp_show": "レース結果発表",
+   "en": "Race Results"
+  },
+  {
+   "unit_id": "u_854cdfa4bbf4",
+   "class": "markerless-plain",
+   "jp": "なんと{1B}\\n買った{1A}レース券が当たった",
+   "jp_show": "なんと \\n買った レース券が当たった",
+   "en": "Amazing!\\nYour race ticket won!"
+  },
+  {
+   "unit_id": "u_6364add46599",
+   "class": "dialogue",
+   "jp": "やったね{1A}お客さん{1B}\\n{1A}おめでとう{1B}\\n{1A}\\n{1E}では{1A}レース券と引き換えに\\n{1A}当たり券を{1A}さしあげましょう{1B}\\n{1A}",
+   "jp_show": "やったね お客さん \\n おめでとう \\n \\n{1E}では レース券と引き換えに\\n 当たり券を さしあげましょう \\n",
+   "en": "You did it, sir!\\nCongratulations!\\n{1E}Now, in exchange for your race ticket,\\nI'll give you a Winning Ticket."
+  },
+  {
+   "unit_id": "u_43fb97c63890",
+   "class": "dialogue",
+   "jp": "当たり券があれば\\n{1A}いつでも{1A}交換所で\\n{1A}品物を選ぶことができま",
+   "jp_show": "当たり券があれば\\n いつでも 交換所で\\n 品物を選ぶことができま",
+   "en": "With a Winning Ticket you\\ncan choose items at the shop\\nanytime."
+  },
+  {
+   "unit_id": "u_5908ae06b21d",
+   "class": "markerless-plain",
+   "jp": "買った{1A}レース券は\\nはずれて{1A}しまった",
+   "jp_show": "買った レース券は\\nはずれて しまった",
+   "en": "The race ticket you bought\\nmissed."
+  },
+  {
+   "unit_id": "u_3f838ee2e971",
+   "class": "dialogue",
+   "jp": "残念だったね{1A}お客さん{1B}\\n{1A}はずれた{1A}レース券は\\n{1A}いただいときましょう{1B}\\n{1E}また{1A}遊びたくなったら\\n{1A}ぜひ{1A}来てくださいな{1B}\\n{1A}",
+   "jp_show": "残念だったね お客さん \\n はずれた レース券は\\n いただいときましょう \\n{1E}また 遊びたくなったら\\n ぜひ 来てくださいな \\n",
+   "en": "Too bad, sir.\\nI'll take that losing race ticket.\\n{1E}If you want to play again,\\nplease come back."
+  },
+  {
+   "unit_id": "u_fb7875f12afb",
+   "class": "markerless-plain",
+   "jp": "＠·11·着\\n{1A}＠·10·",
+   "jp_show": "@[11]着\\n @[10]",
+   "en": "@[11] rank\\n@[10]"
+  },
+  {
+   "unit_id": "u_22f93bdd3255",
+   "class": "dialogue",
+   "jp": "おお{1A}神よ…\\n{1A}この次は{1A}当りますように…\\n{1A}なんとか{1A}なんとか{1A}ひとつ{1B}\\n{1E}これで{1A}手ぶらで\\n{1A}帰ったりしたら\\n{1A}母ちゃんに{1A}怒られちまうよー",
+   "jp_show": "おお 神よ…\\n この次は 当りますように…\\n なんとか なんとか ひとつ \\n{1E}これで 手ぶらで\\n 帰ったりしたら\\n 母ちゃんに 怒られちまうよー",
+   "en": "Oh, God...\\nPlease let me win this time...\\nSomehow, somehow, just once...\\n{1E}If I go home empty-handed,\\nMa will yell at me!"
+  },
+  {
+   "unit_id": "u_b46f621bde74",
+   "class": "dialogue",
+   "jp": "よ{1B}{1A}この太っ腹{1B}\\n{1A}親切{1A}世界一\\n{1A}この恩は{1A}海よりも深いのねん{1B}",
+   "jp_show": "よ この太っ腹 \\n 親切 世界一\\n この恩は 海よりも深いのねん",
+   "en": "Oh, you big spender!\\nThe kindest in the world!\\nThis kindness is deeper than the sea, I tell ya."
+  },
+  {
+   "unit_id": "u_c2fd8073b90e",
+   "class": "dialogue",
+   "jp": "うそは{1A}ドロボーの始りなのねん{1B}\\n{1A}お金持ってないのに\\n{1A}はいだなんて{1A}調子いいのねん{1B}",
+   "jp_show": "うそは ドロボーの始りなのねん \\n お金持ってないのに\\n はいだなんて 調子いいのねん",
+   "en": "Lying is the start of thievery, I tell ya.\\nSaying yes with no money,\\nwhat a smooth talker you are."
+  },
+  {
+   "unit_id": "u_eada1b0246a3",
+   "class": "dialogue",
+   "jp": "けち{1A}けち{1A}けちなのねん{1B}\\n{1A}困ってる人を{1A}助けるぐらいの\\n{1A}愛情は{1A}持っててほしいのねん{1B}",
+   "jp_show": "けち けち けちなのねん \\n 困ってる人を 助けるぐらいの\\n 愛情は 持っててほしいのねん",
+   "en": "Stingy, stingy, so stingy, I tell ya.\\nI wish you had at least enough love\\nto help someone in trouble."
+  },
+  {
+   "unit_id": "u_b0a2cd6dcdb9",
+   "class": "dialogue",
+   "jp": "今日は{1A}ついてるのねん\\n{1A}も{1A}·11·回やって\\n{1A}服を{1A}買わなくっちゃなのよん{1B}",
+   "jp_show": "今日は ついてるのねん\\n も [11]回やって\\n 服を 買わなくっちゃなのよん",
+   "en": "Today is my lucky day, I tell ya.\\nI'll play [11] more times\\nand buy some clothes, I tell ya."
+  },
+  {
+   "unit_id": "u_37e3f6236382",
+   "class": "dialogue",
+   "jp": "ピス{1B}{1A}ピス{1B}{1A}ピス{1B}\\n{1A}おかげで{1A}大当りー{1B}{1A}なのねん\\n{1A}",
+   "jp_show": "ピス ピス ピス \\n おかげで 大当りー なのねん\\n",
+   "en": "Psi, psi, psi!\\nThanks to you, it's a big win, I tell ya!"
+  },
+  {
+   "unit_id": "u_a8ffa0665dd6",
+   "class": "dialogue",
+   "jp": "約束通り{1A}借金{1A}返しちゃうよん\\n{1A}倍にして…\\n{1A}はい{1A}·12··10··10·ゴールド{1B}",
+   "jp_show": "約束通り 借金 返しちゃうよん\\n 倍にして…\\n はい [12][10][10]ゴールド",
+   "en": "As promised, I'll pay my debt, eh\\nDouble it...\\nHere's [12][10][10] gold"
+  }
+ ]
+}

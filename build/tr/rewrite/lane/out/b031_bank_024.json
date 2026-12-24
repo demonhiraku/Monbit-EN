@@ -1,0 +1,51 @@
+{
+ "batch_id": "b031_bank_024",
+ "ok": true,
+ "units": {
+  "u_e5af7da46b1d": {
+   "faithful": "@S used Psi. \\n \\n@S read the writing on the sign.",
+   "final": "@S used Psi. \\n \\n@S read the sign's writing."
+  },
+  "u_95b6d1f9e5a1": {
+   "faithful": "Beware of avalanches \\n Do not shout \\n - Elpa Village Mayor -",
+   "final": "Beware of avalanches \\n Do not shout \\n - Elpa Village Mayor -"
+  },
+  "u_b8262d7f4376": {
+   "faithful": "@M took @[11] points of damage.",
+   "final": "@M took @[11] points of damage."
+  },
+  "u_07e1d1f965ff": {
+   "faithful": "@Q took @[11] points of damage.",
+   "final": "@Q took @[11] points of damage."
+  },
+  "u_4ef4078adce6": {
+   "faithful": "@D took @[11] points of damage.",
+   "final": "@D took @[11] points of damage."
+  },
+  "u_7fbb0551b704": {
+   "faithful": "Yoo-hoo! \\n Yoo-hoo!",
+   "final": "Yoo-hoo! \\n Yoo-hoo!"
+  },
+  "u_b2d3f2b55225": {
+   "faithful": "It's me! \\n It's Onada!",
+   "final": "It's me! \\n It's Onada!"
+  },
+  "u_6f84bfbd29ea": {
+   "faithful": "Watch out for avalanches, y'hear!",
+   "final": "Watch out for avalanches, y'hear!"
+  },
+  "u_a3aaa709729d": {
+   "faithful": "Stay well, now! \\n Bye-bye!",
+   "final": "Stay well, now! \\n Bye-bye!"
+  },
+  "u_88d74b9bd219": {
+   "faithful": "Oh no... \\n An avalanche has happened!",
+   "final": "Oh no... \\n An avalanche has struck!"
+  },
+  "u_c8b6d4ed746e": {
+   "faithful": "@[10] is watching the situation.",
+   "final": "@[10] is watching the situation."
+  }
+ },
+ "bad": {}
+}

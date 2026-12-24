@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw213_b125_bank_101",
+ "source_batch": "b125_bank_101",
+ "scene": "bank_101",
+ "names": "オースランド = Ausland; シーアランド = Sealand; ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; ブーメラン = Boomerang (short: Bmrng); フープの玉 = Hoop Gem; 月のベール = Moon Veil; ムラサキ真珠 = Purple Pearl (short: PurPearl); 星のナイフ = Star Knife (short: StarKnife); 真実の玉 = Truth Orb (short: TrueOrb); エーデン = Eden; ノール = Noor; タリア = Talia; ウルバ = Ulba; モンビット族 = Monbit; トロプ族 = Trop",
+ "fingerprint": "721e041f7f0335d3",
+ "rows": [
+  {
+   "unit_id": "u_95153bfada9a",
+   "class": "dialogue",
+   "jp": "あれえ{1A}変なの{1B}{1A}耳が長くてさ\\n{1A}それに{1A}後の人なんか熱くないの？\\n{1A}そんな{1A}ぬいぐるみ着ちゃってさ{1B}",
+   "jp_show": "あれえ 変なの 耳が長くてさ\\n それに 後の人なんか熱くないの？\\n そんな ぬいぐるみ着ちゃってさ",
+   "old_en": "Huh? Weird, your ears are long.\\nAnd isn't the one in back hot?\\nWearing a stuffed animal like that.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "70",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9d8e2051cf59",
+   "class": "record",
+   "jp": "裏の山の向こうの湖には\\n{1A}エーデンの町が{1A}あるのよ",
+   "jp_show": "裏の山の向こうの湖には\\n エーデンの町が あるのよ",
+   "old_en": "In the lake beyond the mountain\\nbehind here is the town of Eden.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "41",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_a741fc40e3c9",
+   "class": "dialogue",
+   "jp": "信じないなんて人も{1A}いますけど\\n{1A}私は信じたいわ\\n{1A}美しい町のある島のことをね{1B}",
+   "jp_show": "信じないなんて人も いますけど\\n 私は信じたいわ\\n 美しい町のある島のことをね",
+   "old_en": "Some people don't believe it,\\nbut I want to believe in the island\\nwith the beautiful town.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "58",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_aec42a438b6e",
+   "class": "markerless-plain",
+   "jp": "ると{1A}防御力が\\n·12··10·ポイントあがる",
+   "jp_show": "ると 防御力が\\n[12][10]ポイントあがる",
+   "old_en": "Then defense rises\\nby [12][10] points.",
+   "constraints": "max_slot=20",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "22",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20"
+   }
+  }
+ ]
+}

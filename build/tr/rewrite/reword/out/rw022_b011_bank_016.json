@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw022_b011_bank_016",
+ "fingerprint": "7c098f6b76c0662b",
+ "units": {
+  "u_340c58145e2b": {
+   "old": "@[14]Casts flame",
+   "new": "@[14]Flame out",
+   "round": 1
+  },
+  "u_8e53a112285e": {
+   "old": "@[14]Casts fire, lightning, and ice shots",
+   "new": "@[14]Casts fire, bolt, ice",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

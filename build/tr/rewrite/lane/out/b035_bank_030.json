@@ -1,0 +1,95 @@
+{
+ "batch_id": "b035_bank_030",
+ "ok": true,
+ "units": {
+  "u_5ed31e27d7df": {
+   "faithful": "It seems there is no one who is cursed.",
+   "final": "Seems no one here is cursed."
+  },
+  "u_1340a23367cd": {
+   "faithful": "Whose curse shall I break?",
+   "final": "Whose curse shall I break?"
+  },
+  "u_7bd4bee09e1c": {
+   "faithful": "It is @[10], is it not?\\nThen I shall cast the charm to break the curse...",
+   "final": "@[10], is it?\\nThen here is the curse-breaking charm..."
+  },
+  "u_57b183adcda1": {
+   "faithful": "@[10]'s curse has been broken.",
+   "final": "@[10]'s curse has been broken."
+  },
+  "u_920038330da5": {
+   "faithful": "For @[10] to raise a level,\\n they must accumulate another @[11] in EXP.",
+   "final": "To raise a level, @[10] needs @[11] more EXP."
+  },
+  "u_84bd13f60dc8": {
+   "faithful": "Welcome!\\nWe're a shop that handles anything.\\nWhat can I do for you?",
+   "final": "Welcome!\\nWe handle anything here.\\nWhat do you need?"
+  },
+  "u_23103e08f049": {
+   "faithful": "Is there anything else you need?",
+   "final": "Anything else you need?"
+  },
+  "u_cbd5b31cd5d6": {
+   "faithful": "Please come again.",
+   "final": "Please come again."
+  },
+  "u_bf0b410bf1b6": {
+   "faithful": "The journey must be hard, but please do your best, @M.",
+   "final": "The road is hard, but hang in there,\\n@M."
+  },
+  "u_a2937fd34ddb": {
+   "faithful": "Which one will you buy?",
+   "final": "Which one will you buy?"
+  },
+  "u_adec5e220df3": {
+   "faithful": "@[10], is it?\\nThank you very much.",
+   "final": "@[10], right?\\nThank you very much."
+  },
+  "u_2f924f639575": {
+   "faithful": "Who will carry this?",
+   "final": "Who will carry this?"
+  },
+  "u_010882018f2d": {
+   "faithful": "@[11] cannot equip this, but is that all right?",
+   "final": "@[11] can't equip this. Is that OK?"
+  },
+  "u_d2915fc25583": {
+   "faithful": "Then, @[11], here you are.",
+   "final": "Then here you go, @[11]."
+  },
+  "u_9cd9cbe2ec88": {
+   "faithful": "@[11], your belongings are full.\\n{1E}Please sell or throw away something,\\nthen come back again.",
+   "final": "@[11], your pack is full.\\n{1E}Sell or toss something,\\nthen come back again."
+  },
+  "u_34ba4d88b1fe": {
+   "faithful": "@[10], is it?\\nSorry, but it seems you don't have enough money.",
+   "final": "@[10], huh?\\nSorry, but you don't have enough money."
+  },
+  "u_77cb86205ee1": {
+   "faithful": "Is there anything else you'd like to buy?",
+   "final": "Anything else you'd like to buy?"
+  },
+  "u_72b6e655a794": {
+   "faithful": "Which one will you sell me?",
+   "final": "Which one will you sell?"
+  },
+  "u_d6ce191ef479": {
+   "faithful": "If it's @[10], the buying price is @[11] gold. Is that all right?",
+   "final": "For @[10], I'll pay @[11] gold. OK?"
+  },
+  "u_a70985f96053": {
+   "faithful": "Hmm, sorry, but there's nothing to be done.",
+   "final": "Hmm, sorry, but I can't help it."
+  },
+  "u_5b7e553dd367": {
+   "faithful": "Thank you very much.",
+   "final": "Thank you very much."
+  },
+  "u_16472a82eaf0": {
+   "faithful": "Sorry, but I cannot buy @[10].",
+   "final": "Sorry, but I can't buy @[10]."
+  }
+ },
+ "bad": {}
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw375_b217_bank_078",
+ "fingerprint": "4be63a8a435dca85",
+ "units": {
+  "u_b6e878ffc170": {
+   "old": "Gigi. I am Sheeba,\\nentrusted by the king\\nto protect the royal house.",
+   "new": "Gigi. The king charged me,\\nSheeba, to guard\\nthe royal house.",
+   "round": 1
+  },
+  "u_bb34fc1cc2de": {
+   "old": "Gigi. Master, Lord Monbit,\\nyou must not lose to those\\nof the evil heart. \\n{1E}\\nGigi. Sheeba will go on protecting\\nthe royal house. \\nPraying for peace in the world...",
+   "new": "Gigi. Master, Lord Monbit,\\nyou must not lose to those\\nof the evil heart. \\n{1E}\\nGigi. Sheeba will guard\\nthe royal house on. \\nPraying for world peace...",
+   "round": 1
+  },
+  "u_b1d784f2faad": {
+   "old": "@M\\nhas come back to life.",
+   "new": "@M\\nis alive again.",
+   "round": 1
+  },
+  "u_ac9d4d0e4566": {
+   "old": "I have guarded it for a long time.\\nGigi. The king entrusted it to me,\\nso please take it. Gigi.",
+   "new": "I've watched it long.\\nGigi. The king gave it to me,\\nso please take it. Gigi.",
+   "round": 2
+  },
+  "u_cd2e362e684c": {
+   "old": "@Q's\\nwounds have healed.",
+   "new": "@Q's wound\\nhealed.",
+   "round": 2
+  },
+  "u_ff82a85d70cb": {
+   "old": "Gii-gi. Sheeba will go on protecting\\nthe king's royal house. \\nUntil peace comes to the world...",
+   "new": "Gii-gi. Sheeba still guards\\nthe king's house.\\nTill world peace comes...",
+   "round": 2
+  },
+  "u_202c26ccb414": {
+   "old": "@M's\\nwounds have healed.",
+   "new": "@M's\\nwounds mended.",
+   "round": 2
+  },
+  "u_8ba4d5f5cf1e": {
+   "old": "Gigi. Who are you? \\nGigigi. This is where the sacred\\nking sleeps. Gigi.\\n{1E}\\nGii-gigi. I am Sheeba,\\nwho will defeat you, Gigi,\\nand protect the royal house.",
+   "new": "Gigi. Who're you?\\nGigigi. Here the holy king\\nrests. Gigi\\n{1E}\\nGii-gigi. I'm Sheeba,\\nto beat you, Gigi,\\nand guard the shrine",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

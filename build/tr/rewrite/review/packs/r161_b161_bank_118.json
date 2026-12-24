@@ -1,0 +1,132 @@
+{
+ "batch_id": "r161_b161_bank_118",
+ "names": "邪王ビング = Bing; 邪帝ギール = Gheel; 竜のキバ = Dragon Fang (short: DrgnFang); 聖なる原石 = Holy Ore; ププ = Pupu; ハナカシ = Hanakashi; ガスタ = Gasta; ランス = Reims; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_90adb597f03b",
+   "class": "dialogue",
+   "jp": "あらまっ{1A}せっかく\\n{1A}かわいい{1A}ププちゃんが\\n{1A}手に入るざますのに…\\n{1E}しょうがないざます\\n{1A}他の人には{1A}あげないざますから\\n{1A}また{1A}後で来るといいざます",
+   "jp_show": "あらまっ せっかく\\n かわいい ププちゃんが\\n 手に入るざますのに…\\n{1E}しょうがないざます\\n 他の人には あげないざますから\\n また 後で来るといいざます",
+   "en": "Oh dear! You could have had cute Pupu...\\n{1E}Can't be helped. I won't give it to anyone else, so come back later."
+  },
+  {
+   "unit_id": "u_5029f089234e",
+   "class": "dialogue",
+   "jp": "あーたは{1A}やさしそうな人だから\\n{1A}ププちゃんを{1A}さしあげて\\n{1A}良かったざますわ、",
+   "jp_show": "あーたは やさしそうな人だから\\n ププちゃんを さしあげて\\n 良かったざますわ、",
+   "en": "You seem so kind, so I'm glad I gave you the little Pupu."
+  },
+  {
+   "unit_id": "u_d21b2ad970d8",
+   "class": "dialogue",
+   "jp": "んまぁーっ{1B}{1B}\\n{1A}あーたは{1A}ラッキーざますよっ\\n{1A}ププが{1A}子供を産んだんざます{1B}",
+   "jp_show": "んまぁーっ \\n あーたは ラッキーざますよっ\\n ププが 子供を産んだんざます",
+   "en": "Oh my! You're so lucky! Pupu has had a baby!"
+  },
+  {
+   "unit_id": "u_9ebfb2902985",
+   "class": "dialogue",
+   "jp": "産まれた後に{1A}初めて家へ来た人に\\n{1A}ププの子を{1A}あげると\\n{1A}決めてたんざます{1B}\\n{1E}それが{1A}なんと{1A}あーたざます{1B}\\n{1A}ラッキーの上に{1A}どがつくぐらい\\n{1A}ラッキーちゃんざますよっ{1B}\\n{1E}さあさ{1A}かわいい{1A}かわいい\\n{1A}ププの子供を\\n{1A}·11·匹どうぞっ{1B}{1A}ざます",
+   "jp_show": "産まれた後に 初めて家へ来た人に\\n ププの子を あげると\\n 決めてたんざます \\n{1E}それが なんと あーたざます \\n ラッキーの上に どがつくぐらい\\n ラッキーちゃんざますよっ \\n{1E}さあさ かわいい かわいい\\n ププの子供を\\n [11]匹どうぞっ ざます",
+   "en": "I decided to give Pupu's baby to the first person to visit after it was born.\\n{1E}And that's you! You're not just lucky, you're super lucky!\\n{1E}Here you go, [11] of Pupu's cute little babies!"
+  },
+  {
+   "unit_id": "u_13ae01013836",
+   "class": "dialogue",
+   "jp": "あたくしの{1A}自慢は\\n{1A}とっても{1A}かわいくて珍しい動物\\n{1A}ププを{1A}飼ってることざます{1B}\\n{1E}そのププが{1A}あーた\\n{1A}たあーいへんなのざます\\n{1A}子供を{1A}産みそうなんざますよ{1B}\\n{1E}あたくし{1A}産まれた後で\\n{1A}最初に{1A}家に来た人に\\n{1A}ププの子を{1A}あげちゃうざますわ{1B}",
+   "jp_show": "あたくしの 自慢は\\n とっても かわいくて珍しい動物\\n ププを 飼ってることざます \\n{1E}そのププが あーた\\n たあーいへんなのざます\\n 子供を 産みそうなんざますよ \\n{1E}あたくし 産まれた後で\\n 最初に 家に来た人に\\n ププの子を あげちゃうざますわ",
+   "en": "My pride and joy is Pupu, a very cute and rare animal I keep.\\n{1E}And oh, my Pupu, such a fuss! A baby is on the way!\\n{1E}I'll give Pupu's baby to the first person to visit after it's born."
+  },
+  {
+   "unit_id": "u_7ba1838e0ec2",
+   "class": "record",
+   "jp": "＠·10·が\\n＠·11·を受け取って\\n＠·12·の道具袋に入れた{1B}",
+   "jp_show": "@[10]が\\n@[11]を受け取って\\n@[12]の道具袋に入れた",
+   "en": "@[10] received @[11]\\nand placed it in @[12]'s bag."
+  },
+  {
+   "unit_id": "u_647d4ab9cc67",
+   "class": "dialogue",
+   "jp": "ププ{1A}プペ\\n{1A}プウーン{1B}",
+   "jp_show": "ププ プペ\\n プウーン",
+   "en": "Pupu pe\\nPuun"
+  },
+  {
+   "unit_id": "u_d70f66929acd",
+   "class": "dialogue",
+   "jp": "ガスタの村には{1A}なぜか\\n{1A}ブタが{1A}いっぱい\\n{1A}いるんですってさ",
+   "jp_show": "ガスタの村には なぜか\\n ブタが いっぱい\\n いるんですってさ",
+   "en": "I hear Gasta Village has lots and lots of pigs, for some reason."
+  },
+  {
+   "unit_id": "u_634b556621ef",
+   "class": "dialogue",
+   "jp": "ほこらの西の方に\\n{1A}ランスの村が{1A}あるそうよ\\n{1A}\\n{1E}男の人たちは{1A}戦いに出て\\n{1A}女の人ばかり{1A}なんですって\\n{1A}かわいそうねぅ",
+   "jp_show": "ほこらの西の方に\\n ランスの村が あるそうよ\\n \\n{1E}男の人たちは 戦いに出て\\n 女の人ばかり なんですって\\n かわいそうねぅ",
+   "en": "I hear Reims Village is west of the shrine.\\n{1E}They say the men went off to fight, leaving only women. How sad."
+  },
+  {
+   "unit_id": "u_4ab80d2fef07",
+   "class": "dialogue",
+   "jp": "ランスの村も{1A}ひと安心だろうな\\n{1A}うわさじゃ{1A}邪王ビングが\\n{1A}倒されたということだしな",
+   "jp_show": "ランスの村も ひと安心だろうな\\n うわさじゃ 邪王ビングが\\n 倒されたということだしな",
+   "en": "Reims Village must be relieved. Rumor says Evil King Bing was defeated."
+  },
+  {
+   "unit_id": "u_063ccfd869b9",
+   "class": "dialogue",
+   "jp": "ギールには{1A}邪王ビングという\\n{1A}部下が{1A}いるそうだが\\n{1A}たぶん…\\n{1E}ランスの村のそばの\\n{1A}城に住むのが{1A}ビングじゃないか？\\n{1A}\\n{1E}なんでも\\n{1A}邪王は{1A}オースの印を\\n{1A}隠し持ってるそうじゃないか{1B}",
+   "jp_show": "ギールには 邪王ビングという\\n 部下が いるそうだが\\n たぶん…\\n{1E}ランスの村のそばの\\n 城に住むのが ビングじゃないか？\\n \\n{1E}なんでも\\n 邪王は オースの印を\\n 隠し持ってるそうじゃないか",
+   "en": "I hear Gheel has a subordinate, Evil King Bing, but probably...\\n{1E}Isn't Bing the one in the castle by Reims Village?\\n{1E}They say the Evil King is hiding Aus's seal."
+  },
+  {
+   "unit_id": "u_47edb0503fd7",
+   "class": "dialogue",
+   "jp": "いかがですか？\\n{1A}このハナカシが{1A}作曲した町の曲\\n{1A}＠Ｍ様を{1A}讃えた曲です{1B}",
+   "jp_show": "いかがですか？\\n このハナカシが 作曲した町の曲\\n @M様を 讃えた曲です",
+   "en": "How do you like it? A town song by Hanakashi, praising @M."
+  },
+  {
+   "unit_id": "u_034e8271ab6d",
+   "class": "dialogue",
+   "jp": "これからは{1A}この曲が流れる限り\\n{1A}人々も{1A}勇気をふるい立たせ\\n{1A}町を{1A}邪悪より守りぬきましょう{1B}",
+   "jp_show": "これからは この曲が流れる限り\\n 人々も 勇気をふるい立たせ\\n 町を 邪悪より守りぬきましょう",
+   "en": "From now on, while this song plays, the people will take heart and guard the town from evil."
+  },
+  {
+   "unit_id": "u_96175cb784e2",
+   "class": "dialogue",
+   "jp": "私は{1A}作曲家の{1A}ハナカシじゃ\\n{1A}今{1A}忙しいんじゃ\\n{1A}\\n{1E}なにしろ{1A}早く{1A}人々を勇気づける\\n{1A}町の曲を{1A}作らねばならんのだ\\n{1A}\\n{1E}あんた{1A}暇なら\\n{1A}私の{1A}創作意欲を{1A}刺激するような\\n{1A}そんな人を{1A}連れて来てくれ\\n{1E}例えば…{1A}そう{1B}\\n{1A}町を救ってくれたという{1A}うわさの\\n{1A}大神官様をなっ{1B}",
+   "jp_show": "私は 作曲家の ハナカシじゃ\\n 今 忙しいんじゃ\\n \\n{1E}なにしろ 早く 人々を勇気づける\\n 町の曲を 作らねばならんのだ\\n \\n{1E}あんた 暇なら\\n 私の 創作意欲を 刺激するような\\n そんな人を 連れて来てくれ\\n{1E}例えば… そう \\n 町を救ってくれたという うわさの\\n 大神官様をなっ",
+   "en": "I am Hanakashi the composer, and I am busy right now.\\n{1E}After all, I must quickly compose a town song to encourage the people.\\n{1E}If you have time, bring me someone who will stir my creative urge.\\n{1E}For example... yes, the Great Priest, rumored to have saved the town!"
+  },
+  {
+   "unit_id": "u_137d335ccbe6",
+   "class": "dialogue",
+   "jp": "できます{1B}{1A}町の曲はできますぞ{1B}\\n{1A}今度{1A}町へいらした時には\\n{1A}町に{1A}音楽が{1A}流れてましょう{1B}\\n{1E}モンビットの大神官様\\n{1A}＠Ｍ様の{1A}勇気と力とその愛を\\n{1A}讃えた{1A}町の曲を作りますぞっ{1B}",
+   "jp_show": "できます 町の曲はできますぞ \\n 今度 町へいらした時には\\n 町に 音楽が 流れてましょう \\n{1E}モンビットの大神官様\\n @M様の 勇気と力とその愛を\\n 讃えた 町の曲を作りますぞっ",
+   "en": "I can! I can make the town song. Next time you visit town, music will play.\\n{1E}Great Priest of the Monbit, @M, I'll write a town song praising your courage, power, and love!"
+  },
+  {
+   "unit_id": "u_a3e76e2d1f9d",
+   "class": "dialogue",
+   "jp": "私は{1A}作曲家の{1A}ハナカシじゃ\\n{1A}今{1A}忙しいんじゃ\\n{1A}",
+   "jp_show": "私は 作曲家の ハナカシじゃ\\n 今 忙しいんじゃ\\n",
+   "en": "I am Hanakashi the composer, and I am busy right now."
+  },
+  {
+   "unit_id": "u_0ae5b0bb46fe",
+   "class": "dialogue",
+   "jp": "なにしろ{1A}早く{1A}人々を勇気づける\\n{1A}町の曲を{1A}作らねばならんのだ\\n{1A}",
+   "jp_show": "なにしろ 早く 人々を勇気づける\\n 町の曲を 作らねばならんのだ\\n",
+   "en": "After all, I must quickly make a town song to cheer the people."
+  },
+  {
+   "unit_id": "u_887785f581ba",
+   "class": "dialogue",
+   "jp": "私の{1A}創作意欲を\\n{1A}刺激するような人物でも\\n{1A}おらんもんかなぁ…{1A}えっ{1B}？",
+   "jp_show": "私の 創作意欲を\\n 刺激するような人物でも\\n おらんもんかなぁ… えっ ？",
+   "en": "Isn't there anyone who would stir my creative urge... Hm?"
+  }
+ ]
+}

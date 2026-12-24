@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw049_b033_bank_030",
+ "fingerprint": "fd468b8870b56d95",
+ "units": {
+  "u_6706443efae8": {
+   "old": "The treasure chest contained a Monbit seal.",
+   "new": "The chest held a Monbit seal.",
+   "round": 1
+  },
+  "u_bc8216fcd03c": {
+   "old": "The treasure chest contained an egg and Father's Letter.\\n \\n@M\\nobtained an egg and Father's Letter.",
+   "new": "The chest held an egg and Father's Letter.\\n \\n@M got an egg and Father's Letter.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

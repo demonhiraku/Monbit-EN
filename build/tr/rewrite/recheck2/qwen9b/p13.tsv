@@ -1,0 +1,147 @@
+1	The flame of evil is eternal— Ooh-la! Ooh-la-la! Lord Gheel...	OK
+2	Ooh-la! Ooh-la!	OK
+3	Huh... What on earth happened? I was supposed to be in the shop...	OK
+4	Who are you! You are a person of a foreign religion!	WRONG	high	The English adds 'right?' (questioning the accusation) and changes 'person of a foreign religion' to 'heretic'. The Japanese is a direct, strong accusation of being from a different faith, not a question.	Who are you! You are a person of a foreign religion!
+5	We are those who worship Lord Evil Emperor Gheel! Outsiders must not enter the village! Everyone! A heretic is here! Go away! Go away! Leave the village!	OK
+6	Haa... What's wrong? My head is blank...	MISSING	low	The English says 'What's going on?' while the Japanese asks 'What's wrong?' (implying the character is confused about their own state). The English also translates 'blank' (ボーッとして) as 'fuzzy', which is slightly different in nuance.	Haa... What's wrong? My head is blank...
+7	Someone who defiles the flame of Lord Evil Emperor Gheel has entered! Go away! Go away! Leave the village!	OK
+8	Hello! Welcome to Beran Village. This is a Nast tribe's village.	NAME	high	The English says 'Beran Village' but the Japanese says 'Beran no mura' (Village of Beran). Given the name list defines 'ベラン' as 'Beran', this is likely a translation error where the translator confused the village name with the character name or vice versa, or simply mistranslated the possessive structure. If 'Beran' is the character name (from Row 3 context), the village name is missing or wrong. However, strictly comparing text: Japanese says 'Village of Beran', English says 'Beran Village'. This is a minor structural difference but potentially a NAME error if Beran is the protagonist and not the village name.	Hello! Welcome to the Village of Beran. This is a Nast tribe's village.
+9	We used to revere Evil Emperor Gheel... Ugh, shiver, shiver, shiver! We were not fools at all!	WRONG	high	The Japanese ends with 'totton demo nee' (not at all / by no means), implying the speaker is NOT a fool. The English translates this as 'What a fool I was!', which is the exact opposite meaning.	We used to revere Evil Emperor Gheel... Ugh, shiver, shiver, shiver! What a fool we were to do so!
+10	I really hated Evil Emperor Gheel! Yes! It's true!	MISSING	low	The Japanese uses past tense 'kirai datta' (hated), while the English uses present tense 'hate'. The Japanese also includes a rhetorical 'ne' (yes?) before the confirmation, which the English renders as 'Yes?' (seeking confirmation) rather than the speaker's emphatic affirmation.	I really hated Evil Emperor Gheel! Yes! It's true!
+11	The Stone Idol's power will make the continent as it once was... Ohh, thank goodness... ohhh.	OK
+12	The one who tricked us is the Spider, lurking in the cave right over there. The Spider stole the guardian Stone Idol. Unless we take back the Stone Idol and lift the evil curse, this continent stays in ruin.	OK
+13	I hear the town of Banir has risen up from underground. The continent will come alive again too.	OK
+14	There is a creature called Pupu in town, right? I bet it's cute.	OK
+15	I... I wish I'd never been born into a world ruled by Evil Emperor Gheel.	OK
+16	The shrine of the Stone Idol in Ausland is beyond the mountains, in the land of the forest lake.	OK
+17	In Gasta Village, they say someone turned a monster into a pig. That was a funny thing to do, wasn't it!	OK
+18	In our village, they say there is a treasure called the Aurora Mirror. But they say if a woman holds it, it becomes a treasure of the holder (a curse)!	MISSING	high	The Japanese idiom 'hontou no mottegusare' means 'a treasure that becomes a curse if held by the wrong person' (specifically implying a woman holding it causes disaster). The English translates this as 'it's a waste of a treasure,' which loses the ominous 'curse' meaning and the specific condition that holding it is the problem.	In our village, they say there's a treasure called the Aurora Mirror. But they say if a woman holds it, it becomes a curse!
+19	It seems I had a terrible nightmare... Ah, what a relief.	OK
+20	Was it you, traveler, who defeated the Spider in that cave over there? I am so glad. My master... no, the village volunteers can rest now... ohhh.	OK
+21	Thank you very much. Soon everyone will notice, and the village will return to normal!	OK
+22	You are Beran Village's benefactor. At least tell me your name... Ah, no... I won't be rude. Just looking at your eyes tells me plenty. You are a traveler, I think, with a firm, hidden will. I won't ask. Please be careful. Past here, once you cross the mountains, the power of evil grows even stronger.	OK
+23	Now, with that Spirit Water, extinguish the evil flame that is driving the villagers mad!	OK
+24	Wh-what! You have the Spirit Water? Thank you very much. With that, the villagers can return to their senses! Now, use that Spirit Water to extinguish the evil flame driving the villagers mad!	OK
+25	Linton town de seirei no mizu o te ni irete, zaku no honou o kesite kudasai! Beran no murajin o tadashiki ni modose kudasai!	OK
+26	Tasukarimashita. Tadashiki hou ni oai dekiru to wa, kono Beran no murajin-tachi wa sukkari zaku no honou ni miserare, ki ga furete shimaimashita. Zaku no honou wa seirei no mizu o kakereba nai to wa, kesu koto wa dekinai no desu. Seirei no mizu wa Linton no machi ni tsutawaru takara da to kiitemasu. Machi wa hakai saretemo, kitto dareka ga seirei no mizu o motte, chika ni demo kakurete iru no de wa... Anata ni koko made kitarareta yuuki to chikara ga oari naraba... Onegaishimasu! Linton no machi de seirei no mizu o te ni irete, zaku no honou o kesite kudasai! Beran no murajin o tadashiki ni modose kudasai!	OK
+27	Osoroshii koto ja... Yahari sekai wa Gheel no mono ni nari shimesu no ka...	OK
+28	Aurora no kagami wa omiyaka ga zaku no mono ni kokoro o ubawareru you na toki chikara o miseru mahou no kagami desu. Tadashi, onna no hou ga motanakereba nanimo kouka wa arimasen wa. Tabi no yakue ni tateba saiwai desu.	OK
+29	Watashi ga Beran no mura no murachou desu. Anata ga zaku...	OK
+30	Zaku no honou ni yoru noroi kara mina o sukutte kudasatta no desu ne.	OK
+31	Nanto orei o mou shite yoi no yara, kotoba mo mitsukarimasen wa. Soko de orei no kimochi toshite kono Aurora no kagami o o uketori itadakitai no desu. Omiyaka ga zaku no mono ni kokoro o ubawareru you na toki, kono kagami ga oyaku tachimashou. Tadashi, Aurora no kagami wa josei no ai o utsushidasu kagami. Onna no hou ga omochi kudasai. Douzo, tabi no yakue ni tate kudasete itadakimasu.	OK
+32	Maa, komarimashita wa... Dewa mata, wasurezu ni yotte kudasai. Soko ni toki ni odawashi shimashou!	OK
+33	Equipping the Falcon Boomerang increases attack power by [14][10] points against both distant and near enemies.	OK
+34	Equipping the Thorn Whip increases attack power by [16][10] points.	OK
+35	You are amazing! You traveled all the way to Gasta Village safely and soundly.	OK
+36	Don't worry, no monsters appear in the village! Though there are many pigs, I must say... hehehe.	OK
+37	Hey hey! Whose pig is this? You shouldn't run away!	OK
+38	You folks seem to have come from elsewhere, so you shouldn't let your guard down! After all, these days evil monsters prowl even inside the village...	OK
+39	These pigs here are the result of evil monsters. It's their own fault!	OK
+40	Monsters are appearing even in the middle of the village. Maybe this village is finished...	OK
+41	Pigs work hard! Carrying luggage is their specialty. After all, they were originally evil monsters. Their strength is perfect, right? Hehehe, hehehehe...	OK
+42	It's dangerous, so women and children can't go outside. What a scary thing.	OK
+43	I'm so happy! I can go outside now!	OK
+44	They say Banir Town is now called @M's Town. A town named after someone... He must be amazing. Maybe he'll even save the world. I wonder what @M is like.	OK
+45	Hard to believe the pigs here were the evil ones, isn't it?	OK
+46	The world is clearly getting better! Evil Emperor Gheel must surely be panicking too. Even so... Who is protecting us? Only that Monbit person or a dragon's power could do this... I can't believe it!	OK
+47	We turned all the village-ruining evil monsters into pigs! Amazing, huh? Ahem!	OK
+48	Waah! S...sorry! It seems I gave the wrong medicine... What should I do? I'm panicked...	OK
+49	Before, I'm sorry! I'll be a good kid... someone who becomes useful to people... yes, I'll become a great person like that Monbit Great Priest! So please forgive me! Yes, yes!	OK
+50	Yo! Shall I show you something good for your travel stories?	OK
+51	My dad is a pharmacist, you know. He made an amazing medicine. It's a medicine that makes you energetic!	MISSING	high	The Japanese says 'genki naru kusuri' (medicine that makes you energetic/revive), while the English says 'makes you feel better'. 'Feel better' is vague; 'energetic' or 'revive' is more accurate to the context of a potion.	My dad is a pharmacist, you know. He made an amazing medicine. It's a medicine that makes you energetic!
+52	How about it? Want to try it?	OK
+53	Hehe! When you're energetic, give me pocket money! That! The boys sprinkled medicine on @[10] and the others. Sprinkle, sprinkle, sprinkle, sprinkle.	MISSING	high	The Japanese says 'genki ni nattara' (when you become energetic/revived), while the English says 'When you're better'. 'Better' is vague; 'energetic' matches the previous line's description of the medicine. Otherwise identical.	Hehe! When you're energetic, give me pocket money! That! The boys sprinkled medicine on @[10] and the others. Sprinkle, sprinkle, sprinkle, sprinkle.
+54	What a shame... @[10] and the others have turned into pigs!	OK
+55	Even though it's amazing medicine... I will definitely show you the effect later!	WRONG	high	The Japanese says 'koukai suru' (show the effect/reveal the result), while the English says 'regret this'. This is a complete opposite meaning. The character is promising to show the effect later, not that they will regret it.	Even though it's amazing medicine... I'll definitely show you the effect later!
+56	Oink! Oink!	OK
+57	Huff, huff, huff go.	MISSING	low	The Japanese includes a trailing 'go' (likely a name or sound) which is completely absent in the English.	Huff, huff, huff go.
+58	Snort, snort!	WRONG	high	The Japanese 'Buhi' is a snorting sound, while the English translates it as 'Oink!', which is a pig sound. The meaning is different.	Snort, snort!
+59	Bububu, puff!	WRONG	high	The Japanese 'Bubu' is a bubbling or gurgling sound, while the English 'Grunt' is a different sound. The meaning is different.	Bububu, puff!
+60	Sniff sniff, snort?	WRONG	high	The Japanese 'Kunkun' is a sniffing sound, and 'Buhi' is a snort. The English 'Sniff oink' mixes sniffing with a pig sound ('oink') instead of the snort sound ('Buhi').	Sniff sniff, snort?
+61	Piggy, piggy.	OK
+62	Huff, huff-huff!	WRONG	high	The Japanese 'Fugo' is a huffing sound, and the English 'Hng hngog' is a different sound. The meaning is different.	Huff, huff-huff!
+63	Puff, puff-huff!	WRONG	high	The Japanese 'Bu' is a puffing sound, and the English 'Huff hff' is a different sound. The meaning is different.	Puff, puff-huff!
+64	With the medicine I made, I turned all the evil monsters ravaging the village into pigs. Only, they're oinking and oinking all over the place, and it's so noisy I can't stand it.	OK
+65	I apologize to you, but thanks to you, the experiment was a great success!	OK
+66	I intend to turn all the monsters ravaging the village into pigs!	OK
+67	It was truly a shame! As an apology, I have prepared medicine to restore your energy. I will scold my naughty child well! Thanks to you, the experiment was a great success! With this medicine, I can turn all the monsters ravaging the village into pigs! Please come visit the village someday. It will surely become a village full of pigs! Hahaha.	OK
+68	Wh-what, what! Did you folks turn into pigs? I thought I was one bottle short of medicine... I see. It was my little rascal! That one did a bad thing. I will return you to normal right away. Just stay as you are, stay as you are... R-right away, right away! If I just sprinkle this medicine on you... Kanoji sprinkled medicine on @[10] and the others. Sprinkle, sprinkle, sprinkle, sprinkle.	OK
+69	Wow... @[10] and the others have returned to their original forms!	OK
+70	I am Kanoji... Sorry, but I am currently in research and very busy. I cannot talk or anything. Sorry, but please leave.	OK
+71	Nuhyohyo! Even monsters are cute as pigs.	OK
+72	Oh my... help me... Since I am old, I wouldn't taste good even if you ate me... What is this, are you travelers? Don't scare me like that. You have shortened my lifespan!	OK
+73	There is a town to the northwest. It is called Banir. You don't have to do anything about it, that's all.	WRONG	high	The Japanese says 'You don't have to do anything' (implying no action needed or it's fine as is), while the English says 'I hope it hasn't been hit' (expressing worry about damage). The meaning is opposite regarding the state of the town.	Northwest is a town called Banir. You don't need to worry about it.
+74	It was scary! Back then, everything I saw looked like a monster...	OK
+75	Kyaa! Kyaa! Monsters! Oh! Don't come over here!	OK
+76	Hey! That's amazing! With Kanoji's medicine, all the monsters turned into pigs!	OK
+77	Apothecary Kanoji... I wonder if he can make a medicine that can get rid of the monsters...	OK
+78	When will the monsters come in? I'm so scared, so scared, I don't feel like living anymore.	MISSING	high	The Japanese asks 'When will they come?' (implying uncertainty about the timing), whereas the English states 'A monster could come in any moment' (implying immediate threat). The Japanese expresses a fear of the unknown timing, the English expresses fear of immediacy.	When will the monsters come? I'm so scared, so scared, I don't feel like living anymore.
+79	So a witch really lives in that lake castle... They say witches have always stolen men's hearts and controlled them like puppets. Even the village men... Oh... how sad it is.	OK
+80	Excuse me, but please wait a moment. Hey, you there!	MISSING	high	The Japanese says 'please wait a moment' (goe nryoshite ne), while the English says 'please hold off on that'. 'Hold off on that' implies stopping a specific action, whereas 'wait a moment' is a general pause. The meaning is slightly different in context.	Excuse me, but please wait a moment. Hey, you there!
+81	Traveler, you came all this way to Reims village, yet the village... the village... uuu. The men went to fight at the castle of evil and are still... uu uuu.	OK
+82	Heh heh, sorry. I haven't seen my wife in a while. Could you leave us alone?	OK
+83	I hear Banir town's name has changed to @M town. That name is... hidden, I think, but isn't it... about you? That's my guess, though.	OK
+84	I hear Banir town has been rebuilt. They say it was buried underground, of all things.	OK
+85	The shrine of the Stone Idol is at the lake to the east... ahh... I can't bring myself to talk with a traveler any more than this... ahh...	OK
+86	Damn, damn, damn! I'll avenge my dad! I'll slay the castle monsters!	OK
+87	The child is overjoyed too. I'm sorry for being rude. I know well that my people do not have such power.	MISSING	high	The English omits the final sentence: 'I know well that my people do not have such power.' This is a significant admission of weakness by the speaker.	The child is overjoyed too. I'm sorry for being rude. I know well that my people do not have such power.
+88	My husband went with the other villagers to that dreadful castle... The child left behind is so pitiful... uuu.	OK
+89	Thanks to you, we have awakened our eyes. From now on...	OK
+90	Hold strong hearts, never let evil look upon us; join forces and we will protect the village!	OK
+91	That's bad... I ended up showing off in front of a child. I'm grateful to you.	OK
+92	So happy! So happy! Daddy is back, so happy!	OK
+93	We are getting married! Everything is thanks to you, traveler. Thank you very much.	OK
+94	My dear beloved had promised to marry me... then he went to fight. Come back, you will surely come back. I will trust and wait.	OK
+95	Do you know that among the [15] Evil Kings, there is a witch named Bing? My dad and the others went to defeat her!	OK
+96	If you go to the island in the lake south of the shrine, there is a place called Tark Village.	OK
+97	Introducing myself!	WRONG	high	The Japanese is a self-introduction ('I introduce myself'), while the English is an offer to introduce someone else to the player ('Let me introduce you'). The subject and object are reversed.	I'm introducing myself!
+98	This is my fiancé! Thanks to you, we can marry as promised. Truly, thank you!	OK
+99	The shop owners have also returned and are running the shop as before.	OK
+100	Equipping the Moon Shield raises defense by [16][10] points.	OK
+101	Using the Dragon Scale during battle raises defense to [12] times its value for a short time.	OK
+102	In Reims village, the men have returned and the women must be happy. It was truly good. However, whoever saved the men from Bing must be someone with great courage.	OK
+103	Do you know about the eerie castle in the lake west of the Stone Idol's shrine? They say it's the castle of Evil King Bing, who serves Evil Emperor Gheel. I hear Bing hides one of the Monbit seals: Aus's seal.	OK
+104	Long ago, on the island in the western bay, they say you could find a rare Purple Pearl.	OK
+105	Evil Emperor Gheel has spread an evil barrier in his stronghold and strengthened his guard... Even if you use anything, you probably cannot break it and enter.	OK
+106	Evil King Bing uses magic to steal people's hearts. If only we had the Aurora Mirror... That mirror is near the north entrance of the cave where Spider was... I hear Beran's village chief has it. Evil Emperor Gheel has spread an evil barrier in his stronghold and strengthened his guard... Even if you use anything, you probably cannot break it and enter...	OK
+107	Wow! You crossed the lake?! Welcome to Tark's village. It's been a long time since I met someone from another place.	OK
+108	Traveler! Have you heard? They say a song praising the hero is playing in town! They say that hero might be the Monbit or the dragon... The villagers are talking about it too. If that's true, how wonderful and energizing it would be for the people!	OK
+109	Thank goodness the lake is clean again! We were worried about what would happen to us.	OK
+110	As long as the Stone Idol is safe, the continent will not be invaded by the evil curse, I think.	WRONG	high	The English says 'the continent will never be invaded,' which is stronger than the Japanese 'will not be invaded, I think.' The Japanese expresses uncertainty, while the English is definitive.	As long as the Stone Idol is safe, the continent will not be invaded by the evil curse, I think.
+111	Once the lake became clean, the irritable villagers calmed down again, as before. It seems the same in other villages too; surely the evil curse that covered the continent has been lifted. As long as the Stone Idol watches over us, such things will not happen. What a blessing.	OK
+112	I saw something amazing, I swear!	OK
+113	Just like in the old days, a dragon was flying through the sky. Even though I've grown old, I wouldn't mistake a thing like that. This means that before long there may be a great war with Evil Emperor Gheel.	OK
+114	The Great Priest rode it, watching over the world's peace.	OK
+115	Welcome. This is Tark village. We are called the Kokko tribe.	MISSING	high	The English omits the self-identification 'We are called the Kokko tribe' (コッコ族といいます).	Welcome. This is Tark village. We are the Kokko tribe.
+116	Baschi is a legendary master bowmaker said to have made the Anti-Evil Arrowhead.	OK
+117	Long ago, a man named Baschi made the ultimate arrowhead, said to pierce anything. Baschi called it the Anti-Evil Arrowhead and hid it somewhere, they say. Because it would be terrible if someone with an evil heart were to use it.	OK
+118	There is probably no one left who can make an Anti-Evil Arrowhead like Baschi did.	OK
+119	Baschi is the legendary bowmaker who made the Anti-Evil Arrowhead.	OK
+120	Legend says Baschi's kin of Tremo Village...	OK
+121	Hey, traveler. I hear that in @M's town there is a cute animal called Pupu.	OK
+122	Hey, traveler. I hear that in Banir's town there is a cute animal called Pupu.	OK
+123	Yo, yoo-hoo! It's me, me! Did you forget?	MISSING	high	The English omits the final question 'Did you forget?' (忘れちまったかい?), which is a key part of the greeting.	Yo, yoo-hoo! It's me, me! Did you forget?
+124	It is Onada! No, no, what a coincidence. Aren't you looking well!	OK
+125	Last time I did something bad, didn't I? It's not much to say sorry, but...	OK
+126	Look! This is a magic orb called the Lucky Orb. Come on, please take it in your hand.	OK
+127	Tch, can't be helped. I went out of my way to give you something nice to make up for it, and yet...	OK
+128	Come on! Let's boldly throw something away, shall we? That's the best! Hurry up!	OK
+129	However, @[12] cannot be thrown away!	OK
+130	@@[10] stopped receiving @[11].	OK
+131	Ah, I've washed my heart clean here and will apologize sincerely; please perceive that.	OK
+132	If you miss this moment, you cannot obtain this magic orb called the Lucky Orb. Believe in me and accept it, please!	OK
+133	Heh heh heh, heh! You got a good deal, you did! Heh heh.	OK
+134	The Lucky Orb is a magic orb. In the time of battle, surely luck will follow you!	OK
+135	Those who know it all break the law and call it the Demon Orb... heh heh.	WRONG	high	The Japanese says '魔の玉' (ma no tama), which translates to 'Demon Orb' or 'Evil Orb'. The English translates this as 'cursed orb'. While similar in context, 'Demon' is the literal meaning and a distinct entity from 'cursed'.	All who know it break the law and call it the Demon Orb... heh heh.
+136	If there is fate, let us meet again! However... only if you are safe/unharmed. Heh heh heh.	MISSING	high	The Japanese says '無事' (buji), meaning 'safe', 'unharmed', or 'without incident'. The English says 'live', which is slightly different (survival vs. safety from harm).	If fated, we'll meet again. But only if you are safe. Heh heh heh.
+137	I made a mistake before. If it's a good person, [11] times; if it's a bad person, [13] times. That's how my cow moos, hehehe.	OK
+138	By the way, when a fellow named Onada came by the other day, it mooed [13] times!	OK
+139	My cow here moos [11] times for a good person and [13] times for a bad one. Hehehe. By the way, when a fellow named Onada came by the other day, it mooed [13] times!	OK
+140	My cow here is clever. After all, if a bad person comes, it moos [11] times; if a good person comes, it moos [13] times. It's clever, right? Hehehe.	OK
+141	I hear the town of Banir is now called the town of @M. The town of @M, huh... Hmm, isn't that a nice name... It makes you think of a hero!	OK
+142	Have you been to the town of Banir? I hear it has been splendidly rebuilt. I hear there is a craftsman in town who makes sacred weapons.	OK
+143	When the Wind Chakram is equipped, attack power increases by [11][11][10] points against both distant and close enemies.	OK
+144	When the Steel Bowgun is equipped, attack power increases by [18][15] points against both distant and close enemies.	OK
+145	Ena's singing voice can be heard!	OK
+146	Are you bringing a flying dragon? Then... Monbit's! Oh! The people of the world must have dreamed of this day and longed for it!	OK
+147	Tremo village is also... a lamp before the wind (doomed/extinguished). It's strange that it has been safe so far. After all... Evil Emperor Gheel is in a tower on an island in the sea to the west right here.	OK

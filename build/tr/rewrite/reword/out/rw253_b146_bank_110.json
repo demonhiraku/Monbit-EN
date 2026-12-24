@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw253_b146_bank_110",
+ "fingerprint": "30bd6c7481307399",
+ "units": {
+  "u_02aeda4d9d4f": {
+   "old": "I've been there once too.\\nIt's beyond the eastern forest.",
+   "new": "I've been there once too.\\nIt's past the east forest.",
+   "round": 2
+  },
+  "u_a31551bcdd80": {
+   "old": "What a terrible thing, you!\\nThe village treasure, the Holy Fire Lamp,\\nwas stolen by the evil one!\\n{1E}The Holy Fire Lamp is\\nwhat protects everyone in the village\\nduring terrible blizzards...",
+   "new": "How awful!\\nThe village treasure, the Holy Fire Lamp,\\nwas stolen by the evil one!\\n{1E}The Holy Fire Lamp\\nprotects all the village folk\\nduring terrible blizzards...",
+   "round": 2
+  },
+  "u_4795a99e1c30": {
+   "old": "Pupu pupe pupuun",
+   "new": "Pupu peun",
+   "round": 2
+  },
+  "u_82b45919d365": {
+   "old": "That ruin...\\nI couldn't enter, but I felt its mystery.",
+   "new": "That ruin felt mystic,\\nbut I can't enter.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

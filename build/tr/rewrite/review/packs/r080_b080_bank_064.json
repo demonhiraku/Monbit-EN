@@ -1,0 +1,153 @@
+{
+ "batch_id": "r080_b080_bank_064",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 鉄の兜 = Iron Helmet (short: IronHL); 石像 = Stone Idol (short: Idol); ビマール = Bimaal; ペノン = Penon; コンダ族 = Konda; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_02ad55898535",
+   "class": "dialogue",
+   "jp": "ここは{1A}鉱山の入り口さね\\n{1A}よかったら{1A}入ってみるといいや{1B}",
+   "jp_show": "ここは 鉱山の入り口さね\\n よかったら 入ってみるといいや",
+   "en": "This here's the mine entrance.\\n Go on in if you like."
+  },
+  {
+   "unit_id": "u_4788988d392d",
+   "class": "dialogue",
+   "jp": "なんだい{1A}あんた方{1A}旅の人かね\\n{1A}どうだい{1A}村に来た記念に\\n{1A}鉱山でも{1A}見物していくかね\\n{1E}ここは{1A}鉱山の入口さね\\n{1A}よかったら{1A}入ってみるといいや{1B}\\n{1A}",
+   "jp_show": "なんだい あんた方 旅の人かね\\n どうだい 村に来た記念に\\n 鉱山でも 見物していくかね\\n{1E}ここは 鉱山の入口さね\\n よかったら 入ってみるといいや \\n",
+   "en": "So, are you folks travelers?\\n How about seeing the mine to\\n mark your visit to the village?\\n{1E}This is the mine entrance.\\n Go on in if you like.\\n"
+  },
+  {
+   "unit_id": "u_dd47fa62fdc3",
+   "class": "dialogue",
+   "jp": "北の山にかこまれた{1A}大砂漠には\\n{1A}生命の木というのが{1A}はえてて\\n{1A}\\n{1E}砂漠に迷った人が\\n{1A}生命の木の前で{1A}祈ると\\n{1A}元気が出るんだってさ{1B}",
+   "jp_show": "北の山にかこまれた 大砂漠には\\n 生命の木というのが はえてて\\n \\n{1E}砂漠に迷った人が\\n 生命の木の前で 祈ると\\n 元気が出るんだってさ",
+   "en": "In the great desert ringed by the northern mountains\\n grows the Tree of Life.\\n \\n{1E}They say anyone lost in the desert\\n who prays before the Tree of Life\\n gets their strength back."
+  },
+  {
+   "unit_id": "u_5d9604356b8a",
+   "class": "dialogue",
+   "jp": "東の山のふもとの\\n{1A}つりかごに乗って\\n{1A}山脈をこえて行くとね\\n{1E}ビマールの町があってね\\n{1A}そこには{1A}耳の長い女の人が\\n{1A}いるんだってさ{1B}{1A}もしかして…\\n{1E}モンビット族の人じゃ\\n{1A}ないのかなぁ？\\n{1A}",
+   "jp_show": "東の山のふもとの\\n つりかごに乗って\\n 山脈をこえて行くとね\\n{1E}ビマールの町があってね\\n そこには 耳の長い女の人が\\n いるんだってさ もしかして…\\n{1E}モンビット族の人じゃ\\n ないのかなぁ？\\n",
+   "en": "Ride the hanging basket at the foot of the eastern\\n mountains over the range, and\\n{1E}you'll find the town of Bimaal.\\n They say a long-eared woman lives there.\\n Could it be...\\n{1E}maybe she's one of the Monbit?\\n"
+  },
+  {
+   "unit_id": "u_cccd35eb807e",
+   "class": "dialogue",
+   "jp": "湖のきれいな{1A}水は\\n{1A}この村にも{1A}流れてくるのよ\\n{1A}とても澄んでて{1A}きもちいい水{1B}",
+   "jp_show": "湖のきれいな 水は\\n この村にも 流れてくるのよ\\n とても澄んでて きもちいい水",
+   "en": "The lake's pure water\\n comes to our village too.\\n It's clear and so pleasant."
+  },
+  {
+   "unit_id": "u_bcc82b763b64",
+   "class": "dialogue",
+   "jp": "以前はね{1A}とってもきれいな水が\\n{1A}湖から流れてきてたのよ{1A}それが\\n{1A}ひどいもんよね{1A}魚もすまないわ{1B}",
+   "jp_show": "以前はね とってもきれいな水が\\n 湖から流れてきてたのよ それが\\n ひどいもんよね 魚もすまないわ",
+   "en": "The lake once gave us very clean water.\\n Now it's awful, isn't it? Fish can't live in it.\\n"
+  },
+  {
+   "unit_id": "u_b5f0a459f005",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}ほんとによかったわ{1B}\\n{1A}水が元のように{1A}きれいになって{1B}\\n{1A}神様{1A}いつまでもお守りください{1B}",
+   "jp_show": "まあ ほんとによかったわ \\n 水が元のように きれいになって \\n 神様 いつまでもお守りください",
+   "en": "Oh my, how wonderful.\\n The water is clean again, just like before.\\n God, please watch over us always."
+  },
+  {
+   "unit_id": "u_ded8a9c1182c",
+   "class": "dialogue",
+   "jp": "水が汚れたのは\\n{1A}シーアランドの守り神の石像に\\n{1A}何かあったせいだわ{1A}きっと{1B}\\n{1E}だって{1A}昔から\\n{1A}シーアランドの守り神様は\\n{1A}水の神様だっていうもの{1B}",
+   "jp_show": "水が汚れたのは\\n シーアランドの守り神の石像に\\n 何かあったせいだわ きっと \\n{1E}だって 昔から\\n シーアランドの守り神様は\\n 水の神様だっていうもの",
+   "en": "The water got dirty because something\\n happened to the Stone Idol, Sealand's guardian deity.\\n I'm sure of it.\\n{1E}After all, since long ago,\\n Sealand's guardian deity\\n has been the god of water."
+  },
+  {
+   "unit_id": "u_ea057c95099b",
+   "class": "dialogue",
+   "jp": "なんだい{1A}あんた\\n{1A}ウサギみてえな{1A}耳くっつけてよ\\n{1A}仮そう大会でも{1A}あるんかよ？",
+   "jp_show": "なんだい あんた\\n ウサギみてえな 耳くっつけてよ\\n 仮そう大会でも あるんかよ？",
+   "en": "What's this, you\\n stuck rabbit ears on?\\n Is there a costume contest or something?"
+  },
+  {
+   "unit_id": "u_a4020ef6a012",
+   "class": "dialogue",
+   "jp": "コンダ族の{1A}ペノンの村へようこそ\\n{1A}この村には{1A}鉱山があるんですのよ\\n{1A}村の北に{1A}鉱山の門番がいますわ",
+   "jp_show": "コンダ族の ペノンの村へようこそ\\n この村には 鉱山があるんですのよ\\n 村の北に 鉱山の門番がいますわ",
+   "en": "Welcome to Penon, a Konda village.\\n We have a mine, you know.\\n The mine guard is north of us."
+  },
+  {
+   "unit_id": "u_464bd2719bdd",
+   "class": "dialogue",
+   "jp": "鉱山を見に来たのね{1B}\\n{1A}それじゃ{1A}門番のおじちゃんに\\n{1A}お話ししてみると{1A}いいんじゃない",
+   "jp_show": "鉱山を見に来たのね \\n それじゃ 門番のおじちゃんに\\n お話ししてみると いいんじゃない",
+   "en": "So you came to see the mine.\\n Then why not go talk\\n to the gatekeeper fellow?"
+  },
+  {
+   "unit_id": "u_56ff44067a80",
+   "class": "dialogue",
+   "jp": "門番のおじちゃんはね\\n{1A}ちょっと用事があるって言って\\n{1A}どっか{1A}行っちゃってるわよ{1B}",
+   "jp_show": "門番のおじちゃんはね\\n ちょっと用事があるって言って\\n どっか 行っちゃってるわよ",
+   "en": "The gatekeeper said he had\\n an errand to run,\\n and he's gone off somewhere."
+  },
+  {
+   "unit_id": "u_fffd01fef822",
+   "class": "dialogue",
+   "jp": "やれ{1A}うれしいこったよ{1B}\\n{1A}水がきれいになって{1A}子供たちも\\n{1A}水遊びができるって{1A}よろこんでら",
+   "jp_show": "やれ うれしいこったよ \\n 水がきれいになって 子供たちも\\n 水遊びができるって よろこんでら",
+   "en": "Well now, that's a happy thing.\\n The water's clean again, and the kids\\n are glad they can play in it again."
+  },
+  {
+   "unit_id": "u_926e292eb75b",
+   "class": "dialogue",
+   "jp": "知ってるかい{1A}湖の島によ\\n{1A}邪王バーブの搭が{1A}あるってのをよ\\n{1A}まさか{1A}行こうなんて奴は無いが\\n{1E}そう思ったにしてもよ\\n{1A}この汚れた水ん中は{1A}泳げねえし\\n{1A}まず{1A}島へは渡れんだろうよ{1B}",
+   "jp_show": "知ってるかい 湖の島によ\\n 邪王バーブの搭が あるってのをよ\\n まさか 行こうなんて奴は無いが\\n{1E}そう思ったにしてもよ\\n この汚れた水ん中は 泳げねえし\\n まず 島へは渡れんだろうよ",
+   "en": "Did you know there's a tower of Evil King Baab\\n on the island in the lake?\\n Surely nobody would try to go there, but\\n{1E}even if someone did,\\n you can't swim in this filthy water,\\n so they couldn't reach the island anyway."
+  },
+  {
+   "unit_id": "u_bd42e87aa9ad",
+   "class": "dialogue",
+   "jp": "大きな町が{1A}復興したんですって{1B}\\n{1A}よかったわねえ\\n{1A}あたしも{1A}行ってみたいなあ",
+   "jp_show": "大きな町が 復興したんですって \\n よかったわねえ\\n あたしも 行ってみたいなあ",
+   "en": "They say the big town's rebuilt.\\n How lovely.\\n I'd like to see it too."
+  },
+  {
+   "unit_id": "u_f329ef751ea8",
+   "class": "dialogue",
+   "jp": "東の山脈のむこうには\\n{1A}ふたつも{1A}町があるそうなのよ\\n{1A}なにごともなければ{1A}いいんだけど",
+   "jp_show": "東の山脈のむこうには\\n ふたつも 町があるそうなのよ\\n なにごともなければ いいんだけど",
+   "en": "Past the east mountains,\\n they say two towns lie.\\n I hope nothing bad happens."
+  },
+  {
+   "unit_id": "u_df4e843fac25",
+   "class": "dialogue",
+   "jp": "この国を{1A}守ってくださる\\n{1A}守り神の{1A}石像のほこらはの\\n{1A}東の山脈のむこうに{1A}あるんじゃっ",
+   "jp_show": "この国を 守ってくださる\\n 守り神の 石像のほこらはの\\n 東の山脈のむこうに あるんじゃっ",
+   "en": "The shrine of the Stone Idol, guardian deity\\n who protects this country,\\n lies beyond the eastern mountain range."
+  },
+  {
+   "unit_id": "u_d012b820f82f",
+   "class": "markerless-plain",
+   "jp": "鉄の兜（てつのかぶと）\\n装備すると{1A}防御力が\\n·11··12·ポイントあがる",
+   "jp_show": "鉄の兜（てつのかぶと）\\n装備すると 防御力が\\n[11][12]ポイントあがる",
+   "en": "Iron Helmet\\nEquip: Defense +[11][12]"
+  },
+  {
+   "unit_id": "u_bf5f92489283",
+   "class": "dialogue",
+   "jp": "こんな石ころで{1A}よかったら\\n{1A}いつでも{1A}みやげにやるからな\\n{1A}また来るといいや{1B}",
+   "jp_show": "こんな石ころで よかったら\\n いつでも みやげにやるからな\\n また来るといいや",
+   "en": "If a little pebble like this is fine,\\n I'll give you one as a souvenir anytime.\\n Come again, y'hear."
+  },
+  {
+   "unit_id": "u_4c7b3964979b",
+   "class": "dialogue",
+   "jp": "よお{1A}めずらしくお客さんかい\\n{1A}こんな穴ぐらに{1A}よく来たな\\n{1A}ここじゃ{1A}＠·11·を掘ってんだ",
+   "jp_show": "よお めずらしくお客さんかい\\n こんな穴ぐらに よく来たな\\n ここじゃ @[11]を掘ってんだ",
+   "en": "Hey, a rare guest!\\n You came far to a hole like this.\\n We dig @[11] here."
+  },
+  {
+   "unit_id": "u_b76d0e0f0bcc",
+   "class": "dialogue",
+   "jp": "まあ{1A}せっかく来たんだ\\n{1A}＠·11·を{1A}ひとつ持ってくかい？\\n{1A}",
+   "jp_show": "まあ せっかく来たんだ\\n @[11]を ひとつ持ってくかい？\\n",
+   "en": "Well, since you came all this way,\\n want to take one @[11] with you?"
+  }
+ ]
+}

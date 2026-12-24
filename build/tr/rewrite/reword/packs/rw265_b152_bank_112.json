@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw265_b152_bank_112",
+ "source_batch": "b152_bank_112",
+ "scene": "bank_112",
+ "names": "雪男 = Ape; フープの玉 = Hoop Gem; フープの輪 = Hoop Ring; デール = Dale; エルパ = Elpa; ロールック = Rolook; フープ = Hoop; 大神官 = Great Priest; モンビット族 = Monbit; ノス族 = Nos",
+ "fingerprint": "5b7b42e9aa909420",
+ "rows": [
+  {
+   "unit_id": "u_d03b24ae456e",
+   "class": "dialogue",
+   "jp": "昔っから\\n{1A}雪男っていう怪物が\\n{1A}この大陸に{1A}いるんですって{1B}",
+   "jp_show": "昔っから\\n 雪男っていう怪物が\\n この大陸に いるんですって",
+   "old_en": "Since long ago,\\n a monster called Ape\\n has lived on this continent, they say.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "46",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  }
+ ]
+}

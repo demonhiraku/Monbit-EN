@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw032_b021_bank_016",
+ "fingerprint": "741b4fa494df1919",
+ "units": {
+  "u_5d61e60c5b53": {
+   "old": "Fufufu.\\n How regrettable.\\n At least, in the next world,\\n{1E}boast that you were\\n slain by this Sheeramic!",
+   "new": "Fufufu.\\n How sad for you.\\n At least, in the next world,\\n{1E}boast that Sheeramic\\n here slew you!",
+   "round": 1
+  },
+  "u_659c0ea098be": {
+   "old": "Uhihihihi.\\n You look delicious.\\n Now then...",
+   "new": "Uhihihihi.\\n You look tasty.\\n Now then...",
+   "round": 1
+  },
+  "u_bed1ec640330": {
+   "old": "Heh heh heh.\\n Now you know\\n my true power!",
+   "new": "Heh heh heh.\\n See my strength\\n now!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

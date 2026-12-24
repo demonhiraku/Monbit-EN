@@ -1,0 +1,153 @@
+{
+ "batch_id": "b057_bank_044",
+ "scene": "bank_044",
+ "prev": [],
+ "next": [],
+ "names": "エッグマン = Eggman; クインアント = Quinant; ドラゴンの卵 = Dragon Egg (short: DragonEgg)",
+ "rows": [
+  {
+   "unit_id": "u_8fc3f60dd25a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=2",
+   "jp": "ギー…\\n{1A}ギッヒヒヒー…{1A}こっちだよ{1B}",
+   "jp_show": "ギー…\\n ギッヒヒヒー… こっちだよ",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_50e61b4c68e4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "宝箱には\\n＠·11·が入っていた",
+   "jp_show": "宝箱には\\n@[11]が入っていた",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_8c32a7797827",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "宝箱には\\n＠·11·ゴールドが入っていた",
+   "jp_show": "宝箱には\\n@[11]ゴールドが入っていた",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_ea56a20db89e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "＠·10·は\\n＠·11·ゴールドを\\n手に入れた",
+   "jp_show": "@[10]は\\n@[11]ゴールドを\\n手に入れた",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_419031fa0c55",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=80;lines<=1",
+   "jp": "ギッヒヒヒ…{1A}悪いな\\n{1A}おまえさんの{1A}卵は\\n{1A}盗ませてもらうぜっ{1B}\\n{1E}なんせ{1A}うちらの女王さまは\\n{1A}卵が{1A}大好きなもんでよ\\n{1A}ギヒ{1A}ギヒヒヒッ",
+   "jp_show": "ギッヒヒヒ… 悪いな\\n おまえさんの 卵は\\n 盗ませてもらうぜっ \\n{1E}なんせ うちらの女王さまは\\n 卵が 大好きなもんでよ\\n ギヒ ギヒヒヒッ",
+   "legacy_len": 109
+  },
+  {
+   "unit_id": "u_881f7006cae5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=32",
+   "jp": "なんと…\\n＠Ｍは{1A}大切な＠·11·を\\n盗まれてしまった",
+   "jp_show": "なんと…\\n@Mは 大切な@[11]を\\n盗まれてしまった",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_df0f90fbe4c6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "おまえの相手は{1A}このオレだ",
+   "jp_show": "おまえの相手は このオレだ",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_b523e2d9279d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "ひーひひひひ{1B}\\n{1A}なんじゃ？{1A}タマゴを\\n{1A}取り返しに来たのかえ{1A}小僧{1B}",
+   "jp_show": "ひーひひひひ \\n なんじゃ？ タマゴを\\n 取り返しに来たのかえ 小僧",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_6517f9401bc9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=1",
+   "jp": "バカめが\\n{1A}あちしの{1A}猛ギ酸の\\n{1A}えじきじゃわえ{1B}",
+   "jp_show": "バカめが\\n あちしの 猛ギ酸の\\n えじきじゃわえ",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_07923bc8275c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=32",
+   "jp": "＠Ｍは{1A}クインアントから\\nドラゴンの卵を\\n取り返した",
+   "jp_show": "@Mは クインアントから\\nドラゴンの卵を\\n取り返した",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_7df63570d5c4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=49",
+   "jp": "持ち物が{1A}いっぱいです\\n大切な{1A}ドラゴンの卵を\\n手に入れるため{1A}なにか捨てましょう",
+   "jp_show": "持ち物が いっぱいです\\n大切な ドラゴンの卵を\\n手に入れるため なにか捨てましょう",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_bb04f99d7b17",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "＠Ｍは\\n＠·11·を捨てて\\nドラゴンの卵を手に入れた",
+   "jp_show": "@Mは\\n@[11]を捨てて\\nドラゴンの卵を手に入れた",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_a8a130062e73",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠·11·は{1A}捨てられない",
+   "jp_show": "@[11]は 捨てられない",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_09bbf3211d0d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "卵の中には\\n＠·11·が入っていた",
+   "jp_show": "卵の中には\\n@[11]が入っていた",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_c8453da6cb0a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "エッグマンだ{1B}\\n＠Ｍは{1A}襲われた",
+   "jp_show": "エッグマンだ \\n@Mは 襲われた",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_30c5ed62cc17",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=25",
+   "jp": "＠·11·の{1A}ＨＰが\\n＠·12·ポイント回復した{1B}",
+   "jp_show": "@[11]の ＨＰが\\n@[12]ポイント回復した",
+   "legacy_len": 22
+  }
+ ]
+}

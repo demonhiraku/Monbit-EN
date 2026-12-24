@@ -1,0 +1,160 @@
+{
+ "batch_id": "r036_b036_bank_030",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 旅人の服 = Traveler's Clothes (short: Traveler); 旅のナイフ = Trip Knife; 元気のコケ = Vigor Moss (short: Vigor); アゼス = Azes; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_0e4222ddfd3d",
+   "class": "dialogue",
+   "jp": "ほかに何か\\n{1A}売ってくれるかね？\\n{1A}",
+   "jp_show": "ほかに何か\\n 売ってくれるかね？\\n",
+   "en": "Anything else you'd sell me?\\n"
+  },
+  {
+   "unit_id": "u_e5ba3565b63b",
+   "class": "dialogue",
+   "jp": "何をみたいのかね？\\n{1A}\\n{1A}",
+   "jp_show": "何をみたいのかね？\\n \\n",
+   "en": "What'll it be?\\n \\n"
+  },
+  {
+   "unit_id": "u_2ae57e37bdac",
+   "class": "markerless-plain",
+   "jp": "元気のコケ（げんきのこけ）\\n傷ついた体に使うと{1A}体力を\\n·12··15·ポイント回復する{1A}薬のコケ",
+   "jp_show": "元気のコケ（げんきのこけ）\\n傷ついた体に使うと 体力を\\n[12][15]ポイント回復する 薬のコケ",
+   "en": "Vigor Moss\\nHealing moss that restores\\n[12][15] HP to a wounded body."
+  },
+  {
+   "unit_id": "u_8524840b217f",
+   "class": "markerless-plain",
+   "jp": "旅のナイフ（たびのないふ）\\n装備すると{1A}攻撃力が\\n·17·ポイントあがる",
+   "jp_show": "旅のナイフ（たびのないふ）\\n装備すると 攻撃力が\\n[17]ポイントあがる",
+   "en": "Trip Knife\\nEquip: Attack +[17]"
+  },
+  {
+   "unit_id": "u_2f27a5851731",
+   "class": "markerless-plain",
+   "jp": "旅人の服（たびびとのふく）\\n装備すると{1A}防御力が\\n·16·ポイントあがる",
+   "jp_show": "旅人の服（たびびとのふく）\\n装備すると 防御力が\\n[16]ポイントあがる",
+   "en": "Traveler's Clothes\\nEquip: Defense +[16]"
+  },
+  {
+   "unit_id": "u_b1577dfd927b",
+   "class": "dialogue",
+   "jp": "ほかのも\\n{1A}見てみるかい？\\n{1A}",
+   "jp_show": "ほかのも\\n 見てみるかい？\\n",
+   "en": "Want to see the rest too?\\n"
+  },
+  {
+   "unit_id": "u_bd1d4e4eb803",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}あなたはモンビット族{1B}\\n{1A}大神官＠Ｍどのの他にも\\n{1A}いらっしゃったとは…",
+   "jp_show": "おお あなたはモンビット族 \\n 大神官@Mどのの他にも\\n いらっしゃったとは…",
+   "en": "Oh! Besides the Great Priest @M, there was another of the Monbit people..."
+  },
+  {
+   "unit_id": "u_6179f17ad192",
+   "class": "dialogue",
+   "jp": "お願いいたします{1B}\\n{1A}どうか{1A}モンビット族の力で\\n{1A}世界を{1A}お救いください{1B}",
+   "jp_show": "お願いいたします \\n どうか モンビット族の力で\\n 世界を お救いください",
+   "en": "I beg you. With the power of the Monbit people, please save the world."
+  },
+  {
+   "unit_id": "u_084a9edb3615",
+   "class": "dialogue",
+   "jp": "モンビットの大神官{1A}＠Ｍどの\\n{1A}全世界の民は{1A}今や\\n{1A}あなたに{1A}すがる他はありません\\n{1E}·15·人の邪王を{1A}打ち倒し\\n{1A}必ずや{1A}邪帝ギールの野望を\\n{1A}阻止してくだされ{1B}",
+   "jp_show": "モンビットの大神官 @Mどの\\n 全世界の民は 今や\\n あなたに すがる他はありません\\n{1E}[15]人の邪王を 打ち倒し\\n 必ずや 邪帝ギールの野望を\\n 阻止してくだされ",
+   "en": "Great Priest @M of the Monbit\\nAll the people of the world now\\nhave no one to rely on but you.\\n{1E}Strike down the [15] Evil Kings\\nand be sure to stop the ambitions\\nof Evil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_3129228d19c1",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n＠·10·ゴールドを手に入れた",
+   "jp_show": "@Mは\\n@[10]ゴールドを手に入れた",
+   "en": "@M got @[10] gold."
+  },
+  {
+   "unit_id": "u_f6f0b02367e5",
+   "class": "dialogue",
+   "jp": "モンビット族のかたき{1A}いや\\n{1A}全世界の人々の敵{1A}邪帝ギール{1B}\\n{1A}必ずや{1A}倒してくだされ{1B}",
+   "jp_show": "モンビット族のかたき いや\\n 全世界の人々の敵 邪帝ギール \\n 必ずや 倒してくだされ",
+   "en": "Foe of the Monbit, no, of all the world: Evil Emperor Gheel. Be sure to defeat him."
+  },
+  {
+   "unit_id": "u_abdc5d7b13af",
+   "class": "dialogue",
+   "jp": "おお{1A}待っとったぞ{1B}\\n{1A}いま{1A}こちらの旅のお方にな\\n{1A}恐しい話を{1A}聞いたとこじゃ",
+   "jp_show": "おお 待っとったぞ \\n いま こちらの旅のお方にな\\n 恐しい話を 聞いたとこじゃ",
+   "en": "Oh, I've been waiting for you! I just heard a terrible story from this traveler here."
+  },
+  {
+   "unit_id": "u_ba3ccdf65863",
+   "class": "dialogue",
+   "jp": "知っての通り{1A}世界の平和は\\n{1A}邪帝ギールと·15·人の邪王に奪われ\\n{1A}民",
+   "jp_show": "知っての通り 世界の平和は\\n 邪帝ギールと[15]人の邪王に奪われ\\n 民",
+   "en": "Evil Emperor Gheel and [15] Evil Kings\\nstole the world's peace. The people"
+  },
+  {
+   "unit_id": "u_a4380eb98184",
+   "class": "record",
+   "jp": "は{1A}不安と恐怖におびえておる",
+   "jp_show": "は 不安と恐怖におびえておる",
+   "en": "are shaking in fear and dread."
+  },
+  {
+   "unit_id": "u_e0a7c2e8adde",
+   "class": "dialogue",
+   "jp": "その·15·人の邪王のひとり{1A}エローが\\n{1A}ついに{1A}このユーアランドにまで\\n{1A}邪悪の軍団を伴い{1A}現れたのじゃ",
+   "jp_show": "その[15]人の邪王のひとり エローが\\n ついに このユーアランドにまで\\n 邪悪の軍団を伴い 現れたのじゃ",
+   "en": "One of those [15] Evil Kings, Ero, has finally come to Yourland with a legion of evil."
+  },
+  {
+   "unit_id": "u_f71f84edb85a",
+   "class": "dialogue",
+   "jp": "このままでは{1A}世界は征服され\\n{1A}邪悪の魔界と{1A}化してしまう\\n{1A}そこでじゃ{1A}実はの…",
+   "jp_show": "このままでは 世界は征服され\\n 邪悪の魔界と 化してしまう\\n そこでじゃ 実はの…",
+   "en": "At this rate, the world will be conquered and turned into an evil demon realm. So, the truth is..."
+  },
+  {
+   "unit_id": "u_70f9e9ecd6c4",
+   "class": "dialogue",
+   "jp": "うちあけねば{1A}ならぬことがある\\n{1A}それは{1A}遠い日{1A}そなたがまだ\\n{1A}目も開かぬ{1A}幼き頃じゃった…",
+   "jp_show": "うちあけねば ならぬことがある\\n それは 遠い日 そなたがまだ\\n 目も開かぬ 幼き頃じゃった…",
+   "en": "There's something I must confide in you. It was long ago, when you were still a tiny child who could not even open your eyes..."
+  },
+  {
+   "unit_id": "u_5762976fa930",
+   "class": "dialogue",
+   "jp": "邪帝ギールとの戦いに敗れた\\n{1A}モンビット族の大神官どのは\\n{1A}傷つき{1A}息絶えるその時",
+   "jp_show": "邪帝ギールとの戦いに敗れた\\n モンビット族の大神官どのは\\n 傷つき 息絶えるその時",
+   "en": "The Great Priest of the Monbit people, defeated in battle against Evil Emperor Gheel, was wounded, and as he breathed his last,"
+  },
+  {
+   "unit_id": "u_0a950d7809ae",
+   "class": "dialogue",
+   "jp": "従者アゼスどのを呼び\\n{1A}守り切れなかった{1A}平和への\\n{1A}願いを{1A}託されたそうじゃ",
+   "jp_show": "従者アゼスどのを呼び\\n 守り切れなかった 平和への\\n 願いを 託されたそうじゃ",
+   "en": "he called for his attendant Azes and entrusted him with his wish for peace, which he could not protect."
+  },
+  {
+   "unit_id": "u_deb59b6728d3",
+   "class": "dialogue",
+   "jp": "アゼスどのは{1A}邪悪の軍団より逃れ\\n{1A}邪帝ギールの目の届かぬ{1A}遠く\\n{1A}この村へ{1A}たどり着かれてのう",
+   "jp_show": "アゼスどのは 邪悪の軍団より逃れ\\n 邪帝ギールの目の届かぬ 遠く\\n この村へ たどり着かれてのう",
+   "en": "Azes escaped the legion of evil and, far from Evil Emperor Gheel's reach, reached this village."
+  },
+  {
+   "unit_id": "u_f21ca67ca74f",
+   "class": "dialogue",
+   "jp": "わしに{1A}ひとりの幼な子と\\n{1A}大神官の証{1A}モンビットの印を預け\\n{1A}こう{1A}告げたのじゃ",
+   "jp_show": "わしに ひとりの幼な子と\\n 大神官の証 モンビットの印を預け\\n こう 告げたのじゃ",
+   "en": "He entrusted to me one small child and the proof of the Great Priest, the Monbit seal, and told me this:"
+  },
+  {
+   "unit_id": "u_b699a7bcbc9d",
+   "class": "dialogue",
+   "jp": "この子こそ{1A}大神官の血をひきし\\n{1A}モンビット族最後のひとり\\n{1A}平和への望みを{1A}つなぐお方だ",
+   "jp_show": "この子こそ 大神官の血をひきし\\n モンビット族最後のひとり\\n 平和への望みを つなぐお方だ",
+   "en": "This child is of the Great Priest's blood, the last of the Monbit people, the one who carries on the hope for peace."
+  }
+ ]
+}

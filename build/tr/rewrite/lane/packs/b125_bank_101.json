@@ -1,0 +1,216 @@
+{
+ "batch_id": "b125_bank_101",
+ "scene": "bank_101",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_721ba61e380f",
+   "jp": "星のナイフ（ほしのないふ）\\n装備すると 攻撃力が\\n[14][11]ポイントあがる"
+  },
+  {
+   "unit_id": "u_ba55defb3847",
+   "jp": "ブーメラン（ぶーめらん）\\n装備すると 遠・近の敵それぞれに\\n対して 攻撃力が[14][14]ポイントあがる"
+  }
+ ],
+ "names": "オースランド = Ausland; シーアランド = Sealand; ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; ブーメラン = Boomerang (short: Bmrng); フープの玉 = Hoop Gem; 月のベール = Moon Veil; ムラサキ真珠 = Purple Pearl (short: PurPearl); 星のナイフ = Star Knife (short: StarKnife); 真実の玉 = Truth Orb (short: TrueOrb); エーデン = Eden; ノール = Noor; タリア = Talia; ウルバ = Ulba; モンビット族 = Monbit; トロプ族 = Trop",
+ "rows": [
+  {
+   "unit_id": "u_97af52c57ccd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "＠Ｍさまを{1A}ご存知ですか？\\n{1A}ここユーアランドの光を\\n{1A}とり戻してくださった方ですのよ{1B}",
+   "jp_show": "@Mさまを ご存知ですか？\\n ここユーアランドの光を\\n とり戻してくださった方ですのよ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_8c923e827a3b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=97;lines<=1",
+   "jp": "もしや{1A}あなたは{1A}うわさに聞く\\n{1A}ノールの村から{1A}旅立たれた\\n{1A}＠Ｍさまでは？\\n{1E}まあ{1A}やっぱり{1B}\\n{1A}いつぞやは{1A}闇の世界になった時\\n{1A}救っていただき{1A}感謝しています{1B}",
+   "jp_show": "もしや あなたは うわさに聞く\\n ノールの村から 旅立たれた\\n @Mさまでは？\\n{1E}まあ やっぱり \\n いつぞやは 闇の世界になった時\\n 救っていただき 感謝しています",
+   "legacy_len": 116
+  },
+  {
+   "unit_id": "u_56c3227ce9a8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "やはり{1A}あのうわさの町は\\n{1A}化け物のつくった{1A}幻だったんだな\\n{1A}オレの友達も{1A}かわいそうに…",
+   "jp_show": "やはり あのうわさの町は\\n 化け物のつくった 幻だったんだな\\n オレの友達も かわいそうに…",
+   "legacy_len": 90
+  },
+  {
+   "unit_id": "u_77d4b969d063",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "オレは{1A}うわさに聞く\\n{1A}どこかの島のすてき町のことなど\\n{1A}とても{1A}信用できないんだよ{1B}",
+   "jp_show": "オレは うわさに聞く\\n どこかの島のすてき町のことなど\\n とても 信用できないんだよ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_6d6b0da35837",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=327;lines<=1",
+   "jp": "海のどこかの島に\\n{1A}とてもすばらしい町がある{1A}という\\n{1A}話を{1A}聞いたことはあるかい？\\n{1E}オレは{1A}どうも信用できないんだ\\n{1A}世界中が{1A}ギールのために\\n{1A}ひどい目に{1A}あってるこの時に\\n{1E}そんな{1A}夢のような所が\\n{1A}あるとは{1A}思えないのだよ\\n{1A}オレは{1A}友達にも{1A}言ったんだ\\n{1E}でも{1A}友達は{1A}旅立ってしまった\\n{1A}そして{1A}それっきりなんだよ\\n{1A}ねえ君{1A}旅をしてるんだろ？\\n{1E}だったら{1A}この真実の玉をあげよう\\n{1A}家に代々伝わる{1A}宝なんだけどね\\n{1A}幻を消し{1A}真実を知る玉なんだよ\\n{1E}もしも{1A}うわさの町があったなら\\n{1A}きっと正体を{1A}あばけるはずだよ\\n{1A}さあ{1A}真実の玉を{1A}持ってけよ{1B}",
+   "jp_show": "海のどこかの島に\\n とてもすばらしい町がある という\\n 話を 聞いたことはあるかい？\\n{1E}オレは どうも信用できないんだ\\n 世界中が ギールのために\\n ひどい目に あってるこの時に\\n{1E}そんな 夢のような所が\\n あるとは 思えないのだよ\\n オレは 友達にも 言ったんだ\\n{1E}でも 友達は 旅立ってしまった\\n そして それっきりなんだよ\\n ねえ君 旅をしてるんだろ？\\n{1E}だったら この真実の玉をあげよう\\n 家に代々伝わる 宝なんだけどね\\n 幻を消し 真実を知る玉なんだよ\\n{1E}もしも うわさの町があったなら\\n きっと正体を あばけるはずだよ\\n さあ 真実の玉を 持ってけよ",
+   "legacy_len": 401
+  },
+  {
+   "unit_id": "u_16a8a8d7b769",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=1",
+   "jp": "オレの友達は{1A}無事ならいいが…\\n{1A}君も{1A}気をつけて旅しなよ\\n{1A}海では{1A}何が起きるかわからんよ{1B}",
+   "jp_show": "オレの友達は 無事ならいいが…\\n 君も 気をつけて旅しなよ\\n 海では 何が起きるかわからんよ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_ab20f6b234b1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "そうか…持っていくといいのに\\n{1A}もし{1A}持っていくなら\\n{1A}いつでも{1A}取りにおいでよ",
+   "jp_show": "そうか…持っていくといいのに\\n もし 持っていくなら\\n いつでも 取りにおいでよ",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_33685f834fe9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "わしは以前{1A}海へ出た時に\\n{1A}フープの玉を{1A}忘れてしまってな\\n{1A}家へ帰れず{1A}ひどい目に会ったよ",
+   "jp_show": "わしは以前 海へ出た時に\\n フープの玉を 忘れてしまってな\\n 家へ帰れず ひどい目に会ったよ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_afbba9c7cb83",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "ここは{1A}ユーアランドだよ\\n{1A}村の名まえは{1A}タリア\\n{1A}トロプ族の村なんだよ",
+   "jp_show": "ここは ユーアランドだよ\\n 村の名まえは タリア\\n トロプ族の村なんだよ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_53097e787281",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "この大陸には{1A}エローという\\n{1A}悪い奴がいたそうよ{1B}\\n{1A}でもね{1A}勇かんな人がいてね",
+   "jp_show": "この大陸には エローという\\n 悪い奴がいたそうよ \\n でもね 勇かんな人がいてね",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_65f161ed8110",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "そう{1A}＠Ｍさんという人がね\\n{1A}エローを{1A}退治してくれたそうよ{1B}\\n{1A}カッコいい人だったんだろうなあー",
+   "jp_show": "そう @Mさんという人がね\\n エローを 退治してくれたそうよ \\n カッコいい人だったんだろうなあー",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_393b7a349781",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=116;lines<=7",
+   "jp": "海を東へ{1A}ずっと{1A}ずうっと行くと\\n{1A}オースランドがあるんじゃ{1A}でもの\\n{1A}断崖絶壁の大陸なんだそうじゃ\\n{1E}\\nだもんで{1A}上陸するのはムリじゃと\\n{1A}そんでも{1A}ウルバの村とかは\\n{1A}上陸できるとか{1A}じいが言うとった",
+   "jp_show": "海を東へ ずっと ずうっと行くと\\n オースランドがあるんじゃ でもの\\n 断崖絶壁の大陸なんだそうじゃ\\n{1E}\\nだもんで 上陸するのはムリじゃと\\n そんでも ウルバの村とかは\\n 上陸できるとか じいが言うとった",
+   "legacy_len": 138
+  },
+  {
+   "unit_id": "u_d830788fd33b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "オースランドの{1A}湾の中の島では\\n{1A}珍しいムラサキ真珠が\\n{1A}とれることがあるそうよ",
+   "jp_show": "オースランドの 湾の中の島では\\n 珍しいムラサキ真珠が\\n とれることがあるそうよ",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_6182226c666d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "近くには{1A}ウルバの村があるとか\\n{1A}昔{1A}おじいちゃんが{1A}言ってたな\\n{1A}",
+   "jp_show": "近くには ウルバの村があるとか\\n 昔 おじいちゃんが 言ってたな\\n",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_95153bfada9a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "あれえ{1A}変なの{1B}{1A}耳が長くてさ\\n{1A}それに{1A}後の人なんか熱くないの？\\n{1A}そんな{1A}ぬいぐるみ着ちゃってさ{1B}",
+   "jp_show": "あれえ 変なの 耳が長くてさ\\n それに 後の人なんか熱くないの？\\n そんな ぬいぐるみ着ちゃってさ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_60e179c553d3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "へえ{1B}{1A}耳が長いんだね\\n{1A}お母さんに{1A}聞いたことのある\\n{1A}モンビット族さんみたいだなあ",
+   "jp_show": "へえ 耳が長いんだね\\n お母さんに 聞いたことのある\\n モンビット族さんみたいだなあ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_023ccb324d77",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=62;lines<=3",
+   "jp": "邪悪の者が{1A}·11·人の男を連れて\\n{1A}シーアランドの{1A}北の海岸にある\\n{1A}·13·軒並びの家に{1A}行くのを見たよ",
+   "jp_show": "邪悪の者が [11]人の男を連れて\\n シーアランドの 北の海岸にある\\n [13]軒並びの家に 行くのを見たよ",
+   "legacy_len": 83
+  },
+  {
+   "unit_id": "u_4e0b33b07076",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "かわいそうに…{1A}勇気ある人にでも\\n{1A}助けてもらえりゃいいが\\n{1A}どうしただろうなぁ{1A}あの男…",
+   "jp_show": "かわいそうに… 勇気ある人にでも\\n 助けてもらえりゃいいが\\n どうしただろうなぁ あの男…",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_9d8e2051cf59",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=30",
+   "jp": "裏の山の向こうの湖には\\n{1A}エーデンの町が{1A}あるのよ",
+   "jp_show": "裏の山の向こうの湖には\\n エーデンの町が あるのよ",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_a741fc40e3c9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "信じないなんて人も{1A}いますけど\\n{1A}私は信じたいわ\\n{1A}美しい町のある島のことをね{1B}",
+   "jp_show": "信じないなんて人も いますけど\\n 私は信じたいわ\\n 美しい町のある島のことをね",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_c4199cce6b41",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=42",
+   "jp": "月のベール（つきのべーる）\\n装備すると{1A}防御力が\\n·12··16·ポイントあがる",
+   "jp_show": "月のベール（つきのべーる）\\n装備すると 防御力が\\n[12][16]ポイントあがる",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_aec42a438b6e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "ると{1A}防御力が\\n·12··10·ポイントあがる",
+   "jp_show": "ると 防御力が\\n[12][10]ポイントあがる",
+   "legacy_len": 18
+  }
+ ]
+}

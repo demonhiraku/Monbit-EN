@@ -1,0 +1,225 @@
+{
+ "batch_id": "b149_bank_111",
+ "scene": "bank_111",
+ "prev": [
+  {
+   "unit_id": "u_9d298c1ed702",
+   "jp": "東の方へ 行ってごらんなさい\\n オースランドへ行く\\n 地下の通路が ありますわよ"
+  },
+  {
+   "unit_id": "u_3b45cedb4f1a",
+   "jp": "ちぇっ \\n レース場で すっかり\\n 散財しちまったい…もうやめた"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_c5b39431b684",
+   "jp": "えっ ？ なんですと \\n あなたが お持ちのツボに\\n 消えた 町の人々が…"
+  },
+  {
+   "unit_id": "u_211140c56019",
+   "jp": "おお そんなことが…\\n と とにかく そこへ\\n ツボを置いて 見せてくだされ \\n@[10]は\\n捕われのツボを 床に置いた \\n"
+  }
+ ],
+ "names": "オースランド = Ausland; チャクラム = Chakram; きぬのローブ = Silk Robe; やわらか粉 = Soft Powder (short: SoftPwd); トゲのムチ = Thorn Whip (short: ThornWhip); 捕われのツボ = Trapped Jar (short: Trapped); ロールック = Rolook",
+ "rows": [
+  {
+   "unit_id": "u_82f6df590fe6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "曲芸団は{1A}楽しかったわぁ\\n{1A}あなたも{1A}ごらんになった？\\n{1A}",
+   "jp_show": "曲芸団は 楽しかったわぁ\\n あなたも ごらんになった？\\n",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_fbad25dd7f5c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "トゲのムチ（とげのむち）\\n装備すると{1A}攻撃力が\\n·16··17·ポイントあがる",
+   "jp_show": "トゲのムチ（とげのむち）\\n装備すると 攻撃力が\\n[16][17]ポイントあがる",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_3b0bde1383ec",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=57",
+   "jp": "チャクラム（ちゃくらむ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·16··12·ポイントあがる",
+   "jp_show": "チャクラム（ちゃくらむ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[16][12]ポイントあがる",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_e8737dbb4404",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=42",
+   "jp": "きぬのローブ（きぬのろーぶ）\\n装備すると{1A}防御力が\\n·15··15·ポイントあがる",
+   "jp_show": "きぬのローブ（きぬのろーぶ）\\n装備すると 防御力が\\n[15][15]ポイントあがる",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_13c446ef62fc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=3",
+   "jp": "ここの薬屋は\\n{1A}しばらく{1A}お休み\\n{1A}するんだとさ",
+   "jp_show": "ここの薬屋は\\n しばらく お休み\\n するんだとさ",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_1b01868fe933",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=109;lines<=9",
+   "jp": "この店の{1A}やわらか粉は\\n{1A}さすがに\\n{1A}よく効く{1A}薬だぜ\\n{1E}こいつを{1A}ちょいとぬったら\\n{1A}皮ふが{1A}ふにゃっとなってな\\n{1A}とげが{1A}ポロリと取れたよ\\n{1E}万一のために\\n{1A}あんたも{1A}ひとつ\\n{1A}持っとくと{1A}いいぜ",
+   "jp_show": "この店の やわらか粉は\\n さすがに\\n よく効く 薬だぜ\\n{1E}こいつを ちょいとぬったら\\n 皮ふが ふにゃっとなってな\\n とげが ポロリと取れたよ\\n{1E}万一のために\\n あんたも ひとつ\\n 持っとくと いいぜ",
+   "legacy_len": 150
+  },
+  {
+   "unit_id": "u_143686ea5df4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=80;lines<=6",
+   "jp": "おっかしいなあー\\n{1A}薬屋のだんなの\\n{1A}姿が{1A}見えねんだよ\\n{1E}この店の{1A}やわらか粉は\\n{1A}とげぬきに{1A}よく効くってんで\\n{1A}買いに{1A}来たんだけどなあ",
+   "jp_show": "おっかしいなあー\\n 薬屋のだんなの\\n 姿が 見えねんだよ\\n{1E}この店の やわらか粉は\\n とげぬきに よく効くってんで\\n 買いに 来たんだけどなあ",
+   "legacy_len": 109
+  },
+  {
+   "unit_id": "u_b25edd7c0e82",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=103;lines<=9",
+   "jp": "わしゃ{1A}しばらく\\n{1A}薬屋は{1A}休むことにしたよ\\n{1A}\\n{1E}ずい分{1A}長い間{1A}働いてきたし\\n{1A}妙薬{1A}やわらか粉も\\n{1A}売りつくしたしな…\\n{1E}しばらく\\n{1A}のんびりしても\\n{1A}バチは{1A}あたらんだろうよ",
+   "jp_show": "わしゃ しばらく\\n 薬屋は 休むことにしたよ\\n \\n{1E}ずい分 長い間 働いてきたし\\n 妙薬 やわらか粉も\\n 売りつくしたしな…\\n{1E}しばらく\\n のんびりしても\\n バチは あたらんだろうよ",
+   "legacy_len": 141
+  },
+  {
+   "unit_id": "u_55729495e2c3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "ちょいと{1A}裏山へ\\n{1A}薬草を{1A}取りに行ってたもんで\\n{1A}店を{1A}るすにしてたんだ",
+   "jp_show": "ちょいと 裏山へ\\n 薬草を 取りに行ってたもんで\\n 店を るすにしてたんだ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_aae8bbaa0fd4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=3",
+   "jp": "あんたも{1A}やわらか粉を\\n{1A}買いに{1A}来られたのかな？\\n{1A}",
+   "jp_show": "あんたも やわらか粉を\\n 買いに 来られたのかな？\\n",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_0681647d4cb8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "そいつは{1A}いいところにきたよ\\n{1A}やわらか粉は{1A}人気商品でな\\n{1A}あと{1A}ひとつしか無いんだわ",
+   "jp_show": "そいつは いいところにきたよ\\n やわらか粉は 人気商品でな\\n あと ひとつしか無いんだわ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_333958cdc2cb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "貴重品だからな…\\n{1A}よし{1A}·11··10··10··10··10··10··10·ゴールドで\\n{1A}売ってあげよう{1B}",
+   "jp_show": "貴重品だからな…\\n よし [11][10][10][10][10][10][10]ゴールドで\\n 売ってあげよう",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_0a64630c4da8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "うそです{1B}\\n{1A}\\n{1A}\\n{1E}今まで売れた{1A}感謝をこめて\\n{1A}あなたに{1A}あげちゃいましょう{1B}\\n{1A}",
+   "jp_show": "うそです \\n \\n \\n{1E}今まで売れた 感謝をこめて\\n あなたに あげちゃいましょう \\n",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_10cb7d801d84",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "とげぬきの妙薬{1A}やわらか粉だ\\n{1A}旅の備えに{1A}持っていくかい？\\n{1A}",
+   "jp_show": "とげぬきの妙薬 やわらか粉だ\\n 旅の備えに 持っていくかい？\\n",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_bf14cc60a703",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠·10·は\\n＠·11·を\\n受けとった",
+   "jp_show": "@[10]は\\n@[11]を\\n受けとった",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_3ea785a16dce",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=30",
+   "jp": "＠·10·が\\n＠·11·を受けとり\\n＠·12·の道具袋にしまった",
+   "jp_show": "@[10]が\\n@[11]を受けとり\\n@[12]の道具袋にしまった",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_f3a237bde70b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠·12·は\\n＠·11·を\\n受けとった",
+   "jp_show": "@[12]は\\n@[11]を\\n受けとった",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_09788abe3045",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "おっと{1B}{1A}悪いが{1A}旅の人よ\\n{1A}それ以上{1A}物は{1A}持てんだろうが\\n{1A}とっとくから{1A}また{1A}おいでよ",
+   "jp_show": "おっと 悪いが 旅の人よ\\n それ以上 物は 持てんだろうが\\n とっとくから また おいでよ",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_db2f14fe1eac",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "おい{1A}おい{1A}いらないのかい？\\n{1A}旅には{1A}必要な時もあると思うが…\\n{1A}とっておくから{1A}また来なよ{1B}",
+   "jp_show": "おい おい いらないのかい？\\n 旅には 必要な時もあると思うが…\\n とっておくから また来なよ",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_f5e63d456ee2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=3",
+   "jp": "さてと{1A}きりもいいし\\n{1A}ちょいと{1A}店は\\n{1A}休みと{1A}するかな",
+   "jp_show": "さてと きりもいいし\\n ちょいと 店は\\n 休みと するかな",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_c96a600943eb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=80;lines<=6",
+   "jp": "この町が\\n{1A}こうして{1A}復興できましたのは\\n{1A}あなたたちの{1A}おかげですじゃ\\n{1E}もう{1A}二度と\\n{1A}邪悪の者どもに\\n{1A}町を荒させは{1A}いたしませぬぞ{1B}",
+   "jp_show": "この町が\\n こうして 復興できましたのは\\n あなたたちの おかげですじゃ\\n{1E}もう 二度と\\n 邪悪の者どもに\\n 町を荒させは いたしませぬぞ",
+   "legacy_len": 117
+  },
+  {
+   "unit_id": "u_0bb3629ef296",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=313;lines<=1",
+   "jp": "わしは\\n{1A}ロールックの町の\\n{1A}町長ですじゃ\\n{1E}氷の封印は{1A}とかれましたものの\\n{1A}消えた人間が{1A}何人もおってのう\\n{1A}ふしぎな{1A}ことですじゃ\\n{1E}ある者の{1A}話では\\n{1A}人が消えた時に\\n{1A}悲鳴を{1A}聞いたというんじゃ\\n{1E}うあーっ{1B}{1A}つ{1A}ツボに\\n{1A}吸い込まれるー{1B}{1A}…とな\\n{1A}\\n{1E}いったい{1A}ツボとはのう？\\n{1A}\\n{1A}旅のお方よ…\\n{1E}もしも{1A}旅のゆく先で\\n{1A}消えた{1A}町の人々のことが\\n{1A}わかることでもあれば…\\n{1E}それらしいツボでもあれば\\n{1A}なおさら{1A}わしの所へ届けては\\n{1A}もらえんでしょうかのう\\n{1E}どうか{1A}ひとつ\\n{1A}そのことを{1A}思い出してもらえたら\\n{1A}うれしいことですじゃ{1B}",
+   "jp_show": "わしは\\n ロールックの町の\\n 町長ですじゃ\\n{1E}氷の封印は とかれましたものの\\n 消えた人間が 何人もおってのう\\n ふしぎな ことですじゃ\\n{1E}ある者の 話では\\n 人が消えた時に\\n 悲鳴を 聞いたというんじゃ\\n{1E}うあーっ つ ツボに\\n 吸い込まれるー …とな\\n \\n{1E}いったい ツボとはのう？\\n \\n 旅のお方よ…\\n{1E}もしも 旅のゆく先で\\n 消えた 町の人々のことが\\n わかることでもあれば…\\n{1E}それらしいツボでもあれば\\n なおさら わしの所へ届けては\\n もらえんでしょうかのう\\n{1E}どうか ひとつ\\n そのことを 思い出してもらえたら\\n うれしいことですじゃ",
+   "legacy_len": 478
+  }
+ ]
+}

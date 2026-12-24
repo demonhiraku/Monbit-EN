@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw125_b075_bank_057",
+ "source_batch": "b075_bank_057",
+ "scene": "bank_057",
+ "names": "バーマ = Bama; 石像 = Stone Idol (short: Idol); タウリー = Taury; モッコロ = Mokkoro; モンビット族 = Monbit",
+ "fingerprint": "af62c7f060f0227a",
+ "rows": [
+  {
+   "unit_id": "u_a87db12fe7eb",
+   "class": "dialogue",
+   "jp": "ややや？{1A}こぞおう{1A}スハー\\n{1A}よくも{1A}スハー\\n{1A}入って{1A}スハー{1A}来れたなー{1B}",
+   "jp_show": "ややや？ こぞおう スハー\\n よくも スハー\\n 入って スハー 来れたなー",
+   "old_en": "Wha-wha-what? Evil King Suha...\\nHow dare you, Suha...\\ncome in here, Suha!",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "49",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_221a88765146",
+   "class": "dialogue",
+   "jp": "お前も{1A}スハー{1A}このバーマ様が\\n{1A}動けぬように{1A}スハー\\n{1A}したろうかい{1A}スハー{1A}それとも\\n{1E}そこの奴みたいに{1A}スハー{1A}石像に\\n{1A}しちまおかい{1A}スハー{1A}スハー\\n{1A}そおれ{1B}{1A}スハー{1A}こうだっ{1B}{1B}",
+   "jp_show": "お前も スハー このバーマ様が\\n 動けぬように スハー\\n したろうかい スハー それとも\\n{1E}そこの奴みたいに スハー 石像に\\n しちまおかい スハー スハー\\n そおれ スハー こうだっ",
+   "old_en": "You too, Suha... shall I have Barma here freeze you, Suha, so you can't move? Or, Suha...\\n{1E}\\nturn you into a Stone Idol like that one, Suha, Suha? There, Suha... like this! Suha!",
+   "constraints": "max_slot=101;lines<=1",
+   "fit": {
+    "src": "101",
+    "enc_bytes": "119",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=101;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a538a4512959",
+   "class": "dialogue",
+   "jp": "いやぁ{1A}ひどい目に会いました{1B}\\n{1A}バーマの呪いで\\n{1A}石像に{1A}されていたんですよ",
+   "jp_show": "いやぁ ひどい目に会いました \\n バーマの呪いで\\n 石像に されていたんですよ",
+   "old_en": "Oh my, what a terrible time I've had.\\nBama's curse turned me\\ninto a Stone Idol.",
+   "constraints": "max_slot=44;lines<=1",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "51",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_57215ba4169c",
+   "class": "dialogue",
+   "jp": "私は{1A}モッコロの村の村長で\\n{1A}タウリーという者です\\n{1A}おかげで{1A}助かりました{1B}",
+   "jp_show": "私は モッコロの村の村長で\\n タウリーという者です\\n おかげで 助かりました",
+   "old_en": "I am Taury, the village chief\\nof Mokkoro Village.\\nThanks to you, I am saved.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "51",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5a7786b650a0",
+   "class": "dialogue",
+   "jp": "あの…{1A}ところであなたは…\\n{1A}もしかしましたら\\n{1A}モンビット族の{1A}お方では…？",
+   "jp_show": "あの… ところであなたは…\\n もしかしましたら\\n モンビット族の お方では…？",
+   "old_en": "Um... by the way, you...\\ncould it be that\\nyou are one of the Monbit?",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "45",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_67d728971a1a",
+   "class": "dialogue",
+   "jp": "なんと{1A}やはり{1B}\\n{1A}これは{1A}うれしいことです{1B}\\n{1A}神に{1A}感謝いたさねば…",
+   "jp_show": "なんと やはり \\n これは うれしいことです \\n 神に 感謝いたさねば…",
+   "old_en": "What! Just as I thought.\\nThis is a joyful thing.\\nI must give thanks to God...",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "53",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f5a97b02a6dc",
+   "class": "dialogue",
+   "jp": "実は{1A}モッコロの村人を救うのに\\n{1A}モンビット族の薬が{1A}欲しいのです\\n{1A}それが{1A}遺跡にあるとか…",
+   "jp_show": "実は モッコロの村人を救うのに\\n モンビット族の薬が 欲しいのです\\n それが 遺跡にあるとか…",
+   "old_en": "Actually, to save the people of Mokkoro Village,\\nwe need the Monbit medicine.\\nI hear it is in the ruins...",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "68",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_07b4eb672fcf",
+   "class": "dialogue",
+   "jp": "しかし{1A}モンビットの遺跡へは\\n{1A}モンビット族の方しか{1A}入れません\\n{1A}そこで{1A}お願いいたします",
+   "jp_show": "しかし モンビットの遺跡へは\\n モンビット族の方しか 入れません\\n そこで お願いいたします",
+   "old_en": "However, only the Monbit can enter\\nthe Monbit ruins.\\nSo I have a request to make of you.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "58",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  }
+ ]
+}

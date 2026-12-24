@@ -1,0 +1,54 @@
+loaded JP user=52,303,872 EN user=52,320,256 model=0.4s
+record detector raw additions=8632 (5.0s)
+string detector raw additions=180659 (80.2s)
+table  detector raw additions=44134 (7.2s)
+sjis   detector raw additions=41993 (2.6s)
+unique candidate spans: 196847
+after sjis containment prune: 184211 unique spans
+wrote 184211 rows -> C:\AIProject\build\tr\jp_pristine_fullscan.tsv (99.0s)
+wrote high-confidence JP rows (not excluded) -> C:\AIProject\build\tr\jp_pristine_fullscan_high.tsv
+wrote distinct texts -> C:\AIProject\build\tr\jp_pristine_fullscan_distinct.tsv
+status counts: {'JP': 116619, 'EN': 67581, 'PARTIAL': 11}
+  high  : {'JP': 228, 'PARTIAL': 1, 'EN': 44901, 'NO_EN': 0}
+  medium: {'JP': 83781, 'PARTIAL': 9, 'EN': 22559, 'NO_EN': 0}
+  weak  : {'JP': 32610, 'PARTIAL': 1, 'EN': 121, 'NO_EN': 0}
+high-confidence JP/PARTIAL rows=229; excluded=51 {'voice clip LBA 14214': 2, 'voice clip LBA 15755': 1, 'voice clip LBA 17233': 1, 'dev-tool screens': 43, 'voice clip LBA 17308': 1, 'voice clip LBA 20440': 1, 'voice clip LBA 21090': 1, 'voice clip LBA 26085': 1}
+targets: rows=178 merged spans=153 distinct texts=57 UNLEDGERED distinct=52
+text start rule (targets): {'walk': 101, '1E': 47, 'name': 30}
+verify messages_strict: 5817/5817 covered; missing=0
+verify dialogue_msg_rec: 4733/4733 covered; missing=0
+verify ui_strings(EN): 1803/1808 covered; missing=5 e.g. ['0x250B0B', '0x250B26', '0x250B48', '0x3E3EEE', '0xCDB6D3']
+verify markerless(EN): 10813/10819 covered; missing=6 e.g. ['0x20a6ef', '0x6c831e', '0x8604a6', '0x8a31e5', '0x95eea2']
+verify short_records(EN): 9/9 covered; missing=0
+verify KNOWN 0x132ce4 Dewgrass item description: text_start=0x132ce4 exact (span 0x132ce4, name) EN-status=JP text='＠·10·（ひかりのつゆくさ）\\nたくわえた{1A}太陽の光を\\n一度に放出するという{1A}聖なる草'
+verify KNOWN 0x2f56fb party-join line: text_start=0x2f56fb exact (span 0x2f56fb, name) EN-status=JP text='＠Ｄが\\n旅の仲間に加わった{1B}\\n'
+verify KNOWN 0x2759bf cow bark (low bank): text_start=0x2759bf exact (span 0x2759bf, 1E) EN-status=JP text='{1E}モー{1A}モー{1A}'
+verify KNOWN 0x2759c7 cow bark (low bank): text_start=0x2759c7 exact (span 0x2759c7, 1E) EN-status=JP text='{1E}んモォーッ'
+verify KNOWN 0x2d1865 cow bark (low bank copy): text_start=0x2d1865 exact (span 0x2d1865, 1E) EN-status=JP text='{1E}モー{1A}モー{1A}'
+verify KNOWN 0x2d186d cow bark (low bank copy): text_start=0x2d186d exact (span 0x2d186d, 1E) EN-status=JP text='{1E}んモォーッ'
+verify KNOWN 0x4d3918 cow bark (low bank copy): text_start=0x4d3918 exact (span 0x4d3918, 1E) EN-status=JP text='{1E}ンモーッ'
+verify KNOWN 0x131f98 untranslated magic description copy: text_start=0x131f9a delta=+2 (span 0x131f98, name) EN-status=JP text='＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n息絶えてしまった仲間·11·人を\\nＨＰ全回復で{1A}復活させる魔法'
+verify KNOWN 0x262b4e playable-char greeting record: text_start=0x262b4e exact (span 0x262b4e, 1E) EN-status=JP text='{1E}おお{1A}勇者＠Ｍさん{1B}\\n{1A}お元気ですか？'
+verify KNOWN 0x2ac236 Kabachi village record: text_start=0x2ac236 exact (span 0x2ac236, 1E) EN-status=JP text='{1E}カバチの村にはな\\n{1A}占い師が{1A}住んでるそうだ'
+verify KNOWN 0x440c81 lava prompt record: text_start=0x440c81 exact (span 0x440c81, 1E) EN-status=JP text='{1E}＠Ｍ様{1B}\\n上の溶岩を{1A}固めますか？'
+verify KNOWN 0x642d21 short interjection record: text_start=0x642d21 exact (span 0x642d21, 1E) EN-status=JP text='{1E}う{1A}ううーん…'
+verify KNOWN 0x7f0d25 short FX/noise record: text_start=0x7f0d25 exact (span 0x7f0d25, 1E) EN-status=JP text='{1E}ププ{1A}プペ{1A}ププウン'
+verify KNOWN 0x281151 short FX/noise record copy: text_start=0x281151 exact (span 0x281151, 1E) EN-status=JP text='{1E}ププ{1A}プペ{1A}プウン'
+verify KNOWN 0x25036e boot backup-RAM warning (code-prefixed): text_start=0x2503c2 delta=+84 (span 0x25036e, walk) EN-status=JP text='化してから\\nゲームをスタートして下さい'
+verify KNOWN 0x7d7466 Tarla village advance line: text_start=0x7d7466 exact (span 0x7d7453, walk) EN-status=JP text='セイドンの親子が\\nターラの村を\\n押しはじめた{1B}'
+verify KNOWN 0xb125a1 evil army ambush line: text_start=0xb1259f delta=-2 (span 0xb12595, walk) EN-status=JP text='だド邪悪の軍団は\\n待ち伏せを{1A}していた{1B}\\n{1A}'
+verify KNOWN 0x3ad6cd hot-spring medicine line: text_start=0x3ad6cd exact (span 0x3ad6b1, walk) EN-status=JP text='温泉の薬が{1A}効いた{1B}\\n{1A}\\n{1A}'
+verify KNOWN 0xb287bb snap-out-of-it line: text_start=0xb287bb exact (span 0xb287bb, name) EN-status=JP text='＠·10·たちは\\nふっと{1A}我にかえった{1B}\\n{1A}'
+verify KNOWN 0x45b24c cannot-use-here line: text_start=0x45b24e delta=+2 (span 0x45b24c, walk) EN-status=JP text='それは\\nここでは{1A}使えない{1B}'
+verify KNOWN 0x130639 cannot-use-now line: text_start=0x13063c delta=+3 (span 0x130639, walk) EN-status=JP text='今は{1A}つかえない{1B}'
+verify KNOWN 0x12e5ff cannot-use-now line copy: text_start=0x12e607 delta=+8 (span 0x12e5ff, walk) EN-status=JP text='今は{1A}つかえない'
+verify KNOWN 0x841d5 legalWarning line: text_start=0x841d5 exact (span 0x841d5, walk) EN-status=JP text='法により禁じられております。'
+verify KNOWN 0x888f28 short squeak record: text_start=0x888f28 exact (span 0x888f28, 1E) EN-status=JP text='{1E}プピ{1A}プピピ'
+verify KNOWN 0x12a464 music-room UI entry: text_start=0x12a466 delta=+2 (span 0x12a464, walk) EN-status=JP text='ェクトに変わります'
+verify KNOWN 0x12a471 music-room help text: text_start=0x12a49b delta=+42 (span 0x12a471, walk) EN-status=JP text='終了'
+verify KNOWN 0x376200 child-crying inline line: text_start=0x376203 delta=+3 (span 0x376200, walk) EN-status=JP text='どこからか\\n子供の泣き声がきこえる{1B}'
+verify KNOWN 0xb5d2b battle UI single-kanji label: text_start=0xb5d2b exact (span 0xb5d2b, walk) EN-status=JP text='前'
+verify KNOWN 0xb5d2e battle UI single-kanji label: text_start=0xb5d2e exact (span 0xb5d2e, walk) EN-status=JP text='後'
+verify KNOWN 0xb5d31 battle UI single-kanji label: text_start=0xb5d31 exact (span 0xb5d31, none) EN-status=JP text='横'
+verify KNOWN 0xb6c93 menu label behind control bytes: text_start=0xb6c93 exact (span 0xb6c92, walk) EN-status=JP text='道具'
+VERIFY: PASS

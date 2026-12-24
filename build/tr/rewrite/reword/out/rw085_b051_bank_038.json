@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw085_b051_bank_038",
+ "fingerprint": "e536cbe81c796394",
+ "units": {
+  "u_0668e4ec842a": {
+   "old": "@D drank the Milk.\\n Felt a little better.",
+   "new": "@D drank the Milk.\\n Felt a bit better.",
+   "round": 1
+  },
+  "u_26f281004a83": {
+   "old": "What a mess!\\n The village is in ruins!\\n Even the cows ran off!",
+   "new": "What a mess!\\n The village is ruined!\\n Even the cows ran off!",
+   "round": 1
+  },
+  "u_6f886e759026": {
+   "old": "Whoa, you scared me!\\n I thought Evil King Ero was back!\\n{1E}You know, Evil King Ero\\n used some incredible magic.\\n We all fought him.\\n{1E}And he was totally fine.\\n If he can use magic like that,\\n who could ever beat him?",
+   "new": "Whoa, you scared me!\\n I thought the Evil King Ero\\n had come back!\\n{1E}You know, Ero used\\n amazing magic.\\n We all fought him.\\n{1E}Yet he was totally fine.\\n If he can use magic like that,\\n who could ever beat him?",
+   "round": 3
+  }
+ },
+ "unfit": {}
+}

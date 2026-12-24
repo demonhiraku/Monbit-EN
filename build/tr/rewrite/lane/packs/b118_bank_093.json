@@ -1,0 +1,153 @@
+{
+ "batch_id": "b118_bank_093",
+ "scene": "bank_093",
+ "prev": [],
+ "next": [],
+ "names": "アルゴール = Algoll; 邪帝ギール = Gheel; サラマンの笛 = Salaman Flute (short: Salaman); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_5a348c94c1f9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "こいつう{1B}\\n{1A}アルゴール様を{1A}どうした{1B}\\n{1A}帰して{1A}やらないからな{1B}",
+   "jp_show": "こいつう \\n アルゴール様を どうした \\n 帰して やらないからな",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_5b3d8894c190",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=1",
+   "jp": "なんだよ{1A}おまえは{1B}\\n{1A}どこから{1A}来たんだ？\\n{1A}見かけない{1A}奴だなあ",
+   "jp_show": "なんだよ おまえは \\n どこから 来たんだ？\\n 見かけない 奴だなあ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_068a5d9d5e19",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "あたしたちに{1A}命令できるのは\\n{1A}サラマンの笛を持つ\\n{1A}アルゴール様だけよ{1B}{1B}",
+   "jp_show": "あたしたちに 命令できるのは\\n サラマンの笛を持つ\\n アルゴール様だけよ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_afe3a223174f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=1",
+   "jp": "あたしを{1A}女の子だと思って\\n{1A}甘くみると{1A}ひどいわよ{1B}\\n{1A}こう見えても{1A}邪悪の女兵なのよ{1B}",
+   "jp_show": "あたしを 女の子だと思って\\n 甘くみると ひどいわよ \\n こう見えても 邪悪の女兵なのよ",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_23e776ffc3c5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "おまえは{1A}帰さないぞ{1B}\\n{1A}子供だからって\\n{1A}邪悪の兵士を{1A}甘くみるなよ{1B}{1B}",
+   "jp_show": "おまえは 帰さないぞ \\n 子供だからって\\n 邪悪の兵士を 甘くみるなよ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_ecb99a1016f3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "へへへーだ{1B}\\n{1A}大人の奴ら{1A}ギール様に\\n{1A}すっかり{1A}ビクビクしやがってよ{1B}",
+   "jp_show": "へへへーだ \\n 大人の奴ら ギール様に\\n すっかり ビクビクしやがってよ",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_96415ed4c4ea",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "おいら{1A}きっと\\n{1A}ギール様に{1A}気に入られる\\n{1A}りっぱな{1A}邪悪の兵士になるぜっ{1B}",
+   "jp_show": "おいら きっと\\n ギール様に 気に入られる\\n りっぱな 邪悪の兵士になるぜっ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_e1afad6ee0be",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "あたしたちは\\n{1A}ギール様のために{1A}戦うのよ{1B}\\n{1A}あんたは{1A}帰さないわっ{1B}{1B}",
+   "jp_show": "あたしたちは\\n ギール様のために 戦うのよ \\n あんたは 帰さないわっ",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_6561de1cccc8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "あたい{1A}目覚めたわ{1B}\\n{1A}ギール様こそ{1A}この世界の大王{1B}\\n{1A}モンビット族なんか{1A}チョロイわ{1B}",
+   "jp_show": "あたい 目覚めたわ \\n ギール様こそ この世界の大王 \\n モンビット族なんか チョロイわ",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_80ffbe7f67ef",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "ぼくは\\n{1A}誇り高き{1A}邪悪の兵士だぞ{1B}\\n{1A}ギール様の{1A}忠実な部下だい{1B}",
+   "jp_show": "ぼくは\\n 誇り高き 邪悪の兵士だぞ \\n ギール様の 忠実な部下だい",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_38418cbaf1a3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "あなた{1A}なによ{1B}\\n{1A}のんびり{1A}おしゃべりなんかして\\n{1A}これから{1A}世界の征服に行くのに{1B}",
+   "jp_show": "あなた なによ \\n のんびり おしゃべりなんかして\\n これから 世界の征服に行くのに",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_cef49363639e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "うれしいな\\n{1A}ぼくたち{1A}ギール様のために\\n{1A}お役に立てるなんて{1A}夢みたいだ{1B}",
+   "jp_show": "うれしいな\\n ぼくたち ギール様のために\\n お役に立てるなんて 夢みたいだ",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_b9bd83a9a04f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=256;lines<=1",
+   "jp": "何奴じゃ{1A}おまえは{1B}{1B}\\n{1A}よくもこの{1A}閉ざされた岩山に\\n{1A}入ってこれたものだ……ん？\\n{1E}ほほお…そうか{1B}\\n{1A}おまえが{1A}うわさに聞いた\\n{1A}モンビット族の生残りだな{1B}\\n{1E}残念だが{1A}子供たちの心は{1A}すでに\\n{1A}この私{1A}アルゴールが\\n{1A}サラマンの笛に{1A}封じ込めたわ{1B}\\n{1E}そのかわりに{1A}子供たちには\\n{1A}邪悪の心を{1A}うえつけたのだよ\\n{1A}今や{1A}ギール様の忠実な兵士さ\\n{1E}むほほ{1A}ちょうどよい\\n{1A}子供たちと共に{1A}おまえも\\n{1A}ギール様への{1A}みやげとしよう{1B}{1B}",
+   "jp_show": "何奴じゃ おまえは \\n よくもこの 閉ざされた岩山に\\n 入ってこれたものだ……ん？\\n{1E}ほほお…そうか \\n おまえが うわさに聞いた\\n モンビット族の生残りだな \\n{1E}残念だが 子供たちの心は すでに\\n この私 アルゴールが\\n サラマンの笛に 封じ込めたわ \\n{1E}そのかわりに 子供たちには\\n 邪悪の心を うえつけたのだよ\\n 今や ギール様の忠実な兵士さ\\n{1E}むほほ ちょうどよい\\n 子供たちと共に おまえも\\n ギール様への みやげとしよう",
+   "legacy_len": 405
+  },
+  {
+   "unit_id": "u_5bbb675136dd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠Ｓは\\n＠·11·を{1A}吹いた",
+   "jp_show": "@Sは\\n@[11]を 吹いた",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_0f73d71371e6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=50",
+   "jp": "笛の音は{1A}子供たちの\\n邪悪の心を拭い去り\\n吹く者の{1A}正しき心をうえつけた",
+   "jp_show": "笛の音は 子供たちの\\n邪悪の心を拭い去り\\n吹く者の 正しき心をうえつけた",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_f0cd37c0b4fd",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=13",
+   "jp": "＠·10·は\\n眠りにおちた{1B}",
+   "jp_show": "@[10]は\\n眠りにおちた",
+   "legacy_len": 11
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "batch_id": "b005_bank_016",
+ "ok": true,
+ "units": {
+  "u_be7e33cb9bbb": {
+   "faithful": "Ameri's seal, set into the ring of Monbit seals,\\nglows orange with the warmth of great nature.",
+   "final": "Ameri's seal, set in the ring of Monbit seals,\\nglows orange with the warmth of great nature."
+  },
+  "u_80ee67600e4f": {
+   "faithful": "From Ameri's seal, orange light bursts forth,\\nwrapping @D in radiance.",
+   "final": "Orange light bursts from Ameri's seal,\\nwrapping @D in radiance."
+  },
+  "u_d49254abfead": {
+   "faithful": "Now, by the power of Ameri's seal,\\n@D evolved into a Fire Dragon.\\n@D became able to breathe flames.\\n@D's wounds healed.\\nPower surged through @D's body.",
+   "final": "By the power of Ameri's seal,\\n@D evolved into a Fire Dragon.\\n@D can now breathe flames.\\n@D's wounds healed.\\nPower surges through @D's body."
+  },
+  "u_09643cdb0b3c": {
+   "faithful": "Aus's seal, set into the ring of Monbit seals, is filled with the purple radiance of the power of love that nurtures the people.",
+   "final": "Set in the ring of Monbit seals, Aus's seal glows purple with the power of love that nurtures the people."
+  },
+  "u_8422925aa072": {
+   "faithful": "Purple light bursts forth from Aus's seal,\\nwrapping @D in radiance.",
+   "final": "Purple light bursts from Aus's seal,\\nwrapping @D in radiance."
+  },
+  "u_4fe1fbb8344c": {
+   "faithful": "Now, by the power of Aus's seal,\\n@D evolved into a Sky Dragon.\\n@D grew wings.\\nWith @M and @Q aboard,\\nit can now fly through the sky.\\n@D's wounds have healed.\\nPower surges through @D's body.",
+   "final": "By Aus's seal's power,\\n@D became a Sky Dragon.\\n@D grew wings.\\nWith @M and @Q aboard,\\nit can now fly.\\n@D's wounds healed.\\nPower fills @D's body."
+  },
+  "u_3c60b24e7746": {
+   "faithful": "Learned the magic of @[11].",
+   "final": "Learned @[11] magic."
+  },
+  "u_9428397f0bde": {
+   "faithful": "Aura\\nSummon Shadow?\\n",
+   "final": "Aura\\nSummon Shadow?\\n"
+  },
+  "u_0a3fed191f9b": {
+   "faithful": "Aura\\nSummoned Shadow.\\n",
+   "final": "Aura\\nShadow was summoned.\\n"
+  },
+  "u_c8304d79a890": {
+   "faithful": "Not enough Aura to summon.",
+   "final": "Not enough Aura to summon."
+  },
+  "u_c7be4621c882": {
+   "faithful": "@[10]> MP cost @[11]\\n@[12] Lightning magic for about [12][10] points\\non an enemy [11] group",
+   "final": "@[10]> MP cost @[11]\\n@[12] Lightning magic, about [12][10] points\\non an enemy [11] group"
+  },
+  "u_434d9a55d254": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] Lightning magic for about [17][10] points\\non an enemy [11] group",
+   "final": "<@[10]> MP cost @[11]\\n@[12] Lightning magic, about [17][10] points\\nof damage to an enemy [11] group"
+  },
+  "u_f4c27956af58": {
+   "faithful": "<@[10]> MP cost @[11]\\nEnemy [11] group: about [11][12][10] points\\n@[12] Lightning magic",
+   "final": "<@[10]> MP cost @[11]\\n@[12] Lightning magic: about [11][12][10] points\\non an enemy [11] group"
+  },
+  "u_90e28ff004f7": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that restores [13][10] points\\nof HP to [11] people",
+   "final": "<@[10]> MP cost @[11]\\nMagic that restores [13][10] HP\\nfor [11] people"
+  },
+  "u_18ff21bf19d7": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that restores [19][10] points\\nof HP to [11] people",
+   "final": "<@[10]> MP cost @[11]\\nMagic that restores [19][10] HP\\nfor [11] people"
+  },
+  "u_4ecbb0e1b7e3": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that fully restores the HP of [11] people",
+   "final": "<@[10]> MP cost @[11]\\nMagic that fully restores HP for [11] people"
+  },
+  "u_8b5c3dc499f4": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that returns you in an instant to any village or town you have visited",
+   "final": "<@[10]> MP cost @[11]\\nMagic that returns you in an instant to any village or town you have visited"
+  },
+  "u_becd1b4f079a": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] Aurora magic for about [16][15] points\\non a row of enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] Aurora magic, about [16][15] points\\non a row of enemies"
+  },
+  "u_57ae043a3def": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] Aurora magic for about [19][10] points\\non a row of enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] Aurora magic, about [19][10] points\\non a row of enemies"
+  },
+  "u_d08227685e0e": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] Aurora magic for about [11][17][10] points\\non a row of enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] Aurora magic: about [11][17][10] points\\non a row of enemies"
+  },
+  "u_2afb37fe75dd": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] Piercing Light magic: about [11][12][10] points\\non [11] nearby enemies, about [16][10] points\\non all distant enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] Piercing Light magic: about [11][12][10] points\\non [11] nearby enemies, about [16][10] points\\non all distant enemies"
+  },
+  "u_dc06c3d9d322": {
+   "faithful": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to [11] nearby enemies\\nAbout [19][15] points to all distant enemies\\n@[12] Piercing Light magic",
+   "final": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to [11] nearby enemies\\nAbout [19][15] points to all distant enemies\\n@[12] Piercing Light magic"
+  }
+ },
+ "bad": {}
+}

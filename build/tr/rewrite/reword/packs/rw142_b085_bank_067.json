@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw142_b085_bank_067",
+ "source_batch": "b085_bank_067",
+ "scene": "bank_067",
+ "names": "邪帝ギール = Gheel; エミー = Amy; モンビット族 = Monbit",
+ "fingerprint": "4baf5490c8b25df9",
+ "rows": [
+  {
+   "unit_id": "u_f0ca00e00d49",
+   "class": "dialogue",
+   "jp": "え{1A}えへへ{1A}へへ{1A}ひひひひっ\\n{1A}ひゃはっ{1A}なは{1A}ギャハハハハッ\\n{1A}ごめん{1A}笑いじょうごなんだケケケ",
+   "jp_show": "え えへへ へへ ひひひひっ\\n ひゃはっ なは ギャハハハハッ\\n ごめん 笑いじょうごなんだケケケ",
+   "old_en": "Heh heh hee hee hee!\\n Hyah hah gya ha ha ha!\\n Sorry, I got a laughing fit, ke ke ke.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "57",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1131cd2733d0",
+   "class": "dialogue",
+   "jp": "なーによ{1A}おっさん{1B}\\n{1A}スケベな{1A}ヒゲつけちゃってさ{1B}\\n{1A}女が{1A}飲んじゃ悪いってのかい{1B}",
+   "jp_show": "なーによ おっさん \\n スケベな ヒゲつけちゃってさ \\n 女が 飲んじゃ悪いってのかい",
+   "old_en": "What's your problem, old man?\\n Putting on a dirty fake beard.\\n Are you saying women shouldn't drink?",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "69",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_58e84172f208",
+   "class": "dialogue",
+   "jp": "まいっちまうなあ{1A}これだもの…\\n{1A}うちのかあちゃん{1A}酒ぐせ悪くてな\\n{1A}いつもは{1A}いいかあちゃんなんだよ",
+   "jp_show": "まいっちまうなあ これだもの…\\n うちのかあちゃん 酒ぐせ悪くてな\\n いつもは いいかあちゃんなんだよ",
+   "old_en": "I'm at my wit's end, I tell you...\\n My mom's a bad drunk,\\n but she's usually a good mom.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "58",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9db1c0217f51",
+   "class": "dialogue",
+   "jp": "ウイッ{1A}よっ{1A}あんたその耳……\\n{1A}へへ{1A}お耳が{1A}ながいのねーってか\\n{1A}店のねえちゃんみてえだね{1A}へへへ",
+   "jp_show": "ウイッ よっ あんたその耳……\\n へへ お耳が ながいのねーってか\\n 店のねえちゃんみてえだね へへへ",
+   "old_en": "Ooh, hey, those ears of yours...\\n Heh heh, \"Your ears are so long,\" huh?\\n You look just like a girl from the shop, heh heh heh.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "89",
+    "overflow_bytes": "33",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c5541056dacc",
+   "class": "dialogue",
+   "jp": "この店の{1A}女の子は\\n{1A}けっこう{1A}ごっくんもんですなあ\\n{1A}だんなも{1A}よく来るんですかい？",
+   "jp_show": "この店の 女の子は\\n けっこう ごっくんもんですなあ\\n だんなも よく来るんですかい？",
+   "old_en": "The girls in this shop\\n are quite the lookers, aren't they.\\n Do you come here often too, mister?",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "61",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_eb3890cb834a",
+   "class": "dialogue",
+   "jp": "あたし{1A}ふられちゃってさー\\n{1A}今日は{1A}とことん飲むわ{1B}\\n{1A}あなた{1A}相手してくださる？",
+   "jp_show": "あたし ふられちゃってさー\\n 今日は とことん飲むわ \\n あなた 相手してくださる？",
+   "old_en": "I just got dumped, you see...\\n Today I'm drinking till the end.\\n Would you keep me company?",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "65",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f47980cb0641",
+   "class": "dialogue",
+   "jp": "なあんてね{1A}悪いけど\\n{1A}ヒゲの男は{1A}しゅみじゃないわ{1B}\\n{1A}あー{1A}いい男は{1A}いないかなーっ{1B}",
+   "jp_show": "なあんてね 悪いけど\\n ヒゲの男は しゅみじゃないわ \\n あー いい男は いないかなーっ",
+   "old_en": "Just kidding. Sorry, but\\n bearded men aren't my type.\\n Ah, isn't there any good-looking man around?",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "66",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1bcb382690ad",
+   "class": "dialogue",
+   "jp": "なによ{1A}おっさん{1B}\\n{1A}おどりこには{1A}手をふれないでっ{1B}",
+   "jp_show": "なによ おっさん \\n おどりこには 手をふれないでっ",
+   "old_en": "What's your problem, old man?\\n Don't touch the dancers!",
+   "constraints": "max_slot=28;lines<=1",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "37",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=28;jp_lines=1"
+   }
+  }
+ ]
+}

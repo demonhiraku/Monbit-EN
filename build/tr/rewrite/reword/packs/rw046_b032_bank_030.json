@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw046_b032_bank_030",
+ "source_batch": "b032_bank_030",
+ "scene": "bank_030",
+ "names": "邪帝ギール = Gheel; ノール = Noor; 大神官 = Great Priest; モンビット族 = Monbit; トンテ族 = Tonte",
+ "fingerprint": "446543e928e175b4",
+ "rows": [
+  {
+   "unit_id": "u_fdc6ce6ee6a6",
+   "class": "dialogue",
+   "jp": "旅をするんなら\\n{1A}なんでも屋によってみな\\n{1A}いろんな道具が{1A}おいてあるからさ",
+   "jp_show": "旅をするんなら\\n なんでも屋によってみな\\n いろんな道具が おいてあるからさ",
+   "old_en": "If you're going traveling,\\n stop by the general store.\\n They've got all sorts of items.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "53",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_732c662cc0d4",
+   "class": "dialogue",
+   "jp": "お帰りなさい{1B}{1A}…あら\\n{1A}大神官さまじゃなかったのね\\n{1A}\\n{1E}お耳が長くて\\n{1A}似ていらっしゃったもので\\n{1A}まちがえてしまいましたわ",
+   "jp_show": "お帰りなさい …あら\\n 大神官さまじゃなかったのね\\n \\n{1E}お耳が長くて\\n 似ていらっしゃったもので\\n まちがえてしまいましたわ",
+   "old_en": "Welcome home... Oh my,\\nyou're not the Great Priest.\\n \\n{1E}Your ears are long,\\n and you looked so alike,\\n so I made a mistake.",
+   "constraints": "max_slot=72;lines<=6",
+   "fit": {
+    "src": "72",
+    "enc_bytes": "78",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=72;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_d7c68f9a4eb4",
+   "class": "dialogue",
+   "jp": "今{1A}世界は{1A}邪帝ギールと\\n{1A}その邪悪の軍団のために\\n{1A}滅ぼされようとしています",
+   "jp_show": "今 世界は 邪帝ギールと\\n その邪悪の軍団のために\\n 滅ぼされようとしています",
+   "old_en": "Right now, the world is about to be\\n destroyed by the Evil Emperor Gheel\\n and his army of evil.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "59",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_019d1205bca2",
+   "class": "dialogue",
+   "jp": "きゃあ{1A}どうしたっていうの\\n{1A}こんなに{1A}真っ暗になってしまって\\n{1A}助けて{1A}恐いわ{1A}恐いわ{1B}",
+   "jp_show": "きゃあ どうしたっていうの\\n こんなに 真っ暗になってしまって\\n 助けて 恐いわ 恐いわ",
+   "old_en": "Kyaa! What's going on?\\n It's gone pitch black!\\n Help! I'm scared, I'm scared!",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "51",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4b0a0e0cf7ce",
+   "class": "dialogue",
+   "jp": "お帰りなさい{1B}\\n{1A}モンビット族の大神官\\n{1A}＠Ｍ様{1B}\\n{1E}きっと{1A}＠Ｍ様のお力で\\n{1A}邪帝ギールを{1A}倒してくださいね{1B}\\n{1A}",
+   "jp_show": "お帰りなさい \\n モンビット族の大神官\\n @M様 \\n{1E}きっと @M様のお力で\\n 邪帝ギールを 倒してくださいね \\n",
+   "old_en": "Welcome home.\\n Great Priest of the Monbit,\\n Lord @M.\\n{1E}Please defeat the Evil Emperor Gheel\\n with your power, Lord @M.\\n",
+   "constraints": "max_slot=73;lines<=1",
+   "fit": {
+    "src": "73",
+    "enc_bytes": "80",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=73;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bfabb35cd376",
+   "class": "dialogue",
+   "jp": "あれれえ{1A}お耳が長いんだね\\n{1A}全滅しちゃったっていう\\n{1A}モンビット族みたいだね{1B}",
+   "jp_show": "あれれえ お耳が長いんだね\\n 全滅しちゃったっていう\\n モンビット族みたいだね",
+   "old_en": "Ohh, your ears are long.\\n You're like the Monbit,\\n the ones who got wiped out.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "49",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  }
+ ]
+}

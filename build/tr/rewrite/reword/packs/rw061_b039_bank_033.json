@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw061_b039_bank_033",
+ "source_batch": "b039_bank_033",
+ "scene": "bank_033",
+ "names": "邪帝ギール = Gheel; 戦士のマント = Warrior's Cape (short: WarCape)",
+ "fingerprint": "e5e7d1820d4f048d",
+ "rows": [
+  {
+   "unit_id": "u_dcea54394484",
+   "class": "dialogue",
+   "jp": "主人は{1A}この村の{1A}兵士です\\n{1A}外のようすを見に{1A}出かけましたが\\n{1A}無事帰ってくるか{1A}心配です",
+   "jp_show": "主人は この村の 兵士です\\n 外のようすを見に 出かけましたが\\n 無事帰ってくるか 心配です",
+   "old_en": "My husband is a soldier here. He went out to check outside, but I worry he'll come back safe.",
+   "constraints": "max_slot=59;lines<=3",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "61",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9f6855baceb2",
+   "class": "dialogue",
+   "jp": "や{1B}{1A}あなたのその長い耳{1B}\\n{1A}うーん…\\n{1A}思い出します",
+   "jp_show": "や あなたのその長い耳 \\n うーん…\\n 思い出します",
+   "old_en": "Oh, your long ears. Hmm... it brings back memories.",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "34",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  }
+ ]
+}

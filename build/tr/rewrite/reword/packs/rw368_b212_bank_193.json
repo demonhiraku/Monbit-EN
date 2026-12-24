@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw368_b212_bank_193",
+ "source_batch": "b212_bank_193",
+ "scene": "bank_193",
+ "names": "(none)",
+ "fingerprint": "3957440682bbe5a1",
+ "rows": [
+  {
+   "unit_id": "u_02be20a02305",
+   "class": "dialogue",
+   "jp": "お楽しみいただけましたか？\\n{1A}よろしかったら\\n{1A}また{1A}どうぞ{1B}",
+   "jp_show": "お楽しみいただけましたか？\\n よろしかったら\\n また どうぞ",
+   "old_en": "Did you enjoy the show?\\n If you liked it,\\n please come again.",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "40",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ca7ab0249786",
+   "class": "dialogue",
+   "jp": "ぜひ{1A}遊んでいってください{1B}\\n{1A}\\n{1A}",
+   "jp_show": "ぜひ 遊んでいってください \\n \\n",
+   "old_en": "Please stay and enjoy the show. \\n \\n",
+   "constraints": "max_slot=19;lines<=3",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "20",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_958e84095943",
+   "class": "dialogue",
+   "jp": "あのー\\n{1A}お客さん{1B}\\n{1A}\\n{1E}お金が{1A}足りないようですね\\n{1A}今度来る時は{1A}·15··10·ゴールド\\n{1A}用意して{1A}来てくださいねっ{1B}",
+   "jp_show": "あのー\\n お客さん \\n \\n{1E}お金が 足りないようですね\\n 今度来る時は [15][10]ゴールド\\n 用意して 来てくださいねっ",
+   "old_en": "Um...\\n Sir, \\n \\n{1E}It seems you don't have enough money.\\n Next time you come, please bring\\n [15][10] gold with you, okay?",
+   "constraints": "max_slot=68;lines<=1",
+   "fit": {
+    "src": "68",
+    "enc_bytes": "73",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "6",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=68;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_eac0b4652653",
+   "class": "dialogue",
+   "jp": "不安な世の中に{1A}いっぷくの清涼剤\\n{1A}それが{1A}我が曲芸団のモットーです\\n{1A}ごゆっくり{1A}どーぞ{1B}",
+   "jp_show": "不安な世の中に いっぷくの清涼剤\\n それが 我が曲芸団のモットーです\\n ごゆっくり どーぞ",
+   "old_en": "A breath of fresh air in uneasy times.\\n That is our troupe's motto.\\n Please, take your time and enjoy.",
+   "constraints": "max_slot=57;lines<=1",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "65",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ee5c415c3d93",
+   "class": "dialogue",
+   "jp": "さあ{1A}お客様\\n{1A}まもなく{1A}始まりますので\\n{1A}お席に{1A}ついてくださいよ{1B}",
+   "jp_show": "さあ お客様\\n まもなく 始まりますので\\n お席に ついてくださいよ",
+   "old_en": "Come now, honored guest.\\n The show will begin shortly,\\n so please take your seat.",
+   "constraints": "max_slot=39;lines<=1",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "51",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=39;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1db240effcd1",
+   "class": "dialogue",
+   "jp": "みなさま{1A}最後までご観覧いただき\\n{1A}まことに{1A}ありがとうございました\\n{1A}本日は{1A}これにて終了です",
+   "jp_show": "みなさま 最後までご観覧いただき\\n まことに ありがとうございました\\n 本日は これにて終了です",
+   "old_en": "Everyone, thank you so very much\\n for watching until the very end.\\n That concludes today's show.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "60",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_299039ae8f81",
+   "class": "dialogue",
+   "jp": "お忘れ物の{1A}ございませんよう\\n{1A}お帰りください\\n{1A}またのご来場を{1A}お待ちいたします",
+   "jp_show": "お忘れ物の ございませんよう\\n お帰りください\\n またのご来場を お待ちいたします",
+   "old_en": "Please make sure you haven't forgotten anything\\n as you head home.\\n We look forward to your next visit.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "67",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "142",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5674b10f7996",
+   "class": "dialogue",
+   "jp": "はいっ{1B}{1A}盛大なる拍手\\n{1A}ありがとう{1A}ございましたっ{1B}\\n{1A}つづいては…",
+   "jp_show": "はいっ 盛大なる拍手\\n ありがとう ございましたっ \\n つづいては…",
+   "old_en": "Yes! A grand round of applause,\\n thank you very much! \\n Next up...",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "46",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  }
+ ]
+}

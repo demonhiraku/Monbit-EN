@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw316_b180_bank_130",
+ "source_batch": "b180_bank_130",
+ "scene": "bank_130",
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 王家の証 = Royal Seal (short: RoySeal); ストーク = Stoke; モンビット族 = Monbit",
+ "fingerprint": "62097594dc31bcc0",
+ "rows": [
+  {
+   "unit_id": "u_4a4e7c559276",
+   "class": "dialogue",
+   "jp": "わはは…{1A}わっははははは\\n{1A}約束通り{1A}王家の証は\\n{1A}くれてやる{1B}",
+   "jp_show": "わはは… わっははははは\\n 約束通り 王家の証は\\n くれてやる",
+   "old_en": "Wahaha... wahahahahaha! As promised, I'll give you the Royal Seal.",
+   "constraints": "max_slot=39;lines<=1",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "43",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=39;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "batch_id": "r203_b203_bank_182",
+ "names": "カリアランド = Karialand; 邪王バーブ = Baab; 邪王ビング = Bing; 邪黒竜 = BlkDrg; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; 邪王 = Evil King; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_261ac3ac3939",
+   "class": "dialogue",
+   "jp": "なんと{1A}なんと\\n{1A}しょうこりも無く{1A}おまえたち\\n{1A}生きて帰ることは{1A}許さぬぞ{1B}",
+   "jp_show": "なんと なんと\\n しょうこりも無く おまえたち\\n 生きて帰ることは 許さぬぞ",
+   "en": "How... how dare you!\\nShameless as ever, you won't\\nleave here alive!"
+  },
+  {
+   "unit_id": "u_6c4e20663fe7",
+   "class": "dialogue",
+   "jp": "おまえたちだけが\\n{1A}ドラゴンを{1A}操れると思ったら\\n{1A}大きな{1A}まちがいよ",
+   "jp_show": "おまえたちだけが\\n ドラゴンを 操れると思ったら\\n 大きな まちがいよ",
+   "en": "If you think only you can\\ncontrol the dragon, you are\\nsorely mistaken!"
+  },
+  {
+   "unit_id": "u_d6cf79183302",
+   "class": "dialogue",
+   "jp": "私のもつ{1A}偉大なる\\n{1A}邪悪の力により\\n{1A}目にものを{1A}見せてくれよう{1B}",
+   "jp_show": "私のもつ 偉大なる\\n 邪悪の力により\\n 目にものを 見せてくれよう",
+   "en": "With the great evil power I\\npossess, I shall show you\\nsomething."
+  },
+  {
+   "unit_id": "u_0f5c8c53c38e",
+   "class": "dialogue",
+   "jp": "邪悪の恐怖を\\n{1A}たっぷりと\\n{1A}味わうがよいわっ{1B}{1B}",
+   "jp_show": "邪悪の恐怖を\\n たっぷりと\\n 味わうがよいわっ",
+   "en": "Savor the terror of evil\\nto your heart's content!"
+  },
+  {
+   "unit_id": "u_b6465d69b2b6",
+   "class": "dialogue",
+   "jp": "ふははははっ{1A}おまえたち\\n{1A}もはや{1A}逃げようも\\n{1A}無いことを{1A}知れ{1B}",
+   "jp_show": "ふははははっ おまえたち\\n もはや 逃げようも\\n 無いことを 知れ",
+   "en": "Fuhahahaha! Know that you\\nhave no way left to escape!"
+  },
+  {
+   "unit_id": "u_66bc02b61789",
+   "class": "dialogue",
+   "jp": "出でよ{1B}{1A}我がしもべ{1B}\\n{1A}我が命に{1A}従う者たちよ{1B}\\n{1A}我が声に目覚め{1A}蘇るのだっ{1B}{1B}",
+   "jp_show": "出でよ 我がしもべ \\n 我が命に 従う者たちよ \\n 我が声に目覚め 蘇るのだっ",
+   "en": "Come forth, my servants!\\nYou who follow my command!\\nWake at my voice and rise!"
+  },
+  {
+   "unit_id": "u_a80d91325a7c",
+   "class": "dialogue",
+   "jp": "ギールさま\\n{1A}エローにて{1A}ございます\\n{1A}二度と再び{1A}遅れは取りませぬ{1B}",
+   "jp_show": "ギールさま\\n エローにて ございます\\n 二度と再び 遅れは取りませぬ",
+   "en": "Gheel-sama, this is Ero.\\nI will never be late again."
+  },
+  {
+   "unit_id": "u_4cb6e5a8f1eb",
+   "class": "dialogue",
+   "jp": "レッダ{1A}よみがえった{1B}\\n{1A}レッダ{1A}今度こそ\\n{1A}ギールさまのため{1A}ガンバル{1B}",
+   "jp_show": "レッダ よみがえった \\n レッダ 今度こそ\\n ギールさまのため ガンバル",
+   "en": "Redda is revived.\\nNow Redda will do her best\\nfor Gheel-sama."
+  },
+  {
+   "unit_id": "u_aa4b56a536b9",
+   "class": "dialogue",
+   "jp": "ぐふふふ{1A}ギールさま\\n{1A}このバーブ{1A}更に力を秘めて\\n{1A}蘇りましたぞ{1B}",
+   "jp_show": "ぐふふふ ギールさま\\n このバーブ 更に力を秘めて\\n 蘇りましたぞ",
+   "en": "Guhuhuhu, Gheel-sama.\\nThis Baab has revived with\\neven greater power!"
+  },
+  {
+   "unit_id": "u_4db8909d0840",
+   "class": "dialogue",
+   "jp": "ブール{1A}参上いたしました\\n{1A}今こそ{1A}ギールさまのため\\n{1A}我ら{1A}力を合せ戦いましょうぞ{1B}",
+   "jp_show": "ブール 参上いたしました\\n 今こそ ギールさまのため\\n 我ら 力を合せ戦いましょうぞ",
+   "en": "Buul has arrived.\\nNow, for Gheel-sama's sake,\\nlet us join forces and fight!"
+  },
+  {
+   "unit_id": "u_44fbb5522c69",
+   "class": "dialogue",
+   "jp": "ほほほほ…{1A}ビングでございます\\n{1A}ここな虫けらどもは{1A}我ら\\n{1A}·15·人の邪王に{1A}おまかせあれ{1B}",
+   "jp_show": "ほほほほ… ビングでございます\\n ここな虫けらどもは 我ら\\n [15]人の邪王に おまかせあれ",
+   "en": "Hohohoho... I am Bing.\\nLeave these insects to us\\n[15] Evil Kings."
+  },
+  {
+   "unit_id": "u_375622b58f14",
+   "class": "dialogue",
+   "jp": "ふふふふ…{1A}·15·人の邪王よ\\n{1A}そなたたちの{1A}真の姿を\\n{1A}現す時が{1A}きたようだ",
+   "jp_show": "ふふふふ… [15]人の邪王よ\\n そなたたちの 真の姿を\\n 現す時が きたようだ",
+   "en": "Fufufufu... [15] Evil Kings,\\nit is time for you to show\\nyour true forms."
+  },
+  {
+   "unit_id": "u_c97020b4dbce",
+   "class": "dialogue",
+   "jp": "·15·つの力を合せよ{1B}\\n{1A}結集し{1A}·15·体を成せ{1B}\\n{1A}姿を見せよ{1A}我がドラゴンよ{1B}",
+   "jp_show": "[15]つの力を合せよ \\n 結集し [15]体を成せ \\n 姿を見せよ 我がドラゴンよ",
+   "en": "Unite the [15] powers!\\nLet the [15] form one body!\\nCome forth, my dragon!"
+  },
+  {
+   "unit_id": "u_4782c8a63a64",
+   "class": "dialogue",
+   "jp": "その力{1A}大地を引き裂き\\n{1A}その声{1A}雷鳴の如く天にとどろけ\\n{1A}邪悪のドラゴン{1A}邪黒竜よ{1B}{1B}",
+   "jp_show": "その力 大地を引き裂き\\n その声 雷鳴の如く天にとどろけ\\n 邪悪のドラゴン 邪黒竜よ",
+   "en": "That power splits the earth;\\nthat voice thunders through\\nthe sky. Evil dragon, Black Dragon!"
+  },
+  {
+   "unit_id": "u_ab187141d80a",
+   "class": "dialogue",
+   "jp": "我を恐れぬ{1A}そやつらをうて{1B}\\n{1A}モンビット族を{1A}滅ぼせ{1B}\\n{1A}それに従う{1A}ドラゴンを倒すのだ{1B}",
+   "jp_show": "我を恐れぬ そやつらをうて \\n モンビット族を 滅ぼせ \\n それに従う ドラゴンを倒すのだ",
+   "en": "Strike down those who do not\\nfear me! Destroy the Monbit!\\nDefeat the dragon that serves them!"
+  },
+  {
+   "unit_id": "u_75d2c9428eac",
+   "class": "dialogue",
+   "jp": "行け{1B}{1A}邪黒竜よ{1B}",
+   "jp_show": "行け 邪黒竜よ",
+   "en": "Go, Black Dragon!"
+  },
+  {
+   "unit_id": "u_b6f2e96fd5bd",
+   "class": "dialogue",
+   "jp": "ぬぬっぬおおおおーっ{1B}\\n{1A}おまえたち{1A}あくまでも\\n{1A}このギールに{1A}挑むのかぁっ{1B}",
+   "jp_show": "ぬぬっぬおおおおーっ \\n おまえたち あくまでも\\n このギールに 挑むのかぁっ",
+   "en": "Nngh... noooooo!\\nYou still dare to defy\\nthis Gheel?!"
+  },
+  {
+   "unit_id": "u_3b96c6b9c603",
+   "class": "dialogue",
+   "jp": "許せぬっ{1B}\\n{1A}許しては{1A}おけぬ{1B}",
+   "jp_show": "許せぬっ \\n 許しては おけぬ",
+   "en": "Unforgivable!\\nI will never forgive this!"
+  },
+  {
+   "unit_id": "u_d90793cd422a",
+   "class": "dialogue",
+   "jp": "打ち倒し\\n{1A}八ツ裂きに{1A}してくれるわっ{1B}{1B}",
+   "jp_show": "打ち倒し\\n 八ツ裂きに してくれるわっ",
+   "en": "I'll knock you down\\nand rip you in 8!"
+  },
+  {
+   "unit_id": "u_03a7c838513a",
+   "class": "markerless-plain",
+   "jp": "＠Ｍたちは\\n平和の神の声に{1A}呼び止められた",
+   "jp_show": "@Mたちは\\n平和の神の声に 呼び止められた",
+   "en": "God of Peace's voice\\nhalted @M's group."
+  },
+  {
+   "unit_id": "u_4d26260e7657",
+   "class": "dialogue",
+   "jp": "おお{1A}我が意志に{1A}従う者たちよ{1B}\\n{1A}よくぞ{1A}邪悪の帝王ギールを\\n{1A}倒してくれた{1B}",
+   "jp_show": "おお 我が意志に 従う者たちよ \\n よくぞ 邪悪の帝王ギールを\\n 倒してくれた",
+   "en": "Oh, you who obey my will!\\nWell done defeating the\\nEvil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_9bf326d6e3a4",
+   "class": "record",
+   "jp": "ゾは{1A}壊滅した\\n{1A}今{1A}平和はよみがえったのだ{1B}",
+   "jp_show": "ゾは 壊滅した\\n 今 平和はよみがえったのだ",
+   "en": "Zo was destroyed.\\nPeace is restored now."
+  }
+ ]
+}

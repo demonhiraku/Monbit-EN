@@ -1,0 +1,160 @@
+{
+ "batch_id": "r041_b041_bank_034",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 光のつゆ草 = Dewgrass; 進化のコケ = Evolution Moss (short: EvoMoss); 石像 = Stone Idol (short: Idol); エーデン = Eden; マール = Marl; トコス = Tokos; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_ca2b5c7744ff",
+   "class": "dialogue",
+   "jp": "エーデンの町へ{1A}ようこそ{1B}",
+   "jp_show": "エーデンの町へ ようこそ",
+   "en": "Welcome to Eden."
+  },
+  {
+   "unit_id": "u_b2f11d790380",
+   "class": "dialogue",
+   "jp": "ごらんください{1B}{1A}また{1A}みんなで\\n{1A}町を{1A}復興させることができました\\n{1A}どう{1A}にぎやかでしょう{1B}",
+   "jp_show": "ごらんください また みんなで\\n 町を 復興させることができました\\n どう にぎやかでしょう",
+   "en": "Look! We all rebuilt the town together again.\\n Isn't it lively?"
+  },
+  {
+   "unit_id": "u_6e44599f370a",
+   "class": "dialogue",
+   "jp": "この町には{1A}世界で{1A}ただ一店\\n{1A}あずかり屋さんが{1A}あるのよ{1B}",
+   "jp_show": "この町には 世界で ただ一店\\n あずかり屋さんが あるのよ",
+   "en": "This town has the world's only storage shop."
+  },
+  {
+   "unit_id": "u_5ce9544b1651",
+   "class": "dialogue",
+   "jp": "あなた{1A}知ってた？\\n{1A}この町に{1A}品物を預かってくれる\\n{1A}あずかり屋さんが{1A}開店したのよ{1B}",
+   "jp_show": "あなた 知ってた？\\n この町に 品物を預かってくれる\\n あずかり屋さんが 開店したのよ",
+   "en": "Did you know?\\n A shop that stores your goods opened here."
+  },
+  {
+   "unit_id": "u_24587f17640f",
+   "class": "dialogue",
+   "jp": "光は{1A}全世界の人々の{1A}大切な宝\\n{1A}また{1A}石像が{1A}盗まれぬよう\\n{1A}みんなで{1A}気をつけてますよ{1B}",
+   "jp_show": "光は 全世界の人々の 大切な宝\\n また 石像が 盗まれぬよう\\n みんなで 気をつけてますよ",
+   "en": "The light is a treasure to all the world.\\n We all watch the Stone Idol so it's never stolen again."
+  },
+  {
+   "unit_id": "u_a1915112aa64",
+   "class": "dialogue",
+   "jp": "誰かが{1A}石像を……\\n{1A}えっ{1B}？{1A}あなたが{1A}ほこらに{1B}？\\n{1A}なんと{1A}お礼を{1A}言ったらいいか",
+   "jp_show": "誰かが 石像を……\\n えっ ？ あなたが ほこらに ？\\n なんと お礼を 言ったらいいか",
+   "en": "Someone took the Stone Idol...\\n Eh? You, in the shrine?\\n How can I thank you?"
+  },
+  {
+   "unit_id": "u_ccc1b00b0b95",
+   "class": "dialogue",
+   "jp": "やあ{1A}あんた{1B}{1A}見てみねえ\\n{1A}おかげで{1A}ユーアランドは\\n{1A}平和だぜ{1B}{1A}うれしいねえ{1B}",
+   "jp_show": "やあ あんた 見てみねえ\\n おかげで ユーアランドは\\n 平和だぜ うれしいねえ",
+   "en": "Hey, take a look!\\n Thanks to you, Yourland's at peace. Makes me happy."
+  },
+  {
+   "unit_id": "u_b6b85fc71c65",
+   "class": "dialogue",
+   "jp": "あんたが{1A}石像を\\n{1A}取り返して{1A}くれたんだろ{1B}\\n{1A}強いんだねえ{1A}あんた{1B}",
+   "jp_show": "あんたが 石像を\\n 取り返して くれたんだろ \\n 強いんだねえ あんた",
+   "en": "You got the Stone Idol back, right?\\n You're strong, aren't you."
+  },
+  {
+   "unit_id": "u_523499f0dd25",
+   "class": "dialogue",
+   "jp": "あのね\\n{1A}ちゃわんをもつのは\\n{1A}ひだりだから{1A}うんと{1A}にしだから\\n{1E}みぎのほうに\\n{1A}しゃべるいしが\\n{1A}いるんだって",
+   "jp_show": "あのね\\n ちゃわんをもつのは\\n ひだりだから うんと にしだから\\n{1E}みぎのほうに\\n しゃべるいしが\\n いるんだって",
+   "en": "You know,\\n you hold a bowl in your left hand,\\n so way off to the west\\n{1E}on the right side,\\n there's a talking stone,\\n they say."
+  },
+  {
+   "unit_id": "u_9a5932fc6e43",
+   "class": "dialogue",
+   "jp": "石男は{1A}旅に{1A}出ましたか{1B}\\n{1A}今頃は{1A}どこに{1A}いますかねえ\\n{1A}無事でいると{1A}いいですね",
+   "jp_show": "石男は 旅に 出ましたか \\n 今頃は どこに いますかねえ\\n 無事でいると いいですね",
+   "en": "Did the Stone Man go on a journey?\\n Where might he be now?\\n I hope he's safe."
+  },
+  {
+   "unit_id": "u_591e39316497",
+   "class": "dialogue",
+   "jp": "光が戻った{1A}今ならば\\n{1A}石男の欲している{1A}進化のコケを\\n{1A}さがし出せるかも{1A}しれません{1B}\\n{1E}どこかに{1A}きっと\\n{1A}光にあたると{1A}輝きだす\\n{1A}そんな岩場が{1A}あるはずですよ{1B}",
+   "jp_show": "光が戻った 今ならば\\n 石男の欲している 進化のコケを\\n さがし出せるかも しれません \\n{1E}どこかに きっと\\n 光にあたると 輝きだす\\n そんな岩場が あるはずですよ",
+   "en": "Now that the light is back,\\n we may find the Evolution Moss the Stone Man wants.\\n{1E}Somewhere there must be\\n a rocky spot where it shines\\n when the light hits it."
+  },
+  {
+   "unit_id": "u_1959793a28ee",
+   "class": "dialogue",
+   "jp": "おかげで{1A}私ども\\n{1A}平和に{1A}くらしておりますが…\\n{1A}他の国々の{1A}人々は…心配だわ",
+   "jp_show": "おかげで 私ども\\n 平和に くらしておりますが…\\n 他の国々の 人々は…心配だわ",
+   "en": "Thanks to you, we live in peace, but...\\n the people of other lands... I worry."
+  },
+  {
+   "unit_id": "u_6ea58e78279b",
+   "class": "dialogue",
+   "jp": "ほんとに{1A}良かったわ{1B}\\n{1A}光が戻った{1A}おかげで\\n{1A}安心して{1A}仕事ができます{1B}",
+   "jp_show": "ほんとに 良かったわ \\n 光が戻った おかげで\\n 安心して 仕事ができます",
+   "en": "I'm so glad.\\n Now that the light's back,\\n I can work without worry."
+  },
+  {
+   "unit_id": "u_f564f7835bb1",
+   "class": "dialogue",
+   "jp": "旅のおじさんに{1A}聞いたんだけど\\n{1A}しゃべる石が{1A}いるんだってね{1B}\\n{1A}変なのー",
+   "jp_show": "旅のおじさんに 聞いたんだけど\\n しゃべる石が いるんだってね \\n 変なのー",
+   "en": "A traveler told me there's a talking stone!\\n How weird."
+  },
+  {
+   "unit_id": "u_958a27f85132",
+   "class": "dialogue",
+   "jp": "今日も{1A}一日\\n{1A}釣りをしてようと{1A}思ってな\\n{1A}しーっ{1B}{1A}じゃませんでくれよ{1B}",
+   "jp_show": "今日も 一日\\n 釣りをしてようと 思ってな\\n しーっ じゃませんでくれよ",
+   "en": "I plan to fish all day today.\\n Shh, don't disturb me."
+  },
+  {
+   "unit_id": "u_57500849ef7b",
+   "class": "dialogue",
+   "jp": "ほっほ{1A}大漁じゃよ{1B}\\n{1A}光が戻って{1A}魚たちも\\n{1A}ピチピチはねて{1A}元気じゃて\\n{1E}ところで{1A}おまえさん\\n{1A}進化のコケってのを{1A}知っとるか？\\n{1A}こんな光の{1A}あふれる日にはの\\n{1E}岩に生えた{1A}進化のコケがな\\n{1A}輝きだすんじゃ{1B}{1A}トコスの村の\\n{1A}北の岩場あたりへ{1A}行ってごらん",
+   "jp_show": "ほっほ 大漁じゃよ \\n 光が戻って 魚たちも\\n ピチピチはねて 元気じゃて\\n{1E}ところで おまえさん\\n 進化のコケってのを 知っとるか？\\n こんな光の あふれる日にはの\\n{1E}岩に生えた 進化のコケがな\\n 輝きだすんじゃ トコスの村の\\n 北の岩場あたりへ 行ってごらん",
+   "en": "Ho ho, a big catch!\\n With the light back, the fish are lively and jumping.\\n{1E}By the way, do you know Evolution Moss?\\n On a day so full of light,\\n{1E}Evolution Moss on rocks starts to shine.\\n Try the rocks north of Tokos village."
+  },
+  {
+   "unit_id": "u_6c016e47cb6e",
+   "class": "dialogue",
+   "jp": "あたしね{1A}トコスの村から\\n{1A}来たのよね{1B}{1A}あのね{1A}知ってた？\\n{1A}トコスの村の{1A}北の山すそにね\\n{1E}へーんな{1A}牛が{1A}いるんだって{1B}\\n{1A}どう{1A}変なのかっていうと\\n{1A}あたしには{1A}わかんないけどね",
+   "jp_show": "あたしね トコスの村から\\n 来たのよね あのね 知ってた？\\n トコスの村の 北の山すそにね\\n{1E}へーんな 牛が いるんだって \\n どう 変なのかっていうと\\n あたしには わかんないけどね",
+   "en": "I'm from Tokos village. Hey, did you know?\\n North of Tokos, at the mountain's foot,\\n{1E}a weird cow lives, they say.\\n How it's weird, I don't know."
+  },
+  {
+   "unit_id": "u_3c483297ba22",
+   "class": "fullscan-candidate",
+   "jp": "モー{1A}モー{1A}",
+   "jp_show": "モー モー",
+   "en": "Moo, moo."
+  },
+  {
+   "unit_id": "u_e3a3d9a8e1f7",
+   "class": "fullscan-candidate",
+   "jp": "んモォーッ",
+   "jp_show": "んモォーッ",
+   "en": "Mmmoo!"
+  },
+  {
+   "unit_id": "u_deecdb2c9c92",
+   "class": "dialogue",
+   "jp": "えっ{1B}？{1A}君はモンビット族の人？\\n{1A}やったー{1B}{1A}早くドラゴンを育てて\\n{1A}きっと{1A}平和な世界にしてね{1B}{1B}",
+   "jp_show": "えっ ？ 君はモンビット族の人？\\n やったー 早くドラゴンを育てて\\n きっと 平和な世界にしてね",
+   "en": "Eh? Are you one of the Monbit?\\n Yay! Raise the dragon fast\\n and make the world peaceful!"
+  },
+  {
+   "unit_id": "u_b314bad24156",
+   "class": "dialogue",
+   "jp": "ちっきしょう{1B}\\n{1A}モンビット族とドラゴンが\\n{1A}いてくれたらなあ…\\n{1E}そしたら{1A}あんな邪王エローに\\n{1A}町を{1A}壊されなくたって…\\n{1A}ねっ{1B}{1A}君もそう思うだろ？",
+   "jp_show": "ちっきしょう \\n モンビット族とドラゴンが\\n いてくれたらなあ…\\n{1E}そしたら あんな邪王エローに\\n 町を 壊されなくたって…\\n ねっ 君もそう思うだろ？",
+   "en": "Damn it.\\nIf only the Monbit and a dragon were here...\\n{1E}Then Evil King Ero wouldn't have wrecked our town...\\nRight? You think so too?"
+  },
+  {
+   "unit_id": "u_12c96caca418",
+   "class": "dialogue",
+   "jp": "世界にはな{1A}まだたくさんの人がな\\n{1A}邪帝ギールのためにな\\n{1A}苦しんで{1A}おるのじゃろうな",
+   "jp_show": "世界にはな まだたくさんの人がな\\n 邪帝ギールのためにな\\n 苦しんで おるのじゃろうな",
+   "en": "Many people in this world\\n still suffer for Evil Emperor Gheel, I suppose."
+  }
+ ]
+}

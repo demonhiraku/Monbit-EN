@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw002_b042_bank_034",
+ "source_batch": "b042_bank_034",
+ "scene": "bank_034",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 光のつゆ草 = Dewgrass; ドーラの実 = Dora Fruit (short: DoraFruit); フープの輪 = Hoop Ring; 皮の鎧 = Leather Armor (short: HideML); 皮の兜 = Leather Helm (short: HideHL); 皮の盾 = Leather Shield (short: HideSH); ミルク = Milk; ププ = Pupu; 石像 = Stone Idol (short: Idol); マール = Marl; モンビット族 = Monbit",
+ "fingerprint": "5983c16c50cca9d7",
+ "rows": [
+  {
+   "unit_id": "u_0035a0765f1b",
+   "class": "dialogue",
+   "jp": "うちの牛のミルクは{1A}世界一{1B}",
+   "jp_show": "うちの牛のミルクは 世界一",
+   "old_en": "Our cow's Milk is the best in the world.",
+   "constraints": "max_slot=18;lines<=1",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "24",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=1"
+   }
+  }
+ ]
+}

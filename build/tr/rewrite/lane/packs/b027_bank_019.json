@@ -1,0 +1,225 @@
+{
+ "batch_id": "b027_bank_019",
+ "scene": "bank_019",
+ "prev": [
+  {
+   "unit_id": "u_43d95faaabd5",
+   "jp": "@[10]は\\nマヒ毒を はいた"
+  },
+  {
+   "unit_id": "u_2ed5fab7ebd7",
+   "jp": "@[10]の\\nかいかい攻撃"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_d03900e73579",
+   "jp": "しかし 仲間はこなかった"
+  },
+  {
+   "unit_id": "u_08f0f83d98ab",
+   "jp": "@[10]は\\n@[11]へ 動いた"
+  }
+ ],
+ "names": "泥人形 = Mud Figure (short: MudFig); ナップル弾 = Napple Bomb (short: Napple); 木の人形 = Wood Doll (short: WoodDoll)",
+ "rows": [
+  {
+   "unit_id": "u_634d298b0382",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·10·は\\n爆弾を{1A}投げてきた",
+   "jp_show": "@[10]は\\n爆弾を 投げてきた",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_9b49d82cbf7f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·10·は\\n氷を{1A}投げつけた",
+   "jp_show": "@[10]は\\n氷を 投げつけた",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_c17ab07c16d0",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=16",
+   "jp": "＠·10·の\\n混乱が{1A}なおった{1B}",
+   "jp_show": "@[10]の\\n混乱が なおった",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_71a6402c2524",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·11·は\\n頭が{1A}混乱した",
+   "jp_show": "@[11]は\\n頭が 混乱した",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_4b4f088a8e3c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·10·は\\n吹雪を{1A}おこした",
+   "jp_show": "@[10]は\\n吹雪を おこした",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_8967f43b4ca5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·10·は\\nナップル弾を{1A}投げた",
+   "jp_show": "@[10]は\\nナップル弾を 投げた",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_e3fb567c3472",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=12",
+   "jp": "＠·10·は{1A}分裂した",
+   "jp_show": "@[10]は 分裂した",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_2328ea0ca24c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·11·は\\n合体に{1A}はいった",
+   "jp_show": "@[11]は\\n合体に はいった",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_0a27ca2cd94f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·10·の{1A}＠·12·段攻撃",
+   "jp_show": "@[10]の @[12]段攻撃",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_ecb0adf8b7b0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠·10·は\\n眠りにおちた",
+   "jp_show": "@[10]は\\n眠りにおちた",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_65c598f2a519",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=23",
+   "jp": "泥人形は\\n邪悪の魔法を{1A}うけた",
+   "jp_show": "泥人形は\\n邪悪の魔法を うけた",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_02a269edbdd0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=11",
+   "jp": "泥人形はきえた",
+   "jp_show": "泥人形はきえた",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_8eb1bbced38e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=24",
+   "jp": "木の人形は\\n邪悪の攻撃を{1A}うけた",
+   "jp_show": "木の人形は\\n邪悪の攻撃を うけた",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_c6d0242486af",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=12",
+   "jp": "木の人形はきえた",
+   "jp_show": "木の人形はきえた",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_c77301834e3a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=14",
+   "jp": "＠·11·は\\n呪いにかかった",
+   "jp_show": "@[11]は\\n呪いにかかった",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_25630c60a84f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠·10·は\\n攻撃を{1A}封じられている",
+   "jp_show": "@[10]は\\n攻撃を 封じられている",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_6361d497343c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠·10·は\\n魔法を{1A}封じられている",
+   "jp_show": "@[10]は\\n魔法を 封じられている",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_68fd422dd397",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠·10·は\\n行動を{1A}封じられている",
+   "jp_show": "@[10]は\\n行動を 封じられている",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_29c1fa9699f6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=10",
+   "jp": "＠·11·が{1A}現れた",
+   "jp_show": "@[11]が 現れた",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_9111fe72c00d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "呪いの目は{1A}＠·10·と＠·11·だった",
+   "jp_show": "呪いの目は @[10]と@[11]だった",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_4c7ce161ee9f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·11·の\\n息の根を{1A}とめた",
+   "jp_show": "@[11]の\\n息の根を とめた",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_e6c533bf265d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·11·を\\n大地に{1A}封じこめた",
+   "jp_show": "@[11]を\\n大地に 封じこめた",
+   "legacy_len": 32
+  }
+ ]
+}

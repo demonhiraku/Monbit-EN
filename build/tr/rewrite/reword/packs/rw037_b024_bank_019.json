@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw037_b024_bank_019",
+ "source_batch": "b024_bank_019",
+ "scene": "bank_019",
+ "names": "復活の像 = Revival Idol (short: RevIdol)",
+ "fingerprint": "226300a1e8ced4c4",
+ "rows": [
+  {
+   "unit_id": "u_2d2636151619",
+   "class": "markerless-plain",
+   "jp": "＠Ｍ達は\\n戦いに{1A}勝った{1B}\\n＠·11·Ｇを{1A}得た",
+   "jp_show": "@M達は\\n戦いに 勝った \\n@[11]Ｇを 得た",
+   "old_en": "@M and the others won the battle \\nand gained @[11]G",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "35",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  }
+ ]
+}

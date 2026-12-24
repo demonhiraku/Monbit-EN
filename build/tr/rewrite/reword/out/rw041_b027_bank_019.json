@@ -1,0 +1,44 @@
+{
+ "batch_id": "rw041_b027_bank_019",
+ "fingerprint": "f28379ca95837d61",
+ "units": {
+  "u_65c598f2a519": {
+   "old": "The Mud Figure took the evil magic.",
+   "new": "The Mud Figure took evil magic.",
+   "round": 1
+  },
+  "u_c6d0242486af": {
+   "old": "The Wood Doll vanished.",
+   "new": "Wood Doll vanished.",
+   "round": 1
+  },
+  "u_4c7ce161ee9f": {
+   "old": "@[11]'s life was snuffed out.",
+   "new": "@[11]'s life ended.",
+   "round": 1
+  },
+  "u_e6c533bf265d": {
+   "old": "@[11] was sealed into the earth.",
+   "new": "@[11] was sealed in the earth.",
+   "round": 1
+  },
+  "u_02a269edbdd0": {
+   "old": "The Mud Figure vanished.",
+   "new": "MudFig is gone.",
+   "round": 2
+  },
+  "u_8967f43b4ca5": {
+   "old": "@[10] threw a Napple Bomb.",
+   "new": "@[10] flung a Napple.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_9111fe72c00d": {
+   "old": "The cursed eyes were @[10] and @[11].",
+   "draft": "Hex eyes were @[10],@[11]",
+   "why": "line width 189 px > 188",
+   "round": 2
+  }
+ }
+}

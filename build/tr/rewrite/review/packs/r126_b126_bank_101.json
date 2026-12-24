@@ -1,0 +1,27 @@
+{
+ "batch_id": "r126_b126_bank_101",
+ "names": "ブーメラン = Boomerang (short: Bmrng); 月のベール = Moon Veil; 星のナイフ = Star Knife (short: StarKnife); 木のボーガン = Wood Bowgun (short: Wood Xbow)",
+ "rows": [
+  {
+   "unit_id": "u_721ba61e380f",
+   "class": "markerless-plain",
+   "jp": "星のナイフ（ほしのないふ）\\n装備すると{1A}攻撃力が\\n·14··11·ポイントあがる",
+   "jp_show": "星のナイフ（ほしのないふ）\\n装備すると 攻撃力が\\n[14][11]ポイントあがる",
+   "en": "Star Knife\\nEquip: Attack +[14][11]"
+  },
+  {
+   "unit_id": "u_ba55defb3847",
+   "class": "markerless-plain",
+   "jp": "ブーメラン（ぶーめらん）\\n装備すると{1A}遠・近の敵それぞれに\\n対して{1A}攻撃力が·14··14·ポイントあがる",
+   "jp_show": "ブーメラン（ぶーめらん）\\n装備すると 遠・近の敵それぞれに\\n対して 攻撃力が[14][14]ポイントあがる",
+   "en": "Boomerang\\nEquip: Attack +[14][14] against\\nboth far and near enemies."
+  },
+  {
+   "unit_id": "u_9933dae2d0d4",
+   "class": "markerless-plain",
+   "jp": "木のボーガン（きのぼーがん）\\n遠い敵に対して有効な{1A}飛び道具\\n攻撃力が{1A}·15··10·ポイントあがる",
+   "jp_show": "木のボーガン（きのぼーがん）\\n遠い敵に対して有効な 飛び道具\\n攻撃力が [15][10]ポイントあがる",
+   "en": "Wood Bowgun\\nRanged weapon for far foes.\\nAttack power +[15][10]."
+  }
+ ]
+}

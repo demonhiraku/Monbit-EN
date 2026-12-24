@@ -1,0 +1,216 @@
+{
+ "batch_id": "b167_bank_120",
+ "scene": "bank_120",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_8e553333bb5d",
+   "jp": "どうだい ？\\n 使ってみてやろうか？\\n"
+  },
+  {
+   "unit_id": "u_aeafb6fed6e2",
+   "jp": "えへへっ\\n 元気になったら\\n お小使い ちょうだい それ \\n男の子は @[10]たちに\\n薬を ふりかけた \\nパラパラ パラ パラパラ"
+  }
+ ],
+ "names": "邪帝ギール = Gheel; カノジ = Kanoji; バニール = Banir; ガスタ = Gasta; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_572d6ede6012",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=17;lines<=1",
+   "jp": "ようこそ{1A}ガスタの村へ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "ようこそ ガスタの村へ \\n \\n",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_01760bb976d5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "あんた{1A}すごいねえ{1B}\\n{1A}ガスタの村まで\\n{1A}よく{1A}無事に旅ができたねえ",
+   "jp_show": "あんた すごいねえ \\n ガスタの村まで\\n よく 無事に旅ができたねえ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_19d4c4e1513b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=1",
+   "jp": "安心なさいな\\n{1A}村には{1A}化け物は出ませんよ{1B}\\n{1A}\\n{1E}ブタは\\n{1A}いつぱい\\n{1A}いますけどね…{1A}はははは",
+   "jp_show": "安心なさいな\\n 村には 化け物は出ませんよ \\n \\n{1E}ブタは\\n いつぱい\\n いますけどね… はははは",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_f04172c99176",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=3",
+   "jp": "こらこら\\n{1A}どこの家の{1A}ブタだ？\\n{1A}逃げちゃ{1A}いかんよ{1B}",
+   "jp_show": "こらこら\\n どこの家の ブタだ？\\n 逃げちゃ いかんよ",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_8c8b9cae0856",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=82;lines<=1",
+   "jp": "あんたら\\n{1A}よそから{1A}来たようだが\\n{1A}気を許しては{1A}いかんよ{1B}\\n{1E}なにしろ{1A}この頃は\\n{1A}村の中にまで{1A}邪悪の化け物が\\n{1A}出没するもんでな…",
+   "jp_show": "あんたら\\n よそから 来たようだが\\n 気を許しては いかんよ \\n{1E}なにしろ この頃は\\n 村の中にまで 邪悪の化け物が\\n 出没するもんでな…",
+   "legacy_len": 119
+  },
+  {
+   "unit_id": "u_efcd0f80af85",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=6",
+   "jp": "……{1A}……{1A}…\\n{1A}\\n{1A}\\n誰も{1A}ブタのことばは\\nわからないようだ{1B}\\n{1A}",
+   "jp_show": "…… …… …\\n \\n \\n誰も ブタのことばは\\nわからないようだ \\n",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_f0b4dacfee0e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "ここのブタどもは\\n{1A}邪悪の化け物の{1A}なれの果てさ\\n{1A}ざまーみやがれってもんだ{1B}",
+   "jp_show": "ここのブタどもは\\n 邪悪の化け物の なれの果てさ\\n ざまーみやがれってもんだ",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_4f4db0b36d4e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "村ん中まで\\n{1A}化け物どもが出よる\\n{1A}この村も{1A}おしまいかな…",
+   "jp_show": "村ん中まで\\n 化け物どもが出よる\\n この村も おしまいかな…",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_2e023936fc55",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=83;lines<=6",
+   "jp": "ブタどもは{1A}よく働くぜ{1B}\\n{1A}荷物運びにゃ\\n{1A}もってこいってもんさ\\n{1E}なにしろ{1A}元は邪悪の化け物だ\\n{1A}力だけは{1A}ばっちりさね\\n{1A}ははは{1A}はははは…",
+   "jp_show": "ブタどもは よく働くぜ \\n 荷物運びにゃ\\n もってこいってもんさ\\n{1E}なにしろ 元は邪悪の化け物だ\\n 力だけは ばっちりさね\\n ははは はははは…",
+   "legacy_len": 119
+  },
+  {
+   "unit_id": "u_4c98c1f87499",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "あぶなくて\\n{1A}女や子供は{1A}外に出せねーや\\n{1A}おっかねえこったよ",
+   "jp_show": "あぶなくて\\n 女や子供は 外に出せねーや\\n おっかねえこったよ",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_e6755e8249f7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=2",
+   "jp": "うれしいわー\\n{1A}お外に出られて{1B}",
+   "jp_show": "うれしいわー\\n お外に出られて",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_8f154d491927",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=118;lines<=1",
+   "jp": "バニールの町って\\n{1A}＠Ｍの町って\\n{1A}呼ぶように{1A}なったってね{1B}\\n{1E}町に名前が{1A}ついちゃうなんて\\n{1A}すごい人なんだろうなー\\n{1A}\\n{1E}きっと{1A}世界を\\n{1A}救ってくれるかも{1A}しんないなー\\n{1A}どんな人だろ{1A}＠Ｍさんて{1B}",
+   "jp_show": "バニールの町って\\n @Mの町って\\n 呼ぶように なったってね \\n{1E}町に名前が ついちゃうなんて\\n すごい人なんだろうなー\\n \\n{1E}きっと 世界を\\n 救ってくれるかも しんないなー\\n どんな人だろ @Mさんて",
+   "legacy_len": 210
+  },
+  {
+   "unit_id": "u_14892124e1f6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "ここにいるブタが\\n{1A}邪悪の奴らだったなんて\\n{1A}信じられないでしょ{1B}？",
+   "jp_show": "ここにいるブタが\\n 邪悪の奴らだったなんて\\n 信じられないでしょ ？",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_e32f662c56b3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=152;lines<=1",
+   "jp": "目に見えて{1A}世界が\\n{1A}良くなってくようですわ{1B}\\n{1A}\\n{1E}邪帝ギールも{1A}きっと\\n{1A}あわてている{1A}ことでしょうねぇ\\n{1A}それにしても…\\n{1E}どこのどなたが\\n{1A}私たちを{1A}お守りくださるのか？\\n{1A}\\n{1E}こんなことが{1A}できるのは\\n{1A}あの{1A}モンビット族の方や\\n{1A}ドラゴンの力…{1A}信じられないわ{1B}",
+   "jp_show": "目に見えて 世界が\\n 良くなってくようですわ \\n \\n{1E}邪帝ギールも きっと\\n あわてている ことでしょうねぇ\\n それにしても…\\n{1E}どこのどなたが\\n 私たちを お守りくださるのか？\\n \\n{1E}こんなことが できるのは\\n あの モンビット族の方や\\n ドラゴンの力… 信じられないわ",
+   "legacy_len": 182
+  },
+  {
+   "unit_id": "u_69e5851c03f2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=16;lines<=3",
+   "jp": "ぼくの父ちゃんは\\n{1A}カノジって",
+   "jp_show": "ぼくの父ちゃんは\\n カノジって",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_d3c1e132908b",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=6",
+   "jp": "いうんだ\\n{1A}",
+   "jp_show": "いうんだ\\n",
+   "legacy_len": 9
+  },
+  {
+   "unit_id": "u_9f350b367281",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "村を荒す{1A}邪悪の化け物を\\n{1A}みんなブタに{1A}しちゃったんだぜ\\n{1A}すごいだろ{1B}{1A}エヘン{1B}",
+   "jp_show": "村を荒す 邪悪の化け物を\\n みんなブタに しちゃったんだぜ\\n すごいだろ エヘン",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_51959dedd3b8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "わーっ{1B}{1A}ゴ…ゴメンよー\\n{1A}薬を{1A}まちがえちゃったみたい…\\n{1A}ど{1A}どうしよう{1A}オロオロ…",
+   "jp_show": "わーっ ゴ…ゴメンよー\\n 薬を まちがえちゃったみたい…\\n ど どうしよう オロオロ…",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_fba2653b8ae4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "ゴメンよー{1B}{1A}ブタの旅人さんたち\\n{1A}ね{1A}父ちゃんに聞いてみてよ\\n{1A}ぼくは{1A}治せないよ…オロオロ",
+   "jp_show": "ゴメンよー ブタの旅人さんたち\\n ね 父ちゃんに聞いてみてよ\\n ぼくは 治せないよ…オロオロ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_301f968a41e0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=107;lines<=1",
+   "jp": "この前は{1A}ごめんなさい{1B}\\n{1A}ぼく{1A}いい子になりますから…\\n{1A}\\n{1E}人のためになるような…そう\\n{1A}あの{1A}モンビットの大神官みたいに\\n{1A}偉い人に{1A}なります{1B}\\n{1E}だから{1A}許してね{1B}{1A}ねっねっ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "この前は ごめんなさい \\n ぼく いい子になりますから…\\n \\n{1E}人のためになるような…そう\\n あの モンビットの大神官みたいに\\n 偉い人に なります \\n{1E}だから 許してね ねっねっ \\n \\n",
+   "legacy_len": 141
+  },
+  {
+   "unit_id": "u_5fd7597d5d34",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=3",
+   "jp": "よお{1B}{1A}旅のみやげ話に\\n{1A}いい物{1A}見せてやろうか？\\n{1A}",
+   "jp_show": "よお 旅のみやげ話に\\n いい物 見せてやろうか？\\n",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_68dbcddf178d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "うちの父ちゃんは{1A}薬剤師でさ\\n{1A}すっげえ薬を{1A}作ったんだ\\n{1A}元気になる薬なんだぜ{1B}",
+   "jp_show": "うちの父ちゃんは 薬剤師でさ\\n すっげえ薬を 作ったんだ\\n 元気になる薬なんだぜ",
+   "legacy_len": 64
+  }
+ ]
+}

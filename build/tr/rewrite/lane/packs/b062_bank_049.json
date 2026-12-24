@@ -1,0 +1,216 @@
+{
+ "batch_id": "b062_bank_049",
+ "scene": "bank_049",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_e6447a1ab581",
+   "jp": "南にある 不気味な城が\\n 邪王レッダの城なのよ"
+  },
+  {
+   "unit_id": "u_72e9127e77a2",
+   "jp": "もう 村に\\n 化け物達が 来ることはないのね \\n あーよかった ありがとう"
+  }
+ ],
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; メガロの盾 = Megaro Shield (short: MegaroSH); リスカ = Riska; 大神官 = Great Priest; モンビット族 = Monbit; タルブ族 = Talb",
+ "rows": [
+  {
+   "unit_id": "u_ed295e42ac14",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=2",
+   "jp": "ぼく達は{1A}タルブ族です\\n{1A}リスカの村に{1A}ようこそ旅人さん{1B}",
+   "jp_show": "ぼく達は タルブ族です\\n リスカの村に ようこそ旅人さん",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_89f0862ba4b6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "おお{1B}{1A}これはこれは大神官様\\n{1A}ありがとう{1A}ございましたじゃ\\n{1A}カリアランドは{1A}救われました{1B}",
+   "jp_show": "おお これはこれは大神官様\\n ありがとう ございましたじゃ\\n カリアランドは 救われました",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_2049652af135",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "おお{1B}{1A}もしやあなたは…\\n{1A}やはり{1A}モンビット族のお方ですな\\n{1A}うわさは{1A}本当でありましたか{1B}",
+   "jp_show": "おお もしやあなたは…\\n やはり モンビット族のお方ですな\\n うわさは 本当でありましたか",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_3324a7ff3c22",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=164;lines<=1",
+   "jp": "しかも{1A}ドラゴンも生きていたとは\\n{1A}絶望していた人々も{1A}みな\\n{1A}活気づくことでしょう{1B}\\n{1E}ドラゴンを進化させるための\\n{1A}カリアの印は{1A}邪王レッダが\\n{1A}隠し持ってるらしいですぞ{1B}\\n{1E}モンビットの大神官様{1A}お願いじゃ\\n{1A}立派なドラゴンを{1A}育てあげて\\n{1A}邪帝ギールを{1A}倒してくだされ{1B}",
+   "jp_show": "しかも ドラゴンも生きていたとは\\n 絶望していた人々も みな\\n 活気づくことでしょう \\n{1E}ドラゴンを進化させるための\\n カリアの印は 邪王レッダが\\n 隠し持ってるらしいですぞ \\n{1E}モンビットの大神官様 お願いじゃ\\n 立派なドラゴンを 育てあげて\\n 邪帝ギールを 倒してくだされ",
+   "legacy_len": 182
+  },
+  {
+   "unit_id": "u_216bf99958cc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "やあ{1A}こんにちは{1B}\\n{1A}いい天気だね\\n{1A}これで世界が平和なら{1A}最高だね{1B}",
+   "jp_show": "やあ こんにちは \\n いい天気だね\\n これで世界が平和なら 最高だね",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_42caa50cb6f7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=1",
+   "jp": "やあ{1A}こんにちは{1B}\\n{1A}いい天気だね\\n{1A}畑には{1A}入らんでおくれよ{1B}",
+   "jp_show": "やあ こんにちは \\n いい天気だね\\n 畑には 入らんでおくれよ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_a503ba90e9a9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "こらこら{1A}困るでないかい{1B}\\n{1A}ここは{1A}破れつキノコの畑だぞ{1B}\\n{1A}どうして{1A}くれるんだよ{1B}",
+   "jp_show": "こらこら 困るでないかい \\n ここは 破れつキノコの畑だぞ \\n どうして くれるんだよ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_201b64841cca",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠Ｄを{1A}叱りますか？\\n{1A}\\n{1A}",
+   "jp_show": "@Dを 叱りますか？\\n \\n",
+   "legacy_len": 9
+  },
+  {
+   "unit_id": "u_8210e2389eeb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=36",
+   "jp": "＠Ｍは{1A}＠Ｄを叱った{1B}\\n＠Ｄは{1A}泣きだしてしまった{1B}\\n{1A}",
+   "jp_show": "@Mは @Dを叱った \\n@Dは 泣きだしてしまった \\n",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_a638ecbb0c08",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "ギャワーン{1B}{1A}ギャワーン{1B}\\nギャワーン{1B}{1A}ギャワーン{1B}\\nギャワーン{1B}{1A}ギャワーン",
+   "jp_show": "ギャワーン ギャワーン \\nギャワーン ギャワーン \\nギャワーン ギャワーン",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_d0c6a344bd63",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "わかった{1B}{1A}わかった{1B}\\n{1A}子供のやったことだ\\n{1A}ワシも{1A}おとなげなかったよ{1B}",
+   "jp_show": "わかった わかった \\n 子供のやったことだ\\n ワシも おとなげなかったよ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_f4c1721dac47",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=3",
+   "jp": "どうだい{1A}育ったキノコを\\n{1A}ひとつ{1A}持っていくかい？\\n{1A}",
+   "jp_show": "どうだい 育ったキノコを\\n ひとつ 持っていくかい？\\n",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_3bb2a2afaa23",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=96",
+   "jp": "＠Ｍは{1A}＠Ｄを叱らなかった\\n\\n＠Ｄは{1A}ニコニコしている{1B}\\n{1A}\\n",
+   "jp_show": "@Mは @Dを叱らなかった\\n\\n@Dは ニコニコしている \\n \\n",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_e798081cee9a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=1",
+   "jp": "そうだよな{1A}子供のやったことだ\\n{1A}俺も{1A}ついこうふんして悪かったな\\n{1A}ま{1A}今後は{1A}注意してくれや{1B}",
+   "jp_show": "そうだよな 子供のやったことだ\\n 俺も ついこうふんして悪かったな\\n ま 今後は 注意してくれや",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_323ec222c266",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "じゃあ{1A}キノコひとつやろう{1B}\\n{1A}爆発しないように{1A}気をつけなよ{1B}\\n{1A}",
+   "jp_show": "じゃあ キノコひとつやろう \\n 爆発しないように 気をつけなよ \\n",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_a3e2439221cb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "しかし{1A}＠·10·は\\n持ち物がいっぱいで\\n＠·11·を受けとる事ができない",
+   "jp_show": "しかし @[10]は\\n持ち物がいっぱいで\\n@[11]を受けとる事ができない",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_d9e44a6e1e03",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "そうかい{1A}別にかまわんけどな\\n{1A}ま{1A}子供は元気なのが一番だ{1B}\\n{1A}気をつけて{1A}旅するこったな{1B}",
+   "jp_show": "そうかい 別にかまわんけどな\\n ま 子供は元気なのが一番だ \\n 気をつけて 旅するこったな",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_9f930b115983",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=94;lines<=1",
+   "jp": "レッダの城の方へ行くんですかい？\\n{1A}よけいな事かもしれませんが\\n{1A}装備は{1A}きっちりしてますかい？\\n{1E}遠くから{1A}攻撃してくる奴には\\n{1A}気をつけた方が{1A}いいですぜ{1B}\\n{1A}",
+   "jp_show": "レッダの城の方へ行くんですかい？\\n よけいな事かもしれませんが\\n 装備は きっちりしてますかい？\\n{1E}遠くから 攻撃してくる奴には\\n 気をつけた方が いいですぜ \\n",
+   "legacy_len": 148
+  },
+  {
+   "unit_id": "u_ec6341fe8ee8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "その昔{1A}カリアランドの勇士は\\n{1A}メガロの盾によって{1A}炎から\\n{1A}身を守った{1A}ということです{1B}",
+   "jp_show": "その昔 カリアランドの勇士は\\n メガロの盾によって 炎から\\n 身を守った ということです",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_3c15039b21bc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=161;lines<=9",
+   "jp": "邪王レッダは\\n{1A}炎をよく使うという{1A}話です\\n{1A}並の盾では{1A}防ぎきれんでしょう\\n{1E}その昔{1A}この国の勇士が使った\\n{1A}メガロの盾が{1A}北の洞くつに\\n{1A}隠されていると{1A}いわれてます\\n{1E}ただ{1A}その北の洞くつも\\n{1A}邪悪の者達に{1A}荒されているはず\\n{1A}盾を手に入れられるかどうか……",
+   "jp_show": "邪王レッダは\\n 炎をよく使うという 話です\\n 並の盾では 防ぎきれんでしょう\\n{1E}その昔 この国の勇士が使った\\n メガロの盾が 北の洞くつに\\n 隠されていると いわれてます\\n{1E}ただ その北の洞くつも\\n 邪悪の者達に 荒されているはず\\n 盾を手に入れられるかどうか……",
+   "legacy_len": 270
+  },
+  {
+   "unit_id": "u_3cc8ebfd4a9a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "カリアランドを{1A}救ってくれたのは\\n{1A}とても勇気と力のある\\n{1A}耳の長い{1A}旅の少年でしたわ{1B}",
+   "jp_show": "カリアランドを 救ってくれたのは\\n とても勇気と力のある\\n 耳の長い 旅の少年でしたわ",
+   "legacy_len": 83
+  },
+  {
+   "unit_id": "u_8ad3925455ea",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "あなたが{1A}カリアランドを\\n{1A}救ってくださったのね{1B}\\n{1A}ありがとう{1A}ございます{1B}",
+   "jp_show": "あなたが カリアランドを\\n 救ってくださったのね \\n ありがとう ございます",
+   "legacy_len": 42
+  }
+ ]
+}

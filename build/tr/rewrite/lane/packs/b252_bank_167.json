@@ -1,0 +1,189 @@
+{
+ "batch_id": "b252_bank_167",
+ "scene": "bank_167",
+ "prev": [
+  {
+   "unit_id": "u_5cbd31b5333f",
+   "jp": "バーニングパブリッシャーズ\\n ＩＰＡ"
+  },
+  {
+   "unit_id": "u_a35dfc09cd25",
+   "jp": "タイトルロゴデザイン\\n 島田 英明\\n （ＢＧＳ）"
+  }
+ ],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_737ee186323f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=43",
+   "jp": "アシスタント{1A}{1A}{1A}{1A}中村{1A}奈々絵\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}西野{1A}美保子",
+   "jp_show": "アシスタント 中村 奈々絵\\n 西野 美保子",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_48f1987a43a4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "アシスタント{1A}{1A}{1A}{1A}中沢{1A}{1A}栄美\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}金沢{1A}{1A}昌子",
+   "jp_show": "アシスタント 中沢 栄美\\n 金沢 昌子",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_c55b2251b0f3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "協力\\n{1A}{1A}{1A}{1A}{1A}バナナグローブスタジオ",
+   "jp_show": "協力\\n バナナグローブスタジオ",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_c204728fec13",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=42",
+   "jp": "協力{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}松本{1A}{1A}常男\\n{1A}{1A}{1A}{1A}{1A}{1A}（キャラメル・ママ）",
+   "jp_show": "協力 松本 常男\\n （キャラメル・ママ）",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_5c5604c52d8a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=47",
+   "jp": "スペシャルサンクス\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}さくまあきら\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}桝田{1A}{1A}省治",
+   "jp_show": "スペシャルサンクス\\n さくまあきら\\n 桝田 省治",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_5e4964e9033e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "大曲{1A}{1A}孝久\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}赤松{1A}{1A}直人",
+   "jp_show": "大曲 孝久\\n 赤松 直人",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_5321e1298471",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "松尾{1A}{1A}宏之\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}北出{1A}{1A}和彦",
+   "jp_show": "松尾 宏之\\n 北出 和彦",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_adccfbd0707e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "千葉{1A}{1A}慶一\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}中原{1A}{1A}一彦",
+   "jp_show": "千葉 慶一\\n 中原 一彦",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_1b7b96a67117",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=51",
+   "jp": "スペシャルサンクス\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}安田{1A}{1A}圭吾\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}和気{1A}{1A}正則",
+   "jp_show": "スペシャルサンクス\\n 安田 圭吾\\n 和気 正則",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_ec355976d80b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=52",
+   "jp": "川田{1A}{1A}忠之\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}高津{1A}{1A}敏之\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}市沢{1A}{1A}保弘",
+   "jp_show": "川田 忠之\\n 高津 敏之\\n 市沢 保弘",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_f97b404c24c9",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "松浦{1A}{1A}浩司\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}山本{1A}{1A}次行",
+   "jp_show": "松浦 浩司\\n 山本 次行",
+   "legacy_len": 92
+  },
+  {
+   "unit_id": "u_5ea6d2884d08",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=51",
+   "jp": "長山{1A}{1A}{1A}豊\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}中田{1A}{1A}伸一\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}沢口{1A}{1A}岳志",
+   "jp_show": "長山 豊\\n 中田 伸一\\n 沢口 岳志",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_381fc53ecffb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=50",
+   "jp": "スペシャルサンクス\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}藤井{1A}{1A}康博\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}小林{1A}{1A}{1A}勲",
+   "jp_show": "スペシャルサンクス\\n 藤井 康博\\n 小林 勲",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_5ff9e0c6c1cd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "高橋{1A}{1A}充宏\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}坪田{1A}{1A}和男",
+   "jp_show": "高橋 充宏\\n 坪田 和男",
+   "legacy_len": 90
+  },
+  {
+   "unit_id": "u_6102839a5235",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "富田{1A}{1A}昌秀\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}田畑{1A}{1A}昭一",
+   "jp_show": "富田 昌秀\\n 田畑 昭一",
+   "legacy_len": 87
+  },
+  {
+   "unit_id": "u_8757a66baf57",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "エグゼクティブプロデューサー{1A}{1A}\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}中本{1A}{1A}伸一",
+   "jp_show": "エグゼクティブプロデューサー \\n 中本 伸一",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_534511c7e3a8",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "企画{1A}{1A}{1A}{1A}{1A}{1A}シープロジェクト",
+   "jp_show": "企画 シープロジェクト",
+   "legacy_len": 15
+  },
+  {
+   "unit_id": "u_127f250a088b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=28",
+   "jp": "制作{1A}{1A}{1A}ＨＵＤＳＯＮ{1A}ＳＯＦＴ",
+   "jp_show": "制作 ＨＵＤＳＯＮ ＳＯＦＴ",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_b7167a031a41",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=3",
+   "jp": "マ·12·{1A}",
+   "jp_show": "マ[12]",
+   "legacy_len": 0
+  }
+ ]
+}

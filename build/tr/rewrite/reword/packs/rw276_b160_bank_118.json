@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw276_b160_bank_118",
+ "source_batch": "b160_bank_118",
+ "scene": "bank_118",
+ "names": "オースランド = Ausland; シーアランド = Sealand; 邪帝ギール = Gheel; 聖なる原石 = Holy Ore; ププ = Pupu; ハナカシ = Hanakashi; バニール = Banir; トレモ = Tremo; モンビット族 = Monbit",
+ "fingerprint": "d3fdde9ca8fe1889",
+ "rows": [
+  {
+   "unit_id": "u_c521b034309d",
+   "class": "dialogue",
+   "jp": "＠Ｍの町へ{1A}ようこそ{1B}\\n{1A}旅の方{1A}この間まで{1A}この町が\\n{1A}地中に埋ってたって{1A}信じられる？",
+   "jp_show": "@Mの町へ ようこそ \\n 旅の方 この間まで この町が\\n 地中に埋ってたって 信じられる？",
+   "old_en": "Welcome to @M's town, traveler.\\nCan you believe this town was\\nburied underground until recently?",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "69",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c4bdd0bc98fa",
+   "class": "dialogue",
+   "jp": "バニールの町へ{1A}ようこそ{1B}\\n{1A}旅の方{1A}この間まで{1A}この町が\\n{1A}地中に埋ってたって{1A}信じられる？",
+   "jp_show": "バニールの町へ ようこそ \\n 旅の方 この間まで この町が\\n 地中に埋ってたって 信じられる？",
+   "old_en": "Welcome to Banir's town, traveler.\\nCan you believe this town was\\nburied underground until recently?",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "69",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f8f9525e351b",
+   "class": "dialogue",
+   "jp": "町のそばにある\\n{1A}山に囲まれた{1A}砂漠には\\n{1A}モンビット族の{1A}遺跡があるのよ",
+   "jp_show": "町のそばにある\\n 山に囲まれた 砂漠には\\n モンビット族の 遺跡があるのよ",
+   "old_en": "In the desert ringed by mountains\\nnear town, there are ruins\\nof the Monbit.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "50",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_992110f4d455",
+   "class": "dialogue",
+   "jp": "そういやぁ{1A}シーアランドにも\\n{1A}町の近くの{1A}砂漠のように\\n{1A}山に囲まれた土地が{1A}あるそうだ\\n{1E}モンビット族に{1A}ゆかりのある\\n{1A}ほこらだかなんだか\\n{1A}あるとかいう{1A}話しだよ",
+   "jp_show": "そういやぁ シーアランドにも\\n 町の近くの 砂漠のように\\n 山に囲まれた土地が あるそうだ\\n{1E}モンビット族に ゆかりのある\\n ほこらだかなんだか\\n あるとかいう 話しだよ",
+   "old_en": "Come to think of it, they say Sealand has\\na land ringed by mountains, like the\\ndesert near town.\\n{1E}I hear there's some kind of shrine\\nor something tied to the Monbit\\nthere.",
+   "constraints": "max_slot=95;lines<=6",
+   "fit": {
+    "src": "95",
+    "enc_bytes": "108",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=95;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_0692c5576ca4",
+   "class": "dialogue",
+   "jp": "この町の音楽{1A}すてきでしょ{1B}？\\n{1A}勇者{1A}＠Ｍ様を\\n{1A}讃えた曲なんだってさ{1B}",
+   "jp_show": "この町の音楽 すてきでしょ ？\\n 勇者 @M様を\\n 讃えた曲なんだってさ",
+   "old_en": "Lovely music in this town, isn't it?\\nThey say it's a song praising\\nthe hero, @M.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "56",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6b8fdaba1c53",
+   "class": "record",
+   "jp": "めて{1A}町に\\n{1A}明るい音楽でも\\n{1A}流れていれば{1A}勇気もわくのに…",
+   "jp_show": "めて 町に\\n 明るい音楽でも\\n 流れていれば 勇気もわくのに…",
+   "old_en": "...If only cheerful music were\\nplaying in town, we'd find\\nour courage...",
+   "constraints": "max_slot=39",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "45",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39"
+   }
+  },
+  {
+   "unit_id": "u_f1d5ff493018",
+   "class": "dialogue",
+   "jp": "この町の曲{1A}すてきでしょ？\\n{1A}町を救ってくれた{1A}勇者の曲なの\\n{1A}ハナカシさんが{1A}作曲したのよ{1B}",
+   "jp_show": "この町の曲 すてきでしょ？\\n 町を救ってくれた 勇者の曲なの\\n ハナカシさんが 作曲したのよ",
+   "old_en": "Lovely tune in this town, isn't it?\\nIt's the hero's song, for saving us.\\nHanakashi composed it.",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "62",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4c2b4e1e919e",
+   "class": "dialogue",
+   "jp": "大陸や町を{1A}救ってくださった\\n{1A}勇気ある旅の方から\\n{1A}いただいた名前なの\\n{1E}＠Ｍの町…{1A}ねっ{1B}\\n{1A}とてもいい名前でしょ\\n{1A}希望と夢に{1A}あふれる名だわっ{1B}",
+   "jp_show": "大陸や町を 救ってくださった\\n 勇気ある旅の方から\\n いただいた名前なの\\n{1E}@Mの町… ねっ \\n とてもいい名前でしょ\\n 希望と夢に あふれる名だわっ",
+   "old_en": "It's the name given to us by the brave\\ntraveler who saved the continent and town.\\n{1E}The town of @M... right?\\nA lovely name, isn't it?\\nFull of hope and dreams.",
+   "constraints": "max_slot=96;lines<=1",
+   "fit": {
+    "src": "96",
+    "enc_bytes": "106",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=96;jp_lines=1"
+   }
+  }
+ ]
+}

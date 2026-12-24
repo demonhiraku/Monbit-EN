@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw396_b241_bank_094",
+ "fingerprint": "3344a8e9d372d639",
+ "units": {
+  "u_0362e6df3752": {
+   "old": "Then a staircase appeared.",
+   "new": "Then stairs appeared.",
+   "round": 1
+  },
+  "u_2950298d2158": {
+   "old": "@[10] used Psi. \\n \\nThen, strangely, letters rose on the stone tablet. \\n \\nO evil-hearted ones,\\nyou may not enter this land.\\nThe peaceful Monbit are the holy people.\\nIf you are of our blood,\\nuse Psi at the altar as proof.",
+   "new": "@[10] used Psi. \\n \\nThen, oddly, letters rose on the stone tablet. \\n \\nO evil-hearted ones,\\nyou may not enter this land.\\nThe peaceful Monbit are the holy people.\\nIf you are of our blood,\\nuse Psi at the altar as proof.",
+   "round": 1
+  },
+  "u_de248c722182": {
+   "old": "@[10] used Psi. \\n \\nThen, strangely, letters rose on the stone tablet. \\n \\nThe God of Peace gave us Monbit\\na stone hiding holy power:\\nthe Holy Ore.\\nWeapons made from that stone\\nunleash their mysterious power\\nat the very moment they strike down evil.",
+   "new": "@[10] used Psi. \\n \\nThen, strangely, letters rose on the stone tablet. \\n \\nThe God of Peace gave us Monbit\\na stone hiding holy power:\\nthe Holy Ore.\\nWeapons made from that stone\\nunleash their mysterious power\\nat the instant they strike down evil.",
+   "round": 1
+  },
+  "u_802f3789fe32": {
+   "old": "@[10] used Psi. \\n \\nThen, strangely, letters rose on the stone tablet. \\n \\nTo those who come seeking the Holy Ore,\\na trial shall be given.\\nIf your heart is righteous, the way shall open. \\nWith courage and wisdom,\\nfollow the way... \\n \\nThe stone tablet is broken.\\nIt cannot be read any further. \\n",
+   "new": "@[10] used Psi. \\n \\nThen, oddly, letters rose on the stone tablet. \\n \\nTo those who come seeking the Holy Ore,\\na trial shall be given.\\nIf your heart is righteous, the way shall open. \\nWith courage and wisdom,\\nfollow the way... \\n \\nThe tablet is broken.\\nIt can be read no further. \\n",
+   "round": 2
+  },
+  "u_d14a3e8c93f6": {
+   "old": "Ah, eh, zo su.",
+   "new": "AeZos",
+   "round": 2
+  },
+  "u_153ff5b3716b": {
+   "old": "@[10] used Psi. \\n \\nThen, strangely, letters rose on the stone tablet. \\n \\nWeapons shall be made from the Holy Ore,\\nbestowed by the God of Peace.\\nThey are holy weapons hiding the power to banish evil.\\nOnly one person can make them:\\nonly one chosen from among us,\\nhanded down through the generations.",
+   "new": "@[10] used Psi. \\n \\nThen, strangely, letters appeared on the stone tablet. \\n \\nWeapons come from the Holy Ore\\ngiven by the God of Peace.\\nThey are holy weapons to banish evil.\\nOnly one can make them:\\none chosen from us,\\npassed down through generations.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw236_b137_bank_108",
+ "source_batch": "b137_bank_108",
+ "scene": "bank_108",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; 汚れたドレス = Dirty Dress (short: Dirty); 神火のランプ = Holy Fire Lamp (short: Holy Lamp); 氷のテント = Ice Tent; 霧のローブ = Mist Robe; 美しいドレス = Pretty Dress (short: Pretty); 超元気のコケ = Super Vigor Moss (short: VigorMoss); デール = Dale; マランゼ = Maranze; ターラ = Tara; 邪王 = Evil King; トスク族 = Tosk",
+ "fingerprint": "10e111e0f41ce81e",
+ "rows": [
+  {
+   "unit_id": "u_ece27a2d1c58",
+   "class": "dialogue",
+   "jp": "おいら{1A}村の見張り番さ\\n{1A}あんたら{1A}邪悪の軍団のいる中\\n{1A}よくここまで{1A}来なすったねえ",
+   "jp_show": "おいら 村の見張り番さ\\n あんたら 邪悪の軍団のいる中\\n よくここまで 来なすったねえ",
+   "old_en": "I'm the village watchman.\\n With the evil army out there,\\n you folks sure made it far.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "54",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_87ca90e5bf9e",
+   "class": "dialogue",
+   "jp": "おいら·11·人じゃ{1A}どうもなんねえよ\\n{1A}にしても…{1A}あんたら\\n{1A}よくここまで{1A}来なすったねえ",
+   "jp_show": "おいら[11]人じゃ どうもなんねえよ\\n にしても… あんたら\\n よくここまで 来なすったねえ",
+   "old_en": "With only [11] of us, I can't do a thing.\\n Still... you folks\\n sure made it far.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "51",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_26ec59c6c77f",
+   "class": "dialogue",
+   "jp": "親切は{1A}決して忘れません{1B}\\n{1A}どうか{1A}無理をなさらず\\n{1A}いつまでも{1A}お元気で{1B}",
+   "jp_show": "親切は 決して忘れません \\n どうか 無理をなさらず\\n いつまでも お元気で",
+   "old_en": "I'll never forget your kindness.\\n Please don't push yourself,\\n and stay well always.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "55",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c5bee8ee2317",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}お元気でなによりです\\n{1A}届けていただいた{1A}美しいドレスは\\n{1A}大切に{1A}しまってありますわ{1B}",
+   "jp_show": "まあ お元気でなによりです\\n 届けていただいた 美しいドレスは\\n 大切に しまってありますわ",
+   "old_en": "My, I'm glad you're well.\\n The Pretty Dress you brought me\\n is kept safe and sound.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "55",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e4ca49ff9f08",
+   "class": "dialogue",
+   "jp": "まあ{1A}私の探していたドレスを…\\n{1A}うれしいー{1B}\\n{1A}早く見せて{1A}くださいなっ{1B}\\n{1E}んまあっ{1B}{1A}失礼ねっ{1B}{1B}\\n{1A}私のお母さんの形見は\\n{1A}こんな{1A}汚れたドレスじゃないわ\\n{1E}あ…ゴメンなさい\\n{1A}せっかく持って来ていただいたのに\\n{1A}でも{1A}私の探しているものは…\\n{1E}こんなに{1A}汚れていないのよ\\n{1A}美しいドレスだったのよ…グスン\\n{1A}ああ{1A}どうしましょう{1A}グスンッ\\n{1E}旅の方{1A}お願い{1B}\\n{1A}もしも{1A}美しいドレスを見かけたら\\n{1A}届けて欲しいの…お礼はするわ{1B}",
+   "jp_show": "まあ 私の探していたドレスを…\\n うれしいー \\n 早く見せて くださいなっ \\n{1E}んまあっ 失礼ねっ \\n 私のお母さんの形見は\\n こんな 汚れたドレスじゃないわ\\n{1E}あ…ゴメンなさい\\n せっかく持って来ていただいたのに\\n でも 私の探しているものは…\\n{1E}こんなに 汚れていないのよ\\n 美しいドレスだったのよ…グスン\\n ああ どうしましょう グスンッ\\n{1E}旅の方 お願い \\n もしも 美しいドレスを見かけたら\\n 届けて欲しいの…お礼はするわ",
+   "old_en": "Oh my, the dress I've been looking for...\\n I'm so happy!\\n Please show it to me quickly!\\n{1E}Oh my! How rude of me!\\n My mother's keepsake\\n is not such a dirty dress!\\n{1E}Ah... I'm sorry.\\n You went to all that trouble to bring it,\\n but the one I'm looking for is...\\n{1E}It's not this dirty.\\n It was a pretty dress... sniffle.\\n Oh, what shall I do? Sniffle.\\n{1E}Traveler, please.\\n If you ever see a pretty dress,\\n bring it to me... I'll reward you.",
+   "constraints": "max_slot=249;lines<=1",
+   "fit": {
+    "src": "249",
+    "enc_bytes": "290",
+    "overflow_bytes": "41",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "21",
+    "pages": "7",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=249;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4b63a66c6656",
+   "class": "dialogue",
+   "jp": "ああ{1A}どうしましょう{1A}おろおろ…\\n{1A}私の大切な{1A}お母さんの形見の品\\n{1A}美しいドレスを{1A}無くしたみたい\\n{1E}それとも{1A}盗まれたのかしら…\\n{1A}ああ{1A}どうしましょ{1A}おろおろ\\n{1A}旅の方{1A}お願いを聞いてね{1B}\\n{1E}もしも{1A}旅先で{1A}美しいドレスを\\n{1A}見つけることがあったなら\\n{1A}私に{1A}届けてもらえないかしら…\\n{1E}もちろん{1A}お礼はさせていただくわ\\n{1A}私のお気に入りの{1A}霧のローブを\\n{1A}あなたに{1A}さしあげましょう{1B}",
+   "jp_show": "ああ どうしましょう おろおろ…\\n 私の大切な お母さんの形見の品\\n 美しいドレスを 無くしたみたい\\n{1E}それとも 盗まれたのかしら…\\n ああ どうしましょ おろおろ\\n 旅の方 お願いを聞いてね \\n{1E}もしも 旅先で 美しいドレスを\\n 見つけることがあったなら\\n 私に 届けてもらえないかしら…\\n{1E}もちろん お礼はさせていただくわ\\n 私のお気に入りの 霧のローブを\\n あなたに さしあげましょう",
+   "old_en": "Oh, what shall I do? I'm in a fluster...\\n It seems I've lost my precious\\n mother's keepsake, a pretty dress.\\n{1E}Or perhaps it was stolen...\\n Oh, what shall I do? I'm in a fluster.\\n Traveler, please hear my request.\\n{1E}If you should ever find a pretty dress\\n on your travels,\\n could you bring it to me...?\\n{1E}Of course, I'll reward you.\\n My favorite Mist Robe,\\n I'll give it to you.",
+   "constraints": "max_slot=224;lines<=1",
+   "fit": {
+    "src": "224",
+    "enc_bytes": "244",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "17",
+    "pages": "7",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=224;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c917f9d4d823",
+   "class": "dialogue",
+   "jp": "うれしいー{1B}{1A}これこそ探してた\\n{1A}お母さんの形見の{1A}美しいドレス{1B}\\n{1A}ほんとに{1A}ほんとにありがとう{1B}\\n＠·10·は\\n美しいドレスを\\n村の娘に{1A}手渡した{1B}",
+   "jp_show": "うれしいー これこそ探してた\\n お母さんの形見の 美しいドレス \\n ほんとに ほんとにありがとう \\n@[10]は\\n美しいドレスを\\n村の娘に 手渡した",
+   "old_en": "I'm so happy! This is the very thing I sought,\\n my mother's keepsake, the Pretty Dress.\\n Thank you, truly, truly!\\n@[10] handed the\\nPretty Dress over\\nto the village girl.",
+   "constraints": "max_slot=84;lines<=1",
+   "fit": {
+    "src": "84",
+    "enc_bytes": "117",
+    "overflow_bytes": "33",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=84;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7816b97ba97c",
+   "class": "dialogue",
+   "jp": "感謝感激です{1B}\\n{1A}お礼に{1A}霧のローブをさし上げます\\n{1A}どうぞ{1A}お受け取りください{1B}",
+   "jp_show": "感謝感激です \\n お礼に 霧のローブをさし上げます\\n どうぞ お受け取りください",
+   "old_en": "I'm truly grateful!\\n As thanks, I'll give you the Mist Robe.\\n Please accept it.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "52",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  }
+ ]
+}

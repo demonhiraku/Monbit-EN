@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw104_b064_bank_050",
+ "fingerprint": "1c54948e38aae47f",
+ "units": {
+  "u_0b718152a6db": {
+   "old": "In front of the western cave\\nis a huge valley.\\nYou can't cross without a rope or something.",
+   "new": "The western cave fronts a huge valley.\\nYou can't cross without a rope.",
+   "round": 2
+  },
+  "u_81df031b3dce": {
+   "old": "Well now,\\nyou never know what'll happen in this world.\\nThey say Redda has been defeated.",
+   "new": "Well, who knows what'll happen?\\nThey say Redda has fallen.",
+   "round": 2
+  },
+  "u_49684cac705f": {
+   "old": "Medicinal moss that restores\\n[17][10] points of stamina.",
+   "new": "Moss that heals\\n[17][10] stamina points.",
+   "round": 2
+  },
+  "u_78ee00d844cb": {
+   "old": "Go east and you'll reach Riska Village.\\nFrom there, south, would you believe it,\\nis Evil King Redda's castle.",
+   "new": "East is Riska Village.\\nThen south, wow, is\\nEvil King Redda's keep.",
+   "round": 2
+  },
+  "u_fb8ebd24cf80": {
+   "old": "Do you know a fellow named Maguda,\\none of Evil King Redda's men?\\nIt seems he stole the Stone Idol.\\n{1E}If we don't get the guardian Stone Idol back\\nand enshrine it again, Karialand\\nwill become a sea of lava.",
+   "new": "Know Maguda, a man of Evil King Redda?\\nIt seems he stole the Stone Idol.\\n{1E}If we don't return the guardian Idol\\nto its shrine, Karialand will be\\na lava sea.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

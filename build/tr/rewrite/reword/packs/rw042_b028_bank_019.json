@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw042_b028_bank_019",
+ "source_batch": "b028_bank_019",
+ "scene": "bank_019",
+ "names": "(none)",
+ "fingerprint": "b2388a5fefa2df68",
+ "rows": [
+  {
+   "unit_id": "u_62bc2e51b4df",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\n入れ歯をとばした",
+   "jp_show": "@[11]は\\n入れ歯をとばした",
+   "old_en": "@[11] spat out false teeth.",
+   "constraints": "max_slot=16",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "17",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16"
+   }
+  },
+  {
+   "unit_id": "u_e0064e31bea2",
+   "class": "markerless-plain",
+   "jp": "＠·11·の\\n覆いかぶさりが{1A}とけた",
+   "jp_show": "@[11]の\\n覆いかぶさりが とけた",
+   "old_en": "@[11]'s smothering hold broke.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "20",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_7a263078efce",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\n金縛りが{1A}とけた",
+   "jp_show": "@[11]は\\n金縛りが とけた",
+   "old_en": "@[11]'s paralysis wore off.",
+   "constraints": "max_slot=16",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "18",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "132",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16"
+   }
+  },
+  {
+   "unit_id": "u_7113aa3044fd",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\n息きを{1A}ふき返した",
+   "jp_show": "@[11]は\\n息きを ふき返した",
+   "old_en": "@[11] caught their breath.",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "18",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  }
+ ]
+}

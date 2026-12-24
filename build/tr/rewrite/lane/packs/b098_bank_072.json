@@ -1,0 +1,198 @@
+{
+ "batch_id": "b098_bank_072",
+ "scene": "bank_072",
+ "prev": [
+  {
+   "unit_id": "u_9cf818e1052a",
+   "jp": "わしらには 何もできんよ\\n ただな プテラードは この近くの\\n 島に住むという うわさだぜ"
+  },
+  {
+   "unit_id": "u_f6f6c28582a1",
+   "jp": "あんた のんびり歩いてると\\n あぶねえぞ \\n なんだ 知らねえのか？\\n{1E}この村じゃ ここんとこ\\n プテラードつう 怪物が たびたび\\n えさを探しに やってくるのさ\\n{1E}だもんでよ みんな\\n あまり外へ 出ないようにしてんだ\\n あんたも 気をつけなよ"
+  }
+ ],
+ "next": [],
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; 鉄の弓 = Iron Bow (short: IronBW); 木のボーガン = Wood Bowgun (short: Wood Xbow); ブン = Bun; ムスク = Musk; ポロッサ = Porossa; トムス = Tomus; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_7595990e4075",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "よかったあ{1A}美しい海に戻って{1B}\\n{1A}きっと{1A}トムスの村の連中も\\n{1A}昔のように{1A}網を引いてるだろう{1B}",
+   "jp_show": "よかったあ 美しい海に戻って \\n きっと トムスの村の連中も\\n 昔のように 網を引いてるだろう",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_d43cc2d09d9b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "海がこんなに{1A}汚れていては\\n{1A}トムスの村の連中{1A}困ってるだろう\\n{1A}あそこは{1A}漁師の村だからなあ…",
+   "jp_show": "海がこんなに 汚れていては\\n トムスの村の連中 困ってるだろう\\n あそこは 漁師の村だからなあ…",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_d5cbf317143c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=100;lines<=6",
+   "jp": "私の夫は{1A}戦士でした…でも\\n{1A}ギールの部下の{1A}邪悪な者たちに…\\n{1A}ああ…なんてひどい…\\n{1E}私が{1A}男であれば\\n{1A}きっと{1A}かたきをうつのに…\\n{1A}ああ{1A}とっても{1A}くやしいわ{1B}",
+   "jp_show": "私の夫は 戦士でした…でも\\n ギールの部下の 邪悪な者たちに…\\n ああ…なんてひどい…\\n{1E}私が 男であれば\\n きっと かたきをうつのに…\\n ああ とっても くやしいわ",
+   "legacy_len": 167
+  },
+  {
+   "unit_id": "u_f3b347d813e4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=116;lines<=6",
+   "jp": "どう？{1A}私の耳飾り{1A}かわいい？\\n{1A}耳飾りを集めるの{1A}しゅみなのよ\\n{1A}そうそう{1A}あなたご存じ？\\n{1E}自分の心を伝える{1A}耳飾りのこと…\\n{1A}昔{1A}モンビット族がしていたらしいの\\n{1A}ほんとに{1A}あったのかしらねえ？",
+   "jp_show": "どう？ 私の耳飾り かわいい？\\n 耳飾りを集めるの しゅみなのよ\\n そうそう あなたご存じ？\\n{1E}自分の心を伝える 耳飾りのこと…\\n 昔 モンビット族がしていたらしいの\\n ほんとに あったのかしらねえ？",
+   "legacy_len": 164
+  },
+  {
+   "unit_id": "u_64f62cf50aca",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "海や島にはね{1A}昔っから\\n{1A}いろんな怪物が{1A}住みついてんだと\\n{1A}だからね{1A}海を渡る時はね",
+   "jp_show": "海や島にはね 昔っから\\n いろんな怪物が 住みついてんだと\\n だからね 海を渡る時はね",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_6a8a1f49ee0d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "みんな{1A}モンビットさんに頼んで\\n{1A}ドラゴンに{1A}守ってもらいながら\\n{1A}島や大陸へ{1A}渡ったそうだよ{1B}",
+   "jp_show": "みんな モンビットさんに頼んで\\n ドラゴンに 守ってもらいながら\\n 島や大陸へ 渡ったそうだよ",
+   "legacy_len": 84
+  },
+  {
+   "unit_id": "u_7eb38952389b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=64;lines<=1",
+   "jp": "でもね{1A}時には{1A}ドラゴンでも\\n{1A}守りきれなくてね{1A}そうなると\\n{1A}みーんな全滅したんだってさ\\n{1E}海って{1A}こわいんだねえ{1B}",
+   "jp_show": "でもね 時には ドラゴンでも\\n 守りきれなくてね そうなると\\n みーんな全滅したんだってさ\\n{1E}海って こわいんだねえ",
+   "legacy_len": 93
+  },
+  {
+   "unit_id": "u_d48035d8a055",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=99;lines<=6",
+   "jp": "前に{1A}この家に住んでた人はね\\n{1A}ポロッサの町へ\\n{1A}ひっこしていったわ\\n{1E}なんでも{1A}商売を始めるとかで\\n{1A}洗い物屋をやるとか{1A}言ってたけど\\n{1A}元気で{1A}やってるのかしらねえ？",
+   "jp_show": "前に この家に住んでた人はね\\n ポロッサの町へ\\n ひっこしていったわ\\n{1E}なんでも 商売を始めるとかで\\n 洗い物屋をやるとか 言ってたけど\\n 元気で やってるのかしらねえ？",
+   "legacy_len": 157
+  },
+  {
+   "unit_id": "u_bed75e9504eb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "村から{1A}南の方へ\\n{1A}海を渡って{1A}行くとね\\n{1A}ムスクの村が{1A}あるそうさ{1B}",
+   "jp_show": "村から 南の方へ\\n 海を渡って 行くとね\\n ムスクの村が あるそうさ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_c0f57de5ae1a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "その村には{1A}ブンさんていう\\n{1A}はかせが{1A}いるんだってさ{1B}\\n{1A}いったい{1A}何を研究してんだろうね",
+   "jp_show": "その村には ブンさんていう\\n はかせが いるんだってさ \\n いったい 何を研究してんだろうね",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_0327efbf7ff4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "トムスの村の{1A}すぐ東に\\n{1A}ムスクの村が{1A}あるんですって{1B}\\n{1A}でも{1A}間に高い山があってね",
+   "jp_show": "トムスの村の すぐ東に\\n ムスクの村が あるんですって \\n でも 間に高い山があってね",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_d14e1eab1c7a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "ムスクの村へ{1A}行くには\\n{1A}海を渡って行かないと\\n{1A}ならないそうなよ{1B}",
+   "jp_show": "ムスクの村へ 行くには\\n 海を渡って行かないと\\n ならないそうなよ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_8c73bf19dd0c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=99;lines<=6",
+   "jp": "海には{1A}いろいろな島があるそうよ\\n{1A}怪物のいる{1A}島ばっかりなのかしら\\n{1A}いいえ…\\n{1E}きっと{1A}きれいなお姫さまの住む\\n{1A}美しい島だって{1A}あるかも…\\n{1A}あたし{1A}そう信じてるのよ{1B}",
+   "jp_show": "海には いろいろな島があるそうよ\\n 怪物のいる 島ばっかりなのかしら\\n いいえ…\\n{1E}きっと きれいなお姫さまの住む\\n 美しい島だって あるかも…\\n あたし そう信じてるのよ",
+   "legacy_len": 150
+  },
+  {
+   "unit_id": "u_b4064d76637b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "鉄の弓（てつのゆみ）\\n遠い敵に対して有効な{1A}飛び道具\\n攻撃力が{1A}·13··16·ポイントあがる",
+   "jp_show": "鉄の弓（てつのゆみ）\\n遠い敵に対して有効な 飛び道具\\n攻撃力が [13][16]ポイントあがる",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_d205083490aa",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=57",
+   "jp": "木のボーガン（ぼーがん）\\n遠い敵に対して有効な{1A}飛び道具\\n攻撃力が{1A}·15··10·ポイントあがる",
+   "jp_show": "木のボーガン（ぼーがん）\\n遠い敵に対して有効な 飛び道具\\n攻撃力が [15][10]ポイントあがる",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_8c3f64d9c5d3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=3",
+   "jp": "どれかを売るか\\n{1A}捨ててから\\n{1A}また来てくださいね{1B}",
+   "jp_show": "どれかを売るか\\n 捨ててから\\n また来てくださいね",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_f50d0b8ae471",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "あんた{1A}もしも海を渡ってまで\\n{1A}旅をする気で{1A}いなさるんなら\\n{1A}悪いこたあ{1A}言わねえよ{1B}",
+   "jp_show": "あんた もしも海を渡ってまで\\n 旅をする気で いなさるんなら\\n 悪いこたあ 言わねえよ",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_e6ff3643bb1b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=108;lines<=1",
+   "jp": "しっかり力を{1A}たくわえて\\n{1A}きっちり装備を{1A}ととのえて\\n{1A}それから考えなさいよ{1B}\\n{1E}悪がしこい{1A}化け物がいるからね{1B}\\n{1A}この辺の化け物は{1A}かわいいもんさ\\n{1A}妙な力を持つ奴は{1A}少ないからな",
+   "jp_show": "しっかり力を たくわえて\\n きっちり装備を ととのえて\\n それから考えなさいよ \\n{1E}悪がしこい 化け物がいるからね \\n この辺の化け物は かわいいもんさ\\n 妙な力を持つ奴は 少ないからな",
+   "legacy_len": 162
+  },
+  {
+   "unit_id": "u_07584fc93b73",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "なんと\\n階段を\\nみつけた",
+   "jp_show": "なんと\\n階段を\\nみつけた",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_b6d852dc9b28",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "＠·12·は\\n＠·11·を\\n手に入れた{1B}",
+   "jp_show": "@[12]は\\n@[11]を\\n手に入れた",
+   "legacy_len": 21
+  }
+ ]
+}

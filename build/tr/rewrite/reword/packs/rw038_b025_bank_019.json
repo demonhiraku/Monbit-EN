@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw038_b025_bank_019",
+ "source_batch": "b025_bank_019",
+ "scene": "bank_019",
+ "names": "(none)",
+ "fingerprint": "a1344cf4c36b62ff",
+ "rows": [
+  {
+   "unit_id": "u_4f27dbd3dbee",
+   "class": "markerless-plain",
+   "jp": "素早さが＠·11·になった{1B}\\n知恵が＠·12·になった",
+   "jp_show": "素早さが@[11]になった \\n知恵が@[12]になった",
+   "old_en": "Agility became @[11]. \\nWisdom became @[12].",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "29",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  },
+  {
+   "unit_id": "u_09d5fb800558",
+   "class": "markerless-plain",
+   "jp": "＠·11·の{1A}ＨＰが\\n＠·12·ポイント回復した",
+   "jp_show": "@[11]の ＨＰが\\n@[12]ポイント回復した",
+   "old_en": "@[11]'s HP recovered \\nby @[12] points.",
+   "constraints": "max_slot=25",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "26",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "110",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  },
+  {
+   "unit_id": "u_23b3e52fae92",
+   "class": "markerless-plain",
+   "jp": "＠·11·の{1A}ＭＰが\\n＠·12·ポイント回復した",
+   "jp_show": "@[11]の ＭＰが\\n@[12]ポイント回復した",
+   "old_en": "@[11]'s MP recovered \\nby @[12] points.",
+   "constraints": "max_slot=25",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "26",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "110",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  },
+  {
+   "unit_id": "u_b647a3ed8fdf",
+   "class": "markerless-plain",
+   "jp": "＠·10·の\\nバリアがきえた",
+   "jp_show": "@[10]の\\nバリアがきえた",
+   "old_en": "@[10]'s \\nbarrier faded.",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "14",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  },
+  {
+   "unit_id": "u_266e3d5faf70",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\nバリアをはった",
+   "jp_show": "@[11]は\\nバリアをはった",
+   "old_en": "@[11] \\nraised a barrier.",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "14",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "118",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  },
+  {
+   "unit_id": "u_5e6eeac91c77",
+   "class": "markerless-plain",
+   "jp": "＠·10·の\\nシャボンがきえた",
+   "jp_show": "@[10]の\\nシャボンがきえた",
+   "old_en": "@[10]'s \\nbubble faded.",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  },
+  {
+   "unit_id": "u_9771bb6d66e2",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\nシャボンに包まれた",
+   "jp_show": "@[11]は\\nシャボンに包まれた",
+   "old_en": "@[11] was \\nwrapped in a bubble.",
+   "constraints": "max_slot=16",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "20",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "137",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16"
+   }
+  },
+  {
+   "unit_id": "u_fb3adc7cff11",
+   "class": "markerless-plain",
+   "jp": "＠·10·の\\n光の壁がきえた",
+   "jp_show": "@[10]の\\n光の壁がきえた",
+   "old_en": "@[10]'s \\nwall of light faded.",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "18",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "128",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  }
+ ]
+}

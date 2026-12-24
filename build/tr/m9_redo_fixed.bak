@@ -1,0 +1,60 @@
+offset	target	over_by	en	bytes_used	lines	verdict
+0x31A5CC	51	fake_placeholder_[NN]	Now Great Priest's sword\nreceived [15] statues' power,\nbecame a sacred sword with life.	57	3	fail: bytes 57>51
+0x31A572	42	over_2	Great Priest's sword\nfilled with holy power\nfrom guardian statue.{1B}\n{1A}	44	3	fail: bytes 44>42
+0x31A600	28	over_2	Great Priest's sword\nshone with god's glory.{1B}\n{1A}\n{1A}	30	2	fail: bytes 30>28
+0x31A4DA	18	stray_@	@S placed\nthe statue.	15	2	pass
+0x14ED98	12	fake_placeholder_[NN]	Kekko{1A}[17][18] sado!	12	1	pass
+0x12C9F2	351	fake_placeholder_[NN]	My son @M.\nI entrust you with peace's\nhope. Take the last\ndragon egg.\nOnly Great Priest can raise,\nguide as friend, control it.\nBut [15] seals needed for\ndragon evolution were stolen\nby Gheel and [15] evil kings.\n[15] seals mark [15] continents.\nEvil kings rule [15] continents\nwith them.\n@M, first beat [15] evil kings\nand recover [15] seals.{1B}\n{1A}\nThen follow the seals' orders,\nevolve the dragon, challenge\nGheel with its power.{1B}\nI count on you, @M.{1B}\nWith the dragon, beat Gheel\nand restore world peace.{1B}{1B}	325	20	fail: width 201>192px
+0x1D12E5	54	markers_0+0/1+0	@[10] used\nPsychic Wave.{1B}\n{1A}\nOddly, it was\nsucked into rock.	42	4	pass
+0x7B9D9B	44	markers_0+0/1+0	But @[10] had no\nfee, so could not\nsee{1A}through it.	34	3	pass
+0xC25DDF	39	markers_0+0/1+0	Bing shot red light\nfrom its eyes,\npiercing @[10]'s group.	39	3	pass
+0x5456E4	15	markers_0+0/1+0	@S used\n@[11].	10	2	pass
+0x6C821C	10	markers_0+0/0+1	Roge{1A}Dupi[14]	9	1	pass
+0x440790	7	markers_0+0/0+2	Ro{1A}[11]Dood[14]	7	1	pass
+0x440812	7	markers_0+0/0+2	Ro{1A}[19]Dood[14]	7	1	pass
+0x440894	7	markers_0+0/0+1	Ro{1A}aDood[14]	7	1	pass
+0x44584A	7	markers_0+0/0+1	Ro{1A}Genzu[14]	7	1	pass
+0x4458C8	7	markers_0+0/0+1	Ro{1A}Hanzu[14]	7	1	pass
+0x44594A	7	markers_0+0/0+1	Ro{1A}Sezu[14]	7	1	pass
+0x4459C8	7	markers_0+0/0+1	Ro{1A}Gezu[14]	7	1	pass
+0x445A46	7	markers_0+0/0+1	Ro{1A}Zuzu[14]	7	1	pass
+0xA18278	7	markers_0+0/0+1	E[14]Yokebe{1A}	7	1	pass
+0x3F6D0E	242	markers_0+0/1+1	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nGuide, Great Priest:\nWith [12] marks, face\ndragon; cast god-light\nfrom marks. Wrapped in\nlight, its hidden power\nawakes. If holding\nDora fruit, give it for\ncourage. God-light from\nmarks makes dragon evolve\nand gain vast power.	195	13	pass
+0xA2B37A	209	markers_0+0/1+0	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nGreat Priest's sword is\nMonbit's holy, strongest\nsword from god. Its awful\nmight was sealed. To regain\nit, raise sword before\nfive continents' guardian\nstatues. Nature spirits'\npower revives sword.	172	11	pass
+0x4E63B8	178	markers_0+0/1+1	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nDragon lit by [13] marks\nbecomes water dragon,\ncrosses the sea. We too\ncross easily. Know evil\nseeds lie in oceans too.\nMonbit must secure seas\nas well.	139	10	pass
+0x31A2A6	177	markers_0+0/0+1	{1E}Welcome{1B}\nYou got Great Priest's\nsword?{1B}\n{1E}Its sword power wakes via\n[15] continents' guardian\nstatues. Yuareland's is\nlight guardian. Before it,\nreceive heaven's light\ninto Great Priest's sword.	130	9	fail: width 204>192px
+0xD4009D	170	wide_28	Dragon @D now nears\nfinal evolution by\npeace god's power.\nHoly dragon, legendary\nfinal form: gold scales\nfully grown, power in\nstrong limbs, courage\nburning in eyes.\n@D learned ultimate\nmagic, Drasuka.	145	10	pass
+0x2F59CF	168	markers_0+0/1+0	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nThis is the altar where\nour great friend dragon\nwas born in ancient days.\nGuiding it as friend comes\nfrom Monbit Great Priest\nskill and Monbit mark power.	136	9	pass
+0x12E651	159	markers_0+0/0+2	This ring proves Monbit\nGreat Priest; holds Monbit\nmark. [15] marks, symbols\nof [15] continents, form it.\nMark power guides dragon.\nOf Great Priest's blood,\nwith ring, northern shrine\ndoor opens in response.	137	8	pass
+0x2F5A78	156	markers_0+0/1+0	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nPlace dragon egg on altar.\nRaise holy Monbit mark ring\non high. Yua mark in ring\ngathers great divine light\nand wraps egg in radiance.	131	8	pass
+0x5E6C7E	156	wide_29	{1E}Welcome. To revive\nGreat Priest's sword\npower...\n{1E}Oreland statue guards\ngreen. Mother earth's\nblessing gives that\nsword power.\n{1E}Stand before statue,\nraise Great Priest's\nsword to heaven.	124	10	pass
+0x6C327B	138	markers_0+0/1+0	@[10] used\npsychic power{1B}\n{1A}\nThen letters\nappeared on\nthe tablet{1B}\n{1A}\nNo evil heart may\nenter. Peaceful\nMonbit is shrine.\nOur blood must use\npsychic proof at\nthe altar.	110	11	pass
+0x95FB61	133	markers_0+0/1+0	@[10] used\npsychic power{1B}\n{1A}\nThen letters\nappeared on\nthe tablet{1B}\n{1A}\nThis spring is\nResurrection Spring.\nSouls return.{1B}\nWounded should soak;\nwounds heal in a\nflash.	111	11	pass
+0x80A9A9	128	markers_2+4/3+4	{1E}Sorry to keep you,\ncustomer.{1B}\n{1A}It's filthy.\n{1E}Here's clean @[11].\nPay [11][10] gold?{1B}\n@[10] got @[11] clean,\ntook it, and paid\n[11][10] gold.	85	8	pass
+0x6C8710	109	7_lines	From peace god's\nsacred ore, arms made:\nholy weapons with\nanti-evil power.\nOnly one chosen by us\ncan forge; passed down.	81	6	pass
+0x70CD26	103	wide_29	{1E}Hi. Welcome.\nAh, it is you. Thanks.\nI won't forget the\ncart help.\n{1E}Come in. Don't hold\nback. The undersea\nspring is free.\nPlease, come in.	92	8	pass
+0x31A4ED	102	wide_33	{1E}Thanks.\nDarkness is gone;\nlight will fill the\nworld again.\n{1E}People regain courage;\nvillages and towns\nrebuild.\nCome, look outside.	90	8	pass
+0x52FC67	102	wide_27	{1E}What? Your friend\nwas taken by Pterard?\nToo bad, but we\ncan't help.\n{1E}Rumor says Pterard\nlives on an island\nnear here.	80	7	pass
+0x75C655	102	wide_28	{1E}No. Too cold. No.\nThey say a heavenlike\nisland is somewhere.\n{1E}I want to go there.\nOn a warm island, eat\ngood food and play\nall I want.	88	7	pass
+0x3EECA5	101	wide_27	{1E}Good, medicine found.\nThe sick stay here.\n{1E}You have courage and\nskill they lack. You'll\nfulfill your journey's\ngoal.	77	6	pass
+0xA2A922	101	markers_1+0/2+0	{1E}Great Priest @M\nUse your wisdom, courage,\nand dragon power.\n{1E}Guard Princess @Q. Break\nEvil Emperor Gheel's ambitions.	84	5	fail: width 207>192px
+0x12E819	100	over_9	Ameri's mark: Amerirand's\nsymbol. Shows god guarding\nnature's warmth.\nGreat Priest uses it:\nSea Dragon becomes\nFire Dragon.	86	6	pass
+0x12E6F1	99	wide_28	Yua seal: Yua Land.\nGod of light.\nUse it at altar:\ndragon egg cracks,\nform appears on earth.	64	5	pass
+0x12E755	97	wide_30	Oria seal: Oria Land.\nGod of green earth.\nGreat Priest uses it:\nbaby dragon becomes\nChild Dragon.	65	5	pass
+0x12E7B7	97	wide_30	Shea seal: Shea Land.\nGod of pure water.\nGreat Priest uses it:\nChild Dragon becomes\nSea Dragon.	63	5	pass
+0x59D460	83	wide_39	Holy ground for\nMonbit royals.\nEvil ones barred.\nIf they enter,\nwe expel them.	51	5	pass
+0x5C2747	74	stray_@	@S put soft powder\non Rock Man's feet.\nRock softened; thorns\nfell off.	54	4	pass
+0x12ECE4	56	over_4	Ous seal, set in\nMonbit ring: love's power\nraising people, full\nof Rasaga's glow.	52	4	pass
+0xC25B0E	34	over_7	At once Aurora Mirror\nshone white, blocked\nthe red light.	39	3	fail: bytes 39>34
+0x1370B1	32	over_8	Aurora Mirror shone\nblue, wrapping @[11]\nin light.	36	3	fail: bytes 36>32
+0x1751B2	32	stray_@	@S struck Ice Bomba\ninto iceberg. Then...	29	2	pass
+0x88F804	19	stray_@	@S used\nSpirit Water.	15	2	pass
+0x6B146F	16	stray_@	@S blew\n{1A}@[11].	10	2	pass
+0x136D06	12	over_2	Beat Kugutsuuba	13	1	fail: bytes 13>12
+0x610EB8	12	markers_2+0/0+2	Roge{1A}Gi[16]&\nDaro[16]nu	15	2	fail: bytes 15>12
+0x898183	12	markers_2+0/0+2	Roge{1A}Gi[16]\nDaro[16] re	0	0	skip: source is data, not text
+0xA28F25	12	markers_1+0/0+1	Madomi{1A}BuBuBu[10]	12	1	pass
+0x6C842C	10	markers_1+0/0+1	Roge{1A}Ntsu[14]	9	1	pass
+0x2597D0	7	markers_2+0/0+2	Ta[18]Da[19]Da{1A}	8	1	fail: bytes 8>7
+0xCD21D3	6	markers_1+0/0+1	Paopa[10]ke	7	1	fail: bytes 7>6
+0x80A0AB	5	empty-after-tags	{1E}Ooh	4	1	pass

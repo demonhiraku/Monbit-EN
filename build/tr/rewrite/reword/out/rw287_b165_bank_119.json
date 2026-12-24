@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw287_b165_bank_119",
+ "fingerprint": "896635130cdc0d80",
+ "units": {
+  "u_cbe10b597ae0": {
+   "old": "Wh-what!\\n You have obtained\\n the Spirit Water?\\n{1E}Thank you very much.\\n With that,\\n the villagers can return to their senses.\\n{1E}Now, with that Spirit Water,\\n please extinguish the evil flame\\n that drives the villagers mad.\\n",
+   "new": "Wh-what!\\n You have the Spirit Water?\\n{1E}Thank you very much.\\n With that, the villagers\\n can return to their senses.\\n{1E}Now, use that Spirit Water\\n to put out the evil flame\\n driving the villagers mad.\\n",
+   "round": 1
+  },
+  "u_c5ac33a6a3a3": {
+   "old": "Get the Spirit Water in\\n the town of Linton\\n and extinguish the evil flame.\\n{1E}Please bring the villagers of Beran\\n back to their senses.\\n",
+   "new": "Get the Spirit Water in\\n Linton town and put out\\n the evil flame.\\n{1E}Please bring the villagers of Beran\\n back to their senses.\\n",
+   "round": 1
+  },
+  "u_11ed1f7245a2": {
+   "old": "Now, with that Spirit Water,\\n please extinguish the evil flame\\n that drives the villagers mad.\\n",
+   "new": "Now, with that Spirit Water,\\n quench the evil flame\\n making villagers mad.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

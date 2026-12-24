@@ -1,0 +1,146 @@
+{
+ "batch_id": "r023_b023_bank_019",
+ "names": "トモホン = Tomohon; アルマ = Alma",
+ "rows": [
+  {
+   "unit_id": "u_3057bbf6ade1",
+   "class": "ui-string",
+   "jp": "トモホン",
+   "jp_show": "トモホン",
+   "en": "Tomohon"
+  },
+  {
+   "unit_id": "u_2946bb2d3544",
+   "class": "ui-string",
+   "jp": "旅の少年",
+   "jp_show": "旅の少年",
+   "en": "Wanderer"
+  },
+  {
+   "unit_id": "u_90e57b41f0f8",
+   "class": "ui-string",
+   "jp": "勇者のバーサン",
+   "jp_show": "勇者のバーサン",
+   "en": "Hero's Granny"
+  },
+  {
+   "unit_id": "u_13bd9c8df1db",
+   "class": "ui-string",
+   "jp": "かみつき",
+   "jp_show": "かみつき",
+   "en": "Bite"
+  },
+  {
+   "unit_id": "u_60d9b0638dfe",
+   "class": "ui-string",
+   "jp": "攻撃力",
+   "jp_show": "攻撃力",
+   "en": "Attack"
+  },
+  {
+   "unit_id": "u_2557c1078773",
+   "class": "ui-string",
+   "jp": "防御力",
+   "jp_show": "防御力",
+   "en": "Guard"
+  },
+  {
+   "unit_id": "u_037b0f62d5bf",
+   "class": "ui-string",
+   "jp": "素早さ",
+   "jp_show": "素早さ",
+   "en": "Speed"
+  },
+  {
+   "unit_id": "u_d50101ebb9f5",
+   "class": "dialogue",
+   "jp": "しかたがありません{1A}ほかにだれか\\n{1A}旅の人でも{1A}通るのをまちましょう\\n{1A}どうも{1A}すいませんでした…",
+   "jp_show": "しかたがありません ほかにだれか\\n 旅の人でも 通るのをまちましょう\\n どうも すいませんでした…",
+   "en": "Can't be helped. Let's wait for another traveler to pass by.\\n Sorry about that..."
+  },
+  {
+   "unit_id": "u_e87a3e1d6552",
+   "class": "dialogue",
+   "jp": "いや{1A}いや{1A}けっこうですよ\\n{1A}むりを{1A}しないでくださいな\\n{1A}ま{1A}なんとかなるでしょうから…",
+   "jp_show": "いや いや けっこうですよ\\n むりを しないでくださいな\\n ま なんとかなるでしょうから…",
+   "en": "No, no, it's fine.\\n Don't push yourself.\\n It'll work out somehow..."
+  },
+  {
+   "unit_id": "u_b08c280ffd48",
+   "class": "dialogue",
+   "jp": "トホホ{1A}こまっちゃったなあ{1B}\\n{1A}荷車の車が{1A}くぼみにはまって\\n{1A}うごかなくなっちゃったんですよ\\n{1E}すいませんが{1A}ひとつ\\n{1A}お力を{1A}かしてくれませんかねえ？\\n{1A}",
+   "jp_show": "トホホ こまっちゃったなあ \\n 荷車の車が くぼみにはまって\\n うごかなくなっちゃったんですよ\\n{1E}すいませんが ひとつ\\n お力を かしてくれませんかねえ？\\n",
+   "en": "Oh dear, I'm in a fix.\\n The cart's wheel got stuck in a rut\\n and it won't move at all.\\n{1E}Sorry, but could you\\n lend me a hand?"
+  },
+  {
+   "unit_id": "u_4a89e671b56d",
+   "class": "dialogue",
+   "jp": "そいつは{1A}ありがたい{1B}\\n{1A}じゃ{1A}ちょいとうしろから\\n{1A}押し上げて{1A}もらえませんかね",
+   "jp_show": "そいつは ありがたい \\n じゃ ちょいとうしろから\\n 押し上げて もらえませんかね",
+   "en": "That'd be a lifesaver.\\n Could you push it up\\n from behind a little?"
+  },
+  {
+   "unit_id": "u_cf927b071436",
+   "class": "dialogue",
+   "jp": "ええっ{1B}{1A}あ{1A}いや…ははは\\n{1A}けっ{1A}けっこう{1A}つめたいんですね\\n{1A}ほかに{1A}人が通るのをまちますよ{1B}",
+   "jp_show": "ええっ あ いや…ははは\\n けっ けっこう つめたいんですね\\n ほかに 人が通るのをまちますよ",
+   "en": "Eh? Ah, no... ha ha ha.\\n It's, it's pretty cold, isn't it.\\n I'll wait for someone else to pass by."
+  },
+  {
+   "unit_id": "u_b56b323b9c5b",
+   "class": "markerless-plain",
+   "jp": "グッ{1A}ググ{1A}ググ\\n荷車は{1A}うごかない{1B}\\n力が{1A}たりないようだ",
+   "jp_show": "グッ ググ ググ\\n荷車は うごかない \\n力が たりないようだ",
+   "en": "Grr, grr, grr.\\nThe cart stays still.\\nI'm too weak."
+  },
+  {
+   "unit_id": "u_e14b7223ae85",
+   "class": "dialogue",
+   "jp": "やっぱり{1A}だめですか…\\n{1A}こまったなあ{1A}ぐずぐずしてると\\n{1A}化け物でも{1A}出てきそうだ…\\n{1E}しかたがありません{1A}ほかにだれか\\n{1A}旅の人でも{1A}通るのをまちましょう\\n{1A}どうも{1A}すいませんでした…",
+   "jp_show": "やっぱり だめですか…\\n こまったなあ ぐずぐずしてると\\n 化け物でも 出てきそうだ…\\n{1E}しかたがありません ほかにだれか\\n 旅の人でも 通るのをまちましょう\\n どうも すいませんでした…",
+   "en": "No good after all, huh...\\n What a fix. If we linger,\\n a monster might appear...\\n{1E}Can't be helped. Let's wait for some other traveler to pass.\\n Sorry about that..."
+  },
+  {
+   "unit_id": "u_eeba69989738",
+   "class": "record",
+   "jp": "荷車が{1A}うごいた{1B}",
+   "jp_show": "荷車が うごいた",
+   "en": "The cart moved"
+  },
+  {
+   "unit_id": "u_af7d9c5dfc14",
+   "class": "dialogue",
+   "jp": "うひゃー{1A}うごいたぞ{1B}\\n{1A}おかげで{1A}助かりました{1B}\\n{1A}ありがとう{1A}ございました{1B}\\n{1E}私は{1A}アルマの村に住むものです\\n{1A}もし{1A}村に来ることがあったら\\n{1A}ぜひ{1A}たずねてきてください{1B}\\n{1E}すいませんが{1A}先をいそぐもので…\\n{1A}ほんとに{1A}助かりました\\n{1A}きっと{1A}村に来てくださいねー{1B}",
+   "jp_show": "うひゃー うごいたぞ \\n おかげで 助かりました \\n ありがとう ございました \\n{1E}私は アルマの村に住むものです\\n もし 村に来ることがあったら\\n ぜひ たずねてきてください \\n{1E}すいませんが 先をいそぐもので…\\n ほんとに 助かりました\\n きっと 村に来てくださいねー",
+   "en": "Woohoo, it moved!\\n Thanks to you, I'm saved.\\n Thank you so much.\\n{1E}I live in Alma Village.\\n If you ever come to the village,\\n please do stop by.\\n{1E}Sorry, but I'm in a hurry...\\n You really saved me.\\n Be sure to come to the village, okay?"
+  },
+  {
+   "unit_id": "u_3930ca700b85",
+   "class": "markerless-script",
+   "jp": "それは\\nここでは{1A}使えない",
+   "jp_show": "それは\\nここでは 使えない",
+   "en": "That\\ncan't be used here."
+  },
+  {
+   "unit_id": "u_60bbe69fef86",
+   "class": "markerless-plain",
+   "jp": "＠·10·の{1A}攻撃",
+   "jp_show": "@[10]の 攻撃",
+   "en": "@[10]'s attack"
+  },
+  {
+   "unit_id": "u_9cf8ae8265f4",
+   "class": "markerless-plain",
+   "jp": "＠·10·の{1A}連続攻撃",
+   "jp_show": "@[10]の 連続攻撃",
+   "en": "@[10]'s combo attack"
+  },
+  {
+   "unit_id": "u_f2c8f63cb974",
+   "class": "markerless-plain",
+   "jp": "電光石火の一撃",
+   "jp_show": "電光石火の一撃",
+   "en": "A lightning-fast hit"
+  }
+ ]
+}

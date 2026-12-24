@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw074_b045_bank_035",
+ "source_batch": "b045_bank_035",
+ "scene": "bank_035",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; 邪王エロー = Ero; ギャダ = Gyada; 光のつゆ草 = Dewgrass; 進化のコケ = Evolution Moss (short: EvoMoss); フープの輪 = Hoop Ring; ハス舟の種 = Lotus Seed (short: LotusSd); 石像 = Stone Idol (short: Idol); ドイル = Doyle; エーデン = Eden; カバチ = Kabachi; マール = Marl; ランダ = Randa; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "4fbe9fc9e41dc450",
+ "rows": [
+  {
+   "unit_id": "u_ef47334d754d",
+   "class": "dialogue",
+   "jp": "あなたは{1A}知っとりますかの\\n{1A}進化のコケの話をの\\n{1A}不思議な力を{1A}秘めとるらしいが\\n{1E}どこに{1A}あるのかはわからんがの\\n{1A}エーデンの町に住む\\n{1A}もの知りじいさんなら知っとるかの",
+   "jp_show": "あなたは 知っとりますかの\\n 進化のコケの話をの\\n 不思議な力を 秘めとるらしいが\\n{1E}どこに あるのかはわからんがの\\n エーデンの町に住む\\n もの知りじいさんなら知っとるかの",
+   "old_en": "Do you know the tale\\n of Evolution Moss?\\n It seems to hide a mysterious power.\\n{1E}I don't know where it is,\\n but the old man who knows a lot in Eden town\\n might know.",
+   "constraints": "max_slot=100;lines<=6",
+   "fit": {
+    "src": "100",
+    "enc_bytes": "109",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=100;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_ee92b3204462",
+   "class": "dialogue",
+   "jp": "西へ行くと{1A}カバチの村があるよ\\n{1A}そこには{1A}占いのじいさんがいてさ\\n{1A}よく当たると{1A}評判なんだ",
+   "jp_show": "西へ行くと カバチの村があるよ\\n そこには 占いのじいさんがいてさ\\n よく当たると 評判なんだ",
+   "old_en": "Go west and you'll find Kabachi village.\\n There's a fortune-telling old man there,\\n famous for being very accurate.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "72",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_67d53d2d8cde",
+   "class": "dialogue",
+   "jp": "モンビット族の大神官どのこそ\\n{1A}我らが{1A}英雄\\n{1A}光を与えてくださった{1A}お方{1B}",
+   "jp_show": "モンビット族の大神官どのこそ\\n 我らが 英雄\\n 光を与えてくださった お方",
+   "old_en": "The Great Priest of the Monbit tribe is truly\\n our hero,\\n the one who gave us light.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "53",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  }
+ ]
+}

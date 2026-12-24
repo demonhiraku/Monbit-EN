@@ -1,0 +1,139 @@
+{
+ "batch_id": "r152_b152_bank_112",
+ "names": "雪男 = Ape; フープの玉 = Hoop Gem; フープの輪 = Hoop Ring; デール = Dale; エルパ = Elpa; ロールック = Rolook; フープ = Hoop; 大神官 = Great Priest; モンビット族 = Monbit; ノス族 = Nos",
+ "rows": [
+  {
+   "unit_id": "u_2351b02fd579",
+   "class": "dialogue",
+   "jp": "エルパの村へ{1A}ようこそ{1B}\\n{1A}私たちは{1A}ノス族といいます",
+   "jp_show": "エルパの村へ ようこそ \\n 私たちは ノス族といいます",
+   "en": "Welcome to Elpa Village. \\n We are the Nos."
+  },
+  {
+   "unit_id": "u_979dc51f95a5",
+   "class": "dialogue",
+   "jp": "あれま{1B}\\n{1A}こんな{1A}雪の中をよく…\\n{1A}\\n{1E}この村は\\n{1A}エルパの村と{1A}いいますのよ\\n{1A}\\n{1E}私たちは\\n{1A}ノス族という\\n{1A}種族の者ですわ",
+   "jp_show": "あれま \\n こんな 雪の中をよく…\\n \\n{1E}この村は\\n エルパの村と いいますのよ\\n \\n{1E}私たちは\\n ノス族という\\n 種族の者ですわ",
+   "en": "Oh my! \\n To come through such snow...\\n \\n{1E}This village is\\n called Elpa Village.\\n \\n{1E}We are\\n a race of people\\n called the Nos."
+  },
+  {
+   "unit_id": "u_b28aeb4a60a2",
+   "class": "dialogue",
+   "jp": "ロールックの町が\\n{1A}復興したんだって{1B}？\\n{1A}\\n{1E}すると{1A}昔のように\\n{1A}レース場も{1A}やってるのかなあ…\\n{1A}にぎやかだろうな",
+   "jp_show": "ロールックの町が\\n 復興したんだって ？\\n \\n{1E}すると 昔のように\\n レース場も やってるのかなあ…\\n にぎやかだろうな",
+   "en": "I hear Rolook\\n is rebuilt now?\\n \\n{1E}So does the racetrack\\n run again like before...?\\n It must be lively."
+  },
+  {
+   "unit_id": "u_3c2170798bce",
+   "class": "dialogue",
+   "jp": "ひゃあ{1A}恐しい目に会ったよ{1B}\\n{1A}\\n{1A}\\n{1E}西の方に行ってみたら\\n{1A}洞くつが{1A}あったもんでさ\\n{1A}のぞいてみたんだよ\\n{1E}そしたら{1A}いきなり\\n{1A}邪悪の者が{1A}現れてなあ\\n{1A}もう{1A}命からがら\\n{1E}やっと{1A}村に着いたんだよ\\n{1A}おかげで\\n{1A}服を{1A}なくしちまったんだ\\n{1E}デールの村で\\n{1A}拾ったんだけどな\\n{1A}それは{1A}美しい服だったのに…\\n{1E}あーあ\\n{1A}損しちまったよ\\n{1A}ふう…",
+   "jp_show": "ひゃあ 恐しい目に会ったよ \\n \\n \\n{1E}西の方に行ってみたら\\n 洞くつが あったもんでさ\\n のぞいてみたんだよ\\n{1E}そしたら いきなり\\n 邪悪の者が 現れてなあ\\n もう 命からがら\\n{1E}やっと 村に着いたんだよ\\n おかげで\\n 服を なくしちまったんだ\\n{1E}デールの村で\\n 拾ったんだけどな\\n それは 美しい服だったのに…\\n{1E}あーあ\\n 損しちまったよ\\n ふう…",
+   "en": "Yikes, what a scare!\\n \\n \\n{1E}I went west and found\\n a cave, so I peeked\\n inside.\\n{1E}Then suddenly\\n the evil one appeared!\\n I barely got out alive.\\n{1E}I finally reached the village,\\n but I lost my clothes\\n on the way.\\n{1E}I'd found them\\n in Dale Village, too.\\n Such beautiful clothes...\\n{1E}Ahh,\\n what a loss.\\n Sigh..."
+  },
+  {
+   "unit_id": "u_bb2498c46f88",
+   "class": "dialogue",
+   "jp": "えへへ\\n{1A}こわい夢を\\n{1A}見なくなったんだ{1B}",
+   "jp_show": "えへへ\\n こわい夢を\\n 見なくなったんだ",
+   "en": "Hee hee.\\n I no longer\\n have bad dreams."
+  },
+  {
+   "unit_id": "u_e6cd6a8d170e",
+   "class": "dialogue",
+   "jp": "あの{1A}変なバクの化け物が\\n{1A}出てこなくなったんだよ{1B}\\n{1A}\\n{1E}だから{1A}眠るのが楽しくて…\\n{1A}さあ{1A}今日は\\n{1A}お菓子の夢を{1A}見ようかなあ",
+   "jp_show": "あの 変なバクの化け物が\\n 出てこなくなったんだよ \\n \\n{1E}だから 眠るのが楽しくて…\\n さあ 今日は\\n お菓子の夢を 見ようかなあ",
+   "en": "That strange baku monster\\n doesn't come out anymore.\\n \\n{1E}So sleeping is fun now...\\n Well, today\\n I'll dream of sweets."
+  },
+  {
+   "unit_id": "u_8d881f3a59cd",
+   "class": "dialogue",
+   "jp": "うえーん{1A}うえーん{1B}\\n{1A}こわいよー\\n{1A}",
+   "jp_show": "うえーん うえーん \\n こわいよー\\n",
+   "en": "Waaah, waaah! \\n I'm scared!\\n"
+  },
+  {
+   "unit_id": "u_4ebeb1f2c709",
+   "class": "dialogue",
+   "jp": "いつも{1A}いつも\\n{1A}こわい夢ばっかり\\n{1A}見るんだよぉ\\n{1E}バクみたいな{1A}お化けが出てきて\\n{1A}ぼくたちを{1A}喰っちゃうんだよぉ\\n{1A}\\n{1E}うえーん{1B}\\n{1A}こわいよー\\n{1A}眠るのが{1A}こわいよー{1B}",
+   "jp_show": "いつも いつも\\n こわい夢ばっかり\\n 見るんだよぉ\\n{1E}バクみたいな お化けが出てきて\\n ぼくたちを 喰っちゃうんだよぉ\\n \\n{1E}うえーん \\n こわいよー\\n 眠るのが こわいよー",
+   "en": "I always, always\\n have scary dreams.\\n{1E}A baku-like monster comes out\\n and eats us all up.\\n \\n{1E}Waaah! \\n I'm scared!\\n Sleeping is scary!"
+  },
+  {
+   "unit_id": "u_0320da4c4ee3",
+   "class": "dialogue",
+   "jp": "いやあ{1A}最近は\\n{1A}眠るのが{1A}楽しくてな\\n",
+   "jp_show": "いやあ 最近は\\n 眠るのが 楽しくてな\\n",
+   "en": "Well, lately\\n sleeping has been fun.\\n"
+  },
+  {
+   "unit_id": "u_a5982cc4eedb",
+   "class": "dialogue",
+   "jp": "夢を見ても\\n{1A}化け物に{1A}喰われることが\\n{1A}なくなったんだよ\\n{1E}おかげで\\n{1A}楽しい夢を{1A}見れるんだ{1B}\\n{1A}へへへ…\\n{1E}夕べも{1A}夢でな\\n{1A}あこがれの{1A}彼女が…\\n{1A}じゅるるっ…\\n{1E}おっと{1A}いけねえ\\n{1A}子供に{1A}聞かせるような\\n{1A}話じゃ{1A}なかったぜ{1B}",
+   "jp_show": "夢を見ても\\n 化け物に 喰われることが\\n なくなったんだよ\\n{1E}おかげで\\n 楽しい夢を 見れるんだ \\n へへへ…\\n{1E}夕べも 夢でな\\n あこがれの 彼女が…\\n じゅるるっ…\\n{1E}おっと いけねえ\\n 子供に 聞かせるような\\n 話じゃ なかったぜ",
+   "en": "Even when I dream,\\n monsters don't eat me\\n anymore.\\n{1E}Thanks to that,\\n I have fun dreams.\\n Heh heh...\\n{1E}Last night in my dream,\\n my dream girl was...\\n slurp...\\n{1E}Oops, my bad.\\n That's not a story\\n for kids' ears."
+  },
+  {
+   "unit_id": "u_ec142322d445",
+   "class": "dialogue",
+   "jp": "困ったよ\\n{1A}おいらは{1A}ここのとこ\\n{1A}不眠症なんだ\\n{1E}眠るとな\\n{1A}変な{1A}バクの化け物が出てきて\\n{1A}見始めた夢を{1A}喰いだすんだ\\n{1E}おかげで\\n{1A}すっかり{1A}夢を見なくなってよ\\n{1A}眠るのも{1A}恐くなっちまったんだ",
+   "jp_show": "困ったよ\\n おいらは ここのとこ\\n 不眠症なんだ\\n{1E}眠るとな\\n 変な バクの化け物が出てきて\\n 見始めた夢を 喰いだすんだ\\n{1E}おかげで\\n すっかり 夢を見なくなってよ\\n 眠るのも 恐くなっちまったんだ",
+   "en": "I'm in trouble.\\n Lately I've had\\n insomnia.\\n{1E}When I sleep,\\n a strange baku monster appears\\n and eats the dream I've started.\\n{1E}So now\\n I don't dream at all,\\n and sleeping scares me."
+  },
+  {
+   "unit_id": "u_7631cb8079df",
+   "class": "dialogue",
+   "jp": "お婆ちゃんに\\n{1A}聞いたことがあるの\\n{1A}\\n{1E}ずーっと昔\\n{1A}村に{1A}モンビット族の大神官様が\\n{1A}いらしたんですって\\n{1E}その時{1A}大神官様は\\n{1A}戦いに{1A}傷ついていらしたそうなの\\n{1A}\\n{1E}村の{1A}みんなで\\n{1A}介抱してさしあげたんですって\\n{1A}\\n{1E}それで{1A}お礼にって\\n{1A}大神官様のマントを\\n{1A}くださったそうよ",
+   "jp_show": "お婆ちゃんに\\n 聞いたことがあるの\\n \\n{1E}ずーっと昔\\n 村に モンビット族の大神官様が\\n いらしたんですって\\n{1E}その時 大神官様は\\n 戦いに 傷ついていらしたそうなの\\n \\n{1E}村の みんなで\\n 介抱してさしあげたんですって\\n \\n{1E}それで お礼にって\\n 大神官様のマントを\\n くださったそうよ",
+   "en": "I heard this\\n from my grandma.\\n \\n{1E}Long, long ago,\\n the Great Priest of the Monbit\\n came to the village, she said.\\n{1E}At that time, the Great Priest\\n was wounded in battle, she said.\\n \\n{1E}Everyone in the village\\n nursed him back to health, she said.\\n \\n{1E}And as thanks,\\n he gave them the Great Priest's cloak,\\n she said."
+  },
+  {
+   "unit_id": "u_efcbb2557835",
+   "class": "dialogue",
+   "jp": "ロールックの町が\\n{1A}救われたそうですわね\\n{1A}\\n{1E}よかったわあ{1B}\\n{1A}一度{1A}訪ねてみようかしら",
+   "jp_show": "ロールックの町が\\n 救われたそうですわね\\n \\n{1E}よかったわあ \\n 一度 訪ねてみようかしら",
+   "en": "I hear Rolook\\n has been saved.\\n \\n{1E}How wonderful.\\n Maybe I'll go visit once."
+  },
+  {
+   "unit_id": "u_61a1747ab3b9",
+   "class": "dialogue",
+   "jp": "南西の山の{1A}向こうには\\n{1A}ロールックの町が\\n{1A}あったのですが…\\n{1E}邪悪の封印により\\n{1A}町は{1A}すっかり\\n{1A}氷に{1A}固められてしまったとか\\n{1E}人々は\\n{1A}どうしているのやら\\n{1A}とても{1A}心配ですわ",
+   "jp_show": "南西の山の 向こうには\\n ロールックの町が\\n あったのですが…\\n{1E}邪悪の封印により\\n 町は すっかり\\n 氷に 固められてしまったとか\\n{1E}人々は\\n どうしているのやら\\n とても 心配ですわ",
+   "en": "Past the southwest mountains\\n was Rolook town,\\n but...\\n{1E}By the evil seal,\\n the town was all\\n frozen in ice, they say.\\n{1E}I wonder how\\n the people are doing.\\n I'm so worried."
+  },
+  {
+   "unit_id": "u_72ede9449999",
+   "class": "dialogue",
+   "jp": "あたち{1A}うれしいのっ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "あたち うれしいのっ \\n \\n",
+   "en": "I'm so happy! \\n \\n"
+  },
+  {
+   "unit_id": "u_1daf93993819",
+   "class": "dialogue",
+   "jp": "前のように\\n{1A}楽しい{1A}夢が\\n{1A}見れるように{1A}なったんだもの{1B}\\n{1E}きっと\\n{1A}夢の中に出てきた{1A}お化けを\\n{1A}誰かが{1A}やっつけてくれたのねっ{1B}",
+   "jp_show": "前のように\\n 楽しい 夢が\\n 見れるように なったんだもの \\n{1E}きっと\\n 夢の中に出てきた お化けを\\n 誰かが やっつけてくれたのねっ",
+   "en": "Now I can have\\n fun dreams\\n like before.\\n{1E}I'm sure\\n someone defeated the monster\\n that appeared in my dreams!"
+  },
+  {
+   "unit_id": "u_67fe7533002f",
+   "class": "dialogue",
+   "jp": "あたち\\n{1A}もう{1A}眠るの\\n{1A}つまんなーい{1B}\\n{1E}だって{1A}お人形さんの夢も\\n{1A}おいしい食べ物の夢も\\n{1A}全然{1A}見れないんだもの{1B}\\n{1E}変な{1A}お化けがでてきて\\n{1A}笑ってるだけなのよっ\\n{1A}もう{1A}いやーっ{1B}{1B}",
+   "jp_show": "あたち\\n もう 眠るの\\n つまんなーい \\n{1E}だって お人形さんの夢も\\n おいしい食べ物の夢も\\n 全然 見れないんだもの \\n{1E}変な お化けがでてきて\\n 笑ってるだけなのよっ\\n もう いやーっ",
+   "en": "I\\n don't want to sleep\\n anymore. It's boring.\\n{1E}I can't see dreams of dolls\\n or tasty food at all.\\n{1E}Some weird monster just shows up\\n and laughs.\\n I hate it now!"
+  },
+  {
+   "unit_id": "u_d03b24ae456e",
+   "class": "dialogue",
+   "jp": "昔っから\\n{1A}雪男っていう怪物が\\n{1A}この大陸に{1A}いるんですって{1B}",
+   "jp_show": "昔っから\\n 雪男っていう怪物が\\n この大陸に いるんですって",
+   "en": "They say a monster\\n called Snowman has lived\\n here since long ago."
+  },
+  {
+   "unit_id": "u_9aa19ef2fee0",
+   "class": "dialogue",
+   "jp": "雪男は{1A}溶けることのない\\n{1A}万年雪の下に\\n{1A}住んでるってことだわ{1B}",
+   "jp_show": "雪男は 溶けることのない\\n 万年雪の下に\\n 住んでるってことだわ",
+   "en": "Snowman lives under the\\n never-melting eternal snow,\\n they say."
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "batch_id": "b015_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_a3d7364a63a0",
+   "jp": "てつのゆみ"
+  },
+  {
+   "unit_id": "u_d5192ff181d2",
+   "jp": "きのぼーがん"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_dd3a35ba2831",
+   "jp": "はやぶさぶーめらん"
+  },
+  {
+   "unit_id": "u_d0521f24404d",
+   "jp": "ちゃくらむ"
+  }
+ ],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_bd6741c6238f",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=16",
+   "jp": "はがねのぼーがん",
+   "jp_show": "はがねのぼーがん",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_8c500acf0f65",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=8",
+   "jp": "いしおの",
+   "jp_show": "いしおの",
+   "legacy_len": 8
+  },
+  {
+   "unit_id": "u_03a908e91248",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "てつのおの",
+   "jp_show": "てつのおの",
+   "legacy_len": 8
+  },
+  {
+   "unit_id": "u_6431bf2c2ade",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=12",
+   "jp": "はがねのおの",
+   "jp_show": "はがねのおの",
+   "legacy_len": 9
+  },
+  {
+   "unit_id": "u_4f583ac21431",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "てつのぼーがん",
+   "jp_show": "てつのぼーがん",
+   "legacy_len": 9
+  },
+  {
+   "unit_id": "u_e5abda940ec5",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "どうのけん",
+   "jp_show": "どうのけん",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_785bba073fb2",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "てつのけん",
+   "jp_show": "てつのけん",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_fc8987b69ca9",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=12",
+   "jp": "はがねのけん",
+   "jp_show": "はがねのけん",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_9fed024d9b79",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "ゆうしゃのけん",
+   "jp_show": "ゆうしゃのけん",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_d1804d89f57c",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=12",
+   "jp": "めがろのけん",
+   "jp_show": "めがろのけん",
+   "legacy_len": 12
+  },
+  {
+   "unit_id": "u_8a30bd6736e6",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "ほうせきのけん",
+   "jp_show": "ほうせきのけん",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_157fc78f0ce7",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "でんせつのけん",
+   "jp_show": "でんせつのけん",
+   "legacy_len": 12
+  },
+  {
+   "unit_id": "u_c537903a2a75",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=16",
+   "jp": "りゅうせいのけん",
+   "jp_show": "りゅうせいのけん",
+   "legacy_len": 12
+  },
+  {
+   "unit_id": "u_070ddc5e91b1",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=12",
+   "jp": "むてきのけん",
+   "jp_show": "むてきのけん",
+   "legacy_len": 12
+  },
+  {
+   "unit_id": "u_d75362d8fd0d",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "まぼろしのけん",
+   "jp_show": "まぼろしのけん",
+   "legacy_len": 13
+  },
+  {
+   "unit_id": "u_de49271ab415",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "せいえんのけん",
+   "jp_show": "せいえんのけん",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_0842626302a7",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "たいようのけん",
+   "jp_show": "たいようのけん",
+   "legacy_len": 9
+  },
+  {
+   "unit_id": "u_3bceac5631f8",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "げっこうのたて",
+   "jp_show": "げっこうのたて",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_89adf7fc6b87",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=18",
+   "jp": "だいしんかんのけん",
+   "jp_show": "だいしんかんのけん",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_beb6e1f5199f",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=18",
+   "jp": "すいしょうのないふ",
+   "jp_show": "すいしょうのないふ",
+   "legacy_len": 13
+  },
+  {
+   "unit_id": "u_3cfeac7ee482",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=12",
+   "jp": "ほしのないふ",
+   "jp_show": "ほしのないふ",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_e5a7af26bfea",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=10",
+   "jp": "ぶーめらん",
+   "jp_show": "ぶーめらん",
+   "legacy_len": 9
+  }
+ ]
+}

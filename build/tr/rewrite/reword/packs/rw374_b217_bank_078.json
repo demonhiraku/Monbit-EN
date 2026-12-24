@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw374_b217_bank_078",
+ "source_batch": "b217_bank_078",
+ "scene": "bank_078",
+ "names": "シーバ = Sheeba; ドラゴナッツ = Dragon Nuts (short: DragNuts); ナップル弾 = Napple Bomb (short: Napple); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "480c1bdae3212a31",
+ "rows": [
+  {
+   "unit_id": "u_5ce2a0f2cf87",
+   "class": "record",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n来たりし者よ\\nこの地は{1A}我らがモンビットの王家を\\nあがめ祭りし{1A}聖地なり\\nまがまがしき邪心の者{1A}入るを許さず\\n進入あれば{1A}我ら力を持ちて\\nこれを排除するものなり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n来たりし者よ\\nこの地は 我らがモンビットの王家を\\nあがめ祭りし 聖地なり\\nまがまがしき邪心の者 入るを許さず\\n進入あれば 我ら力を持ちて\\nこれを排除するものなり",
+   "old_en": "@[10] used Psi. \\n \\nThen, strangely, letters rose\\nfrom the stone tablet. \\n \\nO you who come here,\\nthis land is sacred ground where we Monbit\\nrevere and worship the royal house.\\nThe wicked-hearted may not enter.\\nShould any intrude, we shall use our power\\nto expel them.",
+   "constraints": "max_slot=153",
+   "fit": {
+    "src": "153",
+    "enc_bytes": "174",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "13",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=153"
+   }
+  },
+  {
+   "unit_id": "u_f5ede6292c86",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nモンビットの大神官たるもの\\nドラゴンを育て導き\\n王家の守りとなすべし\\nドラゴナッツというは………\\n{1A}\\n{1A}\\n石板は{1A}欠けている\\nこれ以上{1A}読むことはできない{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nモンビットの大神官たるもの\\nドラゴンを育て導き\\n王家の守りとなすべし\\nドラゴナッツというは………\\n \\n \\n石板は 欠けている\\nこれ以上 読むことはできない \\n",
+   "old_en": "@[10] used Psi. \\n \\nThen, strangely, letters rose\\nfrom the stone tablet. \\n \\nThe Monbit Great Priest\\nshall raise and guide the dragon\\nand guard the royal house.\\nWhat is called Dragon Nuts......... \\n \\n \\nThe stone tablet is broken.\\nIt cannot be read any further. \\n",
+   "constraints": "max_slot=149",
+   "fit": {
+    "src": "149",
+    "enc_bytes": "166",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "13",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=149"
+   }
+  },
+  {
+   "unit_id": "u_95120b814b19",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nモンビットの血を継ぐ者よ\\n正しき心を有する{1A}能力ある者よ\\n祭だんにて{1A}能力をつかうべし\\nその時{1A}聖地へ導く入口は\\n自ら{1A}招き入れんがため\\nその扉を{1A}開くであろう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nモンビットの血を継ぐ者よ\\n正しき心を有する 能力ある者よ\\n祭だんにて 能力をつかうべし\\nその時 聖地へ導く入口は\\n自ら 招き入れんがため\\nその扉を 開くであろう",
+   "old_en": "@[10] used Psi. \\n \\nThen, strangely, letters rose\\nfrom the stone tablet. \\n \\nO you who inherit Monbit blood,\\nO you of ability with a righteous heart,\\nuse your ability at the altar.\\nThen the entrance to the sacred ground\\nshall open its door of its own accord\\nto invite you in.",
+   "constraints": "max_slot=155",
+   "fit": {
+    "src": "155",
+    "enc_bytes": "178",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "13",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=155"
+   }
+  },
+  {
+   "unit_id": "u_14d365c1c9eb",
+   "class": "dialogue",
+   "jp": "ジャアクノモノヲ{1A}タオスタメニハ\\n{1A}アイノココロト{1A}ドラゴンノチカラ\\n{1A}ギギー{1A}ワスレテハ{1A}ナリマセン",
+   "jp_show": "ジャアクノモノヲ タオスタメニハ\\n アイノココロト ドラゴンノチカラ\\n ギギー ワスレテハ ナリマセン",
+   "old_en": "To defeat the evil one,\\nyou must not forget the heart of love\\nand the power of the dragon. Gigi.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "65",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_97f463ca6678",
+   "class": "dialogue",
+   "jp": "ギギー{1A}シーバハ{1A}コレカラモ\\n{1A}セイチヲ{1A}マモリツヅケマショウ{1B}\\n{1A}セカイノ{1A}ヘイワヲイノリツツ…",
+   "jp_show": "ギギー シーバハ コレカラモ\\n セイチヲ マモリツヅケマショウ \\n セカイノ ヘイワヲイノリツツ…",
+   "old_en": "Gigi. Sheeba will go on protecting\\nthe royal house. \\nPraying for peace in the world...",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "57",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3df69e517425",
+   "class": "markerless-plain",
+   "jp": "ショウ{1B}\\n{1A}セカイノ{1A}ヘイワヲイノリツツ…",
+   "jp_show": "ショウ \\n セカイノ ヘイワヲイノリツツ…",
+   "old_en": "Show \\nPraying for peace in the world...",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "24",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "131",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  },
+  {
+   "unit_id": "u_c85b62dfc31e",
+   "class": "dialogue",
+   "jp": "ギギ{1A}コノ{1A}シーバのチカラデ…\\n{1A}\\n{1A}",
+   "jp_show": "ギギ コノ シーバのチカラデ…\\n \\n",
+   "old_en": "Gigi. With this power of Sheeba...\\n \\n",
+   "constraints": "max_slot=20;lines<=3",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "24",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "134",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=20;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e4083928d933",
+   "class": "dialogue",
+   "jp": "ジャアクノモノヲ{1A}タオスタメニハ\\n{1A}アイノココロト{1A}ドラゴンノチカラ\\n{1A}ギギー{1A}ワスレテハ{1A}ナリマセン\\n{1E}\\nギギー{1A}シーバハ{1A}コレカラモ\\n{1A}セイチヲ{1A}マモリツヅケマショウ{1B}\\n{1A}セカイノ{1A}ヘイワヲイノリツツ…",
+   "jp_show": "ジャアクノモノヲ タオスタメニハ\\n アイノココロト ドラゴンノチカラ\\n ギギー ワスレテハ ナリマセン\\n{1E}\\nギギー シーバハ コレカラモ\\n セイチヲ マモリツヅケマショウ \\n セカイノ ヘイワヲイノリツツ…",
+   "old_en": "To defeat the evil one,\\nyou must not forget the heart of love\\nand the power of the dragon. Gigi.\\n{1E}\\nGigi. Sheeba will go on protecting\\nthe royal house. \\nPraying for peace in the world...",
+   "constraints": "max_slot=103;lines<=7",
+   "fit": {
+    "src": "103",
+    "enc_bytes": "124",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=103;jp_lines=7"
+   }
+  }
+ ]
+}

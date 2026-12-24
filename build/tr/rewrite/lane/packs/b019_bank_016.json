@@ -1,0 +1,225 @@
+{
+ "batch_id": "b019_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_c6c12018bf1c",
+   "jp": "スパイの男は\\nふいをくらい\\nふかでを おった \\n村人Ｂの攻撃"
+  },
+  {
+   "unit_id": "u_fb0e218ea74d",
+   "jp": "ギーギギ ハテ？\\n ワタシハ\\n マチガエタ ヨウダ？\\n{1E}アナタタチハ ワガシュ\\n モンビットサマ デスネ\\n ギギギー スミマセン"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_ba7622eb96f7",
+   "jp": "これからが\\n 本当の勝負とおもえ"
+  },
+  {
+   "unit_id": "u_3b3580577c41",
+   "jp": "クピーッ クピピピー\\n まった \\n まってやあーっ \\n{1E}あ あんたは……\\n モンビット族の\\n 人じゃないんか？\\n{1E}ほ ほなら\\n あての勝てる\\n 相手やないわな……\\n{1E}すまんこと しました\\n 許して ください \\n"
+  }
+ ],
+ "names": "雪男 = Ape; バクーン = Bakun; バンガー = Banger; 邪王ビング = Bing; 邪黒竜 = BlkDrg; デムンガ = Demunga; アイスバク = Icebak; クグツーバ = Kugutuba; メガデムンガ = Mega Demunga; オンアダ = Onada; プテラード = Pterad; サトリメス = Satrimes; シーラミック = Sheeramic; クモ魔道 = Spider; スパイの男 = Spy; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_85c0d970e449",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=3",
+   "jp": "グ{1A}グワッ{1B}\\n{1A}こ{1A}この光は……\\n{1A}グアーッ{1B}",
+   "jp_show": "グ グワッ \\n こ この光は……\\n グアーッ",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_044fddac9d44",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=20;lines<=1",
+   "jp": "ぬぬーっ{1B}\\n{1A}か{1A}闇分身が……",
+   "jp_show": "ぬぬーっ \\n か 闇分身が……",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_cf90f335df74",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=24",
+   "jp": "神化のランプは\\n炎のかべを{1A}つくりだした",
+   "jp_show": "神化のランプは\\n炎のかべを つくりだした",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_22602813da92",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·11·は\\n音もなく{1A}くずれさった",
+   "jp_show": "@[11]は\\n音もなく くずれさった",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_d96f2a0215be",
+   "class": "markerless-script",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "バクーンは\\n戦いの{1A}かまえをとった{1B}\\n{1A}\\nバクーンの{1A}先制攻撃",
+   "jp_show": "バクーンは\\n戦いの かまえをとった \\n \\nバクーンの 先制攻撃",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_2c2339e9f8df",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=67",
+   "jp": "クグツーバは\\n戦いの{1A}かまえをとった{1B}\\n",
+   "jp_show": "クグツーバは\\n戦いの かまえをとった \\n",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_9a7efa8cc6fd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "フフフ……\\n{1E}おまえらは{1A}すでに\\n{1A}おれさまの{1A}てのなかに\\n{1A}いるぞ{1B}{1A}フフフ……",
+   "jp_show": "フフフ……\\n{1E}おまえらは すでに\\n おれさまの てのなかに\\n いるぞ フフフ……",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_df7d3dbfe1b4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "雪男は\\n戦いの{1A}かまえをとった{1B}\\n{1A}\\n雪男の{1A}先制攻撃",
+   "jp_show": "雪男は\\n戦いの かまえをとった \\n \\n雪男の 先制攻撃",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_d481d3bc66b5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "クモ魔道は\\n戦いの{1A}かまえをとった",
+   "jp_show": "クモ魔道は\\n戦いの かまえをとった",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_70675ca1e5b2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=54",
+   "jp": "邪王ビングは\\n戦いの{1A}かまえをとった{1B}\\n{1A}\\n",
+   "jp_show": "邪王ビングは\\n戦いの かまえをとった \\n \\n",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_74b7bc6a0edf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "おまえたち{1A}まったく\\n{1A}むこう見ずな{1A}種族だね\\n{1A}",
+   "jp_show": "おまえたち まったく\\n むこう見ずな 種族だね\\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_5745117baa1d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "デムンガは\\n戦いの{1A}かまえをとった",
+   "jp_show": "デムンガは\\n戦いの かまえをとった",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_1da59bff38fc",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "メガデムンガは\\n戦いの{1A}かまえをとった",
+   "jp_show": "メガデムンガは\\n戦いの かまえをとった",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_429021109580",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "オンアダは\\n戦いの{1A}かまえをとった",
+   "jp_show": "オンアダは\\n戦いの かまえをとった",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_ba35703e4400",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "邪黒竜は\\n戦いの{1A}かまえをとった",
+   "jp_show": "邪黒竜は\\n戦いの かまえをとった",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_0db37be9fccf",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "プテラードは\\n戦いの{1A}かまえをとった",
+   "jp_show": "プテラードは\\n戦いの かまえをとった",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_ffe91c157b2d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=51",
+   "jp": "バンガーは\\n戦いの{1A}かまえをとった{1B}\\n{1A}\\n",
+   "jp_show": "バンガーは\\n戦いの かまえをとった \\n \\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_b05357e415be",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=1",
+   "jp": "ゲフフフフ\\n{1A}ひさびさの{1A}えさが\\n{1A}やって来きたわい{1B}",
+   "jp_show": "ゲフフフフ\\n ひさびさの えさが\\n やって来きたわい",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_b781a096c7a9",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "シーラミックは\\n戦いの{1A}かまえをとった",
+   "jp_show": "シーラミックは\\n戦いの かまえをとった",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_d95ba7dff0a2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "サトリメスは\\n戦いの{1A}かまえをとった",
+   "jp_show": "サトリメスは\\n戦いの かまえをとった",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_b9bc45e57da2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "アイスバクは\\n戦いの{1A}かまえをとった",
+   "jp_show": "アイスバクは\\n戦いの かまえをとった",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_8f2d5670b0b1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=1",
+   "jp": "こ…こしゃくなやつめ\\n{1A}おれさまの{1A}本当の力を\\n{1A}みせてくれるわ{1B}",
+   "jp_show": "こ…こしゃくなやつめ\\n おれさまの 本当の力を\\n みせてくれるわ",
+   "legacy_len": 38
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw004_b003_bank_016",
+ "source_batch": "b003_bank_016",
+ "scene": "bank_016",
+ "names": "邪帝ギール = Gheel; ドラゴンの卵 = Dragon Egg (short: DragonEgg); 氷のテント = Ice Tent; ミルク = Milk; 王女の耳飾り = Princess's Earring (short: Earring); タウリー = Taury; アルマ = Alma; マスーラ = Masura; メルズード = Melzod; サイマブウ = Simabu; 邪王 = Evil King; 大神官 = Great Priest",
+ "fingerprint": "8936bf53a7056cb2",
+ "rows": [
+  {
+   "unit_id": "u_31d41a512c1d",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは{1A}まだ\\nミルクしか{1A}飲めない",
+   "jp_show": "@Dは まだ\\nミルクしか 飲めない",
+   "old_en": "@D can still only drink Milk.",
+   "constraints": "max_slot=21",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "24",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21"
+   }
+  },
+  {
+   "unit_id": "u_f053011089a1",
+   "class": "dialogue",
+   "jp": "隠されし{1A}扉あり\\n{1A}雨…星…太陽の順序を守りて\\n{1A}重きもの{1A}のせるべし\\n{1E}されば{1A}扉は開かれん{1B}\\n{1A}おお{1A}神よ\\n{1A}我を救いたまえ……タウリー",
+   "jp_show": "隠されし 扉あり\\n 雨…星…太陽の順序を守りて\\n 重きもの のせるべし\\n{1E}されば 扉は開かれん \\n おお 神よ\\n 我を救いたまえ……タウリー",
+   "old_en": "A hidden door lies here.\\nKeep the order: rain... star... sun,\\nand set the heavy one upon it.\\n{1E}Then the door shall open.\\nO God, save me... Taury.",
+   "constraints": "max_slot=89;lines<=1",
+   "fit": {
+    "src": "89",
+    "enc_bytes": "96",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=89;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_74677a13b44b",
+   "class": "markerless-plain",
+   "jp": "＠·12·のＭＰが{1A}＠·13·回復した",
+   "jp_show": "@[12]のＭＰが @[13]回復した",
+   "old_en": "@[12]'s MP recovered by @[13].",
+   "constraints": "max_slot=20",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "21",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "110",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20"
+   }
+  }
+ ]
+}

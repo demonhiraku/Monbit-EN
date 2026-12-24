@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw242_b140_bank_109",
+ "source_batch": "b140_bank_109",
+ "scene": "bank_109",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪王ブール = Buul; 邪帝ギール = Gheel; オンアダ = Onada; 怪しい男 = ShadyGuy; 石像 = Stone Idol (short: Idol); セイドン = Seidon; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "2462099aedce611f",
+ "rows": [
+  {
+   "unit_id": "u_81181f6f6ff6",
+   "class": "dialogue",
+   "jp": "たいへんだ{1B}\\n{1A}あの{1A}村を漂流させた野郎が\\n{1A}逃げちまいやがった{1B}\\n{1E}あんたら{1A}まさか…{1B}\\n{1A}いや{1A}ごめんよ\\n{1A}うたぐったりして",
+   "jp_show": "たいへんだ \\n あの 村を漂流させた野郎が\\n 逃げちまいやがった \\n{1E}あんたら まさか… \\n いや ごめんよ\\n うたぐったりして",
+   "old_en": "This is terrible! \\n The guy who set that village adrift\\n went and ran off! \\n{1E}You folks... surely not... \\n No, sorry.\\n For suspecting you.",
+   "constraints": "max_slot=71;lines<=1",
+   "fit": {
+    "src": "71",
+    "enc_bytes": "83",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=71;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8b474afaee1d",
+   "class": "dialogue",
+   "jp": "まったく\\n{1A}とんでもねえ奴が\\n{1A}いたもんだぜ{1B}\\n{1E}村が{1A}流されるように\\n{1A}細工しやがったんだ\\n{1A}あの野郎{1B}\\n{1E}やっとこさ{1A}捕まえてよ\\n{1A}村長の家の牢に\\n{1A}放り込んであるぜ{1B}",
+   "jp_show": "まったく\\n とんでもねえ奴が\\n いたもんだぜ \\n{1E}村が 流されるように\\n 細工しやがったんだ\\n あの野郎 \\n{1E}やっとこさ 捕まえてよ\\n 村長の家の牢に\\n 放り込んであるぜ",
+   "old_en": "Honestly!\\n What a terrible guy\\n there was! \\n{1E}He rigged it so the village\\n would get swept away,\\n that bastard! \\n{1E}We finally caught him\\n and threw him in the jail\\n at the village chief's house!",
+   "constraints": "max_slot=100;lines<=1",
+   "fit": {
+    "src": "100",
+    "enc_bytes": "124",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=100;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bbba6607c742",
+   "class": "dialogue",
+   "jp": "よお{1A}ちょいと{1A}聞くが\\n{1A}変な奴を\\n{1A}見かけなかったかい？\\n{1E}そうかあ…\\n{1A}なんだか{1A}妙な奴が\\n{1A}ウロついてるらしいんだよ",
+   "jp_show": "よお ちょいと 聞くが\\n 変な奴を\\n 見かけなかったかい？\\n{1E}そうかあ…\\n なんだか 妙な奴が\\n ウロついてるらしいんだよ",
+   "old_en": "Hey, let me ask you something.\\n Didn't you see\\n a strange guy around? \\n{1E}I see...\\n Seems some odd guy\\n has been prowling around.",
+   "constraints": "max_slot=68;lines<=6",
+   "fit": {
+    "src": "68",
+    "enc_bytes": "84",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=68;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_0a1e2044e73f",
+   "class": "dialogue",
+   "jp": "邪王ブールと共に\\n{1A}氷の城も{1A}消えちまったよ\\n{1A}おかげで{1A}村も平和なもんさ",
+   "jp_show": "邪王ブールと共に\\n 氷の城も 消えちまったよ\\n おかげで 村も平和なもんさ",
+   "old_en": "Along with Evil King Buul,\\n the ice castle vanished too.\\n Thanks to that, the village is peaceful.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "63",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c42e25f02ee0",
+   "class": "dialogue",
+   "jp": "たいへんだー{1B}\\n{1A}む{1A}村が{1A}流されて\\n{1A}セイドンの島に{1A}ぶつかったぞ{1B}\\n{1E}氷山が{1A}くずれて\\n{1A}島が{1A}つながっちまったんだ{1B}\\n{1A}\\n{1E}どうしたら{1A}いいんだ{1B}\\n{1A}セイドンが{1A}村に入って来たら\\n{1A}みんな{1A}喰われちまうぞ{1B}\\n{1E}誰か{1A}セイドンを倒せる\\n{1A}勇敢な者は{1A}いねえのか{1B}？\\n{1A}\\n{1E}あ{1A}あんた\\n{1A}つ{1A}強そうじゃねーか？\\n{1A}おれたちを{1A}助けてくれよお{1B}",
+   "jp_show": "たいへんだー \\n む 村が 流されて\\n セイドンの島に ぶつかったぞ \\n{1E}氷山が くずれて\\n 島が つながっちまったんだ \\n \\n{1E}どうしたら いいんだ \\n セイドンが 村に入って来たら\\n みんな 喰われちまうぞ \\n{1E}誰か セイドンを倒せる\\n 勇敢な者は いねえのか ？\\n \\n{1E}あ あんた\\n つ 強そうじゃねーか？\\n おれたちを 助けてくれよお",
+   "old_en": "This is terrible!\\n Th-the village got swept away\\n and crashed into Seidon's island! \\n{1E}The iceberg crumbled,\\n and the island got connected to it! \\n \\n{1E}What should we do?\\n If Seidon comes into the village,\\n everyone will get eaten! \\n{1E}Isn't there anyone brave enough\\n to defeat Seidon? \\n \\n{1E}Ah, you!\\n Y-you look strong, don't you?\\n Please save us!",
+   "constraints": "max_slot=189;lines<=1",
+   "fit": {
+    "src": "189",
+    "enc_bytes": "227",
+    "overflow_bytes": "38",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "18",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=189;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_054d923ff17c",
+   "class": "dialogue",
+   "jp": "アメリランドが\\n{1A}元のように\\n{1A}美しく{1A}よみがえったわ{1B}",
+   "jp_show": "アメリランドが\\n 元のように\\n 美しく よみがえったわ",
+   "old_en": "Amerirand has\\n been restored to its\\n beautiful former self.",
+   "constraints": "max_slot=30;lines<=3",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "37",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b5b849a94ffc",
+   "class": "dialogue",
+   "jp": "アメリランドが\\n{1A}氷に閉ざされて\\n{1A}しまうなんて…\\n{1E}きっと\\n{1A}守り神の石像に\\n{1A}何かあった{1A}証拠ですわ{1B}",
+   "jp_show": "アメリランドが\\n 氷に閉ざされて\\n しまうなんて…\\n{1E}きっと\\n 守り神の石像に\\n 何かあった 証拠ですわ",
+   "old_en": "For Amerirand\\n to be sealed in ice\\n like this... \\n{1E}This is surely proof\\n that something has happened\\n to the guardian Stone Idol.",
+   "constraints": "max_slot=63;lines<=1",
+   "fit": {
+    "src": "63",
+    "enc_bytes": "77",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=63;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_083071ca15de",
+   "class": "dialogue",
+   "jp": "世界が{1A}平和になる日も\\n{1A}近いんじゃ{1A}ないかってね{1B}\\n{1A}当ると{1A}いいなあ",
+   "jp_show": "世界が 平和になる日も\\n 近いんじゃ ないかってね \\n 当ると いいなあ",
+   "old_en": "That the day\\n the world becomes peaceful\\n isn't far off. \\n I hope I'm right.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "49",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  }
+ ]
+}

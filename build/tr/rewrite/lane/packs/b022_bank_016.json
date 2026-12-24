@@ -1,0 +1,180 @@
+{
+ "batch_id": "b022_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_659c0ea098be",
+   "jp": "うひひひひ\\n おいしそうだこと\\n さあて……"
+  },
+  {
+   "unit_id": "u_a73f7ed580d5",
+   "jp": "ばふふふふ……\\n 残念だったね \\n ばふふふふ……"
+  }
+ ],
+ "next": [],
+ "names": "邪帝ギール = Gheel; アイスバク = Icebak; サトリメス = Satrimes; オーロラの鏡 = Aurora Mirror (short: Aurora); 真実の玉 = Truth Orb (short: TrueOrb); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_de756bd3a579",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=1",
+   "jp": "覚めることのない\\n{1A}悪夢の世界を\\n{1A}さまようがいいぜ{1B}",
+   "jp_show": "覚めることのない\\n 悪夢の世界を\\n さまようがいいぜ",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_2a0357540250",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=32",
+   "jp": "オーロラの鏡は\\n青く輝き{1A}その光で\\n＠·11·を{1A}包んだ",
+   "jp_show": "オーロラの鏡は\\n青く輝き その光で\\n@[11]を 包んだ",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_0064261c8cba",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "＠·11·の\\nマリネオ魔法が\\nとけた",
+   "jp_show": "@[11]の\\nマリネオ魔法が\\nとけた",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_bbb0f607cbb0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "真実の玉は{1A}光り輝き\\n光のベールが\\nモンビットたちを包んだ",
+   "jp_show": "真実の玉は 光り輝き\\n光のベールが\\nモンビットたちを包んだ",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_a16e2562696e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "サトリメスの\\n真実を{1A}あばいた{1B}\\n{1A}",
+   "jp_show": "サトリメスの\\n真実を あばいた \\n",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_30ebd2ca8e69",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=42",
+   "jp": "タひグゾタひグゾタひグゾベモゼぁロゾぺグ邪帝ギールは\\n戦いの{1A}かまえをとった",
+   "jp_show": "タひグゾタひグゾタひグゾベモゼぁロゾぺグ邪帝ギールは\\n戦いの かまえをとった",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_362a6cac56c2",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=22",
+   "jp": "邪帝ギールは\\n戦いの{1A}かまえをとった{1B}",
+   "jp_show": "邪帝ギールは\\n戦いの かまえをとった",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_b6ce0ac5e561",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "邪帝ギールは\\n戦いの{1A}かまえをとった",
+   "jp_show": "邪帝ギールは\\n戦いの かまえをとった",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_00a4c8873f3f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=39",
+   "jp": "アイスバクは\\n戦いの{1A}かまえをとった{1B}\\n{1A}\\nアイスバクの{1A}先制攻撃",
+   "jp_show": "アイスバクは\\n戦いの かまえをとった \\n \\nアイスバクの 先制攻撃",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_ecfe89fb973a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=108;lines<=1",
+   "jp": "ぐわーっ{1B}{1A}ぬう……\\n{1A}おまえたち相手に\\n{1A}このギールが……\\n{1E}変身せねば\\n{1A}ならぬとは…うむむ\\n{1A}仕方ないは{1B}\\n{1E}見よっ{1B}{1A}我が姿を{1B}\\n{1A}思い知るがいい\\n{1A}秘めたる{1A}我が力を{1B}",
+   "jp_show": "ぐわーっ ぬう……\\n おまえたち相手に\\n このギールが……\\n{1E}変身せねば\\n ならぬとは…うむむ\\n 仕方ないは \\n{1E}見よっ 我が姿を \\n 思い知るがいい\\n 秘めたる 我が力を",
+   "legacy_len": 124
+  },
+  {
+   "unit_id": "u_9bae2aedf747",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=66;lines<=1",
+   "jp": "わしが\\n{1A}姿を{1A}変えたからには\\n{1A}覚悟を{1A}することだ\\n{1E}今までの{1A}ひとつ上\\n{1A}どころでは{1A}ないぞ\\n{1A}さあ{1A}いくぞぉーっ{1B}",
+   "jp_show": "わしが\\n 姿を 変えたからには\\n 覚悟を することだ\\n{1E}今までの ひとつ上\\n どころでは ないぞ\\n さあ いくぞぉーっ",
+   "legacy_len": 84
+  },
+  {
+   "unit_id": "u_0b4a063a4684",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=160;lines<=1",
+   "jp": "ぬおおおーっ{1B}\\n{1A}こしゃくなやつめ{1B}\\n{1A}\\n{1E}おまえたちの{1A}味わう\\n{1A}本当の恐怖は\\n{1A}これからだ{1B}\\n{1E}なにゆえ{1A}浮遊大陸より\\n{1A}妖星ギールのかけらを\\n{1A}奪ったと思う\\n{1E}このいん石により\\n{1A}我が{1A}邪悪の力を\\n{1A}更に増大させるためよ\\n{1E}見るがいい\\n{1A}我が力の{1A}増すさまを{1B}\\n{1A}",
+   "jp_show": "ぬおおおーっ \\n こしゃくなやつめ \\n \\n{1E}おまえたちの 味わう\\n 本当の恐怖は\\n これからだ \\n{1E}なにゆえ 浮遊大陸より\\n 妖星ギールのかけらを\\n 奪ったと思う\\n{1E}このいん石により\\n 我が 邪悪の力を\\n 更に増大させるためよ\\n{1E}見るがいい\\n 我が力の 増すさまを \\n",
+   "legacy_len": 220
+  },
+  {
+   "unit_id": "u_9c6e9d23cdfc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=69;lines<=1",
+   "jp": "ウオオオオーッ{1B}\\n{1A}これぞ{1A}妖星ギールの力\\n{1A}我は最強を極めたり{1B}\\n{1E}我に{1A}はむかう者\\n{1A}粉みじんと\\n{1A}してくれよう{1B}",
+   "jp_show": "ウオオオオーッ \\n これぞ 妖星ギールの力\\n 我は最強を極めたり \\n{1E}我に はむかう者\\n 粉みじんと\\n してくれよう",
+   "legacy_len": 95
+  },
+  {
+   "unit_id": "u_6db080af49f8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=120;lines<=1",
+   "jp": "むっ…いかん\\n{1A}わしの力が……\\n{1A}\\n{1E}妖星ギールより{1A}受けた\\n{1A}邪悪の力が……\\n{1A}むうう……\\n{1E}ぐっ…仕方ないわ\\n{1A}おまえたち\\n{1A}命拾いを{1A}したな{1B}\\n{1E}遊びは\\n{1A}これまでとしよう\\n{1A}ふはははは……",
+   "jp_show": "むっ…いかん\\n わしの力が……\\n \\n{1E}妖星ギールより 受けた\\n 邪悪の力が……\\n むうう……\\n{1E}ぐっ…仕方ないわ\\n おまえたち\\n 命拾いを したな \\n{1E}遊びは\\n これまでとしよう\\n ふはははは……",
+   "legacy_len": 147
+  },
+  {
+   "unit_id": "u_e12b0d66d017",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "ぬあああーっ{1B}\\n{1A}バ…バカな\\n{1A}この{1A}ギールが……",
+   "jp_show": "ぬあああーっ \\n バ…バカな\\n この ギールが……",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_d3f332030eb0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=83;lines<=1",
+   "jp": "我が力は{1A}偉大にして\\n{1A}む…無敵の邪悪の力\\n{1A}それが……\\n{1E}う…ぐぐぐ……\\n{1A}ぐああああーっ……{1B}\\n{1A}\\n邪帝ギールを{1A}倒した{1B}",
+   "jp_show": "我が力は 偉大にして\\n む…無敵の邪悪の力\\n それが……\\n{1E}う…ぐぐぐ……\\n ぐああああーっ…… \\n \\n邪帝ギールを 倒した",
+   "legacy_len": 120
+  },
+  {
+   "unit_id": "u_c0cd1fe336d2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=106;lines<=1",
+   "jp": "ふはははは……\\n{1A}おろかよのう\\n{1A}モンビット族{1B}\\n{1E}ドラゴンを{1A}つれようが\\n{1A}わしの前には{1A}しょせん\\n{1A}無に等しいわ\\n{1E}わしを{1A}阻む者など\\n{1A}この世に{1A}無いと知れ{1B}\\n{1A}ふはは…ふはははは{1B}",
+   "jp_show": "ふはははは……\\n おろかよのう\\n モンビット族 \\n{1E}ドラゴンを つれようが\\n わしの前には しょせん\\n 無に等しいわ\\n{1E}わしを 阻む者など\\n この世に 無いと知れ \\n ふはは…ふはははは",
+   "legacy_len": 186
+  },
+  {
+   "unit_id": "u_ebf46a1ea686",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=71;lines<=1",
+   "jp": "ふふふふふ……\\n{1A}よく{1A}ここまで\\n{1A}戦ったものよ{1A}が……\\n{1E}しょせんは{1A}そこまでよ\\n{1A}我が力の前に\\n{1A}敵は無しと知れい{1B}",
+   "jp_show": "ふふふふふ……\\n よく ここまで\\n 戦ったものよ が……\\n{1E}しょせんは そこまでよ\\n 我が力の前に\\n 敵は無しと知れい",
+   "legacy_len": 115
+  }
+ ]
+}

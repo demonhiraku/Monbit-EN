@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw066_b042_bank_034",
+ "fingerprint": "2398f2597fff8adc",
+ "units": {
+  "u_4c420cd2ad6c": {
+   "old": "My grandpa is the most knowledgeable\\nperson in town. Right now he's gone\\noff fishing.",
+   "new": "My grandpa knows more than anyone\\nin town. He's gone fishing right now.",
+   "round": 1
+  },
+  "u_fe15789c3bf1": {
+   "old": "How do you like it? I designed this town.\\nCome by to visit now and then.",
+   "new": "How do you like it? I designed this town.\\nDrop by to visit sometime.",
+   "round": 1
+  },
+  "u_b4ff9c571e9d": {
+   "old": "Come visit sometime.\\nThere's nothing here, though.",
+   "new": "Come by sometime.\\nNothing here, though.",
+   "round": 1
+  },
+  "u_44a3b3e3d108": {
+   "old": "@[10] received @[11]\\nand put it in @[12]'s tool bag.",
+   "new": "@[10] got @[11]\\nand put it in @[12]'s tool bag.",
+   "round": 1
+  },
+  "u_71e46d09a815": {
+   "old": "Each country of the world enshrines one\\nStone Idol of its guardian deity.\\nThis country's Stone Idol is the guardian of light.",
+   "new": "Every land enshrines one Stone Idol of its\\nguardian god. This land's Stone Idol\\nis the light guardian.",
+   "round": 2
+  },
+  "u_4ae097c43667": {
+   "old": "Oh? You've come again? That makes me happy.\\nYou're about the only one who comes\\nto visit this island.",
+   "new": "Oh? You came back? I'm glad.\\nHardly anyone else visits this island.",
+   "round": 2
+  },
+  "u_0a793d77008b": {
+   "old": "The one tormenting people all over the world\\nis a villain called the Evil Emperor Gheel, right?\\nI'm scared, so I can't go outside.",
+   "new": "Evil Emperor Gheel, a villain, hurts\\npeople all over, right?\\nI'm scared, so I can't go out.",
+   "round": 2
+  },
+  "u_e28bab6beeea": {
+   "old": "Oh? You made it across to the island well.\\nIt's been a long time since I talked with a person.\\nHere, I'll give you a Dora Fruit.",
+   "new": "Oh? You reached the island.\\nI've talked to none in ages.\\nTake Dora Fruit.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

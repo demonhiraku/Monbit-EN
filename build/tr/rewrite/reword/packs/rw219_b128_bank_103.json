@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw219_b128_bank_103",
+ "source_batch": "b128_bank_103",
+ "scene": "bank_103",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪王ブール = Buul; シーラミック = Sheeramic; アイスボンバ = Ice Bomber (short: IceBomb); ダオカン = Daokan; マランゼ = Maranze; トレーク = Trek; モンビット族 = Monbit; トスク族 = Tosk",
+ "fingerprint": "d62603eca7638242",
+ "rows": [
+  {
+   "unit_id": "u_a4e7533eb5e3",
+   "class": "dialogue",
+   "jp": "おれも{1A}剣のけいこを始めるんだ\\n{1A}おれたちでも{1A}頑張りゃ\\n{1A}邪悪の者に{1A}勝てるかもしれんぜ\\n{1E}うわさじゃ{1A}邪王ブールを\\n{1A}倒した者が{1A}いるそうだしな\\n{1A}なんだか{1A}希望が出てきたよな{1B}",
+   "jp_show": "おれも 剣のけいこを始めるんだ\\n おれたちでも 頑張りゃ\\n 邪悪の者に 勝てるかもしれんぜ\\n{1E}うわさじゃ 邪王ブールを\\n 倒した者が いるそうだしな\\n なんだか 希望が出てきたよな",
+   "old_en": "I'm going to start practicing the sword too.\\n Even we might beat the evil one\\n if we do our best!\\n{1E}Rumor says someone defeated\\n Evil King Buul, you know.\\n I'm starting to feel hope!",
+   "constraints": "max_slot=106;lines<=1",
+   "fit": {
+    "src": "106",
+    "enc_bytes": "120",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=106;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_356601b03f19",
+   "class": "dialogue",
+   "jp": "なにが{1A}今さら剣のけいこだよな\\n{1A}おれらの力で{1A}何ができるってのさ\\n{1A}邪悪の軍団に{1A}勝てるわけねえさ{1B}",
+   "jp_show": "なにが 今さら剣のけいこだよな\\n おれらの力で 何ができるってのさ\\n 邪悪の軍団に 勝てるわけねえさ",
+   "old_en": "What's the point of practicing the sword now?\\n What can we do with our strength?\\n There's no way we can beat the evil army.",
+   "constraints": "max_slot=60;lines<=1",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "77",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ab26ea11de69",
+   "class": "dialogue",
+   "jp": "よかったわあ{1B}\\n{1A}氷山が{1A}なくなったので\\n{1A}マランゼの村へも{1A}行けますわ{1B}",
+   "jp_show": "よかったわあ \\n 氷山が なくなったので\\n マランゼの村へも 行けますわ",
+   "old_en": "Oh, wonderful! \\n Now that the iceberg is gone,\\n we can go to Maranze Village too.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "54",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_569519719556",
+   "class": "dialogue",
+   "jp": "湾より{1A}内陸へ入るとすぐに\\n{1A}マランゼの村が{1A}あるのですが\\n{1A}氷山のために{1A}行けませんの",
+   "jp_show": "湾より 内陸へ入るとすぐに\\n マランゼの村が あるのですが\\n 氷山のために 行けませんの",
+   "old_en": "Just inland from the bay\\n is Maranze Village, but\\n the iceberg kept us from going there.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "55",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ce2e93328eb9",
+   "class": "dialogue",
+   "jp": "やあ{1A}あんたまた来たかい\\n{1A}すっかり{1A}氷山が溶けちまって\\n{1A}前に苦労したのが{1A}ウソみてえだね",
+   "jp_show": "やあ あんたまた来たかい\\n すっかり 氷山が溶けちまって\\n 前に苦労したのが ウソみてえだね",
+   "old_en": "Hey, you came again, huh?\\n The iceberg has melted completely,\\n and all our old struggles seem like a lie.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "69",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a4093806aff0",
+   "class": "dialogue",
+   "jp": "ええ{1B}？{1A}あんたが氷山を…{1B}\\n{1A}いやあ{1A}たいしたもんだ\\n{1A}内陸への道が{1A}やっと開かれたか{1B}",
+   "jp_show": "ええ ？ あんたが氷山を… \\n いやあ たいしたもんだ\\n 内陸への道が やっと開かれたか",
+   "old_en": "Huh? You... the iceberg... \\n Well, that's impressive.\\n So the way inland is finally open?",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "57",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3623b456c9df",
+   "class": "dialogue",
+   "jp": "ああ{1A}ダオカンは{1A}わしだが…\\n{1A}確かに{1A}氷山を砕いてな\\n{1A}道をつくろうと{1A}頑張ったよ\\n{1E}でもな{1A}氷山はとても厚くてな\\n{1A}手はこごえちまうしさ\\n{1A}ここんとこ{1A}あきらめちまったよ\\n{1E}村のすぐ東{1A}湾の奥にさ\\n{1A}わしが砕いて{1A}少しうすくなった\\n{1A}氷山があるんだがな…いやはや\\n{1E}もう{1A}これ以上は{1A}とても無理だよ\\n{1A}アイスボンバでも使えば{1A}別だが…\\n{1A}そんな物は{1A}手に入らんだろうしな",
+   "jp_show": "ああ ダオカンは わしだが…\\n 確かに 氷山を砕いてな\\n 道をつくろうと 頑張ったよ\\n{1E}でもな 氷山はとても厚くてな\\n 手はこごえちまうしさ\\n ここんとこ あきらめちまったよ\\n{1E}村のすぐ東 湾の奥にさ\\n わしが砕いて 少しうすくなった\\n 氷山があるんだがな…いやはや\\n{1E}もう これ以上は とても無理だよ\\n アイスボンバでも使えば 別だが…\\n そんな物は 手に入らんだろうしな",
+   "old_en": "Ah, I'm Daokan...\\n Indeed, I worked hard to smash the iceberg\\n and make a path.\\n{1E}But the iceberg is very thick, and\\n my hands get numb with cold.\\n Lately I've given up.\\n{1E}Just east of the village, deep in the bay,\\n there's an iceberg I smashed and made\\n a little thinner... but oh dear.\\n{1E}I simply can't do any more than this.\\n Unless I used Ice Bomber, that is...\\n but I doubt such a thing can be found.",
+   "constraints": "max_slot=218;lines<=12",
+   "fit": {
+    "src": "218",
+    "enc_bytes": "267",
+    "overflow_bytes": "49",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "20",
+    "pages": "8",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=218;jp_lines=12"
+   }
+  },
+  {
+   "unit_id": "u_9a3473817f53",
+   "class": "dialogue",
+   "jp": "もしかと思うておったがの…\\n{1A}おまえ様の勇気ある行動やその姿は\\n{1A}ひょっとして{1A}モンビットさま…",
+   "jp_show": "もしかと思うておったがの…\\n おまえ様の勇気ある行動やその姿は\\n ひょっとして モンビットさま…",
+   "old_en": "I had a feeling, but...\\n Your brave deeds and your appearance...\\n could you be the great Monbit...",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "63",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  }
+ ]
+}

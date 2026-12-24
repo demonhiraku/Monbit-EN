@@ -1,0 +1,160 @@
+{
+ "batch_id": "r068_b068_bank_053",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; ハレツキノコ = Burst Shroom (short: BurstShroom); 石像 = Stone Idol (short: Idol); トビー = Toby; リスカ = Riska; トルポノ = Torpono; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_2eb936f84681",
+   "class": "dialogue",
+   "jp": "トルポノの町に{1A}ようこそ{1B}\\n{1A}東には{1A}ハレツキノコで有名な\\n{1A}リスカの村があるのよ",
+   "jp_show": "トルポノの町に ようこそ \\n 東には ハレツキノコで有名な\\n リスカの村があるのよ",
+   "en": "Welcome to Torpono Town. To the east is Riska Village, famous for Burst Shroom."
+  },
+  {
+   "unit_id": "u_e469e767b38f",
+   "class": "dialogue",
+   "jp": "邪王レッダを{1A}倒したあの方も\\n{1A}あなたのように{1A}耳が長かったわ\\n{1A}伝説の{1A}モンビット族のように",
+   "jp_show": "邪王レッダを 倒したあの方も\\n あなたのように 耳が長かったわ\\n 伝説の モンビット族のように",
+   "en": "The one who beat Evil King Redda had long ears like yours, like the legendary Monbit."
+  },
+  {
+   "unit_id": "u_393086db0085",
+   "class": "dialogue",
+   "jp": "石像を取り戻してくださり\\n{1A}邪王レッダを{1A}倒されたのも\\n{1A}あなた方でしたのね{1B}",
+   "jp_show": "石像を取り戻してくださり\\n 邪王レッダを 倒されたのも\\n あなた方でしたのね",
+   "en": "So you're the ones who got the Stone Idol back and beat Evil King Redda."
+  },
+  {
+   "unit_id": "u_3ae8d391d818",
+   "class": "dialogue",
+   "jp": "なんて勇気のある\\n{1A}立派な方々なのでしょう{1A}まるで\\n{1A}伝説のモンビット族のようですわ{1B}",
+   "jp_show": "なんて勇気のある\\n 立派な方々なのでしょう まるで\\n 伝説のモンビット族のようですわ",
+   "en": "What brave, splendid people you are! Just like the legendary Monbit."
+  },
+  {
+   "unit_id": "u_750f779898c5",
+   "class": "dialogue",
+   "jp": "どなたか{1A}守り神の石像を\\n{1A}取り戻して{1A}くださったのね{1B}\\n{1A}町は炎で{1A}全滅するところでした",
+   "jp_show": "どなたか 守り神の石像を\\n 取り戻して くださったのね \\n 町は炎で 全滅するところでした",
+   "en": "Someone got the guardian Stone Idol back, did they? The town was about to be wiped out by fire."
+  },
+  {
+   "unit_id": "u_6cacc8761b0d",
+   "class": "dialogue",
+   "jp": "あなたは{1A}勇気がありますな\\n{1A}化け物のうろつく中を\\n{1A}旅を{1A}なされているのだから",
+   "jp_show": "あなたは 勇気がありますな\\n 化け物のうろつく中を\\n 旅を なされているのだから",
+   "en": "You're brave, traveling about with monsters roaming around like this."
+  },
+  {
+   "unit_id": "u_a0f6ee710440",
+   "class": "dialogue",
+   "jp": "あんた達が{1A}来てくれなかったら\\n{1A}この町は{1A}いやカリアランドは\\n{1A}どうなっていたか…ありがとう{1B}",
+   "jp_show": "あんた達が 来てくれなかったら\\n この町は いやカリアランドは\\n どうなっていたか…ありがとう",
+   "en": "If you all hadn't come, what would have become of this town... no, of Karialand? Thank you."
+  },
+  {
+   "unit_id": "u_0c8cba98dd04",
+   "class": "dialogue",
+   "jp": "あんたが{1A}トビーさんを\\n{1A}助けてくれた人かい？\\n{1A}噂どおりの{1A}立派な人だねえ",
+   "jp_show": "あんたが トビーさんを\\n 助けてくれた人かい？\\n 噂どおりの 立派な人だねえ",
+   "en": "Are you the one who saved Toby? You're as great as the rumors say."
+  },
+  {
+   "unit_id": "u_765cd8c1e93d",
+   "class": "dialogue",
+   "jp": "れん金術師のトビーさんかい？\\n{1A}この上の家に{1A}いると思うぜ{1B}\\n{1A}何か{1A}作ってるようだったな",
+   "jp_show": "れん金術師のトビーさんかい？\\n この上の家に いると思うぜ \\n 何か 作ってるようだったな",
+   "en": "Alchemist Toby? He's in the house above, I think. He seemed busy making stuff."
+  },
+  {
+   "unit_id": "u_37124a592ee1",
+   "class": "dialogue",
+   "jp": "どうです\\n{1A}トルポノの町も\\n{1A}なかなかの町に{1A}なったでしょう{1B}",
+   "jp_show": "どうです\\n トルポノの町も\\n なかなかの町に なったでしょう",
+   "en": "How about it? Torpono Town has become quite a town, hasn't it?"
+  },
+  {
+   "unit_id": "u_756e7becf696",
+   "class": "dialogue",
+   "jp": "火に囲まれて{1A}危いところでした{1B}\\n{1A}元の町のように{1A}復興させるには\\n{1A}まだ時間が{1A}かかるでしょうな",
+   "jp_show": "火に囲まれて 危いところでした \\n 元の町のように 復興させるには\\n まだ時間が かかるでしょうな",
+   "en": "We nearly died, ringed by fire. To rebuild it like the old town will still take time."
+  },
+  {
+   "unit_id": "u_ea326e3806d7",
+   "class": "dialogue",
+   "jp": "石像のほこらより{1A}もっと東に\\n{1A}リスカの村が{1A}あるそうね",
+   "jp_show": "石像のほこらより もっと東に\\n リスカの村が あるそうね",
+   "en": "I hear Riska Village is farther east than the Stone Idol shrine."
+  },
+  {
+   "unit_id": "u_0b273d9ed27e",
+   "class": "dialogue",
+   "jp": "どーでい{1B}\\n{1A}前より{1A}ずっと立派な家が\\n{1A}建ち並んだぜ{1B}{1A}へん{1B}",
+   "jp_show": "どーでい \\n 前より ずっと立派な家が\\n 建ち並んだぜ へん",
+   "en": "How's that? Much finer houses have been built in a row than before, huh."
+  },
+  {
+   "unit_id": "u_dd6b82eb2115",
+   "class": "dialogue",
+   "jp": "なんてこったい{1B}\\n{1A}家が燃えちまったぜ\\n{1A}建て直しが{1A}てーへんだ{1A}こりゃ{1B}",
+   "jp_show": "なんてこったい \\n 家が燃えちまったぜ\\n 建て直しが てーへんだ こりゃ",
+   "en": "What a mess! My house burned down. Rebuilding it is a real pain, this is."
+  },
+  {
+   "unit_id": "u_3ba0137afce8",
+   "class": "dialogue",
+   "jp": "私達の町を{1A}救ってくださった方は\\n{1A}とても勇気のある{1A}お方ですわ{1B}\\n{1A}",
+   "jp_show": "私達の町を 救ってくださった方は\\n とても勇気のある お方ですわ \\n",
+   "en": "The one who saved our town is a very brave person."
+  },
+  {
+   "unit_id": "u_329b9dd00001",
+   "class": "dialogue",
+   "jp": "あなたの勇気が{1A}私達の町を\\n{1A}救ってくださったのですわ{1B}\\n{1A}その勇気を{1A}失わないでください{1B}",
+   "jp_show": "あなたの勇気が 私達の町を\\n 救ってくださったのですわ \\n その勇気を 失わないでください",
+   "en": "It was your courage that saved our town. Please don't ever lose that courage."
+  },
+  {
+   "unit_id": "u_c2a4ce9c55ba",
+   "class": "dialogue",
+   "jp": "あなたが石像を…{1B}{1A}助かったわ{1B}\\n",
+   "jp_show": "あなたが石像を… 助かったわ \\n",
+   "en": "You got the Idol! We're saved!"
+  },
+  {
+   "unit_id": "u_c712f0affe3a",
+   "class": "record",
+   "jp": "あと少し遅かったら{1A}町の人は皆\\n{1A}焼かれてしまうところでした{1B}",
+   "jp_show": "あと少し遅かったら 町の人は皆\\n 焼かれてしまうところでした",
+   "en": "A little later, and everyone in town would have burned."
+  },
+  {
+   "unit_id": "u_029eca0782bf",
+   "class": "dialogue",
+   "jp": "ぼく{1A}信じられないな…\\n{1A}邪帝ギールが\\n{1A}ドラゴンより{1A}強いだなんてさ{1B}",
+   "jp_show": "ぼく 信じられないな…\\n 邪帝ギールが\\n ドラゴンより 強いだなんてさ",
+   "en": "Hard to believe Evil Emperor Gheel beats a dragon in strength..."
+  },
+  {
+   "unit_id": "u_010ec9bd9e6e",
+   "class": "dialogue",
+   "jp": "あれ？{1A}ドラゴン連れてるの？\\n{1A}すごいなー\\n{1A}ずいぶん{1A}強そうなんだね{1B}",
+   "jp_show": "あれ？ ドラゴン連れてるの？\\n すごいなー\\n ずいぶん 強そうなんだね",
+   "en": "Huh? You brought a dragon? Wow, it looks quite strong."
+  },
+  {
+   "unit_id": "u_48546407bb27",
+   "class": "dialogue",
+   "jp": "きゃははっ{1A}何連れているの？\\n{1A}ドラゴン？{1A}うっそでーい\\n{1A}そんな{1A}ちっこいわけないじゃんか",
+   "jp_show": "きゃははっ 何連れているの？\\n ドラゴン？ うっそでーい\\n そんな ちっこいわけないじゃんか",
+   "en": "Kyahaha! What've you got? A dragon? No way! It can't be that tiny!"
+  },
+  {
+   "unit_id": "u_c1968c6b2e29",
+   "class": "dialogue",
+   "jp": "わあ{1B}{1A}おねえちゃんの耳って\\n{1A}長くて{1A}ふさふさしてて\\n{1A}とても{1A}かわいいんだねぇ{1B}",
+   "jp_show": "わあ おねえちゃんの耳って\\n 長くて ふさふさしてて\\n とても かわいいんだねぇ",
+   "en": "Wow, your ears are long and fluffy and really cute!"
+  }
+ ]
+}

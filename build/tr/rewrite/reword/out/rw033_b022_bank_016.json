@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw033_b022_bank_016",
+ "fingerprint": "73191416fdee1cb1",
+ "units": {
+  "u_de756bd3a579": {
+   "old": "Wander forever in a nightmare world\\nyou'll never wake from!",
+   "new": "Roam a nightmare world\\nyou'll never wake from!",
+   "round": 1
+  },
+  "u_0064261c8cba": {
+   "old": "The Marineo magic on @[11]\\nhas been broken.",
+   "new": "@[11]'s Marineo magic broke.",
+   "round": 1
+  },
+  "u_bbb0f607cbb0": {
+   "old": "The Truth Orb shone, and a veil of light\\nwrapped the Monbit.",
+   "new": "The Truth Orb shone; light wrapped\\nthe Monbit.",
+   "round": 1
+  },
+  "u_362a6cac56c2": {
+   "old": "Evil Emperor Gheel took his battle stance.",
+   "new": "Evil Emperor Gheel took a stance.",
+   "round": 1
+  },
+  "u_b6ce0ac5e561": {
+   "old": "Evil Emperor Gheel took his battle stance.\\n",
+   "new": "Evil Emperor Gheel took a stance.\\n",
+   "round": 1
+  },
+  "u_9bae2aedf747": {
+   "old": "Since I've changed form,\\nyou'd best brace yourselves.\\n{1E}I'm not just one step\\nabove what I was before.\\nNow, here I come!",
+   "new": "Since I've changed form,\\nbrace yourselves.\\n{1E}I'm more than one step\\nabove my old self.\\nHere I come!",
+   "round": 1
+  },
+  "u_0b4a063a4684": {
+   "old": "Nuoooh!\\nYou impudent wretches!\\n\\n{1E}The true terror you'll taste\\nstarts now.\\n{1E}Know why I stole\\nthe fragment of Comet Gheel\\nfrom the Floating Continent?\\n{1E}To swell my evil power\\neven further with this meteorite!\\n{1E}Behold!\\nWatch my power grow!",
+   "new": "Nuoooh!\\nYou impudent wretches!\\n\\n{1E}The true terror you'll taste\\nstarts now.\\n{1E}Know why I stole\\nthe fragment of Comet Gheel\\nfrom the Floating Continent?\\n{1E}To swell my evil power\\neven more with this meteorite!\\n{1E}Behold!\\nWatch my power grow!",
+   "round": 1
+  },
+  "u_2a0357540250": {
+   "old": "The Aurora Mirror glowed blue,\\nand its light wrapped @[11].",
+   "new": "The Aurora Mirror's blue glow\\nwrapped @[11].",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw350_b202_bank_173",
+ "source_batch": "b202_bank_173",
+ "scene": "bank_173",
+ "names": "(none)",
+ "fingerprint": "d1cf6ffbed5d5b71",
+ "rows": [
+  {
+   "unit_id": "u_912802f4b3f7",
+   "class": "dialogue",
+   "jp": "にしても{1A}岩の下じきにならぬとは\\n{1A}運のよい{1A}奴めらよのう\\n{1A}ふふふふ…",
+   "jp_show": "にしても 岩の下じきにならぬとは\\n 運のよい 奴めらよのう\\n ふふふふ…",
+   "old_en": "Still, not getting crushed under that rock...\\n What lucky fellows you are.\\n Hee hee hee hee...",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "62",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0663b11741e9",
+   "class": "dialogue",
+   "jp": "そこの岩を{1A}どけぬ限り\\n{1A}わしの元へは{1A}来れまいが？\\n{1A}",
+   "jp_show": "そこの岩を どけぬ限り\\n わしの元へは 来れまいが？\\n",
+   "old_en": "As long as you can't move that rock,\\n you can't reach me, can you?\\n",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "42",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5d883c4f774f",
+   "class": "record",
+   "jp": "さて{1A}どうするものかな\\n{1A}ええ{1A}おまえたち\\n{1A}ふふふ…{1A}ふはははははは…",
+   "jp_show": "さて どうするものかな\\n ええ おまえたち\\n ふふふ… ふはははははは…",
+   "old_en": "Now then, what to do?\\n Yes, you lot.\\n Hee hee... Bwahahahahaha...",
+   "constraints": "max_slot=38",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "41",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38"
+   }
+  }
+ ]
+}

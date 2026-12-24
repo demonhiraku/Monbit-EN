@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw363_b209_bank_192",
+ "fingerprint": "88b64ff80e84ecd3",
+ "units": {
+  "u_eb0e020ba259": {
+   "old": "Yes, welcome!\\n This is the racetrack's\\n ticket booth.",
+   "new": "Yes, welcome!\\n This is the racetrack\\n ticket booth.",
+   "round": 1
+  },
+  "u_f40b51974999": {
+   "old": "Whoa! I'm beat!\\n Today I'm on a crazy lucky streak!\\n Winning",
+   "new": "Whoa! I'm beat!\\n Today I'm crazy lucky!\\n Win",
+   "round": 2
+  },
+  "u_6b44ac0be82a": {
+   "old": "Yikes! I'm beat!\\n Today I've got no luck at all.\\n Thanks to that, I'm completely broke...",
+   "new": "Yikes! I'm beat!\\n No luck today, huh?\\n Now I'm flat broke...",
+   "round": 2
+  },
+  "u_0fd8ccaa14ad": {
+   "old": "When I picked a box at the exchange counter,\\n I won something I don't need.\\n Maybe I'll sell it to the item shop.",
+   "new": "At the exchange I chose a box\\nand got an unneeded item.\\nI may sell it at the item shop.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

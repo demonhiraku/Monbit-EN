@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw166_b096_bank_071",
+ "fingerprint": "d5147745223405f3",
+ "units": {
+  "u_d5d321af4793": {
+   "old": "My dad started up what he calls a new business,\\n but I wonder if it'll even make any money?",
+   "new": "My dad began what he calls a new business,\\n but can it even make money?",
+   "round": 1
+  },
+  "u_79204e49e521": {
+   "old": "To think you defeated Evil King Baab...\\n How strong you must be.\\n We are truly fortunate.",
+   "new": "To think you beat Evil King Baab...\\n How strong you must be.\\n We are truly blessed.",
+   "round": 1
+  },
+  "u_7bf35b8b577e": {
+   "old": "Poor baby Seidon in the pond.\\n It must be longing to see its mother soon.\\n But with the river and the sea both polluted...",
+   "new": "Poor Seidon in the pond.\\n It must miss its mother.\\n Yet the river and sea are polluted...",
+   "round": 2
+  },
+  "u_794f41068172": {
+   "old": "Here it is.\\n Now then, take care.",
+   "new": "Here it is.\\nNow, take care.",
+   "round": 2
+  },
+  "u_e4290d78ae11": {
+   "old": "Sorry, but it's the elder's orders.\\n Those without permission\\n \\n{1E}cannot be told about the secret passage.\\n Especially not outsiders.",
+   "new": "Sorry, but it's the elder's orders.\\n Without permission,\\n \\n{1E}no one learns the secret passage.\\n Outsiders especially.",
+   "round": 2
+  },
+  "u_5aad5acfb839": {
+   "old": "Wood Bowgun\\nWhen equipped, attack power rises by [15][10] points\\nagainst both distant and close enemies.",
+   "new": "Wood Bowgun\\nEquipped, it raises attack power by [15][10] points\\nagainst both far and near foes.",
+   "round": 2
+  },
+  "u_6c0a9b915741": {
+   "old": "Thank goodness! The baby Seidon in the pond\\n can go back to the sea now that the water's clean.",
+   "new": "Thank goodness! Clean water lets the pond's Seidon child\\n return to sea.",
+   "round": 2
+  },
+  "u_ab6fb2c8df50": {
+   "old": "I hear Evil King Baab rose to power\\n using poison as a weapon.\\n Watch out for that poison.",
+   "new": "I hear Evil King Baab gained power\\nwith poison as his weapon.\\nPlease be wary of it.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

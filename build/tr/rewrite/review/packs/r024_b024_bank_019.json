@@ -1,0 +1,160 @@
+{
+ "batch_id": "r024_b024_bank_019",
+ "names": "復活の像 = Revival Idol (short: RevIdol)",
+ "rows": [
+  {
+   "unit_id": "u_bf47b53927b3",
+   "class": "markerless-plain",
+   "jp": "邪悪の痛撃",
+   "jp_show": "邪悪の痛撃",
+   "en": "Evil one's blow"
+  },
+  {
+   "unit_id": "u_6eea70a70a50",
+   "class": "markerless-plain",
+   "jp": "邪悪の者の{1A}先制攻撃",
+   "jp_show": "邪悪の者の 先制攻撃",
+   "en": "The evil one strikes first"
+  },
+  {
+   "unit_id": "u_f165e6b15870",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\nすばやく{1A}かわした",
+   "jp_show": "@[11]は\\nすばやく かわした",
+   "en": "@[11] nimbly dodged"
+  },
+  {
+   "unit_id": "u_d57e974cbc2a",
+   "class": "markerless-plain",
+   "jp": "＠·10·の{1A}攻撃ミス",
+   "jp_show": "@[10]の 攻撃ミス",
+   "en": "@[10] misses"
+  },
+  {
+   "unit_id": "u_58a81f31e46e",
+   "class": "markerless-plain",
+   "jp": "＠·11·に\\n＠·12·のダメージ",
+   "jp_show": "@[11]に\\n@[12]のダメージ",
+   "en": "@[12] damage\\nto @[11]"
+  },
+  {
+   "unit_id": "u_081be8dee153",
+   "class": "markerless-plain",
+   "jp": "＠·10·達は\\n逃げだした",
+   "jp_show": "@[10]達は\\n逃げだした",
+   "en": "@[10]'s group\\nfled"
+  },
+  {
+   "unit_id": "u_0b1a1ac0d09b",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n逃げだした",
+   "jp_show": "@[10]は\\n逃げだした",
+   "en": "@[10] ran away"
+  },
+  {
+   "unit_id": "u_52eaec0bcae8",
+   "class": "markerless-plain",
+   "jp": "しかし…\\n行手を{1A}ふさがれた",
+   "jp_show": "しかし…\\n行手を ふさがれた",
+   "en": "But the way was blocked"
+  },
+  {
+   "unit_id": "u_0989e5f81e8f",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n＠·11·を{1A}使った",
+   "jp_show": "@[10]は\\n@[11]を 使った",
+   "en": "@[10] used @[11]"
+  },
+  {
+   "unit_id": "u_f4fa10f6cde5",
+   "class": "markerless-plain",
+   "jp": "相手が{1A}いなかった",
+   "jp_show": "相手が いなかった",
+   "en": "No opponent was there"
+  },
+  {
+   "unit_id": "u_dcc039e561b9",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n＠·11·の魔法を\\n使った",
+   "jp_show": "@[10]は\\n@[11]の魔法を\\n使った",
+   "en": "@[10] used @[11]'s magic"
+  },
+  {
+   "unit_id": "u_dbeece0ec6d7",
+   "class": "markerless-plain",
+   "jp": "＠·11·には\\n効きめが{1A}なかった",
+   "jp_show": "@[11]には\\n効きめが なかった",
+   "en": "It had no effect on @[11]"
+  },
+  {
+   "unit_id": "u_2311110c65fb",
+   "class": "markerless-plain",
+   "jp": "＠·11·に\\nふりかかっていた\\n効力が消えた",
+   "jp_show": "@[11]に\\nふりかかっていた\\n効力が消えた",
+   "en": "The effect on @[11] wore off"
+  },
+  {
+   "unit_id": "u_86bc9371b34f",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\n傷つき{1A}息たえた",
+   "jp_show": "@[11]は\\n傷つき 息たえた",
+   "en": "@[11] was hurt and fell"
+  },
+  {
+   "unit_id": "u_169ca341768d",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n戦いに{1A}敗れてしまった",
+   "jp_show": "@Mは\\n戦いに 敗れてしまった",
+   "en": "@M was defeated in battle"
+  },
+  {
+   "unit_id": "u_5b78c0ea0f65",
+   "class": "markerless-plain",
+   "jp": "…と{1A}その時\\n復活の像は{1A}＠Ｍ達を\\n復活させた",
+   "jp_show": "…と その時\\n復活の像は @M達を\\n復活させた",
+   "en": "...Then the Revival\\nIdol revived\\n@M's party"
+  },
+  {
+   "unit_id": "u_4d0eb9f12994",
+   "class": "markerless-plain",
+   "jp": "＠·11·を{1A}倒した",
+   "jp_show": "@[11]を 倒した",
+   "en": "Defeated @[11]"
+  },
+  {
+   "unit_id": "u_2d2636151619",
+   "class": "markerless-plain",
+   "jp": "＠Ｍ達は\\n戦いに{1A}勝った{1B}\\n＠·11·Ｇを{1A}得た",
+   "jp_show": "@M達は\\n戦いに 勝った \\n@[11]Ｇを 得た",
+   "en": "@M's party won\\nand gained @[11]G"
+  },
+  {
+   "unit_id": "u_73a894f558fa",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n戦いに{1A}勝った{1B}\\n＠·11·Ｇを{1A}得た",
+   "jp_show": "@Mは\\n戦いに 勝った \\n@[11]Ｇを 得た",
+   "en": "@M won the battle \\nand gained @[11]G"
+  },
+  {
+   "unit_id": "u_67125023c25d",
+   "class": "markerless-plain",
+   "jp": "＠·12·ポイントの\\n経験を{1A}積んだ",
+   "jp_show": "@[12]ポイントの\\n経験を 積んだ",
+   "en": "Gained @[12] points of EXP"
+  },
+  {
+   "unit_id": "u_d4414a1e00c3",
+   "class": "markerless-plain",
+   "jp": "＠·11·の\\nレベルが{1A}＠·12·になった",
+   "jp_show": "@[11]の\\nレベルが @[12]になった",
+   "en": "@[11]'s level became @[12]"
+  },
+  {
+   "unit_id": "u_920a4638f9aa",
+   "class": "markerless-plain",
+   "jp": "ＨＰが＠·11·になった{1B}\\nＭＰが＠·12·になった",
+   "jp_show": "ＨＰが@[11]になった \\nＭＰが@[12]になった",
+   "en": "HP became @[11].\\nMP became @[12]."
+  }
+ ]
+}

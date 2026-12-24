@@ -1,0 +1,150 @@
+1	Traveling boy	OK
+2	The people of the world did not lose hope at any time.	WRONG	high	Our English says the opposite of the Japanese. The Japanese says they did NOT lose hope (ありませんでした), while our English says they ALWAYS lost hope.	The people of the world never lost hope.
+3	For the sake of Evil King Redda, Karialand has completely become a wasteland... The Stone Idol of the guardian deity was stolen, and they could not suppress the great eruption of Karial's mountain! Evil ones also came to the village... Our family somehow managed to escape and was able to hide.	MISSING	high	Our English leaves out 'Our family somehow managed to escape and was able to hide.'	Our family managed to escape and hide.
+4	Whew! I'm finished, huh. In this cold, it's a lookout duty. But, you know, if the army of evil comes.	WRONG	high	Our English changes 'I'm finished' (まいっちまった) to 'you got me'. It also omits the conditional 'if' (～たら) and the specific subject 'army of evil' (邪悪の軍団), leaving the sentence as a statement of fact rather than a hypothetical situation.	Whew, I'm beat. On watch in this cold. But if the evil army comes...
+5	Thank you! My child has returned safely. Thank you very much!	OK
+6	Sorry, but @[10] cannot be bought!	WRONG	high	Our English says the opposite of the Japanese. The Japanese says @[10] cannot be bought (by the player), while our English says the speaker can buy @[10].	Sorry, but @[10] can't be bought!
+7	Well, as for the journey! To come all the way to a place like this... All the way to the west, there is Beran's village. But... I don't know if it is safe, since even this village is like this.	WRONG	high	Our English says 'east' while the Japanese says 'west' (西). Our English changes 'Beran's village' to 'the village of Beran'. Our English changes 'since even this village is like this' to 'Look at this village'.	Oh, a traveler! To come all this way... Far to the west lies Beran's village. But... I don't know if it's safe, since even this village is like this.
+8	Don't surprise me! I thought Bama had come again and been found! If Monbit and the others were here... they would have helped the villagers who became unable to move!	WRONG	high	Our English says 'found us' while the Japanese implies 'thought [Bama] was found' (見つかったかと思った). Our English says 'the Monbit' (plural/group) while the Japanese is 'Monbit-san and the others'. Our English says 'who can move' while the Japanese is 'who became unable to move' (動けなくなった).	Don't scare me! I thought Bama came back and was found. If only Monbit and the others were here... they'd have helped the villagers who couldn't move!
+9	U-Uwaa! S-Someone! Someone help me!	MISSING	high	The phrase 'help me' is missing.	U-uwaaah! S-somebody! Help!
+10	Rode on @D and climbed up.	WRONG	high	Our English changes the action from 'climbing up' to 'soaring'. It also changes the subject of the riding; the reference implies the player rode @D, while our English implies @D was the one riding.	Rode @D and climbed up.
+11	The holy dragon @D flapped its great wings.	OK
+12	Now cannot use	OK
+13	@[10] did a useless thing.	OK
+14	Discarded @[11] from @[10]'s tool bag.	WRONG	low	Our English uses 'item bag' instead of 'tool bag'.	Tossed @[11] from @[10]'s tool bag.
+15	@[11] was lying on the ground.	OK
+16	Discarded @[12] from @[10]'s tool bag.	OK
+17	@[12] cannot be discarded.	OK
+18	Because I have become a pig, I cannot do anything!	OK
+19	Now it cannot be used.	MISSING	low	Our English removes the subject 'it' and the temporal context 'now'.	Useless now.
+20	@[12]'s HP recovered by @[13]	OK
+21	@[12]'s poison disappeared.	OK
+22	@[12]'s MP recovered by @[13]	OK
+23	Masura's effect ended.	OK
+24	What! @M has forgotten that magic due to the shock of hitting their head.	OK
+25	@M gently tried putting the Princess's Earring against her ear... then	OK
+26	Inside @M's heart, the princess's voice could be heard!	OK
+27	@M-sama! Even if I become a soul, I will always be by your side!	OK
+28	My son @M, I entrust to you the hope for peace and shall hand over the final Dragon Egg. Only the Great Priest can raise a dragon, guide it as a friend, and manipulate its power. However, the [15] marks necessary for the dragon's evolution were stolen by the Evil Emperor Gheel and [15] Evil Kings. The [15] marks symbolize the [15] continents, and the Evil Kings shall reign over the [15] continents with them. @M, first defeat the [15] Evil Kings and take back the [15] marks! And then, follow the instructions shown on the marks, evolve the dragon, and challenge the Evil Emperor Gheel with its power! I entrust this to you, @M! Together with the dragon, defeat the Evil Emperor Gheel and restore peace to the world! !	OK
+29	@[12]'s HP recovered by @[13]	OK
+30	The poison disappeared from @[12]'s body.	OK
+31	@D can still only drink Milk.	MISSING	low	Our English removes 'still' and changes 'can only drink' to 'drinks just'.	@D can only drink Milk.
+32	There is a hidden door. Rain… stars… sun… keeping the order, one must place the heavy thing. Then, the door shall open! Oh God, save me…… Taury	OK
+33	@[12]'s MP recovered by @[13]	OK
+34	Rozomigu cannot be used now.	OK
+35	Old characters are engraved on the seal. Which one will you look at?	OK
+36	This ring is the proof of Monbit's Great Priest, the ring that contains Monbit's seal. With the [15] seals that are the symbols of the [15] continents, Monbit's seal is completed. The power of the seal is that which guides the dragon. One who possesses the blood of the Great Priest, when holding the ring of the seal, shall have the door of the northern shrine opened in response to it.	OK
+37	The Mark of Yua is the symbol of Yourland; it is the thing that represents the god who protects the light, which is the blessing of heaven. When the power of the Mark of Yua is used at the altar, the Dragon Egg will break, and its form shall appear upon the earth.	OK
+38	The Mark of Karia is the symbol of Karialand, it is the thing that represents the god who protects the great land. When the Great Priest uses the power of the Mark of Karia, the Baby Dragon will evolve and will become a Child Dragon.	OK
+39	The mark of Sea is the symbol of Sealand, it is the thing that represents the god who protects the pure water. When the Great Priest uses the power of the mark of Sea, the Child Dragon will evolve and will become a Sea Dragon.	OK
+40	Ameri's mark is the symbol of Amerirand, it is the thing that represents the god who protects the warmth of great nature. When the Great Priest uses the power of Ameri's mark, the Sea Dragon will evolve and will become a Fire Dragon.	OK
+41	When the priest uses the power of the seal of Oース, the Fire Dragon will evolve and become the great Sky Dragon!	WRONG	high	Our English changes 'the priest' to 'the Great Priest' and 'the power of the seal of Oース' to 'Aus's seal'.	When the priest uses the power of Oース's seal, the Fire Dragon evolves into the great Sky Dragon!
+42	@M held up Monbit's ring of marks high into the sky.	OK
+43	The mark of Karia, which was fitted into the ring of Monbit's mark, was filled with a green radiance that is the blessing of the earth.	OK
+44	From Karia's mark, green light gushed and enveloped @D in radiance.	OK
+45	Now, by the power of Karia's mark, @D has evolved into a Child Dragon! @D's head horns have grown! It has become able to fight! @D has stopped drinking Milk and has become able to be given Dora Fruit.	OK
+46	The seal of Shea, which was fitted into the ring of Monbit's mark, was filled with the blue radiance of pure water.	OK
+47	From Shea's mark, a blue light gushed and wrapped @D in radiance.	OK
+48	Now, by the power of Sea's mark, @D evolved into a Sea Dragon! @D grew fins! It became able to swim while carrying @M and the others! @D's wounds healed! Power surged into @D's body.	WRONG	high	The reference uses 'Sea's mark' while our English uses 'Shia's seal'. The reference says 'fins' while our English says 'webbing'. The reference says 'Power surged' while our English says 'Power filled'.	By the power of Sea's mark, @D evolved into a Sea Dragon! @D grew fins! It can now swim while carrying @M and the others! @D's wounds healed. Power surged into @D's body.
+49	Ameli's mark, which was fitted into Monbit's ring of marks, was filled with orange radiance by the warmth of great nature.	NAME	high	The name 'Ameli' is changed to 'Ameri'.	Ameli's seal, set in the ring of Monbit seals, glows orange with great nature's warmth.
+50	From Ameri's mark, orange light gushed and enveloped @D in radiance.	OK
+51	Now, by the power of Ameri's mark, @D has evolved into a Fire Dragon! @D has become able to breathe flames! @D's wounds have healed! Power has surged into @D's body.	OK
+52	The mark of Oース, which is fitted into the ring of Monbit's mark, is the power of love that nurtures people, filled with the radiance of purple.	WRONG	high	Our English changes 'the power of love' to 'with love'. The reference specifies that the seal *is* the power of love.	Aus's seal, set in the Monbit seal ring, is the power of love that nurtures people, glowing purple.
+53	From the mark of Ous, purple light gushed and enveloped @D in radiance.	WRONG	high	Our English changes 'Ous' to 'Aus'. It also changes 'gushed' to 'bursts' and 'enveloped in radiance' to 'glows'.	Purple light gushes from Ous's mark, enveloping @D in radiance.
+54	@[10]〉 Consumed MP @[11] To enemy [11] group, around [12][10] points of @[12] lightning magic	WRONG	high	Our English changes 'lightning magic' to 'Bolt magic'.	@[10]> MP cost @[11] @[12] lightning magic, about [12][10] points on an enemy [11] group
+55	〈@[10]〉 MP consumed @[11] To enemy [11] group [17][10] points around @[12] lightning magic	OK
+56	〈@[10]〉 MP consumed @[11] To enemy[11] group [11][12][10] points around @[12] lightning magic	OK
+57	〈@[10]〉 MP Consumption. A magic that allows you to return in an instant to a village or town you have been to before @[11].	OK
+58	〈@[10]〉 MP consumed @[11] to [11] nearby enemies [11][12][10] points around to all far enemies [16][10] points around @[12] piercing magic	OK
+59	〈@[10]〉 MP consumed @[11] to nearby enemies [11] [11][19][10] points around to all distant enemies [19][15] points around @[12] piercing magic	OK
+60	〈@[10]〉 MP consumed @[11] To [11] nearby enemies around [12][15][10] points To all distant enemies around [11][12][15] points @[12] Magic of Piercing Light	OK
+61	〈@[10]〉 MP consumed @[11] To all enemies nearby, a @[12]Vacuum Slash magic of around [18][15] points.	OK
+62	〈@[10]〉 MP consumed @[11] To all enemies nearby, @[12] Vacuum Slash magic of around [11][13][15] points	OK
+63	〈@[10]〉 MP Consumption @[11] A magic that lures [11] enemies who are far away and have no presence of approaching close by.	OK
+64	〈@[10]〉 MP consumed @[11] To all enemies nearby, a @[12]Vacuum Slash magic of around [11][19][10] points.	OK
+65	〈@[10]〉 MP Consumption @[11] During battle, a magic that increases the attack power of [11] allies by [12] times.	OK
+66	〈@[10]〉 MP Consumption @[11] [11] people's bodies a light mirror wraps and the enemy's magic attack as it is reflects back magic	OK
+67	〈@[10]〉 MP Consumption @[11] A magic that creates bubbles to protect all allies from the enemy's magic attacks.	OK
+68	〈@[10]〉 MP Consumption @[11] A magic that creates an invisible wall to protect all allies from the enemy's attack	OK
+69	〈@[10]〉 MP consumed @[11] A magic that can certainly retreat from battle. However, it seems there are also enemies for whom it does not work.	OK
+70	〈@[10]〉 MP Consumption. A magic that makes enemies on the way during a journey less likely to appear while the effect of @[11] lasts.	MISSING	low	Our English removes 'on the way during a journey' (旅の途中にいる).	
+71	@[10](Lotus seed) A mysterious lotus seed that becomes a boat when thrown into a pond.	OK
+72	@[10](Dragon Egg) The legendary Dragon Egg that only the Great Priest of the Monbit tribe can return.	WRONG	high	The reference uses 'return' (かえせる), while our English uses 'hatch'. The Japanese verb 'かえせる' (kaeresu) can mean 'to return' or 'to hatch' (as in 'to bring back to life' or 'to shell'), but 'hatch' is a specific interpretation.	@[10] A legendary Dragon Egg that only the Monbit Great Priest can hatch.
+73	@[10](Milk) Cow's milk that also becomes food for Baby Dragons	OK
+74	@[10] Stone Idol: A stone idol of a guardian deity, which has been told since ancient times to protect the land and the people living there.	OK
+75	@[10](Fuupu no Wa) A magic circle that can instantly move to villages or towns that have been visited before.	OK
+76	@[10](Dora-no-mi) Holy fruit that increases personality and abilities when fed to a dragon.	OK
+77	@[10](Numbing Powder) Powder that numbs monsters and lowers attack power; effective against nearby enemies.	OK
+78	@[10](Pacifier) A tool that can suppress the Baby Dragon's cry longer than Milk.	OK
+79	@[10](Vine Rope) A mysterious plant that exists only one in the world. When used, the vines grow visibly.	WRONG	low	Our English changes 'vines grow visibly' to 'vine stretches fast'. The Japanese 'みるみる' implies a rapid, visible growth, while 'stretches' implies a change in length/tension rather than growth.	@[10] The world's only mysterious plant. Its vines grow rapidly when used.
+80	@[10](kamikire) A scrap of paper on which the secret of the cave where Bama is written.	WRONG	high	The reference says 'where Bama is written' (implying Bama's name is written on the paper), whereas the Japanese and our English say 'Bama's cave' (implying Bama is inside the cave).	@[10] A scrap of paper revealing the secret of the cave where Bama is.
+81	@[10](Secret Medicine) A secret medicine passed down to the Monbit tribe since ancient times.	OK
+82	@[10](だんだのわ) A magic circle that can escape to the surface in an instant from inside towers or deep within caves.	WRONG	high	Our English uses 'lifts you' instead of 'escape to the surface'. The reference includes 'inside towers' while our English just says 'towers'.	@[10] (Dandan Ring) A magic ring that instantly escapes to the surface from towers or deep caves.
+83	@[10](Dragon Scale) If used during battle, defense power increases to [12] times.	OK
+84	@[10](Dragon's Claw) If used during battle, speed increases to [12] times.	OK
+85	@[10](Manekino-kona) Powder that produces a scent favored by monsters. It lures distant monsters closer.	OK
+86	@[10](どらしんのくさ) Medicinal herb that cures dragon disease, which is said to grow only on the island of the poison swamp.	OK
+87	@[10](Stone of Attraction) An ore that possesses the power to attract metal objects.	OK
+88	@[10](Dragon's Fang) If used during battle, attack power increases to [12] times.	OK
+89	@[10](かなぐ) The hook necessary for moving the hanging basket	MISSING	low	Our English omits 'hanging' (吊り).	
+90	@[10](dirty) A slightly dirty, bumpy stone.	OK
+91	@[10](よごれたつぼ) A slightly dirty, old-looking pot.	OK
+92	@[10](Proof of the Ouke) The crest passed down through the generations of the Monbit royal family.	MISSING	high	Our English replaces 'Proof of the Ouke' with 'Royal Crest'. It also changes 'passed down through the generations' to 'long held by'.	@[10] (Proof of Ouke) The crest passed down through the Monbit royal family.
+93	@[10](Magic Orb) A Magic Orb that can move instantly to villages or towns that have been visited before.	OK
+94	@[10](Nappurudan) when thrown, it bursts and deals damage.	OK
+95	@[10](Daiya) A beautifully shining, expensive jewel.	OK
+96	@[10](Purple Pearl) Beautiful pearls that are said to be hidden somewhere on the islands of the world, and there are only [14] in total.	MISSING	low	Our English says 'hidden on an island' (singular), while the Japanese says 'hidden somewhere on the islands of the world' (plural). Our English also changes 'beautiful' to 'lovely'.	
+97	@[10](Mahon no Mi) A magic fruit that can restore all MP when eaten; you can only carry [11] of them.	OK
+98	A tool upon which a holy carving was performed, which says that with the love of the heart of the woman of @[10], the whirlpool of the sea will be calmed.	WRONG	high	Our English changes 'the whirlpool of the sea' to 'the sea's eddy'. It also changes 'the love of the heart of the woman' of @[10] to 'a woman's love'. The reference implies the carving *says* or *describes* the action, whereas our English makes it sound like the tool itself performs the action.	@[10] (Sea God's Horn) A tool with a holy carving: 'The love of @[10]'s woman calms the sea's whirlpool.'
+99	@[10](Icebomb) A magic Hammer that can shatter even a large iceberg instantly.	NAME	high	Our English changes 'Icebomb' to 'Ice Bomber'. It also changes 'shatter' to 'smash' and 'instantly' to 'at once'.	@[10] (Icebomb) A magic Hammer that can smash even a huge iceberg instantly.
+100	@[10](Gold Jar) An expensive jar made of pure gold.	OK
+101	@[10](Saraman's Whistle) A magic flute that can manipulate children who hear the sound of the flute.	NAME	high	The name 'Saraman' is changed to 'Salaman'. The reference specifies 'children who hear the sound', while our English says 'any child hearing it'.	@[10] (Saraman's Flute) A magic flute that can control children who hear its sound.
+102	@[10](Truth's Orb) A mysterious orb that exposes the appearance of lies and reflects the true form.	OK
+103	@[10](Phoenix) When [10] has been unfortunate and annihilated, after the battle, all members are resurrected into complete bodies.	OK
+104	@[10](よごれたどれす) A slightly dirty, old-looking dress.	OK
+105	@[10](よごれたほうせき) A slightly dirty, lusterless jewel.	OK
+106	@[10](Ice Tent) If it is a snowy field, it can be pitched anywhere. By staying in a magic tent, HP and MP are restored.	OK
+107	@[10](Jin-ka no Ranpu) A mysterious lamp said to create a wall of fire and prevent a fierce blizzard.	WRONG	high	The name 'Jin-ka no Ranpu' is translated as 'Miracle Lamp' instead of 'Fire Lamp'. Our English uses 'stops' instead of 'prevent'.	@[10](Fire Lamp) A mysterious lamp said to create a wall of fire and stop fierce blizzards.
+108	@[10](beautiful dress) A gorgeous dress with fine embroidery applied.	OK
+109	@[10](Dragon Nut) A fruit more powerful than the Dora Fruit	OK
+110	@[10](ろうやのかぎ) The key that opens the prison cell of the tower where Gozamic lives.	OK
+111	@[10](てんしのや) If used on a distant enemy, the monster hit by the arrow will become confused.	OK
+112	@[10](Glass) A glass handicraft disguised as a gemstone.	OK
+113	@[10](Broken Kettle) A kettle with a hole in it and crushed.	OK
+114	@[10](Atariken) A ticket that allows you to choose a treasure chest at the racecourse.	NAME	low	The name 'Atariken' is changed to 'Winning Ticket'. The word 'allows' is implied by the imperative 'Pick'.	@[10] (Atariken) Pick a chest at the track.
+115	@[10](とらわれのつぼ) The evil pot that is said to be sealing the people of Rolook's town with a curse.	OK
+116	@[10](Mushi-megane) A magnifying glass made with a convex lens, a tool for making small things look large and seeing them.	OK
+117	@[10](Haja no Yajiri) A holy arrowhead that hides the power to break through the barrier set by evil beings.	MISSING	low	Our English changes 'hides the power to break' to 'breaks' (removing the nuance of potential/hidden power). It also changes 'barrier set by evil beings' to 'the evil one's barrier' (singular vs. plural).	
+118	@[10](Yawaraka-ko) The red liquid of the effect-nullifying group used in order to remove thorns.	WRONG	high	Our English changes 'red liquid' to 'salve'. It also changes 'effect-nullifying group' to 'curing poison'. The reference says it is used 'in order to remove thorns', while our English says 'for thorns'.	@[10] (Soft Powder) Red liquid to remove thorns.
+119	@[10](Aurora's Mirror) A holy mirror that has the power to return comrades afflicted by magic to sanity.	WRONG	high	Our English specifies 'Marineo magic' as the cause, whereas the Japanese says 'afflicted by magic' (魔法にかかった). The Japanese does not specify 'Marineo' as the source of the magic.	@[10] (Aurora Mirror) A sacred mirror that restores comrades afflicted by magic to sanity.
+120	@[10](ぼろいかさ) A tattered hat with holes in it.	WRONG	high	Our English changes 'hat' to 'Umbrella'. The reference uses 'tattered', while our English uses 'Ragged'.	@[10] Ragged Hat It's holey.
+121	@[10](Sacred Gem) A mysterious ore passed down to the Monbit tribe. When processed into a weapon, it is equipped with the power to destroy evil.	OK
+122	@[10](Spirit Water) Water inhabited by a spirit that says it will extinguish the evil curse's flames.	OK
+123	@[10](Broken pot) An old pot that has become useless.	WRONG	low	The Japanese 'つぶれた' (tsubureta) means 'crushed' or 'flattened', whereas our English uses 'Dented'. The reference uses 'Broken'.	@[10] (Crushed Pot) An old pot that's now useless
+124	@[10](@[12]) Because monsters come near when you have it, you gain experience points in battle by luck.	OK
+125	@[10](@[12]) When used on an injured body, it restores [11][16][10] points of stamina. Moss of medicine	OK
+126	Strong against formic acid attacks.	WRONG	high	Our English uses 'proof' (implying immunity) instead of 'strong against' (implying resistance).	Resistant to formic acid
+127	When you equip [it] and use magic, MP sometimes recovers a little.	OK
+128	When equipped and receiving an attack, HP sometimes recovers a little.	OK
+129	Strong against fire, lightning, and ice attack magic.	OK
+130	Easy to dodge attack magic.	WRONG	high	Our English changes 'Easy to dodge' (a description of the magic's property) to 'Evades magic easily' (an action the subject performs).	Easy to dodge magic
+131	Strong against fire attacks	OK
+132	@[14] lightning comes out	WRONG	low	The reference uses 'lightning' (the flash/bolt), while our English uses 'Thunder' (the sound). The Japanese '雷' (kaminari) can refer to both, but 'lightning' is the more common visual interpretation for an effect.	@[14] Lightning
+133	Become less susceptible to poison.	OK
+134	A lightning-fast strike is easy to land, but attacks are also easy to be evaded.	OK
+135	Sells for a high price.	OK
+136	A lightning-fast strike is easy to occur.	OK
+137	Consecutive attacks are easy to appear.	OK
+138	@[14] flames come out	OK
+139	@[14]Flame, lightning, and ice bullets come out.	OK
+140	@[14]Damage to all enemies	OK
+141	If you use it, the princess's heart will be moved.	WRONG	high	The reference says 'moved' (emotional impact), while our English says 'Hear' (auditory/mental access). The Japanese 'きける' (kikeru) is a misspelling of 'うごける' (ugokeru - to move) or 'きける' (kikeru - to be heard/heard). Given the context of 'moving a heart,' the reference 'moved' is the standard trope.	Move the princess's heart.
+142	Unbeatable sword	OK
+143	Evil King Redda took a fighting stance.	OK
+144	Evil King Baab took a fighting stance.	OK
+145	Sheeba took a fighting stance.	OK
+146	Evil King Buul took a fighting stance.	OK
+147	Guohohohoh! It is nothing... Guohohohohoh!	WRONG	high	Our English changes 'nothing' to 'dull'.	Guoh hoh hoh! It's nothing... Guoh hoh hoh hoh!
+148	Pffft. Puhuhuhu! Redda is strong! Strong! Lord Gheel is pleased!	WRONG	low	Our English changes 'is pleased' (present state) to 'will rejoice' (future action).	Redda's so strong! Lord Gheel is pleased!
+149	Gufu gufufufufu! Ero! Redda! Did you see my power! You pieces of trash! Vanish, disappear! Gufu gufufufufu	OK
+150	Muhohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohohoh	WRONG	high	The Japanese says 'Monbits are not our enemies' (敵ではない), whereas our English says 'are no match for us' (which implies they are weaker/inferior). The Japanese focuses on the lack of hostility/opposition, while our English focuses on a power dynamic.	Muhohohoho! After all, the Monbits are not our enemies!

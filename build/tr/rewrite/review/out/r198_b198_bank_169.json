@@ -1,0 +1,19 @@
+{
+ "batch_id": "r198_b198_bank_169",
+ "ok": false,
+ "verdicts": {
+  "u_d97fe805faf1": "OK",
+  "u_aa2857f2795c": "OK",
+  "u_800ced04f2b8": "OK",
+  "u_2c9cd107b70b": "OK",
+  "u_c1c6a66672aa": "FLAG - WRONG_NAME: 邪帝ギール is rendered \"Evil Emperor Gheel\" instead of canonical \"Gheel\" (邪帝)",
+  "u_906adb3ec668": "OK",
+  "u_a6ec85bcd1bd": "OK",
+  "u_9b55ed8d8862": "OK",
+  "u_36c183ad6c8a": "OK",
+  "u_0fd43a82420a": "OK",
+  "u_b74b799b9549": "OK",
+  "u_ed879d1c2568": "OK",
+  "u_db748383aed1": "OK"
+ }
+}

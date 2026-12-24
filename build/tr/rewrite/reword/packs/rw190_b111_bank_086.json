@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw190_b111_bank_086",
+ "source_batch": "b111_bank_086",
+ "scene": "bank_086",
+ "names": "邪帝ギール = Gheel; サトリメス = Satrimes; ブーメラン = Boomerang (short: Bmrng); 水晶のナイフ = Crystal Knife (short: Crystal); 星のナイフ = Star Knife (short: StarKnife); 真実の玉 = Truth Orb (short: TrueOrb)",
+ "fingerprint": "088b8d737b6aa66a",
+ "rows": [
+  {
+   "unit_id": "u_4f204f070f1c",
+   "class": "dialogue",
+   "jp": "ねえ{1A}すてきでしょ{1A}この町{1B}\\n{1A}世界一美しい町だと思うわ\\n{1A}あなたも{1A}気に入るはずよ{1B}",
+   "jp_show": "ねえ すてきでしょ この町 \\n 世界一美しい町だと思うわ\\n あなたも 気に入るはずよ",
+   "old_en": "Isn't this town lovely? I think it's the most beautiful town in the world. You'll love it too.",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "61",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c5c9e971ec99",
+   "class": "dialogue",
+   "jp": "ウイッ{1A}ヒック{1A}ヘヘヘ\\n{1A}この町は{1A}天国よ\\n{1A}酒はうめえし{1A}姉ちゃんはきれい{1B}",
+   "jp_show": "ウイッ ヒック ヘヘヘ\\n この町は 天国よ\\n 酒はうめえし 姉ちゃんはきれい",
+   "old_en": "Whee, hic, hehehe. This town's heaven. The booze is good and the girls are pretty.",
+   "constraints": "max_slot=44;lines<=1",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "51",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7eb7f5458073",
+   "class": "dialogue",
+   "jp": "こんにちは{1B}{1A}旅の方だね\\n{1A}旅は{1A}たいへんだろう\\n{1A}まあ{1A}ゆっくりしてくといいよ{1B}",
+   "jp_show": "こんにちは 旅の方だね\\n 旅は たいへんだろう\\n まあ ゆっくりしてくといいよ",
+   "old_en": "Hello, you're a traveler, aren't you? Traveling's tough, I bet. Well, relax and take it easy here.",
+   "constraints": "max_slot=44;lines<=1",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "65",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a48d253ca2d9",
+   "class": "dialogue",
+   "jp": "私{1A}伝説なんて信じてなかったの\\n{1A}でも{1A}来てみて良かったわー\\n{1A}こんなすてきな町が{1A}あったのね{1B}",
+   "jp_show": "私 伝説なんて信じてなかったの\\n でも 来てみて良かったわー\\n こんなすてきな町が あったのね",
+   "old_en": "I never believed in legends. But I'm glad I came. So a town this wonderful really exists.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "57",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_052f872fd30b",
+   "class": "dialogue",
+   "jp": "この町は{1A}とても平和なんだ\\n{1A}あのギールの事さえ{1A}忘れそうさ\\n{1A}とても国へは{1A}帰りたくないね",
+   "jp_show": "この町は とても平和なんだ\\n あのギールの事さえ 忘れそうさ\\n とても国へは 帰りたくないね",
+   "old_en": "This town is so peaceful.\\n I almost forget about Gheel.\\n I really don't want to go home.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "55",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d6b935dafaa0",
+   "class": "dialogue",
+   "jp": "うらめしや{1A}サトリメス{1B}\\n{1A}私たちは{1A}あの歌声にだまされて\\n{1A}このような目に…ううううっ",
+   "jp_show": "うらめしや サトリメス \\n 私たちは あの歌声にだまされて\\n このような目に…ううううっ",
+   "old_en": "Woe is me, Satrimes.\\n We were fooled by that singing\\n and ended up like this... uuuugh.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "56",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d92f8760c26c",
+   "class": "dialogue",
+   "jp": "天国の島の伝説は{1A}ウソだったのよ\\n{1A}サトリメスが{1A}人を招くために\\n{1A}幻を{1A}つくり出していたのよ",
+   "jp_show": "天国の島の伝説は ウソだったのよ\\n サトリメスが 人を招くために\\n 幻を つくり出していたのよ",
+   "old_en": "The legend of the island of heaven was a lie. Satrimes was making illusions to lure people in.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "58",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e76ff4c913ee",
+   "class": "dialogue",
+   "jp": "私たち{1A}このままでは\\n{1A}天に召されることも{1A}かなわないわ\\n{1A}サトリメスが{1A}やられない限り…",
+   "jp_show": "私たち このままでは\\n 天に召されることも かなわないわ\\n サトリメスが やられない限り…",
+   "old_en": "Like this, we can't even\\n be called up to heaven.\\n Unless Satrimes is defeated...",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "52",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "batch_id": "b121_bank_097",
+ "scene": "bank_097",
+ "prev": [
+  {
+   "unit_id": "u_677c346cd8f5",
+   "jp": "海の冒険は 注意しなせえよ \\n 昔から おぼれちまったり\\n 島から 帰れなくなったり"
+  },
+  {
+   "unit_id": "u_4772d1238e31",
+   "jp": "えれえ目に 会った者が\\n あとを断たねえんだからね \\n 道具屋さんに よってくことだ"
+  }
+ ],
+ "next": [],
+ "names": "フープの玉 = Hoop Gem; ムラサキ真珠 = Purple Pearl (short: PurPearl); 白いリボン = White Ribbon (short: Ribbon); 翼のドレス = Winged Dress (short: Wing); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_008b715e2dd9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "わしの息子も{1A}孫もな\\n{1A}邪悪の者らに{1A}戦いを挑んだんじゃ\\n{1A}敗れたとはいえ{1A}わしの誇りじゃ",
+   "jp_show": "わしの息子も 孫もな\\n 邪悪の者らに 戦いを挑んだんじゃ\\n 敗れたとはいえ わしの誇りじゃ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_3ddcba29b87a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "海にある島々には{1A}昔から\\n{1A}狂暴な怪物が{1A}住んでいるとか\\n{1A}旅をするなら{1A}注意しなさいな",
+   "jp_show": "海にある島々には 昔から\\n 狂暴な怪物が 住んでいるとか\\n 旅をするなら 注意しなさいな",
+   "legacy_len": 85
+  },
+  {
+   "unit_id": "u_b24b29675948",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "旅の方なら{1A}聞いたことあるかしら\\n{1A}どこかに{1A}とても美しい町のある\\n{1A}島があるという{1A}お話を{1B}",
+   "jp_show": "旅の方なら 聞いたことあるかしら\\n どこかに とても美しい町のある\\n 島があるという お話を",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_6cfc9febb16f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "その町の人々は{1A}とても親切で\\n{1A}みな{1A}帰ることを忘れ\\n{1A}住みついてしまうそうよ{1B}",
+   "jp_show": "その町の人々は とても親切で\\n みな 帰ることを忘れ\\n 住みついてしまうそうよ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_cd143224259a",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=57",
+   "jp": "お客さま{1A}海へ出られるのでしたら\\n{1A}いろいろ{1A}買って用意しなさいな\\n{1A}海は広くて{1A}たいへんですよ{1B}",
+   "jp_show": "お客さま 海へ出られるのでしたら\\n いろいろ 買って用意しなさいな\\n 海は広くて たいへんですよ",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_77fb60d48677",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=1",
+   "jp": "なんなら\\n{1A}フープの玉だけでも\\n{1A}お持ちになりなさいな{1B}",
+   "jp_show": "なんなら\\n フープの玉だけでも\\n お持ちになりなさいな",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_78e5101feafb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=113;lines<=6",
+   "jp": "うちの父ちゃんが{1A}言ってたけど\\n{1A}この世で一番すぐれた{1A}防具は\\n{1A}モンビットの大神官の物だってね\\n{1E}邪悪な心の者に{1A}渡らないように\\n{1A}モンビットが{1A}隠したっていうけど\\n{1A}ほんとにあるのかなあ？",
+   "jp_show": "うちの父ちゃんが 言ってたけど\\n この世で一番すぐれた 防具は\\n モンビットの大神官の物だってね\\n{1E}邪悪な心の者に 渡らないように\\n モンビットが 隠したっていうけど\\n ほんとにあるのかなあ？",
+   "legacy_len": 167
+  },
+  {
+   "unit_id": "u_49e1869f1ee7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=42",
+   "jp": "白いリボン（しろいりぼん）\\n装備すると{1A}防御力が\\n·11··15·ポイントあがる",
+   "jp_show": "白いリボン（しろいりぼん）\\n装備すると 防御力が\\n[11][15]ポイントあがる",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_16294297f27b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=43",
+   "jp": "翼のドレス（つばさのどれす）\\n装備すると{1A}防御力が\\n·14··12·ポイントあがる",
+   "jp_show": "翼のドレス（つばさのどれす）\\n装備すると 防御力が\\n[14][12]ポイントあがる",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_25f57e74c70c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=87;lines<=1",
+   "jp": "まあまあ{1A}お客さま\\n{1A}海を越えて{1A}いらしたんですか？\\n{1A}お疲れに{1A}なったでしょう\\n{1E}お風呂にでも{1A}入って\\n{1A}明日の活力を{1A}やしなってって\\n{1A}くださいな{1B}",
+   "jp_show": "まあまあ お客さま\\n 海を越えて いらしたんですか？\\n お疲れに なったでしょう\\n{1E}お風呂にでも 入って\\n 明日の活力を やしなってって\\n くださいな",
+   "legacy_len": 140
+  },
+  {
+   "unit_id": "u_e96619f180cf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "わしはの{1A}珍しいムラサキ真珠を\\n{1A}さがして{1A}旅をしとるんじゃが\\n{1A}まったくもって{1A}どこにあるのか…",
+   "jp_show": "わしはの 珍しいムラサキ真珠を\\n さがして 旅をしとるんじゃが\\n まったくもって どこにあるのか…",
+   "legacy_len": 79
+  }
+ ]
+}

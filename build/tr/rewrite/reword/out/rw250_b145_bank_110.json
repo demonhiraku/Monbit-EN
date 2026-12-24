@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw250_b145_bank_110",
+ "fingerprint": "9b76f06cdfbc757b",
+ "units": {
+  "u_8ea032f1a025": {
+   "old": "Well, I'll be!\\nYou folks sure made it\\nacross the icebergs, didn't you?",
+   "new": "Well, I'll be!\\nYou folks really made it\\nacross the icebergs, huh?",
+   "round": 1
+  },
+  "u_8c6169ae94b5": {
+   "old": "Our Nos homes are\\nsnow huts made of earth.\\nHeh heh, cute, huh?",
+   "new": "Our Nos homes are\\nhuts of earth.\\nHeh heh, cute, huh?",
+   "round": 1
+  },
+  "u_f1b8ab042210": {
+   "old": "Whoa, you came across the sea?\\nThat's amazing, you've got guts.\\nThere's a hero in this village too.",
+   "new": "Whoa, you crossed the sea?\\nAmazing, you've got guts.\\nThis village has a hero too.",
+   "round": 1
+  },
+  "u_ea666a48de7f": {
+   "old": "I believe the village hero's grandma\\nis living in good health\\nin Tara Village.",
+   "new": "I believe the village hero's grandma\\nlives in good health\\nin Tara Village.",
+   "round": 1
+  },
+  "u_4ab41e37663b": {
+   "old": "My, my, you folks\\nmade it all the way to Maranze Village.\\nYou must have been so cold.",
+   "new": "My, you all\\ncame to Maranze Village.\\nYou must've been so cold.",
+   "round": 2
+  },
+  "u_ab3b01ccd4ec": {
+   "old": "Welcome to Maranze Village.\\nYou must be tired.\\nWe even have a hot spring inn here.",
+   "new": "Welcome to Maranze Village.\\nTired? We've a hot spring inn.",
+   "round": "fix"
+  },
+  "u_68d433b226ac": {
+   "old": "Well, well.\\nThe snow's melted, and at last the village folk\\nare perking up again.",
+   "new": "Well, well.\\nThe snow's gone, and the village\\nis finally lively.",
+   "round": 2
+  },
+  "u_8ac8daf84afd": {
+   "old": "I hear the hero's grandma's grandson\\nis in Tara Village.\\nIt's the village on the peninsula past the northeast forest.",
+   "new": "I hear the hero's gran's grandson's\\nin Tara Village past the northeast forest\\non a peninsula.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw362_b209_bank_192",
+ "source_batch": "b209_bank_192",
+ "scene": "bank_192",
+ "names": "当たり券 = Winning Ticket (short: WinTix)",
+ "fingerprint": "e6b06859d61e3112",
+ "rows": [
+  {
+   "unit_id": "u_aec12d865f4d",
+   "class": "dialogue",
+   "jp": "それでは{1A}·13·枚と交換ですか？\\n{1A}\\n{1A}",
+   "jp_show": "それでは [13]枚と交換ですか？\\n \\n",
+   "old_en": "So, an exchange for [13] tickets?\\n \\n",
+   "constraints": "max_slot=21;lines<=3",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "22",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "132",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c5532e42dcaa",
+   "class": "dialogue",
+   "jp": "なんと{1B}\\n{1A}·15·枚と交換ですか？\\n{1A}",
+   "jp_show": "なんと \\n [15]枚と交換ですか？\\n",
+   "old_en": "My goodness!\\n An exchange for [15] tickets?\\n",
+   "constraints": "max_slot=20;lines<=3",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "29",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ee700f55bdc7",
+   "class": "dialogue",
+   "jp": "当り券を持って{1A}またどうぞ{1B}",
+   "jp_show": "当り券を持って またどうぞ",
+   "old_en": "Come back again with your Winning Tickets.",
+   "constraints": "max_slot=17;lines<=1",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "27",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9a09ec646886",
+   "class": "dialogue",
+   "jp": "なんだなー{1A}お客さん{1B}\\n{1A}当り券が{1A}足りないですよ\\n{1A}当り券を持って{1A}またどうぞ{1B}",
+   "jp_show": "なんだなー お客さん \\n 当り券が 足りないですよ\\n 当り券を持って またどうぞ",
+   "old_en": "Oh dear, mister.\\n You don't have enough Winning Tickets.\\n Come back again with your Winning Tickets.",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "67",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f943eef91868",
+   "class": "dialogue",
+   "jp": "はい{1B}{1A}·11·枚と交換ですね\\n{1A}では{1A}·14·つの木の箱の中から\\n{1A}好きな箱を{1A}選んでくださいね{1B}",
+   "jp_show": "はい [11]枚と交換ですね\\n では [14]つの木の箱の中から\\n 好きな箱を 選んでくださいね",
+   "old_en": "Yes, an exchange for [11] tickets.\\n Now, from the [14] wooden boxes,\\n please choose the box you like.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "63",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_33adac964b21",
+   "class": "dialogue",
+   "jp": "さあどうぞ\\n{1A}下の宝箱の部屋へ\\n{1A}降りてください{1B}",
+   "jp_show": "さあどうぞ\\n 下の宝箱の部屋へ\\n 降りてください",
+   "old_en": "Right this way.\\n Please go down to the treasure chest room\\n below.",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "37",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_84fe2477fca2",
+   "class": "dialogue",
+   "jp": "はい{1B}{1A}·13·枚と交換ですね\\n{1A}では{1A}·14·つの銅の箱の中から\\n{1A}好きな箱を{1A}選んでくださいね{1B}",
+   "jp_show": "はい [13]枚と交換ですね\\n では [14]つの銅の箱の中から\\n 好きな箱を 選んでくださいね",
+   "old_en": "Yes, an exchange for [13] tickets.\\n Now, from the [14] bronze boxes,\\n please choose the box you like.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "64",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0da45d16ade5",
+   "class": "dialogue",
+   "jp": "はい{1B}{1A}·15·枚と交換ですね\\n{1A}では{1A}·14·つの金の箱の中から\\n{1A}好きな箱を{1A}選んでくださいね{1B}",
+   "jp_show": "はい [15]枚と交換ですね\\n では [14]つの金の箱の中から\\n 好きな箱を 選んでくださいね",
+   "old_en": "Yes, an exchange for [15] tickets.\\n Now, from the [14] gold boxes,\\n please choose the box you like.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "61",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  }
+ ]
+}

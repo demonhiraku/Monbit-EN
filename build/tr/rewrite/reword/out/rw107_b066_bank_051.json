@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw107_b066_bank_051",
+ "fingerprint": "78026e79865c7da9",
+ "units": {
+  "u_a72d76afc341": {
+   "old": "To get into the cave to the west,\\nyou can't cross that valley\\nwithout a rope or something.\\n{1E}I'm sure the Mokkoro village chief\\nhad something called a Vine Rope.",
+   "new": "To enter the cave to the west,\\nyou can't cross that valley\\nwithout a rope.\\n{1E}I'm sure the Mokkoro chief\\nhad a Vine Rope or something.",
+   "round": 1
+  },
+  "u_d483432ad62a": {
+   "old": "Does that Evil King Redda mean to\\nburn the people of Karialand at the\\nstake in the end...",
+   "new": "Does Evil King Redda mean to burn\\nKarialand's people at the stake\\nin the end...",
+   "round": 1
+  },
+  "u_02d49399dc9d": {
+   "old": "I hear the Evil Emperor Gheel still has\\nmany evil subordinates.\\nPlease travel with care.\\n{1E}By the way, you must be tired.\\nPlease go soak in the hot spring.\\nI've told the gatekeeper.",
+   "new": "I hear Evil Emperor Gheel still has\\nmany evil subordinates.\\nPlease travel with care.\\n{1E}By the way, you must be tired.\\nPlease go soak in the hot spring.\\nI've told the gatekeeper.",
+   "round": 1
+  },
+  "u_030eb328626d": {
+   "old": "I heard this village has\\na good hot spring, so I\\ntraveled all the way here.",
+   "new": "I heard this village has\\na good hot spring, so I\\ncame all this way.",
+   "round": 1
+  },
+  "u_f6a3674dbd4e": {
+   "old": "I hear the town of Torpono was saved.\\nThe rumor is a traveling boy\\n{1E}defeated the evil one.\\nIsn't that amazing?\\nYou should do your best too.",
+   "new": "They say Torpono was saved.\\nWord is a traveling boy\\n{1E}beat the evil one.\\nHow amazing!\\nYou do your best too.",
+   "round": 2
+  },
+  "u_666c1aa2b9d3": {
+   "old": "The town of Torpono to the east is\\nsurrounded by flames and in a bad way...",
+   "new": "Flames ring the eastern town Torpono;\\nhow awful...",
+   "round": 2
+  },
+  "u_e9a4e6e50bd7": {
+   "old": "This village has had plenty of hot water\\nfor ages, and there are always [17] hot springs here.\\nThe secret to long life is hot springs, I tell you.",
+   "new": "Hot springs have always\\nabounded here; [17] of them.\\nLong life? Hot springs, I say.",
+   "round": "polish"
+  },
+  "u_39eea0855116": {
+   "old": "All the girls here are beauties.\\nThey bathe in the hot spring every day,\\nso their skin is smooth and white. Tee-hee.",
+   "new": "Every girl here's a beauty.\\nThey soak in hot springs daily,\\nfor smooth white skin. Ufufu.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

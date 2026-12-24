@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw257_b148_bank_111",
+ "source_batch": "b148_bank_111",
+ "scene": "bank_111",
+ "names": "オースランド = Ausland; 雪男 = Ape; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); トゲのムチ = Thorn Whip (short: ThornWhip); ジンタ = Jinta; モンビット族 = Monbit",
+ "fingerprint": "d6bd797ef0efb8ed",
+ "rows": [
+  {
+   "unit_id": "u_e5b9cd6ccad1",
+   "class": "dialogue",
+   "jp": "邪悪の者が\\n{1A}うろうろしているような所に\\n{1A}·11·人で{1A}大丈夫なのかねー",
+   "jp_show": "邪悪の者が\\n うろうろしているような所に\\n [11]人で 大丈夫なのかねー",
+   "old_en": "Is it all right for [11] people to be\\nwhere the evil one is wandering about?",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "45",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d995dd43194a",
+   "class": "dialogue",
+   "jp": "町にも{1A}顔を出さんが\\n{1A}元気に{1A}していると\\n{1A}いいけどな",
+   "jp_show": "町にも 顔を出さんが\\n 元気に していると\\n いいけどな",
+   "old_en": "He doesn't show his face in town,\\nbut I hope he's doing well.",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "40",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bcb26f70ff62",
+   "class": "dialogue",
+   "jp": "あ{1A}あんた\\n{1A}まさか{1A}ドラゴンを\\n{1A}連れて{1A}いなさるのか{1B}",
+   "jp_show": "あ あんた\\n まさか ドラゴンを\\n 連れて いなさるのか",
+   "old_en": "Y-you... surely you aren't\\nbringing a dragon along?",
+   "constraints": "max_slot=30;lines<=3",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "34",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c6a66dd5d3ce",
+   "class": "dialogue",
+   "jp": "おどろいたぞい{1B}\\n{1A}もう{1A}ドラゴンは\\n{1A}この世に{1A}おらんと思っとった{1B}\\n{1E}しかも{1A}そこまで\\n{1A}育てて{1A}いなさるとは…\\n{1A}\\n{1E}なんと{1A}モンビットの方{1B}{1B}\\n{1A}そうで{1A}ございますな？\\n{1A}\\n{1E}ありがたや{1A}ありがたや\\n{1A}また{1A}モンビットの方や\\n{1A}ドラゴンに{1A}お目にかかれるとは\\n{1E}ああ…\\n{1A}長生きした{1A}かいが\\n{1A}あったと{1A}いうもんですじゃ{1B}",
+   "jp_show": "おどろいたぞい \\n もう ドラゴンは\\n この世に おらんと思っとった \\n{1E}しかも そこまで\\n 育てて いなさるとは…\\n \\n{1E}なんと モンビットの方 \\n そうで ございますな？\\n \\n{1E}ありがたや ありがたや\\n また モンビットの方や\\n ドラゴンに お目にかかれるとは\\n{1E}ああ…\\n 長生きした かいが\\n あったと いうもんですじゃ",
+   "old_en": "I'm astonished.\\nI thought there were no dragons left in this world.\\n{1E}And to think you've raised one this far...\\n{1E}Why, you're one of the Monbit, aren't you?\\n{1E}How wonderful, how wonderful.\\nTo think I'd see a Monbit and a dragon again.\\n{1E}Ah... it was worth living this long after all.",
+   "constraints": "max_slot=175;lines<=1",
+   "fit": {
+    "src": "175",
+    "enc_bytes": "180",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "13",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=175;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fe3bad080067",
+   "class": "dialogue",
+   "jp": "あたしゃ\\n{1A}この年まで{1A}生きてきたが\\n{1A}ドラゴンは{1A}見たことがねえ\\n{1E}とは{1A}いうものの\\n{1A}今の世に{1A}いるわきゃねえだし\\n{1A}心残りじゃわいのう",
+   "jp_show": "あたしゃ\\n この年まで 生きてきたが\\n ドラゴンは 見たことがねえ\\n{1E}とは いうものの\\n 今の世に いるわきゃねえだし\\n 心残りじゃわいのう",
+   "old_en": "I've lived to this age, but I've never seen a dragon.\\n{1E}That said, there can't be any in this day and age, so it's a regret I'll carry.",
+   "constraints": "max_slot=77;lines<=6",
+   "fit": {
+    "src": "77",
+    "enc_bytes": "84",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=77;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_14132a9ac1ec",
+   "class": "dialogue",
+   "jp": "とっても{1A}ふしぎな夢を見たのよ\\n{1A}あの{1A}伝説の\\n{1A}モンビット族の人が{1A}出てきたの\\n{1E}それでね\\n{1A}いつも{1A}夢に出てきた\\n{1A}花園の{1A}化け物をね\\n{1E}やっつけて{1A}くれたのよー{1B}\\n{1A}かっこ{1A}よかったわぁ{1B}\\n{1A}\\n{1E}おかげで{1A}悪夢にうなされずに\\n{1A}ぐっすり{1A}眠れるわ{1B}\\n{1A}あら…？\\n{1E}あなた{1A}夢に出てきた……\\n{1A}\\n{1A}\\n{1E}まさかねえ\\n{1A}でも{1A}よく似てるわね\\n{1A}",
+   "jp_show": "とっても ふしぎな夢を見たのよ\\n あの 伝説の\\n モンビット族の人が 出てきたの\\n{1E}それでね\\n いつも 夢に出てきた\\n 花園の 化け物をね\\n{1E}やっつけて くれたのよー \\n かっこ よかったわぁ \\n \\n{1E}おかげで 悪夢にうなされずに\\n ぐっすり 眠れるわ \\n あら…？\\n{1E}あなた 夢に出てきた……\\n \\n \\n{1E}まさかねえ\\n でも よく似てるわね\\n",
+   "old_en": "I had such a strange dream.\\nA person of the legendary Monbit appeared in it.\\n{1E}And then, you know,\\nthe monster in the flower garden that always shows up in my dreams...\\n{1E}was beaten for me.\\nHe was so cool.\\n{1E}Thanks to that, I can sleep soundly without being tormented by nightmares.\\nOh...?\\n{1E}You... you were in my dream...\\n{1E}No way.\\nBut you look so much alike.",
+   "constraints": "max_slot=194;lines<=1",
+   "fit": {
+    "src": "194",
+    "enc_bytes": "231",
+    "overflow_bytes": "37",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "16",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=194;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a905ce0b6664",
+   "class": "dialogue",
+   "jp": "なんだか\\n{1A}とっても{1A}信じられないわ\\n{1A}でもね…\\n{1E}いつも{1A}変な夢ばかり見るのよ{1B}\\n{1A}\\n{1A}\\n{1E}花園に{1A}化け物がいてね\\n{1A}私を{1A}とって喰うぞーっ{1B}\\n{1A}なんて{1A}言うのよ\\n{1E}恐くなって\\n{1A}パッて{1A}目が覚めるの\\n{1A}おかげで{1A}不眠症よ{1A}私{1B}",
+   "jp_show": "なんだか\\n とっても 信じられないわ\\n でもね…\\n{1E}いつも 変な夢ばかり見るのよ \\n \\n \\n{1E}花園に 化け物がいてね\\n 私を とって喰うぞーっ \\n なんて 言うのよ\\n{1E}恐くなって\\n パッて 目が覚めるの\\n おかげで 不眠症よ 私",
+   "old_en": "Somehow I just can't believe it.\\nBut you know...\\n{1E}I always have strange dreams.\\n{1E}There's a monster in the flower garden, and it says it's going to eat me up.\\n{1E}I get scared and snap awake.\\nThanks to that, I have insomnia.",
+   "constraints": "max_slot=134;lines<=1",
+   "fit": {
+    "src": "134",
+    "enc_bytes": "144",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=134;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9d298c1ed702",
+   "class": "dialogue",
+   "jp": "東の方へ{1A}行ってごらんなさい\\n{1A}オースランドへ行く\\n{1A}地下の通路が{1A}ありますわよ",
+   "jp_show": "東の方へ 行ってごらんなさい\\n オースランドへ行く\\n 地下の通路が ありますわよ",
+   "old_en": "Try going to the east.\\nThere's an underground passage that leads to Ausland.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "49",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  }
+ ]
+}

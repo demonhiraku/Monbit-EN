@@ -1,0 +1,71 @@
+{
+ "batch_id": "b064_bank_050",
+ "ok": true,
+ "units": {
+  "u_51cf1775051d": {
+   "faithful": "Young one, so you've come to Sania Village. If you go northwest, you'll find Golan Village.",
+   "final": "Young one, so you came to Sania Village.\\nGo northwest and you'll reach Golan Village."
+  },
+  "u_27ff5d95526b": {
+   "faithful": "Young one, so you've come to Sania Village.\\nFrom here, northwest lies Golan Village,\\nbut it's endlessly far away.\\n{1E}First, head for Riska to the east.\\nThat's this old man's advice.\\nTake it to heart, heh heh heh.",
+   "final": "Young one, so you came to Sania Village.\\nGolan Village lies northwest of here,\\nbut it's endlessly far away.\\n{1E}First, head east to Riska.\\nThat's this old man's advice.\\nTake it to heart, heh heh."
+  },
+  "u_486b1b56bf69": {
+   "faithful": "Young one, so you've come to Sania Village.\\nAs for where the shrine is,\\ngo out of the village to the south, then toward the east.",
+   "final": "Young one, so you came to Sania Village.\\nThe shrine? Leave the village south,\\nthen head east."
+  },
+  "u_9f057084dd72": {
+   "faithful": "The people of Torpono Town are all doing well, I hear.\\nOh, I'm so glad.",
+   "final": "I hear everyone in Torpono Town is doing well.\\nOh, I'm so glad."
+  },
+  "u_421a7c8f0148": {
+   "faithful": "The people of Torpono Town to the west\\nare so very pitiful.\\nSurrounded by fire, they must be so hot...\\n{1E}If the Stone Idol had been watching over us,\\nsuch a fire would never have started.\\nI wonder where the Stone Idol is?",
+   "final": "The people of Torpono Town to the west\\nare so pitiful.\\nSurrounded by fire, they must be so hot...\\n{1E}If the Stone Idol had watched over us,\\nthat fire would never have started.\\nWhere could the Stone Idol be?"
+  },
+  "u_3f4fdb97e6ea": {
+   "faithful": "I want to go traveling too.\\nBut Mom would never allow it, I bet.\\nHow nice for you, big brother.",
+   "final": "I want to go traveling too.\\nBut Mom would never allow it.\\nHow nice for you, big brother."
+  },
+  "u_549acfd16770": {
+   "faithful": "Before Evil King Redda came,\\nit wasn't like this.\\nIt was a much more beautiful country.",
+   "final": "Before Evil King Redda came,\\nit wasn't like this.\\nIt was a much more beautiful land."
+  },
+  "u_d4b967fef463": {
+   "faithful": "We are called the Toijin.\\nAnd this is Sania Village.\\nThe Stone Idol's shrine is to the east of the village.",
+   "final": "We are the Toijin.\\nAnd this is Sania Village.\\nThe Stone Idol's shrine is east of the village."
+  },
+  "u_4bd446e04605": {
+   "faithful": "I've heard talk of an alchemist named Toby\\nwho can make a powder that hardens lava.\\nYes, I've heard such a story.\\n{1E}If I recall, they say there's someone like that\\nin Kabaro Village.\\nThat's what I believe I heard...",
+   "final": "I've heard of an alchemist named Toby\\nwho can make powder that hardens lava.\\nYes, I've heard that story.\\n{1E}If I recall, they say someone like that\\nlives in Kabaro Village.\\nThat's what I heard..."
+  },
+  "u_152a3e7fa9a8": {
+   "faithful": "As long as the guardian Stone Idol watches over us from the shrine,\\nthe land of this country is safe.",
+   "final": "As long as the guardian Stone Idol watches over us from the shrine,\\nthis land is safe."
+  },
+  "u_fb8ebd24cf80": {
+   "faithful": "Do you know a fellow named Maguda,\\none of Evil King Redda's men?\\nIt seems he stole the Stone Idol.\\n{1E}If we don't get the guardian Stone Idol back\\nand enshrine it again, at this rate\\nKarialand will be a sea of lava.",
+   "final": "Do you know a fellow named Maguda,\\none of Evil King Redda's men?\\nIt seems he stole the Stone Idol.\\n{1E}If we don't get the guardian Stone Idol back\\nand enshrine it again, Karialand\\nwill become a sea of lava."
+  },
+  "u_0b718152a6db": {
+   "faithful": "In front of the cave to the west\\nis an enormous valley.\\nYou can't cross it unless you string up a rope or something.",
+   "final": "In front of the western cave\\nis a huge valley.\\nYou can't cross without a rope or something."
+  },
+  "u_81df031b3dce": {
+   "faithful": "Well now,\\nyou never know what'll happen in this world.\\nThey say Redda has been defeated.",
+   "final": "Well now,\\nyou never know what'll happen in this world.\\nThey say Redda has been defeated."
+  },
+  "u_78ee00d844cb": {
+   "faithful": "Go east and you'll reach Riska Village.\\nAnd from there, south, would you believe it,\\nis Evil King Redda's castle.",
+   "final": "Go east and you'll reach Riska Village.\\nFrom there, south, would you believe it,\\nis Evil King Redda's castle."
+  },
+  "u_49684cac705f": {
+   "faithful": "A medicinal moss that restores\\n[17][10] points of stamina.",
+   "final": "Medicinal moss that restores\\n[17][10] points of stamina."
+  },
+  "u_32b84d80507e": {
+   "faithful": "Lure Powder\\nA powder that gives off a scent monsters love.\\nIt draws monsters from far away to come near.",
+   "final": "Lure Powder\\nA powder with a scent monsters love.\\nDraws monsters from afar to come near."
+  }
+ },
+ "bad": {}
+}

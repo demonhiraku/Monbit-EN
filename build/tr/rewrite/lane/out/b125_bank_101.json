@@ -1,0 +1,95 @@
+{
+ "batch_id": "b125_bank_101",
+ "ok": true,
+ "units": {
+  "u_97af52c57ccd": {
+   "faithful": "Do you know @M? That person is the one who brought the light back to Yourland here, you know.",
+   "final": "Do you know @M?\\nThat person brought the light\\nback to Yourland here, you know."
+  },
+  "u_8c923e827a3b": {
+   "faithful": "Could you be the @M I've heard rumors about, who set out from Noor village?\\n{1E}Oh, I knew it! Thank you for saving us back when the world fell into darkness.",
+   "final": "Are you the @M I've heard about,\\nwho left Noor village?\\n{1E}Oh, I knew it!\\nThank you for saving us when\\nthe world fell into darkness."
+  },
+  "u_56c3227ce9a8": {
+   "faithful": "So that rumored town really was an illusion made by monsters after all. My friend too... poor thing...",
+   "final": "So that rumored town was just\\nan illusion made by monsters.\\nMy friend... poor guy..."
+  },
+  "u_77d4b969d063": {
+   "faithful": "I just can't bring myself to believe in that wonderful town on some island that people talk about.",
+   "final": "I just can't believe in some\\nwonderful town on an island\\nthat people talk about."
+  },
+  "u_6d6b0da35837": {
+   "faithful": "Have you heard the story that there's a truly wonderful town on an island somewhere in the sea?\\n{1E}I just can't believe it. At a time when the whole world is suffering terribly because of Gheel,\\n{1E}I can't think such a dreamlike place could exist. I told my friend that too.\\n{1E}But my friend set out on a journey, and that was the last I ever heard. Hey, you're traveling, aren't you?\\n{1E}Then I'll give you this Truth Orb. It's a treasure passed down in my family for generations. It's an orb that dispels illusions and reveals the truth.\\n{1E}If that rumored town really exists, it should surely expose its true nature. Come on, take the Truth Orb.",
+   "final": "Have you heard the story of a\\nwonderful town on an island\\nsomewhere in the sea?\\n{1E}I just can't believe it.\\nWith the whole world suffering\\nbecause of Gheel right now,\\n{1E}I can't think such a dreamlike\\nplace could exist.\\nI told my friend that too.\\n{1E}But my friend set out on a journey,\\nand that was the last I heard.\\nHey, you're traveling, aren't you?\\n{1E}Then I'll give you this Truth Orb.\\nIt's a treasure passed down in my\\nfamily for generations.\\nIt dispels illusions and reveals truth.\\n{1E}If that rumored town exists,\\nit should expose its true nature.\\nCome on, take the Truth Orb."
+  },
+  "u_16a8a8d7b769": {
+   "faithful": "I hope my friend is safe... You be careful on your journey too. You never know what might happen at sea.",
+   "final": "I hope my friend is safe...\\nYou be careful too.\\nYou never know what happens at sea."
+  },
+  "u_ab20f6b234b1": {
+   "faithful": "I see... It'd be better if you took it, though. If you decide to take it, come get it anytime.",
+   "final": "I see... You should take it.\\nIf you decide to, come get it\\nanytime."
+  },
+  "u_33685f834fe9": {
+   "faithful": "When I went out to sea before, I forgot my Hoop Gem, and I couldn't get home and had a terrible time.",
+   "final": "Last time I went to sea,\\nI forgot my Hoop Gem.\\nI couldn't get home and suffered."
+  },
+  "u_afbba9c7cb83": {
+   "faithful": "This is Yourland. The village is called Talia. It's a village of the Trop.",
+   "final": "This is Yourland.\\nThe village is Talia,\\na Trop village."
+  },
+  "u_53097e787281": {
+   "faithful": "On this continent, there was a bad fellow called Ero, they say. But there was a brave person, you see.",
+   "final": "On this continent there was\\na bad fellow called Ero.\\nBut there was a brave person."
+  },
+  "u_65f161ed8110": {
+   "faithful": "Yes, a person called @M, you see. They say that person defeated Ero. I bet they were cool.",
+   "final": "Yes, a person called @M\\ndefeated Ero, they say.\\nI bet they were cool."
+  },
+  "u_393b7a349781": {
+   "faithful": "If you go east across the sea, on and on and on, there's Ausland, but they say it's a continent of sheer cliffs.\\n{1E}\\nSo landing there is impossible, but my grandpa said you can land at places like Ulba village.",
+   "final": "Go east across the sea, on and on,\\nand there's Ausland, but they say\\nit's a continent of sheer cliffs.\\n{1E}\\nSo you can't land there,\\nbut my grandpa said you can\\nland at places like Ulba village."
+  },
+  "u_d830788fd33b": {
+   "faithful": "On the island in the bay of Ausland, they say you can sometimes find rare Purple Pearls.",
+   "final": "On the island in Ausland's bay,\\nthey say rare Purple Pearls\\ncan sometimes be found."
+  },
+  "u_6182226c666d": {
+   "faithful": "My grandpa used to say there's an Ulba village nearby.",
+   "final": "My grandpa used to say\\nUlba village is nearby."
+  },
+  "u_95153bfada9a": {
+   "faithful": "Huh? That's weird, your ears are long. And isn't the person in back hot? Wearing a stuffed animal like that.",
+   "final": "Huh? Weird, your ears are long.\\nAnd isn't the one in back hot?\\nWearing a stuffed animal like that."
+  },
+  "u_60e179c553d3": {
+   "faithful": "Oh, your ears are long. You're like the Monbit I've heard about from my mom.",
+   "final": "Oh, your ears are long.\\nYou're like the Monbit\\nmy mom told me about."
+  },
+  "u_023ccb324d77": {
+   "faithful": "I saw the evil one take [11] men to the row of [13] houses on the north coast of Sealand.",
+   "final": "I saw the evil one take [11] men\\nto the row of [13] houses\\non Sealand's north coast."
+  },
+  "u_4e0b33b07076": {
+   "faithful": "Poor thing... I hope someone brave can help him. I wonder what happened to that man...",
+   "final": "Poor thing... I hope someone\\nbrave can help him.\\nWhat happened to that man..."
+  },
+  "u_9d8e2051cf59": {
+   "faithful": "In the lake beyond the mountain behind here, there's the town of Eden.",
+   "final": "In the lake beyond the mountain\\nbehind here is the town of Eden."
+  },
+  "u_a741fc40e3c9": {
+   "faithful": "Some people don't believe it, but I want to believe in the island with the beautiful town.",
+   "final": "Some people don't believe it,\\nbut I want to believe in the island\\nwith the beautiful town."
+  },
+  "u_c4199cce6b41": {
+   "faithful": "Moon Veil\\nWhen equipped, defense rises by [12][16] points.",
+   "final": "Moon Veil\\nWhen equipped, defense rises\\nby [12][16] points."
+  },
+  "u_aec42a438b6e": {
+   "faithful": "Then defense rises by [12][10] points.",
+   "final": "Then defense rises\\nby [12][10] points."
+  }
+ },
+ "bad": {}
+}

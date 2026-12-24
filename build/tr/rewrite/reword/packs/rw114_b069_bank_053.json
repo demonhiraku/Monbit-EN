@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw114_b069_bank_053",
+ "source_batch": "b069_bank_053",
+ "scene": "bank_053",
+ "names": "カリアランド = Karialand; シーアランド = Sealand; 邪帝ギール = Gheel; 邪王レッダ = Redda; オオハンマー = Great Hammer (short: BigHamr); トビー = Toby; カバロ = Kabaro; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "e3e25e5d6ee48c9d",
+ "rows": [
+  {
+   "unit_id": "u_854fb4d62a3f",
+   "class": "dialogue",
+   "jp": "トビーさんから{1A}聞いてるよ{1B}\\n{1A}おにいちゃんは{1A}大神官様でしょ？\\n{1A}すごいなー{1A}かっこいいなー{1B}",
+   "jp_show": "トビーさんから 聞いてるよ \\n おにいちゃんは 大神官様でしょ？\\n すごいなー かっこいいなー",
+   "old_en": "Toby told me! You're the Great Priest, right, big brother? Wow, so amazing, so cool!",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "60",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_275d22d792a3",
+   "class": "dialogue",
+   "jp": "おお{1A}＠Ｍどの{1B}\\n{1A}ちょうど{1A}良い所へ来られました\\n{1A}溶岩固めの粉が{1A}できましたぞ{1B}",
+   "jp_show": "おお @Mどの \\n ちょうど 良い所へ来られました\\n 溶岩固めの粉が できましたぞ",
+   "old_en": "Oh, @M! You came at just the right time. The lava-hardening powder is ready!",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "54",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_51dd7e7fff40",
+   "class": "dialogue",
+   "jp": "このカリアランドの大陸より北に\\n{1A}シーアランドという\\n{1A}清らかな水の国があるそうですわ{1B}",
+   "jp_show": "このカリアランドの大陸より北に\\n シーアランドという\\n 清らかな水の国があるそうですわ",
+   "old_en": "North of the Karialand continent, they say there's a land of pure water called Sealand.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "55",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5a23611922a0",
+   "class": "dialogue",
+   "jp": "な{1B}{1A}知ってたかい？\\n{1A}モンビットの大神官さまが\\n{1A}旅に出られたという{1A}話を…",
+   "jp_show": "な 知ってたかい？\\n モンビットの大神官さまが\\n 旅に出られたという 話を…",
+   "old_en": "Did you know? The story that the Monbit Great Priest has gone on a journey...",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "49",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9ff2ed2c46a0",
+   "class": "dialogue",
+   "jp": "おい{1B}{1A}聞いたか？\\n{1A}モンビットは{1A}まだ\\n{1A}滅んでは{1A}いなかったそうだぜ{1B}",
+   "jp_show": "おい 聞いたか？\\n モンビットは まだ\\n 滅んでは いなかったそうだぜ",
+   "old_en": "Hey, did you hear? They say the Monbits aren't wiped out yet!",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "43",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_99effbf820d9",
+   "class": "dialogue",
+   "jp": "ウホン{1A}カバロの村は行ったかね？\\n{1A}温泉で有名な{1A}村なんじゃそうじゃ\\n{1A}ウホン{1A}えーのう{1A}やっぱ温泉は…",
+   "jp_show": "ウホン カバロの村は行ったかね？\\n 温泉で有名な 村なんじゃそうじゃ\\n ウホン えーのう やっぱ温泉は…",
+   "old_en": "Uhon, have you been to Kabaro village? It's famous for its hot springs, they say. Uhon, hmm, hot springs really are...",
+   "constraints": "max_slot=62;lines<=3",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "80",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=62;jp_lines=3"
+   }
+  }
+ ]
+}

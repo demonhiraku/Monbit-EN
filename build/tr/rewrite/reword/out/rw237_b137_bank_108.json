@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw237_b137_bank_108",
+ "fingerprint": "dac93604d592e529",
+ "units": {
+  "u_e9cdd24af1e5": {
+   "old": "This is the village of us Tosk,\\n and it is called Dale.\\n \\n{1E}On the peninsula to the southeast,\\n there is the village of Tara,\\n which is larger than this one.\\n{1E}In that village of Tara, they say,\\n the grandchild of the hero's grandmother\\n from the village of Maranze lives.",
+   "new": "This is the Tosk village called Dale.\\n \\n{1E}On the southeast peninsula lies\\n Tara, a village larger than this one.\\n{1E}They say the grandchild of the hero's\\n grandmother from Maranze lives in Tara.",
+   "round": 1
+  },
+  "u_30a4a2d52c9e": {
+   "old": "Have you ever seen an Ice Tent?\\n It's a tent that appears only on the snow,\\n but you won't be seeing one now.\\n{1E}They say the Ice Tent vanishes away\\n with the coming of spring.\\n It's a strange thing, ho ho.",
+   "new": "Have you ever seen an Ice Tent?\\n It appears only on snow,\\n but you won't see one now.\\n{1E}They say the Ice Tent vanishes\\n when spring comes.\\n It's a strange thing, ho ho.",
+   "round": 1
+  },
+  "u_ec937261263b": {
+   "old": "There was a village called Ra, they say,\\n but it was washed away to sea...\\n{1E}Strange things do happen, don't they?\\n I wonder if the villagers are all right.",
+   "new": "A village called Ra was swept out to sea...\\n{1E}How strange. Are the villagers okay?",
+   "round": 2
+  },
+  "u_33f0d1f0991a": {
+   "old": "It seems it's the work of Evil King Buul.\\n They say he can stir up\\n a tremendous blizzard.",
+   "new": "Seems Evil King Buul did it.\\n They say he can stir up\\n a huge blizzard.",
+   "round": 2
+  },
+  "u_129d87227dc2": {
+   "old": "If you ever meet such a blizzard,\\n only the legendary Holy Fire Lamp\\n could protect you, I'd say.",
+   "new": "If a blizzard hits, only the\\n fabled Holy Fire Lamp can\\n protect you, I'd say.",
+   "round": 2
+  },
+  "u_6497d39743c5": {
+   "old": "What a remarkable person!\\n To think they defeated that Evil King Buul.\\n We could never do such a thing.\\n{1E}You folks, as you travel, have you never\\n met that hero?\\n I'd love to see them just once.",
+   "new": "What a remarkable guy!\\n To defeat that Evil King Buul...\\n We could never do that.\\n{1E}You folks, as you travel, have you never\\n met that hero?\\n I'd love to see them once.\\n",
+   "round": 2
+  },
+  "u_d5572cf0dbf6": {
+   "old": "It seems the one who brought this abnormal cold\\n to Amerirand is the Evil King, a subordinate\\n of Evil Emperor Gheel... that one",
+   "new": "Amerirand's odd cold seems due to\\nEvil Emperor Gheel's man Evil King...\\nthat one",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

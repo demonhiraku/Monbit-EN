@@ -1,0 +1,69 @@
+{
+ "batch_id": "r114_b114_bank_089",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_756c5b52a9c3",
+   "class": "dialogue",
+   "jp": "言っちゃったものは{1A}もうタダでも\\n{1A}しょうがないのねん{1B}{1A}温泉入る？\\n{1A}",
+   "jp_show": "言っちゃったものは もうタダでも\\n しょうがないのねん 温泉入る？\\n",
+   "en": "Well, what's said is said, so free it is, I suppose. Want to take a dip in the hot spring?"
+  },
+  {
+   "unit_id": "u_d84af3b35e93",
+   "class": "dialogue",
+   "jp": "タダでもイヤなんてガメツイのねん\\n{1A}よっぽど{1A}お金残してるんでしょ？\\n{1A}よ{1B}{1A}にくいよ{1A}このお金持ち{1B}",
+   "jp_show": "タダでもイヤなんてガメツイのねん\\n よっぽど お金残してるんでしょ？\\n よ にくいよ このお金持ち",
+   "en": "Won't take it even for free? How greedy. You must have plenty of money saved up, right? Oh, you're so stingy, you rich person."
+  },
+  {
+   "unit_id": "u_20405cd455a7",
+   "class": "dialogue",
+   "jp": "どう{1A}いいお湯だったでしょ？\\n{1A}え？{1A}ＨＰは回復したけどＭＰが…\\n{1A}ぜいたく言っちゃいけないのねん",
+   "jp_show": "どう いいお湯だったでしょ？\\n え？ ＨＰは回復したけどＭＰが…\\n ぜいたく言っちゃいけないのねん",
+   "en": "Well? That was nice hot water, wasn't it? Huh? Your HP recovered, but your MP... I suppose I shouldn't ask for too much."
+  },
+  {
+   "unit_id": "u_58aeb72f3db4",
+   "class": "dialogue",
+   "jp": "ぜいたくは{1A}ビンボーの敵なのねん\\n{1A}がまんすることも{1A}大切なのよん{1B}\\n{1A}弟に会ったら{1A}よろしくなのねん{1B}",
+   "jp_show": "ぜいたくは ビンボーの敵なのねん\\n がまんすることも 大切なのよん \\n 弟に会ったら よろしくなのねん",
+   "en": "Luxury is the enemy of the poor, I suppose. Putting up with things is important too, you know. If you meet my little brother, give him my regards."
+  },
+  {
+   "unit_id": "u_6838fdbfcd9a",
+   "class": "dialogue",
+   "jp": "ひゃあ{1A}人が来るなんて\\n{1A}とっても{1A}お久しぶりなのねん{1B}\\n{1A}ここは{1A}温泉の島なのよん{1B}",
+   "jp_show": "ひゃあ 人が来るなんて\\n とっても お久しぶりなのねん \\n ここは 温泉の島なのよん",
+   "en": "Oh my, it's been so very long since anyone came here, I suppose. This is the hot spring island, you know."
+  },
+  {
+   "unit_id": "u_db8cffeddf55",
+   "class": "dialogue",
+   "jp": "弟と二人で{1A}住んでたんだけど\\n{1A}ビンボーは{1A}いやだと言って\\n{1A}旅に出ちゃったのねん{1B}",
+   "jp_show": "弟と二人で 住んでたんだけど\\n ビンボーは いやだと言って\\n 旅に出ちゃったのねん",
+   "en": "My little brother and I used to live here together, but he said he hated being poor and went off on a journey."
+  },
+  {
+   "unit_id": "u_9a7c71444a9e",
+   "class": "dialogue",
+   "jp": "旅の疲れには{1A}温泉が一番{1B}\\n{1A}ぜひ{1A}入ってくといいのねん\\n{1A}入浴料は…んーと{1A}んーと…",
+   "jp_show": "旅の疲れには 温泉が一番 \\n ぜひ 入ってくといいのねん\\n 入浴料は…んーと んーと…",
+   "en": "For the fatigue of travel, a hot spring is the best. By all means, you should go in. The bathing fee is... um, um..."
+  },
+  {
+   "unit_id": "u_fc31f2b487ca",
+   "class": "dialogue",
+   "jp": "久しぶりの人で{1A}うれしいから\\n{1A}タダにしちゃうのねん{1B}{1B}{1A}あれ…\\n{1A}だから{1A}ビンボーなのかしら？",
+   "jp_show": "久しぶりの人で うれしいから\\n タダにしちゃうのねん あれ…\\n だから ビンボーなのかしら？",
+   "en": "I'm so happy to have a visitor after so long that I'll make it free. Huh... Is that why I'm poor, I wonder?"
+  },
+  {
+   "unit_id": "u_582149049a11",
+   "class": "markerless-plain",
+   "jp": "なんと\\n＠·11·をみつけた",
+   "jp_show": "なんと\\n@[11]をみつけた",
+   "en": "What!\\nFound @[11]"
+  }
+ ]
+}

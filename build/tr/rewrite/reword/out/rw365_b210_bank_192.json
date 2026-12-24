@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw365_b210_bank_192",
+ "fingerprint": "08715b20f5f75082",
+ "units": {
+  "u_22f93bdd3255": {
+   "old": "Oh, God...\\nPlease let me win this time...\\nSomehow, somehow, just once...\\n{1E}If I go home empty-handed like this,\\nMa will give me an earful!",
+   "new": "Oh, God...\\nPlease let me win this time...\\nSomehow, somehow, just once...\\n{1E}If I go home empty-handed,\\nMa will yell at me!",
+   "round": 1
+  },
+  "u_43fb97c63890": {
+   "old": "With a Winning Ticket,\\nyou can choose items at the exchange shop\\nanytime.",
+   "new": "With a Winning Ticket you\\ncan choose items at the shop\\nanytime.",
+   "round": 2
+  },
+  "u_6364add46599": {
+   "old": "You did it, sir!\\nCongratulations!\\n{1E}Now, in exchange for your race ticket,\\nI'll give you a Winning Ticket.",
+   "new": "You did it, sir!\\nCongrats!\\n{1E}Now trade your race ticket\\nfor a Winning Ticket.",
+   "round": 2
+  },
+  "u_3f838ee2e971": {
+   "old": "Too bad, sir.\\nI'll take the losing race ticket off your hands.\\n{1E}If you feel like playing again,\\nplease do come back.",
+   "new": "Too bad, sir.\\nI'll take that losing race ticket.\\n{1E}If you want to play again,\\nplease come back.",
+   "round": 2
+  },
+  "u_eada1b0246a3": {
+   "old": "Stingy, stingy, so stingy, I tell ya.\\nI wish you had at least enough love\\nto help someone in trouble.",
+   "new": "So stingy, so stingy!\\nI wish you'd care enough to help\\nsomeone in trouble.",
+   "round": 2
+  },
+  "u_fb7875f12afb": {
+   "old": "@[11]th place\\n@[10]",
+   "new": "@[11] rank\\n@[10]",
+   "round": 2
+  },
+  "u_c2fd8073b90e": {
+   "old": "Lying is the start of thievery, I tell ya.\\nSaying yes with no money,\\nwhat a smooth talker you are.",
+   "new": "Lying starts theft, I say.\\nSaying yes with no cash,\\nwhat a smooth talker.",
+   "round": 2
+  },
+  "u_b46f621bde74": {
+   "old": "Oh, you big spender!\\nThe kindest in the world!\\nThis kindness is deeper than the sea, I tell ya.",
+   "new": "So generous!\\nKindest alive!\\nThis favor's deeper than the sea, I say.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw224_b130_bank_104",
+ "fingerprint": "e11005a7fd8bf80f",
+ "units": {
+  "u_020fb68a3078": {
+   "old": "Moo, mo mo mo, moo-choo! \\n Snorrrk, snifff...",
+   "new": "Moo, mo mo mo, moo-choo!\\n Snrk, snf",
+   "round": 2
+  },
+  "u_fe758aae4dfb": {
+   "old": "As you surely know, Evil Emperor Gheel\\n bathed in the evil light of the Demon Star Gheel\\n and gained tremendous power.",
+   "new": "As you know, Evil Emperor Gheel\\n bathed in Demon Star Gheel's evil light\\n and gained great power.",
+   "round": 2
+  },
+  "u_b028d8d94359": {
+   "old": "As it moves away, Evil Emperor Gheel's power\\n should weaken before long,\\n but even so, no one is left who can defeat him.\\n{1E}It's a sad thing.\\n With our power, we'll never\\n be able to defeat Gheel...",
+   "new": "As it moves off, Evil Emperor Gheel's power\\n should soon fade,\\n but still no one can beat him.\\n{1E}It's sad.\\n Our power will never\\n defeat Gheel...",
+   "round": 2
+  },
+  "u_0382c1d4af4f": {
+   "old": "Um, you know, in the sea to the east,\\n there's an island called Seidon, they say.\\n My dad told me so!",
+   "new": "Well, Dad told me there's an island\\n called Seidon in the eastern sea!",
+   "round": 2
+  },
+  "u_4de4678852d8": {
+   "old": "Evil ones roam all over the world,\\n and the climate has gone strange.\\n If it's come to this, anyone would...\\n{1E}want to go to the island somewhere far out at sea\\n where a beautiful, peaceful town is said to be,\\n wouldn't they?",
+   "new": "Evil ones roam the world,\\n and the weather's turned odd.\\n At this rate, anyone would...\\n{1E}want to go to the island far out at sea\\n where a beautiful, peaceful town lies, right?",
+   "round": 2
+  },
+  "u_3029652d0334": {
+   "old": "Hey, hey, a troupe of acrobats has come\\n to the town of Rolook, I hear?\\n I want to go see them too!",
+   "new": "Hey, a troupe of acrobats is in Rolook\\n town, I hear? I want to go see them too.",
+   "round": 2
+  },
+  "u_e8e495d46ff4": {
+   "old": "The Demon Star Gheel approaches this planet\\n [11] times every [13][10][10] years,\\n but right now it's moving away.",
+   "new": "Demon Star Gheel nears this planet\\n[11] times per [13][10][10] years; now it's going away.",
+   "round": 2
+  },
+  "u_1d64fee39ee5": {
+   "old": "Sniff, sniiiiff...\\n Snorrrk, mooo...",
+   "new": "Sniff-sniff\\n Snort, moo",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

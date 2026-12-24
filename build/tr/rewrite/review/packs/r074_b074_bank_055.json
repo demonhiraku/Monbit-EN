@@ -1,0 +1,125 @@
+{
+ "batch_id": "r074_b074_bank_055",
+ "names": "チャイルドドラゴン = Child Dragon; ドーラの実 = Dora Fruit (short: DoraFruit); タウリー = Taury; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_c84670ba3e72",
+   "class": "dialogue",
+   "jp": "や{1A}あなたは{1A}モンビット族の…{1B}\\n{1A}よく{1A}遺跡へおいでなさいました\\n{1A}＠Ｍ様は{1A}お元気ですか",
+   "jp_show": "や あなたは モンビット族の… \\n よく 遺跡へおいでなさいました\\n @M様は お元気ですか",
+   "en": "Oh, you're a Monbit...\\nGood of you to visit the ruins.\\nHow is @M?"
+  },
+  {
+   "unit_id": "u_09bb0d3939e5",
+   "class": "dialogue",
+   "jp": "あ{1A}これは{1A}＠Ｍ様\\n{1A}その節は{1A}失礼いたしましたじゃ\\n{1A}いつでも{1A}お立ち寄りくだっしゃい",
+   "jp_show": "あ これは @M様\\n その節は 失礼いたしましたじゃ\\n いつでも お立ち寄りくだっしゃい",
+   "en": "Ah, @M.\\nForgive my rudeness back then.\\nStop by anytime."
+  },
+  {
+   "unit_id": "u_d87f4cec5409",
+   "class": "dialogue",
+   "jp": "何者じゃっ{1B}{1A}ん？{1A}あなたは…\\n{1A}タウリーさんを{1A}助けてくださった\\n{1A}モンビット族の{1A}＠Ｍ様{1B}",
+   "jp_show": "何者じゃっ ん？ あなたは…\\n タウリーさんを 助けてくださった\\n モンビット族の @M様",
+   "en": "Who goes there? Hm? You're...\\n@M of the Monbit, who saved\\nTaury."
+  },
+  {
+   "unit_id": "u_233c7ec28f3f",
+   "class": "dialogue",
+   "jp": "こ{1A}これは失礼いたしましたじゃ\\n{1A}年寄りのことゆえ{1A}お許しを…\\n{1A}さ{1A}どうぞ{1A}お通りください{1B}",
+   "jp_show": "こ これは失礼いたしましたじゃ\\n 年寄りのことゆえ お許しを…\\n さ どうぞ お通りください",
+   "en": "Oh, forgive me.\\nI'm old, so pardon me...\\nNow, please go on through."
+  },
+  {
+   "unit_id": "u_868e3b071252",
+   "class": "dialogue",
+   "jp": "何者じゃっ{1B}{1A}怪しい奴めっ{1B}\\n{1A}ここは{1A}モンビットの遺跡じゃっ{1B}\\n{1A}年はとっても{1A}まだまだ…\\n{1E}お前のような{1A}こぞっこにゃ\\n{1A}負けんぞっ{1B}{1A}さあさあ\\n{1A}判ったら{1A}さっさと帰らんかっ{1B}",
+   "jp_show": "何者じゃっ 怪しい奴めっ \\n ここは モンビットの遺跡じゃっ \\n 年はとっても まだまだ…\\n{1E}お前のような こぞっこにゃ\\n 負けんぞっ さあさあ\\n 判ったら さっさと帰らんかっ",
+   "en": "Who's there? You look shady!\\nThis is the Monbit ruins!\\nI'm old, but still...\\n{1E}I won't lose to a brat like you!\\nSo if you get it,\\nhurry up and go home!"
+  },
+  {
+   "unit_id": "u_91ce3c7c9aa6",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n念波を使った \\n",
+   "en": "@[10] used\\nPsi."
+  },
+  {
+   "unit_id": "u_f2c83c2009a0",
+   "class": "markerless-plain",
+   "jp": "すると\\n階段が現われた{1B}\\n{1A}",
+   "jp_show": "すると\\n階段が現われた \\n",
+   "en": "Then\\na staircase appeared."
+  },
+  {
+   "unit_id": "u_f3fac6c6c3a8",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n我ら{1A}モンビットの使命は\\nいかなる{1A}災いからも\\n人々を{1A}守ることにあり\\n病もまた{1A}人々を苦しめる\\n大いなる災いなり\\n病は{1A}邪の気より生ずるものなり\\n邪の気のため{1A}苦しむ者たちあれば\\nこの地に置きし{1A}薬を与えるべし\\n必ずや{1A}邪の気を断ち切らん{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n我ら モンビットの使命は\\nいかなる 災いからも\\n人々を 守ることにあり\\n病もまた 人々を苦しめる\\n大いなる災いなり\\n病は 邪の気より生ずるものなり\\n邪の気のため 苦しむ者たちあれば\\nこの地に置きし 薬を与えるべし\\n必ずや 邪の気を断ち切らん",
+   "en": "@[10] used\\nPsi.\\nThen, oddly,\\nletters rose on the stone tablet.\\nOur Monbit mission is\\nto guard the people\\nfrom any calamity.\\nSickness is a great calamity too\\nthat plagues them.\\nSickness comes from evil energy.\\nIf any suffer from evil energy,\\ngive them the medicine kept here.\\nWe will surely end evil energy."
+  },
+  {
+   "unit_id": "u_4914d3bb249f",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nモンビットの{1A}聖なる祭だんに\\n来たりし者よ{1B}{1A}汝{1A}能力あるならば\\n祭だんにて{1A}再び能力を用いてみよ\\n汝{1A}人々を救うべく愛の心もちて\\n祭だんに{1A}立つものなれば\\n能力により{1A}入口は開かれよう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nモンビットの 聖なる祭だんに\\n来たりし者よ 汝 能力あるならば\\n祭だんにて 再び能力を用いてみよ\\n汝 人々を救うべく愛の心もちて\\n祭だんに 立つものなれば\\n能力により 入口は開かれよう",
+   "en": "@[10] used\\nPsi.\\n\\nThen, strangely,\\nletters rose on the stone tablet.\\n\\nYou who came to the Monbit\\nholy altar: if you have power,\\nuse it at the altar once more.\\nIf you stand at the altar with a heart of love\\nto save the people,\\nthe entrance shall open by your power."
+  },
+  {
+   "unit_id": "u_fe4ad79a8594",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nドラゴンを導く者{1A}大神官よ{1B}\\n·12·つの印を持った時{1A}ドラゴンに向い\\n印より輝き出す{1A}神の光を当てよ\\n光に包まれし時{1A}偉大なドラゴンの\\nその秘めたる力は{1A}目覚めよう{1B}\\nその時{1A}ドーラの実を持つならば\\nそれを与え{1A}勇気をつけるべし{1B}\\nドラゴンは{1A}印の放つ神の光により\\n進化を重ね{1A}偉大な力を身に備えよう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nドラゴンを導く者 大神官よ \\n[12]つの印を持った時 ドラゴンに向い\\n印より輝き出す 神の光を当てよ\\n光に包まれし時 偉大なドラゴンの\\nその秘めたる力は 目覚めよう \\nその時 ドーラの実を持つならば\\nそれを与え 勇気をつけるべし \\nドラゴンは 印の放つ神の光により\\n進化を重ね 偉大な力を身に備えよう",
+   "en": "@[10] used\\nPsi.\\nThen, oddly,\\nletters rose on the stone slab.\\nDragon's guide, Great Priest:\\nwith [12] seals, face the dragon\\nand cast their divine light on it.\\nBathed in light, the great dragon's\\nhidden power will awaken.\\nIf you hold Dora Fruit then,\\ngive it to it to hearten it.\\nBy seals' divine light, the dragon\\nwill keep evolving to gain great power."
+  },
+  {
+   "unit_id": "u_1ab5d19e59a0",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n我らが偉大なる友{1A}ドラゴンは\\nベビーの間は{1A}戦う術を知らず\\nただ身を守り{1A}隠れるのみ多し\\nやがて{1A}チャイルドドラゴンへと\\n進化せし時{1A}忘れてはならぬ事あり\\nドーラの実を{1A}与えることだ\\nドーラの実こそは{1A}ドラゴンに\\n知恵と勇気と愛の力を\\n目覚めさせるであろう{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n我らが偉大なる友 ドラゴンは\\nベビーの間は 戦う術を知らず\\nただ身を守り 隠れるのみ多し\\nやがて チャイルドドラゴンへと\\n進化せし時 忘れてはならぬ事あり\\nドーラの実を 与えることだ\\nドーラの実こそは ドラゴンに\\n知恵と勇気と愛の力を\\n目覚めさせるであろう",
+   "en": "@[10] used\\nPsi.\\nThen, oddly,\\nletters rose on the stone tablet.\\nOur great dragon friend\\nknows no way to fight as a baby;\\nit mainly guards itself and hides.\\nWhen it finally evolves into a\\nChild Dragon, remember this:\\ngive it Dora Fruit.\\nDora Fruit will awaken the dragon's\\nwisdom, courage, and love's power."
+  },
+  {
+   "unit_id": "u_6c4c7bfd3cf4",
+   "class": "record",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n薬を求め{1A}来たりし者よ\\n能力ある者ならば{1A}像の前にて使え{1B}\\n心正しき者の求めならば{1A}与えよう{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n薬を求め 来たりし者よ\\n能力ある者ならば 像の前にて使え \\n心正しき者の求めならば 与えよう",
+   "en": "@[10] used\\nPsi.\\nOddly,\\nletters rose on the stone slab.\\nYou who seek medicine:\\nif you have power, use it before the statue.\\nIf a righteous heart asks, it will be given."
+  },
+  {
+   "unit_id": "u_97d3e99a8dd8",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n我らが偉大なる友{1A}ドラゴンは\\n角が生える時{1A}神秘の力も目覚めよう\\n食を欲し{1A}鳴くことも止むべし\\nその時{1A}ドラゴンを育て導きし者よ\\nドーラの実を持ちて{1A}それを与えよ\\n神秘なる力を{1A}引き出すためなり\\nドラゴンを育て導かんとする者よ\\n心して{1A}愛と勇気のある行動をせよ\\nドラゴンは{1A}より偉大な友となろう{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n我らが偉大なる友 ドラゴンは\\n角が生える時 神秘の力も目覚めよう\\n食を欲し 鳴くことも止むべし\\nその時 ドラゴンを育て導きし者よ\\nドーラの実を持ちて それを与えよ\\n神秘なる力を 引き出すためなり\\nドラゴンを育て導かんとする者よ\\n心して 愛と勇気のある行動をせよ\\nドラゴンは より偉大な友となろう",
+   "en": "@[10] used\\nPsi.\\nOddly,\\ntext rose on a stone slab.\\nOur great friend the dragon:\\nas horns grow, mystic power wakes too.\\nIts hunger and cries stop.\\nThen, you who raise and guide it,\\ntake Dora Fruit, give it,\\nto draw its mystic power.\\nYou who would raise and guide the dragon,\\nact with care, love and courage.\\nThe dragon will be an even greater friend."
+  },
+  {
+   "unit_id": "u_bb1afa10c016",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\n像の中は{1A}からっぽだった{1B}\\n{1A}\\n{1A}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\n像の中は からっぽだった \\n \\n",
+   "en": "@[10] used\\nPsi.\\n\\nThe inside of the statue was empty.\\n"
+  },
+  {
+   "unit_id": "u_a2c5027f1145",
+   "class": "markerless-plain",
+   "jp": "なんと\\n像の中には\\n＠·11·が入っていた",
+   "jp_show": "なんと\\n像の中には\\n@[11]が入っていた",
+   "en": "Amazingly,\\nthe statue held\\n@[11]."
+  },
+  {
+   "unit_id": "u_56ede96f862c",
+   "class": "markerless-plain",
+   "jp": "＠·10·が\\n＠·11·を\\n＠·12·の道具袋に手に入れた",
+   "jp_show": "@[10]が\\n@[11]を\\n@[12]の道具袋に手に入れた",
+   "en": "@[10] got\\n@[11]\\nin @[12]'s item bag."
+  },
+  {
+   "unit_id": "u_dcee22da581e",
+   "class": "markerless-plain",
+   "jp": "像の中は{1A}からっぽだった",
+   "jp_show": "像の中は からっぽだった",
+   "en": "The statue was hollow."
+  }
+ ]
+}

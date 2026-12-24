@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw249_b143_bank_109",
+ "source_batch": "b143_bank_109",
+ "scene": "bank_109",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; 三日月の盾 = Crescent Shield (short: CrescentS); ドーラの実 = Dora Fruit (short: DoraFruit); 毛皮のマント = Fur Cape; 神火のランプ = Holy Fire Lamp (short: Holy Lamp); 鉄のボーガン = Iron Bowgun (short: Iron Xbow); 正義の盾 = Shield of Justice (short: JustSH); 鋼鉄の剣 = Steel Sword (short: SteelSW); セイドン = Seidon",
+ "fingerprint": "3d44010185d0ad2c",
+ "rows": [
+  {
+   "unit_id": "u_552de3b65214",
+   "class": "dialogue",
+   "jp": "おや{1A}おや\\n{1A}また{1A}お目にかかりましたな\\n{1A}\\n{1E}えらいことですな\\n{1A}まだ{1A}旅をつづけられてるとは\\n{1A}\\n{1E}私など\\n{1A}外へ出るのも{1A}恐くて\\n{1A}旅は{1A}やめましたわい",
+   "jp_show": "おや おや\\n また お目にかかりましたな\\n \\n{1E}えらいことですな\\n まだ 旅をつづけられてるとは\\n \\n{1E}私など\\n 外へ出るのも 恐くて\\n 旅は やめましたわい",
+   "old_en": "Oh, oh, we meet again, I see.\\n{1E}What a remarkable thing. To think you're still continuing your journey.\\n{1E}As for me, I was even afraid to go outside, so I gave up traveling, I did.",
+   "constraints": "max_slot=86;lines<=9",
+   "fit": {
+    "src": "86",
+    "enc_bytes": "121",
+    "overflow_bytes": "35",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=86;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_75e1d2051ed2",
+   "class": "dialogue",
+   "jp": "村の外に{1A}見えるのは…\\n{1A}ありゃ{1A}邪王ブールの\\n{1A}氷の城じゃ{1A}ないか{1B}？\\n{1E}な{1A}なんてことだ\\n{1A}助かったと{1A}思ったら…",
+   "jp_show": "村の外に 見えるのは…\\n ありゃ 邪王ブールの\\n 氷の城じゃ ないか ？\\n{1E}な なんてことだ\\n 助かったと 思ったら…",
+   "old_en": "What's visible outside the village is... isn't that Evil King Buul's ice castle?\\n{1E}Wh-what a thing. Just when I thought we were saved...",
+   "constraints": "max_slot=70;lines<=1",
+   "fit": {
+    "src": "70",
+    "enc_bytes": "88",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=70;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8c1dfae3ef1d",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}なんということだ\\n{1A}邪王ブールの仕業に\\n{1A}ちがいない{1B}",
+   "jp_show": "おお なんということだ\\n 邪王ブールの仕業に\\n ちがいない",
+   "old_en": "Oh, what a terrible thing. This must be the work of Evil King Buul.",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "43",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c6019ac46b6c",
+   "class": "record",
+   "jp": "村の男たちが\\n{1A}怪しい者を{1A}捕えたとか…",
+   "jp_show": "村の男たちが\\n 怪しい者を 捕えたとか…",
+   "old_en": "The men of the village caught a suspicious person, or so I hear...",
+   "constraints": "max_slot=26",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "41",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26"
+   }
+  },
+  {
+   "unit_id": "u_44ac8c20dfad",
+   "class": "dialogue",
+   "jp": "その男に{1A}会えば\\n{1A}何か{1A}判るかもしれないがな…\\n{1A}\\n{1E}ブル{1A}ブルッ\\n{1A}おれは{1A}恐くて\\n{1A}会いたくも{1A}ないがな",
+   "jp_show": "その男に 会えば\\n 何か 判るかもしれないがな…\\n \\n{1E}ブル ブルッ\\n おれは 恐くて\\n 会いたくも ないがな",
+   "old_en": "If you meet that man, you might learn something, though...\\n{1E}Buul, Buul! I'm too scared, I don't even want to meet him.",
+   "constraints": "max_slot=62;lines<=6",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "78",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_e5a28a513522",
+   "class": "dialogue",
+   "jp": "邪帝ギールは\\n{1A}アメリランドに\\n{1A}邪王ブールを{1A}送りこんだようだ\\n{1E}邪王ブールは\\n{1A}ものすごい{1A}吹雪を\\n{1A}おこす力が{1A}あるそうだぜ\\n{1E}並の装備じゃ\\n{1A}たちうちできんだろうなあ\\n{1A}ただ…\\n{1E}神火のランプがあれば\\n{1A}防ぎようも{1A}あるのだろうが…\\n{1A}\\n{1E}なんにしても\\n{1A}邪悪の軍団は\\n{1A}恐しい{1A}奴らだよ{1B}",
+   "jp_show": "邪帝ギールは\\n アメリランドに\\n 邪王ブールを 送りこんだようだ\\n{1E}邪王ブールは\\n ものすごい 吹雪を\\n おこす力が あるそうだぜ\\n{1E}並の装備じゃ\\n たちうちできんだろうなあ\\n ただ…\\n{1E}神火のランプがあれば\\n 防ぎようも あるのだろうが…\\n \\n{1E}なんにしても\\n 邪悪の軍団は\\n 恐しい 奴らだよ",
+   "old_en": "It seems Evil Emperor Gheel sent Evil King Buul to Amerirand.\\n{1E}Evil King Buul is said to have the power to raise a tremendous blizzard.\\n{1E}With ordinary equipment, you wouldn't stand a chance, I'd say. But...\\n{1E}If you had the Holy Fire Lamp, there might be a way to ward it off...\\n{1E}In any case, the army of evil are terrifying fellows.",
+   "constraints": "max_slot=173;lines<=15",
+   "fit": {
+    "src": "173",
+    "enc_bytes": "219",
+    "overflow_bytes": "46",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=173;jp_lines=15"
+   }
+  },
+  {
+   "unit_id": "u_2c345ea95961",
+   "class": "markerless-plain",
+   "jp": "上へ脱出できる{1A}魔法の輪",
+   "jp_show": "上へ脱出できる 魔法の輪",
+   "old_en": "A magic ring that lets you escape upward.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "28",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  }
+ ]
+}

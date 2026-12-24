@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw271_b156_bank_116",
+ "source_batch": "b156_bank_116",
+ "scene": "bank_116",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪帝ギール = Gheel; バニール = Banir; ガスタ = Gasta; リントン = Linton; ノートン = Norton; オーガ = Oga; ロールック = Rolook; コッコ族 = Kokko",
+ "fingerprint": "69af8614d8a096fc",
+ "rows": [
+  {
+   "unit_id": "u_22bb98db55e8",
+   "class": "dialogue",
+   "jp": "なに{1A}つっ立ってんのさ\\n{1A}早く{1A}出て行きなさいよ{1B}\\n{1A}さあ{1B}{1A}シッシッシッ{1B}",
+   "jp_show": "なに つっ立ってんのさ\\n 早く 出て行きなさいよ \\n さあ シッシッシッ",
+   "old_en": "What are you standing there for?\\n Hurry up and get out.\\n Come on, shoo, shoo, shoo.",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "56",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3b6c37149af7",
+   "class": "dialogue",
+   "jp": "ガスタの村じゃ\\n{1A}邪悪の化け物たちを\\n{1A}ブタにしちゃったんだって{1B}",
+   "jp_show": "ガスタの村じゃ\\n 邪悪の化け物たちを\\n ブタにしちゃったんだって",
+   "old_en": "In the village of Gasta,\\n they turned the evil monsters\\n into pigs, I hear.",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "46",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  }
+ ]
+}

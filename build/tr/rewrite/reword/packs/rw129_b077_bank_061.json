@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw129_b077_bank_061",
+ "source_batch": "b077_bank_061",
+ "scene": "bank_061",
+ "names": "ブラキール = Brakeel; ポロッサ = Porossa",
+ "fingerprint": "b601e4023c02f4c9",
+ "rows": [
+  {
+   "unit_id": "u_9794c2aa93ca",
+   "class": "dialogue",
+   "jp": "クククククッ{1A}バカな奴{1B}\\n{1A}ポロッサの町を{1A}見たであろうが\\n{1A}あのように{1A}影にされに来たか{1B}",
+   "jp_show": "クククククッ バカな奴 \\n ポロッサの町を 見たであろうが\\n あのように 影にされに来たか",
+   "old_en": "Kukukukuku! You fool!\\n You saw Porossa town, didn't you?\\n So you came to be shadowed like that?",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "69",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_84711ef14f04",
+   "class": "dialogue",
+   "jp": "クククッ{1A}おまえのような小僧が\\n{1A}このブラキールを{1A}倒しに来るとは\\n{1A}なめられたものよ{1A}クククッ\\n{1E}小僧{1A}後悔するなら{1A}今のうちよ\\n{1A}死んでは{1A}後悔もできんぞ{1B}\\n{1A}クク{1A}クククククッ",
+   "jp_show": "クククッ おまえのような小僧が\\n このブラキールを 倒しに来るとは\\n なめられたものよ クククッ\\n{1E}小僧 後悔するなら 今のうちよ\\n 死んでは 後悔もできんぞ \\n クク クククククッ",
+   "old_en": "Kukuku! A brat like you\\n coming to defeat Brakeel...\\n I've been underestimated! Kukuku!\\n{1E}Brat, if you'll regret this, do it now.\\n Once you're dead, you can't regret a thing!\\n Ku, kukukukuku!",
+   "constraints": "max_slot=103;lines<=1",
+   "fit": {
+    "src": "103",
+    "enc_bytes": "136",
+    "overflow_bytes": "33",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=103;jp_lines=1"
+   }
+  }
+ ]
+}

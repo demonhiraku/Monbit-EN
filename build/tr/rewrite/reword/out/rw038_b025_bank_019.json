@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw038_b025_bank_019",
+ "fingerprint": "a1344cf4c36b62ff",
+ "units": {
+  "u_4f27dbd3dbee": {
+   "old": "Agility became @[11]. \\nWisdom became @[12].",
+   "new": "Agility is now @[11]. \\nWisdom is now @[12].",
+   "round": 1
+  },
+  "u_09d5fb800558": {
+   "old": "@[11]'s HP recovered \\nby @[12] points.",
+   "new": "@[11]'s HP \\nrecovered @[12] points.",
+   "round": 1
+  },
+  "u_23b3e52fae92": {
+   "old": "@[11]'s MP recovered \\nby @[12] points.",
+   "new": "@[11]'s MP \\nrecovered @[12] points.",
+   "round": 1
+  },
+  "u_266e3d5faf70": {
+   "old": "@[11] \\nraised a barrier.",
+   "new": "@[11] \\ncast a barrier.",
+   "round": 1
+  },
+  "u_5e6eeac91c77": {
+   "old": "@[10]'s \\nbubble faded.",
+   "new": "@[10]'s \\nbubble popped.",
+   "round": 2
+  },
+  "u_9771bb6d66e2": {
+   "old": "@[11] was \\nwrapped in a bubble.",
+   "new": "@[11] is\\nin a bubble.",
+   "round": 2
+  },
+  "u_b647a3ed8fdf": {
+   "old": "@[10]'s \\nbarrier faded.",
+   "new": "@[10]'s \\nshield is gone.",
+   "round": 2
+  },
+  "u_fb3adc7cff11": {
+   "old": "@[10]'s \\nwall of light faded.",
+   "new": "@[10]\\nlight wall faded",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

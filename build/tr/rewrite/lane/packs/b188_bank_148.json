@@ -1,0 +1,99 @@
+{
+ "batch_id": "b188_bank_148",
+ "scene": "bank_148",
+ "prev": [],
+ "next": [],
+ "names": "モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_1cdaebd6126d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "王女＠Ｑは\\n＠·11·を{1A}使えない",
+   "jp_show": "王女@Qは\\n@[11]を 使えない",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_7a7177908fce",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=27",
+   "jp": "＠Ｍは\\n＠·11·を{1A}天高くかかげた{1B}\\nすると…",
+   "jp_show": "@Mは\\n@[11]を 天高くかかげた \\nすると…",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_00f53f9f2fd1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=30",
+   "jp": "モンビット族の\\n平和の神の{1A}神殿が\\n現われた",
+   "jp_show": "モンビット族の\\n平和の神の 神殿が\\n現われた",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_cc13d4949670",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=57",
+   "jp": "神殿より\\n平和の神の声が\\n聞こえてきた{1B}\\n",
+   "jp_show": "神殿より\\n平和の神の声が\\n聞こえてきた \\n",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_b780275ea329",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=1",
+   "jp": "さあ{1A}来たれ{1B}\\n{1A}我が神殿へ{1A}入るがよい{1B}\\n{1A}",
+   "jp_show": "さあ 来たれ \\n 我が神殿へ 入るがよい \\n",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_b1ef19575290",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "家の扉は{1A}閉まっているようだ\\n中にはいることは{1A}できない",
+   "jp_show": "家の扉は 閉まっているようだ\\n中にはいることは できない",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_f94825968730",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "なんと{1B}\\n家は{1A}化け物だった{1B}\\n{1A}",
+   "jp_show": "なんと \\n家は 化け物だった \\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_f7d3900978db",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "なんと\\n＠·11·が\\nはえている",
+   "jp_show": "なんと\\n@[11]が\\nはえている",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_aaea21198635",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "家の中に{1A}人の気配を感じた{1B}\\nしかし{1A}中に入ることは{1A}できない",
+   "jp_show": "家の中に 人の気配を感じた \\nしかし 中に入ることは できない",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_3b0d352113c0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=72",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\n砂漠に生きる生命の木から\\nやさしい波動を{1A}感じた\\n明日を生きる力が{1A}湧いてきた",
+   "jp_show": "@[10]は\\n念波を使った \\n \\n砂漠に生きる生命の木から\\nやさしい波動を 感じた\\n明日を生きる力が 湧いてきた",
+   "legacy_len": 93
+  }
+ ]
+}

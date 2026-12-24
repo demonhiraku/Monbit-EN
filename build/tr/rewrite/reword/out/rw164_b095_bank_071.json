@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw164_b095_bank_071",
+ "fingerprint": "30131d21e72a4f08",
+ "units": {
+  "u_c9586a90f57f": {
+   "old": "Tell the man behind the pond\\n you heard it from me.",
+   "new": "Tell the man behind the pond\\n I told you.",
+   "round": 1
+  },
+  "u_04ccad963650": {
+   "old": "Yes, thank you kindly.\\n So, what shall we wash for you?",
+   "new": "Yes, thank you kindly.\\n So, what can we wash?",
+   "round": 1
+  },
+  "u_726e69b312d3": {
+   "old": "By the way, customer,\\n is there anything else to wash?",
+   "new": "Say, customer,\\n got anything else to wash?",
+   "round": 2
+  },
+  "u_a2d56baef489": {
+   "old": "Welcome.\\n We're a washing shop, we are.\\n We wash anything to a sparkle.",
+   "new": "Welcome.\\n We're a washing shop.\\n We wash anything to a shine.",
+   "round": 2
+  },
+  "u_3298e4004caf": {
+   "old": "Is that so?\\n Well then, come again\\n if you need anything.",
+   "new": "I see.\\n Come back again\\n if you need anything.",
+   "round": 2
+  },
+  "u_29a9c26e70f5": {
+   "old": "I'm terribly sorry.\\n That item is paper, so\\n we can't wash it.",
+   "new": "Sorry, but that item's\\n paper, so we can't wash it.",
+   "round": 2
+  },
+  "u_a89fbfd1b7f2": {
+   "old": "Thanks to you, all our curses are lifted\\n and we live in good health.\\n Thank you so very much.\\n{1E}Shameless as it is, I have a request\\n from everyone - no, from all the world's people.\\n{1E}Could you defeat Evil King Baab?\\n He holds the Stone Idol.\\n Without it, the water stays polluted...\\n{1E}In the Sea of Death, crossing the sea\\n and continuing your journey\\n will be hard for you too.\\n{1E}Actually, I secretly made a hidden path\\n to Baab's tower island in the lake.\\n{1E}Tell the man behind the pond where\\n Seidon's child is that you heard it from me.\\n{1E}Evil King Baab is already a poisonous,\\n very terrifying fellow.\\n Please go well equipped.",
+   "new": "Thanks to you, all curses are gone\\nand we are in good health.\\nThank you so much.\\n{1E}Shamelessly, I ask a favor\\nfrom everyone - no, all the world's people.\\n{1E}Can you beat Evil King Baab?\\nHe has the Idol.\\nWithout it, water stays polluted...\\n{1E}In the Sea of Death, crossing\\nand continuing your journey\\nwill be hard for you too.\\n{1E}In fact, I secretly made a hidden path\\nto Baab's tower island in the lake.\\n{1E}Tell the man behind the pond where\\nSeidon's child is, as I told you.\\n{1E}Evil King Baab is now poisonous\\nand very terrifying.\\nPlease gear up well.",
+   "round": 2
+  },
+  "u_8c1a417e14d1": {
+   "old": "Welcome.\\n We're a washing shop, we are.\\n ...Or so I'd say, but we're in trouble.\\n{1E}It's a new business I finally started, but\\n with dirty water we can't wash a thing.\\n Won't the water ever get clean?",
+   "new": "Welcome.\\nWe're a wash shop, see.\\nI said so, but we're stuck.\\n{1E}I finally began a new trade, but\\ndirty water can't wash dishes.\\nMight the water run clean?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

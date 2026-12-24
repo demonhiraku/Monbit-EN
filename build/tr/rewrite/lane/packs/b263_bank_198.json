@@ -1,0 +1,27 @@
+{
+ "batch_id": "b263_bank_198",
+ "scene": "bank_198",
+ "prev": [],
+ "next": [],
+ "names": "エーデン = Eden",
+ "rows": [
+  {
+   "unit_id": "u_f3c59569caaa",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=17",
+   "jp": "{1A}{1A}{1A}{1A}〜{1A}真珠の城{1A}〜",
+   "jp_show": "〜 真珠の城 〜",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_46a2612d6a1f",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=17",
+   "jp": "{1A}{1A}{1A}{1A}〜{1A}エーデンの町{1A}〜",
+   "jp_show": "〜 エーデンの町 〜",
+   "legacy_len": 25
+  }
+ ]
+}

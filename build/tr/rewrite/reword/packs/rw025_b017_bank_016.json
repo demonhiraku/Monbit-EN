@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw025_b017_bank_016",
+ "source_batch": "b017_bank_016",
+ "scene": "bank_016",
+ "names": "アルゴール = Algoll; 邪王バーブ = Baab; バーマ = Bama; ブラキール = Brakeel; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; ゴーザミック = Gozamic; オオツノシシ = Great Boar; ギャダ = Gyada; マグーダ = Maguda; クインアント = Quinant; 邪王レッダ = Redda; 影の戦士 = Shadow; 怪しい男 = ShadyGuy; シーバ = Sheeba; モンビット族 = Monbit",
+ "fingerprint": "e6780b2b363edcc7",
+ "rows": [
+  {
+   "unit_id": "u_5f24572dfb1f",
+   "class": "markerless-plain",
+   "jp": "邪王レッダは\\n戦いの{1A}かまえをとった",
+   "jp_show": "邪王レッダは\\n戦いの かまえをとった",
+   "old_en": "Evil King Redda took a battle stance.",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "24",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  },
+  {
+   "unit_id": "u_1a136d43f007",
+   "class": "markerless-plain",
+   "jp": "邪王バーブは\\n戦いの{1A}かまえをとった",
+   "jp_show": "邪王バーブは\\n戦いの かまえをとった",
+   "old_en": "Evil King Baab took a battle stance.",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "24",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  },
+  {
+   "unit_id": "u_bb76aacc73bd",
+   "class": "markerless-plain",
+   "jp": "シーバは\\n戦いの{1A}かまえをとった",
+   "jp_show": "シーバは\\n戦いの かまえをとった",
+   "old_en": "Sheeba took a battle stance.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "19",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "139",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_f89daf09b0fe",
+   "class": "markerless-plain",
+   "jp": "邪王ブールは\\n戦いの{1A}かまえをとった",
+   "jp_show": "邪王ブールは\\n戦いの かまえをとった",
+   "old_en": "Evil King Buul took a battle stance.",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "24",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  },
+  {
+   "unit_id": "u_9a5ccf76b2db",
+   "class": "dialogue",
+   "jp": "グオッホッホッ{1B}\\n{1A}たあいも無い……\\n{1A}グオッホッホッホッ{1B}",
+   "jp_show": "グオッホッホッ \\n たあいも無い……\\n グオッホッホッホッ",
+   "old_en": "Guoh hoh hoh! \\n How dull... \\n Guoh hoh hoh hoh!",
+   "constraints": "max_slot=33;lines<=1",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "39",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=1"
+   }
+  }
+ ]
+}

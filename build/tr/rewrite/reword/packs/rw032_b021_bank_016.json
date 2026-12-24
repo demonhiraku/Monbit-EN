@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw032_b021_bank_016",
+ "source_batch": "b021_bank_016",
+ "scene": "bank_016",
+ "names": "バンガー = Banger; 邪王ビング = Bing; 邪黒竜 = BlkDrg; 邪王ブール = Buul; デムンガ = Demunga; 邪帝ギール = Gheel; アイスバク = Icebak; クグツーバ = Kugutuba; メガデムンガ = Mega Demunga; オンアダ = Onada; プテラード = Pterad; サトリメス = Satrimes; シーラミック = Sheeramic; クモ魔道 = Spider; オーロラの鏡 = Aurora Mirror (short: Aurora); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "741b4fa494df1919",
+ "rows": [
+  {
+   "unit_id": "u_bed1ec640330",
+   "class": "dialogue",
+   "jp": "へっへへへ\\n{1A}あつしの実力が\\n{1A}わかったかい{1B}",
+   "jp_show": "へっへへへ\\n あつしの実力が\\n わかったかい",
+   "old_en": "Heh heh heh.\\n Now you know\\n my true power!",
+   "constraints": "max_slot=25;lines<=1",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "27",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "135",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5d61e60c5b53",
+   "class": "dialogue",
+   "jp": "ふふふふ\\n{1A}無念であったな\\n{1A}せめて{1A}あの世にて\\n{1E}この{1A}シーラミックに\\n{1A}倒されたことを\\n{1A}じまんするがいい{1B}",
+   "jp_show": "ふふふふ\\n 無念であったな\\n せめて あの世にて\\n{1E}この シーラミックに\\n 倒されたことを\\n じまんするがいい",
+   "old_en": "Fufufu.\\n How regrettable.\\n At least, in the next world,\\n{1E}boast that you were\\n slain by this Sheeramic!",
+   "constraints": "max_slot=60;lines<=1",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "65",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_659c0ea098be",
+   "class": "dialogue",
+   "jp": "うひひひひ\\n{1A}おいしそうだこと\\n{1A}さあて……",
+   "jp_show": "うひひひひ\\n おいしそうだこと\\n さあて……",
+   "old_en": "Uhihihihi.\\n You look delicious.\\n Now then...",
+   "constraints": "max_slot=24;lines<=3",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "26",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "98",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24;jp_lines=3"
+   }
+  }
+ ]
+}

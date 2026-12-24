@@ -1,0 +1,34 @@
+{
+ "batch_id": "r216_b216_bank_046",
+ "names": "邪王エロー = Ero",
+ "rows": [
+  {
+   "unit_id": "u_66210af76f0f",
+   "class": "dialogue",
+   "jp": "お{1B}{1A}なんだ{1A}おまえは？\\n{1A}どこから入った{1B}\\n{1A}",
+   "jp_show": "お なんだ おまえは？\\n どこから入った \\n",
+   "en": "Oh, who are you?\\nWhere did you get in?"
+  },
+  {
+   "unit_id": "u_9f433550e3c7",
+   "class": "fullscan-candidate",
+   "jp": "＠·10·は\\n念波を使った{1B}",
+   "jp_show": "@[10]は\\n念波を使った",
+   "en": "@[10] used Psi."
+  },
+  {
+   "unit_id": "u_f04e7d8fdaa8",
+   "class": "dialogue",
+   "jp": "ここは{1A}エロー様の部屋へ通じる\\n{1A}暗闇の間だぜ…おや？{1A}よく見たら\\n{1A}なんだおまえ{1B}{1A}怪しい奴だな{1B}",
+   "jp_show": "ここは エロー様の部屋へ通じる\\n 暗闇の間だぜ…おや？ よく見たら\\n なんだおまえ 怪しい奴だな",
+   "en": "This is the Dark Room leading to Lord Ero's chamber... Oh? Up close, you look suspicious."
+  },
+  {
+   "unit_id": "u_9f7cd1b9c6aa",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n毒を{1A}はいた{1B}",
+   "jp_show": "@[10]は\\n毒を はいた",
+   "en": "@[10]\\nspat poison"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw345_b199_bank_170",
+ "source_batch": "b199_bank_170",
+ "scene": "bank_170",
+ "names": "邪帝ギール = Gheel; カウガウ = Kaugau; 進化のコケ = Evolution Moss (short: EvoMoss); デタスカ = Detaska (short: Detask); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "0add2ef2b6072604",
+ "rows": [
+  {
+   "unit_id": "u_843ad5a1a4ee",
+   "class": "dialogue",
+   "jp": "そうかい{1A}そんならいいけどモォ\\n{1A}ぼくが{1A}しゃべれるのはモォ\\n{1A}ぜーったい{1A}ないしょだモォー{1B}",
+   "jp_show": "そうかい そんならいいけどモォ\\n ぼくが しゃべれるのはモォ\\n ぜーったい ないしょだモォー",
+   "old_en": "Is that so? Then that's fine, moo.\\nThe fact that I can talk, moo,\\nis absolutely a secret, moo!",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "61",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "batch_id": "r010_b010_bank_016",
+ "names": "ゴーザミック = Gozamic; ドーラの実 = Dora Fruit (short: DoraFruit); ガラス = Glass; ロールック = Rolook; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_d5449eae4a27",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ふっかつのほしずな）\\n不幸にして{1A}死んでしまった仲間を\\n完全な体で復活させられる{1A}魔法の砂",
+   "jp_show": "@[10]（ふっかつのほしずな）\\n不幸にして 死んでしまった仲間を\\n完全な体で復活させられる 魔法の砂",
+   "en": "Revival Sand\\nMagic sand that fully revives a fallen comrade."
+  },
+  {
+   "unit_id": "u_2e481d8e2d20",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ふっかつのぞう）\\n不幸にして{1A}全滅してしまった時\\n戦いの後{1A}全員を完全な体に復活",
+   "jp_show": "@[10]（ふっかつのぞう）\\n不幸にして 全滅してしまった時\\n戦いの後 全員を完全な体に復活",
+   "en": "Revival Idol\\nIf all fall, it fully revives everyone after the battle."
+  },
+  {
+   "unit_id": "u_c60ce195a580",
+   "class": "markerless-plain",
+   "jp": "＠·10·（よごれたどれす）\\nうす汚れた{1A}古そうなドレス",
+   "jp_show": "@[10]（よごれたどれす）\\nうす汚れた 古そうなドレス",
+   "en": "Dirty Dress\\nA soiled, aged dress."
+  },
+  {
+   "unit_id": "u_38c879a2a1fa",
+   "class": "markerless-plain",
+   "jp": "＠·10·（よごれたほうせき）\\nうす汚れた{1A}輝きのない宝石",
+   "jp_show": "@[10]（よごれたほうせき）\\nうす汚れた 輝きのない宝石",
+   "en": "Dirty Gem\\nA dull, slightly grimy gem."
+  },
+  {
+   "unit_id": "u_fb45f446ed38",
+   "class": "markerless-plain",
+   "jp": "＠·10·（きのにんぎょう）\\n自分の身がわりに{1A}攻撃を受ける\\n堅い木でできた{1A}魔法の人形",
+   "jp_show": "@[10]（きのにんぎょう）\\n自分の身がわりに 攻撃を受ける\\n堅い木でできた 魔法の人形",
+   "en": "Wood Doll\\nMagic hardwood doll. Takes\\nan attack in your place."
+  },
+  {
+   "unit_id": "u_923da80b3c94",
+   "class": "markerless-plain",
+   "jp": "＠·10·（こおりのてんと）\\n雪原なら{1A}どこにでも張れる{1A}魔法の\\nテントで{1A}泊まるとＨＰとＭＰが回復",
+   "jp_show": "@[10]（こおりのてんと）\\n雪原なら どこにでも張れる 魔法の\\nテントで 泊まるとＨＰとＭＰが回復",
+   "en": "Ice Tent\\nMagic tent for snowfields.\\nRest restores HP and MP."
+  },
+  {
+   "unit_id": "u_e939c9a2ab7f",
+   "class": "markerless-plain",
+   "jp": "＠·10·（じんかのらんぷ）\\n炎のカベを作り出し{1A}猛吹雪を防ぐと\\n伝えられる{1A}ふしぎなランプ",
+   "jp_show": "@[10]（じんかのらんぷ）\\n炎のカベを作り出し 猛吹雪を防ぐと\\n伝えられる ふしぎなランプ",
+   "en": "Holy Fire Lamp\\nOdd lamp. Its wall of fire is\\nsaid to block blizzards."
+  },
+  {
+   "unit_id": "u_7b40d502be04",
+   "class": "markerless-plain",
+   "jp": "＠·10·（うつくしいどれす）\\n細かいししゅうが{1A}施された\\nきらびやかなドレス",
+   "jp_show": "@[10]（うつくしいどれす）\\n細かいししゅうが 施された\\nきらびやかなドレス",
+   "en": "Pretty Dress\\nA gorgeous dress with fine stitching."
+  },
+  {
+   "unit_id": "u_2b80bb52beec",
+   "class": "markerless-plain",
+   "jp": "＠·10·（どらごなっつ）\\nドーラの実よりも{1A}強力な実",
+   "jp_show": "@[10]（どらごなっつ）\\nドーラの実よりも 強力な実",
+   "en": "Dragon Nuts\\nStronger than Dora Fruit."
+  },
+  {
+   "unit_id": "u_ea1612fa57b8",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ろうやのかぎ）\\nゴーザミックが住む塔の\\n牢屋を開ける{1A}カギ",
+   "jp_show": "@[10]（ろうやのかぎ）\\nゴーザミックが住む塔の\\n牢屋を開ける カギ",
+   "en": "Jail Key\\nOpens the jail in Gozamic's tower."
+  },
+  {
+   "unit_id": "u_25ae67fc5e86",
+   "class": "markerless-plain",
+   "jp": "＠·10·（てんしのや）\\n遠い敵に使うと{1A}矢の当った魔物が\\n混乱する",
+   "jp_show": "@[10]（てんしのや）\\n遠い敵に使うと 矢の当った魔物が\\n混乱する",
+   "en": "Angel Arrow\\nShot from afar, it dazes\\nthe monster it hits."
+  },
+  {
+   "unit_id": "u_6ce2ca7aaea5",
+   "class": "markerless-plain",
+   "jp": "＠·10·（がらす）\\n宝石に見せかけた\\nガラスの細工品",
+   "jp_show": "@[10]（がらす）\\n宝石に見せかけた\\nガラスの細工品",
+   "en": "Glass\\nA glass trinket posing as a gem."
+  },
+  {
+   "unit_id": "u_3bd244a0cd18",
+   "class": "markerless-plain",
+   "jp": "＠·10·（こわれたやかん）\\n穴のあいた{1A}つぶれたヤカン",
+   "jp_show": "@[10]（こわれたやかん）\\n穴のあいた つぶれたヤカン",
+   "en": "Broken Kettle\\nDented and full of holes."
+  },
+  {
+   "unit_id": "u_fff8fbabcc53",
+   "class": "markerless-plain",
+   "jp": "＠·10·（あたりけん）\\nレース場で{1A}宝箱選びのできる券",
+   "jp_show": "@[10]（あたりけん）\\nレース場で 宝箱選びのできる券",
+   "en": "Winning Ticket\\nPick a chest at the track."
+  },
+  {
+   "unit_id": "u_25b3f8519d9c",
+   "class": "markerless-plain",
+   "jp": "＠·10·（とらわれのつぼ）\\nロールックの町の人々が{1A}呪いで\\n封じ込められてるという{1A}邪悪のツボ",
+   "jp_show": "@[10]（とらわれのつぼ）\\nロールックの町の人々が 呪いで\\n封じ込められてるという 邪悪のツボ",
+   "en": "Trapped Jar\\nAn evil jar that traps Rolook's people in a curse."
+  },
+  {
+   "unit_id": "u_f173a9288116",
+   "class": "markerless-plain",
+   "jp": "＠·10·（むしめがね）\\n凸レンズで作った{1A}拡大鏡\\n小さな物を{1A}大きくして見る道具",
+   "jp_show": "@[10]（むしめがね）\\n凸レンズで作った 拡大鏡\\n小さな物を 大きくして見る道具",
+   "en": "Magnifying Glass\\nA convex lens for enlarging\\nsmall things to see."
+  },
+  {
+   "unit_id": "u_64e61d827494",
+   "class": "markerless-plain",
+   "jp": "＠·10·（はれつきのこ）\\n邪悪の軍団に投げつけると{1A}破裂し\\nダメージを与えられる",
+   "jp_show": "@[10]（はれつきのこ）\\n邪悪の軍団に投げつけると 破裂し\\nダメージを与えられる",
+   "en": "Burst Shroom\\nThrown at the evil army, it bursts and\\ndeals damage."
+  },
+  {
+   "unit_id": "u_79aeb8025ce6",
+   "class": "markerless-plain",
+   "jp": "＠·10·（はじゃのやじり）\\n邪悪の者が張った{1A}結界を\\n打ち破る力を秘めた{1A}聖なる矢じり",
+   "jp_show": "@[10]（はじゃのやじり）\\n邪悪の者が張った 結界を\\n打ち破る力を秘めた 聖なる矢じり",
+   "en": "Anti-Evil Arrowhead\\nHoly arrowhead that breaks the evil one's barrier."
+  },
+  {
+   "unit_id": "u_3282afc61f4c",
+   "class": "markerless-plain",
+   "jp": "＠·10·（やわらかこ）\\nトゲをぬくために用いる\\n効果ばつ群の{1A}なんこう",
+   "jp_show": "@[10]（やわらかこ）\\nトゲをぬくために用いる\\n効果ばつ群の なんこう",
+   "en": "Soft Powder\\nA very effective salve for pulling out thorns."
+  },
+  {
+   "unit_id": "u_03712962daa9",
+   "class": "markerless-plain",
+   "jp": "＠·10·（おーろらのかがみ）\\nマリネオ魔法に{1A}かかった仲間を\\n正気にもどす力を持つ{1A}聖なる鏡",
+   "jp_show": "@[10]（おーろらのかがみ）\\nマリネオ魔法に かかった仲間を\\n正気にもどす力を持つ 聖なる鏡",
+   "en": "Aurora Mirror\\nSacred mirror. Cures allies\\ncrazed by Marineo magic."
+  },
+  {
+   "unit_id": "u_1db92e045322",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ぼろいかさ）\\n穴のあいた{1A}ボロボロのカサ",
+   "jp_show": "@[10]（ぼろいかさ）\\n穴のあいた ボロボロのカサ",
+   "en": "Old Umbrella\\nRagged and full of holes."
+  },
+  {
+   "unit_id": "u_8a141635f9a6",
+   "class": "markerless-plain",
+   "jp": "＠·10·（せいなるげんせき）\\nモンビット族に伝わる{1A}神秘的な鉱石\\n武器に加工すると{1A}破邪の力が備わる",
+   "jp_show": "@[10]（せいなるげんせき）\\nモンビット族に伝わる 神秘的な鉱石\\n武器に加工すると 破邪の力が備わる",
+   "en": "Holy Ore\\nMystic ore of the Monbit. As a weapon, it banishes evil."
+  }
+ ]
+}

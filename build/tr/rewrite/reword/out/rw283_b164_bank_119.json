@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw283_b164_bank_119",
+ "fingerprint": "410603403d18bc44",
+ "units": {
+  "u_9f6a3fac5f13": {
+   "old": "@M, thank you so much for the fine name.\\n Please visit @M Town again.",
+   "new": "@M, thank you so much for the fine name.\\n Do visit @M Town again.",
+   "round": 1
+  },
+  "u_c6a54267aea3": {
+   "old": "I'm the mayor of @M Town.\\n Everyone seems to have taken\\n quite a liking to the new name.",
+   "new": "I'm the mayor of @M Town.\\n Everyone seems to really like\\n the new name.",
+   "round": 1
+  },
+  "u_28e87ee89110": {
+   "old": "The town's finally rebuilt,\\n and I never want to see\\n anything like that again.",
+   "new": "The town's back, and I\\n don't want to face that\\n again, I say.",
+   "round": 2
+  },
+  "u_7fff8c5355a9": {
+   "old": "Besides, the people still seem\\n to be afraid of the shadow of evil,\\n so...",
+   "new": "And folks still fear\\n evil's shadow there,\\n so...",
+   "round": 2
+  },
+  "u_94ce8650110c": {
+   "old": "I was thinking we should just\\n change the town's name to one\\n with good fortune... Huh?",
+   "new": "I was thinking we should just\\n rename the town to something\\n lucky... Huh?",
+   "round": 2
+  },
+  "u_e6abeadedfd2": {
+   "old": "The Monbit ruins are up in the mountains,\\n and they're too high to reach.\\n You'd have to fly to get in.",
+   "new": "Monbit ruins sit high in the hills,\\n too high to enter.\\n You must fly in.",
+   "round": 2
+  },
+  "u_e3fb962946b4": {
+   "old": "Before, at Tark Village by the lake south of the shrine,\\n I heard the legend of Baschi, the bow maker.",
+   "new": "By the shrine's south lake in Tark Village,\\nI once heard bowmaker Baschi's legend.",
+   "round": 2
+  },
+  "u_934c2fc0d7cb": {
+   "old": "I'm the mayor of Banir Town.\\n I was deep in thought.\\n{1E}The town's finally rebuilt,\\n and I never want to see\\n anything like that again.\\n{1E}Besides, the people still seem\\n to be afraid of the shadow of evil,\\n so...\\n{1E}I was thinking we should just\\n change the town's name to one\\n with good fortune.\\n{1E}But I can't think of a good name.\\n Whew... I'm at a loss.",
+   "new": "I'm Banir Town's mayor.\\n I was deep in thought.\\n{1E}The town's finally rebuilt,\\n and I never want to see\\n that again.\\n{1E}Besides, the people still seem\\n afraid of the shadow of evil,\\n so...\\n{1E}I was thinking we should just\\n rename the town to one\\n with good fortune.\\n{1E}But no good name comes to mind.\\n Whew... I'm at a loss.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

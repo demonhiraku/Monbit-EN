@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw120_b072_bank_054",
+ "source_batch": "b072_bank_054",
+ "scene": "bank_054",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 邪帝ギール = Gheel; ドラシンの草 = Drashin Herb (short: Drashin); 鉄の盾 = Iron Shield (short: IronSH); ナーナ = Naana; トモホン = Tomohon",
+ "fingerprint": "2c3238c4dd737259",
+ "rows": [
+  {
+   "unit_id": "u_3feb4ee86d78",
+   "class": "dialogue",
+   "jp": "ま{1A}まあ{1B}{1A}夢のようですわ{1B}\\n{1A}＠Ｍさん{1B}{1A}よく会いに…\\n{1A}ナーナ{1A}うれしいっ{1B}{1A}チュッ{1B}\\n＠Ｍは\\n少し{1A}元気が出たような気がした{1B}\\n{1A}",
+   "jp_show": "ま まあ 夢のようですわ \\n @Mさん よく会いに…\\n ナーナ うれしいっ チュッ \\n@Mは\\n少し 元気が出たような気がした \\n",
+   "old_en": "My, my... It's like a dream. \\n@M, how nice of you to come see me...\\nNaana is so happy! *smooch*\\n@M felt a little better somehow.",
+   "constraints": "max_slot=80;lines<=6",
+   "fit": {
+    "src": "80",
+    "enc_bytes": "92",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=80;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_28f276f20e5a",
+   "class": "dialogue",
+   "jp": "ナーナは{1A}いつも{1A}いつまでも\\n{1A}＠Ｍさんの{1A}無事を祈ってます\\n{1A}また会えたら{1A}うれしいな{1B}",
+   "jp_show": "ナーナは いつも いつまでも\\n @Mさんの 無事を祈ってます\\n また会えたら うれしいな",
+   "old_en": "Naana will always, forever\\npray for @M's safety.\\nI'd be so happy to meet again.",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "56",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0b20e6828ed9",
+   "class": "dialogue",
+   "jp": "ええっ{1B}？{1A}うそおっ…\\n{1A}あなた{1A}私の夢に出てくる\\n{1A}すてきな王子さまに{1A}そっくり{1B}",
+   "jp_show": "ええっ ？ うそおっ…\\n あなた 私の夢に出てくる\\n すてきな王子さまに そっくり",
+   "old_en": "Huh? No way...\\nYou look just like the wonderful\\nprince who appears in my dreams.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "53",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f4db0c0cc201",
+   "class": "dialogue",
+   "jp": "あ…{1A}ごめんなさい{1A}私ナーナです\\n{1A}それにしても{1A}びっくりだわぁ\\n{1A}夢じゃないのね{1A}ドキドキ…\\n{1E}見れば{1A}旅のお方のようですが\\n{1A}ああ{1A}どうしよう…{1A}ドキドキ…\\n{1A}また会えたら{1A}うれしいなっ{1B}\\n{1E}私の名は{1A}ナーナ\\n{1A}忘れないでね\\n{1A}旅のご無事を{1A}祈ってるわ{1B}",
+   "jp_show": "あ… ごめんなさい 私ナーナです\\n それにしても びっくりだわぁ\\n 夢じゃないのね ドキドキ…\\n{1E}見れば 旅のお方のようですが\\n ああ どうしよう… ドキドキ…\\n また会えたら うれしいなっ \\n{1E}私の名は ナーナ\\n 忘れないでね\\n 旅のご無事を 祈ってるわ",
+   "old_en": "Ah... I'm sorry. I'm Naana.\\nStill, what a surprise!\\nSo it wasn't a dream... my heart's pounding...\\n{1E}I see you're a traveler.\\nOh, what should I do... my heart's pounding...\\nI'd be so happy to meet again.\\n{1E}My name is Naana.\\nDon't forget it.\\nI'll pray for your safe travels.",
+   "constraints": "max_slot=146;lines<=1",
+   "fit": {
+    "src": "146",
+    "enc_bytes": "181",
+    "overflow_bytes": "35",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=146;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_27f911dfacb6",
+   "class": "dialogue",
+   "jp": "邪悪なやつらが{1A}入って来れんよう\\n{1A}村に{1A}がっちり囲いを作ったのさ{1B}\\n{1A}どうだい{1A}カッコイーだろ{1B}\\n{1E}……おんや？\\n{1A}うけていただけないと\\n{1A}わし{1A}とっても悲しいんですけど…",
+   "jp_show": "邪悪なやつらが 入って来れんよう\\n 村に がっちり囲いを作ったのさ \\n どうだい カッコイーだろ \\n{1E}……おんや？\\n うけていただけないと\\n わし とっても悲しいんですけど…",
+   "old_en": "I built a sturdy fence around the village\\nso those evil ones can't get in.\\nWell? Pretty cool, huh?\\n{1E}...Oh?\\nIf you won't take it,\\nI'll be ever so sad...",
+   "constraints": "max_slot=98;lines<=6",
+   "fit": {
+    "src": "98",
+    "enc_bytes": "102",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=98;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_1466530e6aa3",
+   "class": "dialogue",
+   "jp": "この村に{1A}橋がかかったのは\\n{1A}＠Ｍさん達のおかげですわ{1B}",
+   "jp_show": "この村に 橋がかかったのは\\n @Mさん達のおかげですわ",
+   "old_en": "It's thanks to @M and the others\\nthat a bridge was built to this village.",
+   "constraints": "max_slot=33;lines<=2",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "48",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=33;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_fceac7010fa2",
+   "class": "dialogue",
+   "jp": "おお{1A}あなた達が{1A}邪王バーブを{1B}\\n{1A}なんと{1A}たのもしいお方達だ{1B}\\n{1A}しかし{1A}旅にゆだんは禁物ですぞ",
+   "jp_show": "おお あなた達が 邪王バーブを \\n なんと たのもしいお方達だ \\n しかし 旅にゆだんは禁物ですぞ",
+   "old_en": "Oh, you're the ones who defeated\\nEvil King Baab! How dependable.\\nBut never let your guard down on a journey.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "78",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4f24949bb97b",
+   "class": "dialogue",
+   "jp": "邪帝ギールには{1A}すごい部下が\\n{1A}たくさんいると{1A}聞いてますからな\\n{1A}くれぐれも{1A}お気をつけて{1B}",
+   "jp_show": "邪帝ギールには すごい部下が\\n たくさんいると 聞いてますからな\\n くれぐれも お気をつけて",
+   "old_en": "I hear Evil Emperor Gheel has many\\nformidable subordinates.\\nPlease do take the utmost care.",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "61",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  }
+ ]
+}

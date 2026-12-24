@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw030_b020_bank_016",
+ "fingerprint": "bebfc713dfd903f9",
+ "units": {
+  "u_04fb6cb60347": {
+   "old": "Defeated Kugutuba.",
+   "new": "Kugutuba down.",
+   "round": 1
+  },
+  "u_80ed25d39ee9": {
+   "old": "Gyaaah!\\n............\\nUgh... uuuugh!\\n{1E}Y-you lot...\\ns-such a thing...\\nD-damn... it...\\nDefeated Evil King Bing.",
+   "new": "Gyaaah!\\n............\\nUgh... uuuugh!\\n{1E}Y-you lot...\\ns-such a thing...\\nD-damn... it...\\nEvil King Bing defeated.",
+   "round": 1
+  },
+  "u_b3f45e955dfa": {
+   "old": "I'm really sorry, gya.\\nWon't you forgive me, gya?",
+   "new": "Sorry, gya.\\nForgive me, gya?",
+   "round": 2
+  },
+  "u_f29dae500ef2": {
+   "old": "Kupii.\\nAh, thank goodness.\\nI'm in your debt.",
+   "new": "Kupii.\\nOh, good.\\nI owe you one.",
+   "round": 2
+  },
+  "u_285f6fddb728": {
+   "old": "Ba-bah!\\nS-such a thing...\\nIt's a dream, it must be a dream!\\nDefeated Bakuda.",
+   "new": "Ba-bah!\\nS-such a thing...\\nIt's a dream, surely!\\nBakuda is beaten.",
+   "round": 2
+  },
+  "u_d2b340d8cdf0": {
+   "old": "Wh-why do you lot...\\nWhere did you get such power?\\nJust what is...\\n{1E}A heart that tries to save people,\\na heart that loves its comrades,\\nhas such power...\\n{1E}D-damn you, damn you!\\nI am Sheeramic, Knight of the Demon Sea!",
+   "new": "Wh-why do you...\\nWhere did you get such power?\\nWhat is...\\n{1E}A heart that saves people,\\na heart that loves comrades,\\nhas such power...\\n{1E}Curse you, curse you!\\nI'm Sheeramic, Demon Sea Knight!",
+   "round": 3
+  },
+  "u_1e6546366ecb": {
+   "old": "Even after saying all this,\\nit's no good, gya!",
+   "new": "I told you,\\nyet no, gya",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

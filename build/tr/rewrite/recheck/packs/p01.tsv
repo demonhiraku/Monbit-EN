@@ -1,0 +1,147 @@
+n	japanese	english
+1	旅の少年	Boy Traveler
+2	邪悪の者では{1A}ないようだね\n{1A}おどかさないで{1A}くれよぉ\n{1A}\n{1E}おれは\n{1A}カヤバシーって{1A}いうんだ\n{1A}\n{1E}見た通り{1A}リントンの町は\n{1A}邪悪の軍団に{1A}やられちまって\n{1A}残ったのは{1A}おれだけさ\n{1E}こんな所まで{1A}来るだなんて\n{1A}あんた{1A}勇気があるんだねえ\n{1A}それじゃあ…\n{1E}この{1A}＠·11·を{1A}持ってけよ\n{1A}村の宝として{1A}伝わってるのだが\n{1A}おれが持っていてもねえ\n{1E}邪悪の者らは\n{1A}これを{1A}奪いに来たらしいんだが…\n{1A}なぜかは{1A}おれも知らねんだ\n{1E}さあ{1A}＠·11·を\n{1A}持って行くがいいよ{1B}\n{1A}	You're not the evil one, are you?\n Don't scare me like that!\n \n{1E}My name is\n Kayabashi.\n \n{1E}As you can see, Linton town\n was destroyed by the evil army.\n I'm the only one left.\n{1E}Coming all the way here...\n You sure are brave.\n Well then...\n{1E}Take this @[11] with you.\n It's the village treasure,\n but it's no use to me.\n{1E}The evil ones\n came to steal it, it seems...\n but I don't know why either.
+3	わあ{1B}{1A}お姉ちゃん\n{1A}もしかして{1A}モンビットさん？\n{1A}お耳が{1A}すてきなのねー{1B}	Wow, big sister!\n Are you a Monbit?
+4	＠Ｄに乗り{1A}まい上がった	@D rode and soared.
+5	聖竜＠Ｄは\n大いなる翼を{1A}はばたかせた	Holy dragon @D\nbeat its huge wings.
+6	今は{1A}使えない	Unusable now.
+7	＠·10·は\nむだなことを{1A}してしまった	@[10]\ndid something useless.
+8	＠·10·の{1A}道具袋から\n＠·11·をすてた	Tossed @[11] from\n@[10]'s item bag.
+9	＠·11·が落ちていた	@[11] lay there.
+10	＠·10·の道具袋から\n＠·12·をすてた	Threw @[12] out of @[10]'s bag.
+11	＠·12·はすてることが\nできません	@[12] can't be discarded.
+12	ブタになってしまったので\n何も{1A}することが{1A}できない{1B}	You're a pig now,\nso you can do nothing.
+13	今は{1A}つかえない	Useless.
+14	＠·12·のＨＰが＠·13·回復した	@[12]'s HP rose by @[13].
+15	＠·12·の毒が消えた	@[12] is cured.
+16	＠·12·のＭＰが＠·13·回復した	@[12]'s MP rose by @[13].
+17	マスーラの効果が切れた	Masura's effect ended
+18	なんと{1B}{1A}＠Ｍは\n頭を打った{1A}ショックで\nその魔法を{1A}忘れてしまっている	The shock of @M hitting his head made him forget that magic.
+19	＠Ｍは\n王女の耳飾りを\nそっと{1A}耳に{1A}当ててみた…すると	@M softly put Princess's Earring to an ear... then
+20	＠Ｍの{1A}心の中に\n王女の声が{1A}聞こえてきた{1B}\n{1A}\n	The Princess's voice reached @M's heart.
+21	＠Ｍさま{1B}\n{1A}私は{1A}たましいとなろうとも\n{1A}いつも{1A}あなたのそばにいますわ{1B}	@M,\neven as a spirit,\nI will always be by your side.
+22	くすっ{1B}{1A}＠Ｍさま\n{1A}そんなこと{1A}なさらなくても\n{1A}私は{1A}こうして{1A}そばにいますわ{1B}	Hee hee, @M,\nyou do need to do that.\nI'm right here beside you.
+23	我がむすこ{1A}＠Ｍよ\nそなたに{1A}平和への望みを託し\n最後のドラゴンの卵を渡そう\n大神官だけが{1A}ドラゴンを育て\n友として導き{1A}その力を\nあやつることができるのだ\nだが{1A}ドラゴンの進化に必要な\n·15·つの印は{1A}邪帝ギールと\n·15·人の邪王に{1A}奪われてしまった\n·15·つの印は{1A}·15·つの大陸を象徴し\n邪王はそれをもって{1A}·15·つの大陸に\n君臨していよう\n＠Ｍよ{1A}まず·15·人の邪王を倒し\n·15·つの印をとり戻すのだ{1B}\n{1A}\nそして{1A}印に示された指示に従い\nドラゴンを進化させ{1A}その力にて\n邪帝ギールに挑むことだ{1B}\n頼んだぞ{1A}＠Ｍよ{1B}\nドラゴンと共に{1A}邪帝ギールを倒し\n世界に平和をとり戻すのだ{1B}{1B}	My son @M,\nI entrust peace's hope to you\nand give you the last DragonEgg.\nOnly the Great Priest can raise it,\nguide it as a friend and wield its power.\nBut [15] seals for dragon evolution\nwere stolen by Evil Emperor Gheel\nand [15] Evil Kings.\nThe [15] seals mean [15] continents,\nand Evil Kings rule [15] continents\nwith them.\n@M, first beat [15] Evil Kings\nand recover [15] seals.\nThen follow their guidance,\nevolve it, then with its power,\nchallenge Gheel.\nI trust you, @M.\nWith the dragon, beat Gheel\nand restore world peace.
+24	＠·12·のＨＰが{1A}＠·13·回復した	@[12]'s HP rose by @[13].
+25	＠·12·の体から{1A}毒が消えた	Poison left @[12]'s body.
+26	＠Ｄは{1A}まだ\nミルクしか{1A}飲めない	@D drinks just Milk.
+27	隠されし{1A}扉あり\n{1A}雨…星…太陽の順序を守りて\n{1A}重きもの{1A}のせるべし\n{1E}されば{1A}扉は開かれん{1B}\n{1A}おお{1A}神よ\n{1A}我を救いたまえ……タウリー	A hidden door is here.\nIn order: rain... star... sun,\nplace the heavy one on it.\n{1E}Then the door opens.\nO God, save me... Taury.
+28	＠·12·のＭＰが{1A}＠·13·回復した	@[12]'s MP rose by @[13].
+29	ロゾミグ今は{1A}つかえない	Rozomig is unusable
+30	印には{1A}古い文字がきざまれています\nどれを{1A}見ますか？	The seals bear old letters.\nWhich one will you view?
+31	この輪は{1A}モンビットの大神官の証\nモンビットの印を{1A}おさめる輪なり\n·15·大陸の象徴たる{1A}·15·つの印をもって\nモンビットの印は{1A}成されるものなり\n印の力は{1A}ドラゴンを導くものなり\n大神官の血をひきし者\n印の輪を持つとき{1A}それに呼応して\n北のほこらの{1A}扉は開かれよう	This ring proves the Monbit Great Priest. It bears the Monbit seal. The [15] lands' [15] seals form the Monbit seal. Its power guides the dragon. The Great Priest's blood heir, with the seal ring, will see the northern shrine's door open in reply.
+32	ユーアの印は{1A}ユーアランドの象徴\n天の恵たる{1A}光を守る神を\nあらわすものなり\nユーアの印の力を{1A}祭だんにて使う時\nドラゴンの卵は割れ{1A}その姿を\n地上に現わそう	Yua's seal means Yourland and the god who guards light, heaven's gift. At the altar, its power cracks the Dragon Egg; its form appears on earth.
+33	カリアの印は{1A}カリアランドの象徴\n緑の大地を守る神を\nあらわすものなり\n大神官が{1A}カリアの印の力を使う時\nベビードラゴンは{1A}進化し\nチャイルドドラゴンとなろう	Karia's seal, Karialand's sign,\nshows the god guarding its green earth.\nWhen the Great Priest uses its power,\nBaby Dragon becomes Child Dragon.
+34	シーアの印は{1A}シーアランドの象徴\n清らかなる水を守る神を\nあらわすものなり\n大神官が{1A}シーアの印の力を使う時\nチャイルドドラゴンは{1A}進化し\nシードラゴンとなろう	Shia's seal stands for Sealand,\nshowing the god who guards pure water.\nWhen the Great Priest uses its power,\nthe Child Dragon becomes\na Sea Dragon.
+35	アメリの印は{1A}アメリランドの象徴\n大自然の温もりを守る神を\nあらわすものなり\n大神官が{1A}アメリの印の力を使う時\nシードラゴンは{1A}進化し\nファイヤードラゴンとなろう	Ameri's seal stands for Amerirand and\nthe god guarding nature's warmth.\nWhen the Great Priest uses its power,\nSea Dragon evolves into Fire Dragon.
+36	む官が{1A}オースの印の力を使う時\nファイヤードラゴンは{1A}進化し\n大なる{1A}スカイドラゴンとなろう{1B}	When the Great Priest wields Aus's seal,\nthe Fire Dragon becomes\nthe great Sky Dragon.
+37	＠Ｍは\nモンビットの印の輪を\n天高く{1A}かかげた	@M held the Monbit seal ring\nhigh in the sky
+38	モンビットの印の輪に{1A}はめこまれた\nカリアの印は{1A}大地の恵みたる\n緑色の{1A}輝きにみちた	Karia's seal, in the Monbit seal ring,\nglowed green with the earth's blessing.
+39	カリアの印から\n緑色の光が{1A}ほとばしり\n＠Ｄを{1A}輝きに包んだ	Karia's seal shot green light,\nbathing @D in glow.
+40	今{1A}カリアの印の力で\n＠Ｄは{1A}チャイルドドラゴンに\n進化した{1B}\n＠Ｄは{1A}頭の角がのびた{1B}\n戦うことが{1A}できるようになった{1B}\n＠Ｄは{1A}ミルクを飲まなくなり\nドーラの実を{1A}与えることが\nできるようになった	By Karia's seal's power,\n@D evolved into a Child Dragon.\n@D's head horns grew longer.\nIt can now fight.\n@D no longer drinks Milk,\nand can now be fed Dora Fruit.
+41	モンビットの印の輪に{1A}はめこまれた\nシーアの印は{1A}清らかなる水の\n青き{1A}輝きにみちた	Shia's seal, in the Monbit seal ring,\nglowed blue with pure water's radiance.
+42	シーアの印から\n青き光が{1A}ほとばしり\n＠Ｄを{1A}輝きに包んだ	Shia's seal flared blue,\nwrapping @D in light.
+43	今{1A}シーアの印の力で\n＠Ｄは{1A}シードラゴンに\n進化した{1B}\n＠Ｄは{1A}水かきがはえた{1B}\n＠Ｍたちを乗せて\n泳ぐことが{1A}できるようになった{1B}\n＠Ｄの{1A}傷がいえた{1B}\n＠Ｄの体に{1A}力がみなぎった	By Shia's seal's power,\n@D became a Sea Dragon.\n@D grew webbing.\nIt can now carry @M and the rest\nand swim.\n@D's wounds healed.\nPower filled @D's body.
+44	モンビットの印の輪に{1A}はめこまれた\nアメリの印は{1A}大自然の温もりで\nオレンジ色の{1A}輝きにみちた	Ameri's seal, set in the ring of Monbit seals,\nglows orange with great nature's warmth.
+45	アメリの印から\nオレンジ色の光が{1A}ほとばしり\n＠Ｄを{1A}輝きに包んだ	Orange light bursts from Ameri's seal,\nand @D glows bright.
+46	今{1A}アメリの印の力で\n＠Ｄは{1A}ファイヤードラゴンに\n進化した{1B}\n＠Ｄは{1A}火炎をはくことが\nできるようになった{1B}\n＠Ｄの{1A}傷がいえた{1B}\n＠Ｄの体に{1A}力がみなぎった	By Ameri's seal's power,\n@D evolved into a Fire Dragon.\n@D can now breathe flames.\n@D's wounds healed.\nPower surges through @D's body.
+47	モンビットの印の輪に{1A}はめこまれた\nオースの印は{1A}人々を育む愛の力\nムラサキの{1A}輝きにみちた	Aus's seal, set in the Monbit seal ring,\nglows purple with love that nurtures people.
+48	オースの印から\nムラサキの光が{1A}ほとばしり\n＠Ｄを{1A}輝きに包んだ	Purple light bursts from Aus's seal,\nand @D glows.
+49	＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵·11·グループに{1A}·12··10·ポイント前後の\n＠·12·電撃の魔法	@[10]> MP cost @[11]\n@[12] Bolt magic, about [12][10] points\non an enemy [11] group
+50	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵·11·グループに{1A}·17··10·ポイント前後の\n＠·12·電撃の魔法	<@[10]> MP cost @[11]\n@[12] Lightning magic, about [17][10] points\nof damage to an enemy [11] group
+51	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵·11·グループに·11··12··10·ポイント前後の\n＠·12·電撃の魔法	<@[10]> MP cost @[11]\n@[12] Lightning magic: about [11][12][10] points\non an enemy [11] group
+52	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n行ったことのある{1A}村や町なら\n一瞬にして帰れる魔法	@[10] MP Cost @[11]\nMagic to instantly return to visited towns or villages.
+53	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近い敵·11·匹に{1A}·11··12··10·ポイント前後\n遠くの敵全員に{1A}·16··10·ポイント前後の\n＠·12·貫光の魔法	<@[10]> MP cost @[11]\n@[12] Piercing Light magic: about [11][12][10] points\non [11] nearby enemies, about [16][10] points\non all distant enemies
+54	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近い敵·11·匹に{1A}·11··19··10·ポイント前後\n遠くの敵全員に{1A}·19··15·ポイント前後の\n＠·12·貫光の魔法	<@[10]> MP cost @[11]\nAbout [11][19][10] points to [11] nearby enemies\nAbout [19][15] points to all distant enemies\n@[12] Piercing Light magic
+55	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近い敵·11·匹に{1A}·12··15··10·ポイント前後\n遠くの敵全員に{1A}·11··12··15·ポイント前後の\n＠·12·貫光の魔法	<@[10]> MP cost @[11]\nAbout [12][15][10] points to [11] nearby enemies\nAbout [11][12][15] points to all distant enemies\n@[12] piercing light magic
+56	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近くの全敵に{1A}·18··15·ポイント前後の\n＠·12·真空斬りの魔法	@[10] Costs MP @[11]\n@[12] Vacuum Slash magic: about [18][15]\npoints to all nearby foes
+57	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近くの全敵に{1A}·11··13··15·ポイント前後の\n＠·12·真空斬りの魔法	<@[10]> MP cost @[11]\nAbout [11][13][15] points to all nearby enemies\n@[12] vacuum slash magic
+58	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n遠くにいて{1A}近づく気配のない\n敵·11·匹を{1A}近くへおびき寄せる魔法	<@[10]> MP cost @[11]\nLures [11] distant enemies that show no sign of approaching closer to you
+59	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近くの全敵に{1A}·11··19··10·ポイント前後の\n＠·12·真空斬りの魔法	<@[10]> MP cost @[11]\nAbout [11][19][10] points to all nearby enemies\n@[12] vacuum slash magic
+60	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n戦いの間{1A}仲間·11·人の攻撃力を\n·12·倍に高める魔法	<@[10]> MP cost @[11]\nRaises the attack power of [11] party members to [12] times for the battle
+61	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n·11·人の体を{1A}光のミラーが包み{1A}敵の\n魔法攻撃をそのまま{1A}はね返す魔法	<@[10]> MP cost @[11]\nWraps [11] people in a mirror of light that reflects enemy magic attacks right back
+62	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵の魔法攻撃から{1A}仲間全員を守る\nシャボンを作り出す魔法	@[10] Costs @[11] MP.\nMagic that makes a bubble\nshielding all allies from enemy magic.
+63	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵の攻撃から{1A}仲間全員を守る\n見えない壁を{1A}作り出す魔法	@[10] Costs MP @[11]\nMagic that makes an unseen wall\nto shield all allies from attack
+64	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n戦いから{1A}確実に退却できる魔法\nしかし{1A}効かない敵もいるらしい	@[10] Costs MP @[11]\nMagic that always lets you flee battle,\nbut some foes resist it, I hear.
+65	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n効力の続く間は{1A}旅の途中にいる\n敵たちを{1A}出にくくさせる魔法	@[10] Costs MP @[11]\nWhile it lasts, this magic makes\nenemies less likely to appear.
+66	＠·10·（はすぶねのたね）\n池に投げ入れると{1A}舟になるという\nふしぎなハスの種	@[10]\nA curious lotus seed that becomes\na boat when tossed into a pond.
+67	＠·10·（どらごんのたまご）\nモンビット族の大神官だけが\nかえせるという{1A}伝説のドラゴンの卵	@[10]\nA legendary Dragon Egg that only\nthe Monbit Great Priest can hatch.
+68	＠·10·（みるく）\nベビードラゴンの{1A}食料にもなる\n牛の乳	@[10]\nCow's milk, also food for the Baby Dragon.
+69	＠·10·（せきぞう）\n古くから{1A}大地とそこに住む人々を\n守ると伝えられている{1A}守り神の石像	@[10]\nA guardian Stone Idol, long said to\nprotect the land and those who live there.
+70	＠·10·（ふーぷのわ）\n行ったことのある{1A}村や町へ\n瞬時に移動できる{1A}魔法の輪	@[10]\nA magic ring that instantly takes you\nto any village or town you have seen.
+71	＠·10·（どーらのみ）\nドラゴンに{1A}食べさせると\n性格や能力があがる{1A}聖なる木の実	@[10]\nA sacred nut that boosts a dragon's\npersonality and abilities if eaten.
+72	＠·10·（しびれのこな）\n魔物たちを{1A}シビレさせ\n攻撃力を下げる粉・近い敵たちに有効	@[10]\nPowder that numbs monsters and lowers\ntheir attack. Works on nearby foes.
+73	＠·10·（おしゃぶり）\nミルクよりも長くベビードラゴンの\n泣き虫を{1A}抑えられる道具	@[10]\nA tool that stops the Baby Dragon's\ncrying longer than Milk.
+74	＠·10·（つるのろーぷ）\n世界に一つしかない{1A}ふしぎな植物\n使うと{1A}つるがみるみる伸びる	@[10]\nThe world's only mysterious plant.\nIts vine stretches fast when used.
+75	＠·10·（かみきれ）\nバーマのいる{1A}洞くつの秘密が\n書かれている紙片	@[10]\nA paper scrap telling the secret of\nBama's cave.
+76	＠·10·（いせきのくすり）\nモンビット族に{1A}古くから伝わる\n秘伝の薬	@[10]\nA secret medicine long passed down\namong the Monbit.
+77	＠·10·（だんだのわ）\n塔の中や{1A}洞くつの奥深くから\n一瞬で地上へ脱出できる{1A}魔法の輪	@[10] (Dandan Ring)\nA magic ring that instantly lifts you from towers or deep caves.
+78	＠·10·（りゅうのうろこ）\n戦闘中使うと\n防御力が{1A}·12·倍にあがる	@[10] (Dragon Scale)\nIn battle, defense rises [12] times.
+79	＠·10·（りゅうのつめ）\n戦闘中使うと\nすばやさが{1A}·12·倍にあがる	@[10] (Dragon Claw)\nIn battle, agility rises [12]x.
+80	＠·10·（まねきのこな）\n魔物たちの好む{1A}香りを出す粉\n遠くの魔物を{1A}近くへ誘い寄せる	@[10] (Lure Powder)\nPowder with a scent monsters love. It draws far monsters near.
+81	＠·10·（どらしんのくさ）\n毒の沼の島にしか{1A}生えないという\nドラゴンの病気を治す{1A}薬草	@[10]Dragon Herb\nIt grows only on the poison bog isle; it heals dragon ills.
+82	＠·10·（じりょくのいし）\n金物を吸いつける力を持つ{1A}鉱石	@[10] (Magnet Stone)\nAn ore that draws metal to it.
+83	＠·10·（りゅうのきば）\n戦闘中使うと\n攻撃力が{1A}·12·倍にあがる	@[10] (Dragon Fang)\nIn battle, it boosts attack by [12] times.
+84	＠·10·（かなぐ）\n吊りカゴを動かすのに必要な{1A}フック	@[10] (Hook)\nA hook for moving the basket.
+85	＠·10·（よごれたいし）\nうす汚れた{1A}ゴツゴツの石コロ	@[10] (Dirty Stone)\nA grimy, rough rock.
+86	＠·10·（よごれたつぼ）\nうす汚れた{1A}古そうなツボ	@[10] (Dirty Pot)\nAn old, grimy pot.
+87	＠·10·（おうけのあかし）\nモンビット族の王家に\n代々伝わる紋章	@[10] (Royal Crest)\nA crest long held by Monbit royalty.
+88	＠·10·（ふーぷのたま）\n行ったことのある村や町へ\n瞬時に移動できる{1A}魔法の玉	@[10] Fupu Orb\nMagic Orb warps you at once to visited towns/villages.
+89	＠·10·（なっぷるだん）\n投げつけると{1A}破裂して\nダメージを与える	@[10] (Napalm Bomb)\nThrow it and it bursts to deal damage.
+90	＠·10·（だいや）\n美しく輝く{1A}高価な宝石	@[10] Diamond\nFair, shiny, dear gem.
+91	＠·10·（むらさきしんじゅ）\n世界の島のどこかに隠されてるという\n全部で·14·つしかない{1A}美しい真珠	@[10] (Purple Pearl)\nA lovely pearl hidden on an island. Only [14] exist in the world.
+92	＠·10·（まほんのみ）\n食べると{1A}ＭＰを全部回復できる\n魔法の実で{1A}·11·つしか持ち歩けない	@[10] (Magic Fruit)\nA magic fruit that restores all MP when eaten. You can carry only [11].
+93	＠·10·（かいしんのつの）\n女性の愛の心で海の渦を静めるという\n聖なる彫刻がほどこされた道具	@[10] (Sea God's Horn)\nA sacred-carved tool calms the sea's eddy by a woman's love.
+94	＠·10·（あいすぼんば）\n大きな氷山でも{1A}たちどころに\n砕いてしまうという{1A}魔法のハンマー	@[10] (Ice Bomber)\nA magic Hammer said to smash even a huge iceberg at once.
+95	＠·10·（きんのつぼ）\n純金製の{1A}高価なツボ	@[10] Gold Pot\nA pure gold pot is dear.
+96	＠·10·（さらまんのふえ）\n笛の音を聞いた{1A}子供たちを\nあやつる{1A}ことができる魔笛	@[10] (Salaman Flute)\nA magic flute that can control any child hearing it.
+97	＠·10·（しんじつのたま）\nいつわりの姿を{1A}あばき\n本当の姿を写しだす{1A}ふしぎの玉	@[10] (Truth Orb)\nOdd orb reveals the true form behind false ones.
+98	＠·10·（ふっかつのぞう）\n不幸にして{1A}全滅してしまった時\n戦いの後{1A}全員を完全な体に復活	@[10] (Statue of Revival)\nWhen wiped out, revives everyone fully\nafter the battle.
+99	＠·10·（よごれたどれす）\nうす汚れた{1A}古そうなドレス	@[10] (Dirty Dress)\nA soiled, aged dress.
+100	＠·10·（よごれたほうせき）\nうす汚れた{1A}輝きのない宝石	@[10] (Dirty Gem)\nA dull, slightly grimy gem.
+101	＠·10·（こおりのてんと）\n雪原なら{1A}どこにでも張れる{1A}魔法の\nテントで{1A}泊まるとＨＰとＭＰが回復	@[10] (Ice Tent)\nA magic tent for any snowfield. Resting\nin it restores HP and MP.
+102	＠·10·（じんかのらんぷ）\n炎のカベを作り出し{1A}猛吹雪を防ぐと\n伝えられる{1A}ふしぎなランプ	@[10](Miracle Lamp)\nAn odd lamp said to form fire walls\nstops wild blizzards.
+103	＠·10·（うつくしいどれす）\n細かいししゅうが{1A}施された\nきらびやかなドレス	@[10] (Beautiful Dress)\nA gorgeous dress with fine stitching.
+104	＠·10·（どらごなっつ）\nドーラの実よりも{1A}強力な実	@[10](DragonNuts)\nA fruit over DoraFruit
+105	＠·10·（ろうやのかぎ）\nゴーザミックが住む塔の\n牢屋を開ける{1A}カギ	@[10] (Jail Key)\nOpens the jail in Gozamic's tower.
+106	＠·10·（てんしのや）\n遠い敵に使うと{1A}矢の当った魔物が\n混乱する	@[10] (Angel Arrow)\nShot from afar, it dazes\nthe monster it hits.
+107	＠·10·（がらす）\n宝石に見せかけた\nガラスの細工品	@[10] (Glass)\nA glass trinket posing as a gem.
+108	＠·10·（こわれたやかん）\n穴のあいた{1A}つぶれたヤカン	@[10] Kettle's broken,\nbent, holed.
+109	＠·10·（あたりけん）\nレース場で{1A}宝箱選びのできる券	@[10] (Winning Ticket)\nPick a chest at the track.
+110	＠·10·（とらわれのつぼ）\nロールックの町の人々が{1A}呪いで\n封じ込められてるという{1A}邪悪のツボ	@[10] (Pot of Captivity)\nAn evil pot that traps Rolook's people\nin a curse.
+111	＠·10·（むしめがね）\n凸レンズで作った{1A}拡大鏡\n小さな物を{1A}大きくして見る道具	@[10] (Magnifying Glass)\nA convex lens for enlarging\nsmall things to see.
+112	＠·10·（はじゃのやじり）\n邪悪の者が張った{1A}結界を\n打ち破る力を秘めた{1A}聖なる矢じり	@[10] (Arrowhead of Evil Bane)\nA holy arrowhead that breaks\nthe evil one's barrier.
+113	＠·10·（やわらかこ）\nトゲをぬくために用いる\n効果ばつ群の{1A}なんこう	@[10] (Soft Powder)\nSalve for thorns and\ncuring poison.
+114	＠·10·（おーろらのかがみ）\nマリネオ魔法に{1A}かかった仲間を\n正気にもどす力を持つ{1A}聖なる鏡	@[10] (Aurora Mirror)\nA sacred mirror curing a friend\ncrazed by Marineo magic.
+115	＠·10·（ぼろいかさ）\n穴のあいた{1A}ボロボロのカサ	@[10] Ragged Umbrella\nIt's holey.
+116	＠·10·（せいなるげんせき）\nモンビット族に伝わる{1A}神秘的な鉱石\n武器に加工すると{1A}破邪の力が備わる	@[10] (Holy Ore)\nThe Monbit hand down this mystic ore.\nAs a weapon, it gains power to banish evil.
+117	＠·10·（せいれいのみず）\n邪悪なる{1A}呪いの炎を消すという\n精霊の宿った水	@[10] (Spirit Water)\nWater with a spirit that quenches evil curse flames
+118	＠·10·（つぶれたなべ）\n使い物にならなくなった{1A}古いナベ	@[10] (Dented Pot)\nAn old pot that's now useless
+119	＠·10·（＠·12·）\n持っていると{1A}幸運なことに{1A}魔物が\n寄ってくるので{1A}戦いで経験値が入る	@[10] (@[12])\nLuckily, carrying it draws monsters, so you gain EXP in battle
+120	＠·10·（＠·12·）\n傷ついた体に使うと{1A}体力を\n·11··16··10·ポイント回復する{1A}薬のコケ	@[10] (@[12])\nMoss medicine that heals [11][16][10] HP on a wounded body
+121	蟻酸攻撃に強い	Formic-proof
+122	装備して魔法を使うと\nＭＰが少し回復することがある	Equipped, casting magic may\nrecover a little MP
+123	装備して攻撃を受けると\nＨＰが少し回復することがある	When equipped, taking a hit\nmay restore a little HP
+124	火炎・雷・氷の攻撃魔法に強い	Strong vs. fire, lightning and ice magic
+125	攻撃魔法をかわしやすい	Evades magic easily
+126	火炎攻撃に強い	Tough vs. fire
+127	＠·14·雷がでる	@[14]Thunder
+128	毒を受けにくくなる	Resists poison
+129	電光石火の一撃がでやすいが\n攻撃もかわされやすい	Fast hits land often,\nbut yours get dodged too
+130	高い値段で売れる	Sells for much gold
+131	電光石火の一撃がでやすい	Quick strikes come easily
+132	連続攻撃がでやすい	Combos come easily
+133	＠·14·火炎がでる	@[14]Flame out
+134	＠·14·火炎・雷・氷弾がでる	@[14]Casts fire, bolt, ice
+135	＠·14·全敵にダメージ	@[14]Damage all foes
+136	使うと王女の心をきける	Hear the princess's mind.
+137	むてきのけん	Unbeatable Sword
+138	邪王レッダは\n戦いの{1A}かまえをとった	Evil King Redda got into stance.
+139	邪王バーブは\n戦いの{1A}かまえをとった	Baab, the Evil King, took stance.
+140	シーバは\n戦いの{1A}かまえをとった	Sheeba set a battle stance.
+141	邪王ブールは\n戦いの{1A}かまえをとった	Evil King Buul got into stance.
+142	グオッホッホッ{1B}\n{1A}たあいも無い……\n{1A}グオッホッホッホッ{1B}	Guoh hoh hoh! \n How dull... \n Guoh hoh hoh hoh!
+143	ブフッ{1A}ブホッホホウ{1B}\n{1A}レッダ強い{1B}{1A}強い{1B}\n{1A}ギール様{1A}よろこぶ{1B}	Bufu, buho!\nRedda's so strong!\nLord Gheel will rejoice!
+144	ブヒッ{1A}ブヒヒヒヒ\n{1A}ばさけねえ\n{1A}俺様の{1A}かちだぜ{1B}	Buhi, buhihihihi! \n You can beat me! \n I win!
+145	ぐふっ{1A}ぐふふふふっ{1B}\n{1A}エローよ{1B}{1A}レッダよ{1B}\n{1A}見たか{1A}わが力を{1B}\n{1E}ゴミ共めがっ{1B}\n{1A}消えて{1A}なくなれい{1B}\n{1A}ぐふっ{1A}ぐふふふふふ	Guh, guhuhuhuhu! \n Ero, Redda! \n Saw my power? \n{1E}You trash! \n Vanish, be gone! \n Guh, guhuhuhuhu!
+146	むほほほほ\n{1A}所詮{1A}モンビット族など\n{1A}われらが敵では{1A}ないわ	Muhohohoho! \n After all, Monbits like you \n are no match for us!

@@ -1,0 +1,225 @@
+{
+ "batch_id": "b141_bank_109",
+ "scene": "bank_109",
+ "prev": [
+  {
+   "unit_id": "u_a98c2a1bd520",
+   "jp": "はたして\\n オースランドの人々は\\n どうしてますかのう…\\n{1E}邪帝ギールの居城は\\n オースランドに あるのだとか…\\n \\n{1E}オースランドの人々は\\n わしら以上に\\n 苦労している ことじゃろうのう"
+  },
+  {
+   "unit_id": "u_a72ad748f099",
+   "jp": "邪帝ギールは\\n モンビットの [15]つの印を\\n [15]人の邪王に 分け与えたとか…"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_0042a1e3a2cd",
+   "jp": "きゃーっ \\n 村が ぶつかった あの島は…\\n \\n{1E}セイドンの島じゃないの \\n \\n \\n{1E}わ 私たちみんな\\n セイドンに\\n 食べられてしまうわっ"
+  },
+  {
+   "unit_id": "u_364e17b44f19",
+   "jp": "この村から\\n ずっと東の沖には\\n セイドンの島が あります\\n{1E}その島には 昔から\\n セイドンという\\n 怪物が 住んでるそうなのよ\\n{1E}なんでも\\n 人をとって 食べてしまうとか…\\n 恐しいことですわね"
+  }
+ ],
+ "names": "オースランド = Ausland; 邪王ブール = Buul; 邪帝ギール = Gheel; セイドン = Seidon; マランゼ = Maranze; 邪王 = Evil King; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_7bb6d2c2186d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "と{1A}すれば\\n{1A}邪王ブールは{1A}アメリの印を\\n{1A}持っているのでしょうな",
+   "jp_show": "と すれば\\n 邪王ブールは アメリの印を\\n 持っているのでしょうな",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_0776cc6c3f58",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "ああ{1A}なんて恐しい…\\n{1A}いよいよ{1A}邪悪の軍団が\\n{1A}村に{1A}乗り込んできたのかのう{1B}",
+   "jp_show": "ああ なんて恐しい…\\n いよいよ 邪悪の軍団が\\n 村に 乗り込んできたのかのう",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_1b88594c9247",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "ああ{1A}なんということじゃ\\n{1A}世界は{1A}このまま\\n{1A}ギールに{1A}征服されるのかのう…",
+   "jp_show": "ああ なんということじゃ\\n 世界は このまま\\n ギールに 征服されるのかのう…",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_fe2fdff3b2bb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "よく{1A}いらっしゃいました{1B}\\n{1A}お婆ちゃんと{1A}二人で\\n{1A}元気に{1A}くらしてますわ{1B}",
+   "jp_show": "よく いらっしゃいました \\n お婆ちゃんと 二人で\\n 元気に くらしてますわ",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_c1a80d752672",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "いったい{1A}あなた方は\\n{1A}どういう方たちなのでしょう{1B}\\n{1A}セイドンが{1A}助けてくれるなんて…",
+   "jp_show": "いったい あなた方は\\n どういう方たちなのでしょう \\n セイドンが 助けてくれるなんて…",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_92a092d6a813",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=74;lines<=1",
+   "jp": "やっぱり\\n{1A}心配していた通りだわ\\n{1A}こんなことに{1A}なるなんて…\\n{1E}お婆ちゃんが\\n{1A}いてくれなかったら\\n{1A}とても{1A}怖くていられなかったわ{1B}",
+   "jp_show": "やっぱり\\n 心配していた通りだわ\\n こんなことに なるなんて…\\n{1E}お婆ちゃんが\\n いてくれなかったら\\n とても 怖くていられなかったわ",
+   "legacy_len": 107
+  },
+  {
+   "unit_id": "u_2b2793f23d5b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=17;lines<=3",
+   "jp": "まあ{1B}{1A}マランゼ村の…\\n{1A}\\n{1A}",
+   "jp_show": "まあ マランゼ村の…\\n \\n",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_1b8f508dfc8f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=1",
+   "jp": "お婆ちゃん{1B}\\n{1A}よく{1A}来てくれたわねえ\\n{1A}うれしいわ{1B}",
+   "jp_show": "お婆ちゃん \\n よく 来てくれたわねえ\\n うれしいわ",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_03083b0f6159",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=182;lines<=15",
+   "jp": "お婆ちゃんを\\n{1A}助けていただいた上\\n{1A}送っていただき{1A}すいません\\n{1E}ところで{1A}この村も\\n{1A}最近{1A}変なことが\\n{1A}あるんですの…\\n{1E}やけに{1A}地震が多くなって\\n{1A}とっても{1A}不安なんですのよ\\n{1A}\\n{1E}ただでさえ\\n{1A}邪帝ギールのために\\n{1A}皆{1A}おびえて{1A}くらしているのに\\n{1E}いったい\\n{1A}この上{1A}何があるというのか\\n{1A}とても{1A}心配ですのよ",
+   "jp_show": "お婆ちゃんを\\n 助けていただいた上\\n 送っていただき すいません\\n{1E}ところで この村も\\n 最近 変なことが\\n あるんですの…\\n{1E}やけに 地震が多くなって\\n とっても 不安なんですのよ\\n \\n{1E}ただでさえ\\n 邪帝ギールのために\\n 皆 おびえて くらしているのに\\n{1E}いったい\\n この上 何があるというのか\\n とても 心配ですのよ",
+   "legacy_len": 307
+  },
+  {
+   "unit_id": "u_0381669eff25",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=106;lines<=9",
+   "jp": "これは{1A}これは\\n{1A}よくぞ{1A}たずねてくだしゃった\\n{1A}\\n{1E}あちしは{1A}これ{1A}この通り\\n{1A}孫娘と{1A}仲良く\\n{1A}くらしておりますぞい\\n{1E}邪悪の軍団に\\n{1A}くれぐれも{1A}注意をして\\n{1A}旅をして{1A}くだされや{1B}",
+   "jp_show": "これは これは\\n よくぞ たずねてくだしゃった\\n \\n{1E}あちしは これ この通り\\n 孫娘と 仲良く\\n くらしておりますぞい\\n{1E}邪悪の軍団に\\n くれぐれも 注意をして\\n 旅をして くだされや",
+   "legacy_len": 178
+  },
+  {
+   "unit_id": "u_bf45cd7edc1f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=68;lines<=6",
+   "jp": "うーん\\n{1A}あんたたちゃ…{1A}もしや？\\n{1A}いや{1A}たずねんでおきましょう\\n{1E}この上は{1A}ただ{1A}ただ\\n{1A}旅の無事を{1A}祈ってますわい\\n{1A}",
+   "jp_show": "うーん\\n あんたたちゃ… もしや？\\n いや たずねんでおきましょう\\n{1E}この上は ただ ただ\\n 旅の無事を 祈ってますわい\\n",
+   "legacy_len": 96
+  },
+  {
+   "unit_id": "u_7b5b412363db",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=75;lines<=6",
+   "jp": "おや{1A}あんた方\\n{1A}無事だったかい？\\n{1A}あれま…\\n{1E}頭に{1A}タンコブつくっちまって\\n{1A}大丈夫かいの？\\n{1A}気をつけなされや…うひゃひゃ{1B}",
+   "jp_show": "おや あんた方\\n 無事だったかい？\\n あれま…\\n{1E}頭に タンコブつくっちまって\\n 大丈夫かいの？\\n 気をつけなされや…うひゃひゃ",
+   "legacy_len": 110
+  },
+  {
+   "unit_id": "u_e1c6f0158ac5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "孫娘の家まで\\n{1A}送ってくれて{1A}ありがとうよ\\n{1A}この恩は{1A}忘れはせんよ{1B}",
+   "jp_show": "孫娘の家まで\\n 送ってくれて ありがとうよ\\n この恩は 忘れはせんよ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_f16d37201084",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=61;lines<=1",
+   "jp": "うひゃひゃ{1B}\\n{1A}助かったぞい\\n{1A}ありがとうよ{1B}\\n{1E}会いたかった\\n{1A}孫娘に会えて\\n{1A}あちしは{1A}とてもうれしいぞい{1B}",
+   "jp_show": "うひゃひゃ \\n 助かったぞい\\n ありがとうよ \\n{1E}会いたかった\\n 孫娘に会えて\\n あちしは とてもうれしいぞい",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_5396d2dd5229",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "しっかし{1A}旅は疲れたわい\\n{1A}どじゃ{1A}肩をもんでくれんかの？\\n{1A}",
+   "jp_show": "しっかし 旅は疲れたわい\\n どじゃ 肩をもんでくれんかの？\\n",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_2a96307a2615",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "うひゃひゃ{1B}{1A}冗談じゃよ\\n{1A}あんたは{1A}ほんとに\\n{1A}えー人だぞい",
+   "jp_show": "うひゃひゃ 冗談じゃよ\\n あんたは ほんとに\\n えー人だぞい",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_7067c0c01b27",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=1",
+   "jp": "あちしは\\n{1A}死ぬまで\\n{1A}あんた方のことは{1A}忘れんよ{1B}",
+   "jp_show": "あちしは\\n 死ぬまで\\n あんた方のことは 忘れんよ",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_d428e6ebf614",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=79;lines<=1",
+   "jp": "うひゃひゃ{1B}{1A}冗談じゃよ\\n{1A}そんでも{1A}思ったよりは\\n{1A}やさしく{1A}ないんじゃね\\n{1E}なんにしても\\n{1A}あちしは{1A}死ぬまで\\n{1A}あんた方のことは{1A}忘れんよ{1B}",
+   "jp_show": "うひゃひゃ 冗談じゃよ\\n そんでも 思ったよりは\\n やさしく ないんじゃね\\n{1E}なんにしても\\n あちしは 死ぬまで\\n あんた方のことは 忘れんよ",
+   "legacy_len": 96
+  },
+  {
+   "unit_id": "u_172473ad39d8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "村を{1A}助けてくれた\\n{1A}あの{1A}セイドンの親子は\\n{1A}元気かしらね",
+   "jp_show": "村を 助けてくれた\\n あの セイドンの親子は\\n 元気かしらね",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_d69739f6ebda",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "し{1A}信じられないわ{1B}\\n{1A}セイドンが\\n{1A}村を{1A}助けてくれたなんて…",
+   "jp_show": "し 信じられないわ \\n セイドンが\\n 村を 助けてくれたなんて…",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_eeb8e35ad5b3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=15;lines<=3",
+   "jp": "ほんとは\\n{1A}セイドンって\\n{1A}や",
+   "jp_show": "ほんとは\\n セイドンって\\n や",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_6e98485de0b0",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=14",
+   "jp": "さしい{1A}動物だったのね{1B}",
+   "jp_show": "さしい 動物だったのね",
+   "legacy_len": 18
+  }
+ ]
+}

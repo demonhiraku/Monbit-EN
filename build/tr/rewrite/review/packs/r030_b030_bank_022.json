@@ -1,0 +1,55 @@
+{
+ "batch_id": "r030_b030_bank_022",
+ "names": "石男のロック = Rock",
+ "rows": [
+  {
+   "unit_id": "u_d2af1811dbd8",
+   "class": "markerless-script",
+   "jp": "＠Ｍは\\n念波を使った",
+   "jp_show": "@Mは\\n念波を使った",
+   "en": "@M used Psi."
+  },
+  {
+   "unit_id": "u_3b8f0896da31",
+   "class": "dialogue",
+   "jp": "ぐー{1A}ピー\\n{1A}すー{1A}ピー{1A}ズズッ\\n{1A}ぐおーっ{1A}ぐおーっ{1B}\\nふしぎなことに\\nこの岩は{1A}いびきをかいて\\n眠っているようだ{1B}",
+   "jp_show": "ぐー ピー\\n すー ピー ズズッ\\n ぐおーっ ぐおーっ \\nふしぎなことに\\nこの岩は いびきをかいて\\n眠っているようだ",
+   "en": "Zzz... pff... zzz... snrk...\\nGwooor... gwooor...\\nStrangely, this rock\\nseems to be asleep\\nand snoring."
+  },
+  {
+   "unit_id": "u_261fe13a57c2",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n＠·11·を使った",
+   "jp_show": "@Mは\\n@[11]を使った",
+   "en": "@M used @[11]."
+  },
+  {
+   "unit_id": "u_0ff761f4a5d5",
+   "class": "markerless-plain",
+   "jp": "がった{1B}\\n{1A}\\n",
+   "jp_show": "がった \\n \\n",
+   "en": "Got it.\\n\\n"
+  },
+  {
+   "unit_id": "u_f264957d3aa5",
+   "class": "dialogue",
+   "jp": "ふあーっ{1A}あーっ{1B}\\n{1A}よく{1A}ねちまったなあ…\\n{1A}おや？{1A}おまえさんは{1A}たしか…\\n{1E}やっぱり{1A}そうかい{1B}\\n{1A}おらだよ{1A}石男のロックだよ{1B}\\n{1A}へへー{1A}楽しく旅をしてるぜえ{1B}\\n{1E}旅すんとよ{1A}腹へっちまってや\\n{1A}うめえコケだの{1A}泥喰ってたらよ\\n{1A}前よりちっと{1A}でかくなったんさ\\n{1E}さあてと{1A}ゆっくりねたしよ\\n{1A}先へ行って{1A}みっかな\\n{1A}そんじゃよ{1A}元気でな{1B}{1B}",
+   "jp_show": "ふあーっ あーっ \\n よく ねちまったなあ…\\n おや？ おまえさんは たしか…\\n{1E}やっぱり そうかい \\n おらだよ 石男のロックだよ \\n へへー 楽しく旅をしてるぜえ \\n{1E}旅すんとよ 腹へっちまってや\\n うめえコケだの 泥喰ってたらよ\\n 前よりちっと でかくなったんさ\\n{1E}さあてと ゆっくりねたしよ\\n 先へ行って みっかな\\n そんじゃよ 元気でな",
+   "en": "Yaaawn... ah...\\nI slept well...\\nOh? You must be...\\n{1E}Yep, you got it.\\nIt's me, Rock.\\nHeh heh, my trip's fun!\\n{1E}Travel made me hungry, so\\nI ate tasty moss and mud,\\nand got a bit bigger than before.\\n{1E}Well, I've slept well,\\nso I'll go on and see what's there.\\nSee ya, take care!"
+  },
+  {
+   "unit_id": "u_c840632a5fb4",
+   "class": "record",
+   "jp": "＠·10·は\\n身がまえている{1B}",
+   "jp_show": "@[10]は\\n身がまえている",
+   "en": "@[10] is\\nbracing"
+  },
+  {
+   "unit_id": "u_7b51edcb0762",
+   "class": "markerless-plain",
+   "jp": "＠·10·の\\n混乱が{1A}なおった",
+   "jp_show": "@[10]の\\n混乱が なおった",
+   "en": "@[10]'s confusion cleared."
+  }
+ ]
+}

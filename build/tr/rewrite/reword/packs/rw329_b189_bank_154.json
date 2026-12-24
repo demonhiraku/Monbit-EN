@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw329_b189_bank_154",
+ "source_batch": "b189_bank_154",
+ "scene": "bank_154",
+ "names": "邪王ブール = Buul; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "c427a1b85c66ce6a",
+ "rows": [
+  {
+   "unit_id": "u_4537633489d5",
+   "class": "dialogue",
+   "jp": "とはいえ\\n{1A}よくぞ{1A}ここまで{1A}来たものよ\\n{1A}",
+   "jp_show": "とはいえ\\n よくぞ ここまで 来たものよ\\n",
+   "old_en": "Still, you have done well to come this far.",
+   "constraints": "max_slot=23;lines<=3",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "27",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bc0a005a0d4f",
+   "class": "dialogue",
+   "jp": "フフフ{1A}だがな\\n{1A}ここへ来たのは\\n{1A}不運というものよ",
+   "jp_show": "フフフ だがな\\n ここへ来たのは\\n 不運というものよ",
+   "old_en": "Heh heh heh. But coming here was your misfortune.",
+   "constraints": "max_slot=29;lines<=3",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "34",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_93516c8020fa",
+   "class": "dialogue",
+   "jp": "邪王の中の邪王である\\n{1A}このブールには\\n{1A}おまえの剣など{1A}通用せんぞ{1B}",
+   "jp_show": "邪王の中の邪王である\\n このブールには\\n おまえの剣など 通用せんぞ",
+   "old_en": "Against me, Buul, the Evil King among Evil Kings, your sword is useless!",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "48",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7967b0ed7c79",
+   "class": "dialogue",
+   "jp": "それどころか\\n{1A}剣をぬく前に{1A}おまえらなど\\n{1A}氷に固めて{1A}砕いてやるわ{1B}{1B}",
+   "jp_show": "それどころか\\n 剣をぬく前に おまえらなど\\n 氷に固めて 砕いてやるわ",
+   "old_en": "Before you draw your swords, I will freeze you in ice and shatter you!",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "47",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6b6ccb9e5eed",
+   "class": "dialogue",
+   "jp": "ギールさま{1A}のちほど\\n{1A}冷凍ドラゴンなぞ\\n{1A}届けますので{1A}楽しみに…フフフフ",
+   "jp_show": "ギールさま のちほど\\n 冷凍ドラゴンなぞ\\n 届けますので 楽しみに…フフフフ",
+   "old_en": "Lord Gheel, I will deliver the freezing dragon later, so look forward to it... heh heh heh heh.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "63",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6dee7b48ea44",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪が\\n光りかがやいた{1B}\\n{1A}\\nアメリの印はみちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "jp_show": "モンビットの印の輪が\\n光りかがやいた \\n \\nアメリの印はみちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "old_en": "The ring of the Monbit seal shone brightly.\\n \\nAmeri's seal was guided into the ring of the Monbit seal.",
+   "constraints": "max_slot=58",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "66",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58"
+   }
+  },
+  {
+   "unit_id": "u_50b306ee099e",
+   "class": "dialogue",
+   "jp": "邪王の中の邪王などと\\n{1A}ほざきおって…\\n{1A}情けない奴だわ",
+   "jp_show": "邪王の中の邪王などと\\n ほざきおって…\\n 情けない奴だわ",
+   "old_en": "Calling himself the Evil King among Evil Kings... What a pathetic fellow.",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "47",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1af446bc1c6b",
+   "class": "dialogue",
+   "jp": "さて{1A}おまえたち\\n{1A}あくまでも{1A}わしを倒そうなどと\\n{1A}夢を見ておるようだが…",
+   "jp_show": "さて おまえたち\\n あくまでも わしを倒そうなどと\\n 夢を見ておるようだが…",
+   "old_en": "Now then, you lot. It seems you still dream of defeating me...",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "43",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  }
+ ]
+}

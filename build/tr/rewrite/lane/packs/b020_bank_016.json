@@ -1,0 +1,225 @@
+{
+ "batch_id": "b020_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_b9bc45e57da2",
+   "jp": "アイスバクは\\n戦いの かまえをとった"
+  },
+  {
+   "unit_id": "u_8f2d5670b0b1",
+   "jp": "こ…こしゃくなやつめ\\n おれさまの 本当の力を\\n みせてくれるわ"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_3ecca0879e99",
+   "jp": "デムンガを 倒した"
+  },
+  {
+   "unit_id": "u_596d9109ebbb",
+   "jp": "メガデムンガを 倒した"
+  }
+ ],
+ "names": "雪男 = Ape; バクーダ = Bakuda; 邪王ビング = Bing; デムンガ = Demunga; アイスバク = Icebak; クグツーバ = Kugutuba; メガデムンガ = Mega Demunga; プテラード = Pterad; シーラミック = Sheeramic; クモ魔道 = Spider; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_ba7622eb96f7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=1",
+   "jp": "これからが\\n{1A}本当の勝負とおもえ{1B}",
+   "jp_show": "これからが\\n 本当の勝負とおもえ",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_3b3580577c41",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=117;lines<=1",
+   "jp": "クピーッ{1B}{1A}クピピピー\\n{1A}まった{1B}\\n{1A}まってやあーっ{1B}\\n{1E}あ{1A}あんたは……\\n{1A}モンビット族の\\n{1A}人じゃないんか？\\n{1E}ほ{1A}ほなら\\n{1A}あての勝てる\\n{1A}相手やないわな……\\n{1E}すまんこと{1A}しました\\n{1A}許して{1A}ください{1B}\\n{1A}",
+   "jp_show": "クピーッ クピピピー\\n まった \\n まってやあーっ \\n{1E}あ あんたは……\\n モンビット族の\\n 人じゃないんか？\\n{1E}ほ ほなら\\n あての勝てる\\n 相手やないわな……\\n{1E}すまんこと しました\\n 許して ください \\n",
+   "legacy_len": 157
+  },
+  {
+   "unit_id": "u_e5e9b3608bab",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=2",
+   "jp": "んな{1A}せっしょうな……\\n{1A}お願いです{1A}許してーな",
+   "jp_show": "んな せっしょうな……\\n お願いです 許してーな",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_e1f67ac5b17c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=2",
+   "jp": "そこを{1A}まげて\\n{1A}あてを{1A}許してください{1B}",
+   "jp_show": "そこを まげて\\n あてを 許してください",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_f9a6cb7b1069",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=31",
+   "jp": "おまえたち{1B}\\n{1A}とうとう{1A}あたしを\\n{1A}怒らせて{1A}しまったねぇ",
+   "jp_show": "おまえたち \\n とうとう あたしを\\n 怒らせて しまったねぇ",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_ec318deb4aae",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=1",
+   "jp": "ヒーッシシシシッ{1B}\\n{1A}あたしの目を\\n{1A}よく{1A}ごらんよ……",
+   "jp_show": "ヒーッシシシシッ \\n あたしの目を\\n よく ごらんよ……",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_c0ebe476037d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "邪王ビングは{1A}瞳から\\n赤く強い光を{1A}放った{1B}\\n{1A}",
+   "jp_show": "邪王ビングは 瞳から\\n赤く強い光を 放った \\n",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_939a8cafe3a4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=71;lines<=1",
+   "jp": "あんたたちも\\n{1A}いーかげん{1A}しつこいね{1B}\\n{1A}\\n{1E}とうとう{1A}あっしを\\n{1A}怒らせちまいやしたね{1B}\\n{1A}\\n{1E}こうなりゃ{1A}あっしも\\n{1A}まじですぜ{1B}\\n{1A}",
+   "jp_show": "あんたたちも\\n いーかげん しつこいね \\n \\n{1E}とうとう あっしを\\n 怒らせちまいやしたね \\n \\n{1E}こうなりゃ あっしも\\n まじですぜ \\n",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_8c5ae94148ac",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=1",
+   "jp": "これ以上{1A}戦ったら\\n{1A}オレ{1A}死んじまうギャ{1B}\\n{1A}許してください{1B}",
+   "jp_show": "これ以上 戦ったら\\n オレ 死んじまうギャ \\n 許してください",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_ad810f8047ca",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=127;lines<=1",
+   "jp": "ちょ{1A}ちょっと\\n{1A}タンマだギャッ{1B}\\n{1A}悪かったギャ\\n{1E}海が{1A}汚れてたもんで\\n{1A}えさが{1A}とれなくて\\n{1A}困ってたんギャ\\n{1E}おまえの{1A}仲間とは\\n{1A}知らなかったんだギャ\\n{1A}もう{1A}しないギャ\\n{1E}人さらいは{1A}しないギャ\\n{1A}な{1A}許してくれるギャ？\\n{1A}",
+   "jp_show": "ちょ ちょっと\\n タンマだギャッ \\n 悪かったギャ\\n{1E}海が 汚れてたもんで\\n えさが とれなくて\\n 困ってたんギャ\\n{1E}おまえの 仲間とは\\n 知らなかったんだギャ\\n もう しないギャ\\n{1E}人さらいは しないギャ\\n な 許してくれるギャ？\\n",
+   "legacy_len": 186
+  },
+  {
+   "unit_id": "u_06223bf7b33d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=20;lines<=2",
+   "jp": "そこを{1A}なんとか\\n{1A}許してくれるギャ？",
+   "jp_show": "そこを なんとか\\n 許してくれるギャ？",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_b3f45e955dfa",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=23;lines<=2",
+   "jp": "ほんとに{1A}すまんギャ\\n{1A}許してもらえんギャ？",
+   "jp_show": "ほんとに すまんギャ\\n 許してもらえんギャ？",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_1e6546366ecb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=2",
+   "jp": "こんなに{1A}言っても\\n{1A}だめギャー{1B}",
+   "jp_show": "こんなに 言っても\\n だめギャー",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_033156a349d7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=149",
+   "jp": "シーラミックは\\n深手を{1A}負っている{1B}\\n{1A}\\n",
+   "jp_show": "シーラミックは\\n深手を 負っている \\n \\n",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_d2b340d8cdf0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=124;lines<=1",
+   "jp": "な{1A}なぜに{1A}おまえら\\n{1A}どこに{1A}そんな力が{1B}\\n{1A}いったい{1A}なにが……\\n{1E}人々を救おうとする心が\\n{1A}仲間を愛する{1A}こ{1A}心が\\n{1A}これほどの力を……\\n{1E}お{1A}おのれ{1A}おのれ{1B}\\n{1A}わしは{1A}魔海の騎士\\n{1A}シーラミックだーっ{1B}",
+   "jp_show": "な なぜに おまえら\\n どこに そんな力が \\n いったい なにが……\\n{1E}人々を救おうとする心が\\n 仲間を愛する こ 心が\\n これほどの力を……\\n{1E}お おのれ おのれ \\n わしは 魔海の騎士\\n シーラミックだーっ",
+   "legacy_len": 127
+  },
+  {
+   "unit_id": "u_ea07d06687e2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠Ｍは\\nプテラードを{1A}許した",
+   "jp_show": "@Mは\\nプテラードを 許した",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_f29dae500ef2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=3",
+   "jp": "クピー{1B}\\n{1A}ああ{1A}よかった{1B}\\n{1A}恩に{1A}きます{1B}",
+   "jp_show": "クピー \\n ああ よかった \\n 恩に きます",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_285f6fddb728",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "バ{1A}バフッ{1B}\\n{1A}そ{1A}そんなことが……\\n{1A}夢だ{1A}夢にちがいない{1B}\\nバクーダを{1A}倒した{1B}",
+   "jp_show": "バ バフッ \\n そ そんなことが……\\n 夢だ 夢にちがいない \\nバクーダを 倒した",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_04fb6cb60347",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=12",
+   "jp": "クグツーバを{1A}倒した",
+   "jp_show": "クグツーバを 倒した",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_3ceb6e2a7a51",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=11",
+   "jp": "雪男を{1A}倒した",
+   "jp_show": "雪男を 倒した",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_0a1d0a426fda",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "グモッ{1A}グモーォッ{1B}\\n{1A}こ…こんな……\\n{1A}グモモッ…ばかな……\\nクモ魔道を{1A}倒した{1B}",
+   "jp_show": "グモッ グモーォッ \\n こ…こんな……\\n グモモッ…ばかな……\\nクモ魔道を 倒した",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_80ed25d39ee9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=79;lines<=1",
+   "jp": "ギャーッ{1B}\\n{1A}……………\\n{1A}うっ{1A}ううう\\n{1E}お…おまえたちが\\n{1A}こっこんな……{1B}\\n{1A}くっく…くや…し…い{1B}\\n邪王ビングを{1A}倒した{1B}",
+   "jp_show": "ギャーッ \\n ……………\\n うっ ううう\\n{1E}お…おまえたちが\\n こっこんな…… \\n くっく…くや…し…い \\n邪王ビングを 倒した",
+   "legacy_len": 102
+  }
+ ]
+}

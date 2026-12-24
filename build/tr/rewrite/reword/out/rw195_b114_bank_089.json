@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw195_b114_bank_089",
+ "fingerprint": "1b45d1876eec68aa",
+ "units": {
+  "u_d84af3b35e93": {
+   "old": "Won't take it even for free? How greedy. You must have plenty of money saved up, right? Oh, you're so stingy, you rich person.",
+   "new": "Won't take it free? So greedy. You've got lots saved, right? Stingy rich person.",
+   "round": 2
+  },
+  "u_20405cd455a7": {
+   "old": "Well? That was nice hot water, wasn't it? Huh? Your HP recovered, but your MP... I suppose I shouldn't ask for too much.",
+   "new": "Nice hot water, huh? Huh? HP's back, but MP... I can't be greedy.",
+   "round": 2
+  },
+  "u_756c5b52a9c3": {
+   "old": "Well, what's said is said, so free it is, I suppose. Want to take a dip in the hot spring?",
+   "new": "What's said is said, so it's free. Want a hot spring dip?",
+   "round": 2
+  },
+  "u_9a7c71444a9e": {
+   "old": "For the fatigue of travel, a hot spring is the best. By all means, you should go in. The bathing fee is... um, um...",
+   "new": "A hot spring is best for travel fatigue. Do go in. The bathing fee is... um, um...",
+   "round": 2
+  },
+  "u_6838fdbfcd9a": {
+   "old": "Oh my, it's been so very long since anyone came here, I suppose. This is the hot spring island, you know.",
+   "new": "Oh my, no one's visited in ages! This is the hot spring island, you know.",
+   "round": 2
+  },
+  "u_db8cffeddf55": {
+   "old": "My little brother and I used to live here together, but he said he hated being poor and went off on a journey.",
+   "new": "My brother and I lived here, but he hated poverty and left to travel.",
+   "round": 2
+  },
+  "u_fc31f2b487ca": {
+   "old": "I'm so happy to have a visitor after so long that I'll make it free. Huh... Is that why I'm poor, I wonder?",
+   "new": "Glad to see someone after ages, so it's free. Huh... That's why I'm poor?",
+   "round": 2
+  },
+  "u_58aeb72f3db4": {
+   "old": "Luxury is the enemy of the poor, I suppose. Putting up with things is important too, you know. If you meet my little brother, give him my regards.",
+   "new": "Luxury is the poor's foe\\nPatience counts too\\nIf you meet my kid brother, say hi",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

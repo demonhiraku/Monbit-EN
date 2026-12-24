@@ -1,0 +1,216 @@
+{
+ "batch_id": "b163_bank_119",
+ "scene": "bank_119",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_e6abeadedfd2",
+   "jp": "モンビット族の遺跡は\\n 山が高くて 入れないよ\\n 空でも飛べなきゃ 無理だね"
+  },
+  {
+   "unit_id": "u_e3fb962946b4",
+   "jp": "前に ほこらの南の湖にある\\n タルクの村で バスチという\\n 弓つくりの伝説を 聞いたっけな、"
+  }
+ ],
+ "names": "聖なる原石 = Holy Ore; 聖炎の剣 = Sword of Holy Flame (short: FlameSW); バスチ = Baschi; タルク = Tark; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_741107c4237d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "すいませんが{1A}例え話の通り\\n{1A}そんなに早く{1A}できませんので…\\n{1A}また{1A}いらして下さいねっ{1B}",
+   "jp_show": "すいませんが 例え話の通り\\n そんなに早く できませんので…\\n また いらして下さいねっ",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_4e9f612c9457",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=1",
+   "jp": "それでは\\n{1A}できました頃に\\n{1A}また{1A}いらして下さいねっ{1B}",
+   "jp_show": "それでは\\n できました頃に\\n また いらして下さいねっ",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_00eef13f3318",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "お客さん…いや{1A}あんた{1B}\\n{1A}金が足りんのに{1A}はいはズルイ{1B}\\n{1A}また来ると{1A}いいのである",
+   "jp_show": "お客さん…いや あんた \\n 金が足りんのに はいはズルイ \\n また来ると いいのである",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_062a9458450d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "けちなのである\\n{1A}そうやって{1A}一生持ってれば\\n{1A}いいのである{1A}ぷいっ{1B}",
+   "jp_show": "けちなのである\\n そうやって 一生持ってれば\\n いいのである ぷいっ",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_96df60d6d542",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "わしは{1A}かじやである{1B}\\n{1A}しかも{1A}世界唯一人の\\n{1A}聖なる武器が{1A}作れるのである{1B}",
+   "jp_show": "わしは かじやである \\n しかも 世界唯一人の\\n 聖なる武器が 作れるのである",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_53c4d455528e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=193;lines<=1",
+   "jp": "わしは{1A}かじやである\\n{1A}しかも{1A}世界で唯一人\\n{1A}聖なる武器を{1A}作れる者である\\n{1E}だが{1A}聖なる武器を作るには\\n{1A}聖なる原石が{1A}必要なのである\\n{1A}それが手に入らんのである\\n{1E}だからして{1A}商売にならず\\n{1A}このように{1A}貧乏してるのである\\n{1A}\\n{1E}と{1A}思ったら{1A}あんた{1B}\\n{1A}いや{1A}失礼…お客様っ\\n{1A}聖なる原石を{1A}持ってるのでは{1B}",
+   "jp_show": "わしは かじやである\\n しかも 世界で唯一人\\n 聖なる武器を 作れる者である\\n{1E}だが 聖なる武器を作るには\\n 聖なる原石が 必要なのである\\n それが手に入らんのである\\n{1E}だからして 商売にならず\\n このように 貧乏してるのである\\n \\n{1E}と 思ったら あんた \\n いや 失礼…お客様っ\\n 聖なる原石を 持ってるのでは",
+   "legacy_len": 223
+  },
+  {
+   "unit_id": "u_75df0d1aff1f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=1",
+   "jp": "どうです？{1A}聖なる武器を\\n{1A}作ってさしあげましょうか{1B}？\\n{1A}",
+   "jp_show": "どうです？ 聖なる武器を\\n 作ってさしあげましょうか ？\\n",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_912d04e629e5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=265;lines<=1",
+   "jp": "わしは{1A}かじやである\\n{1A}であるが{1A}並の武器や防具は作らん\\n{1A}その昔の{1A}技術を伝える者である\\n{1E}つまり{1A}モンビット族に仕えた\\n{1A}先祖の技術を{1A}持つ者なのである\\n{1A}だもんで{1A}そこらのは作れん\\n{1E}だから{1A}とっても\\n{1A}貧乏しておるのであるからして\\n{1A}実は{1A}困っておるのである\\n{1E}わしの作る{1A}武器は\\n{1A}聖なる武器と{1A}呼ばれる物だが\\n{1A}その材料は{1A}聖なる原石である\\n{1E}であるが{1A}その原石が手に入らん\\n{1A}持ってくる者が{1A}あれば\\n{1A}いつでも{1A}作れるのである{1B}",
+   "jp_show": "わしは かじやである\\n であるが 並の武器や防具は作らん\\n その昔の 技術を伝える者である\\n{1E}つまり モンビット族に仕えた\\n 先祖の技術を 持つ者なのである\\n だもんで そこらのは作れん\\n{1E}だから とっても\\n 貧乏しておるのであるからして\\n 実は 困っておるのである\\n{1E}わしの作る 武器は\\n 聖なる武器と 呼ばれる物だが\\n その材料は 聖なる原石である\\n{1E}であるが その原石が手に入らん\\n 持ってくる者が あれば\\n いつでも 作れるのである",
+   "legacy_len": 352
+  },
+  {
+   "unit_id": "u_f7589b352fa9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "なんと{1A}それでは\\n{1A}宝の持ちぐされなのである\\n{1A}勝手に{1A}するのである{1A}ぷいっ{1B}",
+   "jp_show": "なんと それでは\\n 宝の持ちぐされなのである\\n 勝手に するのである ぷいっ",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_1394da96a049",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "では{1A}·14··10··10··10··10·ゴールドで\\n{1A}作ってさしあげましょう{1B}\\n{1A}高いですかな…？",
+   "jp_show": "では [14][10][10][10][10]ゴールドで\\n 作ってさしあげましょう \\n 高いですかな…？",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_71714fe901be",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=90;lines<=1",
+   "jp": "世界唯一の技術を{1A}提供するのです\\n{1A}しかも{1A}わしは少々\\n{1A}金に{1A}困っておるわけです\\n{1E}だからして…助けると思って\\n{1A}ここは{1A}·14··10··10··10··10·ゴールドで{1B}\\n{1A}",
+   "jp_show": "世界唯一の技術を 提供するのです\\n しかも わしは少々\\n 金に 困っておるわけです\\n{1E}だからして…助けると思って\\n ここは [14][10][10][10][10]ゴールドで \\n",
+   "legacy_len": 135
+  },
+  {
+   "unit_id": "u_ad1edbfa9e68",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "これは{1A}これは{1A}お客様\\n{1A}よい{1A}ご決断をされましたなぁ\\n{1A}ほほほう{1A}うれしいですな",
+   "jp_show": "これは これは お客様\\n よい ご決断をされましたなぁ\\n ほほほう うれしいですな",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_19726cfc45fd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "ところで{1A}聖なる武器は\\n{1A}原石から{1A}·11·種類しか作れません\\n{1A}それは…",
+   "jp_show": "ところで 聖なる武器は\\n 原石から [11]種類しか作れません\\n それは…",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_b781fde722cc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "聖炎の剣と呼ばれ\\n{1A}それはそれは{1A}強うございます\\n{1A}なにしろ{1A}聖なる武器ですからね",
+   "jp_show": "聖炎の剣と呼ばれ\\n それはそれは 強うございます\\n なにしろ 聖なる武器ですからね",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_da0c19f8eabd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "では{1A}前金で\\n{1A}·14··10··10··10··10·ゴールド{1A}いただきます\\n{1A}それと{1A}＠·11·を{1A}預ります",
+   "jp_show": "では 前金で\\n [14][10][10][10][10]ゴールド いただきます\\n それと @[11]を 預ります",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_04e3bd44b9c4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=131;lines<=9",
+   "jp": "お作りしますのに\\n{1A}お時間を{1A}いただきたいのですが\\n{1A}そうですねぇ…{1A}例えて言えば\\n{1E}もしも{1A}空を飛べるなら\\n{1A}世界を一周するぐらいの\\n{1A}お時間を…という感じですかね\\n{1E}それでは\\n{1A}できました頃に\\n{1A}また{1A}いらして下さいねっ{1B}",
+   "jp_show": "お作りしますのに\\n お時間を いただきたいのですが\\n そうですねぇ… 例えて言えば\\n{1E}もしも 空を飛べるなら\\n 世界を一周するぐらいの\\n お時間を…という感じですかね\\n{1E}それでは\\n できました頃に\\n また いらして下さいねっ",
+   "legacy_len": 221
+  },
+  {
+   "unit_id": "u_44ead7600d0d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "せっかく{1A}できましたのに\\n{1A}困りましたね…{1A}預りますから\\n{1A}また{1A}いらしたらいいでしょう",
+   "jp_show": "せっかく できましたのに\\n 困りましたね… 預りますから\\n また いらしたらいいでしょう",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_9ed0acd4965f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "あっお客さん\\n{1A}ちょうど{1A}いい所に来ましたよ{1B}\\n{1A}",
+   "jp_show": "あっお客さん\\n ちょうど いい所に来ましたよ \\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_f1d2c33b828f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=86;lines<=1",
+   "jp": "思ったほど{1A}時間がかからずに\\n{1A}先ほど{1A}ご注文の\\n{1A}＠·11·が{1A}できた所です{1B}\\n{1E}さあ{1A}この立派な\\n{1A}＠·11·は{1A}あなたの物です\\n{1A}お受け取りください{1B}",
+   "jp_show": "思ったほど 時間がかからずに\\n 先ほど ご注文の\\n @[11]が できた所です \\n{1E}さあ この立派な\\n @[11]は あなたの物です\\n お受け取りください",
+   "legacy_len": 95
+  },
+  {
+   "unit_id": "u_ce61e3d931ea",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=26",
+   "jp": "＠·10·が\\n＠·11·を\\n＠·12·の道具袋に入れた{1B}",
+   "jp_show": "@[10]が\\n@[11]を\\n@[12]の道具袋に入れた",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_3ff0cb70db14",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "＠·10·たちは\\n持ち物が{1A}いっぱいで\\nそれを{1A}受け取れない",
+   "jp_show": "@[10]たちは\\n持ち物が いっぱいで\\nそれを 受け取れない",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_277af7d7caa3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "久しぶりの{1A}入魂の逸品です{1B}\\n{1A}きっと{1A}お役に立ちますよ\\n{1A}ありがとう{1A}ございました…である",
+   "jp_show": "久しぶりの 入魂の逸品です \\n きっと お役に立ちますよ\\n ありがとう ございました…である",
+   "legacy_len": 68
+  }
+ ]
+}

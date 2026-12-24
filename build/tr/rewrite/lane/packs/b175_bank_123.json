@@ -1,0 +1,216 @@
+{
+ "batch_id": "b175_bank_123",
+ "scene": "bank_123",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_a13770be2290",
+   "jp": "まあ そのかわいい動物は… ？\\n ププ そうね ププなのね \\n それを 私に… ？"
+  },
+  {
+   "unit_id": "u_a62421d3916b",
+   "jp": "@[10]は\\nエナに ププを渡した \\n"
+  }
+ ],
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; 進化のコケ = Evolution Moss (short: EvoMoss); ププ = Pupu; バスチ = Baschi; エナ = Ena; トレモ = Tremo; ウルバ = Ulba; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_30b572bcc603",
+   "class": "fullscan-candidate",
+   "role": "inline-candidate",
+   "constraints": "max_slot=21",
+   "jp": "エナの{1A}歌声が聞こえてきた{1B}\\n{1A}\\n{1A}",
+   "jp_show": "エナの 歌声が聞こえてきた \\n \\n",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_d0deac0c82fd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "＠·10·は\\nエナの歌を{1A}記憶した",
+   "jp_show": "@[10]は\\nエナの歌を 記憶した",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_5af20dc963df",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=90;lines<=1",
+   "jp": "あなたは\\n{1A}空飛ぶ竜を{1A}連れているのか{1B}？\\n{1A}では…{1A}モンビットの{1B}{1B}\\n{1E}おお{1B}{1A}世界の人々は{1A}この日を\\n{1A}どんなに夢に見\\n{1A}待ち望んだことでしょう{1B}{1B}",
+   "jp_show": "あなたは\\n 空飛ぶ竜を 連れているのか ？\\n では… モンビットの \\n{1E}おお 世界の人々は この日を\\n どんなに夢に見\\n 待ち望んだことでしょう",
+   "legacy_len": 126
+  },
+  {
+   "unit_id": "u_4fb5339ab6f3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=102;lines<=9",
+   "jp": "トレモの村も{1A}もう…\\n{1A}風前の灯だよ\\n{1A}\\n{1E}今まで{1A}無事でいたのが\\n{1A}ふしぎなぐらいだ\\n{1A}なにしろ…\\n{1E}邪帝ギールは\\n{1A}すぐそこの{1A}西の海の島にある\\n{1A}塔に居るんだもんなあ",
+   "jp_show": "トレモの村も もう…\\n 風前の灯だよ\\n \\n{1E}今まで 無事でいたのが\\n ふしぎなぐらいだ\\n なにしろ…\\n{1E}邪帝ギールは\\n すぐそこの 西の海の島にある\\n 塔に居るんだもんなあ",
+   "legacy_len": 121
+  },
+  {
+   "unit_id": "u_3db96dd9aef6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "あなたが{1A}あの…{1B}\\n{1A}頑張ってください{1B}{1A}私たちは\\n{1A}あなたに{1A}すがる他ないのです",
+   "jp_show": "あなたが あの… \\n 頑張ってください 私たちは\\n あなたに すがる他ないのです",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_1c438225d297",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "この村に住む{1A}エナさんは\\n{1A}村の近くの家の{1A}兄弟の妹\\n{1A}バスチさんの{1A}血をひく者とか",
+   "jp_show": "この村に住む エナさんは\\n 村の近くの家の 兄弟の妹\\n バスチさんの 血をひく者とか",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_869ae3fb4de5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=3",
+   "jp": "たいへん{1B}\\n{1A}ギールが{1A}浮遊大陸へ\\n{1A}渡ったとか{1B}？",
+   "jp_show": "たいへん \\n ギールが 浮遊大陸へ\\n 渡ったとか ？",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_a6409ad3b47e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "浮遊大陸の{1A}仙人様や人々は\\n{1A}無事なのでしょうか{1B}？\\n{1A}とても{1A}心配だわ{1B}",
+   "jp_show": "浮遊大陸の 仙人様や人々は\\n 無事なのでしょうか ？\\n とても 心配だわ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_5d786ff8463b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "町には{1A}ププという\\n{1A}珍しい動物を{1A}飼っている人が\\n{1A}いるそうですねぅ",
+   "jp_show": "町には ププという\\n 珍しい動物を 飼っている人が\\n いるそうですねぅ",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_edf56a4dcddf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "そうか{1A}ギールはやはり…\\n{1A}浮遊大陸までも{1A}その手に{1B}\\n{1A}なんということか{1A}なんという…",
+   "jp_show": "そうか ギールはやはり…\\n 浮遊大陸までも その手に \\n なんということか なんという…",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_0e7880457319",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "町には{1A}珍しい技術を持つ\\n{1A}かじ屋さんが\\n{1A}いるんだそうだね",
+   "jp_show": "町には 珍しい技術を持つ\\n かじ屋さんが\\n いるんだそうだね",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_46fbc0fb2365",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "びっくりしたわーっ{1B}\\n{1A}ギールの影が{1A}村をよぎると\\n{1A}西の空へ{1A}飛んで行ったのよ{1B}",
+   "jp_show": "びっくりしたわーっ \\n ギールの影が 村をよぎると\\n 西の空へ 飛んで行ったのよ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_3377f7598c03",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "ギールの塔は\\n{1A}高い山に{1A}囲まれてます\\n{1A}空でも飛べないと{1A}とても無理ね",
+   "jp_show": "ギールの塔は\\n 高い山に 囲まれてます\\n 空でも飛べないと とても無理ね",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_7d7d0d856104",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "よォ{1B}{1A}なんつってモォー\\n{1A}ぼかぁ{1A}しゃべれるんだモォー\\n{1A}びっくりしただろー{1B}？",
+   "jp_show": "よォ なんつってモォー\\n ぼかぁ しゃべれるんだモォー\\n びっくりしただろー ？",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_848e929c9d09",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=108;lines<=9",
+   "jp": "えっ{1B}？\\n{1A}珍しかないって{1B}？{1A}モオオオー\\n{1A}ユーアランドにも{1A}いたって{1B}\\n{1E}そーかモォ\\n{1A}そいつも{1A}進化のコケを\\n{1A}なめたのか…{1A}モオオ\\n{1E}ちぇっ\\n{1A}でも{1A}いいモォーッ\\n{1A}仲間がいるって{1A}うれしいモウな",
+   "jp_show": "えっ ？\\n 珍しかないって ？ モオオオー\\n ユーアランドにも いたって \\n{1E}そーかモォ\\n そいつも 進化のコケを\\n なめたのか… モオオ\\n{1E}ちぇっ\\n でも いいモォーッ\\n 仲間がいるって うれしいモウな",
+   "legacy_len": 153
+  },
+  {
+   "unit_id": "u_5f60f6edec18",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=93;lines<=6",
+   "jp": "おそろしや{1A}おそろしや\\n{1A}邪帝ギールが{1A}西の空の彼方へ\\n{1A}飛び去って{1A}行きおった{1B}\\n{1E}また{1A}なんぞ大きな戦さが\\n{1A}おきるのじゃろうか…\\n{1A}ああ{1A}おそろしいことじゃ",
+   "jp_show": "おそろしや おそろしや\\n 邪帝ギールが 西の空の彼方へ\\n 飛び去って 行きおった \\n{1E}また なんぞ大きな戦さが\\n おきるのじゃろうか…\\n ああ おそろしいことじゃ",
+   "legacy_len": 130
+  },
+  {
+   "unit_id": "u_b5cf8b508085",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=197;lines<=12",
+   "jp": "あんたも{1A}ウルバの村から\\n{1A}西の海の方を{1A}望遠鏡で\\n{1A}見たことが{1A}あるじゃろ？\\n{1E}天空に浮ぶ{1A}浮遊大陸には\\n{1A}仙人様と{1A}その従者が\\n{1A}住んでおられるそうじゃ\\n{1E}じゃが{1A}不安なことには\\n{1A}浮遊大陸の{1A}平和の鐘が\\n{1A}長い間{1A}鳴らんことじゃ\\n{1E}まさか{1A}浮遊大陸にまで\\n{1A}邪悪の手が{1A}のびるとは…\\n{1A}信じられんことじゃ",
+   "jp_show": "あんたも ウルバの村から\\n 西の海の方を 望遠鏡で\\n 見たことが あるじゃろ？\\n{1E}天空に浮ぶ 浮遊大陸には\\n 仙人様と その従者が\\n 住んでおられるそうじゃ\\n{1E}じゃが 不安なことには\\n 浮遊大陸の 平和の鐘が\\n 長い間 鳴らんことじゃ\\n{1E}まさか 浮遊大陸にまで\\n 邪悪の手が のびるとは…\\n 信じられんことじゃ",
+   "legacy_len": 331
+  },
+  {
+   "unit_id": "u_0fa0a7581b09",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "ぼくも{1A}邪帝ギールが\\n{1A}浮遊大陸から{1A}舞い降りて\\n{1A}飛んで行くのを{1A}見たよ{1B}",
+   "jp_show": "ぼくも 邪帝ギールが\\n 浮遊大陸から 舞い降りて\\n 飛んで行くのを 見たよ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_7b46dae53429",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "ギールって{1A}あんなすごい\\n{1A}怪物だったなんて…{1A}あんなの\\n{1A}ドラゴンでも{1A}勝てないよ{1B}",
+   "jp_show": "ギールって あんなすごい\\n 怪物だったなんて… あんなの\\n ドラゴンでも 勝てないよ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_fa5f970b4037",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=172;lines<=9",
+   "jp": "昔はね{1A}浮遊大陸の平和の鐘が\\n{1A}世界中に{1A}鳴りひびいてね\\n{1A}平和であることを{1A}告げてたんだ\\n{1E}今度はいつ{1A}鐘が鳴るんだろう？\\n{1A}もう永久に{1A}鳴らないのかなあ…\\n{1A}平和な日は{1A}来ないのかなぁ…\\n{1E}ぼくたち{1A}大人になっても\\n{1A}ずっと{1A}邪帝ギールに怯えて\\n{1A}暮しつづけるのかなぁ…",
+   "jp_show": "昔はね 浮遊大陸の平和の鐘が\\n 世界中に 鳴りひびいてね\\n 平和であることを 告げてたんだ\\n{1E}今度はいつ 鐘が鳴るんだろう？\\n もう永久に 鳴らないのかなあ…\\n 平和な日は 来ないのかなぁ…\\n{1E}ぼくたち 大人になっても\\n ずっと 邪帝ギールに怯えて\\n 暮しつづけるのかなぁ…",
+   "legacy_len": 259
+  },
+  {
+   "unit_id": "u_ce89d020cace",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "ありがとう{1B}\\n{1A}ププって{1A}とてもかわいいわ\\n{1A}たいせつに{1A}育てます",
+   "jp_show": "ありがとう \\n ププって とてもかわいいわ\\n たいせつに 育てます",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_dcb0656b8541",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "それに{1A}今では\\n{1A}人前でも{1A}歌が歌えます\\n{1A}肩の荷が{1A}おりたようです{1B}",
+   "jp_show": "それに 今では\\n 人前でも 歌が歌えます\\n 肩の荷が おりたようです",
+   "legacy_len": 47
+  }
+ ]
+}

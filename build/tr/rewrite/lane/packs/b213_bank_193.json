@@ -1,0 +1,117 @@
+{
+ "batch_id": "b213_bank_193",
+ "scene": "bank_193",
+ "prev": [
+  {
+   "unit_id": "u_458aa6a06f3b",
+   "jp": "まったく こんな世の中じゃ\\n 曲芸団の芸でも 見てんのが\\n 唯一の 楽しみだぜ…なあ ？"
+  },
+  {
+   "unit_id": "u_4fbdb25c1d20",
+   "jp": "あら うちの子ったら…\\n すぐに チョロチョロして\\n どっか 行っちゃうんだから"
+  }
+ ],
+ "next": [],
+ "names": "邪帝ギール = Gheel",
+ "rows": [
+  {
+   "unit_id": "u_d198222f5a2b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "えーん{1A}えーん\\n{1A}お母ちゃーん…\\n{1A}ぼく{1A}迷子だよーっ{1B}",
+   "jp_show": "えーん えーん\\n お母ちゃーん…\\n ぼく 迷子だよーっ",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_54c2b1e1df89",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "へい{1A}へい\\n{1A}ウロついてんじゃ{1A}ねえよ{1B}\\n{1A}座らなきゃ{1A}始まんねーだろ{1B}",
+   "jp_show": "へい へい\\n ウロついてんじゃ ねえよ \\n 座らなきゃ 始まんねーだろ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_f5c893896585",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "まさか{1A}こんな所を\\n{1A}邪悪の軍団が{1A}おそってきたりは\\n{1A}しないだろうな…ビクビク",
+   "jp_show": "まさか こんな所を\\n 邪悪の軍団が おそってきたりは\\n しないだろうな…ビクビク",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_3a0253931309",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "早く{1A}始めろーいっ{1B}\\n{1A}あらっ{1A}私としたことが…\\n{1A}おっほほほほっ",
+   "jp_show": "早く 始めろーいっ \\n あらっ 私としたことが…\\n おっほほほほっ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_91270f769514",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "えーっ{1A}おせんにキャラメル\\n{1A}アイスクリームは\\n{1A}いかがっすかあ{1B}",
+   "jp_show": "えーっ おせんにキャラメル\\n アイスクリームは\\n いかがっすかあ",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_e7d4f5afd756",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "ぼ{1A}ぼく\\n{1A}右から{1A}·12·番目の踊り子に\\n{1A}ほれち",
+   "jp_show": "ぼ ぼく\\n 右から [12]番目の踊り子に\\n ほれち",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_39193b17c211",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "これだけ{1A}楽しめるんですもの\\n{1A}·15··10·ゴールドだなんて\\n{1A}安いわよねー",
+   "jp_show": "これだけ 楽しめるんですもの\\n [15][10]ゴールドだなんて\\n 安いわよねー",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_9228b2b90a2f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "まったく{1A}ここに来てると\\n{1A}邪帝ギールなんて\\n{1A}忘れちまうぜ{1A}いや{1A}ホンマ",
+   "jp_show": "まったく ここに来てると\\n 邪帝ギールなんて\\n 忘れちまうぜ いや ホンマ",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_935c54556848",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "私のひいきは{1A}手品師さんよ{1B}\\n{1A}今日も{1A}おひねり\\n{1A}投げちゃう{1A}つもりなの",
+   "jp_show": "私のひいきは 手品師さんよ \\n 今日も おひねり\\n 投げちゃう つもりなの",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_5a487828ea41",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "あたしね{1A}曲芸師さんの\\n{1A}サインを{1A}持ってんのよ\\n{1A}いいでしょー{1A}うふふっ",
+   "jp_show": "あたしね 曲芸師さんの\\n サインを 持ってんのよ\\n いいでしょー うふふっ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_970eca0093bf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=19;lines<=2",
+   "jp": "へい{1A}へーい\\n{1A}早く{1A}始めろーい{1B}",
+   "jp_show": "へい へーい\\n 早く 始めろーい",
+   "legacy_len": 22
+  }
+ ]
+}

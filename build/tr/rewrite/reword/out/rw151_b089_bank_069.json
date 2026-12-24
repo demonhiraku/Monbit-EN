@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw151_b089_bank_069",
+ "fingerprint": "683decee124c4f1d",
+ "units": {
+  "u_bff1e2a5addf": {
+   "old": "Looking for a girl with long ears?\\nHmm, I wonder. The Monbit of old\\nhad long ears, though...\\n{1E}I hear the Monbit died out\\nand are gone now...\\nOh, your ears are long too.",
+   "new": "Seeking a long-eared girl?\\nHmm, who knows. The Monbit of old\\nhad long ears, though...\\n{1E}I hear the Monbit died out\\nand are gone now...\\nOh, your ears are long too.",
+   "round": 1
+  },
+  "u_d9ba8a725016": {
+   "old": "Oh, you're traveling?\\nThen have you ever ridden\\na hanging basket?\\n{1E}Lucky you.\\nI'd like to cross the mountains\\nand see the western country too.",
+   "new": "Oh, you're traveling?\\nThen have you ridden\\na hanging basket?\\n{1E}Lucky you.\\nI want to cross the mountains\\nand see the west too.",
+   "round": 1
+  },
+  "u_c87912a7019a": {
+   "old": "Hey, are you traveling too?\\nI'm on a journey myself.\\nI came from the east.",
+   "new": "Hey, are you traveling too?\\nI'm on a trip myself.\\nI came from the east.",
+   "round": 2
+  },
+  "u_e3196a8be390": {
+   "old": "Hmm, a girl with long ears?\\nI see... I've never heard of her...\\nOh, I know.",
+   "new": "Hmm, a long-eared girl?\\nI see... never heard of her...\\nOh, right.",
+   "round": 2
+  },
+  "u_7330c2f3fce5": {
+   "old": "The traveling boy joined\\n@M and @D's party.",
+   "new": "The boy traveler joined\\n@M and @D's group.",
+   "round": 2
+  },
+  "u_69fe864c9203": {
+   "old": "I'll search together with you.\\nActually, I was thinking that\\ntraveling alone is a little lonely.",
+   "new": "I'll search with you.\\nTruth is, I'd been thinking\\nthat traveling alone is a bit lonely.",
+   "round": 2
+  },
+  "u_2159d852beb7": {
+   "old": "Right? That's fine, isn't it?\\nHeh heh, it's decided then.",
+   "new": "Right? It's okay?\\nHeh heh, all set.",
+   "round": 2
+  },
+  "u_cab0ddade361": {
+   "old": "Let me see... n-n-north... north...\\nThere's a shrine to the northwest.\\nFrom there you enter Porossa.",
+   "new": "Um... n-n-north... north...\\nA shrine's to the northwest.\\nFrom there you enter Porossa.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

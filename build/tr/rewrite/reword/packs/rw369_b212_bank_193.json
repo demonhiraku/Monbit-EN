@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw369_b212_bank_193",
+ "source_batch": "b212_bank_193",
+ "scene": "bank_193",
+ "names": "(none)",
+ "fingerprint": "3a250561088be3ef",
+ "rows": [
+  {
+   "unit_id": "u_efb0f2395429",
+   "class": "dialogue",
+   "jp": "第·12·部{1A}ふしぎふしぎの\\n{1A}大マージックを\\n{1A}ご覧いただきましょう{1B}\\n{1E}お客様に{1A}ご注意いたします\\n{1A}舞台には{1A}あき缶やゴミは\\n{1A}投げないよう{1A}お願いします\\n{1E}それでは\\n{1A}始まり{1A}始まりーっ{1B}\\n{1A}",
+   "jp_show": "第[12]部 ふしぎふしぎの\\n 大マージックを\\n ご覧いただきましょう \\n{1E}お客様に ご注意いたします\\n 舞台には あき缶やゴミは\\n 投げないよう お願いします\\n{1E}それでは\\n 始まり 始まりーっ \\n",
+   "old_en": "Part [12]: Let us show you\\n the great and mysterious\\n magic! \\n{1E}A word of caution to our guests:\\n Please do not throw empty cans or trash\\n onto the stage.\\n{1E}Now then,\\n let the show begin, begin! \\n",
+   "constraints": "max_slot=112;lines<=1",
+   "fit": {
+    "src": "112",
+    "enc_bytes": "124",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=112;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_af082def2af8",
+   "class": "dialogue",
+   "jp": "いや{1A}いや{1A}いや{1A}いや…\\n{1A}まことに{1A}絶大なる拍手\\n{1A}ありがとう{1A}ございました{1B}\\n{1E}さて{1A}さて{1A}次に\\n{1A}お楽しみいただきますの\\n{1A}当曲芸団が{1A}誇ります…\\n{1E}輪投げの妙技で{1A}ありまーすっ{1B}\\n{1A}見ときゃ{1A}末代までの語り草\\n{1A}損はさせませんよっ{1B}\\n{1E}本日最後の大曲芸{1B}\\n{1A}始まり{1A}始まりーっ{1B}{1B}\\n{1A}",
+   "jp_show": "いや いや いや いや…\\n まことに 絶大なる拍手\\n ありがとう ございました \\n{1E}さて さて 次に\\n お楽しみいただきますの\\n 当曲芸団が 誇ります…\\n{1E}輪投げの妙技で ありまーすっ \\n 見ときゃ 末代までの語り草\\n 損はさせませんよっ \\n{1E}本日最後の大曲芸 \\n 始まり 始まりーっ \\n",
+   "old_en": "No, no, no, no...\\n Thank you so very much\\n for that tremendous applause! \\n{1E}Well, well, next\\n for your enjoyment,\\n our troupe's pride and joy...\\n{1E}The art of ring tossing! \\n You'll be telling your grandchildren about this,\\n and you won't be disappointed! \\n{1E}Today's final grand acrobatics! \\n Let the show begin, begin! \\n",
+   "constraints": "max_slot=178;lines<=1",
+   "fit": {
+    "src": "178",
+    "enc_bytes": "204",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "15",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=178;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1fca8c5340ec",
+   "class": "dialogue",
+   "jp": "えへへ\\n{1A}お母ちゃんに{1A}ないしょで\\n{1A}また{1A}見に来ちゃったんだ",
+   "jp_show": "えへへ\\n お母ちゃんに ないしょで\\n また 見に来ちゃったんだ",
+   "old_en": "Hee hee.\\n I snuck out on Mom again\\n to come see the show.",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "36",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3895d218f59a",
+   "class": "dialogue",
+   "jp": "おれは{1A}弁当もってよ\\n{1A}毎日{1A}見に来てんだよ",
+   "jp_show": "おれは 弁当もってよ\\n 毎日 見に来てんだよ",
+   "old_en": "I bring my lunch\\n and come watch every day.",
+   "constraints": "max_slot=28;lines<=2",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "29",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=28;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_458aa6a06f3b",
+   "class": "dialogue",
+   "jp": "まったく{1A}こんな世の中じゃ\\n{1A}曲芸団の芸でも{1A}見てんのが\\n{1A}唯一の{1A}楽しみだぜ…なあ{1B}？",
+   "jp_show": "まったく こんな世の中じゃ\\n 曲芸団の芸でも 見てんのが\\n 唯一の 楽しみだぜ…なあ ？",
+   "old_en": "Honestly, in a world like this,\\n watching the troupe's show is\\n the only thing I've got to look forward to... right?",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "71",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4fbdb25c1d20",
+   "class": "dialogue",
+   "jp": "あら{1A}うちの子ったら…\\n{1A}すぐに{1A}チョロチョロして\\n{1A}どっか{1A}行っちゃうんだから",
+   "jp_show": "あら うちの子ったら…\\n すぐに チョロチョロして\\n どっか 行っちゃうんだから",
+   "old_en": "Oh dear, that child of mine...\\n Always scurrying off\\n somewhere or other.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "47",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "batch_id": "r082_b082_bank_065",
+ "names": "磁力の石 = Magnet Stone (short: Magnet); 金具 = Metal Bolt (short: Bolt); トモホン = Tomohon; ビマール = Bimaal",
+ "rows": [
+  {
+   "unit_id": "u_bcc33c57ea4d",
+   "class": "record",
+   "jp": "＠·10·は\\n磁力の石を{1A}使った{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n磁力の石を 使った \\n",
+   "en": "@[10] used the Magnet Stone.\\n"
+  },
+  {
+   "unit_id": "u_ede8a7876ab9",
+   "class": "markerless-plain",
+   "jp": "何かを{1A}吸いつけた…\\n{1A}\\n{1A}\\nなんと{1A}それは{1A}アキ缶だった{1B}\\n＠·10·は{1A}アキ缶を捨てた\\n{1A}",
+   "jp_show": "何かを 吸いつけた…\\n \\n \\nなんと それは アキ缶だった \\n@[10]は アキ缶を捨てた\\n",
+   "en": "It pulled something in...\\nWhy, it's an empty can!\\n@[10] threw it out."
+  },
+  {
+   "unit_id": "u_25ba2b460bf4",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n磁力の石を{1A}使った",
+   "jp_show": "@[10]は\\n磁力の石を 使った",
+   "en": "@[10] used\\nthe Magnet Stone."
+  },
+  {
+   "unit_id": "u_23b6af63211a",
+   "class": "markerless-plain",
+   "jp": "何かを{1A}吸いつけた…",
+   "jp_show": "何かを 吸いつけた…",
+   "en": "Something stuck..."
+  },
+  {
+   "unit_id": "u_f0ccd9053021",
+   "class": "markerless-plain",
+   "jp": "なんと\\n＠·11·を\\nみつけた",
+   "jp_show": "なんと\\n@[11]を\\nみつけた",
+   "en": "Found\\n@[11]!"
+  },
+  {
+   "unit_id": "u_a0f4b61154b9",
+   "class": "markerless-plain",
+   "jp": "＠·10·は{1A}＠·11·を使った{1B}\\nしかし{1A}何も吸いつかなかった",
+   "jp_show": "@[10]は @[11]を使った \\nしかし 何も吸いつかなかった",
+   "en": "@[10] used @[11].\\nBut nothing was pulled in."
+  },
+  {
+   "unit_id": "u_893de13a733f",
+   "class": "record",
+   "jp": "トモホンが{1A}話しかけてきた{1B}\\n{1A}\\n{1A}",
+   "jp_show": "トモホンが 話しかけてきた \\n \\n",
+   "en": "Tomohon spoke to them.\\n \\n"
+  },
+  {
+   "unit_id": "u_2ddec0249763",
+   "class": "dialogue",
+   "jp": "＠Ｍどの{1B}\\n{1A}お気持ちは{1A}わかりますが\\n{1A}ぐずぐずできませんぞ{1B}",
+   "jp_show": "@Mどの \\n お気持ちは わかりますが\\n ぐずぐずできませんぞ",
+   "en": "@M, I understand how you feel,\\nbut we can't afford to dawdle."
+  },
+  {
+   "unit_id": "u_30544db2418f",
+   "class": "dialogue",
+   "jp": "あっ{1A}お客さん{1A}こんにちは{1B}\\n{1A}えっ{1B}{1A}磁力の石？{1A}そうかあ{1B}\\n{1A}そいつで金具を{1A}カチンと…{1B}\\n{1E}すいませんねえ{1A}お客さん\\n{1A}下の草っぱらですぜ{1A}落としたの\\n{1A}ひとつ{1A}金具をお願いしますよ{1B}",
+   "jp_show": "あっ お客さん こんにちは \\n えっ 磁力の石？ そうかあ \\n そいつで金具を カチンと… \\n{1E}すいませんねえ お客さん\\n 下の草っぱらですぜ 落としたの\\n ひとつ 金具をお願いしますよ",
+   "en": "Oh, hello there, traveler.\\nHuh? The Magnet Stone? I see...\\nSo with that, the Metal Bolt would go clink...\\n{1E}Sorry about this, traveler.\\nIt's in the grass down below. The one I dropped.\\nPlease, I'm begging you for that Metal Bolt."
+  },
+  {
+   "unit_id": "u_03079bbb36e0",
+   "class": "dialogue",
+   "jp": "あっこんにちは{1A}いらっしゃい{1B}\\n{1A}こんな危険な道を{1A}よく来ましたな\\n{1A}つりかごに乗りたいんでしょ？\\n{1E}申しわけ無いっ{1B}{1A}実は…\\n{1A}つりかごを動かす{1A}大切な金具を\\n{1A}どっかへ落としちまったんですわ\\n{1E}あれが無いと{1A}動かせないんですよ\\n{1A}下の草っぱらで落としたみたいで\\n{1A}草が深くて{1A}見つからないんです\\n{1E}お客さん{1A}なんとか\\n{1A}金具を見つける方法は{1A}無いかねえ\\n{1A}ほんとに困っちまってんですわ",
+   "jp_show": "あっこんにちは いらっしゃい \\n こんな危険な道を よく来ましたな\\n つりかごに乗りたいんでしょ？\\n{1E}申しわけ無いっ 実は…\\n つりかごを動かす 大切な金具を\\n どっかへ落としちまったんですわ\\n{1E}あれが無いと 動かせないんですよ\\n 下の草っぱらで落としたみたいで\\n 草が深くて 見つからないんです\\n{1E}お客さん なんとか\\n 金具を見つける方法は 無いかねえ\\n ほんとに困っちまってんですわ",
+   "en": "Hi, welcome!\\nYou came all this way down a dangerous road.\\nYou want to ride the gondola, right?\\n{1E}Sorry, but the truth is...\\nI dropped the Metal Bolt that runs it\\nsomewhere.\\n{1E}Without it, it won't move at all.\\nI think I dropped it in the grass below,\\nbut it's deep and I can't find it.\\n{1E}Traveler, can you find\\nthe Metal Bolt somehow?\\nI'm really stuck."
+  },
+  {
+   "unit_id": "u_103b118abaa5",
+   "class": "dialogue",
+   "jp": "や{1A}やや{1A}それはつりかごの＠·10·{1B}\\n{1A}お客さん{1B}{1A}ありがとうございます\\n{1A}これで{1A}つりかごを動かせます{1B}\\n＠Ｍは{1A}＠·10·を{1A}男に渡した{1B}",
+   "jp_show": "や やや それはつりかごの@[10] \\n お客さん ありがとうございます\\n これで つりかごを動かせます \\n@Mは @[10]を 男に渡した",
+   "en": "O-oh, that's the gondola's @[10]!\\nThank you, traveler.\\nNow I can move the gondola.\\n@M handed @[10] to the man."
+  },
+  {
+   "unit_id": "u_9b9fda9e5370",
+   "class": "dialogue",
+   "jp": "その{1A}磁力の石ってな便利ですなあ\\n{1A}·15··10··10·ゴールドでゆずっては…？\\n{1A}",
+   "jp_show": "その 磁力の石ってな便利ですなあ\\n [15][10][10]ゴールドでゆずっては…？\\n",
+   "en": "That Magnet Stone sure is handy.\\nWhat if I sell it for [15][10][10] gold...?"
+  },
+  {
+   "unit_id": "u_0a9e98267590",
+   "class": "dialogue",
+   "jp": "いや{1A}そこをなんとか{1A}お客さん…\\n{1A}磁力の石を{1A}·15··10··10·ゴールドで{1B}\\n{1A}",
+   "jp_show": "いや そこをなんとか お客さん…\\n 磁力の石を [15][10][10]ゴールドで \\n",
+   "en": "No, come on, please, traveler...\\nThe Magnet Stone for [15][10][10] gold.\\n"
+  },
+  {
+   "unit_id": "u_61825584bb79",
+   "class": "dialogue",
+   "jp": "ま{1A}ま{1A}お客さん{1B}{1A}どうかひとつ\\n{1A}·15··10··10·ゴールドで{1A}磁力の石を{1B}\\n{1A}",
+   "jp_show": "ま ま お客さん どうかひとつ\\n [15][10][10]ゴールドで 磁力の石を \\n",
+   "en": "S-sir, please, just this once,\\n[15][10][10] gold for Magnet Stone."
+  },
+  {
+   "unit_id": "u_58e6c2f8efd3",
+   "class": "dialogue",
+   "jp": "うーん{1A}そうですか…だめですか{1B}\\n{1A}わしも男だ{1A}あきらめましょう{1B}\\n{1A}はい{1A}あきらめましたわい",
+   "jp_show": "うーん そうですか…だめですか \\n わしも男だ あきらめましょう \\n はい あきらめましたわい",
+   "en": "Hmm, I see...no deal, huh?\\nI'm a man too. I'll give up.\\nYes, I've given up."
+  },
+  {
+   "unit_id": "u_8d0df4e89bae",
+   "class": "dialogue",
+   "jp": "いや{1A}そうですか{1B}\\n{1A}これは{1A}ありがとうございます{1B}\\n{1A}では{1A}·15··10··10·ゴールドどうぞ{1B}\\n＠Ｍは{1A}·15··10··10·ゴールド受け取り\\n＠·10·を\\n男に{1A}手渡した{1B}",
+   "jp_show": "いや そうですか \\n これは ありがとうございます \\n では [15][10][10]ゴールドどうぞ \\n@Mは [15][10][10]ゴールド受け取り\\n@[10]を\\n男に 手渡した",
+   "en": "Oh, I see?\\nWell, thank you very much.\\nHere, [15][10][10] gold for you.\\n@M took [15][10][10] gold\\nand gave @[10] to the man."
+  },
+  {
+   "unit_id": "u_524479636ce5",
+   "class": "dialogue",
+   "jp": "では{1A}お客さん{1A}つりかごにどうぞ\\n{1A}山こえ谷こえ{1A}東の小屋へ運びます\\n{1A}お代は今回タダだ{1B}{1A}お礼だよ{1B}",
+   "jp_show": "では お客さん つりかごにどうぞ\\n 山こえ谷こえ 東の小屋へ運びます\\n お代は今回タダだ お礼だよ",
+   "en": "Now then, traveler, please board the gondola.\\nOver mountains and valleys, I'll carry you to the eastern hut.\\nThe fare is free this time. It's my thanks."
+  },
+  {
+   "unit_id": "u_a038d76f2d16",
+   "class": "dialogue",
+   "jp": "はい{1A}よく来ましたですね{1B}\\n{1A}ここは{1A}東のつりかごの小屋だよ\\n{1A}ビマールの町なら{1A}この先ですよ",
+   "jp_show": "はい よく来ましたですね \\n ここは 東のつりかごの小屋だよ\\n ビマールの町なら この先ですよ",
+   "en": "Welcome, you've come far.\\nThis is the east gondola hut.\\nBimaal town is just ahead."
+  },
+  {
+   "unit_id": "u_d4e98a60331b",
+   "class": "dialogue",
+   "jp": "はい{1A}お客さん{1A}よく来ましたね{1B}\\n{1A}かごは·11··10·ゴールド{1B}{1A}のるかね？",
+   "jp_show": "はい お客さん よく来ましたね \\n かごは[11][10]ゴールド のるかね？",
+   "en": "Yes, welcome, traveler.\\nThe gondola is [11][10] gold. Riding?"
+  },
+  {
+   "unit_id": "u_f96f5f2e10b4",
+   "class": "dialogue",
+   "jp": "はいよ{1B}{1A}つりかごへどうぞっ{1B}\\n{1A}お代の·11··10·ゴールドいただいたよ{1B}\\n{1A}それじゃ{1A}動くから気をつけて…",
+   "jp_show": "はいよ つりかごへどうぞっ \\n お代の[11][10]ゴールドいただいたよ \\n それじゃ 動くから気をつけて…",
+   "en": "Right, into the gondola.\\nI've taken your [11][10] gold.\\nIt's moving now, so be careful..."
+  },
+  {
+   "unit_id": "u_7cd6c7c62e12",
+   "class": "dialogue",
+   "jp": "ありゃ{1A}困ったね{1A}お客さん\\n{1A}·11··10·ゴールド持って\\n{1A}また{1A}来ておくれよ{1B}",
+   "jp_show": "ありゃ 困ったね お客さん\\n [11][10]ゴールド持って\\n また 来ておくれよ",
+   "en": "Oh no, what a bother, traveler.\\nCome back when you have\\n[11][10] gold."
+  },
+  {
+   "unit_id": "u_03f082c43098",
+   "class": "dialogue",
+   "jp": "そうかい{1A}やめとくかね\\n{1A}また乗ってみようと{1A}思ったら\\n{1A}ぜひ{1A}来てくださいね{1B}",
+   "jp_show": "そうかい やめとくかね\\n また乗ってみようと 思ったら\\n ぜひ 来てくださいね",
+   "en": "I see, you'll pass?\\nIf you want to ride again,\\nplease do come by."
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw291_b167_bank_120",
+ "source_batch": "b167_bank_120",
+ "scene": "bank_120",
+ "names": "邪帝ギール = Gheel; カノジ = Kanoji; バニール = Banir; ガスタ = Gasta; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "d8c2be51fea7f1e0",
+ "rows": [
+  {
+   "unit_id": "u_e6755e8249f7",
+   "class": "dialogue",
+   "jp": "うれしいわー\\n{1A}お外に出られて{1B}",
+   "jp_show": "うれしいわー\\n お外に出られて",
+   "old_en": "I'm so happy!\\n I can go outside!",
+   "constraints": "max_slot=18;lines<=2",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "23",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "114",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_8f154d491927",
+   "class": "dialogue",
+   "jp": "バニールの町って\\n{1A}＠Ｍの町って\\n{1A}呼ぶように{1A}なったってね{1B}\\n{1E}町に名前が{1A}ついちゃうなんて\\n{1A}すごい人なんだろうなー\\n{1A}\\n{1E}きっと{1A}世界を\\n{1A}救ってくれるかも{1A}しんないなー\\n{1A}どんな人だろ{1A}＠Ｍさんて{1B}",
+   "jp_show": "バニールの町って\\n @Mの町って\\n 呼ぶように なったってね \\n{1E}町に名前が ついちゃうなんて\\n すごい人なんだろうなー\\n \\n{1E}きっと 世界を\\n 救ってくれるかも しんないなー\\n どんな人だろ @Mさんて",
+   "old_en": "They say Banir Town\\n has come to be called\\n @M's Town. \\n{1E}A town named after someone...\\n He must be an amazing person. \\n \\n{1E}Maybe he'll even\\n save the world. \\n I wonder what kind of person @M is.",
+   "constraints": "max_slot=118;lines<=1",
+   "fit": {
+    "src": "118",
+    "enc_bytes": "125",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "11",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=118;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_14892124e1f6",
+   "class": "dialogue",
+   "jp": "ここにいるブタが\\n{1A}邪悪の奴らだったなんて\\n{1A}信じられないでしょ{1B}？",
+   "jp_show": "ここにいるブタが\\n 邪悪の奴らだったなんて\\n 信じられないでしょ ？",
+   "old_en": "You can't believe that the pigs here\\n were the evil ones, can you?",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "39",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e32f662c56b3",
+   "class": "dialogue",
+   "jp": "目に見えて{1A}世界が\\n{1A}良くなってくようですわ{1B}\\n{1A}\\n{1E}邪帝ギールも{1A}きっと\\n{1A}あわてている{1A}ことでしょうねぇ\\n{1A}それにしても…\\n{1E}どこのどなたが\\n{1A}私たちを{1A}お守りくださるのか？\\n{1A}\\n{1E}こんなことが{1A}できるのは\\n{1A}あの{1A}モンビット族の方や\\n{1A}ドラゴンの力…{1A}信じられないわ{1B}",
+   "jp_show": "目に見えて 世界が\\n 良くなってくようですわ \\n \\n{1E}邪帝ギールも きっと\\n あわてている ことでしょうねぇ\\n それにしても…\\n{1E}どこのどなたが\\n 私たちを お守りくださるのか？\\n \\n{1E}こんなことが できるのは\\n あの モンビット族の方や\\n ドラゴンの力… 信じられないわ",
+   "old_en": "It seems the world is\\n visibly getting better. \\n \\n{1E}Evil Emperor Gheel must surely\\n be in a panic too, I'd say.\\n Even so...\\n{1E}Just who is it\\n that is protecting us? \\n \\n{1E}Only that Monbit person\\n or the power of a dragon could do this...\\n I can't believe it.",
+   "constraints": "max_slot=152;lines<=1",
+   "fit": {
+    "src": "152",
+    "enc_bytes": "159",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=152;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9f350b367281",
+   "class": "dialogue",
+   "jp": "村を荒す{1A}邪悪の化け物を\\n{1A}みんなブタに{1A}しちゃったんだぜ\\n{1A}すごいだろ{1B}{1A}エヘン{1B}",
+   "jp_show": "村を荒す 邪悪の化け物を\\n みんなブタに しちゃったんだぜ\\n すごいだろ エヘン",
+   "old_en": "The evil monsters that ravaged the village\\n were all turned into pigs by everyone.\\n Amazing, huh? Ahem!",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "68",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_51959dedd3b8",
+   "class": "dialogue",
+   "jp": "わーっ{1B}{1A}ゴ…ゴメンよー\\n{1A}薬を{1A}まちがえちゃったみたい…\\n{1A}ど{1A}どうしよう{1A}オロオロ…",
+   "jp_show": "わーっ ゴ…ゴメンよー\\n 薬を まちがえちゃったみたい…\\n ど どうしよう オロオロ…",
+   "old_en": "Waah! S...sorry!\\n It seems I gave the wrong medicine...\\n Wh-what do I do? I'm flustered...",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "61",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_301f968a41e0",
+   "class": "dialogue",
+   "jp": "この前は{1A}ごめんなさい{1B}\\n{1A}ぼく{1A}いい子になりますから…\\n{1A}\\n{1E}人のためになるような…そう\\n{1A}あの{1A}モンビットの大神官みたいに\\n{1A}偉い人に{1A}なります{1B}\\n{1E}だから{1A}許してね{1B}{1A}ねっねっ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "この前は ごめんなさい \\n ぼく いい子になりますから…\\n \\n{1E}人のためになるような…そう\\n あの モンビットの大神官みたいに\\n 偉い人に なります \\n{1E}だから 許してね ねっねっ \\n \\n",
+   "old_en": "I'm sorry about before. \\n I'll be a good kid, so... \\n \\n{1E}Someone useful to others... yes,\\n I'll become a great person\\n like that Monbit Great Priest. \\n{1E}So forgive me, okay? Okay? \\n \\n",
+   "constraints": "max_slot=107;lines<=1",
+   "fit": {
+    "src": "107",
+    "enc_bytes": "113",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "7",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=107;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5fd7597d5d34",
+   "class": "dialogue",
+   "jp": "よお{1B}{1A}旅のみやげ話に\\n{1A}いい物{1A}見せてやろうか？\\n{1A}",
+   "jp_show": "よお 旅のみやげ話に\\n いい物 見せてやろうか？\\n",
+   "old_en": "Hey, want me to show you something good\\n for your travel stories? \\n",
+   "constraints": "max_slot=31;lines<=3",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "39",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=3"
+   }
+  }
+ ]
+}

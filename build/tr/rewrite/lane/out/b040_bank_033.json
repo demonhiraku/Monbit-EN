@@ -1,0 +1,91 @@
+{
+ "batch_id": "b040_bank_033",
+ "ok": true,
+ "units": {
+  "u_3524c98e2e87": {
+   "faithful": "I hope it helps.\\nPlease, take it.\\n",
+   "final": "I hope it helps.\\nPlease, take it.\\n"
+  },
+  "u_e1284d6d5586": {
+   "faithful": "Please come back for it anytime.\\nIt should be of use to you.\\nI'll be waiting.",
+   "final": "Come back for it anytime.\\nIt should be of use to you.\\nI'll be waiting."
+  },
+  "u_6c779709e1d7": {
+   "faithful": "@[10] received\\n@[11]",
+   "final": "@[10] received\\n@[11]"
+  },
+  "u_db1f62fcca11": {
+   "faithful": "@[10] put\\n@[11]\\ninto @[12]'s item bag",
+   "final": "@[10] put\\n@[11]\\ninto @[12]'s item bag"
+  },
+  "u_a278416ad010": {
+   "faithful": "@[12] received\\n@[11]",
+   "final": "@[12] received\\n@[11]"
+  },
+  "u_c9ecc52f1061": {
+   "faithful": "But @[10]'s\\nbelongings are full,\\nso @[11] cannot be taken",
+   "final": "But @[10]'s\\nbag is full, so\\n@[11] cannot be taken"
+  },
+  "u_032b3f5fbb3d": {
+   "faithful": "Welcome.\\nThis is a weapon and armor shop.\\nWhat can I do for you?",
+   "final": "Welcome.\\nThis is a weapon and armor shop.\\nWhat can I do for you?"
+  },
+  "u_5769b988f29c": {
+   "faithful": "Is there\\nanything else?\\n",
+   "final": "Anything\\nelse?\\n"
+  },
+  "u_56d07e32f01d": {
+   "faithful": "If it's @[10], I'll buy it for\\n@[11] gold. Is that all right?\\n",
+   "final": "For @[10], I'll pay\\n@[11] gold. Is that all right?\\n"
+  },
+  "u_b8536aedbdba": {
+   "faithful": "Dirk\\nWhen equipped, attack power\\nrises by [11][12] points",
+   "final": "Dirk\\nWhen equipped, attack power\\nrises by [11][12] points"
+  },
+  "u_1e1aa0b7df9a": {
+   "faithful": "Trip Hat\\nWhen equipped, defense power\\nrises by [12] points",
+   "final": "Trip Hat\\nWhen equipped, defense power\\nrises by [12] points"
+  },
+  "u_32d9107bdc9c": {
+   "faithful": "Trip Cape\\nWhen equipped, agility\\nrises by [15] points",
+   "final": "Trip Cape\\nWhen equipped, agility\\nrises by [15] points"
+  },
+  "u_03a527e69355": {
+   "faithful": "Welcome to the hot spring inn.\\nA night's stay is @[10] gold. Will you stay?\\n",
+   "final": "Welcome to the hot spring inn.\\nA night's stay is @[10] gold. Will you stay?\\n"
+  },
+  "u_5b2877304e5e": {
+   "faithful": "Then that will be @[10] gold.\\nThank you.\\nPlease relax and enjoy.",
+   "final": "That will be @[10] gold.\\nThank you.\\nPlease relax and enjoy."
+  },
+  "u_27d5d81e0626": {
+   "faithful": "Peace is the best thing of all.\\nI hope the whole world\\nreturns to peace...",
+   "final": "Peace is the best thing of all.\\nI hope the whole world\\nreturns to peace..."
+  },
+  "u_b85f027e2127": {
+   "faithful": "When I traveled the foot of the northern mountains before,\\nI saw a strange moss that shone with light.",
+   "final": "When I traveled the foot of the northern mountains before,\\nI saw a strange moss that shone with light."
+  },
+  "u_4ae6f8c9cedd": {
+   "faithful": "When I traveled the foot of the northern mountains before,\\nI saw a moss that shone with light,\\nbut what was that?",
+   "final": "When I traveled the foot of the northern mountains before,\\nI saw a moss that shone with light,\\nbut what was that?"
+  },
+  "u_a5675123d55d": {
+   "faithful": "But now that there is no light,\\nsearching for it again is impossible.\\nWill the light ever return?",
+   "final": "But now that there is no light,\\nsearching for it again is impossible.\\nWill the light ever return?"
+  },
+  "u_5362ecf7a77f": {
+   "faithful": "Welcome.\\nThis is an item shop.\\nWhat can I do for you?",
+   "final": "Welcome.\\nThis is an item shop.\\nWhat can I do for you?"
+  },
+  "u_b8825586b51f": {
+   "faithful": "Doctor Grass\\nA handy herb that can wipe away\\nall poison, paralysis, and numbness in the body",
+   "final": "Doctor Grass\\nA handy herb that can wipe away\\nall poison, paralysis, and numbness in the body"
+  },
+  "u_7e2c22a38688": {
+   "faithful": "Numb Powder\\nA powder that numbs monsters\\nand lowers their attack power. Effective on nearby enemies",
+   "final": "Numb Powder\\nA powder that numbs monsters\\nand lowers their attack power. Effective on nearby enemies"
+  }
+ },
+ "bad": {}
+}

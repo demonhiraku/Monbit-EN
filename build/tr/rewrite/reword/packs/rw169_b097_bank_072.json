@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw169_b097_bank_072",
+ "source_batch": "b097_bank_072",
+ "scene": "bank_072",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; アルマ = Alma; トムス = Tomus; 大神官 = Great Priest; モンビット族 = Monbit; ロシル族 = Rosil",
+ "fingerprint": "acdf802f4762f676",
+ "rows": [
+  {
+   "unit_id": "u_fa519d42d444",
+   "class": "dialogue",
+   "jp": "ごめんなさい{1B}\\n{1A}したくに{1A}てまどっちゃって\\n{1A}でも{1A}もう用意できたわ{1B}",
+   "jp_show": "ごめんなさい \\n したくに てまどっちゃって\\n でも もう用意できたわ",
+   "old_en": "I'm sorry.\\nI took too long getting ready.\\nBut I'm all set now.",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "41",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ac8db699f790",
+   "class": "dialogue",
+   "jp": "うふふっ{1A}あらためまして…\\n{1A}私が{1A}王女マーブルです{1B}\\n{1A}さあ{1A}旅をつづけましょう{1B}",
+   "jp_show": "うふふっ あらためまして…\\n 私が 王女マーブルです \\n さあ 旅をつづけましょう",
+   "old_en": "Hee hee. Let me introduce myself...\\nI am Princess Marble.\\nNow, let's continue our journey.",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "62",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_38c081a309db",
+   "class": "dialogue",
+   "jp": "邪帝ギールのいる城は\\n{1A}まだまだ{1A}ずっと遠いわ\\n{1A}でも{1A}へこたれるもんですか{1B}",
+   "jp_show": "邪帝ギールのいる城は\\n まだまだ ずっと遠いわ\\n でも へこたれるもんですか",
+   "old_en": "The castle where Evil Emperor Gheel is\\nis still very far away.\\nBut I won't give up!",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "57",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bfb14309aca0",
+   "class": "dialogue",
+   "jp": "力を合わせて\\n{1A}みんなを苦しめている\\n{1A}邪帝ギールを{1A}倒しましょう{1B}",
+   "jp_show": "力を合わせて\\n みんなを苦しめている\\n 邪帝ギールを 倒しましょう",
+   "old_en": "Let's join our strength and defeat\\nEvil Emperor Gheel, who torments\\neveryone.",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "52",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_393a6ccfa23e",
+   "class": "markerless-plain",
+   "jp": "王女＠Ｑが\\n旅の仲間に{1A}加わった{1B}\\nと思った{1A}その瞬間",
+   "jp_show": "王女@Qが\\n旅の仲間に 加わった \\nと思った その瞬間",
+   "old_en": "Princess @Q joined the party.\\nJust as they thought that, at that very moment...",
+   "constraints": "max_slot=38",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "52",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38"
+   }
+  },
+  {
+   "unit_id": "u_0434b571ca47",
+   "class": "dialogue",
+   "jp": "どおも{1A}どおも{1A}こんにちはー\\n{1A}よく{1A}アルマの村へ来たね\\n{1A}うちら{1A}ロシル族のもんだよ",
+   "jp_show": "どおも どおも こんにちはー\\n よく アルマの村へ来たね\\n うちら ロシル族のもんだよ",
+   "old_en": "Hello, hello, how do you do.\\nYou've come all the way to Alma Village.\\nWe're of the Rosil people.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "64",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_cdecc6fbeace",
+   "class": "dialogue",
+   "jp": "プテラードは{1A}どうしたんだか\\n{1A}ここんとこ{1A}見なくなってな\\n{1A}ちっとは{1A}安心してますよ{1B}",
+   "jp_show": "プテラードは どうしたんだか\\n ここんとこ 見なくなってな\\n ちっとは 安心してますよ",
+   "old_en": "I wonder what's become of Pterad.\\nIt hasn't been seen around here lately.\\nI'm a little relieved, at least.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "70",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3e8f75769e6e",
+   "class": "dialogue",
+   "jp": "なに{1B}{1A}あんたの友だちが\\n{1A}プテラードに{1A}さらわれたって？\\n{1A}そ{1A}そいつあ…気の毒だが…",
+   "jp_show": "なに あんたの友だちが\\n プテラードに さらわれたって？\\n そ そいつあ…気の毒だが…",
+   "old_en": "What, your friend was abducted\\nby Pterad?\\nTh-that's... I'm sorry to hear it, but...",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "56",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  }
+ ]
+}

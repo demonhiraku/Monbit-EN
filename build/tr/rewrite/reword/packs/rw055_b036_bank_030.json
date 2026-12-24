@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw055_b036_bank_030",
+ "source_batch": "b036_bank_030",
+ "scene": "bank_030",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 旅人の服 = Traveler's Clothes (short: Traveler); 旅のナイフ = Trip Knife; 元気のコケ = Vigor Moss (short: Vigor); アゼス = Azes; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "eed4c76495b782b4",
+ "rows": [
+  {
+   "unit_id": "u_b699a7bcbc9d",
+   "class": "dialogue",
+   "jp": "この子こそ{1A}大神官の血をひきし\\n{1A}モンビット族最後のひとり\\n{1A}平和への望みを{1A}つなぐお方だ",
+   "jp_show": "この子こそ 大神官の血をひきし\\n モンビット族最後のひとり\\n 平和への望みを つなぐお方だ",
+   "old_en": "This child is of the Great Priest's blood, the last of the Monbit people, the one who carries on the hope for peace.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "74",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  }
+ ]
+}

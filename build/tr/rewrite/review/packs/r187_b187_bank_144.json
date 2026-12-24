@@ -1,0 +1,97 @@
+{
+ "batch_id": "r187_b187_bank_144",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; ブラキール = Brakeel; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_1b3c5a2de195",
+   "class": "dialogue",
+   "jp": "ぐふふふっ{1A}待っていたぞ{1B}\\n{1A}おまえが{1A}大神官の血を引く者か？\\n{1A}なんとまだ{1A}ガキではないか{1B}",
+   "jp_show": "ぐふふふっ 待っていたぞ \\n おまえが 大神官の血を引く者か？\\n なんとまだ ガキではないか",
+   "en": "Gufufufu... I've been waiting.\\nSo you're the one with the Great Priest's blood?\\nWhy, you're still just a brat!"
+  },
+  {
+   "unit_id": "u_5f96ed15b63f",
+   "class": "dialogue",
+   "jp": "おまえなどに{1A}やられるとは\\n{1A}ブラキールめ{1A}なさけない奴よ…\\n{1A}ましてや{1A}エローやレッダめもな",
+   "jp_show": "おまえなどに やられるとは\\n ブラキールめ なさけない奴よ…\\n ましてや エローやレッダめもな",
+   "en": "Beaten by you...\\nBrakeel, what a pitiful fool...\\nAnd Ero and Redda too."
+  },
+  {
+   "unit_id": "u_6ffa68c11163",
+   "class": "dialogue",
+   "jp": "ぐふふっ{1A}おまえは\\n{1A}シーアランドの{1A}守り神の石像と\\n{1A}シーアの印が{1A}ほしいのだろうが",
+   "jp_show": "ぐふふっ おまえは\\n シーアランドの 守り神の石像と\\n シーアの印が ほしいのだろうが",
+   "en": "Gufufu... You want Sealand's guardian Stone Idol\\nand Shia's seal, right?"
+  },
+  {
+   "unit_id": "u_0b3a6c79f63c",
+   "class": "dialogue",
+   "jp": "このバーブが{1A}持っておるよ\\n{1A}ふたつともな…{1A}だがな\\n{1A}おまえが{1A}手にすることはできぬ",
+   "jp_show": "このバーブが 持っておるよ\\n ふたつともな… だがな\\n おまえが 手にすることはできぬ",
+   "en": "This Baab holds both...\\nBut you'll never get your hands on them."
+  },
+  {
+   "unit_id": "u_2680532b4c3f",
+   "class": "dialogue",
+   "jp": "ぐふふっ{1A}なぜなら{1A}おまえは\\n{1A}ここで{1A}倒れるからよ\\n{1A}このバーブさまの手によってな{1B}",
+   "jp_show": "ぐふふっ なぜなら おまえは\\n ここで 倒れるからよ\\n このバーブさまの手によってな",
+   "en": "Gufufu... Because you'll fall right here,\\nby Baab's own hand!"
+  },
+  {
+   "unit_id": "u_0e59f8d4ac6c",
+   "class": "dialogue",
+   "jp": "邪帝ギールさまよ{1B}{1A}ごらんあれ{1B}\\n{1A}今{1A}このおろかなる者の魂を\\n{1A}ギールさまに{1A}ささげましょうぞ{1B}",
+   "jp_show": "邪帝ギールさまよ ごらんあれ \\n 今 このおろかなる者の魂を\\n ギールさまに ささげましょうぞ",
+   "en": "Behold, Evil Emperor Gheel-sama!\\nNow I offer you this fool's soul!"
+  },
+  {
+   "unit_id": "u_7ba0cb7e8694",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪が\\n光りかがやいた{1B}\\n{1A}\\nシーアの印は{1A}みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "jp_show": "モンビットの印の輪が\\n光りかがやいた \\n \\nシーアの印は みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "en": "The Monbit seal ring glowed brightly.\\n\\nShia's seal was guided\\ninto the Monbit seal ring."
+  },
+  {
+   "unit_id": "u_0a51838c12b0",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\nシーアの印を\\n手に入れた",
+   "jp_show": "@[10]は\\nシーアの印を\\n手に入れた",
+   "en": "@[10] got\\nShia's seal."
+  },
+  {
+   "unit_id": "u_95c677c6dd6d",
+   "class": "dialogue",
+   "jp": "私だ{1A}邪帝ギールだ{1B}\\n{1A}また会えて{1A}うれしいよ\\n{1A}ええ{1A}大神官のこせがれよ",
+   "jp_show": "私だ 邪帝ギールだ \\n また会えて うれしいよ\\n ええ 大神官のこせがれよ",
+   "en": "It is I, Evil Emperor Gheel.\\nGood to see you again.\\nYes, you whelp of the Great Priest."
+  },
+  {
+   "unit_id": "u_79bc214a6d7f",
+   "class": "dialogue",
+   "jp": "だいぶ{1A}力をつけたようだな\\n{1A}ふふふ{1A}安心したわ\\n{1A}でくのぼうでなくてな",
+   "jp_show": "だいぶ 力をつけたようだな\\n ふふふ 安心したわ\\n でくのぼうでなくてな",
+   "en": "You've grown quite a bit stronger.\\nFufufu, I'm relieved.\\nSo you're not a good-for-nothing after all."
+  },
+  {
+   "unit_id": "u_343a34e26aaf",
+   "class": "dialogue",
+   "jp": "私は{1A}楽しみに待っているよ\\n{1A}だがな{1A}我が城まで来れるかな？\\n{1A}海をこえねば{1A}ならんのだぞ…",
+   "jp_show": "私は 楽しみに待っているよ\\n だがな 我が城まで来れるかな？\\n 海をこえねば ならんのだぞ…",
+   "en": "I'm eager to see it.\\nBut can you even reach my castle?\\nYou must cross the sea..."
+  },
+  {
+   "unit_id": "u_4441f46b26c5",
+   "class": "dialogue",
+   "jp": "海は{1A}恐ろしいところよ\\n{1A}バーブのような{1A}まぬけはおらぬわ\\n{1A}楽しい旅だとよいな{1B}{1A}はははは…",
+   "jp_show": "海は 恐ろしいところよ\\n バーブのような まぬけはおらぬわ\\n 楽しい旅だとよいな はははは…",
+   "en": "The sea is a dreadful place.\\nNo fool like Baab will be there.\\nI hope you enjoy the trip. Hahahaha..."
+  },
+  {
+   "unit_id": "u_b909f167c1d7",
+   "class": "record",
+   "jp": "＠·10·は\\nなにも出来ない{1B}",
+   "jp_show": "@[10]は\\nなにも出来ない",
+   "en": "@[10] can't\\ndo anything"
+  }
+ ]
+}

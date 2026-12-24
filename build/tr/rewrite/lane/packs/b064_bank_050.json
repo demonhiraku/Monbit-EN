@@ -1,0 +1,153 @@
+{
+ "batch_id": "b064_bank_050",
+ "scene": "bank_050",
+ "prev": [],
+ "next": [],
+ "names": "カリアランド = Karialand; マグーダ = Maguda; 邪王レッダ = Redda; まねきの粉 = Lure Powder (short: LurePwd); 石像 = Stone Idol (short: Idol); トビー = Toby; ゴラン = Golan; カバロ = Kabaro; リスカ = Riska; サニア = Sania; トルポノ = Torpono; トイジン族 = Toijin",
+ "rows": [
+  {
+   "unit_id": "u_51cf1775051d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "若者よ{1B}{1A}よくサニアの村へ\\n{1A}北西に行けば{1A}ゴランの村じゃよ\\n{1A}",
+   "jp_show": "若者よ よくサニアの村へ\\n 北西に行けば ゴランの村じゃよ\\n",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_27ff5d95526b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=104;lines<=6",
+   "jp": "若者よ{1B}{1A}よくサニアの村へ\\n{1A}ここから北西には{1A}ゴランの村が\\n{1A}あるんじゃが{1A}はてしなく遠い\\n{1E}まずは{1A}東のリスカに向かうのじゃ\\n{1A}じじいの助言じゃ\\n{1A}素直にききなされ{1A}ふぉっふぉっ",
+   "jp_show": "若者よ よくサニアの村へ\\n ここから北西には ゴランの村が\\n あるんじゃが はてしなく遠い\\n{1E}まずは 東のリスカに向かうのじゃ\\n じじいの助言じゃ\\n 素直にききなされ ふぉっふぉっ",
+   "legacy_len": 158
+  },
+  {
+   "unit_id": "u_486b1b56bf69",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "若者よ{1B}{1A}よくサニアの村へ\\n{1A}ほこらの場所なら\\n{1A}村を南に出て{1A}東の方じゃよ",
+   "jp_show": "若者よ よくサニアの村へ\\n ほこらの場所なら\\n 村を南に出て 東の方じゃよ",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_9f057084dd72",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=1",
+   "jp": "トルポノの町の人は\\n{1A}みなさん{1A}元気ですってね{1B}\\n{1A}よかったわあ",
+   "jp_show": "トルポノの町の人は\\n みなさん 元気ですってね \\n よかったわあ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_421a7c8f0148",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=115;lines<=1",
+   "jp": "西の方の{1A}トルポノの町の人は\\n{1A}とっても{1A}かわいそう{1B}\\n{1A}火に囲まれて{1A}熱いでしょうに…\\n{1E}石像様が{1A}見守っていてくだされば\\n{1A}あんな火事も{1A}起きなかったのに\\n{1A}石像様は{1A}どこにあるのかしら？",
+   "jp_show": "西の方の トルポノの町の人は\\n とっても かわいそう \\n 火に囲まれて 熱いでしょうに…\\n{1E}石像様が 見守っていてくだされば\\n あんな火事も 起きなかったのに\\n 石像様は どこにあるのかしら？",
+   "legacy_len": 113
+  },
+  {
+   "unit_id": "u_3f4fdb97e6ea",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "あたしも{1A}旅してみたいわー\\n{1A}でも{1A}かあちゃん許さないだろなー\\n{1A}いいわねー{1A}おにいちゃん{1B}",
+   "jp_show": "あたしも 旅してみたいわー\\n でも かあちゃん許さないだろなー\\n いいわねー おにいちゃん",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_549acfd16770",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "邪王レッダが{1A}来る前は\\n{1A}こんなじゃなかったのよ\\n{1A}もっと美しい{1A}国だったんだから{1B}",
+   "jp_show": "邪王レッダが 来る前は\\n こんなじゃなかったのよ\\n もっと美しい 国だったんだから",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_d4b967fef463",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=59;lines<=3",
+   "jp": "私達は{1A}トイジン族といいます\\n{1A}そして{1A}ここはサニアの村ですのよ\\n{1A}石像のほこらは{1A}村の東の方ですわ",
+   "jp_show": "私達は トイジン族といいます\\n そして ここはサニアの村ですのよ\\n 石像のほこらは 村の東の方ですわ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_4bd446e04605",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=100;lines<=6",
+   "jp": "れん金術師の{1A}トビーという人が\\n{1A}溶岩を固める粉を{1A}作れるという\\n{1A}そんな話{1A}聞いたことがあるな\\n{1E}確か{1A}カバロの村に\\n{1A}そういう人がいるという\\n{1A}ことだったと思うが…",
+   "jp_show": "れん金術師の トビーという人が\\n 溶岩を固める粉を 作れるという\\n そんな話 聞いたことがあるな\\n{1E}確か カバロの村に\\n そういう人がいるという\\n ことだったと思うが…",
+   "legacy_len": 130
+  },
+  {
+   "unit_id": "u_152a3e7fa9a8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "守り神の石像が{1A}ほこらで\\n{1A}わしらを見守ってくれてる限り\\n{1A}この国の土地は{1A}安心だぜ{1B}",
+   "jp_show": "守り神の石像が ほこらで\\n わしらを見守ってくれてる限り\\n この国の土地は 安心だぜ",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_fb8ebd24cf80",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=108;lines<=1",
+   "jp": "邪王レッダの部下で\\n{1A}マグーダって奴{1A}知ってるかい？\\n{1A}そいつが{1A}石像を盗んだようだ{1B}\\n{1E}守り神の石像を{1A}とり戻して\\n{1A}安置しないと{1A}このままじゃ\\n{1A}カリアランドは{1A}溶岩の海だ{1B}",
+   "jp_show": "邪王レッダの部下で\\n マグーダって奴 知ってるかい？\\n そいつが 石像を盗んだようだ \\n{1E}守り神の石像を とり戻して\\n 安置しないと このままじゃ\\n カリアランドは 溶岩の海だ",
+   "legacy_len": 167
+  },
+  {
+   "unit_id": "u_0b718152a6db",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "西の洞くつの前は\\n{1A}すっごい谷に{1A}なってるんだ{1B}\\n{1A}ロープでも張らないと{1A}渡れないよ",
+   "jp_show": "西の洞くつの前は\\n すっごい谷に なってるんだ \\n ロープでも張らないと 渡れないよ",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_81df031b3dce",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "いやー\\n{1A}世の中{1A}何がおこるかわからんぜ\\n{1A}レッダが{1A}たおされたんだとよ{1B}",
+   "jp_show": "いやー\\n 世の中 何がおこるかわからんぜ\\n レッダが たおされたんだとよ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_78ee00d844cb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "東にいきゃ{1A}リスカの村だ\\n{1A}そこから南にゃ{1A}なんと{1A}あんた\\n{1A}邪王レッダの城だとよ{1B}",
+   "jp_show": "東にいきゃ リスカの村だ\\n そこから南にゃ なんと あんた\\n 邪王レッダの城だとよ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_49684cac705f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=24",
+   "jp": "体力を\\n·17··10·ポイント回復する{1A}薬のコケ",
+   "jp_show": "体力を\\n[17][10]ポイント回復する 薬のコケ",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_32b84d80507e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=61",
+   "jp": "まねきの粉（まねきのこな）\\n魔物たちの好む{1A}香りを出す粉\\n遠くの魔物たちを{1A}近くへ誘い寄せる",
+   "jp_show": "まねきの粉（まねきのこな）\\n魔物たちの好む 香りを出す粉\\n遠くの魔物たちを 近くへ誘い寄せる",
+   "legacy_len": 66
+  }
+ ]
+}

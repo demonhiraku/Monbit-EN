@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw071_b044_bank_034",
+ "source_batch": "b044_bank_034",
+ "scene": "bank_034",
+ "names": "(none)",
+ "fingerprint": "77ddd0ecd336f241",
+ "rows": [
+  {
+   "unit_id": "u_13a15665fa53",
+   "class": "dialogue",
+   "jp": "すいませんが{1A}蔵がいっぱいで\\n{1A}あずかれません{1B}\\n{1A}また{1A}ご利用ください{1B}",
+   "jp_show": "すいませんが 蔵がいっぱいで\\n あずかれません \\n また ご利用ください",
+   "old_en": "Sorry, the storehouse is full,\\n so we can't store it. \\n Please come again.",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "43",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5a4602a5a349",
+   "class": "dialogue",
+   "jp": "では{1A}どうぞ{1B}{1A}あずかり代を\\n{1A}＠·12·ゴールドいただきました{1B}",
+   "jp_show": "では どうぞ あずかり代を\\n @[12]ゴールドいただきました",
+   "old_en": "Here you are. We received\\n @[12] gold as the storage fee.",
+   "constraints": "max_slot=32;lines<=1",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "35",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8af7e70737a3",
+   "class": "dialogue",
+   "jp": "お客さん{1A}お金がたりない\\n{1A}ようですね{1B}",
+   "jp_show": "お客さん お金がたりない\\n ようですね",
+   "old_en": "Customer, you don't\\n seem to have enough money.",
+   "constraints": "max_slot=22;lines<=1",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "28",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4bd6001e2986",
+   "class": "dialogue",
+   "jp": "あずかり屋さんて{1A}便利よね{1B}",
+   "jp_show": "あずかり屋さんて 便利よね",
+   "old_en": "Storage shops sure are handy.",
+   "constraints": "max_slot=17;lines<=1",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "19",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17;jp_lines=1"
+   }
+  }
+ ]
+}

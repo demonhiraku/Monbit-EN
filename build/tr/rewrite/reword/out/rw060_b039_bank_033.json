@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw060_b039_bank_033",
+ "fingerprint": "24e08a85e3ca1d8a",
+ "units": {
+  "u_6be74ca494b5": {
+   "old": "It's pitch dark outside! I'm scared!",
+   "new": "It's dark out! I'm scared!",
+   "round": 1
+  },
+  "u_cbc82e02fe3f": {
+   "old": "When I grow up, I want to marry someone strong, just like you, big brother.",
+   "new": "When I'm grown, I want to marry a strong man like you, big brother.",
+   "round": 1
+  },
+  "u_19547d927acd": {
+   "old": "I hear the ant monsters were defeated. And the Ant Tower was destroyed too...",
+   "new": "I hear the ant monsters were beaten. And the Ant Tower was wrecked too...",
+   "round": 1
+  },
+  "u_491ff59ccb3b": {
+   "old": "The quicksand won't vanish unless the ant monsters in the eastern tower are defeated.",
+   "new": "The quicksand won't clear until the ant monsters in the east tower are beaten.",
+   "round": 2
+  },
+  "u_29174176123b": {
+   "old": "I hear the Warrior's Cape that soldiers carry resists the ants' formic acid.",
+   "new": "Soldiers say the Warrior's Cape they carry resists ant formic acid.",
+   "round": 2
+  },
+  "u_28a15baafd0c": {
+   "old": "You're the village's benefactor, @M. You've grown even stronger and sturdier.",
+   "new": "You're the village's benefactor, @M. You've grown so sturdy.",
+   "round": 2
+  },
+  "u_1ca6f97f6248": {
+   "old": "Big brother, you're so strong. I want to be strong too.",
+   "new": "Big bro, you're strong!\\nI wanna be strong too.",
+   "round": 2
+  },
+  "u_1221f6587bdd": {
+   "old": "You're the village's benefactor, @M.\\n{1E}\\nOh, I thought you were a boy, but you're a girl. Forgive me. Your ears looked so alike, you see.",
+   "new": "You're the village benefactor, @M.\\n{1E}\\nI took you for a boy, but you're a girl. Sorry-your ears matched.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

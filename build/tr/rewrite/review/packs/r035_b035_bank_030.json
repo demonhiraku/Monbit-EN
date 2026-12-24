@@ -1,0 +1,160 @@
+{
+ "batch_id": "r035_b035_bank_030",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_5ed31e27d7df",
+   "class": "dialogue",
+   "jp": "呪われている人は\\n{1A}いないようじゃの{1B}",
+   "jp_show": "呪われている人は\\n いないようじゃの",
+   "en": "Seems no one here is cursed."
+  },
+  {
+   "unit_id": "u_1340a23367cd",
+   "class": "dialogue",
+   "jp": "どなたの\\n{1A}呪いを{1A}とくのかな？",
+   "jp_show": "どなたの\\n 呪いを とくのかな？",
+   "en": "Whose curse shall I break?"
+  },
+  {
+   "unit_id": "u_7bd4bee09e1c",
+   "class": "dialogue",
+   "jp": "＠·10·さんですな\\n{1A}では{1A}呪いときの{1A}まじないを…",
+   "jp_show": "@[10]さんですな\\n では 呪いときの まじないを…",
+   "en": "@[10], is it?\\nThen here is the curse-breaking charm..."
+  },
+  {
+   "unit_id": "u_57b183adcda1",
+   "class": "markerless-plain",
+   "jp": "＠·10·の{1A}呪いは{1A}とかれた",
+   "jp_show": "@[10]の 呪いは とかれた",
+   "en": "@[10]'s curse is lifted."
+  },
+  {
+   "unit_id": "u_920038330da5",
+   "class": "dialogue",
+   "jp": "＠·10·が{1A}レベルを上げるには\\n{1A}あと{1A}＠·11·の経験を\\n{1A}積み重ねて{1A}ゆくことじゃ{1B}",
+   "jp_show": "@[10]が レベルを上げるには\\n あと @[11]の経験を\\n 積み重ねて ゆくことじゃ",
+   "en": "To raise a level, @[10] needs @[11] more EXP."
+  },
+  {
+   "unit_id": "u_84bd13f60dc8",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちはなんでも屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちはなんでも屋だよ\\n どんな用事かね？",
+   "en": "Welcome!\\nWe do it all here.\\nWhat do you need?"
+  },
+  {
+   "unit_id": "u_23103e08f049",
+   "class": "dialogue",
+   "jp": "ほかに{1A}用事は\\n{1A}あるかね？",
+   "jp_show": "ほかに 用事は\\n あるかね？",
+   "en": "Anything else you need?"
+  },
+  {
+   "unit_id": "u_cbd5b31cd5d6",
+   "class": "dialogue",
+   "jp": "また来てくださいね{1B}\\n{1A}\\n{1A}",
+   "jp_show": "また来てくださいね \\n \\n",
+   "en": "Please come again."
+  },
+  {
+   "unit_id": "u_bf0b410bf1b6",
+   "class": "dialogue",
+   "jp": "旅は{1A}つらいだろうけど\\n{1A}がんばってくださいね\\n{1A}＠Ｍさん{1B}",
+   "jp_show": "旅は つらいだろうけど\\n がんばってくださいね\\n @Mさん",
+   "en": "The road is hard, but hang in there,\\n@M."
+  },
+  {
+   "unit_id": "u_a2937fd34ddb",
+   "class": "dialogue",
+   "jp": "どれを買って\\n{1A}もらえるかね？\\n{1A}",
+   "jp_show": "どれを買って\\n もらえるかね？\\n",
+   "en": "Which one will you buy?"
+  },
+  {
+   "unit_id": "u_adec5e220df3",
+   "class": "dialogue",
+   "jp": "＠·10·だね\\n{1A}どうもありがとう{1B}\\n{1A}",
+   "jp_show": "@[10]だね\\n どうもありがとう \\n",
+   "en": "@[10], right?\\nThank you very much."
+  },
+  {
+   "unit_id": "u_2f924f639575",
+   "class": "dialogue",
+   "jp": "どなたがこれを\\n{1A}持つのかね？\\n{1A}",
+   "jp_show": "どなたがこれを\\n 持つのかね？\\n",
+   "en": "Who will carry this?"
+  },
+  {
+   "unit_id": "u_010882018f2d",
+   "class": "dialogue",
+   "jp": "＠·11·さんはこれを装備\\n{1A}できないけどいいのかい？\\n{1A}",
+   "jp_show": "@[11]さんはこれを装備\\n できないけどいいのかい？\\n",
+   "en": "@[11] can't equip this. Is that OK?"
+  },
+  {
+   "unit_id": "u_d2915fc25583",
+   "class": "dialogue",
+   "jp": "では＠·11·さん\\n{1A}これをどうぞ{1B}\\n{1A}",
+   "jp_show": "では@[11]さん\\n これをどうぞ \\n",
+   "en": "Then here you go, @[11]."
+  },
+  {
+   "unit_id": "u_9cd9cbe2ec88",
+   "class": "dialogue",
+   "jp": "＠·11·さんは\\n{1A}持ち物がいっぱいだね\\n{1A}\\n{1E}どれかを売るか\\n{1A}捨ててから\\n{1A}また来てくださいね{1B}",
+   "jp_show": "@[11]さんは\\n 持ち物がいっぱいだね\\n \\n{1E}どれかを売るか\\n 捨ててから\\n また来てくださいね",
+   "en": "@[11], your pack is full.\\n{1E}Sell or toss something,\\nthen come back again."
+  },
+  {
+   "unit_id": "u_34ba4d88b1fe",
+   "class": "dialogue",
+   "jp": "＠·10·かい？\\n{1A}残念だけどお金が\\n{1A}足りないようだね",
+   "jp_show": "@[10]かい？\\n 残念だけどお金が\\n 足りないようだね",
+   "en": "@[10], huh?\\nSorry, but you lack the money."
+  },
+  {
+   "unit_id": "u_77cb86205ee1",
+   "class": "dialogue",
+   "jp": "ほかに\\n{1A}買うものがあるかい？\\n{1A}",
+   "jp_show": "ほかに\\n 買うものがあるかい？\\n",
+   "en": "Want to buy anything else?"
+  },
+  {
+   "unit_id": "u_72b6e655a794",
+   "class": "dialogue",
+   "jp": "どれを売って\\n{1A}くれるのかね？\\n{1A}",
+   "jp_show": "どれを売って\\n くれるのかね？\\n",
+   "en": "Which one will you sell?"
+  },
+  {
+   "unit_id": "u_d6ce191ef479",
+   "class": "dialogue",
+   "jp": "＠·10·なら{1A}買値は\\n{1A}＠·11·ゴールドだけどいいかね\\n{1A}",
+   "jp_show": "@[10]なら 買値は\\n @[11]ゴールドだけどいいかね\\n",
+   "en": "For @[10], I'll pay @[11] gold. OK?"
+  },
+  {
+   "unit_id": "u_a70985f96053",
+   "class": "dialogue",
+   "jp": "うーん{1A}残念だけど\\n{1A}しかたがないね\\n{1A}",
+   "jp_show": "うーん 残念だけど\\n しかたがないね\\n",
+   "en": "Hmm, sorry, but I can't help it."
+  },
+  {
+   "unit_id": "u_5b7e553dd367",
+   "class": "dialogue",
+   "jp": "どうもありがとう{1B}\\n{1A}\\n{1A}",
+   "jp_show": "どうもありがとう \\n \\n",
+   "en": "Thank you very much."
+  },
+  {
+   "unit_id": "u_16472a82eaf0",
+   "class": "dialogue",
+   "jp": "悪いけど＠·10·は\\n{1A}買い取ることはできないね{1B}\\n{1A}",
+   "jp_show": "悪いけど@[10]は\\n 買い取ることはできないね \\n",
+   "en": "Sorry, but I can't buy @[10]."
+  }
+ ]
+}

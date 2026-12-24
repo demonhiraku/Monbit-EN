@@ -1,0 +1,225 @@
+{
+ "batch_id": "b034_bank_030",
+ "scene": "bank_030",
+ "prev": [
+  {
+   "unit_id": "u_0714e0a420fd",
+   "jp": "@Mは\\nモンビットの印を\\n手に入れた"
+  },
+  {
+   "unit_id": "u_bc8216fcd03c",
+   "jp": "宝箱には タマゴと父の手紙が\\n入っていた \\n \\n@Mは\\nタマゴと父の手紙を\\n手に入れた"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_5ed31e27d7df",
+   "jp": "呪われている人は\\n いないようじゃの"
+  },
+  {
+   "unit_id": "u_1340a23367cd",
+   "jp": "どなたの\\n 呪いを とくのかな？"
+  }
+ ],
+ "names": "父の手紙 = Father's Letter (short: Dad Note); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_8e74285b137b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠Ｍは\\n父の手紙を{1A}読んだ",
+   "jp_show": "@Mは\\n父の手紙を 読んだ",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_e4b4cb555333",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "いらっしゃい{1B}{1A}温泉宿屋です\\n{1A}泊りは·13·ゴールド{1A}泊りますか？\\n{1A}",
+   "jp_show": "いらっしゃい 温泉宿屋です\\n 泊りは[13]ゴールド 泊りますか？\\n",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_36d2047b8370",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=25;lines<=1",
+   "jp": "そうですか\\n{1A}また{1A}お疲れの時にでも{1A}どうぞ{1B}",
+   "jp_show": "そうですか\\n また お疲れの時にでも どうぞ",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_a0000b389992",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=20;lines<=2",
+   "jp": "困りましたね\\n{1A}お金が{1A}たりませんよ",
+   "jp_show": "困りましたね\\n お金が たりませんよ",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_2cff596a29d0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "おお{1A}モンビット族の方でしたら\\n{1A}温泉は無料です{1B}{1A}泊りますか？\\n{1A}",
+   "jp_show": "おお モンビット族の方でしたら\\n 温泉は無料です 泊りますか？\\n",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_1602114679e0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=16;lines<=1",
+   "jp": "それでは\\n{1A}ごゆっくり{1A}どうぞ{1B}",
+   "jp_show": "それでは\\n ごゆっくり どうぞ",
+   "legacy_len": 13
+  },
+  {
+   "unit_id": "u_8b87414828b0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "疲れは{1A}とれましたか？\\n{1A}では{1A}元気に\\n{1A}旅を{1A}続けてくださいね{1B}",
+   "jp_show": "疲れは とれましたか？\\n では 元気に\\n 旅を 続けてくださいね",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_ea5b64a18f4e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "おお{1A}＠Ｍどの\\n{1A}ご無念で{1A}ございましたなぁ\\n{1A}我がまじないにて{1A}復活なされ{1B}",
+   "jp_show": "おお @Mどの\\n ご無念で ございましたなぁ\\n 我がまじないにて 復活なされ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_d497504747d5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=3",
+   "jp": "＠Ｍどのは{1A}最後の希望の星\\n{1A}邪悪の者に{1A}屈してはなりませぬ\\n{1A}くじけず{1A}旅をお続けくだされ{1B}",
+   "jp_show": "@Mどのは 最後の希望の星\\n 邪悪の者に 屈してはなりませぬ\\n くじけず 旅をお続けくだされ",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_08e1bd70d8c4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=2",
+   "jp": "わしは{1A}まじない師じゃ\\n{1A}どんな用で{1A}まいったのじゃな？",
+   "jp_show": "わしは まじない師じゃ\\n どんな用で まいったのじゃな？",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_41fa0505b539",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "まじないをすれば{1A}再び{1A}ここへ\\n{1A}戻れましょう{1B}{1A}よいかな？\\n{1A}",
+   "jp_show": "まじないをすれば 再び ここへ\\n 戻れましょう よいかな？\\n",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_3b16a4206fa7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=2",
+   "jp": "復活の{1A}まじないをするのなら\\n{1A}＠·10·ゴールドじゃが{1A}よいかな？",
+   "jp_show": "復活の まじないをするのなら\\n @[10]ゴールドじゃが よいかな？",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_135ea4f85c34",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=2",
+   "jp": "のろいをとく{1A}まじないをするのなら\\n{1A}＠·10·ゴールドじゃが{1A}よいかな？",
+   "jp_show": "のろいをとく まじないをするのなら\\n @[10]ゴールドじゃが よいかな？",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_86e0a1426a17",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=2",
+   "jp": "なるほど{1A}では\\n{1A}教えてしんぜよう",
+   "jp_show": "なるほど では\\n 教えてしんぜよう",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_2d5e05483854",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=2",
+   "jp": "ではまた{1A}用事のある時に\\n{1A}おいでくだされよ{1B}",
+   "jp_show": "ではまた 用事のある時に\\n おいでくだされよ",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_b2f5f1c592bf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "それでは{1A}まじなう前に\\n{1A}まじないの{1A}しるしは\\n{1A}どこに{1A}しるしましょうかな？",
+   "jp_show": "それでは まじなう前に\\n まじないの しるしは\\n どこに しるしましょうかな？",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_24a0d82cedff",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=2",
+   "jp": "確かに{1A}セーブのまじないは\\n{1A}いたしましたぞ{1B}",
+   "jp_show": "確かに セーブのまじないは\\n いたしましたぞ",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_9845293429fd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=2",
+   "jp": "うーむ{1A}セーブのまじないが\\n{1A}効きませんな",
+   "jp_show": "うーむ セーブのまじないが\\n 効きませんな",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_734d5cbf9dff",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "悪いが{1A}まじないをするには\\n{1A}お金が{1A}たりないようじゃのお\\n{1A}また{1A}来てくださらんか",
+   "jp_show": "悪いが まじないをするには\\n お金が たりないようじゃのお\\n また 来てくださらんか",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_f7af30a9317d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=2",
+   "jp": "復活させる人は\\n{1A}いないようじゃの{1B}",
+   "jp_show": "復活させる人は\\n いないようじゃの",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_f3b19b548cd7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "どなたを{1A}復活させるのじゃな？",
+   "jp_show": "どなたを 復活させるのじゃな？",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_748ee31c4463",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=1",
+   "jp": "では{1A}＠·10·さんに\\n{1A}復活のまじないをしましょう{1B}",
+   "jp_show": "では @[10]さんに\\n 復活のまじないをしましょう",
+   "legacy_len": 33
+  }
+ ]
+}

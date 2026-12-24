@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw094_b057_bank_044",
+ "source_batch": "b057_bank_044",
+ "scene": "bank_044",
+ "names": "エッグマン = Eggman; クインアント = Quinant; ドラゴンの卵 = Dragon Egg (short: DragonEgg)",
+ "fingerprint": "fb62c2a2b3712284",
+ "rows": [
+  {
+   "unit_id": "u_b523e2d9279d",
+   "class": "dialogue",
+   "jp": "ひーひひひひ{1B}\\n{1A}なんじゃ？{1A}タマゴを\\n{1A}取り返しに来たのかえ{1A}小僧{1B}",
+   "jp_show": "ひーひひひひ \\n なんじゃ？ タマゴを\\n 取り返しに来たのかえ 小僧",
+   "old_en": "Hi-hi-hi-hi-hi!\\n What's this? Come to take\\n back your egg, boy?",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "42",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6517f9401bc9",
+   "class": "dialogue",
+   "jp": "バカめが\\n{1A}あちしの{1A}猛ギ酸の\\n{1A}えじきじゃわえ{1B}",
+   "jp_show": "バカめが\\n あちしの 猛ギ酸の\\n えじきじゃわえ",
+   "old_en": "Fool!\\n You're prey for my fierce formic acid!",
+   "constraints": "max_slot=27;lines<=1",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "32",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "129",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7df63570d5c4",
+   "class": "markerless-plain",
+   "jp": "持ち物が{1A}いっぱいです\\n大切な{1A}ドラゴンの卵を\\n手に入れるため{1A}なにか捨てましょう",
+   "jp_show": "持ち物が いっぱいです\\n大切な ドラゴンの卵を\\n手に入れるため なにか捨てましょう",
+   "old_en": "Your belongings are full.\\nTo get the precious Dragon Egg,\\nthrow something away.",
+   "constraints": "max_slot=49",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "54",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49"
+   }
+  },
+  {
+   "unit_id": "u_bb04f99d7b17",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n＠·11·を捨てて\\nドラゴンの卵を手に入れた",
+   "jp_show": "@Mは\\n@[11]を捨てて\\nドラゴンの卵を手に入れた",
+   "old_en": "@M threw away\\n@[11] and got\\nthe Dragon Egg.",
+   "constraints": "max_slot=31",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "33",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "133",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31"
+   }
+  },
+  {
+   "unit_id": "u_a8a130062e73",
+   "class": "markerless-plain",
+   "jp": "＠·11·は{1A}捨てられない",
+   "jp_show": "@[11]は 捨てられない",
+   "old_en": "@[11] cannot be thrown away.",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "18",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  },
+  {
+   "unit_id": "u_c8453da6cb0a",
+   "class": "markerless-plain",
+   "jp": "エッグマンだ{1B}\\n＠Ｍは{1A}襲われた",
+   "jp_show": "エッグマンだ \\n@Mは 襲われた",
+   "old_en": "It's Eggman!\\n@M was attacked.",
+   "constraints": "max_slot=20",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "23",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20"
+   }
+  },
+  {
+   "unit_id": "u_30c5ed62cc17",
+   "class": "record",
+   "jp": "＠·11·の{1A}ＨＰが\\n＠·12·ポイント回復した{1B}",
+   "jp_show": "@[11]の ＨＰが\\n@[12]ポイント回復した",
+   "old_en": "@[11]'s HP\\nrecovered by @[12] points.",
+   "constraints": "max_slot=25",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "26",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "110",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  }
+ ]
+}

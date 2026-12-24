@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw343_b198_bank_169",
+ "source_batch": "b198_bank_169",
+ "scene": "bank_169",
+ "names": "邪帝ギール = Gheel; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "71d23fb55e53f010",
+ "rows": [
+  {
+   "unit_id": "u_b74b799b9549",
+   "class": "dialogue",
+   "jp": "この力こそが{1A}邪悪の軍団を生み\\n{1A}モンビット族を滅ぼし{1A}そして\\n{1A}世界を屈服させたる{1A}源よ{1B}",
+   "jp_show": "この力こそが 邪悪の軍団を生み\\n モンビット族を滅ぼし そして\\n 世界を屈服させたる 源よ",
+   "old_en": "This power is the source that birthed the army of evil,\\n destroyed the Monbit tribe, and\\n brought the world to its knees.",
+   "constraints": "max_slot=59;lines<=1",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "77",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ed879d1c2568",
+   "class": "dialogue",
+   "jp": "ドラゴンを{1A}育てあげようと\\n{1A}進化させようとも\\n{1A}私の力には{1A}決して及ばぬわ{1B}",
+   "jp_show": "ドラゴンを 育てあげようと\\n 進化させようとも\\n 私の力には 決して及ばぬわ",
+   "old_en": "Whether you raise dragons\\n or evolve them,\\n they'll never match my power.",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "48",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_db748383aed1",
+   "class": "record",
+   "jp": "＠·11·に\\nふりかかっていた\\n効力が消えた{1B}",
+   "jp_show": "@[11]に\\nふりかかっていた\\n効力が消えた",
+   "old_en": "The effect on @[11]\\n has disappeared.",
+   "constraints": "max_slot=24",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "26",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "92",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24"
+   }
+  }
+ ]
+}

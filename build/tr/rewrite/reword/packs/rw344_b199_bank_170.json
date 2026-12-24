@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw344_b199_bank_170",
+ "source_batch": "b199_bank_170",
+ "scene": "bank_170",
+ "names": "邪帝ギール = Gheel; カウガウ = Kaugau; 進化のコケ = Evolution Moss (short: EvoMoss); デタスカ = Detaska (short: Detask); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "0c56913a15206e96",
+ "rows": [
+  {
+   "unit_id": "u_c9176618905d",
+   "class": "dialogue",
+   "jp": "ほう{1B}{1A}ドラゴンを連れておるとは\\n{1A}おぬし{1A}モンビットの大神官か？\\n{1A}モンビットは{1A}まだおったのかい",
+   "jp_show": "ほう ドラゴンを連れておるとは\\n おぬし モンビットの大神官か？\\n モンビットは まだおったのかい",
+   "old_en": "Oh? You've got a dragon with you.\\nAre you the Monbit Great Priest?\\nSo the Monbit are still around?",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "67",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_29b46234ed76",
+   "class": "dialogue",
+   "jp": "さあて{1A}おぬしの腕で\\n{1A}邪帝ギールを{1A}倒せるかのお？\\n{1A}ちょいとためして{1A}やろうかい{1B}\\n{1E}体力が{1A}なければ{1A}話にならんわ\\n{1A}どれ{1A}体力を{1A}満たしてやろう{1B}\\n{1A}デタスカ{1B}",
+   "jp_show": "さあて おぬしの腕で\\n 邪帝ギールを 倒せるかのお？\\n ちょいとためして やろうかい \\n{1E}体力が なければ 話にならんわ\\n どれ 体力を 満たしてやろう \\n デタスカ",
+   "old_en": "Now then, can you beat the Evil Emperor Gheel with your own skill?\\nLet me give you a little test.\\n{1E}No stamina, no talking.\\nHere, I'll fill your stamina.\\nDetaska",
+   "constraints": "max_slot=94;lines<=1",
+   "fit": {
+    "src": "94",
+    "enc_bytes": "104",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=94;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_92018152897d",
+   "class": "dialogue",
+   "jp": "なんだぁ？{1A}その程度の腕で\\n{1A}邪帝ギールを",
+   "jp_show": "なんだぁ？ その程度の腕で\\n 邪帝ギールを",
+   "old_en": "What's this? With skill like that, the Evil Emperor Gheel...",
+   "constraints": "max_slot=26;lines<=3",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "39",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_eb256897c4e6",
+   "class": "record",
+   "jp": "倒しに行くだとぉ？\\n{1A}なぁにが大神官でぇい{1B}{1A}はははは",
+   "jp_show": "倒しに行くだとぉ？\\n なぁにが大神官でぇい はははは",
+   "old_en": "Going to defeat him, you say?\\nSome Great Priest you are! Ha ha ha ha!",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "46",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  },
+  {
+   "unit_id": "u_80db7d888e10",
+   "class": "dialogue",
+   "jp": "ぼくが{1A}しゃべれるのはモォ\\n{1A}ぜーったい{1A}ないしょだモォー{1B}",
+   "jp_show": "ぼくが しゃべれるのはモォ\\n ぜーったい ないしょだモォー",
+   "old_en": "The fact that I can talk, moo...\\nis absolutely a secret, moo!",
+   "constraints": "max_slot=30;lines<=1",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "40",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6b981f964f72",
+   "class": "dialogue",
+   "jp": "よっ{1B}{1A}なんつってモォ\\n{1A}ぼくは{1A}しゃべれるんだモォ\\n{1A}どーしてだと思う？{1A}モォー\\n{1E}ぜーったい{1A}ないしょだけどモォ\\n{1A}進化のコケを{1A}なめたからだモォ\\n{1A}びっくり{1A}しただろ{1A}モォー",
+   "jp_show": "よっ なんつってモォ\\n ぼくは しゃべれるんだモォ\\n どーしてだと思う？ モォー\\n{1E}ぜーったい ないしょだけどモォ\\n 進化のコケを なめたからだモォ\\n びっくり しただろ モォー",
+   "old_en": "Yo, just kidding, moo.\\nI can talk, moo.\\nWhy do you think that is? Moo.\\n{1E}It's absolutely a secret, but moo,\\nit's because I licked the Evolution Moss, moo.\\nBet that surprised you, moo!",
+   "constraints": "max_slot=93;lines<=6",
+   "fit": {
+    "src": "93",
+    "enc_bytes": "126",
+    "overflow_bytes": "33",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=93;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_dcf0bc83af6b",
+   "class": "dialogue",
+   "jp": "君も{1A}進化のコケ{1A}欲しいかもぉ\\n{1A}\\n{1A}",
+   "jp_show": "君も 進化のコケ 欲しいかもぉ\\n \\n",
+   "old_en": "Maybe you want some Evolution Moss too, moo?",
+   "constraints": "max_slot=23;lines<=3",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "29",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0bdab31b54c3",
+   "class": "dialogue",
+   "jp": "ぼくのことは\\n{1A}ぜーったい{1A}ないしょだモォ{1B}\\n{1A}じゃあ{1A}後の岩の間さがせモォ{1B}\\n{1E}ぼくが{1A}なめちゃったからモォ\\n{1A}ちょっとしか{1A}ないけどね{1A}モォー",
+   "jp_show": "ぼくのことは\\n ぜーったい ないしょだモォ \\n じゃあ 後の岩の間さがせモォ \\n{1E}ぼくが なめちゃったからモォ\\n ちょっとしか ないけどね モォー",
+   "old_en": "About me...\\nit's absolutely a secret, moo.\\nNow go search the rock gap behind here, moo.\\n{1E}Since I licked it, moo,\\nthere's only a little left, though, moo.",
+   "constraints": "max_slot=76;lines<=5",
+   "fit": {
+    "src": "76",
+    "enc_bytes": "102",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=76;jp_lines=5"
+   }
+  }
+ ]
+}

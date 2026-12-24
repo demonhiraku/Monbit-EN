@@ -1,0 +1,27 @@
+{
+ "batch_id": "b242_bank_096",
+ "scene": "bank_096",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_09565b1c6f64",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=14",
+   "jp": "＠Ｍは{1A}＠·10·を使った",
+   "jp_show": "@Mは @[10]を使った",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_c3d46f0c7440",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "すると{1A}＠·10·が\\n伸び始めた",
+   "jp_show": "すると @[10]が\\n伸び始めた",
+   "legacy_len": 29
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "batch_id": "b120_bank_097",
+ "scene": "bank_097",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_008b715e2dd9",
+   "jp": "わしの息子も 孫もな\\n 邪悪の者らに 戦いを挑んだんじゃ\\n 敗れたとはいえ わしの誇りじゃ"
+  },
+  {
+   "unit_id": "u_3ddcba29b87a",
+   "jp": "海にある島々には 昔から\\n 狂暴な怪物が 住んでいるとか\\n 旅をするなら 注意しなさいな"
+  }
+ ],
+ "names": "ファイヤードラゴン = Fire Dragon; プテラード = Pterad; ブン = Bun; アルマ = Alma; ムスク = Musk; コンダ族 = Konda; タルブ族 = Talb",
+ "rows": [
+  {
+   "unit_id": "u_bab73e1d5432",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=87;lines<=6",
+   "jp": "おれは{1A}武器屋をさがしてるのだが\\n{1A}どうも{1A}この村には{1A}ないようだ\\n{1A}\\n{1E}アルマの村には{1A}あるそうだが\\n{1A}おれは{1A}海は苦手でな…\\n{1A}はてさて{1A}どうしたものか",
+   "jp_show": "おれは 武器屋をさがしてるのだが\\n どうも この村には ないようだ\\n \\n{1E}アルマの村には あるそうだが\\n おれは 海は苦手でな…\\n はてさて どうしたものか",
+   "legacy_len": 100
+  },
+  {
+   "unit_id": "u_ba187de39245",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "昔から{1A}アルマの村の東の島には\\n{1A}プテラードという怪鳥の\\n{1A}巣があるという話よ{1B}",
+   "jp_show": "昔から アルマの村の東の島には\\n プテラードという怪鳥の\\n 巣があるという話よ",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_f6eaa8fd38ce",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "オッス{1B}{1A}もう·11·回{1A}オッス{1B}{1B}\\n{1A}元気いいでしょ{1A}ぼく\\n{1A}ここは{1A}ムスクの村だよ{1B}",
+   "jp_show": "オッス もう[11]回 オッス \\n 元気いいでしょ ぼく\\n ここは ムスクの村だよ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_f05a0bec92ef",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "あたしたちは{1A}コンダ族っていうの\\n{1A}お花のぼうしが{1A}かわいいでしょ{1B}\\n{1A}タルブ族は{1A}私たちの仲間よ",
+   "jp_show": "あたしたちは コンダ族っていうの\\n お花のぼうしが かわいいでしょ \\n タルブ族は 私たちの仲間よ",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_32dc0d5730d9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "村のはかせの{1A}ブンさんはね\\n{1A}薬の研究は{1A}もうこりごりだとか\\n{1A}言ってたよ",
+   "jp_show": "村のはかせの ブンさんはね\\n 薬の研究は もうこりごりだとか\\n 言ってたよ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_e7032c0d5731",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "この村にはね{1A}ブンさんていう\\n{1A}はかせがいるんだよ\\n{1A}なんとかって薬を{1A}研究してるよ",
+   "jp_show": "この村にはね ブンさんていう\\n はかせがいるんだよ\\n なんとかって薬を 研究してるよ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_28468d82c08c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "ひえーっ{1B}{1A}なんてこっちゃ\\n{1A}こんな目に会うとは\\n{1A}こっちが{1A}びっくりじゃい{1B}",
+   "jp_show": "ひえーっ なんてこっちゃ\\n こんな目に会うとは\\n こっちが びっくりじゃい",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_b967458c4e3b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "うっほん{1B}{1A}ああ{1A}あんたかい\\n{1A}わしゃ{1A}もうこりこりじゃよ\\n{1A}進化の薬なんか{1A}もうやめじゃ{1B}",
+   "jp_show": "うっほん ああ あんたかい\\n わしゃ もうこりこりじゃよ\\n 進化の薬なんか もうやめじゃ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_fd6bdc415c7d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=188;lines<=1",
+   "jp": "うおっほん{1B}\\n{1A}わしは{1A}こうみえても\\n{1A}はかせじゃ{1A}ブンはかせじゃよ{1B}\\n{1E}ちょいと{1A}いい薬をつくったんじゃ\\n{1A}ないしょじゃが{1A}おしえたろかい{1B}\\n{1A}実はの…\\n{1E}いきなり{1A}ドラゴンを成長させる\\n{1A}進化のくすりというものじゃ\\n{1A}どじゃ{1A}すっごいじゃろ？\\n{1E}じゃがのう{1A}ためしてみたいが\\n{1A}ドラゴンは{1A}絶滅したらしいしのう\\n{1A}せっかくの薬がの…残念じゃわい{1B}",
+   "jp_show": "うおっほん \\n わしは こうみえても\\n はかせじゃ ブンはかせじゃよ \\n{1E}ちょいと いい薬をつくったんじゃ\\n ないしょじゃが おしえたろかい \\n 実はの…\\n{1E}いきなり ドラゴンを成長させる\\n 進化のくすりというものじゃ\\n どじゃ すっごいじゃろ？\\n{1E}じゃがのう ためしてみたいが\\n ドラゴンは 絶滅したらしいしのう\\n せっかくの薬がの…残念じゃわい",
+   "legacy_len": 282
+  },
+  {
+   "unit_id": "u_cc10d4859efb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=77;lines<=1",
+   "jp": "やるのう{1A}おぬし\\n{1A}わしゃ{1A}ブンはかせじゃが\\n{1A}おぬしの連れとるドラゴンな\\n{1E}りっぱなもんじゃのう{1B}\\n{1A}これなら薬なんか…\\n{1A}いや{1A}こっちのことじゃ",
+   "jp_show": "やるのう おぬし\\n わしゃ ブンはかせじゃが\\n おぬしの連れとるドラゴンな\\n{1E}りっぱなもんじゃのう \\n これなら薬なんか…\\n いや こっちのことじゃ",
+   "legacy_len": 118
+  },
+  {
+   "unit_id": "u_5015f27a62d5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=152;lines<=1",
+   "jp": "うおっほん{1B}\\n{1A}わしが{1A}ブンはかせじゃよ{1B}\\n{1A}おほ？{1A}もしやドラゴンを…？\\n{1E}なんと{1B}{1A}ドラゴンは生きてたか{1B}\\n{1A}こいつは{1A}グッドタイミングじゃ{1B}\\n{1A}わしのつくった薬なんじゃが…\\n{1E}ドラゴンに{1A}ためさしてくれんか？\\n{1A}ないしょじゃが{1A}進化の薬というて\\n{1A}ドラゴンを成長させる薬なんじゃ",
+   "jp_show": "うおっほん \\n わしが ブンはかせじゃよ \\n おほ？ もしやドラゴンを…？\\n{1E}なんと ドラゴンは生きてたか \\n こいつは グッドタイミングじゃ \\n わしのつくった薬なんじゃが…\\n{1E}ドラゴンに ためさしてくれんか？\\n ないしょじゃが 進化の薬というて\\n ドラゴンを成長させる薬なんじゃ",
+   "legacy_len": 204
+  },
+  {
+   "unit_id": "u_439bf05f5295",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "どうじゃ{1A}びっくりしたろ？\\n{1A}な{1A}ええじゃろ？{1A}のましても…\\n{1A}",
+   "jp_show": "どうじゃ びっくりしたろ？\\n な ええじゃろ？ のましても…\\n",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_7c4766f9686e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "おほほ{1B}{1A}そうかい{1A}そうかい{1B}\\n{1A}それでは{1A}さっそく{1A}この薬を\\n{1A}ドラゴンに{1A}与えてみようぞ{1B}",
+   "jp_show": "おほほ そうかい そうかい \\n それでは さっそく この薬を\\n ドラゴンに 与えてみようぞ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_eee5b276e2c1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=1",
+   "jp": "よく{1A}見てるんじゃよ{1B}\\n{1A}きっと{1A}びっくりすることじゃろ\\n{1A}\\nブンはかせは\\n＠Ｄに\\n薬を{1A}のませた{1B}",
+   "jp_show": "よく 見てるんじゃよ \\n きっと びっくりすることじゃろ\\n \\nブンはかせは\\n@Dに\\n薬を のませた",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_d0b0e9992a61",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=43",
+   "jp": "なんと{1A}＠Ｄは\\nファイヤードラゴンに{1A}成長した{1B}\\n＠Ｄは{1A}火を吹いた",
+   "jp_show": "なんと @Dは\\nファイヤードラゴンに 成長した \\n@Dは 火を吹いた",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_5b263e6deb9b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "うわっちちちち{1B}{1A}あちゃーっ{1B}\\n{1A}おー{1A}びっくりした{1B}\\n{1A}ひー{1A}あちちち{1B}{1A}まいったのー",
+   "jp_show": "うわっちちちち あちゃーっ \\n おー びっくりした \\n ひー あちちち まいったのー",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_9b8afc178f37",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=11",
+   "jp": "薬の効果がきれた",
+   "jp_show": "薬の効果がきれた",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_ba8b1e45032f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "ちぇっ{1A}なんじゃい\\n{1A}せっかく{1A}ドラゴンを{1A}もっと強く\\n{1A}させてあげられたのにの…たく{1B}",
+   "jp_show": "ちぇっ なんじゃい\\n せっかく ドラゴンを もっと強く\\n させてあげられたのにの…たく",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_8fc9c78c8299",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=9;lines<=1",
+   "jp": "モオー{1A}モモーオ{1B}",
+   "jp_show": "モオー モモーオ",
+   "legacy_len": 8
+  },
+  {
+   "unit_id": "u_e95a33587743",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=5;lines<=1",
+   "jp": "ンモーン{1B}",
+   "jp_show": "ンモーン",
+   "legacy_len": 5
+  },
+  {
+   "unit_id": "u_677c346cd8f5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "海の冒険は{1A}注意しなせえよ{1B}\\n{1A}昔から{1A}おぼれちまったり\\n{1A}島から{1A}帰れなくなったり",
+   "jp_show": "海の冒険は 注意しなせえよ \\n 昔から おぼれちまったり\\n 島から 帰れなくなったり",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_4772d1238e31",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "えれえ目に{1A}会った者が\\n{1A}あとを断たねえんだからね{1B}\\n{1A}道具屋さんに{1A}よってくことだ{1B}",
+   "jp_show": "えれえ目に 会った者が\\n あとを断たねえんだからね \\n 道具屋さんに よってくことだ",
+   "legacy_len": 56
+  }
+ ]
+}

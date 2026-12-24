@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw367_b211_bank_192",
+ "source_batch": "b211_bank_192",
+ "scene": "bank_192",
+ "names": "(none)",
+ "fingerprint": "e8dfe24183824f10",
+ "rows": [
+  {
+   "unit_id": "u_c998cc248647",
+   "class": "dialogue",
+   "jp": "ひーん{1A}貧{1B}\\n{1A}また{1A}すっちゃったのねん{1B}\\n{1A}",
+   "jp_show": "ひーん 貧 \\n また すっちゃったのねん \\n",
+   "old_en": "Hiiin, poor me... \\n I lost again, you know... \\n",
+   "constraints": "max_slot=24;lines<=1",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "29",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_98930f0c1091",
+   "class": "dialogue",
+   "jp": "服まで売って\\n{1A}券を{1A}買ったのに\\n{1A}みーんな{1A}ハズレたのねん",
+   "jp_show": "服まで売って\\n 券を 買ったのに\\n みーんな ハズレたのねん",
+   "old_en": "I even sold my clothes \\n to buy tickets, \\n and every single one was a loser, you know...",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "58",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4b4f79166aa7",
+   "class": "dialogue",
+   "jp": "とっても{1A}悲しくて\\n{1A}涙なしでは{1A}語れないのよん\\n{1A}うっううう…{1A}クション{1B}",
+   "jp_show": "とっても 悲しくて\\n 涙なしでは 語れないのよん\\n うっううう… クション",
+   "old_en": "It's so very sad \\n I can't tell it without tears, you know \\n *sniff* *sniff*... *sniffle*",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "63",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fc0658e0af63",
+   "class": "dialogue",
+   "jp": "やっぱし\\n{1A}ハダカは{1A}寒いのねん\\n{1A}グシュッ",
+   "jp_show": "やっぱし\\n ハダカは 寒いのねん\\n グシュッ",
+   "old_en": "Just as I thought, \\n being naked is cold, you know \\n *sniffle*",
+   "constraints": "max_slot=23;lines<=3",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "39",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ae1c43643c63",
+   "class": "dialogue",
+   "jp": "こんなことなら\\n{1A}兄ちゃんの{1A}言った通り\\n{1A}島を{1A}出なければ{1A}よかった…",
+   "jp_show": "こんなことなら\\n 兄ちゃんの 言った通り\\n 島を 出なければ よかった…",
+   "old_en": "If I'd known it would come to this, \\n just like my big brother said, \\n I shouldn't have left the island...",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "68",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4a86d169eb1e",
+   "class": "dialogue",
+   "jp": "お願い{1B}{1B}\\n{1A}お金{1A}貸して{1A}ほしいのねん{1B}\\n{1A}倍にして{1A}返すから…",
+   "jp_show": "お願い \\n お金 貸して ほしいのねん \\n 倍にして 返すから…",
+   "old_en": "Please \\n lend me some money, you know \\n I'll pay it back doubled...",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "41",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "139",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6a77ae4da49a",
+   "class": "dialogue",
+   "jp": "ね{1B}{1A}ね{1B}{1A}ねったら{1A}ねっ{1B}\\n{1A}·11··10··10·ゴールド{1A}借金させてねん？\\n{1A}",
+   "jp_show": "ね ね ねったら ねっ \\n [11][10][10]ゴールド 借金させてねん？\\n",
+   "old_en": "Hey, hey, hey, I'm talking to you! \\n Let me borrow [11][10][10] gold, you know?",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "47",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_36c9d2dd521b",
+   "class": "dialogue",
+   "jp": "私は{1A}ぜったいに\\n{1A}次は{1A}第·11·コースが\\n{1A}·11·等だと{1A}思うわ{1B}\\n{1E}なぜって…\\n{1A}やっぱり\\n{1A}女の勘って{1A}やつよ{1B}",
+   "jp_show": "私は ぜったいに\\n 次は 第[11]コースが\\n [11]等だと 思うわ \\n{1E}なぜって…\\n やっぱり\\n 女の勘って やつよ",
+   "old_en": "I'm absolutely certain \\n that next time, Course [11] \\n will be [11]st place, I think \\n{1E}\\nWhy? Because... \\n it's what you'd call \\n a woman's intuition",
+   "constraints": "max_slot=63;lines<=1",
+   "fit": {
+    "src": "63",
+    "enc_bytes": "91",
+    "overflow_bytes": "28",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=63;jp_lines=1"
+   }
+  }
+ ]
+}

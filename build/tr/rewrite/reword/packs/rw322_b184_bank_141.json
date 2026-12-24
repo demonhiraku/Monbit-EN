@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw322_b184_bank_141",
+ "source_batch": "b184_bank_141",
+ "scene": "bank_141",
+ "names": "邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 光の杖 = Light Staff (short: LiteRD); 王家の証 = Royal Seal (short: RoySeal); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "420f2451aab5b87d",
+ "rows": [
+  {
+   "unit_id": "u_81ba8a20beba",
+   "class": "dialogue",
+   "jp": "王家の証を{1A}お持ちであれば\\n{1A}モンビットが神より{1A}授かりし\\n{1A}宝剣の封印も{1A}とけましょう{1B}\\n{1E}宝剣こそは{1A}伝説の大神官の剣{1B}\\n{1A}その威力をもって\\n{1A}邪帝ギールを{1A}打ち倒されよ{1B}",
+   "jp_show": "王家の証を お持ちであれば\\n モンビットが神より 授かりし\\n 宝剣の封印も とけましょう \\n{1E}宝剣こそは 伝説の大神官の剣 \\n その威力をもって\\n 邪帝ギールを 打ち倒されよ",
+   "old_en": "With the Royal Seal, the seal on the sword God granted the Monbit will break.\\n{1E}That sword is the legendary Great Priest's Sword.\\nUse its power to strike down the Evil Emperor Gheel.",
+   "constraints": "max_slot=112;lines<=1",
+   "fit": {
+    "src": "112",
+    "enc_bytes": "120",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=112;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8951b2342855",
+   "class": "dialogue",
+   "jp": "さあ{1A}この階段を降り\\n{1A}大神官の剣の{1A}封印を\\n{1A}王家の証にて{1A}とかれるのです{1B}",
+   "jp_show": "さあ この階段を降り\\n 大神官の剣の 封印を\\n 王家の証にて とかれるのです",
+   "old_en": "Now go down these stairs and break the seal on the Great Priest's Sword with the Royal Seal.",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "59",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1524ff93cec5",
+   "class": "dialogue",
+   "jp": "さて{1A}このほこらこそは\\n{1A}モンビットが神より{1A}授かりし\\n{1A}宝剣を{1A}納めたる場所です",
+   "jp_show": "さて このほこらこそは\\n モンビットが神より 授かりし\\n 宝剣を 納めたる場所です",
+   "old_en": "Well, this shrine is where the treasured sword God granted the Monbit is kept.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "50",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1a4e28efd5aa",
+   "class": "dialogue",
+   "jp": "ギールが{1A}進攻してきた折\\n{1A}王の{1A}ご命令を受けて\\n{1A}私らで{1A}守って参りました",
+   "jp_show": "ギールが 進攻してきた折\\n 王の ご命令を受けて\\n 私らで 守って参りました",
+   "old_en": "When Gheel attacked, we took the King's command and have guarded it ever since.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "50",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_703b2ca229bd",
+   "class": "dialogue",
+   "jp": "城より{1A}持ち出すことができず\\n{1A}あの{1A}邪帝ギールめに\\n{1A}持ち去られて{1A}しまったのです",
+   "jp_show": "城より 持ち出すことができず\\n あの 邪帝ギールめに\\n 持ち去られて しまったのです",
+   "old_en": "It could not be taken from the castle, and that fiend the Evil Emperor Gheel carried it off.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "56",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2b9b44a31751",
+   "class": "dialogue",
+   "jp": "ギールめは{1A}単に飾りの印とでも\\n{1A}思っているのでしょうが\\n{1A}地下の封印を{1A}とく鍵なのです{1B}",
+   "jp_show": "ギールめは 単に飾りの印とでも\\n 思っているのでしょうが\\n 地下の封印を とく鍵なのです",
+   "old_en": "Gheel probably thinks it is just a decorative mark, but it is the key to breaking the seal below.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "62",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4cd1eb049342",
+   "class": "dialogue",
+   "jp": "そして{1A}宝剣を握り\\n{1A}邪悪の軍団を{1A}その威力で\\n{1A}打ち滅ぼされよ{1B}\\n{1E}その宝剣こそが\\n{1A}伝説の{1A}大神官の剣なのです{1B}\\n{1A}",
+   "jp_show": "そして 宝剣を握り\\n 邪悪の軍団を その威力で\\n 打ち滅ぼされよ \\n{1E}その宝剣こそが\\n 伝説の 大神官の剣なのです \\n",
+   "old_en": "Then grasp the treasured sword and, with its power, strike down the army of evil.\\n{1E}That sword is the legendary Great Priest's Sword.",
+   "constraints": "max_slot=79;lines<=1",
+   "fit": {
+    "src": "79",
+    "enc_bytes": "85",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=79;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_307061dc70a4",
+   "class": "markerless-plain",
+   "jp": "＠·10·様は{1A}もう物が持てない\\nようなので{1A}代わりに\\n＠·12·様にお渡しします",
+   "jp_show": "@[10]様は もう物が持てない\\nようなので 代わりに\\n@[12]様にお渡しします",
+   "old_en": "It seems @[10] can no longer carry anything, so I will give it to @[12] instead.",
+   "constraints": "max_slot=43",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "48",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43"
+   }
+  }
+ ]
+}

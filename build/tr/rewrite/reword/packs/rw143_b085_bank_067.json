@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw143_b085_bank_067",
+ "source_batch": "b085_bank_067",
+ "scene": "bank_067",
+ "names": "邪帝ギール = Gheel; エミー = Amy; モンビット族 = Monbit",
+ "fingerprint": "f71c9c21d86528e0",
+ "rows": [
+  {
+   "unit_id": "u_9b6cc1c0b950",
+   "class": "dialogue",
+   "jp": "あら{1A}あら{1A}だめよ{1A}おじさん{1B}\\n{1A}舞台に{1A}あがってきたりしたら…",
+   "jp_show": "あら あら だめよ おじさん \\n 舞台に あがってきたりしたら…",
+   "old_en": "Oh, oh, no, mister.\\n You can't go climbing up on the stage...",
+   "constraints": "max_slot=35;lines<=1",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "40",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=35;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_51a95db85e4c",
+   "class": "dialogue",
+   "jp": "あら{1A}お客さんのお耳\\n{1A}わたしたちと{1A}同じみたい…だけど\\n{1A}まるで{1A}本物みたいね{1B}",
+   "jp_show": "あら お客さんのお耳\\n わたしたちと 同じみたい…だけど\\n まるで 本物みたいね",
+   "old_en": "Oh, your ears, sir,\\n look just like ours... but\\n they look like the real thing.",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "50",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ec5215fad379",
+   "class": "dialogue",
+   "jp": "なによ{1B}\\n{1A}用も無いのに{1A}よび止めないでね{1B}",
+   "jp_show": "なによ \\n 用も無いのに よび止めないでね",
+   "old_en": "What do you want?\\n Don't stop me if you have no business.",
+   "constraints": "max_slot=25;lines<=2",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "35",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=25;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_53e498d31ed9",
+   "class": "dialogue",
+   "jp": "私は{1A}バニーガールのエミーよ{1B}\\n{1A}いつか{1A}きっと\\n{1A}世界一のダンサーになるわ{1B}",
+   "jp_show": "私は バニーガールのエミーよ \\n いつか きっと\\n 世界一のダンサーになるわ",
+   "old_en": "I'm Amy, a bunny girl.\\n Someday I'll surely\\n become the world's best dancer.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "50",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5100205ad4de",
+   "class": "dialogue",
+   "jp": "どうだい{1A}この曲\\n{1A}いいだろ？\\n{1A}気に入って{1A}もらえたかい{1B}？",
+   "jp_show": "どうだい この曲\\n いいだろ？\\n 気に入って もらえたかい ？",
+   "old_en": "How about it, this tune?\\n Pretty good, huh?\\n Did you like it?",
+   "constraints": "max_slot=34;lines<=1",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "40",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=34;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_14bce9db2a7e",
+   "class": "dialogue",
+   "jp": "ケッ{1B}{1A}なあにがモンビットでぃ{1B}\\n{1A}なあにが{1A}ドラゴンでぃ{1B}\\n{1A}みんな{1A}やられちまってよお{1B}",
+   "jp_show": "ケッ なあにがモンビットでぃ \\n なあにが ドラゴンでぃ \\n みんな やられちまってよお",
+   "old_en": "Hmph, what Monbit this,\\n what dragon that.\\n They all got wiped out, I tell ya.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "49",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c085021420af",
+   "class": "dialogue",
+   "jp": "クッソー{1B}{1A}ギールのやろおっ{1B}\\n{1A}こんな世界{1A}クソくらえだい{1B}{1B}\\n{1A}どうなっちまうんだ{1A}オレたちよ",
+   "jp_show": "クッソー ギールのやろおっ \\n こんな世界 クソくらえだい \\n どうなっちまうんだ オレたちよ",
+   "old_en": "Damn you, Gheel, you bastard!\\n To hell with a world like this!\\n What's going to become of us?",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "60",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_63fed63f965d",
+   "class": "dialogue",
+   "jp": "いらっ……{1A}なんだい{1A}お嬢さん？\\n{1A}うちは{1A}つけヒゲ屋なんだけどね\\n{1A}悪いが{1A}女の子用はおいてないんだ",
+   "jp_show": "いらっ…… なんだい お嬢さん？\\n うちは つけヒゲ屋なんだけどね\\n 悪いが 女の子用はおいてないんだ",
+   "old_en": "Welc... what is it, missy?\\n This is a fake-beard shop, you know.\\n Sorry, but we don't stock any for girls.",
+   "constraints": "max_slot=59;lines<=3",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "67",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=59;jp_lines=3"
+   }
+  }
+ ]
+}

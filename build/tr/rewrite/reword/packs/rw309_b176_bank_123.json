@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw309_b176_bank_123",
+ "source_batch": "b176_bank_123",
+ "scene": "bank_123",
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; 破邪の矢じり = Anti-Evil Arrowhead (short: BaneTip); ププ = Pupu; バスチ = Baschi; エナ = Ena; モンビット族 = Monbit",
+ "fingerprint": "d2adabeecc25b35c",
+ "rows": [
+  {
+   "unit_id": "u_a13770be2290",
+   "class": "dialogue",
+   "jp": "まあ{1A}そのかわいい動物は…{1B}？\\n{1A}ププ{1A}そうね{1B}{1A}ププなのね{1B}\\n{1A}それを{1A}私に…{1B}？",
+   "jp_show": "まあ そのかわいい動物は… ？\\n ププ そうね ププなのね \\n それを 私に… ？",
+   "old_en": "Oh, that cute animal is...? Pupu, so it's Pupu.\\nAnd you'd give it to me...?",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "51",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6248c832c339",
+   "class": "dialogue",
+   "jp": "エナさんは{1A}歌が好きだそうだが\\n{1A}人前で歌うのは{1A}見たことがない\\n{1A}理由でも{1A}ありなさんのかな",
+   "jp_show": "エナさんは 歌が好きだそうだが\\n 人前で歌うのは 見たことがない\\n 理由でも ありなさんのかな",
+   "old_en": "I hear Ena loves to sing, but I've never seen her sing in public.\\nI wonder if there's a reason.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "60",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6ab2b6217d14",
+   "class": "record",
+   "jp": "ドラゴンに乗って\\n{1A}大陸を飛べるだなんて\\n{1A}いいなぁ{1A}うらやましいなぁ",
+   "jp_show": "ドラゴンに乗って\\n 大陸を飛べるだなんて\\n いいなぁ うらやましいなぁ",
+   "old_en": "Riding a dragon and flying across the continent...\\nHow nice. I'm so envious.",
+   "constraints": "max_slot=39",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "50",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39"
+   }
+  },
+  {
+   "unit_id": "u_4aa8576923b8",
+   "class": "dialogue",
+   "jp": "ギールの住む塔には\\n{1A}何者も{1A}侵入することは\\n{1A}不可能だろうよ\\n{1E}塔のまわりには\\n{1A}ギールの念による{1A}強力な\\n{1A}邪悪の結界が{1A}張られているんだ\\n{1E}結界を{1A}破れるものは\\n{1A}世界に唯一{1A}あの破…破邪の…\\n{1A}\\n{1E}忘れてしまったが\\n{1A}そいつだけだろうぜ{1B}\\n{1A}",
+   "jp_show": "ギールの住む塔には\\n 何者も 侵入することは\\n 不可能だろうよ\\n{1E}塔のまわりには\\n ギールの念による 強力な\\n 邪悪の結界が 張られているんだ\\n{1E}結界を 破れるものは\\n 世界に唯一 あの破…破邪の…\\n \\n{1E}忘れてしまったが\\n そいつだけだろうぜ \\n",
+   "old_en": "No one could ever enter the tower where Gheel lives.\\n{1E}A powerful evil barrier, raised by Gheel's Psi, surrounds the tower.\\n{1E}The only one in the world who could break it is that Anti... Anti-Evil...\\n\\n{1E}I've forgotten the name, but only that one could.",
+   "constraints": "max_slot=156;lines<=12",
+   "fit": {
+    "src": "156",
+    "enc_bytes": "163",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=156;jp_lines=12"
+   }
+  }
+ ]
+}

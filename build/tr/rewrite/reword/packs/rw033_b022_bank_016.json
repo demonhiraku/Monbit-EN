@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw033_b022_bank_016",
+ "source_batch": "b022_bank_016",
+ "scene": "bank_016",
+ "names": "邪帝ギール = Gheel; アイスバク = Icebak; サトリメス = Satrimes; オーロラの鏡 = Aurora Mirror (short: Aurora); 真実の玉 = Truth Orb (short: TrueOrb); モンビット族 = Monbit",
+ "fingerprint": "73191416fdee1cb1",
+ "rows": [
+  {
+   "unit_id": "u_de756bd3a579",
+   "class": "dialogue",
+   "jp": "覚めることのない\\n{1A}悪夢の世界を\\n{1A}さまようがいいぜ{1B}",
+   "jp_show": "覚めることのない\\n 悪夢の世界を\\n さまようがいいぜ",
+   "old_en": "Wander forever in a nightmare world\\nyou'll never wake from!",
+   "constraints": "max_slot=32;lines<=1",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "39",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2a0357540250",
+   "class": "markerless-plain",
+   "jp": "オーロラの鏡は\\n青く輝き{1A}その光で\\n＠·11·を{1A}包んだ",
+   "jp_show": "オーロラの鏡は\\n青く輝き その光で\\n@[11]を 包んだ",
+   "old_en": "The Aurora Mirror glowed blue,\\nand its light wrapped @[11].",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "40",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  },
+  {
+   "unit_id": "u_0064261c8cba",
+   "class": "markerless-plain",
+   "jp": "＠·11·の\\nマリネオ魔法が\\nとけた",
+   "jp_show": "@[11]の\\nマリネオ魔法が\\nとけた",
+   "old_en": "The Marineo magic on @[11]\\nhas been broken.",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "29",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  },
+  {
+   "unit_id": "u_bbb0f607cbb0",
+   "class": "markerless-plain",
+   "jp": "真実の玉は{1A}光り輝き\\n光のベールが\\nモンビットたちを包んだ",
+   "jp_show": "真実の玉は 光り輝き\\n光のベールが\\nモンビットたちを包んだ",
+   "old_en": "The Truth Orb shone, and a veil of light\\nwrapped the Monbit.",
+   "constraints": "max_slot=37",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "43",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37"
+   }
+  },
+  {
+   "unit_id": "u_362a6cac56c2",
+   "class": "record",
+   "jp": "邪帝ギールは\\n戦いの{1A}かまえをとった{1B}",
+   "jp_show": "邪帝ギールは\\n戦いの かまえをとった",
+   "old_en": "Evil Emperor Gheel took his battle stance.",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "27",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  },
+  {
+   "unit_id": "u_b6ce0ac5e561",
+   "class": "markerless-plain",
+   "jp": "邪帝ギールは\\n戦いの{1A}かまえをとった",
+   "jp_show": "邪帝ギールは\\n戦いの かまえをとった",
+   "old_en": "Evil Emperor Gheel took his battle stance.\\n",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "27",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  },
+  {
+   "unit_id": "u_9bae2aedf747",
+   "class": "dialogue",
+   "jp": "わしが\\n{1A}姿を{1A}変えたからには\\n{1A}覚悟を{1A}することだ\\n{1E}今までの{1A}ひとつ上\\n{1A}どころでは{1A}ないぞ\\n{1A}さあ{1A}いくぞぉーっ{1B}",
+   "jp_show": "わしが\\n 姿を 変えたからには\\n 覚悟を することだ\\n{1E}今までの ひとつ上\\n どころでは ないぞ\\n さあ いくぞぉーっ",
+   "old_en": "Since I've changed form,\\nyou'd best brace yourselves.\\n{1E}I'm not just one step\\nabove what I was before.\\nNow, here I come!",
+   "constraints": "max_slot=66;lines<=1",
+   "fit": {
+    "src": "66",
+    "enc_bytes": "78",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=66;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0b4a063a4684",
+   "class": "dialogue",
+   "jp": "ぬおおおーっ{1B}\\n{1A}こしゃくなやつめ{1B}\\n{1A}\\n{1E}おまえたちの{1A}味わう\\n{1A}本当の恐怖は\\n{1A}これからだ{1B}\\n{1E}なにゆえ{1A}浮遊大陸より\\n{1A}妖星ギールのかけらを\\n{1A}奪ったと思う\\n{1E}このいん石により\\n{1A}我が{1A}邪悪の力を\\n{1A}更に増大させるためよ\\n{1E}見るがいい\\n{1A}我が力の{1A}増すさまを{1B}\\n{1A}",
+   "jp_show": "ぬおおおーっ \\n こしゃくなやつめ \\n \\n{1E}おまえたちの 味わう\\n 本当の恐怖は\\n これからだ \\n{1E}なにゆえ 浮遊大陸より\\n 妖星ギールのかけらを\\n 奪ったと思う\\n{1E}このいん石により\\n 我が 邪悪の力を\\n 更に増大させるためよ\\n{1E}見るがいい\\n 我が力の 増すさまを \\n",
+   "old_en": "Nuoooh!\\nYou impudent wretches!\\n\\n{1E}The true terror you'll taste\\nstarts now.\\n{1E}Know why I stole\\nthe fragment of Comet Gheel\\nfrom the Floating Continent?\\n{1E}To swell my evil power\\neven further with this meteorite!\\n{1E}Behold!\\nWatch my power grow!",
+   "constraints": "max_slot=160;lines<=1",
+   "fit": {
+    "src": "160",
+    "enc_bytes": "161",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "13",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=160;jp_lines=1"
+   }
+  }
+ ]
+}

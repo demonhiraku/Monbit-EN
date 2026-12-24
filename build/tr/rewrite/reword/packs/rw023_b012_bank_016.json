@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw023_b012_bank_016",
+ "source_batch": "b012_bank_016",
+ "scene": "bank_016",
+ "names": "(none)",
+ "fingerprint": "201aad1d04c3a0b4",
+ "rows": [
+  {
+   "unit_id": "u_ab58a1508816",
+   "class": "markerless-plain",
+   "jp": "＠·14·全敵にダメージ",
+   "jp_show": "@[14]全敵にダメージ",
+   "old_en": "@[14]Damages all enemies.",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "16",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_9bd208e18246",
+   "class": "ui-string",
+   "jp": "使うと王女の心をきける",
+   "jp_show": "使うと王女の心をきける",
+   "old_en": "Lets you hear the princess's heart.",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "24",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "119",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  }
+ ]
+}

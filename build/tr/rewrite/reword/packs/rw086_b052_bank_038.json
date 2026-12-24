@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw086_b052_bank_038",
+ "source_batch": "b052_bank_038",
+ "scene": "bank_038",
+ "names": "進化のコケ = Evolution Moss (short: EvoMoss); ミルク = Milk; エーデン = Eden",
+ "fingerprint": "556c7573d3522a25",
+ "rows": [
+  {
+   "unit_id": "u_3d961e04b2c3",
+   "class": "dialogue",
+   "jp": "はぁー{1A}もうだめ{1A}だめよ{1B}\\n{1A}光もささない{1A}世の中なんて…\\n{1A}村を復興させる気にも{1A}ならないわ",
+   "jp_show": "はぁー もうだめ だめよ \\n 光もささない 世の中なんて…\\n 村を復興させる気にも ならないわ",
+   "old_en": "Haah... I can't take it anymore. \\n A world with no light at all...\\n I don't even feel like rebuilding the village.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "75",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_cec7a46587e4",
+   "class": "dialogue",
+   "jp": "えっ{1B}？{1A}お姉ちゃんは\\n{1A}ぼくらを助けてくれた{1A}兄ちゃんと\\n{1A}お友達なの？{1A}すごいなー{1B}",
+   "jp_show": "えっ ？ お姉ちゃんは\\n ぼくらを助けてくれた 兄ちゃんと\\n お友達なの？ すごいなー",
+   "old_en": "Huh? Are you\\n friends with the big brother who saved us?\\n Wow, that's amazing!",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "51",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_538b91ff877b",
+   "class": "dialogue",
+   "jp": "すごいなー{1B}{1A}すごいなー{1B}\\n{1A}お兄ちゃんは{1A}勇者だね{1B}\\n{1A}体にさわらせてね{1B}{1A}すごいなー{1B}",
+   "jp_show": "すごいなー すごいなー \\n お兄ちゃんは 勇者だね \\n 体にさわらせてね すごいなー",
+   "old_en": "Amazing, amazing! \\n Big brother, you're a hero! \\n Let me touch you, amazing!",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "51",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a51fec762a2b",
+   "class": "dialogue",
+   "jp": "エーデンの町の\\n{1A}もの知りじいさんは\\n{1A}あいかわらず{1A}釣をしてるのかな",
+   "jp_show": "エーデンの町の\\n もの知りじいさんは\\n あいかわらず 釣をしてるのかな",
+   "old_en": "I wonder if the old know-it-all\\n in Eden Town\\n is still fishing as always.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "47",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_289893d0318d",
+   "class": "dialogue",
+   "jp": "エーデンの町にいる\\n{1A}もの知りじいさんを\\n{1A}訪ねたことは{1A}あるかい？\\n{1E}あの{1A}じいさんときたら{1A}よく\\n{1A}進化のコケとかの話を{1A}してたが\\n{1A}あるのかね{1A}そんなものが…",
+   "jp_show": "エーデンの町にいる\\n もの知りじいさんを\\n 訪ねたことは あるかい？\\n{1E}あの じいさんときたら よく\\n 進化のコケとかの話を してたが\\n あるのかね そんなものが…",
+   "old_en": "Have you ever visited\\n the old know-it-all\\n in Eden Town?\\n{1E}That old man used to talk a lot\\n about things like Evolution Moss, but\\n does such a thing even exist...?",
+   "constraints": "max_slot=89;lines<=6",
+   "fit": {
+    "src": "89",
+    "enc_bytes": "108",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=89;jp_lines=6"
+   }
+  }
+ ]
+}

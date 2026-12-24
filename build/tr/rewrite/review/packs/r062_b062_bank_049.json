@@ -1,0 +1,160 @@
+{
+ "batch_id": "r062_b062_bank_049",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; メガロの盾 = Megaro Shield (short: MegaroSH); リスカ = Riska; 大神官 = Great Priest; モンビット族 = Monbit; タルブ族 = Talb",
+ "rows": [
+  {
+   "unit_id": "u_ed295e42ac14",
+   "class": "dialogue",
+   "jp": "ぼく達は{1A}タルブ族です\\n{1A}リスカの村に{1A}ようこそ旅人さん{1B}",
+   "jp_show": "ぼく達は タルブ族です\\n リスカの村に ようこそ旅人さん",
+   "en": "We are the Talb.\\nWelcome to Riska's village, traveler."
+  },
+  {
+   "unit_id": "u_89f0862ba4b6",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}これはこれは大神官様\\n{1A}ありがとう{1A}ございましたじゃ\\n{1A}カリアランドは{1A}救われました{1B}",
+   "jp_show": "おお これはこれは大神官様\\n ありがとう ございましたじゃ\\n カリアランドは 救われました",
+   "en": "Oh, it's the Great Priest!\\nThank you so much.\\nKarialand is saved."
+  },
+  {
+   "unit_id": "u_2049652af135",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}もしやあなたは…\\n{1A}やはり{1A}モンビット族のお方ですな\\n{1A}うわさは{1A}本当でありましたか{1B}",
+   "jp_show": "おお もしやあなたは…\\n やはり モンビット族のお方ですな\\n うわさは 本当でありましたか",
+   "en": "Oh, could you be...?\\nYou are a Monbit, as I thought.\\nSo the rumors were true."
+  },
+  {
+   "unit_id": "u_3324a7ff3c22",
+   "class": "dialogue",
+   "jp": "しかも{1A}ドラゴンも生きていたとは\\n{1A}絶望していた人々も{1A}みな\\n{1A}活気づくことでしょう{1B}\\n{1E}ドラゴンを進化させるための\\n{1A}カリアの印は{1A}邪王レッダが\\n{1A}隠し持ってるらしいですぞ{1B}\\n{1E}モンビットの大神官様{1A}お願いじゃ\\n{1A}立派なドラゴンを{1A}育てあげて\\n{1A}邪帝ギールを{1A}倒してくだされ{1B}",
+   "jp_show": "しかも ドラゴンも生きていたとは\\n 絶望していた人々も みな\\n 活気づくことでしょう \\n{1E}ドラゴンを進化させるための\\n カリアの印は 邪王レッダが\\n 隠し持ってるらしいですぞ \\n{1E}モンビットの大神官様 お願いじゃ\\n 立派なドラゴンを 育てあげて\\n 邪帝ギールを 倒してくだされ",
+   "en": "And the dragon lives too! Those who had lost all hope will take heart again.\\n{1E}Evil King Redda is said to be hiding Karia's seal, needed to evolve the dragon.\\n{1E}Great Priest of the Monbit, please! Raise a splendid dragon and defeat Evil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_216bf99958cc",
+   "class": "dialogue",
+   "jp": "やあ{1A}こんにちは{1B}\\n{1A}いい天気だね\\n{1A}これで世界が平和なら{1A}最高だね{1B}",
+   "jp_show": "やあ こんにちは \\n いい天気だね\\n これで世界が平和なら 最高だね",
+   "en": "Hi there!\\nNice day, huh?\\nIf the world's at peace, that's best."
+  },
+  {
+   "unit_id": "u_42caa50cb6f7",
+   "class": "dialogue",
+   "jp": "やあ{1A}こんにちは{1B}\\n{1A}いい天気だね\\n{1A}畑には{1A}入らんでおくれよ{1B}",
+   "jp_show": "やあ こんにちは \\n いい天気だね\\n 畑には 入らんでおくれよ",
+   "en": "Hi there!\\nNice day, huh?\\nDon't go into the field."
+  },
+  {
+   "unit_id": "u_a503ba90e9a9",
+   "class": "dialogue",
+   "jp": "こらこら{1A}困るでないかい{1B}\\n{1A}ここは{1A}破れつキノコの畑だぞ{1B}\\n{1A}どうして{1A}くれるんだよ{1B}",
+   "jp_show": "こらこら 困るでないかい \\n ここは 破れつキノコの畑だぞ \\n どうして くれるんだよ",
+   "en": "Hey, hey, that's no good!\\nThis is the exploding mushroom field!\\nWhat are you going to do about it?"
+  },
+  {
+   "unit_id": "u_201b64841cca",
+   "class": "markerless-plain",
+   "jp": "＠Ｄを{1A}叱りますか？\\n{1A}\\n{1A}",
+   "jp_show": "@Dを 叱りますか？\\n \\n",
+   "en": "Scold @D?\\n"
+  },
+  {
+   "unit_id": "u_8210e2389eeb",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは{1A}＠Ｄを叱った{1B}\\n＠Ｄは{1A}泣きだしてしまった{1B}\\n{1A}",
+   "jp_show": "@Mは @Dを叱った \\n@Dは 泣きだしてしまった \\n",
+   "en": "@M scolded @D.\\n@D burst into tears.\\n"
+  },
+  {
+   "unit_id": "u_a638ecbb0c08",
+   "class": "markerless-plain",
+   "jp": "ギャワーン{1B}{1A}ギャワーン{1B}\\nギャワーン{1B}{1A}ギャワーン{1B}\\nギャワーン{1B}{1A}ギャワーン",
+   "jp_show": "ギャワーン ギャワーン \\nギャワーン ギャワーン \\nギャワーン ギャワーン",
+   "en": "Gyawan, gyawan!\\nGyawan, gyawan!\\nGyawan, gyawan!"
+  },
+  {
+   "unit_id": "u_d0c6a344bd63",
+   "class": "dialogue",
+   "jp": "わかった{1B}{1A}わかった{1B}\\n{1A}子供のやったことだ\\n{1A}ワシも{1A}おとなげなかったよ{1B}",
+   "jp_show": "わかった わかった \\n 子供のやったことだ\\n ワシも おとなげなかったよ",
+   "en": "All right, all right.\\nIt was a child's doing.\\nI was being childish too."
+  },
+  {
+   "unit_id": "u_f4c1721dac47",
+   "class": "dialogue",
+   "jp": "どうだい{1A}育ったキノコを\\n{1A}ひとつ{1A}持っていくかい？\\n{1A}",
+   "jp_show": "どうだい 育ったキノコを\\n ひとつ 持っていくかい？\\n",
+   "en": "Well? Will you take one of\\nthe grown mushrooms?\\n"
+  },
+  {
+   "unit_id": "u_3bb2a2afaa23",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは{1A}＠Ｄを叱らなかった\\n\\n＠Ｄは{1A}ニコニコしている{1B}\\n{1A}\\n",
+   "jp_show": "@Mは @Dを叱らなかった\\n\\n@Dは ニコニコしている \\n \\n",
+   "en": "@M did not scold @D.\\n\\n@D smiles happily.\\n"
+  },
+  {
+   "unit_id": "u_e798081cee9a",
+   "class": "dialogue",
+   "jp": "そうだよな{1A}子供のやったことだ\\n{1A}俺も{1A}ついこうふんして悪かったな\\n{1A}ま{1A}今後は{1A}注意してくれや{1B}",
+   "jp_show": "そうだよな 子供のやったことだ\\n 俺も ついこうふんして悪かったな\\n ま 今後は 注意してくれや",
+   "en": "Right, a child did it.\\nI got too excited, my fault.\\nWell, watch out from now on."
+  },
+  {
+   "unit_id": "u_323ec222c266",
+   "class": "dialogue",
+   "jp": "じゃあ{1A}キノコひとつやろう{1B}\\n{1A}爆発しないように{1A}気をつけなよ{1B}\\n{1A}",
+   "jp_show": "じゃあ キノコひとつやろう \\n 爆発しないように 気をつけなよ \\n",
+   "en": "Take a mushroom, then.\\nMind that it doesn't explode.\\n"
+  },
+  {
+   "unit_id": "u_a3e2439221cb",
+   "class": "markerless-plain",
+   "jp": "しかし{1A}＠·10·は\\n持ち物がいっぱいで\\n＠·11·を受けとる事ができない",
+   "jp_show": "しかし @[10]は\\n持ち物がいっぱいで\\n@[11]を受けとる事ができない",
+   "en": "But @[10]'s pack is full,\\nso they can't take @[11]."
+  },
+  {
+   "unit_id": "u_d9e44a6e1e03",
+   "class": "dialogue",
+   "jp": "そうかい{1A}別にかまわんけどな\\n{1A}ま{1A}子供は元気なのが一番だ{1B}\\n{1A}気をつけて{1A}旅するこったな{1B}",
+   "jp_show": "そうかい 別にかまわんけどな\\n ま 子供は元気なのが一番だ \\n 気をつけて 旅するこったな",
+   "en": "Is that so? I don't mind.\\nWell, a lively child is best.\\nTravel carefully, now."
+  },
+  {
+   "unit_id": "u_9f930b115983",
+   "class": "dialogue",
+   "jp": "レッダの城の方へ行くんですかい？\\n{1A}よけいな事かもしれませんが\\n{1A}装備は{1A}きっちりしてますかい？\\n{1E}遠くから{1A}攻撃してくる奴には\\n{1A}気をつけた方が{1A}いいですぜ{1B}\\n{1A}",
+   "jp_show": "レッダの城の方へ行くんですかい？\\n よけいな事かもしれませんが\\n 装備は きっちりしてますかい？\\n{1E}遠くから 攻撃してくる奴には\\n 気をつけた方が いいですぜ \\n",
+   "en": "Heading for Redda's castle?\\nMaybe it's none of my business, but\\nis your equipment in order?\\n{1E}Best be careful of foes that\\nattack from far away."
+  },
+  {
+   "unit_id": "u_ec6341fe8ee8",
+   "class": "dialogue",
+   "jp": "その昔{1A}カリアランドの勇士は\\n{1A}メガロの盾によって{1A}炎から\\n{1A}身を守った{1A}ということです{1B}",
+   "jp_show": "その昔 カリアランドの勇士は\\n メガロの盾によって 炎から\\n 身を守った ということです",
+   "en": "Long ago, Karialand's hero\\nshielded himself from flames\\nwith the Megaro Shield."
+  },
+  {
+   "unit_id": "u_3c15039b21bc",
+   "class": "dialogue",
+   "jp": "邪王レッダは\\n{1A}炎をよく使うという{1A}話です\\n{1A}並の盾では{1A}防ぎきれんでしょう\\n{1E}その昔{1A}この国の勇士が使った\\n{1A}メガロの盾が{1A}北の洞くつに\\n{1A}隠されていると{1A}いわれてます\\n{1E}ただ{1A}その北の洞くつも\\n{1A}邪悪の者達に{1A}荒されているはず\\n{1A}盾を手に入れられるかどうか……",
+   "jp_show": "邪王レッダは\\n 炎をよく使うという 話です\\n 並の盾では 防ぎきれんでしょう\\n{1E}その昔 この国の勇士が使った\\n メガロの盾が 北の洞くつに\\n 隠されていると いわれてます\\n{1E}ただ その北の洞くつも\\n 邪悪の者達に 荒されているはず\\n 盾を手に入れられるかどうか……",
+   "en": "Evil King Redda is said to\\nuse fire often. A normal shield\\ncan't stop it.\\n{1E}Long ago, this land's hero used\\nthe Megaro Shield, said to lie\\nin the northern cave.\\n{1E}But that northern cave should be\\nravaged by the evil ones too.\\nCan you get the shield..."
+  },
+  {
+   "unit_id": "u_3cc8ebfd4a9a",
+   "class": "dialogue",
+   "jp": "カリアランドを{1A}救ってくれたのは\\n{1A}とても勇気と力のある\\n{1A}耳の長い{1A}旅の少年でしたわ{1B}",
+   "jp_show": "カリアランドを 救ってくれたのは\\n とても勇気と力のある\\n 耳の長い 旅の少年でしたわ",
+   "en": "Karialand was saved by a\\nlong-eared traveling boy of\\ngreat courage and strength."
+  },
+  {
+   "unit_id": "u_8ad3925455ea",
+   "class": "dialogue",
+   "jp": "あなたが{1A}カリアランドを\\n{1A}救ってくださったのね{1B}\\n{1A}ありがとう{1A}ございます{1B}",
+   "jp_show": "あなたが カリアランドを\\n 救ってくださったのね \\n ありがとう ございます",
+   "en": "So you saved Karialand.\\nThank you very much."
+  }
+ ]
+}

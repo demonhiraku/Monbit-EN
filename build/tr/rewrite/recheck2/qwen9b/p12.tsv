@@ -1,0 +1,148 @@
+1	@[10] took @[11] and put it in @[12]'s tool bag	OK
+2	Oops! Excuse me, traveler, you can't carry any more, so please come again later	OK
+3	Hey, hey, don't you want it? I think you might need it on your journey... I'll keep it for you, so come again!	OK
+4	Well then, since it's good, I'll close the shop for a bit	OK
+5	I am the mayor of Rolook town. Although the ice seal was lifted, many people have vanished. It is strange. According to someone, when people vanished, they heard a scream. Uwaaah! I am being sucked into a jar... What is this jar, anyway? Traveler... If you learn anything about the vanished townsfolk along your journey... And if you find a jar that seems to be the one, please bring it to me. I would be happy if you could remember that!	OK
+6	Huh? What? The vanished townsfolk are in the jar you carry...	OK
+7	Oh, is that so... Anyway, please put the jar there and show me. @[10] set the Trapped Jar on the floor.	OK
+8	I've heard in old tales that... those trapped in the jar can come out when called by a familiar voice... If they are townsfolk, they should know my voice! All right! Let's try calling them! Hey! Hey! It's me, the mayor! Everyone, come out!	OK
+9	Everyone is healthy, that's good! I am very...	OK
+10	...happy, uuu...	OK
+11	Now, all people, join your strength for the town's reconstruction! Everyone, I have asked you! How should I express my gratitude... Thank you very much! With this, this town can also recover like before!	MISSING	high	The Japanese explicitly states 'I have asked you' (お願いしましたぞーっ) before asking how to thank them. The English omits this specific declaration of having made the request. The Japanese ends with a definitive statement that the town 'can recover' (できましょう), while the English just says 'Thank you so very much!' and drops the final sentence about the town's recovery.	Come on, everyone! Join your strength to rebuild the town! I asked you all! How can I repay you? Thank you so much! With this, the town will recover as before!
+12	Ho-i! <00?>	MISSING	high	The Japanese includes a placeholder '<00?>' which likely represents a variable name, a specific sound effect, or a missing text entry in the source. The English simply translates the sound 'Hey!' and drops the placeholder entirely. This is a loss of data/variable reference.	Hey! <00?>
+13	Ai-yo!	OK
+14	Sori-ya sori-ya!	OK
+15	Ai-ai!	OK
+16	Urya!	OK
+17	Ugh...	OK
+18	Hello, hello-hello!	WRONG	high	The Japanese is a standard greeting (Hello/Hi). The English interprets it as gratitude (Thanks).	Hello, hello-hello!
+19	Hey there!	OK
+20	That's right. I'll use you again!	MISSING	high	The Japanese is a promise to return/use the NPC again. The English is a generic farewell ('Come again').	That's right. I'll use you again!
+21	Ah... I'm in trouble. Why? I'm from Ausland, but the travel money I prepared... oh, a man named Onada swindled all of it from me... Ah, what should I do? Oh... ohhh... What do you say, you take my Vigor Moss...	OK
+22	Oh, that's wonderful! With this money, I can return to my village in the country! I will never forget this kindness you have shown me!	OK
+23	But, you can't carry any more items, can you? It can't be helped, right? Just your saying 'yes' makes me happy enough.	OK
+24	Um... I'm glad you thought of me, but you seem short on money... You've had it hard too, really. Let's both do our best!	OK
+25	I see... ugh... ugh. The world's wind is harsh, isn't it. It's fine, it's fine too. I was foolish to try to rely on someone else's kindness...	OK
+26	The memories of @[10] and the others that were forgotten have awakened! I remembered how to use the Hoop Ring! I remembered how to use the Hoop Gem! I remembered how to use the Magic Hoop!	OK
+27	Oh my! To come through such snow... This village is called Elpa Village. We are people of the Nos race.	MISSING	high	The English is missing the second sentence entirely: 'We are people of the Nos race.' (私たちは ノス族という 種族の者ですわ). This is a significant omission of character identity.	Oh my! To come through such snow... This village is called Elpa Village. We are of the Nos race.
+28	I hear Rolook's town has been rebuilt! ? Then, does the racetrack run again like before...? It must be lively.	OK
+29	Yikes, what a scary encounter! I went west and found a cave, so I peeked inside. Then suddenly an evil one appeared! I barely escaped alive. I finally reached the village, but I lost my clothes on the way. I'd found them in Dale Village, too. Such beautiful clothes... Ahh, what a loss. Sigh...	OK
+30	Hee hee. I no longer have bad dreams.	OK
+31	That strange baku monster doesn't come out anymore. So sleeping is fun now... Let's see if we can dream of sweets today.	OK
+32	Waaah, waaah! I'm scared!	OK
+33	I'm in trouble. I have insomnia here lately. When I sleep, a strange baku monster comes out and eats the dream I started. Because of that, I've completely stopped dreaming, and sleeping has become scary.	OK
+34	I've heard from an old lady that long ago the Great Priest of the Monbit tribe was in the village. It seems the Great Priest was wounded in battle at that time, so everyone in the village nursed him. As a reward, the Great Priest gave them his mantle.	OK
+35	Beyond the southwest mountains was Rolook town... It is said that due to the seal of evil, the town has been completely hardened into ice. I wonder what the people are doing. I am very worried.	OK
+36	We don't want to sleep anymore! It's boring. Because we can't see dreams of dolls or tasty food at all! A weird monster comes out and just laughs. I hate it now!	OK
+37	It is said that a monster called Ape has existed in this continent since long ago!	OK
+38	It seems that the ice seal on Rolook town has broken!	OK
+39	When times are bad, bad things pile up... The village treasure, the Great Priest's mantle, was stolen. According to those who noticed, it seems that Ape did it.	OK
+40	Welcome, traveler. You have come so far to such a place. The ice and snow have melted, and life has become easy again, just like in the old days. The villagers are very happy. Who on earth saved the continent from the evil one? Could it be you? No, no, it's impossible. Long ago, an army fought and was defeated by the evil one's forces. The evil one still seems to appear here and there. Please be careful on your journey.	OK
+41	Welcome, traveler. You have come to such a place; I am the village chief of Elpa. It seems the work of an evil being has turned the entire continent into a land sealed by snow and ice. There are places where avalanches are likely to occur. I have put up warning signs just in case, but I recently heard that a traveler was caught in an avalanche. You may not be such a fool, but please be careful.	OK
+42	Welcome, traveler. You have come to such a place; I am the village chief of Elpa.	MISSING	high	MISSING. The Japanese text is a fragment that repeats the greeting and introduction from Row 41. The English translation provided is a generic greeting that misses the specific context of 'coming to such a place' and the introduction of the chief's name/location, making it feel disconnected from the full dialogue flow if taken alone, though it matches the start of the Japanese fragment.	Welcome, traveler. You have come to such a place; I am the village chief of Elpa.
+43	I am the village chief of Elpa. It seems the work of an evil being has turned the entire continent into a land sealed by snow and ice. There are places where avalanches are likely to occur. I have put up warning signs just in case, but please be careful.	OK
+44	The continent was revived like this by the power of the Stone Idol.	OK
+45	That appearance must be of someone from the Monbit tribe!	OK
+46	No, no, I will not speak of it to others. But... I am so happy that tears come out... To think a person of the Monbit tribe is still alive in this world! Uuu... uuu... Please, please, from now on, use that power of yours to bring peace to the world again! Please, as in the old days, protect us!	OK
+47	Amerirand was sealed in snow and ice because the guardian Stone Idol... because the Stone Idol fell into the hands of the evil one! Until we take it back and return it to the shrine, the ice will not melt. But where is the Stone Idol hidden?	OK
+48	Guardian Stone Idol of the shrine, please watch over us forever and ever!	OK
+49	There is a shrine of the Stone Idol far, far to the southwest... Given the state of this continent, something must surely have happened!	OK
+50	The town of Rolook has been rebuilt! Truly, the Stone Idol is a blessing!	OK
+51	The town of Rolook was so lively and such a good town... uuu... To think it would come to that. Those evil forces, what a terrible thing they did. If only the Stone Idol were back in the shrine, the gods' power would save the town too... Damn it! We... we have no power to do anything!	OK
+52	The Ice Tent in the bag couldn't bear the heat and so it melted!	OK
+53	Huh? Power for the Great Priest's Sword... Oh, then please, do not hesitate to stand before the Stone Idol. The warmth of the rich nature guarded by the Stone Idol of Amerirand will surely share its power with that sword.	OK
+54	This shrine is a sacred place where the Stone Idol of the guardian deity is enshrined. Since long ago, the Stone Idol has been a precious image of the god that protects the great nature of Amerirand. Never again will we let it fall into the hands of the evil one.	OK
+55	Now, quickly, please enshrine the Stone Idol on the pedestal!	OK
+56	Oh, joy! Seeing a person puts my heart at ease. We were in trouble, having had the Stone Idol stolen. Oh, o-o-oh! Th-that is... Is this not the Stone Idol of the guardian deity of Amerirand...? How wonderful, how wonderful! Ugh, uuuu... Oops, I must not cry. Now, now, please. As quickly as possible, enshrine the Stone Idol on that pedestal. The power of the guardian deity's Stone Idol will melt the snow and ice of Amerirand. And once again spring's green will spread and give the people the warmth of the earth.	OK
+57	Oh, joy! Meeting someone is a relief. In fact, we were in trouble.	OK
+58	Amerirand's guardian Stone Idol was stolen from us. An evil one named Kugutuba came and took it by force... That's why the continent is now such an icy world. Looking closely, you seem very brave. You look just like the Monbit. I beg you. Could you please take the Stone Idol back from Kugutuba...? If the Stone Idol isn't enshrined on this altar, the continent will stay locked in ice forever, and the people will be in dire trouble. Kugutuba must surely be hiding in the northern cave. Please, hear my plea.	OK
+59	Thank you very much. That power, that courage... as I thought, you are of the Monbit. How can I thank you enough... Now, please go out and see. Right now, spring is about to come to Amerirand. And it will revive as a beautiful green continent, as it once was.	OK
+60	I am one of the villagers. I intend to spend my entire life here, along with the memories of my village.	OK
+61	Oga Village is just as you see it. I doubt it can be rebuilt now. At least I go around picking up keepsakes or things still usable. You may take usable things too. Go on, look around. That's a better memorial for them than let it all be forgotten. Right? Hey, you there.	OK
+62	The continent and Banir are rebuilt, yet I can't truly rejoice. You feel it too, right? As long as Evil Emperor Gheel lives, fear will never leave us!	OK
+63	Hmm. So you're a traveler? Curious sort, in times like these... No need to come all the way to Ausland, so ruined as it is. You look young, too. You there, take good care of your life!	OK
+64	Oh, what joy! The continent is as it once was. A light of hope now shines even in the people's hearts, once so utterly desolate.	OK
+65	How long will this village of Norton continue like this? After all, it is said that the village of Oga in the north and the town of Linton in the east were completely wiped out. In these times when the evil army is rampaging, isn't it? Will we, the Kokko people, also be wiped out?	OK
+66	That's great! Banir's town has become lively again too. This is not an illusion...	OK
+67	What is it? You're so noisy. Go away!	OK
+68	It was because we were cowards that the evil ones took us in. We will all join forces to protect the village! No, to restore peace to the world!	OK
+69	Damn it! What will happen to us? Even if we want to escape somewhere, the outside of the village is full of evil ones!	OK
+70	Hmm? Something strange. Until recently, it felt like I was being controlled by someone...	OK
+71	Wh-what are you?! With those strange ears... You're not from the village. Get out, go away, get out!	OK
+72	Well, a traveler. Welcome to Norton village! You must be tired, right?	OK
+73	Hmph! This is Norton's village! Outsiders, get out!	OK
+74	What do you want, you?! If you don't leave, I'll peck you with my beak!	OK
+75	Hey, they say the town of Banir has been renamed to @M's town name! What kind of person gets a town named after them? They must be a very respectable person, right?	MISSING	high	The English version drops the final sentence expressing the speaker's assumption that the person is 'very respectable' (とても立派な方なのねー).	Hey, they say the town of Banir has been renamed to @M's town name! What kind of person gets a town named after them? They must be a very respectable person, right?
+76	I hear the town of Banir has been rebuilt! It must be lively now!	OK
+77	Don't talk so freely to a woman, okay? Pervert! Hmph!	OK
+78	Hey there! You, don't enter someone's house without permission!	WRONG	high	The English adds 'How rude of you' which is not in the Japanese. The Japanese is a direct command to stop entering, whereas the English adds a judgment of character.	Hey there! You, don't enter someone's house without permission!
+79	What are you standing there for? Hurry up and get out! Come on, shoo, shoo, shoo!	OK
+80	They say in Gasta village, evil monsters were turned into pigs!	OK
+81	It seems the town of Linton to the east has been completely wiped out, how pitiful... I wonder if Gasta village, which is south of Linton, was okay...	OK
+82	They say there is a laundry shop in Rolook town of Amerirand. If you wash dirty lost items, maybe something valuable might turn up!	OK
+83	Oh, that's good, I'm so happy! Lately everyone in the village seems happier. More people are thinking we mustn't lose to the evil ones!	OK
+84	Yes, welcome! We are a weapon shop. Oh! Ah, it's you! It's me! When I was in trouble in Rolook town, you bought Vigor Moss from me... Do you remember? I was saved then. Thanks to that, I was able to return home. That's right! Please let me repay you somehow!	OK
+85	Let's make the shop's items half price. Now, please choose one!	OK
+86	Yes, welcome! We run a weapon shop. You're a traveler too, right? I had a rough time on my travels too. Onada swindled me out of my travel money, and nobody helped me... In a world like this, you can't expect others to care for you, I guess. Just now, I finally got back home like this.	OK
+87	Ah, sorry about that! I went on and on. What can I do for you?	OK
+88	It's @[10], right? Then at half price, it's @[11] gold!	OK
+89	Since you took the trouble to choose it, it seems you cannot carry any more. How about discarding something or selling it first? I will make it half price.	OK
+90	Hmm... It seems you are short on money.	OK
+91	It is a matter of course (that you are asking).	MISSING	high	The Japanese 'ますもので' is a polite phrase often used to acknowledge a request or state that something is natural/expected (e.g., 'That's why you're asking' or 'It goes without saying'). The English 'go on' is a command to continue speaking or acting, which changes the tone from polite acknowledgment to an instruction. It misses the nuance of the Japanese phrase.	It is natural to ask.
+92	How about it? Why don't you come back with money? I will make it half price for you.	OK
+93	Don't you like it? If you feel like it again, please come. I will make it half price for you.	OK
+94	Falcon Boomerang: When equipped, attack power increases by [17][15] points against both far and near enemies.	OK
+95	Hi, I am Kayabashi! Did you come again? How is the situation outside?	OK
+96	I see... what a pity. If you go out again and remember me, please come.	OK
+97	So you're taking it after all? Then I'll give you @[11].	OK
+98	Welcome to @M's town, traveler. Can you believe that this town was buried underground until recently?	OK
+99	Welcome to Banir, traveler. Can you believe that this town was buried underground until recently?	OK
+100	In the desert surrounded by mountains near the town, there are ruins of the Monbit tribe.	OK
+101	By the way, I hear that Sealand also has a land like the desert near the town, ringed by mountains. They say there is something like a shrine connected to the Monbit tribe there.	OK
+102	Isn't the music of this town wonderful? They say it's a song praising the hero, @M-sama!	OK
+103	If only there were cheerful music flowing in the town, we would feel brave...	OK
+104	Isn't the song of this town wonderful? It's the song of the hero who saved the town. Hanakashi composed it!	OK
+105	The name was given by a brave traveler who saved the continent and towns. The town of @M... right? It's a very good name, isn't it? A name full of hope and dreams!	OK
+106	My house is the tallest in town, heh heh heh. That's how it is. When the town was buried underground, the very top part was the one that stuck out, they say. Heh heh.	OK
+107	Is Tremo Village, the southernmost one in Ausland, okay? Because there is a story that if you go straight west from there to the sea, Gheel's castle is there!	OK
+108	What! This room is on the [11]th floor, not the basement [15]th floor!	OK
+109	Who could have imagined that the whole town was buried underground!	OK
+110	They say there are traps in the Monbit ruins so that bad people cannot enter. If one could read the stone tablet, something might be understood, but we cannot read it.	OK
+111	The Monbit were great, weren't they? They left ruins like that. Might they revive, bring dragons, and defeat Gheel... or something like that?	OK
+112	Oh my! You could have gotten cute Pupu... It can't be helped. I won't give it to anyone else, so it's better you come back later.	OK
+113	@[10] received @[11] and put it in @[12]'s tool bag!	OK
+114	Pupu, pe, Puun!	OK
+115	They say there are lots of pigs in Gasta Village for some reason.	OK
+116	They say Reims Village is to the west of the shrine. The men have gone to fight, so only women are left. How pitiful.	OK
+117	Reims Village must be relieved, since rumors say Evil King Bing has been defeated.	OK
+118	They say Gheel has a subordinate named Evil King Bing, but probably... isn't Bing the one living in the castle near Reims Village? Also, they say the Evil King is hiding Aus's seal!	OK
+119	How is it? This is a town song composed by Hanakashi to praise Lord @M!	OK
+120	From now on, as long as this song plays, let us raise the people's courage and protect the town from evil!	MISSING	high	The Japanese is an exhortation/command ('let us...'), while the English is a statement of fact ('the people will...'). The Japanese includes 'let us' (implied subject including the speaker), the English does not. The Japanese says 'raise courage' (ふるい立たせ), the English says 'take heart' (similar meaning). The Japanese says 'protect the town', the English says 'guard the town'. The Japanese ends with an exclamation, the English ends with a period.	From now on, while this song plays, let us raise the people's courage and protect the town from evil!
+121	I can do it! I can make the town song! Next time you come to town, music will flow in the town! I will make a town song praising the courage, strength, and love of the Great Priest of the Monbit, @M!	OK
+122	After all, I must quickly make a town song to encourage the people.	OK
+123	Wha-wha-what?! Ohhh! Are you...? The famous brave traveler who saved the continent and rebuilt the towns? Forgive me! No way... it's true! The Great Priest of the Monbit is here like this! Mmm, mmmmm! I'm moved! This feeling has stirred my creative urge! I can do it! I can make the town song! Next time you come to town, music will flow in the town! I will make a town song praising the courage, strength, and love of the Great Priest of the Monbit, @M!	OK
+124	Meteor Whip (Ryuusei no Muchi): Equipping it raises attack power by [18][15] points and allows consecutive attacks.	OK
+125	Excuse me, but like the story goes, it cannot be done that quickly... Please come again!	WRONG	high	The English says 'it can be done that fast' (positive), while the Japanese says 'cannot be done that quickly' (negative). This is a direct contradiction in meaning.	Sorry, but like I said, it can't be done that fast... Please come again, okay?
+126	Customer... no, you! It's rude to say yes when you don't have enough gold. Come back again, that's the way it is.	WRONG	high	The English says 'Saying yes short on gold is sneaky', which is a very awkward phrasing and slightly changes the meaning. The Japanese says 'It is rude (zurai) to say yes [when] short on gold'. The English misses the 'rude' aspect and adds 'sneaky'.	Customer... no, you! It's rude to say yes when you're short on gold. Come back again.
+127	Because you are stingy. If you keep it like that for your whole life, that's fine. Hmph!	WRONG	high	The English says 'You're a cheapskate. Go on holding it all your life.' The Japanese says 'Because you are stingy. If you keep it like that for your whole life, that's fine.' The English adds an imperative 'Go on' which isn't in the Japanese, and the tone of 'that's fine' vs 'Go on' is different.	You're stingy. If you keep it for your whole life, that's fine. Hmph!
+128	I am a blacksmith. However, I do not make ordinary weapons or armor. I am one who passes on the techniques of the past. In other words, I am one who holds the techniques of the ancestors who served the Monbit people. That is why I cannot make those things. That is why I am so very poor, and honestly, I am in trouble. The weapons I make are called sacred weapons, and their material is Holy Ore. However, I cannot get that ore. If someone brings it, I can make one anytime!	OK
+129	Then I'll make it for you for [14][10][10][10][10] gold. Is it expensive...?	OK
+130	I am providing the world's only technique. Moreover, I am a bit short on gold, so... think of it as helping me out. Here it is for [14][10][10][10][10] gold!	OK
+131	This is this, customer, you made a good decision, heh heh heh, I'm happy.	OK
+132	By the way, sacred weapons can only be made from [11] types of ore. That is...	OK
+133	It is called the Sword of Holy Flame, and it is truly, truly strong. After all, it is a sacred weapon.	OK
+134	Then, I will take [14][10][10][10][10] gold as a down payment. And I will hold @[11].	OK
+135	I will make it, but I need some time. To put it in perspective, if you could fly through the sky, it would take about as long as circling the world... I'd say. So come again when it's ready, okay?	OK
+136	Since I worked so hard on it, it's a bother... I'll hold it, so come back again if you like.	OK
+137	Ah, customer! You have come to just the right place!	WRONG	high	The Japanese says 'right place' (いい所), while the English says 'right time'. The location is emphasized in Japanese, not the timing.	Ah, customer! You've come to just the right place!
+138	@[10] and the others are full of items, so they cannot receive it.	OK
+139	It is a masterpiece of the soul, long awaited! It will surely be of help to you. Thank you very much... indeed.	OK
+140	The Monbit ruins are in the mountains, too high to enter. Even if you fly, it's impossible.	WRONG	high	The Japanese says 'Even if you fly, it's impossible' (空でも飛べなきゃ 無理だね), implying that flying is not enough to reach them. The English says 'You'd have to fly to get in', implying flying is the solution. This is a direct contradiction.	The Monbit ruins are up in the mountains, too high to reach. You can't get in even if you fly.
+141	Before, at Tark Village by the lake south of the shrine, I heard the legend of Baschi, the bow maker, didn't I?	OK
+142	Lord @M, thank you very much for the fine name. Please visit @M Town again!	OK
+143	I am the mayor of @M Town. Everyone seems to have taken quite a liking to the new name.	OK
+144	I am the mayor of Banir Town. I was thinking things over. Since the town has been rebuilt, I don't want to see that again. Besides, the people still seem afraid of the shadow of evil, so... I was thinking we should just rename the town to one with good fortune. But no good name comes to mind. Whew... I'm at a loss.	OK
+145	Since the town has recovered from all that trouble, I don't want to see such a sight again, I suppose.	OK
+146	Moreover, the people still seem to be trembling in fear of the shadow of evil, so...	OK
+147	I was thinking we should simply rename the town to a name with good fortune... Huh?!	OK
+148	Ah, are you... that one...? I knew it! You are indeed the one who saved the continent and the town... I beg your pardon for my rudeness! Yes, indeed! Won't you grant your name to this town? The name of the one who saved the town! The people will be overjoyed, and courage will flow forth! @M Town... Yes! No matter what happens, this will be the name. @M Town... Yes, yes! From now on, we will call it @M Town! @M-sama, thank you very much for the fine name. Please come to @M Town again!	OK

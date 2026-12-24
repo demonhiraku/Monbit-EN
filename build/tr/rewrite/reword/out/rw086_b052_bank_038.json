@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw086_b052_bank_038",
+ "fingerprint": "556c7573d3522a25",
+ "units": {
+  "u_cec7a46587e4": {
+   "old": "Huh? Are you\\n friends with the big brother who saved us?\\n Wow, that's amazing!",
+   "new": "Huh? You're\\n friends with the brother who saved us?\\n Wow, amazing!",
+   "round": 1
+  },
+  "u_538b91ff877b": {
+   "old": "Amazing, amazing! \\n Big brother, you're a hero! \\n Let me touch you, amazing!",
+   "new": "Amazing, amazing! \\n Big brother, you're a hero! \\n Let me touch you, wow!",
+   "round": 1
+  },
+  "u_289893d0318d": {
+   "old": "Have you ever visited\\n the old know-it-all\\n in Eden Town?\\n{1E}That old man used to talk a lot\\n about things like Evolution Moss, but\\n does such a thing even exist...?",
+   "new": "Have you been to see\\n the old sage in Eden Town?\\n{1E}He often spoke of things\\n like Evolution Moss, but\\n does that even exist...?",
+   "round": 2
+  },
+  "u_a51fec762a2b": {
+   "old": "I wonder if the old know-it-all\\n in Eden Town\\n is still fishing as always.",
+   "new": "I wonder if the sage in\\n Eden Town still fishes\\n as always.",
+   "round": 2
+  },
+  "u_3d961e04b2c3": {
+   "old": "Haah... I can't take it anymore. \\n A world with no light at all...\\n I don't even feel like rebuilding the village.",
+   "new": "Haah... I'm out.\\nA lightless world...\\nI don't even want to revive my village.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

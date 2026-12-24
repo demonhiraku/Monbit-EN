@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw134_b080_bank_064",
+ "source_batch": "b080_bank_064",
+ "scene": "bank_064",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 鉄の兜 = Iron Helmet (short: IronHL); 石像 = Stone Idol (short: Idol); ビマール = Bimaal; ペノン = Penon; コンダ族 = Konda; モンビット族 = Monbit",
+ "fingerprint": "3f2d4475faa64206",
+ "rows": [
+  {
+   "unit_id": "u_a4020ef6a012",
+   "class": "dialogue",
+   "jp": "コンダ族の{1A}ペノンの村へようこそ\\n{1A}この村には{1A}鉱山があるんですのよ\\n{1A}村の北に{1A}鉱山の門番がいますわ",
+   "jp_show": "コンダ族の ペノンの村へようこそ\\n この村には 鉱山があるんですのよ\\n 村の北に 鉱山の門番がいますわ",
+   "old_en": "Welcome to Penon, village of the Konda.\\n This village has a mine, you know.\\n The gatekeeper is north of the village.",
+   "constraints": "max_slot=62;lines<=3",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "76",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_464bd2719bdd",
+   "class": "dialogue",
+   "jp": "鉱山を見に来たのね{1B}\\n{1A}それじゃ{1A}門番のおじちゃんに\\n{1A}お話ししてみると{1A}いいんじゃない",
+   "jp_show": "鉱山を見に来たのね \\n それじゃ 門番のおじちゃんに\\n お話ししてみると いいんじゃない",
+   "old_en": "So you've come to see the mine.\\n Then why not go have a talk\\n with the gatekeeper fellow?",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "56",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fffd01fef822",
+   "class": "dialogue",
+   "jp": "やれ{1A}うれしいこったよ{1B}\\n{1A}水がきれいになって{1A}子供たちも\\n{1A}水遊びができるって{1A}よろこんでら",
+   "jp_show": "やれ うれしいこったよ \\n 水がきれいになって 子供たちも\\n 水遊びができるって よろこんでら",
+   "old_en": "Well now, that's a happy thing.\\n The water's clean again, and the kids\\n are glad they can play in it again.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "70",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_926e292eb75b",
+   "class": "dialogue",
+   "jp": "知ってるかい{1A}湖の島によ\\n{1A}邪王バーブの搭が{1A}あるってのをよ\\n{1A}まさか{1A}行こうなんて奴は無いが\\n{1E}そう思ったにしてもよ\\n{1A}この汚れた水ん中は{1A}泳げねえし\\n{1A}まず{1A}島へは渡れんだろうよ{1B}",
+   "jp_show": "知ってるかい 湖の島によ\\n 邪王バーブの搭が あるってのをよ\\n まさか 行こうなんて奴は無いが\\n{1E}そう思ったにしてもよ\\n この汚れた水ん中は 泳げねえし\\n まず 島へは渡れんだろうよ",
+   "old_en": "Did you know there's a tower of Evil King Baab\\n on the island in the lake?\\n Surely nobody would try to go there, but\\n{1E}even if someone did,\\n you can't swim in this filthy water,\\n so they couldn't reach the island anyway.",
+   "constraints": "max_slot=108;lines<=1",
+   "fit": {
+    "src": "108",
+    "enc_bytes": "145",
+    "overflow_bytes": "37",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=108;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bd42e87aa9ad",
+   "class": "dialogue",
+   "jp": "大きな町が{1A}復興したんですって{1B}\\n{1A}よかったわねえ\\n{1A}あたしも{1A}行ってみたいなあ",
+   "jp_show": "大きな町が 復興したんですって \\n よかったわねえ\\n あたしも 行ってみたいなあ",
+   "old_en": "They say the big town has been rebuilt.\\n How wonderful.\\n I'd like to go see it too.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "52",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f329ef751ea8",
+   "class": "dialogue",
+   "jp": "東の山脈のむこうには\\n{1A}ふたつも{1A}町があるそうなのよ\\n{1A}なにごともなければ{1A}いいんだけど",
+   "jp_show": "東の山脈のむこうには\\n ふたつも 町があるそうなのよ\\n なにごともなければ いいんだけど",
+   "old_en": "Beyond the eastern mountain range,\\n they say there are two towns.\\n I hope nothing bad happens.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "61",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_df4e843fac25",
+   "class": "dialogue",
+   "jp": "この国を{1A}守ってくださる\\n{1A}守り神の{1A}石像のほこらはの\\n{1A}東の山脈のむこうに{1A}あるんじゃっ",
+   "jp_show": "この国を 守ってくださる\\n 守り神の 石像のほこらはの\\n 東の山脈のむこうに あるんじゃっ",
+   "old_en": "The shrine of the Stone Idol, guardian deity\\n who protects this country,\\n lies beyond the eastern mountain range.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "76",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bf5f92489283",
+   "class": "dialogue",
+   "jp": "こんな石ころで{1A}よかったら\\n{1A}いつでも{1A}みやげにやるからな\\n{1A}また来るといいや{1B}",
+   "jp_show": "こんな石ころで よかったら\\n いつでも みやげにやるからな\\n また来るといいや",
+   "old_en": "If a little pebble like this is fine,\\n I'll give you one as a souvenir anytime.\\n Come again, y'hear.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "63",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  }
+ ]
+}

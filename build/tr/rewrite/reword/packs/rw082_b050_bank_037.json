@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw082_b050_bank_037",
+ "source_batch": "b050_bank_037",
+ "scene": "bank_037",
+ "names": "カリアランド = Karialand; ベビードラゴン = Baby Dragon; 邪王エロー = Ero; 邪帝ギール = Gheel; ミルク = Milk; 石像 = Stone Idol (short: Idol); カバチ = Kabachi; マール = Marl; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "fdda0aa8c38dca68",
+ "rows": [
+  {
+   "unit_id": "u_b88c35b626ec",
+   "class": "fullscan-candidate",
+   "jp": "カバチの村にはな\\n{1A}占い師が{1A}住んでるそうだ",
+   "jp_show": "カバチの村にはな\\n 占い師が 住んでるそうだ",
+   "old_en": "They say a fortune-teller lives in Kabachi Village.",
+   "constraints": "max_slot=27",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "34",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26"
+   }
+  },
+  {
+   "unit_id": "u_2939ce4d2c6a",
+   "class": "dialogue",
+   "jp": "北には{1A}きれいな池があって\\n{1A}昔は{1A}舟で遊んだもんだって\\n{1A}父さんは言うんだ\\n{1E}おいらも{1A}行きたいよー\\n{1A}\\n{1A}",
+   "jp_show": "北には きれいな池があって\\n 昔は 舟で遊んだもんだって\\n 父さんは言うんだ\\n{1E}おいらも 行きたいよー\\n \\n",
+   "old_en": "There's a pretty pond to the north. Dad says they used to play with boats there long ago.\\n{1E}I wanna go too!",
+   "constraints": "max_slot=63;lines<=6",
+   "fit": {
+    "src": "63",
+    "enc_bytes": "69",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=63;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_1c351d1213f6",
+   "class": "dialogue",
+   "jp": "あなたこそが{1A}救世主となられる方\\n{1A}あなたとドラゴンの持つ{1A}能力で\\n{1A}必ずや{1A}ギールを倒してください{1B}",
+   "jp_show": "あなたこそが 救世主となられる方\\n あなたとドラゴンの持つ 能力で\\n 必ずや ギールを倒してください",
+   "old_en": "You are the one who will become the savior.\\nWith the power you and the dragon hold, you must defeat Gheel.",
+   "constraints": "max_slot=60;lines<=1",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "69",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e657cc2f8784",
+   "class": "dialogue",
+   "jp": "あなたは{1A}もしやモンビットの…\\n{1A}早く{1A}ドラゴンを誕生させて\\n{1A}ギールを{1A}やっつけてください{1B}",
+   "jp_show": "あなたは もしやモンビットの…\\n 早く ドラゴンを誕生させて\\n ギールを やっつけてください",
+   "old_en": "Could you be one of the Monbit...?\\nHurry and bring the dragon to life, and destroy Gheel.",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "58",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "154",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5a808b8a96ff",
+   "class": "dialogue",
+   "jp": "世界は{1A}邪帝ギールのために\\n{1A}めちゃくちゃだし\\n{1A}まっ暗けには{1A}なるし…\\n{1E}どうしたら{1A}いいんだ\\n{1A}俺たちには{1A}情けないことに\\n{1A}石像を取り返す{1A}勇気も力もない",
+   "jp_show": "世界は 邪帝ギールのために\\n めちゃくちゃだし\\n まっ暗けには なるし…\\n{1E}どうしたら いいんだ\\n 俺たちには 情けないことに\\n 石像を取り返す 勇気も力もない",
+   "old_en": "The world is in chaos because of Evil Emperor Gheel, and it's gone pitch dark...\\n{1E}What are we supposed to do?\\nShamefully, we have neither the courage nor the strength to take back the Stone Idol.",
+   "constraints": "max_slot=95;lines<=6",
+   "fit": {
+    "src": "95",
+    "enc_bytes": "127",
+    "overflow_bytes": "32",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=95;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_d27838b9ba2b",
+   "class": "dialogue",
+   "jp": "モンビットの遺跡は{1A}見ましたか？\\n{1A}昔からドラゴンの生まれる所だとか\\n{1A}不思議な力を{1A}感じる場所ですわ",
+   "jp_show": "モンビットの遺跡は 見ましたか？\\n 昔からドラゴンの生まれる所だとか\\n 不思議な力を 感じる場所ですわ",
+   "old_en": "Have you seen the Monbit ruins?\\nThey say dragons have been born there since long ago. It's a place where you can feel a mysterious power.",
+   "constraints": "max_slot=64;lines<=3",
+   "fit": {
+    "src": "64",
+    "enc_bytes": "89",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=64;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ef5d1c9ad3a8",
+   "class": "dialogue",
+   "jp": "あちこちで{1A}コマ要塞が暴れまわり\\n{1A}南の洞くつには化け物が住みつくし\\n{1A}この国は{1A}どうなってしまうの？",
+   "jp_show": "あちこちで コマ要塞が暴れまわり\\n 南の洞くつには化け物が住みつくし\\n この国は どうなってしまうの？",
+   "old_en": "Koma Fortresses are running wild everywhere, and monsters have moved into the southern cave.\\nWhat will become of this country?",
+   "constraints": "max_slot=60;lines<=3",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "80",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6956f772af18",
+   "class": "dialogue",
+   "jp": "となりの国{1A}カリアランドへは\\n{1A}ずっと北にある\\n{1A}地下道を通ると{1A}行けるんだ",
+   "jp_show": "となりの国 カリアランドへは\\n ずっと北にある\\n 地下道を通ると 行けるんだ",
+   "old_en": "You can reach the neighboring country, Karialand, by taking the underground passage far to the north.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "67",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  }
+ ]
+}

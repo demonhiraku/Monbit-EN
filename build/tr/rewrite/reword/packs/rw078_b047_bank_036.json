@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw078_b047_bank_036",
+ "source_batch": "b047_bank_036",
+ "scene": "bank_036",
+ "names": "邪帝ギール = Gheel; ギャダ = Gyada; ダンダの輪 = Danda Ring (short: Danda); ハス舟の種 = Lotus Seed (short: LotusSd); 石像 = Stone Idol (short: Idol); ドイル = Doyle; エーデン = Eden; カバチ = Kabachi; モンビット族 = Monbit",
+ "fingerprint": "a093c7aea624f657",
+ "rows": [
+  {
+   "unit_id": "u_f16cf04c61cc",
+   "class": "dialogue",
+   "jp": "やだわ{1A}こんな闇の世界は{1B}\\n{1A}私って{1A}こんなに美しくしてるのに\\n{1A}誰も{1A}気付いてくれないんだもの{1B}",
+   "jp_show": "やだわ こんな闇の世界は \\n 私って こんなに美しくしてるのに\\n 誰も 気付いてくれないんだもの",
+   "old_en": "Oh, this world of darkness is awful.\\n I've made myself so beautiful,\\n and nobody even notices.",
+   "constraints": "max_slot=57;lines<=1",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "64",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=57;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw302_b173_bank_122",
+ "source_batch": "b173_bank_122",
+ "scene": "bank_122",
+ "names": "オンアダ = Onada; 破邪の矢じり = Anti-Evil Arrowhead (short: BaneTip); 幸運の玉 = Lucky Orb (short: LuckyOrb); 魔法の玉 = Magic Orb (short: MagicOrb); ププ = Pupu; バスチ = Baschi; バニール = Banir; トレモ = Tremo",
+ "fingerprint": "e4df7cfd7050e498",
+ "rows": [
+  {
+   "unit_id": "u_b44908398c99",
+   "class": "dialogue",
+   "jp": "バスチさんていうのは\\n{1A}破邪の矢じりを{1A}作ったという\\n{1A}伝説の{1A}弓つくりの名人だよ",
+   "jp_show": "バスチさんていうのは\\n 破邪の矢じりを 作ったという\\n 伝説の 弓つくりの名人だよ",
+   "old_en": "Baschi is the legendary bowmaker said to have made the Anti-Evil Arrowhead.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "51",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9de6620f32ca",
+   "class": "dialogue",
+   "jp": "伝説に聞く{1A}バスチさんの子孫が\\n{1A}トレモの村の",
+   "jp_show": "伝説に聞く バスチさんの子孫が\\n トレモの村の",
+   "old_en": "The descendants of legendary Baschi live in Tremo Village...",
+   "constraints": "max_slot=29;lines<=3",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "40",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_01cee1652f07",
+   "class": "dialogue",
+   "jp": "ねえ{1A}旅人さん\\n{1A}＠Ｍの町には{1A}ププという\\n{1A}かわいい動物が{1A}いるそうね",
+   "jp_show": "ねえ 旅人さん\\n @Mの町には ププという\\n かわいい動物が いるそうね",
+   "old_en": "Hey, traveler. In @M, there's a cute animal called Pupu, I hear.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "44",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_df404fca6ad6",
+   "class": "dialogue",
+   "jp": "ねえ{1A}旅人さん\\n{1A}バニールの町には{1A}ププという\\n{1A}かわいい動物が{1A}いるそうね",
+   "jp_show": "ねえ 旅人さん\\n バニールの町には ププという\\n かわいい動物が いるそうね",
+   "old_en": "Hey, traveler. In Banir, there's a cute animal called Pupu, I hear.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "44",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c2d5cbdf6a85",
+   "class": "dialogue",
+   "jp": "オンアダで{1A}ござんすよ{1B}\\n{1A}いやいや{1A}奇遇だねぇ\\n{1A}元気そうじゃありませんか{1B}",
+   "jp_show": "オンアダで ござんすよ \\n いやいや 奇遇だねぇ\\n 元気そうじゃありませんか",
+   "old_en": "It's Onada, it is. Well, well, what a coincidence. You look well, don't you?",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "53",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0ec84f33470f",
+   "class": "dialogue",
+   "jp": "前んときゃあ\\n{1A}悪いこと{1A}しちまったねぇ\\n{1A}おわびと言っちゃ{1A}なんだけどね",
+   "jp_show": "前んときゃあ\\n 悪いこと しちまったねぇ\\n おわびと言っちゃ なんだけどね",
+   "old_en": "Last time I did you wrong, didn't I? It's not much to say sorry, but still.",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "51",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_feec8e4febb7",
+   "class": "dialogue",
+   "jp": "ほら{1A}これ{1B}{1A}幸運の玉っていう\\n{1A}魔法の玉なんですぜ{1B}\\n{1A}さあ{1A}手に取ってくださいな",
+   "jp_show": "ほら これ 幸運の玉っていう\\n 魔法の玉なんですぜ \\n さあ 手に取ってくださいな",
+   "old_en": "Look, this is a magic orb called the Lucky Orb. Come on, take it in your hands.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "51",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6e839c2b6098",
+   "class": "dialogue",
+   "jp": "ちっ{1B}{1A}しょーがねえなぁ\\n{1A}人が{1A}せっかくおわびに\\n{1A}いい物{1A}あげましょうってのに…",
+   "jp_show": "ちっ しょーがねえなぁ\\n 人が せっかくおわびに\\n いい物 あげましょうってのに…",
+   "old_en": "Tch, can't be helped. I went out of my way to give you something nice to make up for it, and yet...",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "64",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw254_b147_bank_111",
+ "fingerprint": "b781f7f6c1bc87f4",
+ "units": {
+  "u_4f646ee7e02c": {
+   "old": "They built a racetrack near town,\\nso he does nothing but play.",
+   "new": "They put a racetrack near town,\\nso he only plays all day.",
+   "round": 1
+  },
+  "u_aeb4604df8a7": {
+   "old": "How strange...\\nThe shops are empty too.\\nWhere did everyone go?",
+   "new": "How strange...\\nThe shops are empty.\\nWhere has everyone gone?",
+   "round": 1
+  },
+  "u_8f58f54a8dc1": {
+   "old": "I'm so glad the town\\nhas its liveliness back\\nat last.",
+   "new": "I'm so glad the town\\nis lively again\\nat last.",
+   "round": 1
+  },
+  "u_8b63100f515c": {
+   "old": "I dreamed that the monster\\nthat kept haunting my dreams\\nwas finally destroyed.",
+   "new": "I dreamed that the monster\\nhaunting my dreams\\nwas finally destroyed.",
+   "round": 1
+  },
+  "u_a7cb512d8303": {
+   "old": "I wish you could've seen that dream.\\nMmm... it's the kind of sleep\\nthat feels wonderful.",
+   "new": "I wanted you to see that dream too.\\nMmm... it's a sleep\\nthat feels so good.",
+   "round": 2
+  },
+  "u_ae59eef8bc81": {
+   "old": "Whoa!\\nTo think we were inside the ice...\\nWhat an ice-cold gag, huh?\\n{1E}Heh heh heh...\\nThat house over there\\nis the mayor's house, you know.",
+   "new": "Whoa!\\nWe were in the ice...\\nSome ice-cold gag, huh?\\n{1E}Heh heh...\\nThat house\\nis the mayor's house, y'know.",
+   "round": 2
+  },
+  "u_ed6bf6a99acd": {
+   "old": "The mayor's house is\\nright over there,\\nyou know.",
+   "new": "The mayor's house\\nis just there,\\ny'know",
+   "round": 2
+  },
+  "u_ba207d9648fc": {
+   "old": "Oh, listen to this.\\n{1E}Lately I've had nothing but nightmares\\nand can't sleep at all.\\n{1E}I'm so scared, so scared...\\nLook,\\nmy eyes are bright red, aren't they?",
+   "new": "Oh, listen.\\n{1E}Lately I only have nightmares\\nand can't sleep a wink.\\n{1E}I'm so scared, so scared...\\nLook,\\nmy eyes are bright red, huh?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

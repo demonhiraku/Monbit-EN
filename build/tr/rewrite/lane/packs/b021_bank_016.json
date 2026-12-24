@@ -1,0 +1,225 @@
+{
+ "batch_id": "b021_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_0a1d0a426fda",
+   "jp": "グモッ グモーォッ \\n こ…こんな……\\n グモモッ…ばかな……\\nクモ魔道を 倒した"
+  },
+  {
+   "unit_id": "u_80ed25d39ee9",
+   "jp": "ギャーッ \\n ……………\\n うっ ううう\\n{1E}お…おまえたちが\\n こっこんな…… \\n くっく…くや…し…い \\n邪王ビングを 倒した"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_de756bd3a579",
+   "jp": "覚めることのない\\n 悪夢の世界を\\n さまようがいいぜ"
+  },
+  {
+   "unit_id": "u_2a0357540250",
+   "jp": "オーロラの鏡は\\n青く輝き その光で\\n@[11]を 包んだ"
+  }
+ ],
+ "names": "バンガー = Banger; 邪王ビング = Bing; 邪黒竜 = BlkDrg; 邪王ブール = Buul; デムンガ = Demunga; 邪帝ギール = Gheel; アイスバク = Icebak; クグツーバ = Kugutuba; メガデムンガ = Mega Demunga; オンアダ = Onada; プテラード = Pterad; サトリメス = Satrimes; シーラミック = Sheeramic; クモ魔道 = Spider; オーロラの鏡 = Aurora Mirror (short: Aurora); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_3ecca0879e99",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=11",
+   "jp": "デムンガを{1A}倒した",
+   "jp_show": "デムンガを 倒した",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_596d9109ebbb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "メガデムンガを{1A}倒した",
+   "jp_show": "メガデムンガを 倒した",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_f59dc397e0e6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "きっ{1A}きしょーめ……\\n{1A}オンアダ様も\\n{1A}こ{1A}これで……\\nオンアダを{1A}倒した{1B}",
+   "jp_show": "きっ きしょーめ……\\n オンアダ様も\\n こ これで……\\nオンアダを 倒した",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_c7832ba31bdb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "邪黒竜を{1A}倒した",
+   "jp_show": "邪黒竜を 倒した",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_d0f027eb01f3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=12",
+   "jp": "プテラードを{1A}倒した",
+   "jp_show": "プテラードを 倒した",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_abcf51b40657",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=11",
+   "jp": "バンガーを{1A}倒した",
+   "jp_show": "バンガーを 倒した",
+   "legacy_len": 15
+  },
+  {
+   "unit_id": "u_41c6de56e386",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "シーラミックを{1A}倒した",
+   "jp_show": "シーラミックを 倒した",
+   "legacy_len": 18
+  },
+  {
+   "unit_id": "u_a5ba719bfb3b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=12",
+   "jp": "サトリメスを{1A}倒した",
+   "jp_show": "サトリメスを 倒した",
+   "legacy_len": 18
+  },
+  {
+   "unit_id": "u_1a07a0bbe9ec",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=70",
+   "jp": "その時{1A}＠Ｍの頭に\\nタマシイたちの声が\\n聞こえてきた{1B}\\n",
+   "jp_show": "その時 @Mの頭に\\nタマシイたちの声が\\n聞こえてきた \\n",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_dd6a7e24050f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=1",
+   "jp": "ありがとう{1B}\\n{1A}おかげで{1A}私たちは\\n{1A}真の天国へ{1A}行けます{1B}",
+   "jp_show": "ありがとう \\n おかげで 私たちは\\n 真の天国へ 行けます",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_96dbb1ac80c5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "バ{1A}バフッ{1B}\\n{1A}そ{1A}そんなことが……\\n{1A}夢だ{1A}夢にちがいない{1B}\\nアイスバクを{1A}倒した{1B}",
+   "jp_show": "バ バフッ \\n そ そんなことが……\\n 夢だ 夢にちがいない \\nアイスバクを 倒した",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_1c6de435b782",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=65;lines<=1",
+   "jp": "ばふふふふ……\\n{1A}残念だったね{1B}\\n{1A}ばふふふふ……\\n{1E}覚めることのない\\n{1A}悪夢の世界を\\n{1A}さまようがいいぜ{1B}",
+   "jp_show": "ばふふふふ……\\n 残念だったね \\n ばふふふふ……\\n{1E}覚めることのない\\n 悪夢の世界を\\n さまようがいいぜ",
+   "legacy_len": 83
+  },
+  {
+   "unit_id": "u_8b41435609f0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=1",
+   "jp": "邪王ブールどの{1B}\\n{1A}仇は{1A}クグツーバが\\n{1A}とりましたぞ{1B}",
+   "jp_show": "邪王ブールどの \\n 仇は クグツーバが\\n とりましたぞ",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_8ad2a384eacc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=1",
+   "jp": "クピピーッ\\n{1A}あての{1A}実力を\\n{1A}思いしったか{1B}",
+   "jp_show": "クピピーッ\\n あての 実力を\\n 思いしったか",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_0c11cd68dbfb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=67;lines<=1",
+   "jp": "グモモモ{1A}愚かなり\\n{1A}モンビットの大神官{1B}\\n{1A}\\n{1E}その程度で\\n{1A}我に{1A}たち向かうとは\\n{1A}笑止千万{1B}{1A}グモモモ{1B}",
+   "jp_show": "グモモモ 愚かなり\\n モンビットの大神官 \\n \\n{1E}その程度で\\n 我に たち向かうとは\\n 笑止千万 グモモモ",
+   "legacy_len": 90
+  },
+  {
+   "unit_id": "u_31dee0752e63",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=68;lines<=1",
+   "jp": "おまえたちの\\n{1A}愚かしさには\\n{1A}あきれたよ{1A}キヒヒ・・\\n{1E}我らが{1A}偉大なる帝\\n{1A}ギール様に{1A}さからえば\\n{1A}こうなるのさ{1B}",
+   "jp_show": "おまえたちの\\n 愚かしさには\\n あきれたよ キヒヒ・・\\n{1E}我らが 偉大なる帝\\n ギール様に さからえば\\n こうなるのさ",
+   "legacy_len": 103
+  },
+  {
+   "unit_id": "u_53ef160b6178",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "よ{1B}{1A}さすがデムンガ{1B}\\n{1A}たいしたもんだねぇ\\n{1A}ギール様も{1A}おお喜びよ{1B}",
+   "jp_show": "よ さすがデムンガ \\n たいしたもんだねぇ\\n ギール様も おお喜びよ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_2329b1f937e5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=3",
+   "jp": "けっ{1B}{1A}ざまあねぇや\\n{1A}メガデムンガよ\\n{1A}よく{1A}やったぜっ{1B}",
+   "jp_show": "けっ ざまあねぇや\\n メガデムンガよ\\n よく やったぜっ",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_bed1ec640330",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=25;lines<=1",
+   "jp": "へっへへへ\\n{1A}あつしの実力が\\n{1A}わかったかい{1B}",
+   "jp_show": "へっへへへ\\n あつしの実力が\\n わかったかい",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_5d61e60c5b53",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=1",
+   "jp": "ふふふふ\\n{1A}無念であったな\\n{1A}せめて{1A}あの世にて\\n{1E}この{1A}シーラミックに\\n{1A}倒されたことを\\n{1A}じまんするがいい{1B}",
+   "jp_show": "ふふふふ\\n 無念であったな\\n せめて あの世にて\\n{1E}この シーラミックに\\n 倒されたことを\\n じまんするがいい",
+   "legacy_len": 90
+  },
+  {
+   "unit_id": "u_659c0ea098be",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=3",
+   "jp": "うひひひひ\\n{1A}おいしそうだこと\\n{1A}さあて……",
+   "jp_show": "うひひひひ\\n おいしそうだこと\\n さあて……",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_a73f7ed580d5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=3",
+   "jp": "ばふふふふ……\\n{1A}残念だったね{1B}\\n{1A}ばふふふふ……",
+   "jp_show": "ばふふふふ……\\n 残念だったね \\n ばふふふふ……",
+   "legacy_len": 46
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw100_b062_bank_049",
+ "source_batch": "b062_bank_049",
+ "scene": "bank_049",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; メガロの盾 = Megaro Shield (short: MegaroSH); リスカ = Riska; 大神官 = Great Priest; モンビット族 = Monbit; タルブ族 = Talb",
+ "fingerprint": "017d447693d99f17",
+ "rows": [
+  {
+   "unit_id": "u_2049652af135",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}もしやあなたは…\\n{1A}やはり{1A}モンビット族のお方ですな\\n{1A}うわさは{1A}本当でありましたか{1B}",
+   "jp_show": "おお もしやあなたは…\\n やはり モンビット族のお方ですな\\n うわさは 本当でありましたか",
+   "old_en": "Oh, could you be...?\\nYou are of the Monbit, as I thought.\\nSo the rumors were true.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "55",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_216bf99958cc",
+   "class": "dialogue",
+   "jp": "やあ{1A}こんにちは{1B}\\n{1A}いい天気だね\\n{1A}これで世界が平和なら{1A}最高だね{1B}",
+   "jp_show": "やあ こんにちは \\n いい天気だね\\n これで世界が平和なら 最高だね",
+   "old_en": "Hey, hello.\\nNice weather, isn't it?\\nIf the world were at peace, it'd be perfect.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "54",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_42caa50cb6f7",
+   "class": "dialogue",
+   "jp": "やあ{1A}こんにちは{1B}\\n{1A}いい天気だね\\n{1A}畑には{1A}入らんでおくれよ{1B}",
+   "jp_show": "やあ こんにちは \\n いい天気だね\\n 畑には 入らんでおくれよ",
+   "old_en": "Hey, hello.\\nNice weather, isn't it?\\nPlease don't go into the field.",
+   "constraints": "max_slot=36;lines<=1",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "43",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a503ba90e9a9",
+   "class": "dialogue",
+   "jp": "こらこら{1A}困るでないかい{1B}\\n{1A}ここは{1A}破れつキノコの畑だぞ{1B}\\n{1A}どうして{1A}くれるんだよ{1B}",
+   "jp_show": "こらこら 困るでないかい \\n ここは 破れつキノコの畑だぞ \\n どうして くれるんだよ",
+   "old_en": "Hey, hey, that's no good!\\nThis is the exploding mushroom field!\\nWhy are you giving them away?",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "65",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a638ecbb0c08",
+   "class": "markerless-plain",
+   "jp": "ギャワーン{1B}{1A}ギャワーン{1B}\\nギャワーン{1B}{1A}ギャワーン{1B}\\nギャワーン{1B}{1A}ギャワーン",
+   "jp_show": "ギャワーン ギャワーン \\nギャワーン ギャワーン \\nギャワーン ギャワーン",
+   "old_en": "Gya-waan, gya-waan.\\nGya-waan, gya-waan.\\nGya-waan, gya-waan.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "52",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "136",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_d0c6a344bd63",
+   "class": "dialogue",
+   "jp": "わかった{1B}{1A}わかった{1B}\\n{1A}子供のやったことだ\\n{1A}ワシも{1A}おとなげなかったよ{1B}",
+   "jp_show": "わかった わかった \\n 子供のやったことだ\\n ワシも おとなげなかったよ",
+   "old_en": "All right, all right.\\nIt was a child's doing.\\nI was being childish too.",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "47",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f4c1721dac47",
+   "class": "dialogue",
+   "jp": "どうだい{1A}育ったキノコを\\n{1A}ひとつ{1A}持っていくかい？\\n{1A}",
+   "jp_show": "どうだい 育ったキノコを\\n ひとつ 持っていくかい？\\n",
+   "old_en": "Well? Will you take one of\\nthe grown mushrooms?\\n",
+   "constraints": "max_slot=30;lines<=3",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "32",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3bb2a2afaa23",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは{1A}＠Ｄを叱らなかった\\n\\n＠Ｄは{1A}ニコニコしている{1B}\\n{1A}\\n",
+   "jp_show": "@Mは @Dを叱らなかった\\n\\n@Dは ニコニコしている \\n \\n",
+   "old_en": "@M did not scold @D.\\n\\n@D is smiling happily.\\n",
+   "constraints": "max_slot=96",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "39",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "138",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37"
+   }
+  }
+ ]
+}

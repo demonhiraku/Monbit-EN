@@ -1,0 +1,216 @@
+{
+ "batch_id": "b093_bank_071",
+ "scene": "bank_071",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_ece81f62f1ff",
+   "jp": "皆が 呪いをとかれるとは…\\n アゼスさまが 来たんじゃろか？\\n そ そうにちがいないわえ \\n{1E}あたしが まだ若いころにゃ\\n アゼスさまは 娘たちのあこがれ \\n アゼスさま…ひと目みたかったのう"
+  },
+  {
+   "unit_id": "u_64ea354266ec",
+   "jp": "おそろしや おそろしや…\\n ブラキールの呪いを 破れるのは\\n 昔聞いた アゼスさまの力だけじゃ"
+  }
+ ],
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; ブラキール = Brakeel; 邪帝ギール = Gheel; アゼス = Azes; アルマ = Alma; トムス = Tomus; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_c168d24609bb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "そうだよね{1B}{1A}ぼくたち子どもが\\n{1A}がんばって{1A}もっともっと住みよい\\n{1A}美しく平和な世界を{1A}つくるんだ",
+   "jp_show": "そうだよね ぼくたち子どもが\\n がんばって もっともっと住みよい\\n 美しく平和な世界を つくるんだ",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_085483b88d2b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "あんな{1A}邪帝ギールになんか\\n{1A}負けてちゃいけないんだよね{1B}\\n{1A}旅の人も{1A}がんばってね{1B}",
+   "jp_show": "あんな 邪帝ギールになんか\\n 負けてちゃいけないんだよね \\n 旅の人も がんばってね",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_9bf0a1efdb68",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "困ったなあ{1A}水は汚れてるし\\n{1A}海は死の海だし{1A}こんな世界で\\n{1A}おとなになるまで{1A}生きられるかな",
+   "jp_show": "困ったなあ 水は汚れてるし\\n 海は死の海だし こんな世界で\\n おとなになるまで 生きられるかな",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_812040678f70",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "うわーん{1A}うわーん{1B}\\n{1A}みんな{1A}みんな{1A}影にされたよー{1B}\\n{1A}ブラキールに{1A}影にされちゃったー",
+   "jp_show": "うわーん うわーん \\n みんな みんな 影にされたよー \\n ブラキールに 影にされちゃったー",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_49d3e92c4508",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=1",
+   "jp": "洗い物屋さんに{1A}行ってみました？\\n{1A}汚れた品物も{1A}れきいになって\\n{1A}見ちがえるように{1A}なるそうよ{1B}",
+   "jp_show": "洗い物屋さんに 行ってみました？\\n 汚れた品物も れきいになって\\n 見ちがえるように なるそうよ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_4fb8ed8bdbe8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "ごぞんじでした？\\n{1A}この町に{1A}洗い物屋さんとかいう\\n{1A}新しいお店が{1A}開店したそうよ{1B}",
+   "jp_show": "ごぞんじでした？\\n この町に 洗い物屋さんとかいう\\n 新しいお店が 開店したそうよ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_1d14146432b1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "いやいやいやいやいや{1B}\\n{1A}なんでも{1A}トムスの村じゃ\\n{1A}また{1A}漁をはじめたそうだね{1B}",
+   "jp_show": "いやいやいやいやいや \\n なんでも トムスの村じゃ\\n また 漁をはじめたそうだね",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_6568d0be615b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "いやいやいやいやいや{1B}\\n{1A}ひどい目に{1A}会っちまったなー{1B}\\n{1A}ブラキールには{1A}まいったよ{1B}",
+   "jp_show": "いやいやいやいやいや \\n ひどい目に 会っちまったなー \\n ブラキールには まいったよ",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_1852d34f3d80",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=1",
+   "jp": "長老さまはね\\n{1A}町の北{1A}左はしの家に\\n{1A}住んでいるんだぜ{1B}",
+   "jp_show": "長老さまはね\\n 町の北 左はしの家に\\n 住んでいるんだぜ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_d44d794ec6a2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "私ね{1A}伝説に聞いたことがあるわ\\n{1A}ドラゴンて{1A}モンビット",
+   "jp_show": "私ね 伝説に聞いたことがあるわ\\n ドラゴンて モンビット",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_a2473ac8d3a8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "大神官さまの{1A}愛情のある行動が\\n{1A}ドラゴンの成長に{1A}とっても\\n{1A}えいきょうするんですってね{1B}",
+   "jp_show": "大神官さまの 愛情のある行動が\\n ドラゴンの成長に とっても\\n えいきょうするんですってね",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_a02f14603887",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=1",
+   "jp": "でも{1A}ドラゴンもモンビットの人も\\n{1A}もう{1A}いなくなっちゃったのよねー\\n{1A}どんな人たちだったのかな？{1A}ね{1B}",
+   "jp_show": "でも ドラゴンもモンビットの人も\\n もう いなくなっちゃったのよねー\\n どんな人たちだったのかな？ ね",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_770bcf0d2d10",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "前にな{1A}ブラキールつう奴に\\n{1A}影にされたときは{1A}まいったよ{1B}\\n{1A}今となりゃ{1A}笑って話せるけどな",
+   "jp_show": "前にな ブラキールつう奴に\\n 影にされたときは まいったよ \\n 今となりゃ 笑って話せるけどな",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_6c92e91b9112",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "おれ{1A}もう影にされちゃうのは\\n{1A}まっぴらだぜ{1B}{1A}さんざんだよ\\n{1A}人に{1A}ふまれたりしちゃってさ{1B}",
+   "jp_show": "おれ もう影にされちゃうのは\\n まっぴらだぜ さんざんだよ\\n 人に ふまれたりしちゃってさ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_50d8eba91f27",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=71;lines<=1",
+   "jp": "そこの影ったら\\n{1A}みんな{1A}呪いが{1A}とけたってのに\\n{1A}元に{1A}もどらないんだ…\\n{1E}なあんて{1A}うそプー{1B}\\n{1A}ぼくちんの{1A}おシッコのあとだよー",
+   "jp_show": "そこの影ったら\\n みんな 呪いが とけたってのに\\n 元に もどらないんだ…\\n{1E}なあんて うそプー \\n ぼくちんの おシッコのあとだよー",
+   "legacy_len": 104
+  },
+  {
+   "unit_id": "u_bdd2e5fc453e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=196;lines<=1",
+   "jp": "こんにちは{1B}{1A}私も{1A}旅してんだ\\n{1A}ここまで来たら{1A}影にされてね\\n{1A}いやはや{1A}まいったよ{1B}\\n{1E}ところで{1A}あんたも耳にしたろ\\n{1A}どうやら{1A}モンビットとドラゴンが\\n{1A}ギールに{1A}抵抗してるらしいって\\n{1E}じっさい{1A}ユーアランドも\\n{1A}カリアランドも{1A}平和を\\n{1A}とり戻しつつあるらしいってよ{1B}\\n{1E}なんだか{1A}わくわくするよな\\n{1A}旅の間に{1A}会えるかなモンビットに\\n{1A}うーん{1A}わくわく{1B}",
+   "jp_show": "こんにちは 私も 旅してんだ\\n ここまで来たら 影にされてね\\n いやはや まいったよ \\n{1E}ところで あんたも耳にしたろ\\n どうやら モンビットとドラゴンが\\n ギールに 抵抗してるらしいって\\n{1E}じっさい ユーアランドも\\n カリアランドも 平和を\\n とり戻しつつあるらしいってよ \\n{1E}なんだか わくわくするよな\\n 旅の間に 会えるかなモンビットに\\n うーん わくわく",
+   "legacy_len": 269
+  },
+  {
+   "unit_id": "u_9f769e9c722e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=95;lines<=6",
+   "jp": "びっくりしちゃった{1B}\\n{1A}岩みたいな人に{1A}アルマの村への\\n{1A}道を{1A}聞かれちゃったの\\n{1E}海底温泉に{1A}行きたいんですって\\n{1A}ちょっと{1A}こわかったけど\\n{1A}やさしそうな人だったわ",
+   "jp_show": "びっくりしちゃった \\n 岩みたいな人に アルマの村への\\n 道を 聞かれちゃったの\\n{1E}海底温泉に 行きたいんですって\\n ちょっと こわかったけど\\n やさしそうな人だったわ",
+   "legacy_len": 112
+  },
+  {
+   "unit_id": "u_6cae90bdfb74",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "あー{1A}こわかった{1B}\\n{1A}影にされていただなんて\\n{1A}あたし{1A}しんじらんないっ{1B}",
+   "jp_show": "あー こわかった \\n 影にされていただなんて\\n あたし しんじらんないっ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_8be91f7343a1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "なんだってなあ…{1A}ドラゴンてのは\\n{1A}育つと{1A}主人をのせて海も渡るとか\\n{1A}てえしたもんよな",
+   "jp_show": "なんだってなあ… ドラゴンてのは\\n 育つと 主人をのせて海も渡るとか\\n てえしたもんよな",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_c96fb44824c3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "アルマの村にゃあよ\\n{1A}海底温泉とかってのが{1A}あるそうな\\n{1A}このババも{1A}一度行ってみたいによ",
+   "jp_show": "アルマの村にゃあよ\\n 海底温泉とかってのが あるそうな\\n このババも 一度行ってみたいによ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_0f5750425454",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "ほこらから出て\\n{1A}ずうっと東へ行った{1A}海辺に\\n{1A}アルマの村が{1A}あるそうよ{1B}",
+   "jp_show": "ほこらから出て\\n ずうっと東へ行った 海辺に\\n アルマの村が あるそうよ",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_d3aab481639e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=112;lines<=6",
+   "jp": "くくくっ{1A}なんと{1A}まあ{1A}あんた\\n{1A}あたしが{1A}生きてる内に{1A}次つぎと\\n{1A}邪王が倒れ{1A}国がよみがえりよる\\n{1E}こりゃあ{1A}あんた{1A}このばば\\n{1A}ますます長生きして{1A}あのギールが\\n{1A}やられよるのを見にゃ{1A}死ねんよ{1B}",
+   "jp_show": "くくくっ なんと まあ あんた\\n あたしが 生きてる内に 次つぎと\\n 邪王が倒れ 国がよみがえりよる\\n{1E}こりゃあ あんた このばば\\n ますます長生きして あのギールが\\n やられよるのを見にゃ 死ねんよ",
+   "legacy_len": 107
+  }
+ ]
+}

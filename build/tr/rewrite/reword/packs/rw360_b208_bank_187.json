@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw360_b208_bank_187",
+ "source_batch": "b208_bank_187",
+ "scene": "bank_187",
+ "names": "(none)",
+ "fingerprint": "75d7239d2485fa49",
+ "rows": [
+  {
+   "unit_id": "u_5e0e81ef924f",
+   "class": "dialogue",
+   "jp": "ゾ·14·ヂネッ{1E}いらっしゃい{1B}{1A}温泉宿屋です\\n{1A}泊りは＠·10·ゴールド{1A}泊りますか？\\n{1A}",
+   "jp_show": "ゾ[14]ヂネッ{1E}いらっしゃい 温泉宿屋です\\n 泊りは@[10]ゴールド 泊りますか？\\n",
+   "old_en": "Zo[14]dine!{1E} Welcome to the hot spring inn.\\n A night costs @[10] gold. Stay?\\n",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "51",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "120",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_359cbbf73d6a",
+   "class": "record",
+   "jp": "残念だけどお金が足りませんね",
+   "jp_show": "残念だけどお金が足りませんね",
+   "old_en": "Sorry, you don't have enough money.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "22",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "143",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_78fe48661bf9",
+   "class": "dialogue",
+   "jp": "では＠·10·ゴールド{1A}いただきます\\n{1A}ごゆっくり{1A}どうぞ{1B}",
+   "jp_show": "では@[10]ゴールド いただきます\\n ごゆっくり どうぞ",
+   "old_en": "That will be @[10] gold.\\n Please relax and enjoy your stay.",
+   "constraints": "max_slot=28;lines<=1",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "36",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_59ea6bbdc26b",
+   "class": "dialogue",
+   "jp": "では{1A}お元気で\\n{1A}旅を{1A}おつづけください{1B}",
+   "jp_show": "では お元気で\\n 旅を おつづけください",
+   "old_en": "Well then, take care.\\n Please enjoy the rest of your journey.",
+   "constraints": "max_slot=24;lines<=1",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "36",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5227025db08d",
+   "class": "dialogue",
+   "jp": "では{1A}どうぞ{1B}{1A}あずかり代を\\n{1A}＠·12·Ｇいただきました{1B}",
+   "jp_show": "では どうぞ あずかり代を\\n @[12]Ｇいただきました",
+   "old_en": "Here you are. I've received the storage fee of\\n @[12]G.",
+   "constraints": "max_slot=30;lines<=1",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "35",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=1"
+   }
+  }
+ ]
+}

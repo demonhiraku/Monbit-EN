@@ -1,0 +1,63 @@
+{
+ "batch_id": "b029_bank_019",
+ "scene": "bank_019",
+ "prev": [
+  {
+   "unit_id": "u_8482f00d2161",
+   "jp": "うりちゃん"
+  },
+  {
+   "unit_id": "u_e059fa105fed",
+   "jp": "おかちゃん"
+  }
+ ],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_b6f47c6c8f97",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "ながちゃん　　",
+   "jp_show": "ながちゃん",
+   "legacy_len": 4
+  },
+  {
+   "unit_id": "u_fa4aa3b4ab6c",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "さんちゃん　　",
+   "jp_show": "さんちゃん",
+   "legacy_len": 3
+  },
+  {
+   "unit_id": "u_e3a25128c0d7",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "よんちゃん　　",
+   "jp_show": "よんちゃん",
+   "legacy_len": 3
+  },
+  {
+   "unit_id": "u_d8827204dff2",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=14",
+   "jp": "ごんちゃん　　",
+   "jp_show": "ごんちゃん",
+   "legacy_len": 3
+  },
+  {
+   "unit_id": "u_231100596c0b",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=6",
+   "jp": "逃げる",
+   "jp_show": "逃げる",
+   "legacy_len": 4
+  }
+ ]
+}

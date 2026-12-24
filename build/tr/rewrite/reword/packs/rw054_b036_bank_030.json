@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw054_b036_bank_030",
+ "source_batch": "b036_bank_030",
+ "scene": "bank_030",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 旅人の服 = Traveler's Clothes (short: Traveler); 旅のナイフ = Trip Knife; 元気のコケ = Vigor Moss (short: Vigor); アゼス = Azes; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "f85dc17cc93b234d",
+ "rows": [
+  {
+   "unit_id": "u_a4380eb98184",
+   "class": "record",
+   "jp": "は{1A}不安と恐怖におびえておる",
+   "jp_show": "は 不安と恐怖におびえておる",
+   "old_en": "are trembling with unease and fear.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "22",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "123",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_e0a7c2e8adde",
+   "class": "dialogue",
+   "jp": "その·15·人の邪王のひとり{1A}エローが\\n{1A}ついに{1A}このユーアランドにまで\\n{1A}邪悪の軍団を伴い{1A}現れたのじゃ",
+   "jp_show": "その[15]人の邪王のひとり エローが\\n ついに このユーアランドにまで\\n 邪悪の軍団を伴い 現れたのじゃ",
+   "old_en": "One of those [15] Evil Kings, Ero, has finally appeared here in Yourland with a legion of evil.",
+   "constraints": "max_slot=59;lines<=3",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "63",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=59;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f71f84edb85a",
+   "class": "dialogue",
+   "jp": "このままでは{1A}世界は征服され\\n{1A}邪悪の魔界と{1A}化してしまう\\n{1A}そこでじゃ{1A}実はの…",
+   "jp_show": "このままでは 世界は征服され\\n 邪悪の魔界と 化してしまう\\n そこでじゃ 実はの…",
+   "old_en": "At this rate, the world will be conquered and turned into an evil demon realm. So, the truth is...",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "62",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_70f9e9ecd6c4",
+   "class": "dialogue",
+   "jp": "うちあけねば{1A}ならぬことがある\\n{1A}それは{1A}遠い日{1A}そなたがまだ\\n{1A}目も開かぬ{1A}幼き頃じゃった…",
+   "jp_show": "うちあけねば ならぬことがある\\n それは 遠い日 そなたがまだ\\n 目も開かぬ 幼き頃じゃった…",
+   "old_en": "There's something I must confide in you. It was long ago, when you were still a tiny child who could not even open your eyes...",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "79",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5762976fa930",
+   "class": "dialogue",
+   "jp": "邪帝ギールとの戦いに敗れた\\n{1A}モンビット族の大神官どのは\\n{1A}傷つき{1A}息絶えるその時",
+   "jp_show": "邪帝ギールとの戦いに敗れた\\n モンビット族の大神官どのは\\n 傷つき 息絶えるその時",
+   "old_en": "The Great Priest of the Monbit people, defeated in battle against Evil Emperor Gheel, was wounded, and as he breathed his last,",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "82",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0a950d7809ae",
+   "class": "dialogue",
+   "jp": "従者アゼスどのを呼び\\n{1A}守り切れなかった{1A}平和への\\n{1A}願いを{1A}託されたそうじゃ",
+   "jp_show": "従者アゼスどのを呼び\\n 守り切れなかった 平和への\\n 願いを 託されたそうじゃ",
+   "old_en": "he called for his attendant Azes and entrusted him with his wish for peace, which he could not protect.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "68",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_deb59b6728d3",
+   "class": "dialogue",
+   "jp": "アゼスどのは{1A}邪悪の軍団より逃れ\\n{1A}邪帝ギールの目の届かぬ{1A}遠く\\n{1A}この村へ{1A}たどり着かれてのう",
+   "jp_show": "アゼスどのは 邪悪の軍団より逃れ\\n 邪帝ギールの目の届かぬ 遠く\\n この村へ たどり着かれてのう",
+   "old_en": "Azes escaped the legion of evil and, far from Evil Emperor Gheel's reach, made his way to this village.",
+   "constraints": "max_slot=60;lines<=3",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "66",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=60;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f21ca67ca74f",
+   "class": "dialogue",
+   "jp": "わしに{1A}ひとりの幼な子と\\n{1A}大神官の証{1A}モンビットの印を預け\\n{1A}こう{1A}告げたのじゃ",
+   "jp_show": "わしに ひとりの幼な子と\\n 大神官の証 モンビットの印を預け\\n こう 告げたのじゃ",
+   "old_en": "He entrusted to me one small child and the proof of the Great Priest, the Monbit seal, and told me this:",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "66",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  }
+ ]
+}

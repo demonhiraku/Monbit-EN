@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw261_b150_bank_111",
+ "source_batch": "b150_bank_111",
+ "scene": "bank_111",
+ "names": "捕われのツボ = Trapped Jar (short: Trapped); ロールック = Rolook",
+ "fingerprint": "03926dd6dce98c81",
+ "rows": [
+  {
+   "unit_id": "u_c5b39431b684",
+   "class": "dialogue",
+   "jp": "えっ{1B}？{1A}なんですと{1B}{1B}\\n{1A}あなたが{1A}お持ちのツボに\\n{1A}消えた{1A}町の人々が…",
+   "jp_show": "えっ ？ なんですと \\n あなたが お持ちのツボに\\n 消えた 町の人々が…",
+   "old_en": "Huh? What's that? The townsfolk who vanished are in that jar you carry...",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "47",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_211140c56019",
+   "class": "dialogue",
+   "jp": "おお{1A}そんなことが…\\n{1A}と{1A}とにかく{1A}そこへ\\n{1A}ツボを置いて{1A}見せてくだされ{1B}\\n＠·10·は\\n捕われのツボを{1A}床に置いた{1B}\\n{1A}",
+   "jp_show": "おお そんなことが…\\n と とにかく そこへ\\n ツボを置いて 見せてくだされ \\n@[10]は\\n捕われのツボを 床に置いた \\n",
+   "old_en": "Oh, is that so... A-anyway, set the jar down there and let me see it.\\n@[10] set the Trapped Jar on the floor.",
+   "constraints": "max_slot=67;lines<=1",
+   "fit": {
+    "src": "67",
+    "enc_bytes": "74",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=67;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b399edf44ae3",
+   "class": "dialogue",
+   "jp": "昔語りに{1A}聞いたことがあります\\n{1A}確か…\\n{1A}\\n{1E}ツボに{1A}捕われた者は\\n{1A}聞き覚えのある声で{1A}呼ばれた時\\n{1A}ツボより{1A}出てこれるのだとか…\\n{1E}町のものなら\\n{1A}わしの声は{1A}知っとるはずじゃ{1B}\\n{1A}\\n{1E}よし{1B}\\n{1A}呼んで{1A}みましょう{1B}{1B}\\n{1A}\\n{1E}おーい{1B}{1A}おーい{1B}\\n{1A}わしじゃ{1A}町長じゃっ{1B}\\n{1A}みな{1A}出てこいやーい{1B}{1B}",
+   "jp_show": "昔語りに 聞いたことがあります\\n 確か…\\n \\n{1E}ツボに 捕われた者は\\n 聞き覚えのある声で 呼ばれた時\\n ツボより 出てこれるのだとか…\\n{1E}町のものなら\\n わしの声は 知っとるはずじゃ \\n \\n{1E}よし \\n 呼んで みましょう \\n \\n{1E}おーい おーい \\n わしじゃ 町長じゃっ \\n みな 出てこいやーい",
+   "old_en": "I've heard of this in old tales.\\n I believe...\\n \\n{1E}Those trapped in the jar can come out\\n when called by a voice they remember,\\n or so they say...\\n{1E}If they're townsfolk,\\n they should know my voice.\\n \\n{1E}All right.\\n Let's call them.\\n \\n{1E}Hey! Hey!\\n It's me, the mayor!\\n Everyone, come on out!",
+   "constraints": "max_slot=174;lines<=1",
+   "fit": {
+    "src": "174",
+    "enc_bytes": "179",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "12",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=174;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_943b6639589c",
+   "class": "dialogue",
+   "jp": "みんな{1A}元気で\\n{1A}よかったのお{1B}\\n{1A}わしゃ{1A}とても",
+   "jp_show": "みんな 元気で\\n よかったのお \\n わしゃ とても",
+   "old_en": "Everyone, I'm glad you're all well. I'm so...",
+   "constraints": "max_slot=27;lines<=3",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "29",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw141_b084_bank_067",
+ "fingerprint": "df3a243aa7bc3083",
+ "units": {
+  "u_edd7a784d5c3": {
+   "old": "Oh, welcome!\\nWhat a splendid mustache, sir.\\nCome, come, right this way inside.",
+   "new": "Oh, welcome!\\nFine mustache, sir.\\nCome, come, right inside.",
+   "round": 1
+  },
+  "u_c5e5b6fe8421": {
+   "old": "Oh, welcome!\\nOh no, you can't come in. This is a tavern.\\nKids, go home, go home.",
+   "new": "Oh, welcome!\\nNo, no, this is a tavern.\\nKids, go home, go home.",
+   "round": 1
+  },
+  "u_6e2b0156ff85": {
+   "old": "Here you go, [13][10] gold. Thanks as always.\\n@M drank the liquor.\\n\\n@M started feeling strange.\\n@M got drunk.",
+   "new": "Here's [13][10] gold. Thanks as always.\\n@M drank the liquor.\\n\\n@M felt strange.\\n@M got drunk.",
+   "round": 1
+  },
+  "u_425500153b33": {
+   "old": "What's the matter, sir?\\nNot drinking? This is a tavern.\\nThen come again.",
+   "new": "What's up, sir?\\nNot drinking? This is a tavern.\\nThen come again.",
+   "round": 2
+  },
+  "u_5627308f0dff": {
+   "old": "That's what I like to hear!\\nRight away, sir, I'll take care of you.",
+   "new": "That's the stuff!\\nYes, sir, I'm on it.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

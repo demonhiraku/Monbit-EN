@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw264_b152_bank_112",
+ "fingerprint": "a072bbc74d8a6120",
+ "units": {
+  "u_b28aeb4a60a2": {
+   "old": "I hear Rolook\\n has been rebuilt?\\n \\n{1E}Then is the racetrack\\n running again like before...?\\n It must be lively.",
+   "new": "I hear Rolook\\n is rebuilt now?\\n \\n{1E}So does the racetrack\\n run again like before...?\\n It must be lively.",
+   "round": 1
+  },
+  "u_3c2170798bce": {
+   "old": "Yikes, what a scare!\\n \\n \\n{1E}I went west and found\\n a cave, so I took\\n a peek inside.\\n{1E}Then all of a sudden\\n the evil one appeared!\\n I barely got out alive.\\n{1E}I finally reached the village,\\n but I lost my clothes\\n along the way.\\n{1E}I'd found them\\n in Dale Village, too.\\n Such beautiful clothes...\\n{1E}Ahh,\\n what a loss.\\n Sigh...",
+   "new": "Yikes, what a scare!\\n \\n \\n{1E}I went west and found\\n a cave, so I peeked\\n inside.\\n{1E}Then suddenly\\n the evil one appeared!\\n I barely got out alive.\\n{1E}I finally reached the village,\\n but I lost my clothes\\n on the way.\\n{1E}I'd found them\\n in Dale Village, too.\\n Such beautiful clothes...\\n{1E}Ahh,\\n what a loss.\\n Sigh...",
+   "round": 1
+  },
+  "u_8d881f3a59cd": {
+   "old": "Waaah, waaah! \\n I'm scared!\\n",
+   "new": "Waaah, waaah! \\n Scary!\\n",
+   "round": 1
+  },
+  "u_ec142322d445": {
+   "old": "I'm in trouble.\\n Lately I've got\\n insomnia.\\n{1E}When I sleep,\\n a strange baku monster comes out\\n and eats the dream I've begun to see.\\n{1E}Thanks to that,\\n I don't dream at all anymore,\\n and sleeping has become scary.",
+   "new": "I'm in trouble.\\n Lately I've had\\n insomnia.\\n{1E}When I sleep,\\n a strange baku monster appears\\n and eats the dream I've started.\\n{1E}So now\\n I don't dream at all,\\n and sleeping scares me.",
+   "round": 1
+  },
+  "u_bb2498c46f88": {
+   "old": "Hee hee.\\n I don't have\\n scary dreams anymore.",
+   "new": "Hee hee.\\n I no longer\\n have bad dreams.",
+   "round": 2
+  },
+  "u_7631cb8079df": {
+   "old": "I heard this\\n from my grandma.\\n \\n{1E}Long, long ago,\\n the Great Priest of the Monbit\\n came to the village, she said.\\n{1E}At that time, the Great Priest\\n was wounded in battle, she said.\\n \\n{1E}Everyone in the village\\n nursed him back to health, she said.\\n \\n{1E}And as thanks,\\n he gave them the Great Priest's cloak,\\n she said.",
+   "new": "My grandma told me this.\\n \\n{1E}Long ago, a Monbit\\n Great Priest came to the village,\\n she said.\\n{1E}He was hurt in battle then,\\n she said.\\n \\n{1E}The whole village\\n nursed him back to health,\\n she said.\\n \\n{1E}As thanks, he gave them\\n his cloak, she said.",
+   "round": 2
+  },
+  "u_61a1747ab3b9": {
+   "old": "Beyond the mountains to the southwest\\n was the town of Rolook,\\n but...\\n{1E}By the seal of evil,\\n the town was completely\\n frozen in ice, they say.\\n{1E}I wonder how\\n the people are doing.\\n I'm so worried.",
+   "new": "Past the southwest mountains\\n was Rolook town,\\n but...\\n{1E}By the evil seal,\\n the town was all\\n frozen in ice, they say.\\n{1E}I wonder how\\n the people are doing.\\n I'm so worried.",
+   "round": 2
+  },
+  "u_67fe7533002f": {
+   "old": "I\\n don't want to sleep\\n anymore. It's boring.\\n{1E}Because I can't see\\n dreams of dolls\\n or dreams of tasty food at all.\\n{1E}A strange monster just comes out\\n and laughs.\\n I don't want it anymore!",
+   "new": "I\\n don't want to sleep\\n anymore. It's boring.\\n{1E}I can't see dreams of dolls\\n or tasty food at all.\\n{1E}Some weird monster just shows up\\n and laughs.\\n I hate it now!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

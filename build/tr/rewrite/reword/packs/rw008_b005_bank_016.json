@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw008_b005_bank_016",
+ "source_batch": "b005_bank_016",
+ "scene": "bank_016",
+ "names": "ファイヤードラゴン = Fire Dragon; シードラゴン = Sea Dragon; スカイドラゴン = Sky Dragon; 影の戦士 = Shadow; モンビット族 = Monbit",
+ "fingerprint": "5d8e081d53c8fc9c",
+ "rows": [
+  {
+   "unit_id": "u_8b5c3dc499f4",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n行ったことのある{1A}村や町なら\\n一瞬にして帰れる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n行ったことのある 村や町なら\\n一瞬にして帰れる魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nMagic that returns you in an instant to any village or town you have visited",
+   "constraints": "max_slot=54",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "63",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54"
+   }
+  },
+  {
+   "unit_id": "u_2afb37fe75dd",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近い敵·11·匹に{1A}·11··12··10·ポイント前後\\n遠くの敵全員に{1A}·16··10·ポイント前後の\\n＠·12·貫光の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近い敵[11]匹に [11][12][10]ポイント前後\\n遠くの敵全員に [16][10]ポイント前後の\\n@[12]貫光の魔法",
+   "old_en": "<@[10]> MP cost @[11]\\n@[12] Piercing Light magic: about [11][12][10] points\\non [11] nearby enemies, about [16][10] points\\non all distant enemies",
+   "constraints": "max_slot=79",
+   "fit": {
+    "src": "79",
+    "enc_bytes": "90",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "9",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=79"
+   }
+  },
+  {
+   "unit_id": "u_dc06c3d9d322",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近い敵·11·匹に{1A}·11··19··10·ポイント前後\\n遠くの敵全員に{1A}·19··15·ポイント前後の\\n＠·12·貫光の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近い敵[11]匹に [11][19][10]ポイント前後\\n遠くの敵全員に [19][15]ポイント前後の\\n@[12]貫光の魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to [11] nearby enemies\\nAbout [19][15] points to all distant enemies\\n@[12] Piercing Light magic",
+   "constraints": "max_slot=79",
+   "fit": {
+    "src": "79",
+    "enc_bytes": "87",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=79"
+   }
+  }
+ ]
+}

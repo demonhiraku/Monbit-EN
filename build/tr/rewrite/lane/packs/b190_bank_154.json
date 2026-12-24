@@ -1,0 +1,144 @@
+{
+ "batch_id": "b190_bank_154",
+ "scene": "bank_154",
+ "prev": [
+  {
+   "unit_id": "u_9db6d304192e",
+   "jp": "まあ せいぜい好きにせいっ\\n おまえたちが 我が城へ来る日を\\n 楽しみに 待っておるわ"
+  },
+  {
+   "unit_id": "u_20e1451e450a",
+   "jp": "ふふふ…\\n ふはは ふはははははは…\\n"
+  }
+ ],
+ "next": [],
+ "names": "オンアダ = Onada; 石像 = Stone Idol (short: Idol)",
+ "rows": [
+  {
+   "unit_id": "u_5998a2dc3c25",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "なんと{1B}\\n扉は{1A}ロックされている{1B}\\n出ることが{1A}できない",
+   "jp_show": "なんと \\n扉は ロックされている \\n出ることが できない",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_995c982edfae",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nなんと{1B}\\n石像には{1A}スイッチがあった{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nなんと \\n石像には スイッチがあった \\n",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_d2b9ff620f3f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "スイッチを{1A}押しますか？\\n{1A}\\n{1A}",
+   "jp_show": "スイッチを 押しますか？\\n \\n",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_f6a03144740a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "＠·10·は\\n石像の\\nスイッチを{1A}押した",
+   "jp_show": "@[10]は\\n石像の\\nスイッチを 押した",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_8e3c145018bf",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "すると…\\n階段が{1A}現れた",
+   "jp_show": "すると…\\n階段が 現れた",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_70a07af9ea47",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=26",
+   "jp": "＠·10·は\\n石像の\\nスイッチを{1A}押すのをやめた",
+   "jp_show": "@[10]は\\n石像の\\nスイッチを 押すのをやめた",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_9c467e07c45c",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=13",
+   "jp": "＠·10·は\\n動きはじめた{1B}",
+   "jp_show": "@[10]は\\n動きはじめた",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_8011021de679",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=3",
+   "jp": "お{1A}おい{1B}\\n{1A}あっしだよ{1A}オンアダだよ{1B}\\n{1A}",
+   "jp_show": "お おい \\n あっしだよ オンアダだよ \\n",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_3f736fd8a416",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=93;lines<=1",
+   "jp": "足を{1A}すべらしちまってよ\\n{1A}落っこっちまうよ\\n{1A}\\n{1E}な{1A}頼むよ\\n{1A}手を{1A}かしてくれよ\\n{1A}助けてくれよ{1B}{1A}な{1B}{1A}な{1B}\\n{1E}は{1A}早く{1A}早く\\n{1A}助けてくれ…手{1A}手が…\\n{1A}",
+   "jp_show": "足を すべらしちまってよ\\n 落っこっちまうよ\\n \\n{1E}な 頼むよ\\n 手を かしてくれよ\\n 助けてくれよ な な \\n{1E}は 早く 早く\\n 助けてくれ…手 手が…\\n",
+   "legacy_len": 130
+  },
+  {
+   "unit_id": "u_d1b81343dd95",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "オンアダを{1A}助けますか？\\n{1A}\\n{1A}",
+   "jp_show": "オンアダを 助けますか？\\n \\n",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_983f683395af",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "あ{1A}ありがてえ{1B}\\n{1A}手{1A}手を…\\n{1A}あ…ああ…ああああっ",
+   "jp_show": "あ ありがてえ \\n 手 手を…\\n あ…ああ…ああああっ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_c44b1a98d8b7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=10;lines<=1",
+   "jp": "あーれーっ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "あーれーっ \\n \\n",
+   "legacy_len": 3
+  },
+  {
+   "unit_id": "u_4899381258a1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=1",
+   "jp": "そ{1A}そんな\\n{1A}せっしょうな…{1A}あ{1A}あああっ\\n{1A}手{1A}手が…\\n{1E}ひゃあー{1B}\\n{1A}\\n{1A}\\n{1E}おぼえてろー{1B}{1B}\\n{1A}\\n{1A}",
+   "jp_show": "そ そんな\\n せっしょうな… あ あああっ\\n 手 手が…\\n{1E}ひゃあー \\n \\n \\n{1E}おぼえてろー \\n \\n",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_0fd8ba8fc0e6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "オンアダは{1A}力つき\\n落ちてしまった\\n{1A}",
+   "jp_show": "オンアダは 力つき\\n落ちてしまった\\n",
+   "legacy_len": 31
+  }
+ ]
+}

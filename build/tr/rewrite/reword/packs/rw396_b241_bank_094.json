@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw396_b241_bank_094",
+ "source_batch": "b241_bank_094",
+ "scene": "bank_094",
+ "names": "聖なる原石 = Holy Ore; モンビット族 = Monbit",
+ "fingerprint": "3344a8e9d372d639",
+ "rows": [
+  {
+   "unit_id": "u_0362e6df3752",
+   "class": "markerless-plain",
+   "jp": "すると\\n階段が現われた",
+   "jp_show": "すると\\n階段が現われた",
+   "old_en": "Then a staircase appeared.",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "17",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  },
+  {
+   "unit_id": "u_2950298d2158",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n心{1A}悪しき者\\nこの地に入るを{1A}許さず\\n平和の民{1A}モンビットが聖地なり\\n我らの{1A}血を継ぐ者なれば\\n祭だんにて{1A}証たる\\n念波を{1A}使うべし",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n心 悪しき者\\nこの地に入るを 許さず\\n平和の民 モンビットが聖地なり\\n我らの 血を継ぐ者なれば\\n祭だんにて 証たる\\n念波を 使うべし",
+   "old_en": "@[10] used Psi. \\n \\nThen, strangely, letters rose on the stone tablet. \\n \\nO evil-hearted ones,\\nyou may not enter this land.\\nThe peaceful Monbit are the holy people.\\nIf you are of our blood,\\nuse Psi at the altar as proof.",
+   "constraints": "max_slot=138",
+   "fit": {
+    "src": "138",
+    "enc_bytes": "141",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=138"
+   }
+  },
+  {
+   "unit_id": "u_de248c722182",
+   "class": "record",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n平和の神は{1A}我らモンビット族に\\n聖なる力を{1A}秘めし石\\n聖なる原石を{1A}与えたもうた\\nその石より{1A}作られたる武器は\\n邪悪を討つ{1A}その瞬間にこそ\\n神秘なる力を{1A}発揮しよう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n平和の神は 我らモンビット族に\\n聖なる力を 秘めし石\\n聖なる原石を 与えたもうた\\nその石より 作られたる武器は\\n邪悪を討つ その瞬間にこそ\\n神秘なる力を 発揮しよう",
+   "old_en": "@[10] used Psi. \\n \\nThen, strangely, letters rose on the stone tablet. \\n \\nThe God of Peace gave us Monbit\\na stone hiding holy power:\\nthe Holy Ore.\\nWeapons made from that stone\\nunleash their mysterious power\\nat the very moment they strike down evil.",
+   "constraints": "max_slot=161",
+   "fit": {
+    "src": "161",
+    "enc_bytes": "162",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=161"
+   }
+  },
+  {
+   "unit_id": "u_802f3789fe32",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n聖なる原石を{1A}求め来たる者には\\n試練を与えるものなり\\n心正しき者なれば{1A}道は開かれん{1B}\\n勇気と知恵をもちて\\n道を………{1A}…\\n{1A}\\n石板は{1A}欠けている\\nこれ以上{1A}読むことはできない{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n聖なる原石を 求め来たる者には\\n試練を与えるものなり\\n心正しき者なれば 道は開かれん \\n勇気と知恵をもちて\\n道を……… …\\n \\n石板は 欠けている\\nこれ以上 読むことはできない \\n",
+   "old_en": "@[10] used Psi. \\n \\nThen, strangely, letters rose on the stone tablet. \\n \\nTo those who come seeking the Holy Ore,\\na trial shall be given.\\nIf your heart is righteous, the way shall open. \\nWith courage and wisdom,\\nfollow the way... \\n \\nThe stone tablet is broken.\\nIt cannot be read any further. \\n",
+   "constraints": "max_slot=172",
+   "fit": {
+    "src": "172",
+    "enc_bytes": "181",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "13",
+    "pages": "4",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=172"
+   }
+  },
+  {
+   "unit_id": "u_d14a3e8c93f6",
+   "class": "markerless-plain",
+   "jp": "あ{1A}ぇゾす",
+   "jp_show": "あ ぇゾす",
+   "old_en": "Ah, eh, zo su.",
+   "constraints": "max_slot=5",
+   "fit": {
+    "src": "5",
+    "enc_bytes": "11",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "84",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=5"
+   }
+  },
+  {
+   "unit_id": "u_153ff5b3716b",
+   "class": "record",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n平和の神より{1A}授かりし\\n聖なる原石から{1A}武器が作られよう\\n破邪の力を秘めし{1A}聖なる武器なり\\nそれを{1A}作れるは唯一人\\n我らより{1A}選ばれたる者のみが\\n代々{1A}伝えゆくものなり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n平和の神より 授かりし\\n聖なる原石から 武器が作られよう\\n破邪の力を秘めし 聖なる武器なり\\nそれを 作れるは唯一人\\n我らより 選ばれたる者のみが\\n代々 伝えゆくものなり",
+   "old_en": "@[10] used Psi. \\n \\nThen, strangely, letters rose on the stone tablet. \\n \\nWeapons shall be made from the Holy Ore,\\nbestowed by the God of Peace.\\nThey are holy weapons hiding the power to banish evil.\\nOnly one person can make them:\\nonly one chosen from among us,\\nhanded down through the generations.",
+   "constraints": "max_slot=163",
+   "fit": {
+    "src": "163",
+    "enc_bytes": "191",
+    "overflow_bytes": "28",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "15",
+    "pages": "4",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=163"
+   }
+  }
+ ]
+}

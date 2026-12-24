@@ -1,0 +1,35 @@
+{
+ "batch_id": "b092_bank_070",
+ "ok": true,
+ "units": {
+  "u_22f0c336128a": {
+   "faithful": "Regrettably, because the Stone Idol of the water guardian was stolen by Evil King Baab, the water was fouled and turned into a sea of death.\\n{1E}Moreover, the people of Porossa are suffering terribly at the hands of an evil one named Brakeel.\\n{1E}Without defeating Brakeel, facing Evil King Baab is utterly impossible. Please lend us your strength.\\n{1E}If you, who possess the power of Shadow, then surely you can break his magic. And please save the people of the town.\\n{1E}If it is at all possible, we would like you to take back the guardian's Stone Idol from Evil King Baab.\\n{1E}If the Stone Idol can be enshrined on the pedestal here, surely the sea will become clean again.\\n{1E}To enter the town of Porossa, please pass through here. Please, I beg of you.",
+   "final": "Sadly, Evil King Baab stole the water guardian's Stone Idol, so the water fouled and became a sea of death.\\n{1E}And the people of Porossa suffer horribly at the hands of an evil one named Brakeel.\\n{1E}You cannot hope to face Evil King Baab without defeating Brakeel. Please lend us your strength.\\n{1E}With the power of Shadow, you can surely break his magic. And please save the town's people.\\n{1E}If you can, we ask that you take back the guardian's Stone Idol from Evil King Baab.\\n{1E}If the Stone Idol is set on the pedestal here, surely the sea will be clean again.\\n{1E}To enter Porossa, please pass through here. Please, I beg you."
+  },
+  "u_f4494484e5ad": {
+   "faithful": "To save the people of the town of Porossa, you must use the power of Shadow that you possess.",
+   "final": "To save the people of Porossa, you must use the power of Shadow you possess."
+  },
+  "u_64c14863c7eb": {
+   "faithful": "Oh, you have the power of Shadow. But if you are going on ahead, you should take companions along...\\n{1E}Search for them in a nearby village. After all, there is a terrible monster ahead.",
+   "final": "Oh, you have the power of Shadow. But if you go on ahead, you should bring companions...\\n{1E}Look for them in a nearby village. There is a terrible monster ahead, after all."
+  },
+  "u_86e5936e4c95": {
+   "faithful": "Now that you have found companions, seeking out Azes is the best plan for defeating the evil one.\\n{1E}Perhaps you should search in a place connected with the Monbit tribe...",
+   "final": "Now that you have companions, finding Azes is the best way to defeat the evil one.\\n{1E}Perhaps search in a place tied to the Monbit tribe..."
+  },
+  "u_43f12ba23d60": {
+   "faithful": "O-oh, you are a Monbit. Even though you have come all this way, things are as you see them.\\n{1E}Because the Stone Idol, the water guardian, was carried off by Evil King Baab, the sea was fouled and became a sea of death.\\n{1E}Moreover, the town of Porossa, through the evil one's strange power... everyone, poor things...\\n{1E}The only one who can break that evil one's magic is the power of Azes, who once served the Great Priest.\\n{1E}Somehow, you must find Azes and borrow his power. Otherwise, you cannot defeat the evil one.\\n{1E}Also, find companions. With only a dragon, your strength is likely not enough.",
+   "final": "O-oh, you are a Monbit. You came all this way, and things are as you see them.\\n{1E}Evil King Baab carried off the Stone Idol, the water guardian, so the sea fouled and became a sea of death.\\n{1E}And the town of Porossa, by the evil one's strange power... everyone, poor things...\\n{1E}Only the power of Azes, who once served the Great Priest, can break that evil one's magic.\\n{1E}Find Azes somehow and borrow his power. Otherwise, you cannot defeat the evil one.\\n{1E}Also, find companions. A dragon alone is likely not enough."
+  },
+  "u_3cf5d48890ee": {
+   "faithful": "Find Azes and companions. And then, the town of Porossa... the Stone Idol... please.",
+   "final": "Find Azes and companions. Then save Porossa... and the Stone Idol... please."
+  },
+  "u_a825acb63230": {
+   "faithful": "The Stone Idol of Sealand is the water guardian. The fouled water will be made pure, and the sea of death will shine blue.\\n{1E}Now, go outside and see. Through the courage and strength of @[10], this world is now revived.",
+   "final": "The Stone Idol of Sealand is the water guardian. The fouled water will be pure again, and the sea of death will shine blue.\\n{1E}Now go outside and see. By the courage and strength of @[10], this world is revived."
+  }
+ },
+ "bad": {}
+}

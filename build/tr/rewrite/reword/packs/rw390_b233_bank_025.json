@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw390_b233_bank_025",
+ "source_batch": "b233_bank_025",
+ "scene": "bank_025",
+ "names": "(none)",
+ "fingerprint": "c50a12a98d4d1d69",
+ "rows": [
+  {
+   "unit_id": "u_fa180050782a",
+   "class": "record",
+   "jp": "なんと{1A}ふしぎなことに\\n岩山の中から{1A}子供の声が\\n聞こえてきた{1B}",
+   "jp_show": "なんと ふしぎなことに\\n岩山の中から 子供の声が\\n聞こえてきた",
+   "old_en": "Strangely enough,\\na child's voice came\\nfrom inside the rocky mountain.",
+   "constraints": "max_slot=39",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "48",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39"
+   }
+  },
+  {
+   "unit_id": "u_8d5a94c00daa",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を{1A}使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n岩山の中へと\\n吸い込まれてしまった",
+   "jp_show": "@[10]は\\n念波を 使った \\n \\nすると ふしぎなことに\\n岩山の中へと\\n吸い込まれてしまった",
+   "old_en": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nthey were pulled\\ninto the rocky mountain.",
+   "constraints": "max_slot=54",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "56",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54"
+   }
+  },
+  {
+   "unit_id": "u_b21393e7497d",
+   "class": "record",
+   "jp": "＠·11·は\\n傷つき{1A}息たえた{1B}",
+   "jp_show": "@[11]は\\n傷つき 息たえた",
+   "old_en": "@[11]\\nis wounded and down.",
+   "constraints": "max_slot=16",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "18",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16"
+   }
+  }
+ ]
+}

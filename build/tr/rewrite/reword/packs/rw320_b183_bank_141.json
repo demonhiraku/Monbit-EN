@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw320_b183_bank_141",
+ "source_batch": "b183_bank_141",
+ "scene": "bank_141",
+ "names": "邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 王家の証 = Royal Seal (short: RoySeal); ストーク = Stoke; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "88704cb3f5f35cde",
+ "rows": [
+  {
+   "unit_id": "u_d2f7dda39d6e",
+   "class": "record",
+   "jp": "＠·10·は\\n念波を使った\\n{1A}\\nすると…\\nふしぎなことに\\n石板の文字が{1A}浮き出てきた{1B}\\n訪れし者よ{1B}{1A}このほこらは\\n偉大にして{1A}神聖なる\\nモンビットが{1A}王家のほこらなり\\n心汚れたる者{1A}入るを禁ず\\n死して魂となりし者の\\n来るべき所にも{1A}あらず\\n勇気もちて{1A}心正しく生きたる者\\nモンビットが{1A}ゆかりの者なれば\\nほこらの{1A}扉は開かれよう{1B}",
+   "jp_show": "@[10]は\\n念波を使った\\n \\nすると…\\nふしぎなことに\\n石板の文字が 浮き出てきた \\n訪れし者よ このほこらは\\n偉大にして 神聖なる\\nモンビットが 王家のほこらなり\\n心汚れたる者 入るを禁ず\\n死して魂となりし者の\\n来るべき所にも あらず\\n勇気もちて 心正しく生きたる者\\nモンビットが ゆかりの者なれば\\nほこらの 扉は開かれよう",
+   "old_en": "@[10] used Psi.\\n \\nThen...\\nStrangely, the letters on the stone tablet rose to the surface.\\nO visitor, this shrine is the royal shrine of the great and sacred Monbit.\\nThose with impure hearts are forbidden to enter.\\nNor is it a place for those who have died and become souls.\\nThose who lived with courage and a righteous heart, if they are kin to Monbit, the door of the shrine shall be opened to them.",
+   "constraints": "max_slot=201",
+   "fit": {
+    "src": "201",
+    "enc_bytes": "255",
+    "overflow_bytes": "54",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "18",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=201"
+   }
+  },
+  {
+   "unit_id": "u_1d94d08df867",
+   "class": "markerless-plain",
+   "jp": "まどみ{1A}むブみブみブみ·10·",
+   "jp_show": "まどみ むブみブみブみ[10]",
+   "old_en": "madomi muBumiBumiBumi[10]",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "20",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_b7cfca7874f1",
+   "class": "record",
+   "jp": "まて{1B}{1A}何者だ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "まて 何者だ \\n \\n",
+   "old_en": "Wait! Who goes there?\\n \\n",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  },
+  {
+   "unit_id": "u_f2873a7043b6",
+   "class": "dialogue",
+   "jp": "ここは{1A}ストークのほこら\\n{1A}めったな者は\\n{1A}通さんぞ{1B}{1B}\\n{1E}やっ{1B}？{1A}あなた方は\\n{1A}モンビットの大神官様{1A}そっそれに\\n{1A}王女様に{1A}なんとドラゴンまで{1B}\\n{1E}我らは{1A}モンビットの王家に\\n{1A}仕えていた者です\\n{1A}ほこらを{1A}守ってまいりました\\n{1E}まさか{1A}こうして\\n{1A}お会いできるとは{1A}夢にも…\\n{1A}さあ{1A}お通りください{1B}",
+   "jp_show": "ここは ストークのほこら\\n めったな者は\\n 通さんぞ \\n{1E}やっ ？ あなた方は\\n モンビットの大神官様 そっそれに\\n 王女様に なんとドラゴンまで \\n{1E}我らは モンビットの王家に\\n 仕えていた者です\\n ほこらを 守ってまいりました\\n{1E}まさか こうして\\n お会いできるとは 夢にも…\\n さあ お通りください",
+   "old_en": "This is Stoke's shrine.\\n No suspicious folk\\n pass here.\\n{1E}Wh-? You are...\\n the Great Priest of the Monbit, and... and\\n the Princess, and even a dragon!\\n{1E}We once served\\n the Monbit royal family.\\n We have guarded this shrine.\\n{1E}To think we would meet you like this...\\n never even in our dreams...\\n Come, please pass through.",
+   "constraints": "max_slot=174;lines<=1",
+   "fit": {
+    "src": "174",
+    "enc_bytes": "204",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "14",
+    "pages": "7",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=174;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9e27f5dae355",
+   "class": "dialogue",
+   "jp": "くうーっ{1A}奇跡です{1B}{1A}本当に\\n{1A}お目にかかれるとは…{1A}ううう\\n{1A}うれしい{1A}かぎりでございます",
+   "jp_show": "くうーっ 奇跡です 本当に\\n お目にかかれるとは… ううう\\n うれしい かぎりでございます",
+   "old_en": "Ooh... It's a miracle, truly.\\n To meet you like this... sob sob\\n I am so very happy.",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "55",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_875729021c88",
+   "class": "dialogue",
+   "jp": "おい{1A}まて{1B}\\n{1A}何者だ{1B}\\n{1A}\\n{1E}ここは{1A}モンビット族に\\n{1A}ゆかりのほこら\\n{1A}怪しい者は{1A}通せぬぞ{1B}\\n{1E}おっ{1B}？{1A}おおおー{1B}\\n{1A}だっ大神官様{1B}{1A}王女様{1B}\\n{1A}そ{1A}そしてドラゴン…{1B}{1B}\\n{1E}そうとは知らず{1A}失礼を…\\n{1A}ここは{1A}モンビットの秘められし\\n{1A}宝を隠す{1A}ほこらです\\n{1E}どうぞ\\n{1A}お通りください{1B}\\n{1A}",
+   "jp_show": "おい まて \\n 何者だ \\n \\n{1E}ここは モンビット族に\\n ゆかりのほこら\\n 怪しい者は 通せぬぞ \\n{1E}おっ ？ おおおー \\n だっ大神官様 王女様 \\n そ そしてドラゴン… \\n{1E}そうとは知らず 失礼を…\\n ここは モンビットの秘められし\\n 宝を隠す ほこらです\\n{1E}どうぞ\\n お通りください \\n",
+   "old_en": "Hey, wait!\\n Who goes there?\\n \\n{1E}This is a shrine\\n tied to the Monbit.\\n No suspicious ones may pass.\\n{1E}Oh? Ooooh-\\n Th-the Great Priest! The Princess!\\n A-and a dragon...\\n{1E}Forgive me, I did not know...\\n This shrine hides\\n the Monbit's secret treasure.\\n{1E}Please,\\n go on through.\\n",
+   "constraints": "max_slot=171;lines<=1",
+   "fit": {
+    "src": "171",
+    "enc_bytes": "177",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "13",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=171;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b2de991dbe06",
+   "class": "dialogue",
+   "jp": "大神官の剣の力は\\n{1A}石板に{1A}記されていた通りです\\n{1A}\\n{1E}大神官の剣は\\n{1A}大神官＠Ｍ様{1A}お一人しか\\n{1A}扱うことが{1A}できません\\n{1E}ドラゴンの力と{1A}剣の力を合わせ\\n{1A}きっと{1A}邪帝ギールと{1A}その軍団を\\n{1A}討ち滅ぼして{1A}ください{1B}\\n{1E}どうか{1A}人々のために\\n{1A}モンビットの{1A}平和な世界を\\n{1A}よみがえらせ給え{1B}{1B}",
+   "jp_show": "大神官の剣の力は\\n 石板に 記されていた通りです\\n \\n{1E}大神官の剣は\\n 大神官@M様 お一人しか\\n 扱うことが できません\\n{1E}ドラゴンの力と 剣の力を合わせ\\n きっと 邪帝ギールと その軍団を\\n 討ち滅ぼして ください \\n{1E}どうか 人々のために\\n モンビットの 平和な世界を\\n よみがえらせ給え",
+   "old_en": "The power of the Great Priest's Sword\\n is just as written on the stone tablet.\\n \\n{1E}The Great Priest's Sword\\n can be wielded by none\\n but the Great Priest @M alone.\\n{1E}Join the dragon's power with the sword's power,\\n and surely destroy the Evil Emperor Gheel\\n and his army.\\n{1E}Please, for the people's sake,\\n restore the peaceful world\\n of the Monbit.",
+   "constraints": "max_slot=188;lines<=1",
+   "fit": {
+    "src": "188",
+    "enc_bytes": "220",
+    "overflow_bytes": "32",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "15",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=188;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_927342d941fb",
+   "class": "dialogue",
+   "jp": "さあ{1A}この階段を降り\\n{1A}大神官の剣を{1A}封印せし扉を\\n{1A}王家の証にて{1A}開かれよ{1B}",
+   "jp_show": "さあ この階段を降り\\n 大神官の剣を 封印せし扉を\\n 王家の証にて 開かれよ",
+   "old_en": "Now, go down these stairs,\\n and open the door sealing the Great Priest's Sword\\n with the Royal Seal.",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "66",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  }
+ ]
+}

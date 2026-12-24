@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw340_b197_bank_169",
+ "source_batch": "b197_bank_169",
+ "scene": "bank_169",
+ "names": "邪王バーブ = Baab; 邪王ビング = Bing; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; オーロラの鏡 = Aurora Mirror (short: Aurora); ランス = Reims; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "754b5ee5d20a31f7",
+ "rows": [
+  {
+   "unit_id": "u_477ca2b7a078",
+   "class": "dialogue",
+   "jp": "あなたたち{1A}私が{1A}女だからって\\n{1A}やさしくすると思ってたら\\n{1A}大きなまちがいよ{1A}ほほほほほ…",
+   "jp_show": "あなたたち 私が 女だからって\\n やさしくすると思ってたら\\n 大きなまちがいよ ほほほほほ…",
+   "old_en": "If you thought I'd go easy on you\\n because I'm a woman,\\n you're greatly mistaken. Ho ho ho ho ho...",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "63",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1fcf7b2f8b8a",
+   "class": "markerless-plain",
+   "jp": "瞬間{1A}オーロラの鏡は{1A}輝きを放ち\\nビングの{1A}赤い光を\\nさえぎった{1B}\\n",
+   "jp_show": "瞬間 オーロラの鏡は 輝きを放ち\\nビングの 赤い光を\\nさえぎった \\n",
+   "old_en": "In an instant, the Aurora Mirror gave off its radiance\\nand blocked\\nBing's red light.\\n",
+   "constraints": "max_slot=115",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "59",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40"
+   }
+  },
+  {
+   "unit_id": "u_13130a062342",
+   "class": "dialogue",
+   "jp": "ま…まあっ{1B}\\n{1A}それは{1A}オーロラの鏡ですね\\n{1A}\\n{1E}私は{1A}その鏡の輝きは\\n{1A}好きでは{1A}ありませんの\\n{1A}ね{1A}それを{1A}捨ててくださいな…",
+   "jp_show": "ま…まあっ \\n それは オーロラの鏡ですね\\n \\n{1E}私は その鏡の輝きは\\n 好きでは ありませんの\\n ね それを 捨ててくださいな…",
+   "old_en": "Wh... my!\\n That is the Aurora Mirror, isn't it.\\n \\n{1E}I do not\\n like the radiance of that mirror.\\n Now, please throw it away...",
+   "constraints": "max_slot=73;lines<=1",
+   "fit": {
+    "src": "73",
+    "enc_bytes": "80",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=73;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_20a6dcb5b6cd",
+   "class": "markerless-plain",
+   "jp": "ビングは{1A}その瞳から\\n赤い光を放つと\\n＠·10·たちの目を{1A}射た",
+   "jp_show": "ビングは その瞳から\\n赤い光を放つと\\n@[10]たちの目を 射た",
+   "old_en": "Bing shot red light from those eyes\\nand pierced the eyes of @[10] and the others.",
+   "constraints": "max_slot=37",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "53",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37"
+   }
+  },
+  {
+   "unit_id": "u_01d30da4a696",
+   "class": "markerless-plain",
+   "jp": "瞬間{1A}オーロラの鏡は{1A}白く輝き\\nビングの{1A}赤い光を\\nさえぎった{1B}\\n",
+   "jp_show": "瞬間 オーロラの鏡は 白く輝き\\nビングの 赤い光を\\nさえぎった \\n",
+   "old_en": "In an instant, the Aurora Mirror shone white\\nand blocked\\nBing's red light.\\n",
+   "constraints": "max_slot=130",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "50",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39"
+   }
+  },
+  {
+   "unit_id": "u_952f6675b2c6",
+   "class": "dialogue",
+   "jp": "その通りよ{1A}私が{1A}邪王ビング{1B}\\n{1A}ギールさまに{1A}さからおうなんて\\n{1A}おバカさんね{1A}あなたたち",
+   "jp_show": "その通りよ 私が 邪王ビング \\n ギールさまに さからおうなんて\\n おバカさんね あなたたち",
+   "old_en": "That's right. To think I, Evil King Bing,\\n would defy Lord Gheel...\\n You are fools.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "52",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_65bc81e9fc15",
+   "class": "dialogue",
+   "jp": "ランスの村の男たちは{1A}りこうよ\\n{1A}あなたたちのように\\n{1A}命を落すまねは{1A}しなかったわ{1B}",
+   "jp_show": "ランスの村の男たちは りこうよ\\n あなたたちのように\\n 命を落すまねは しなかったわ",
+   "old_en": "The men of Reims village are clever.\\n Unlike you,\\n they didn't go and lose their lives.",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "57",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f961df688426",
+   "class": "dialogue",
+   "jp": "もう一度{1A}聞きます\\n{1A}オーロラの鏡を捨て\\n{1A}私の部下として{1A}働きなさい{1B}",
+   "jp_show": "もう一度 聞きます\\n オーロラの鏡を捨て\\n 私の部下として 働きなさい",
+   "old_en": "I'll ask once more.\\n Throw away the Aurora Mirror\\n and work as my subordinate.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "51",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  }
+ ]
+}

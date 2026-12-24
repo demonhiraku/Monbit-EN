@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw014_b009_bank_016",
+ "fingerprint": "053d76542630521b",
+ "units": {
+  "u_8effc0eac849": {
+   "old": "@[10] (Dragon Fang)\\nUsed in battle, raises attack by [12] times.",
+   "new": "@[10] (Dragon Fang)\\nIn battle, it boosts attack by [12] times.",
+   "round": 1
+  },
+  "u_0ad5b742489f": {
+   "old": "@[10] (Dragon Scale)\\nUsed in battle, raises defense by [12] times.",
+   "new": "@[10] (Dragon Scale)\\nIn battle, defense rises [12] times.",
+   "round": 2
+  },
+  "u_f9f633beaee2": {
+   "old": "@[10] (Dragon Claw)\\nUsed in battle, raises agility by [12] times.",
+   "new": "@[10] (Dragon Claw)\\nIn battle, agility rises [12]x.",
+   "round": 2
+  },
+  "u_4c330e9caa64": {
+   "old": "@[10] (Magnet Stone)\\nAn ore with the power to pull metal objects to it.",
+   "new": "@[10] (Magnet Stone)\\nAn ore that draws metal to it.",
+   "round": 2
+  },
+  "u_6b8bed56a13e": {
+   "old": "@[10] (Hook)\\nA hook needed to move the hanging basket.",
+   "new": "@[10] (Hook)\\nA hook for moving the basket.",
+   "round": 2
+  },
+  "u_7fe048c66d22": {
+   "old": "@[10] (Lure Powder)\\nPowder with a scent monsters love. It lures far-off monsters closer.",
+   "new": "@[10] (Lure Powder)\\nPowder with a scent monsters love. It draws far monsters near.",
+   "round": 2
+  },
+  "u_3bbb66b061ed": {
+   "old": "@[10] (Dandan Ring)\\nA magic ring that whisks you to the surface in an instant from towers or deep caves.",
+   "new": "@[10] (Dandan Ring)\\nA magic ring that instantly lifts you from towers or deep caves.",
+   "round": 3
+  },
+  "u_4466d78e0f6d": {
+   "old": "@[10] (Dragon Herb)\\nA herb said to grow only on the poison swamp island. It cures a dragon's illness.",
+   "new": "@[10]Dragon Herb\\nIt grows only on the poison bog isle; it heals dragon ills.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

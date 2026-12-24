@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw200_b118_bank_093",
+ "fingerprint": "8231439c1b3265a2",
+ "units": {
+  "u_5b3d8894c190": {
+   "old": "Who are you? Where did you come from?\\nI've never seen you before.",
+   "new": "Who are you? Where are you from?\\nI don't know your face.",
+   "round": 1
+  },
+  "u_068a5d9d5e19": {
+   "old": "Only Lord Algoll, who holds the Salaman Flute,\\ncan give us orders.",
+   "new": "Only Lord Algoll, holder of the Salaman Flute,\\ncan order us.",
+   "round": 1
+  },
+  "u_afe3a223174f": {
+   "old": "If you think I'm just a girl and go easy on me,\\nyou'll regret it. I'm an evil female soldier, you know.",
+   "new": "If you take me for a girl and go easy,\\nyou'll regret it. I'm an evil female soldier!",
+   "round": 1
+  },
+  "u_6561de1cccc8": {
+   "old": "I've woken up. Lord Gheel is this world's true great king.\\nThe Monbit are nothing to me.",
+   "new": "I'm awake. Lord Gheel is this world's true great king.\\nThe Monbit are nothing to me.",
+   "round": 1
+  },
+  "u_38418cbaf1a3": {
+   "old": "What are you doing, chatting so leisurely?\\nWe're about to go conquer the world.",
+   "new": "Why are you chatting so leisurely?\\nWe're about to go conquer the world.",
+   "round": 1
+  },
+  "u_ecb99a1016f3": {
+   "old": "Heh heh heh! The grown-ups are all\\nscared stiff of Lord Gheel!",
+   "new": "Heh heh heh! Every grown-up is\\nterrified of Lord Gheel!",
+   "round": 2
+  },
+  "u_23e776ffc3c5": {
+   "old": "I won't let you go home.\\nDon't underestimate evil soldiers just because I'm a kid.",
+   "new": "You can't go home.\\nKid or not, don't\\nunderestimate evil troops.",
+   "round": 2
+  },
+  "u_5a348c94c1f9": {
+   "old": "You... What did you do to Lord Algoll?\\nI won't let you go home!",
+   "new": "You...\\nWhat'd you do to Lord Algoll?\\nYou can't go!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw346_b200_bank_172",
+ "source_batch": "b200_bank_172",
+ "scene": "bank_172",
+ "names": "デムンガ = Demunga; オンアダ = Onada; 王家の証 = Royal Seal (short: RoySeal); モンビット族 = Monbit",
+ "fingerprint": "1ff4072af509b4b7",
+ "rows": [
+  {
+   "unit_id": "u_fb09b2de4f4a",
+   "class": "dialogue",
+   "jp": "忘れようたって\\n{1A}忘れられねえって？\\n{1A}へへ{1A}こりゃまいったね{1B}{1A}どーも",
+   "jp_show": "忘れようたって\\n 忘れられねえって？\\n へへ こりゃまいったね どーも",
+   "old_en": "Try to forget me, but\\n you can't, right?\\n Heh heh, that's a problem. Thanks a lot.",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "58",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_aa701008a697",
+   "class": "dialogue",
+   "jp": "へっへっへ{1A}まったく\\n{1A}とんで火に入る夏の虫たぁ\\n{1A}よく言ったもんよ",
+   "jp_show": "へっへっへ まったく\\n とんで火に入る夏の虫たぁ\\n よく言ったもんよ",
+   "old_en": "Heh heh heh, truly,\\n a summer insect flying into the fire,\\n as the saying goes so well.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "59",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e61a187c0d16",
+   "class": "dialogue",
+   "jp": "さあ{1A}デムンガ兵よ{1A}出番だぜ{1B}\\n{1A}みんなで{1A}お客さんたちを\\n{1A}おもてなししてやんなーっ{1B}",
+   "jp_show": "さあ デムンガ兵よ 出番だぜ \\n みんなで お客さんたちを\\n おもてなししてやんなーっ",
+   "old_en": "Now then, Demunga soldiers, it's your turn!\\n All of you, entertain our guests\\n for them!",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "62",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_747a4940780b",
+   "class": "dialogue",
+   "jp": "ちっ{1A}ちっきしょーめっ{1B}\\n{1A}これで勝ったと{1A}思うなよ{1B}\\n{1A}",
+   "jp_show": "ちっ ちっきしょーめっ \\n これで勝ったと 思うなよ \\n",
+   "old_en": "Tch, tch, damn it all!\\n Don't think you've won with this!\\n",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "35",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_22bb9ecd41fb",
+   "class": "dialogue",
+   "jp": "ほほう{1A}ここまで来たか\\n{1A}さすが{1A}モンビット族の血を\\n{1A}受けつぐ者たちだわ",
+   "jp_show": "ほほう ここまで来たか\\n さすが モンビット族の血を\\n 受けつぐ者たちだわ",
+   "old_en": "Oh ho, so you've made it this far.\\n As expected of those who carry\\n the blood of the Monbit.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "62",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_628a01424a68",
+   "class": "dialogue",
+   "jp": "ドラゴンを{1A}そこまで育て\\n{1A}操る力は{1A}並みではない\\n{1A}敵ながら{1A}たいしたものよ{1B}",
+   "jp_show": "ドラゴンを そこまで育て\\n 操る力は 並みではない\\n 敵ながら たいしたものよ",
+   "old_en": "The power to raise a dragon that far\\n and control it is no ordinary thing.\\n Even as an enemy, you are impressive.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "71",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_98394078b8bb",
+   "class": "dialogue",
+   "jp": "その勇気と力を{1A}たたえて\\n{1A}戦いの前に{1A}おまえたちに\\n{1A}渡しておきたいものがある",
+   "jp_show": "その勇気と力を たたえて\\n 戦いの前に おまえたちに\\n 渡しておきたいものがある",
+   "old_en": "In praise of that courage and strength,\\n before the battle, there is something\\n I want to hand over to you.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "66",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9835f86abec7",
+   "class": "dialogue",
+   "jp": "この後{1A}私との戦いに勝てれば\\n{1A}その証をもって{1A}モンビット族の\\n{1A}王家を{1A}再興できるだろうよ",
+   "jp_show": "この後 私との戦いに勝てれば\\n その証をもって モンビット族の\\n 王家を 再興できるだろうよ",
+   "old_en": "If you can win the battle with me after this,\\n with that seal you will surely be able\\n to restore the Monbit royal family.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "73",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  }
+ ]
+}

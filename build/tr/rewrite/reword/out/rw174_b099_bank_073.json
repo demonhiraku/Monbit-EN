@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw174_b099_bank_073",
+ "fingerprint": "e5b30ad4414084d2",
+ "units": {
+  "u_48c962e1ad52": {
+   "old": "maybe...",
+   "new": "may...",
+   "round": 1
+  },
+  "u_9ac3c1a9bb63": {
+   "old": "Anyway, get me out of here fast! \\n Then let's go \\n defeat Gozamic together!",
+   "new": "Hurry and get me out! \\n Then let's go \\n defeat Gozamic together!",
+   "round": 1
+  },
+  "u_aafbd39faab5": {
+   "old": "The lock opened.",
+   "new": "Lock opened.",
+   "round": 1
+  },
+  "u_e76d4adaff2e": {
+   "old": "That's what I'd like to say, but...\\n \\n \\n{1E}\\nMufufufu! You've been fooled!\\n I am Gozamic! \\n You fool! Like this!",
+   "new": "I'd love to say that, but...\\n \\n \\n{1E}\\nMufufufu! You got fooled!\\n I'm Gozamic! \\n You fool! Take this!",
+   "round": 2
+  },
+  "u_523674e71182": {
+   "old": "Gozamic plays dirty tricks. \\n I was tricked and captured too. \\n Now that he's beaten, I feel so much better.",
+   "new": "Gozamic fights dirty. \\n I got tricked and caught too. \\n Beating him felt great.",
+   "round": 2
+  },
+  "u_4fd76f8ee7ee": {
+   "old": "The Holy Fire Lamp is said to shield you \\n from blizzards. \\n It's an important treasure, but...",
+   "new": "Holy Fire Lamp shields from\\nblizzards, they say. A precious treasure, but...",
+   "round": 2
+  },
+  "u_0158637a8351": {
+   "old": "Uhyahya! You're a strong one! \\n I'm the old woman from Maranze village. \\n Everyone calls me the hero's grandma.",
+   "new": "Uhyahya! You're strong! \\n I'm Maranze's granny. \\n All call me the hero's granny.",
+   "round": 2
+  },
+  "u_02fdf7a5369a": {
+   "old": "They say the key to this cell \\n is somewhere in the tower. \\n Maybe on the roof...",
+   "new": "I hear this cell's key's\\nsomewhere in the tower.\\nMaybe the roof...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

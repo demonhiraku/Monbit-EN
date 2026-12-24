@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw113_b068_bank_053",
+ "source_batch": "b068_bank_053",
+ "scene": "bank_053",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; ハレツキノコ = Burst Shroom (short: BurstShroom); 石像 = Stone Idol (short: Idol); トビー = Toby; リスカ = Riska; トルポノ = Torpono; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "2bee90a29556e18b",
+ "rows": [
+  {
+   "unit_id": "u_010ec9bd9e6e",
+   "class": "dialogue",
+   "jp": "あれ？{1A}ドラゴン連れてるの？\\n{1A}すごいなー\\n{1A}ずいぶん{1A}強そうなんだね{1B}",
+   "jp_show": "あれ？ ドラゴン連れてるの？\\n すごいなー\\n ずいぶん 強そうなんだね",
+   "old_en": "Huh? You've got a dragon with you? Wow, it looks pretty strong.",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "44",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_48546407bb27",
+   "class": "dialogue",
+   "jp": "きゃははっ{1A}何連れているの？\\n{1A}ドラゴン？{1A}うっそでーい\\n{1A}そんな{1A}ちっこいわけないじゃんか",
+   "jp_show": "きゃははっ 何連れているの？\\n ドラゴン？ うっそでーい\\n そんな ちっこいわけないじゃんか",
+   "old_en": "Kyahaha! What's that you've got with you? A dragon? No way! It can't be that tiny!",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "55",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  }
+ ]
+}

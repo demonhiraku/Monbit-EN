@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw398_b245_bank_133",
+ "source_batch": "b245_bank_133",
+ "scene": "bank_133",
+ "names": "泥人形 = Mud Figure (short: MudFig)",
+ "fingerprint": "9d9a51aa9caa354d",
+ "rows": [
+  {
+   "unit_id": "u_4e8cc94cb35f",
+   "class": "record",
+   "jp": "泥人形はきえた{1B}",
+   "jp_show": "泥人形はきえた",
+   "old_en": "The Mud Figure vanished.",
+   "constraints": "max_slot=11",
+   "fit": {
+    "src": "11",
+    "enc_bytes": "16",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=11"
+   }
+  }
+ ]
+}

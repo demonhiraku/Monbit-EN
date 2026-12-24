@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw155_b090_bank_069",
+ "fingerprint": "d274acefd8a677a1",
+ "units": {
+  "u_ab9b5cc9e885": {
+   "old": "How nice, being able to travel...\\n I hope the world becomes peaceful\\n so we can travel freely too.",
+   "new": "How nice, to travel...\\n I hope the world turns peaceful\\n so we can travel freely too.",
+   "round": 2
+  },
+  "u_2db1cfa079df": {
+   "old": "Hello. You're a traveler too, aren't you.\\n A traveler came the other day as well.\\n Today they're out walking outside the village.",
+   "new": "Hi. You're a traveler too.\\nA traveler came recently.\\nToday I walk outside the village.",
+   "round": 2
+  },
+  "u_8af0eff3cb92": {
+   "old": "Ah, that feels good.\\n You're quite skilled, aren't you.\\n I'd like to give you something in thanks...\\n{1E}Sadly, though I'm called the chief,\\n this old granny has nothing to give.\\n Don't forget me. Come by again.",
+   "new": "Ah, feels good.\\nYou're so skilled.\\nLet me thank you...\\n{1E}Sadly, though I'm village chief,\\nthis old granny has none.\\nRemember me. Come again.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,36 @@
+{
+ "batch_id": "b232_bank_023",
+ "scene": "bank_023",
+ "prev": [],
+ "next": [],
+ "names": "海神のツノ = Sea Horn (short: SeaHorn)",
+ "rows": [
+  {
+   "unit_id": "u_c9f349bfdd6f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "＠Ｑは\\n海よ静まれと祈りつつ{1A}海神のツノを\\n海へ{1A}投げ入れた",
+   "jp_show": "@Qは\\n海よ静まれと祈りつつ 海神のツノを\\n海へ 投げ入れた",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_3a920eb387cf",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=47",
+   "jp": "すると…{1A}ふしぎなことに\\n島をかこむ渦が{1A}静まりだした\\nそして{1A}渦は消え去った",
+   "jp_show": "すると… ふしぎなことに\\n島をかこむ渦が 静まりだした\\nそして 渦は消え去った",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_fb9ea5de8559",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "しかし{1A}＠Ｑは\\n死んでいる",
+   "jp_show": "しかし @Qは\\n死んでいる",
+   "legacy_len": 14
+  }
+ ]
+}

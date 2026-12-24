@@ -1,0 +1,150 @@
+1	Unfortunately, @[10] and company slipped and fell.	OK
+2	@[10] and the others passed out.	OK
+3	Believe it or not, the shock of the earthquake sent the island drifting away.	OK
+4	H-h-hello? Are you okay? It's me—can you tell? It's @Q! Please! Wake up already! The village... Tara's village is in trouble. Please wake up!! @M woke up at the sound of Princess @Q's voice!	OK
+5	Welcome! This is Tara's village.	OK
+6	Phew, what a relief! I don't know how it happened, but we've made it to shore. For a moment there, I didn't know what was going to happen.	WRONG	high	Our English changes 'I didn't know what was going to happen' to 'I thought we were done for'.	For a moment, I didn't know what would happen.
+7	This is huge! What on earth is going on? Th-the village... it's been swept out to sea! What the hell am I supposed to do?!	WRONG	low	Our English changes 'What the hell am I supposed to do?!' (first-person distress) to 'What do we do now?!' (collective question). It also changes 'This is huge!' to 'What a mess!'	This is huge! What on earth happened? The village... it got swept out to sea! What am I supposed to do?!
+8	Our village used to be much further north, but it was washed away... But home is where you make it, right? This place is pretty nice too—it's a great spot to live!	OK
+9	Oh no... I wonder where I am? I can see a strange castle, too... it's scary.	OK
+10	What on earth is going on? This village is cursed! W-what should we do...	OK
+11	Honestly, it's just so frustrating. It's so cold, so cold—it's like I'm cursed!	WRONG	high	Our English changes 'I'm cursed' to 'we're cursed'.	Honestly, I've had it. So cold, so cold. It's like I'm cursed.
+12	Hey! You're the one who told Seidon and saved the village, right?	WRONG	low	Our English uses the plural 'ones' instead of the singular 'one'.	Hey there. You're the one who told Seidon and saved the village, right?
+13	Thank you so much for back then! I'm so glad you could come back to the village!	OK
+14	Wow! Incredible! Seidon saved the village! He's a good guy, despite how he looks!	OK
+15	Dammit!! It must be Evil Emperor Gheel who put us through this! How filthy! What on earth did we do?! It's so frustrating... If only I had the power!	OK
+16	Hey! What's up? Looking for something?	MISSING	low	Our English uses 'Looking around' instead of 'Looking for something'.	Looking for something?
+17	Oh, the house of the hero grandma's granddaughter, huh? Then the house by the well is the one!	OK
+18	Hmm... I wonder where he went... You know, right? That bastard Onada—I've completely lost track of where he vanished to. I just hope he hasn't been up to no good somewhere... He seemed like a sneaky sort of guy. You guys should be careful if you run into Onada, too!	OK
+19	This is bad! The bastard who set that village adrift has bolted! Don't tell me you guys...! No, sorry about making such a scene.	WRONG	high	Our English changes 'Don't tell me you guys...!' (a shocked exclamation) into 'You folks... no way...' (a statement of disbelief). Our English also changes 'making such a scene' (referring to the speaker's own outburst) to 'doubting you' (implying the speaker doubted the players' abilities).	Oh no! The guy who set that village adrift got away! Don't tell me...! No, sorry for the outburst.
+20	Man, what an absolute scoundrel! That bastard rigged things up so the village would be swept away! I finally managed to catch him—I've thrown him into the jail at the village chief's house!	OK
+21	Yo, just a quick question—have you seen any weirdos around? Hmm... apparently there's some strange guy hanging around.	WRONG	high	Our English changes 'Didn't you see' (a question) into a statement/rhetorical question. The Japanese '見かけなかったかい?' is a question asking if the person saw anyone. Our English also changes 'I see' (responding to 'そうかあ') into a statement of realization.	Hey, let me ask you something. Have you seen any weirdos around? I see... Apparently, some odd guy is hanging around.
+22	Along with the Evil King Buul, the Ice Castle vanished too. Thanks to that, the village is peaceful now.	OK
+23	Oh no! The village was swept away and crashed into Seidon's island! An iceberg broke off and connected the islands! What are we supposed to do?! If Seidon comes into the village, everyone's going to be eaten! Isn't there anyone brave enough to defeat Seidon!? Y-you... don't you look strong? Please, help us out!	OK
+24	Amerirand has been restored to its former beauty!	OK
+25	To think Amerirand would be frozen over... It must be proof that something happened to the guardian Stone Idol!	OK
+26	Near the castle of the Evil King Bing, in the village of Reims, things must be quite dire. After all, they say the men headed for the castle and have never returned...	WRONG	high	Our English says the men 'always came back', while the Japanese and reference say they 'never returned' (戻って来ない).	Reims village, near Evil King Bing's castle, must be in trouble. After all, the men went to the castle and never returned...
+27	I wonder if the day the world becomes peaceful is just around the corner! I hope I'm right.	WRONG	high	Our English turns the first sentence into a statement ('That the day... is near') rather than a question/wondering ('I wonder if...').	Maybe the day the world becomes peaceful is near! I hope I'm right.
+28	See? Just as I said, Seidon saved you, didn't he! Now, are you heading to that ice castle over there? If so... be careful. I have a feeling there might be some kind of trap.	WRONG	high	Our English uses 'helped us' while the reference uses 'saved you'. The Japanese '助けてくれた' (tasukete kureta) implies 'saved/helped (me/us)', but the reference specifies 'you'. Our English adds 'okay?' at the end of the warning.	See? Just as I said, Seidon saved you! Are you heading to that ice castle over there? If so... be careful. I feel like there might be a trap.
+29	My hunch was right after all!	OK
+30	I wonder what'll happen to us? But...	OK
+31	My hunches are often right! Lately... I feel like something bad is going to happen in the village...	OK
+32	It is said that Evil Emperor Gheel distributed the [15] marks of Monbit among the [15] Evil Kings...	OK
+33	In that case, I suppose the Evil King Buul possesses Ameri's mark.	OK
+34	Ah, how terrifying... Has the army of evil finally stormed the village?	OK
+35	Oh, how dreadful! Will the world be conquered by Gheel just like this...?	OK
+36	Just who on earth are you people! To think that Seidon would help us...	WRONG	high	Our English changes 'us' to 'you' regarding who Seidon is helping. The Japanese '助けてくれる' (tasukete kureru) implies the action is being done for the speaker's group.	Just who are you people? To think Seidon would help us...
+37	Just as I feared, it turned out like this... If Grandma hadn't been here, I would have been too scared to bear it!	WRONG	high	Our English changes 'too scared to bear it' (implying she would have been overwhelmed by fear) to 'could always have borne the fear' (implying she would have been capable of enduring it). The Japanese '怖くていられなかった' means 'couldn't stay/stand it because of the fear,' which aligns with the reference's 'too scared to bear it.'	If my grandma hadn't been here, I would've been too scared to bear it!
+38	My goodness! From the village of Maranze...	OK
+39	Grandma! I'm so glad you came! I'm so happy!	OK
+40	Thank you for saving Grandmother and for seeing me home. By the way, strange things have been happening in this village lately, too... There have been an unusual number of earthquakes, and I'm terribly anxious. Everyone is already living in fear because of the Evil Emperor Gheel—I wonder what on earth else could possibly be happening. I'm so worried.	WRONG	high	Our English says 'bringing her here' while the Japanese '送っていただき' implies 'sending/seeing me home' (the speaker is being sent home). Our English says 'Everyone still lives in fear' while the Japanese 'おびえて くらしている' implies 'living in fear' (continuous state). Our English says 'What on earth could happen' while the Japanese '何があるというのか' implies 'what on earth is happening' (present/ongoing).	Thank you for saving my grandma and seeing me home. By the way, strange things have been happening here lately... There are so many earthquakes, and I'm so uneasy. Everyone is already living in fear of Evil Emperor Gheel. I'm so worried about what else is going on.
+41	This—this—I am so glad you came to ask! As you see, I live quite harmoniously with my granddaughter! Please be most careful of the legions of evil as you journey on!	MISSING	high	Our English leaves out the warning to be careful of the legions of evil. The reference includes 'Please be most careful of the legions of evil as you journey on!', which is a significant piece of information.	Well, well, how good of you to visit. As you can see, I live happily with my granddaughter. Please be careful of the legions of evil on your journey!
+42	Hmm, you lot... could it be? No, I shall not pry. From here on, I shall simply, simply pray for your safe journey.	MISSING	high	Our English leaves out the final sentence: 'From here on, I shall simply, simply pray for your safe journey.'	Hmm. You folks... could it be? No, I won't ask. I'll just pray for your safe journey.
+43	Oh, you lot—are you all safe? Man... you've got a real bump on your head—are you alright? Be careful... uhyahya!	OK
+44	Thank you for driving my granddaughter home. I'll never forget this kindness!	OK
+45	Uhyahya! You've saved me! Thank you! I've missed you—I'm so happy to see my granddaughter!	WRONG	low	Our English changes 'I've missed you' to 'I wanted to see'. The reference implies a longing for the person's presence, while our English focuses on the act of meeting.	Hee hee hee. You saved me! Thanks. I've missed you—I'm so happy to see my granddaughter!
+46	Man, I'm beat from this journey. Hey, mind giving me a shoulder massage?	OK
+47	Uhyahya! Just kidding! You really are a weirdo!	WRONG	high	Our English says 'good person' while the Japanese and reference say 'weirdo' (えー人).	Hee hee hee, just kidding! You really are a weirdo.
+48	I'll never forget you all until the day I die!	OK
+49	Uhyahya! Just kidding! Still, you're not as kind as I thought, are you? Either way, I'll never forget you guys until the day I die!	OK
+50	I wonder how that Seidon parent and child who helped the village are doing.	OK
+51	So it was an animal!	WRONG	high	Our English adds 'gentle' (which is not in the Japanese) and changes the sentence structure from 'So it was an animal!' to a question.	So it was an animal!
+52	Kyaaa! That island the village crashed into... isn't that Seidon's island?! W-We're all going to be eaten by Seidon!	MISSING	high	Our English leaves out the final sentence: 'W-We're all going to be eaten by Seidon!'	Eek! That island the village hit... Isn't that Seidon's island?! We're all going to be eaten by him!
+53	Far to the east of this village, off the coast, lies the island of Seidon. They say that a monster called Seidon has lived on that island since long ago—that it supposedly takes and eats people... How terrifying!	OK
+54	I'm so happy! The ice is melting, it's getting warm, and I can play outside now!	OK
+55	A village's crashed right onto the island of Seidon! Everyone's gonna get eaten by that Seidon! Waaaah!	OK
+56	Oh no! Sometimes there are earthquakes.	OK
+57	Uhoho! I am the village chief. Was it you? It's been so long. Have you been well? Thanks to you, the village has since remained unscathed, and everyone is living happily.	OK
+58	Uhohon! I am the village chief. Thanks to your arrival, the village has been saved. Thank you very much! That aside, there's a problem—that Onada has run off. He was a shady guy. If something happens to the village again, it'll be a real mess... my standing as village chief will be in jeopardy... My head is throbbing! Uhohon!	OK
+59	I'm the village chief. I've caught that ShadyGuy and locked him up in the dungeon down below. It seems that man is the one who sent the village adrift, but he won't talk. Uhoho... But the problem is getting the village back onto dry land. What on earth am I supposed to do? My head is starting to ache.	OK
+60	I'll give you the Dora Fruit, okay! Please open the door!	OK
+61	Please, I beg of you! Just remove the bolt!	OK
+62	Yo! Thanks a bunch! I'm so happy I'm tearing up, hehehe. I'll be forever in your debt!	OK
+63	Seriously! I've thought you were a good person from the get-go!	OK
+64	Now, I'm counting on you. Just hurry up and open it, will ya? Hehehe, I'm so happy...	OK
+65	Yo! You've come to the right place! I'm a guy called Onada.	OK
+66	I'm just weak! I haven't done anything wrong!	OK
+67	I'm seriously at a loss here! I'm telling you, I'm confused...	OK
+68	I'm begging you! Please, just help me out! Come on! Come on!	OK
+69	Now, now, I wouldn't call it "free." I'll certainly pay you back!	WRONG	high	Our English changes 'pay you back' (お礼はいたします) to 'give you a thank-you gift'. The reference implies a repayment of a debt or service, while our English implies a physical present.	Well, I'm not saying it's free. I'll repay you!
+70	That's right! Do you know about the Dora Fruit? I'll just give it to you!	WRONG	high	Our English changes 'I'll give it' to 'Let's give it' (changing the subject from first-person to first-person plural).	Oh yes, do you know the Dora Fruit? I'll give it to you!
+71	Right?! So please, I'm begging you! Right?! I'm begging you for my life!	MISSING	low	Our English removes the repeated 'Right?!' (ね!) at the beginning and end of the Japanese. It also omits the specific 'for my life' (一生の) nuance, though 'begging you' covers the general sentiment.	
+72	Ehehehe! You've been a huge help! Oops, shoot. Was the thanks a Dora Fruit? My bad! I'm so sorry! I got it mixed up! Actually, what I have here is @[11], so please forgive me, okay? Now, please take @[11]!	OK
+73	I don't know the details, but you seem to be in trouble. Let's revive your companions as well!	OK
+74	When in trouble, help one another; do not lose heart, and please continue your journey.	WRONG	high	Our English changes 'help one another' (imperative/request) to 'we help each other' (statement of fact).	When in trouble, help each other. Don't lose heart and continue your journey.
+75	We're all in this together when times get tough, so please keep on traveling in good spirits!	OK
+76	In times of need, we help one another; rest assured. I shall perform a resurrection spell for you—specially, free of charge.	WRONG	low	Our English changes 'specially' to 'just once'. The Japanese '特別に' (tokubetsu ni) means 'specially' or 'as a special favor', not necessarily a one-time limit.	In trouble, we aid each other. Rest easy—I'll perform a free Revival Charm as a special favor.
+77	My, my, we meet again! What a sight—to think you're still continuing your journey! As for me, I'm so afraid to even step outside that I've given up on my travels.	OK
+78	What I can see outside the village... Wait, isn't that the Ice Castle of the Evil King Buul!? Oh, no... Just when I thought I was safe...	WRONG	high	Our English changes 'I was safe' to 'we were saved'.	Just when I thought I was safe...
+79	Oh! My goodness! This must be the work of the Evil King Buul!	OK
+80	I heard the village men caught a suspicious person...	OK
+81	Maybe I'd find out something if I met that man... *shiver, shiver*... I'm too scared to even want to meet him, though.	OK
+82	It seems the Evil Emperor Gheel has sent the Evil King Buul to Amerirand. Word has it that the Evil King Buul has the power to unleash a devastating blizzard. With ordinary gear, you probably wouldn't stand a chance. But... if you have a Holy Fire Lamp, there might be a way to defend yourself... Regardless, the army of evil is a terrifying lot!	OK
+83	Magic Ring for Escaping Upward	OK
+84	Look, look! The snow's melting, and the village folk are finally starting to perk up!	OK
+85	Well, I'll be! I'm amazed you all managed to get over the iceberg!	OK
+86	Welcome to the village of Maranze! You must be tired. We even have hot spring inns.	OK
+87	My, you lot—how did you ever find your way to this village of Maranze! It must have been quite cold, eh?	OK
+88	Our Nos home is a dirt hut! Ehehe, cool, right?!	OK
+89	I've heard the grandchild of the Hero's Grandma is in Tara's village—a village on the peninsula beyond the northeastern forest!	MISSING	low	Our English changes 'the grandchild' to 'grandson'. The reference specifies 'the village on the peninsula', while our English describes the location as 'on a peninsula'.	
+90	Whoa! You came all the way from across the ocean? That's awesome! You've got guts! There's a hero in this village, too!	OK
+91	I trust the village heroine, the old lady, is doing well in Tara's village!	WRONG	high	The reference identifies the old lady as the 'village heroine' (勇者), whereas our English calls her the 'village hero's grandma'. The Japanese '勇者のお婆様' literally means 'the hero's grandmother' or 'the old lady of the hero'.	I believe the hero's grandmother is doing well in Tara's village!
+92	My goodness! The village hero... I'm so glad you're safe! Thank you so very much!	OK
+93	The hero living in the village set off for the tower to the west to retrieve the Holy Fire Lamp, but... something has happened, and he hasn't been able to return. I'm so worried about the hero!	OK
+94	Ah, it's nothing but snow around here. Nothing particularly unusual... Ah, that's right... If you cross the forest to the east, you'll find the ruins of the Monbit tribe. Though ordinary people can't enter.	WRONG	low	Our English uses 'there was' (past tense) while the Japanese 'あったのう' in this context functions as a statement of existence/location (there is). Our English says 'go past' while the reference says 'cross'.	If you cross the forest to the east, there are Monbit ruins.
+95	Now that the snow and ice are gone, I feel kind of lonely... Now I'm craving some shaved ice.	OK
+96	I'm already bored—I'm just playing inside all the time... But it's cold outside, so... hmm.	OK
+97	I hear the Hero's Grandmother lives in Tara's village with her granddaughter!	OK
+98	Hero, I wonder if you'll be all right... Will you be able to defeat the monster in the West Tower?	OK
+99	Way up north, there's a mountain hut for travellers. A little south of that is Tara's village.	OK
+100	The hero of our village always tells us all sorts of stories and plays with us.	OK
+101	This is my pet, Pupu-chan! When I sleep with Pupu-chan in my arms, it's so warm and feels so good,	OK
+102	Pupu Pupe Pupuun	WRONG	low	Our English changes 'Pupuun' to 'peun'.	Pupu Pupe Pupuun
+103	It's a real mess, man! The village treasure—the Holy Fire Lamp—has been stolen by someone evil! The Holy Fire Lamp is something precious that protects everyone in the village during massive blizzards...	OK
+104	I've been there once, too. It's beyond the Eastern Forest.	OK
+105	I couldn't get into those ruins, but I felt a sense of mystery!	WRONG	high	Our English changes the tense of the entry from past ('couldn't') to present ('can't'). It also changes 'sense of mystery' to 'felt mystic'.	I couldn't enter those ruins, but they felt mystic!
+106	It is thanks to you that this town has been able to rebuild itself like this. I shall never again allow the forces of evil to ravage this town!	WRONG	high	Our English says 'I will always again let', which is the opposite of the Japanese '二度と... いたしませぬ' (will never again allow). Our English also uses 'our town' instead of 'this town'.	It's thanks to you that this town was rebuilt. I'll never let the evil ones ravage it again!
+107	Huh? That's strange... I'm pretty sure there were way more people living in town...	MISSING	high	The phrase 'there were way more people living in town' is missing.	Huh? That's odd... There should be more people in town.
+108	A racetrack was built near the town, so all they do is play around!	WRONG	high	Our English changes 'all they do' (plural/general) to 'he only plays' (singular). It also adds 'all day' which is not in the Japanese. The Japanese '遊んでばかりいる' implies 'doing nothing but playing' rather than a specific time frame.	A racetrack opened near town, so they just play all the time!
+109	That's strange... There's no one in the store. I wonder what happened to the other people?	OK
+110	I'm so glad the town's completely come back to life!	OK
+111	I had a dream where that monster I'd been tormented by in my dreams was defeated.	OK
+112	It was a dream I wanted to show you, too. Hmm... it's the kind of thing where you can sleep soundly.	OK
+113	@M Which one is the last star of hope? You must not succumb to the evil one. Do not falter—please continue your journey!	WRONG	high	Our English says 'always give up' instead of 'do not falter' (くじけず). The reference translation includes 'Which one is the last star of hope?' as a question, but the Japanese is a statement/title ('...is the last star of hope').	@M is the last star of hope. Do not yield to the evil one. Keep going!
+114	Now, listen to this. Lately, I've been plagued by nightmares and can't sleep at all. I'm just so scared, so scared... Look! My eyes are bright red, aren't they!	OK
+115	The mayor's house—look, it's right there!	OK
+116	Whoa! To think we were inside the ice... I'm totally frozen stiff! Ehehehe... That house over there is the mayor's house!	WRONG	high	The reference translates 'コオリゴリ' as 'frozen stiff' (describing a physical state), while our English translates it as 'ice-cold gag' (interpreting it as a joke). The reference uses 'I'm', while our English uses 'What an...'. Our English adds 'you know' at the end.	I'm totally frozen stiff!
+117	Man, that was rough. I'll never get back into that hole ever again.	OK
+118	I'm doing a magic spell, so I'm definitely going to become a brave person!	OK
+119	You're so strong, Big Sister! And you're so beautiful, too... right! Give Hoppe a kiss! Princess @Q gave Hoppe the boy a kiss! Yay! Yay! Yay! I did it! I did it! Big Sister gave me a kiss! I'm gonna make sure I never wash this cheek for the rest of my life!! Because... it's a charm to help me become a brave person!	OK
+120	Oh! Big brother, you're the brave guy who saved us, right!?	OK
+121	You're so strong, Big Brother! Right? Please! Shake hands with me! Come on! @M shook hands with a boy! Yay! Yay! Yay! I did it! I did it! I got to shake hands with Big Brother! I'm gonna make sure I never wash these hands for the rest of my life! Because... it's a charm to help me become a brave person!	OK
+122	From now on, we've gotta protect our own town! Right? You think so too, don't you!	OK
+123	You wicked bastards! If you dare come in again, I'll cut you down! Leave the protection of the town to this warrior, Abe!	NAME	high	Our English changes 'Abe' to 'Arbe'. The reference says 'I'll cut you down', while our English says 'I'll slice them to pieces'. The reference says 'Leave the protection... to this warrior', while our English says 'Leave the town's defense to me'.	
+124	Mooo! Momoo!	WRONG	low	Our English replaces the repetitive 'Mo' sounds with 'Ugh' and 'Mm mm', losing the specific onomatopoeic style of the Japanese.	Mooo! Momoo!
+125	They say he's a colossal giant—the kind you just look up at! Some people have even seen his giant footprints. It makes me scared!	OK
+126	I can't even stand looking at those pots anymore. I don't even want to remember being locked up in there!	OK
+127	My child's gone to see the acrobats again. What a handful!	OK
+128	For ages, there has been an eerie cave on the southern cape—a cave perfectly suited for evil beings to lurk. Oh, how terrifying, how terrifying!	WRONG	low	Our English uses 'the evil one' (singular) instead of 'evil beings' (plural).	It's a perfect cave for evil beings to lurk in.
+129	Honestly, my old man... just when I think he's gone home, he's already off to the racetrack, and then he's just grumbling and grumbling...	WRONG	high	Our English changes 'just when I think he's gone home' (implying he hasn't actually arrived yet) to 'No sooner is he home' (implying he has already arrived). The reference and Japanese suggest he is *leaving* for the track, whereas our English makes it sound like he arrived home and then left again.	Honestly, my grandpa... just when I think he's home, he's already off to the racetrack. Honestly, grumble grumble...
+130	Good grief. To think they'd lock even an old man like this away in the ice... Evil Emperor Gheel really is heartless, isn't he? Still, I wonder where my grandpa has gone...	WRONG	high	Our English changes the subject of the first sentence from 'an old man' (general/third person) to 'an old man like me' (first person). The Japanese 'こんな 年寄りまでも' refers to the person being imprisoned, not the speaker.	Good grief. To think they'd lock even an old man like this away in the ice.
+131	I hear you can now even visit the village that was inaccessible because of the iceberg.	OK
+132	I wonder if it's really okay for [11] people to be hanging around a place where evil forces are lurking...	WRONG	high	Our English changes 'evil forces' (plural/general) to 'the evil one' (singular/specific). It also changes 'hanging around' to 'to be'.	Is it safe for [11] people to be where evil forces lurk?
+133	I hope you're doing well and haven't stopped by town.	OK
+134	Y-You... don't tell me you're bringing a dragon along!	WRONG	low	Our English turns the Japanese statement into a question. The Japanese is an exclamation of disbelief ('...are you bringing a dragon!'), whereas our English is a question ('...not bringing a dragon?').	Y-you... don't tell me you're bringing a dragon!
+135	I'm amazed! I thought dragons no longer existed in this world! And to think you've raised one to this extent... How wonderful, from Monbit!! Is that so? Thank goodness, thank goodness! To think I'd be able to see a dragon again from Monbit... Ah... it truly was worth living a long life!	WRONG	high	The reference translates 'モンビットの方' as 'from Monbit', but the Japanese 'モンビットの方' in this context (combined with 'なんと') implies 'the one from Monbit' or 'the Monbit one'. Our English interprets this as 'you're one of the Monbit'. The reference translates 'ありがたや' as 'Thank goodness', while our English uses 'How wonderful'. The reference says 'I'd be able to see a dragon again from Monbit', while our English says 'To see a Monbit and a dragon again'.	I'm astonished. I thought no dragons remained in this world. And to think you've raised one this far... To think it's one from Monbit! How wonderful, how wonderful. To see a dragon from Monbit again. Ah... it was worth living this long after all.
+136	I've lived to this age, but I've never even seen a dragon. That said, there's no way one would be around in this day and age—it's a real regret of mine.	OK
+137	I had such a strange dream! That legendary Monbit person showed up! And they—they defeated the monster from the flower garden that always appeared in my dreams! They were so cool! Thanks to them, I can sleep soundly without being haunted by nightmares! Oh...? You appeared in my dream... No way, right? But you really do look like them.	OK
+138	I just can't believe it. But... I always have these weird dreams! There's a monster in a flower garden, and it says, "I'm gonna catch you and eat you up!" I get so scared that I snap awake. Thanks to that, I've got insomnia!	MISSING	low	Our English omits the specific action of the monster 'catching' the speaker ('とって').	
+139	Try going east. There is an underground passage to Ausland.	OK
+140	Darn it! I've completely blown it all at the racetrack... I'm done!	OK
+141	Equipping the Thorn Whip increases Attack Power by [16][17] points.	OK
+142	Equipping a Chakram increases attack power by [16][12] points against both distant and nearby enemies.	OK
+143	I heard the pharmacy here is closing for a while.	OK
+144	The Soft Powder from this shop really is a powerful remedy. A little dab of it and the skin goes all squishy, and the thorn just pops right out. You'd better keep one on hand just in case.	OK
+145	That's strange... I don't see the apothecary's master anywhere. I came to buy this shop's Soft Powder because I heard it's great for removing splinters, but...	WRONG	high	Our English changes 'removing splinters' to 'thorns'. The reference translation includes 'but...' at the end, which is omitted in our English.	How odd... The shop owner isn't here. I heard this Soft Powder is good for splinters, so I came to buy some.
+146	I've decided to take a break from the apothecary for a while. I've worked here for quite a long time, and I've sold out of my miracle cure, Soft Powder, too... It shouldn't hurt me to take it easy for a while.	OK
+147	I'd just been over to the hills to gather some medicinal herbs, so I left the shop unattended.	OK
+148	You've come at just the right time. Soft Powder is a popular item, and there's only one left.	OK
+149	It's a valuable, after all... All right, I'll sell it to you for [11][10][10][10][10][10][10] gold!	OK
+150	The miracle cure for splinters—Soft Powder! Why not take it along for your journey?	OK

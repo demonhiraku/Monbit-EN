@@ -1,0 +1,83 @@
+{
+ "batch_id": "r100_b100_bank_074",
+ "names": "邪王ブール = Buul; オンアダ = Onada",
+ "rows": [
+  {
+   "unit_id": "u_cb32e9144761",
+   "class": "dialogue",
+   "jp": "よお{1B}{1A}あっしですよ\\n{1A}オンアダで{1A}ござんすよ{1B}\\n{1A}へへへ{1A}この前はどうも…",
+   "jp_show": "よお あっしですよ\\n オンアダで ござんすよ \\n へへへ この前はどうも…",
+   "en": "Yo, it's me.\\nOnada, your man.\\nHeh, thanks for last time..."
+  },
+  {
+   "unit_id": "u_b97096acf9fb",
+   "class": "dialogue",
+   "jp": "きっと{1A}あんたら\\n{1A}ここへ{1A}来るんじゃねえかと\\n{1A}待ってたんでやんすよ",
+   "jp_show": "きっと あんたら\\n ここへ 来るんじゃねえかと\\n 待ってたんでやんすよ",
+   "en": "I figured you folks\\n might come here,\\n so I've been waiting!"
+  },
+  {
+   "unit_id": "u_4d366ff7ab00",
+   "class": "dialogue",
+   "jp": "知ってやすかい？{1A}この城は\\n{1A}大陸を{1A}氷の世界に変えちまった\\n{1A}邪王ブールの{1A}氷の城ですぜ{1B}",
+   "jp_show": "知ってやすかい？ この城は\\n 大陸を 氷の世界に変えちまった\\n 邪王ブールの 氷の城ですぜ",
+   "en": "Did you know? This is\\n Evil King Buul's ice castle, who\\n turned the continent to ice!"
+  },
+  {
+   "unit_id": "u_37d25eae1837",
+   "class": "dialogue",
+   "jp": "城ん中にゃあ\\n{1A}とんでもねえ{1A}邪悪の化け物が\\n{1A}いっぱい{1A}いるって話だ",
+   "jp_show": "城ん中にゃあ\\n とんでもねえ 邪悪の化け物が\\n いっぱい いるって話だ",
+   "en": "They say the castle\\n is full of\\n terrible evil monsters!"
+  },
+  {
+   "unit_id": "u_8e5319fd27bc",
+   "class": "dialogue",
+   "jp": "どうだい？\\n{1A}この前のお礼によ\\n{1A}あっしも{1A}手伝ったろうかい{1B}？",
+   "jp_show": "どうだい？\\n この前のお礼によ\\n あっしも 手伝ったろうかい ？",
+   "en": "How about it?\\n To repay you for before,\\n shall I help too?"
+  },
+  {
+   "unit_id": "u_270ee9f5775d",
+   "class": "dialogue",
+   "jp": "いやなに{1A}お互いさまよ\\n{1A}ひとりでも多い方が\\n{1A}心強いってもんでやんすよ",
+   "jp_show": "いやなに お互いさまよ\\n ひとりでも多い方が\\n 心強いってもんでやんすよ",
+   "en": "No, no, it's mutual!\\n More of us makes it\\n all the more reassuring!"
+  },
+  {
+   "unit_id": "u_9077b610f8f5",
+   "class": "markerless-plain",
+   "jp": "オンアダが\\n旅の仲間に{1A}加わった{1B}\\n{1A}",
+   "jp_show": "オンアダが\\n旅の仲間に 加わった \\n",
+   "en": "Onada\\n joined the party."
+  },
+  {
+   "unit_id": "u_2da6f2af4db7",
+   "class": "dialogue",
+   "jp": "なんだい{1A}あんた\\n{1A}あんがい{1A}弱虫じゃねーかよ\\n{1A}\\n{1E}また{1A}冒険する気になったら来なよ\\n{1A}あっしは{1A}いつでも\\n{1A}手助けさせて{1A}もらうからよ{1B}",
+   "jp_show": "なんだい あんた\\n あんがい 弱虫じゃねーかよ\\n \\n{1E}また 冒険する気になったら来なよ\\n あっしは いつでも\\n 手助けさせて もらうからよ",
+   "en": "What's this, you're\\n a coward after all!\\n \\n{1E}Come back when you want to adventure.\\n I'll always be\\n glad to help out!"
+  },
+  {
+   "unit_id": "u_49a165f0e054",
+   "class": "dialogue",
+   "jp": "まいったな\\n{1A}変な所に{1A}迷いこんじゃったよ\\n{1A}\\n{1E}この城の地下に\\n{1A}山脈を越えて{1A}南へぬける\\n{1A}トンネルが{1A}あると聞いたが…\\n{1E}この地下の奥にある\\n{1A}小部屋が{1A}怪しいと思うけど\\n{1A}どうやって{1A}いけばいいのかなあ\\n{1E}まさか\\n{1A}上の方から\\n{1A}まわってくるなんて{1A}ことは…",
+   "jp_show": "まいったな\\n 変な所に 迷いこんじゃったよ\\n \\n{1E}この城の地下に\\n 山脈を越えて 南へぬける\\n トンネルが あると聞いたが…\\n{1E}この地下の奥にある\\n 小部屋が 怪しいと思うけど\\n どうやって いけばいいのかなあ\\n{1E}まさか\\n 上の方から\\n まわってくるなんて ことは…",
+   "en": "Oh no,\\nI'm lost in a strange place.\\n{1E}I hear a tunnel under this castle\\ncrosses the mountains\\nand goes south, but...\\n{1E}That small room deep\\nbelow seems odd,\\nbut how do I reach it?\\n{1E}No way could anyone\\ncome around\\nfrom above..."
+  },
+  {
+   "unit_id": "u_0a509294581a",
+   "class": "markerless-plain",
+   "jp": "壁の氷は{1A}溶けかかり\\nうすくなっている{1B}\\n{1A}",
+   "jp_show": "壁の氷は 溶けかかり\\nうすくなっている \\n",
+   "en": "Wall ice is half-melted,\\ngetting thin."
+  },
+  {
+   "unit_id": "u_9198ade8fe6f",
+   "class": "markerless-plain",
+   "jp": "炎をはく{1A}ドラゴンならば\\n穴をあけることが{1A}できそうだ{1B}\\n{1A}",
+   "jp_show": "炎をはく ドラゴンならば\\n穴をあけることが できそうだ \\n",
+   "en": "A fire-breathing dragon\\ncould likely make a hole."
+  }
+ ]
+}

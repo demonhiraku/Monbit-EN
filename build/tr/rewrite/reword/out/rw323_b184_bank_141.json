@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw323_b184_bank_141",
+ "fingerprint": "d99ab2721cff0fda",
+ "units": {
+  "u_68a12f59e38f": {
+   "old": "Great Priest @M, with your wisdom and courage and the dragon's power,\\n{1E}protect Princess @Q and surely defeat the Evil Emperor Gheel's ambition.",
+   "new": "Great Priest @M, with your wisdom, courage and the dragon's power,\\n{1E}protect Princess @Q and surely defeat Evil Emperor Gheel's ambition.",
+   "round": 1
+  },
+  "u_e1d6bebb74ab": {
+   "old": "I believe @[10] will surely defeat the Evil Emperor Gheel.",
+   "new": "I believe @[10] will surely defeat Evil Emperor Gheel.",
+   "round": 1
+  },
+  "u_6db8ccc363fe": {
+   "old": "This is... Great Priest @M.\\nYou look so much like your father.\\nSo you were safe after all.\\n{1E}Wh-what, Princess @Q is with you too?\\nIf this is not a miracle, what is...\\n{1E}For Princess @Q, I have something the King entrusted to me.\\nIt is this Light Staff.\\n{1E}I hear the Light Staff's holy radiance deals a great blow to the evil one.\\n{1E}To protect yourself as well, please take this Light Staff.",
+   "new": "This is... Great Priest @M.\\nYou look so much like your father.\\nSo you were safe after all.\\n{1E}Wh-what, Princess @Q is with you too?\\nIf this isn't a miracle, what is...\\n{1E}For Princess @Q, I have what the King entrusted to me.\\nIt is this Light Staff.\\n{1E}I hear its holy radiance strikes the evil one a great blow.\\n{1E}To protect yourself too, please take it.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

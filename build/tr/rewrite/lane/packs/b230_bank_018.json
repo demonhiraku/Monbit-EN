@@ -1,0 +1,27 @@
+{
+ "batch_id": "b230_bank_018",
+ "scene": "bank_018",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_5891a1a8a40d",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=65",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\n砂漠に生えた生命の木から\\nやさしい波を{1A}感じた\\n生きる力が{1A}湧いてきた{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\n砂漠に生えた生命の木から\\nやさしい波を 感じた\\n生きる力が 湧いてきた",
+   "legacy_len": 91
+  },
+  {
+   "unit_id": "u_769a538f6b25",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=27",
+   "jp": "ＨＰが＠·11·になった{1B}\\nＭＰが＠·12·になった{1B}",
+   "jp_show": "ＨＰが@[11]になった \\nＭＰが@[12]になった",
+   "legacy_len": 37
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "batch_id": "b146_bank_110",
+ "scene": "bank_110",
+ "prev": [
+  {
+   "unit_id": "u_542df19c7bc7",
+   "jp": "あたしたちの村の 勇者様は\\n いつも いろんな話をしてくれて\\n 遊んでくれるのよ"
+  },
+  {
+   "unit_id": "u_82fab3cf6bd6",
+   "jp": "あたしのペットの ププちゃんよ \\n ププちゃんを抱いて寝ると\\n あったかくて きもちいーんだ、"
+  }
+ ],
+ "next": [],
+ "names": "邪王ブール = Buul; ゴーザミック = Gozamic; 神火のランプ = Holy Fire Lamp (short: Holy Lamp); ププ = Pupu",
+ "rows": [
+  {
+   "unit_id": "u_4795a99e1c30",
+   "class": "fullscan-candidate",
+   "role": "inline-candidate",
+   "constraints": "max_slot=11",
+   "jp": "ププ{1A}プペ{1A}ププウン",
+   "jp_show": "ププ プペ ププウン",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_7e3f64564c8c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "おお{1B}\\n{1A}また{1A}あなたに会えるとは…\\n{1A}いち段と力を{1A}つけられたようだ{1B}",
+   "jp_show": "おお \\n また あなたに会えるとは…\\n いち段と力を つけられたようだ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_d3a400e56e90",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "す{1A}すげえや{1A}あんた{1B}\\n{1A}ゴーザミックつう邪悪の者を\\n{1A}やっつけたそうだね{1A}すげえや{1B}",
+   "jp_show": "す すげえや あんた \\n ゴーザミックつう邪悪の者を\\n やっつけたそうだね すげえや",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_a31551bcdd80",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=111;lines<=1",
+   "jp": "えれえこっただよ{1A}あんた{1B}\\n{1A}村の宝物{1A}神火のランプがな\\n{1A}邪悪の者に{1A}盗まれちまったよ{1B}\\n{1E}神火のランプてのはな\\n{1A}えれえ吹雪ん時に{1A}村のみんなを\\n{1A}守ってくれる大事な物なんだよ…",
+   "jp_show": "えれえこっただよ あんた \\n 村の宝物 神火のランプがな\\n 邪悪の者に 盗まれちまったよ \\n{1E}神火のランプてのはな\\n えれえ吹雪ん時に 村のみんなを\\n 守ってくれる大事な物なんだよ…",
+   "legacy_len": 171
+  },
+  {
+   "unit_id": "u_4a0360b1b6e1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "おぬしたち{1A}ただ者ではないな{1B}\\n{1A}その光り輝く瞳は\\n{1A}常ならぬ能力を有する証拠と見た{1B}",
+   "jp_show": "おぬしたち ただ者ではないな \\n その光り輝く瞳は\\n 常ならぬ能力を有する証拠と見た",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_d7203b3ce070",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=122;lines<=1",
+   "jp": "大陸の奥まで{1A}行きなさるか？\\n{1A}ならば人の事ゆえ{1A}止めはせぬが\\n{1A}よほど心して{1A}行かぬと…\\n{1E}なにしろ{1A}この大陸の邪悪の者らは\\n{1A}邪王ブールの率いる精鋭らしい\\n{1A}凍死させられた者は何人もいるぞ{1B}",
+   "jp_show": "大陸の奥まで 行きなさるか？\\n ならば人の事ゆえ 止めはせぬが\\n よほど心して 行かぬと…\\n{1E}なにしろ この大陸の邪悪の者らは\\n 邪王ブールの率いる精鋭らしい\\n 凍死させられた者は何人もいるぞ",
+   "legacy_len": 187
+  },
+  {
+   "unit_id": "u_02aeda4d9d4f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "私も一度{1A}行ったことがあるわ\\n{1A}東の森の先にある{1A}",
+   "jp_show": "私も一度 行ったことがあるわ\\n 東の森の先にある",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_82b45919d365",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=29",
+   "jp": "あの遺跡にね\\n{1A}入れないけど{1A}神秘を感じたわ{1B}",
+   "jp_show": "あの遺跡にね\\n 入れないけど 神秘を感じたわ",
+   "legacy_len": 56
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw177_b101_bank_075",
+ "source_batch": "b101_bank_075",
+ "scene": "bank_075",
+ "names": "ゴーザミック = Gozamic; 神火のランプ = Holy Fire Lamp (short: Holy Lamp); マランゼ = Maranze; ターラ = Tara",
+ "fingerprint": "6cbd1dc2daa13861",
+ "rows": [
+  {
+   "unit_id": "u_ee554491d2a3",
+   "class": "dialogue",
+   "jp": "む？{1A}見なれぬ奴{1B}\\n{1A}マランゼの村の{1A}西の塔の魔物\\n{1A}ゴーザミックの仲間か{1B}？\\n{1E}ちがうのであれば…\\n{1A}どうだ{1A}証拠に{1A}神火のランプを\\n{1A}持ってきて{1A}見せてみろ{1B}\\n{1E}でなければ\\n{1A}ターラの村へ\\n{1A}入れるわけにはいかん{1B}{1B}",
+   "jp_show": "む？ 見なれぬ奴 \\n マランゼの村の 西の塔の魔物\\n ゴーザミックの仲間か ？\\n{1E}ちがうのであれば…\\n どうだ 証拠に 神火のランプを\\n 持ってきて 見せてみろ \\n{1E}でなければ\\n ターラの村へ\\n 入れるわけにはいかん",
+   "old_en": "Hm? You're not from here.\\nAre you with Gozamic, the monster in the western tower of Maranze Village?\\n{1E}If not... then prove it. Bring me the Holy Fire Lamp and show it.\\n{1E}Otherwise, I can't let you into Tara Village.",
+   "constraints": "max_slot=128;lines<=1",
+   "fit": {
+    "src": "128",
+    "enc_bytes": "145",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=128;jp_lines=1"
+   }
+  }
+ ]
+}

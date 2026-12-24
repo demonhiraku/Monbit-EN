@@ -1,0 +1,160 @@
+{
+ "batch_id": "r142_b142_bank_109",
+ "names": "オンアダ = Onada; 怪しい男 = ShadyGuy; ウホホ = Uhoho; ドーラの実 = Dora Fruit (short: DoraFruit); セイドン = Seidon",
+ "rows": [
+  {
+   "unit_id": "u_0042a1e3a2cd",
+   "class": "dialogue",
+   "jp": "きゃーっ{1B}\\n{1A}村が{1A}ぶつかった{1A}あの島は…\\n{1A}\\n{1E}セイドンの島じゃないの{1B}\\n{1A}\\n{1A}\\n{1E}わ{1A}私たちみんな\\n{1A}セイドンに\\n{1A}食べられてしまうわっ{1B}",
+   "jp_show": "きゃーっ \\n 村が ぶつかった あの島は…\\n \\n{1E}セイドンの島じゃないの \\n \\n \\n{1E}わ 私たちみんな\\n セイドンに\\n 食べられてしまうわっ",
+   "en": "Eek! \\n That island the village hit...\\n \\n{1E}Isn't that Seidon's island?! \\n \\n \\n{1E}W-we're all going to\\n get eaten by Seidon!"
+  },
+  {
+   "unit_id": "u_364e17b44f19",
+   "class": "dialogue",
+   "jp": "この村から\\n{1A}ずっと東の沖には\\n{1A}セイドンの島が{1A}あります\\n{1E}その島には{1A}昔から\\n{1A}セイドンという\\n{1A}怪物が{1A}住んでるそうなのよ\\n{1E}なんでも\\n{1A}人をとって{1A}食べてしまうとか…\\n{1A}恐しいことですわね",
+   "jp_show": "この村から\\n ずっと東の沖には\\n セイドンの島が あります\\n{1E}その島には 昔から\\n セイドンという\\n 怪物が 住んでるそうなのよ\\n{1E}なんでも\\n 人をとって 食べてしまうとか…\\n 恐しいことですわね",
+   "en": "Far east of this village at sea\\n lies Seidon's island.\\n{1E}They say a monster named Seidon\\n has lived there since long ago.\\n{1E}I hear it\\n grabs people and eats them...\\n How awful!"
+  },
+  {
+   "unit_id": "u_6050298dd733",
+   "class": "dialogue",
+   "jp": "うれしいな{1B}\\n{1A}氷が溶けて{1A}あったかくなって\\n{1A}お外でも{1A}あそべるもん{1B}",
+   "jp_show": "うれしいな \\n 氷が溶けて あったかくなって\\n お外でも あそべるもん",
+   "en": "I'm so happy! \\n The ice melted and it's warm now,\\n so I can play outside too!"
+  },
+  {
+   "unit_id": "u_3da5e9ebd5b5",
+   "class": "dialogue",
+   "jp": "わー{1B}{1A}びっくりよ{1B}\\n{1A}\\n{1A}\\n{1E}あの{1A}セイドンが\\n{1A}村を{1A}助けてくれたなんて…",
+   "jp_show": "わー びっくりよ \\n \\n \\n{1E}あの セイドンが\\n 村を 助けてくれたなんて…",
+   "en": "Wow, what a shock! \\n \\n \\n{1E}To think that Seidon\\n would save the village..."
+  },
+  {
+   "unit_id": "u_0eaf98c01a9d",
+   "class": "dialogue",
+   "jp": "いやーん{1B}\\n{1A}怖いよー{1B}\\n{1A}",
+   "jp_show": "いやーん \\n 怖いよー \\n",
+   "en": "Nooo! \\n I'm scared! \\n"
+  },
+  {
+   "unit_id": "u_bf9f9e9c0c80",
+   "class": "dialogue",
+   "jp": "セイドンの島に\\n{1A}村が{1A}ぶつかっちゃったわー\\n{1A}\\n{1E}みんな\\n{1A}あの{1A}セイドンに\\n{1A}食べられ{1A}ちゃうよー{1B}{1A}わーん{1B}",
+   "jp_show": "セイドンの島に\\n 村が ぶつかっちゃったわー\\n \\n{1E}みんな\\n あの セイドンに\\n 食べられ ちゃうよー わーん",
+   "en": "The village crashed into\\n Seidon's island!\\n \\n{1E}Everyone\\n will be eaten\\n by Seidon! Waaah!"
+  },
+  {
+   "unit_id": "u_59fdf5900c8d",
+   "class": "dialogue",
+   "jp": "やだわー{1B}\\n{1A}時々{1A}地震があるのよ",
+   "jp_show": "やだわー \\n 時々 地震があるのよ",
+   "en": "Oh, how awful! \\n There are earthquakes sometimes."
+  },
+  {
+   "unit_id": "u_50ea85f295f0",
+   "class": "dialogue",
+   "jp": "ウホホン\\n{1A}わしゃ{1A}村長じゃ\\n{1A}\\n{1E}あなたでしたか\\n{1A}おなつかしい{1A}ですのう\\n{1A}元気でしたかいの\\n{1E}おかげで{1A}村は{1A}その後\\n{1A}何事もなく\\n{1A}皆{1A}元気に{1A}くらしとりますわい",
+   "jp_show": "ウホホン\\n わしゃ 村長じゃ\\n \\n{1E}あなたでしたか\\n おなつかしい ですのう\\n 元気でしたかいの\\n{1E}おかげで 村は その後\\n 何事もなく\\n 皆 元気に くらしとりますわい",
+   "en": "Uhoho!\\n I'm the village chief.\\n \\n{1E}It's you!\\n So nostalgic.\\n Are you well?\\n{1E}Thanks to you, the village\\n has had no trouble since,\\n and all are well."
+  },
+  {
+   "unit_id": "u_0049eee8651a",
+   "class": "dialogue",
+   "jp": "ウホホン\\n{1A}わしゃ{1A}村長じゃ\\n{1A}\\n{1E}あなたが{1A}いらしたおかげで\\n{1A}村が{1A}救われましたじゃ\\n{1A}ありがとう{1A}ございました\\n{1E}それはそうと\\n{1A}困ったことに\\n{1A}あの{1A}オンアダが{1A}逃げたんじゃ\\n{1E}怪しい男だったからの\\n{1A}もしも{1A}また{1A}村に\\n{1A}何かおきたら{1A}困るんじゃよ…\\n{1E}それこそ\\n{1A}村長としての{1A}立場がのう…\\n{1A}頭が{1A}いたいわい{1A}ウホホン{1B}",
+   "jp_show": "ウホホン\\n わしゃ 村長じゃ\\n \\n{1E}あなたが いらしたおかげで\\n 村が 救われましたじゃ\\n ありがとう ございました\\n{1E}それはそうと\\n 困ったことに\\n あの オンアダが 逃げたんじゃ\\n{1E}怪しい男だったからの\\n もしも また 村に\\n 何かおきたら 困るんじゃよ…\\n{1E}それこそ\\n 村長としての 立場がのう…\\n 頭が いたいわい ウホホン",
+   "en": "Uhoho! \\n I'm the village chief.\\n \\n{1E}Thanks to your coming,\\n the village was saved.\\n Thank you very much.\\n{1E}That aside,\\n the trouble is\\n that Onada has escaped.\\n{1E}He was a shady man, after all.\\n If something else happens\\n to the village, that would be trouble...\\n{1E}That would really\\n hurt my position as village chief...\\n My head aches, uhoho!"
+  },
+  {
+   "unit_id": "u_d9b7bb6c9ef1",
+   "class": "dialogue",
+   "jp": "わしゃ{1A}村長じゃ\\n{1A}\\n{1A}\\n{1E}怪しい男を{1A}捕まえてな\\n{1A}地下の牢に{1A}閉じ込めているんじゃ\\n{1A}\\n{1E}どうも{1A}あの男が\\n{1A}村を{1A}漂流させたようなんじゃが\\n{1A}口を{1A}わらんもんでなあ\\n{1E}ウホホン\\n{1A}じゃけど{1A}問題は\\n{1A}村を{1A}元の陸地に戻すことじゃが\\n{1E}いったい\\n{1A}どうしたら{1A}ええんじゃ？\\n{1A}頭が{1A}いたいわい",
+   "jp_show": "わしゃ 村長じゃ\\n \\n \\n{1E}怪しい男を 捕まえてな\\n 地下の牢に 閉じ込めているんじゃ\\n \\n{1E}どうも あの男が\\n 村を 漂流させたようなんじゃが\\n 口を わらんもんでなあ\\n{1E}ウホホン\\n じゃけど 問題は\\n 村を 元の陸地に戻すことじゃが\\n{1E}いったい\\n どうしたら ええんじゃ？\\n 頭が いたいわい",
+   "en": "I'm the village chief.\\n \\n \\n{1E}We caught the shady man\\n and locked him in the underground cell.\\n \\n{1E}It seems that man\\n set the village adrift,\\n but he won't talk.\\n{1E}Uhoho!\\n But the problem is\\n getting the village back to its original land.\\n{1E}Just how\\n should we do that?\\n My head aches!"
+  },
+  {
+   "unit_id": "u_ba3cfa88114a",
+   "class": "dialogue",
+   "jp": "わしゃ{1A}村長じゃよ\\n{1A}ウホホン{1B}\\n{1A}\\n{1E}なんじゃか{1A}怪しげな者が\\n{1A}ウロついてるらしくてのう\\n{1A}わしゃ{1A}心配じゃよ",
+   "jp_show": "わしゃ 村長じゃよ\\n ウホホン \\n \\n{1E}なんじゃか 怪しげな者が\\n ウロついてるらしくてのう\\n わしゃ 心配じゃよ",
+   "en": "I'm the village chief.\\n Uhoho! \\n \\n{1E}It seems some suspicious fellow\\n is lurking about.\\n I'm worried."
+  },
+  {
+   "unit_id": "u_800b5663c58f",
+   "class": "dialogue",
+   "jp": "まーた{1A}また{1A}またあ{1B}\\n{1A}そんな意地悪は{1A}なしっすよぉー\\n{1A}",
+   "jp_show": "まーた また またあ \\n そんな意地悪は なしっすよぉー\\n",
+   "en": "A-again, again, again! \\n Don't be so mean to me!"
+  },
+  {
+   "unit_id": "u_18b11f1f0d60",
+   "class": "dialogue",
+   "jp": "ドーラの実{1A}あげちゃいますから\\n{1A}ね{1B}{1A}扉を開けてくださいなぁ{1B}\\n{1A}",
+   "jp_show": "ドーラの実 あげちゃいますから\\n ね 扉を開けてくださいなぁ \\n",
+   "en": "I'll hand you a Dora Fruit,\\n so open the door for me?"
+  },
+  {
+   "unit_id": "u_e2f5ec1eb67d",
+   "class": "dialogue",
+   "jp": "そこをなんとか{1A}お願いです{1B}\\n{1A}かんぬきを{1A}はずしてくださいよぉ\\n{1A}",
+   "jp_show": "そこをなんとか お願いです \\n かんぬきを はずしてくださいよぉ\\n",
+   "en": "Please, I beg you. \\n Take off the bolt, please!"
+  },
+  {
+   "unit_id": "u_3d44c7dcbcaf",
+   "class": "dialogue",
+   "jp": "よ{1B}{1A}ありがてえなぁー\\n{1A}うれしくて{1A}涙が出ちゃいますぜ\\n{1A}へへへっ{1A}恩にきますよ",
+   "jp_show": "よ ありがてえなぁー\\n うれしくて 涙が出ちゃいますぜ\\n へへへっ 恩にきますよ",
+   "en": "Oh, thanks so much!\\n I'm happy enough to cry.\\n Heh heh, I owe you."
+  },
+  {
+   "unit_id": "u_3e790a934084",
+   "class": "dialogue",
+   "jp": "ほんと{1B}\\n{1A}はなっから{1A}いい人だなって\\n{1A}思ってたんすからぁー",
+   "jp_show": "ほんと \\n はなっから いい人だなって\\n 思ってたんすからぁー",
+   "en": "Really, \\n I knew from the start\\n you were a good one!"
+  },
+  {
+   "unit_id": "u_1c105f9262ec",
+   "class": "dialogue",
+   "jp": "さ{1A}ひとつ{1A}たのみますぜ\\n{1A}さっさと{1A}開けてやってくださいよ\\n{1A}へへへっ{1A}うれしいねぇ…",
+   "jp_show": "さ ひとつ たのみますぜ\\n さっさと 開けてやってくださいよ\\n へへへっ うれしいねぇ…",
+   "en": "Now, one favor, please.\\n Quickly open it for me.\\n Heh heh, I'm so happy..."
+  },
+  {
+   "unit_id": "u_70bf7945be22",
+   "class": "dialogue",
+   "jp": "よ{1B}\\n{1A}いいとこへ{1A}来たもんだ{1B}\\n{1A}あっしは{1A}オンアダというもんさ",
+   "jp_show": "よ \\n いいとこへ 来たもんだ \\n あっしは オンアダというもんさ",
+   "en": "Oh, \\n you came to the right place. \\n I'm called Onada."
+  },
+  {
+   "unit_id": "u_8df92cf5f7c0",
+   "class": "dialogue",
+   "jp": "弱っちまってんだよ\\n{1A}なーんも{1A}悪いこと\\n{1A}してねーんだぜ{1B}",
+   "jp_show": "弱っちまってんだよ\\n なーんも 悪いこと\\n してねーんだぜ",
+   "en": "I've gotten weak.\\n I did nothing\\n bad, you know."
+  },
+  {
+   "unit_id": "u_cb19d2dce83a",
+   "class": "dialogue",
+   "jp": "んなのに{1A}村の奴らときたらよぉ\\n{1A}あっしを{1A}こんな所に\\n{1A}入れちまってさ、",
+   "jp_show": "んなのに 村の奴らときたらよぉ\\n あっしを こんな所に\\n 入れちまってさ、",
+   "en": "And yet the village folk\\n threw me in a place like this,"
+  },
+  {
+   "unit_id": "u_4aa95accce39",
+   "class": "dialogue",
+   "jp": "ほんと{1A}困っちまってよぉ\\n{1A}ごかいだって{1A}言ってんのにい…\\n{1A}",
+   "jp_show": "ほんと 困っちまってよぉ\\n ごかいだって 言ってんのにい…\\n",
+   "en": "Really, I'm in a fix.\\n I keep saying it's a mistake...\\n"
+  },
+  {
+   "unit_id": "u_f47e92ed91a8",
+   "class": "dialogue",
+   "jp": "たのみますよぉ{1A}ひとつ\\n{1A}あっしを{1A}助けてくださいな\\n{1A}ね{1B}{1A}ねっ{1B}",
+   "jp_show": "たのみますよぉ ひとつ\\n あっしを 助けてくださいな\\n ね ねっ",
+   "en": "Please, one thing.\\nHelp me, please?\\nCome on, come on!"
+  }
+ ]
+}

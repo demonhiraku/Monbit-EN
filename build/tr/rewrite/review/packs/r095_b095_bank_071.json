@@ -1,0 +1,160 @@
+{
+ "batch_id": "r095_b095_bank_071",
+ "names": "邪王バーブ = Baab; ブラキール = Brakeel; 石像 = Stone Idol (short: Idol); セイドン = Seidon",
+ "rows": [
+  {
+   "unit_id": "u_a89fbfd1b7f2",
+   "class": "dialogue",
+   "jp": "おかげで{1A}みな呪いもとけて\\n{1A}元気にくらしております\\n{1A}ありがとう{1A}ございました{1B}\\n{1E}ずうずうしいのですが\\n{1A}皆からの{1A}いや{1A}世界の民からの\\n{1A}お願いが{1A}ありますのじゃ{1B}\\n{1E}邪王バーブを倒せんでしょうか？\\n{1A}あやつが{1A}石像を持ってるのです\\n{1A}石像が無いと{1A}水は汚れたまま…\\n{1E}死の海では{1A}あなたもこの先\\n{1A}海を渡り{1A}旅をつづけるのは\\n{1A}むずかしいことでしょう\\n{1E}実は{1A}ひみつに{1A}湖にある\\n{1A}バーブの搭の島への{1A}ぬけ道を\\n{1A}つくってあるのですじゃ{1B}\\n{1E}セイドンの子がいる池の\\n{1A}うらにいる男に{1A}わしから聞いたと\\n{1A}話してみてくだされ{1B}\\n{1E}邪王バーブは{1A}もう毒を持つ\\n{1A}とても{1A}おそろしい奴です\\n{1A}充分に装備して{1A}行ってください{1B}",
+   "jp_show": "おかげで みな呪いもとけて\\n 元気にくらしております\\n ありがとう ございました \\n{1E}ずうずうしいのですが\\n 皆からの いや 世界の民からの\\n お願いが ありますのじゃ \\n{1E}邪王バーブを倒せんでしょうか？\\n あやつが 石像を持ってるのです\\n 石像が無いと 水は汚れたまま…\\n{1E}死の海では あなたもこの先\\n 海を渡り 旅をつづけるのは\\n むずかしいことでしょう\\n{1E}実は ひみつに 湖にある\\n バーブの搭の島への ぬけ道を\\n つくってあるのですじゃ \\n{1E}セイドンの子がいる池の\\n うらにいる男に わしから聞いたと\\n 話してみてくだされ \\n{1E}邪王バーブは もう毒を持つ\\n とても おそろしい奴です\\n 充分に装備して 行ってください",
+   "en": "Thanks to you, all curses are gone\\nand we are in good health.\\nThank you so much.\\n{1E}Shamelessly, I ask a favor\\nfrom everyone - no, all the world's people.\\n{1E}Can you beat Evil King Baab?\\nHe has the Idol.\\nWithout it, water stays polluted...\\n{1E}In the Sea of Death, crossing\\nand continuing your journey\\nwill be hard for you too.\\n{1E}In fact, I secretly made a hidden path\\nto Baab's tower island in the lake.\\n{1E}Tell the man behind the pond where\\nSeidon's child is that I sent you.\\n{1E}Evil King Baab is now poisonous\\nand very terrifying.\\nPlease gear up well."
+  },
+  {
+   "unit_id": "u_c9586a90f57f",
+   "class": "dialogue",
+   "jp": "池のうらにいる男に\\n{1A}わしから聞いたと{1A}話して",
+   "jp_show": "池のうらにいる男に\\n わしから聞いたと 話して",
+   "en": "Tell the man behind the pond\\n I told you."
+  },
+  {
+   "unit_id": "u_802b79ea4328",
+   "class": "record",
+   "jp": "くだされ\\n{1A}バーブには{1A}気をつけてくだされよ",
+   "jp_show": "くだされ\\n バーブには 気をつけてくだされよ",
+   "en": "Please do.\\n Be careful of Baab."
+  },
+  {
+   "unit_id": "u_8c1a417e14d1",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは{1A}洗い物屋でっせ{1B}\\n{1A}と{1A}言ったものの…困りましてん\\n{1E}せっかく始めた{1A}新商売なんやけど\\n{1A}汚れた水じゃ{1A}洗い物はできまへん\\n{1A}水はきれいに{1A}ならんのやろか？",
+   "jp_show": "いらっしゃい \\n うちは 洗い物屋でっせ \\n と 言ったものの…困りましてん\\n{1E}せっかく始めた 新商売なんやけど\\n 汚れた水じゃ 洗い物はできまへん\\n 水はきれいに ならんのやろか？",
+   "en": "Welcome.\\n We're a washing shop, we are.\\n ...Or so I'd say, but we're in trouble.\\n{1E}It's a new business I finally started, but\\n with dirty water we can't wash a thing.\\n Won't the water ever get clean?"
+  },
+  {
+   "unit_id": "u_a2d56baef489",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは{1A}洗い物屋でっせ{1B}\\n{1A}なんでも洗って{1A}ピーカピカや{1B}",
+   "jp_show": "いらっしゃい \\n うちは 洗い物屋でっせ \\n なんでも洗って ピーカピカや",
+   "en": "Welcome.\\n We're a washing shop.\\n We wash anything to a shine."
+  },
+  {
+   "unit_id": "u_574f69670230",
+   "class": "dialogue",
+   "jp": "洗い物は{1A}なんでも{1A}·11··10·ゴールド\\n{1A}お客はん{1B}{1A}なんぞ洗いまっか？\\n{1A}",
+   "jp_show": "洗い物は なんでも [11][10]ゴールド\\n お客はん なんぞ洗いまっか？\\n",
+   "en": "Any wash costs [11][10] gold.\\n What'll you have washed, customer?"
+  },
+  {
+   "unit_id": "u_04ccad963650",
+   "class": "dialogue",
+   "jp": "はい{1A}おおきに{1B}\\n{1A}で{1A}何を洗ってさしあげまひょ？\\n{1A}",
+   "jp_show": "はい おおきに \\n で 何を洗ってさしあげまひょ？\\n",
+   "en": "Yes, thank you kindly.\\n So, what can we wash?"
+  },
+  {
+   "unit_id": "u_3298e4004caf",
+   "class": "dialogue",
+   "jp": "そうでっか\\n{1A}ほな{1A}また用があったら\\n{1A}来たってやあ{1B}",
+   "jp_show": "そうでっか\\n ほな また用があったら\\n 来たってやあ",
+   "en": "I see.\\n Come back again\\n if you need anything."
+  },
+  {
+   "unit_id": "u_726e69b312d3",
+   "class": "dialogue",
+   "jp": "ところで{1A}お客はん\\n{1A}他に{1A}洗うもんは{1A}ありまっか？\\n{1A}",
+   "jp_show": "ところで お客はん\\n 他に 洗うもんは ありまっか？\\n",
+   "en": "By the way, customer,\\n is there anything else to wash?"
+  },
+  {
+   "unit_id": "u_f8a333bad6b7",
+   "class": "dialogue",
+   "jp": "そうでっか{1A}また利用したってや{1B}\\n{1A}おおきに{1A}ありがとう{1B}\\n{1A}",
+   "jp_show": "そうでっか また利用したってや \\n おおきに ありがとう \\n",
+   "en": "Is that so? Come use us again.\\n Thank you kindly."
+  },
+  {
+   "unit_id": "u_29a9c26e70f5",
+   "class": "dialogue",
+   "jp": "えらいすんまへん\\n{1A}そちらの品物は{1A}紙なんで\\n{1A}洗えまへんのや",
+   "jp_show": "えらいすんまへん\\n そちらの品物は 紙なんで\\n 洗えまへんのや",
+   "en": "Sorry, but that item's\\n paper, so we can't wash it."
+  },
+  {
+   "unit_id": "u_2192701697ef",
+   "class": "dialogue",
+   "jp": "えらいすんまへん\\n{1A}泥でできた品物は\\n{1A}こわれてまうんで{1A}あらえまへん",
+   "jp_show": "えらいすんまへん\\n 泥でできた品物は\\n こわれてまうんで あらえまへん",
+   "en": "I'm terribly sorry.\\n Items made of mud\\n would break, so we can't wash them."
+  },
+  {
+   "unit_id": "u_8303765cb28f",
+   "class": "dialogue",
+   "jp": "えらいすんまへん\\n{1A}それだけ{1A}目の細かい砂は\\n{1A}洗えまへんのや",
+   "jp_show": "えらいすんまへん\\n それだけ 目の細かい砂は\\n 洗えまへんのや",
+   "en": "I'm terribly sorry.\\n Sand that fine\\n can't be washed."
+  },
+  {
+   "unit_id": "u_fc464bae38fc",
+   "class": "dialogue",
+   "jp": "お客はん\\n{1A}なんぼわてでも\\n{1A}液体は{1A}洗えまへん",
+   "jp_show": "お客はん\\n なんぼわてでも\\n 液体は 洗えまへん",
+   "en": "Customer,\\n no matter how much you pay,\\n we can't wash liquids."
+  },
+  {
+   "unit_id": "u_1f7854e608d8",
+   "class": "dialogue",
+   "jp": "えらいすんまへん\\n{1A}粉やこけは{1A}道具がないんで\\n{1A}洗えまへんのや",
+   "jp_show": "えらいすんまへん\\n 粉やこけは 道具がないんで\\n 洗えまへんのや",
+   "en": "I'm terribly sorry.\\n We don't have the tools for powder or moss,\\n so we can't wash them."
+  },
+  {
+   "unit_id": "u_b66e3ffa235a",
+   "class": "dialogue",
+   "jp": "すんまへん{1A}お客はん\\n{1A}呪われた品物には\\n{1A}さわりとうないんですわ",
+   "jp_show": "すんまへん お客はん\\n 呪われた品物には\\n さわりとうないんですわ",
+   "en": "Sorry, customer.\\n I don't want to touch\\n cursed items."
+  },
+  {
+   "unit_id": "u_65059065c4c5",
+   "class": "dialogue",
+   "jp": "おおきに{1B}{1A}ところで\\n{1A}他に{1A}洗うもんは{1A}ありまっか？\\n{1A}",
+   "jp_show": "おおきに ところで\\n 他に 洗うもんは ありまっか？\\n",
+   "en": "Thank you kindly. By the way,\\n is there anything else to wash?"
+  },
+  {
+   "unit_id": "u_46b25b2515c2",
+   "class": "dialogue",
+   "jp": "＠·11·でっか？\\n{1A}ほな{1A}急いで洗ってきますよって\\n{1A}そこで{1A}待っとってや{1B}",
+   "jp_show": "@[11]でっか？\\n ほな 急いで洗ってきますよって\\n そこで 待っとってや",
+   "en": "@[11], is it?\\n Then I'll hurry and wash it,\\n so wait right there."
+  },
+  {
+   "unit_id": "u_943d15a51765",
+   "class": "dialogue",
+   "jp": "お客はん{1A}なんぼなんでも\\n{1A}お金持ってなきゃ{1A}あきまへんな\\n{1A}また{1A}来たってやあ{1B}",
+   "jp_show": "お客はん なんぼなんでも\\n お金持ってなきゃ あきまへんな\\n また 来たってやあ",
+   "en": "Customer, no matter what,\\n you can't do without money.\\n Come again."
+  },
+  {
+   "unit_id": "u_a1b1fb932c03",
+   "class": "dialogue",
+   "jp": "お客はん{1A}えらい待たせて\\n{1A}すんまへんでしたな{1B}\\n{1A}えらい{1A}汚れとりましたでえ\\n{1E}ほな{1A}ピーカピカになった\\n{1A}＠·11·を{1A}返すよって\\n{1A}·11··10·ゴールドいただきまひょか{1B}\\n＠·10·は{1A}きれいになった\\n＠·11·を{1A}受け取り\\n·11··10·ゴールドを{1A}支払った{1B}",
+   "jp_show": "お客はん えらい待たせて\\n すんまへんでしたな \\n えらい 汚れとりましたでえ\\n{1E}ほな ピーカピカになった\\n @[11]を 返すよって\\n [11][10]ゴールドいただきまひょか \\n@[10]は きれいになった\\n@[11]を 受け取り\\n[11][10]ゴールドを 支払った",
+   "en": "Customer, I'm so sorry\\n to have kept you waiting.\\n It was awfully dirty.\\n{1E}Well then, here's your @[11],\\n now sparkling clean.\\n That'll be [11][10] gold.\\n@[10] received the clean\\n@[11]\\nand paid [11][10] gold."
+  },
+  {
+   "unit_id": "u_6db2ebb97d9f",
+   "class": "markerless-plain",
+   "jp": "なんと{1A}おどろいたことに\\n＠·11·は{1A}洗ってみたら\\n本当は{1A}＠·12·だった",
+   "jp_show": "なんと おどろいたことに\\n@[11]は 洗ってみたら\\n本当は @[12]だった",
+   "en": "To my surprise,\\n when @[11] was washed,\\n it was really @[12]."
+  },
+  {
+   "unit_id": "u_9cae630462d9",
+   "class": "dialogue",
+   "jp": "うちの{1A}お父ちゃん\\n{1A}新商売とかいうて{1A}はじめたけど\\n{1A}水が汚れてちゃ{1A}しょうもないわ{1B}",
+   "jp_show": "うちの お父ちゃん\\n 新商売とかいうて はじめたけど\\n 水が汚れてちゃ しょうもないわ",
+   "en": "My dad started what he calls\\n a new business, but with the water\\n polluted, it's no use at all."
+  }
+ ]
+}

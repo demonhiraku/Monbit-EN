@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw197_b115_bank_090",
+ "fingerprint": "e0837f182813744a",
+ "units": {
+  "u_ed083fbbb183": {
+   "old": "Whoa! You sure got guts, you do. \\nYou really gathered up those pearls, you did.",
+   "new": "Whoa! You've got guts. \\nYou sure gathered those pearls, you did.",
+   "round": 1
+  },
+  "u_5ffac216a2dc": {
+   "old": "Seeing the King so grief-stricken \\naches our hearts too... \\nIsn't there something we can do?",
+   "new": "Seeing the King so grief-stricken \\naches our hearts too... \\nCan't we do something?",
+   "round": 1
+  },
+  "u_246444e24f9b": {
+   "old": "The King keeps going on about the Purple Pearl and all that, but who could possibly bring it back, eh?",
+   "new": "The King goes on about the Purple Pearl and all that, but who could bring it, eh?",
+   "round": 2
+  },
+  "u_849736405f73": {
+   "old": "I'd like to take one with true courage like you as the Princess's groom... but I won't ask the impossible. Travel well.",
+   "new": "I'd want a truly brave one like you as the Princess's groom... but I won't force it. Travel well.",
+   "round": 2
+  },
+  "u_ae3e772c0d6f": {
+   "old": "A girl with courage, strength, \\nand kindness like yours is rare. \\nYou're just like the Monbit.",
+   "new": "A girl with courage, strength, \\nand kindness like you is rare. \\nJust like the Monbit.",
+   "round": "fix"
+  },
+  "u_b7ad0018f68a": {
+   "old": "I'm so glad, truly. \\nBut if the evil one comes again... \\nOh no, I don't want that. It won't happen, right?",
+   "new": "I'm truly glad!\\nBut if the evil one comes...\\nNo, it won't happen, right?",
+   "round": 2
+  },
+  "u_0710e5fe433a": {
+   "old": "Never again will the evil one \\nenter this castle. \\nWe'll show you what us soldiers can do.",
+   "new": "The evil one won't\\nenter this castle again.\\nWe soldiers will show you our might.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

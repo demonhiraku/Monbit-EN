@@ -1,0 +1,225 @@
+{
+ "batch_id": "b072_bank_054",
+ "scene": "bank_054",
+ "prev": [
+  {
+   "unit_id": "u_783f91bcdf1d",
+   "jp": "困っちまったよ\\n 火山の噴火の時によお\\n おっきな地割れが できてよ\\n{1E}おかげで うちらの村は\\n 南北まっぷたつよ \\n どーすんべな まったくよお"
+  },
+  {
+   "unit_id": "u_bc3f954e798e",
+   "jp": "私の名は ナーナです\\n ああ 夢の王子さまにそっくりの\\n @Mさまが 忘れられないわ…"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_9492a40a2632",
+   "jp": "この病気は ドラゴンの成長期に\\n かかりやすいのじゃ\\n \\n{1E}通常よりも 早い成長のため\\n 体が 耐えられなかったのじゃろう\\n この病気を治すには\\n{1E}ドラシンの草を 与えることじゃ\\n そうすれば ドラゴンの体も\\n 成長の早さに 慣れるはずじゃ\\n{1E}ドラシンの草は 村の北にある\\n 毒の沼の島にだけ 生えているとか\\n 見つけるのは 大変かも知れぬが…\\n{1E}長い時間 ほっといては大変じゃ\\n ひとつ 急いでドラシンの草を… \\n おっと じゃがその前に\\n{1E}[11]人で行くには 危険が多いゆえ\\n 必ず 右のまじない師に\\n まじないを頼んで ゆかれよ"
+  },
+  {
+   "unit_id": "u_48b7555e930f",
+   "jp": "トモホンが仲間になったのなら\\n 一安心じゃ\\n \\n{1E}ドラシンの草は 毒の沼の島じゃ\\n ドラゴンのため\\n いや 仲間のために 急ぐのじゃ"
+  }
+ ],
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 邪帝ギール = Gheel; ドラシンの草 = Drashin Herb (short: Drashin); 鉄の盾 = Iron Shield (short: IronSH); ナーナ = Naana; トモホン = Tomohon",
+ "rows": [
+  {
+   "unit_id": "u_3feb4ee86d78",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=80;lines<=6",
+   "jp": "ま{1A}まあ{1B}{1A}夢のようですわ{1B}\\n{1A}＠Ｍさん{1B}{1A}よく会いに…\\n{1A}ナーナ{1A}うれしいっ{1B}{1A}チュッ{1B}\\n＠Ｍは\\n少し{1A}元気が出たような気がした{1B}\\n{1A}",
+   "jp_show": "ま まあ 夢のようですわ \\n @Mさん よく会いに…\\n ナーナ うれしいっ チュッ \\n@Mは\\n少し 元気が出たような気がした \\n",
+   "legacy_len": 111
+  },
+  {
+   "unit_id": "u_28f276f20e5a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "ナーナは{1A}いつも{1A}いつまでも\\n{1A}＠Ｍさんの{1A}無事を祈ってます\\n{1A}また会えたら{1A}うれしいな{1B}",
+   "jp_show": "ナーナは いつも いつまでも\\n @Mさんの 無事を祈ってます\\n また会えたら うれしいな",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_0b20e6828ed9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "ええっ{1B}？{1A}うそおっ…\\n{1A}あなた{1A}私の夢に出てくる\\n{1A}すてきな王子さまに{1A}そっくり{1B}",
+   "jp_show": "ええっ ？ うそおっ…\\n あなた 私の夢に出てくる\\n すてきな王子さまに そっくり",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_f4db0c0cc201",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=146;lines<=1",
+   "jp": "あ…{1A}ごめんなさい{1A}私ナーナです\\n{1A}それにしても{1A}びっくりだわぁ\\n{1A}夢じゃないのね{1A}ドキドキ…\\n{1E}見れば{1A}旅のお方のようですが\\n{1A}ああ{1A}どうしよう…{1A}ドキドキ…\\n{1A}また会えたら{1A}うれしいなっ{1B}\\n{1E}私の名は{1A}ナーナ\\n{1A}忘れないでね\\n{1A}旅のご無事を{1A}祈ってるわ{1B}",
+   "jp_show": "あ… ごめんなさい 私ナーナです\\n それにしても びっくりだわぁ\\n 夢じゃないのね ドキドキ…\\n{1E}見れば 旅のお方のようですが\\n ああ どうしよう… ドキドキ…\\n また会えたら うれしいなっ \\n{1E}私の名は ナーナ\\n 忘れないでね\\n 旅のご無事を 祈ってるわ",
+   "legacy_len": 216
+  },
+  {
+   "unit_id": "u_27f911dfacb6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=98;lines<=6",
+   "jp": "邪悪なやつらが{1A}入って来れんよう\\n{1A}村に{1A}がっちり囲いを作ったのさ{1B}\\n{1A}どうだい{1A}カッコイーだろ{1B}\\n{1E}……おんや？\\n{1A}うけていただけないと\\n{1A}わし{1A}とっても悲しいんですけど…",
+   "jp_show": "邪悪なやつらが 入って来れんよう\\n 村に がっちり囲いを作ったのさ \\n どうだい カッコイーだろ \\n{1E}……おんや？\\n うけていただけないと\\n わし とっても悲しいんですけど…",
+   "legacy_len": 152
+  },
+  {
+   "unit_id": "u_1466530e6aa3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=2",
+   "jp": "この村に{1A}橋がかかったのは\\n{1A}＠Ｍさん達のおかげですわ{1B}",
+   "jp_show": "この村に 橋がかかったのは\\n @Mさん達のおかげですわ",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_fceac7010fa2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "おお{1A}あなた達が{1A}邪王バーブを{1B}\\n{1A}なんと{1A}たのもしいお方達だ{1B}\\n{1A}しかし{1A}旅にゆだんは禁物ですぞ",
+   "jp_show": "おお あなた達が 邪王バーブを \\n なんと たのもしいお方達だ \\n しかし 旅にゆだんは禁物ですぞ",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_4f24949bb97b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "邪帝ギールには{1A}すごい部下が\\n{1A}たくさんいると{1A}聞いてますからな\\n{1A}くれぐれも{1A}お気をつけて{1B}",
+   "jp_show": "邪帝ギールには すごい部下が\\n たくさんいると 聞いてますからな\\n くれぐれも お気をつけて",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_d911c9422ae6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=1",
+   "jp": "外には{1A}ギールの軍団がうようよ{1B}\\n{1A}しかも奴ら{1A}合体して強くなるし\\n{1A}そんなのが相手じゃ{1A}かなわんよ{1B}",
+   "jp_show": "外には ギールの軍団がうようよ \\n しかも奴ら 合体して強くなるし\\n そんなのが相手じゃ かなわんよ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_92b1629b5760",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "と{1A}防御力が\\n·11··17·ポイントあがる",
+   "jp_show": "と 防御力が\\n[11][17]ポイントあがる",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_222cd4976e8a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "鉄の盾（てつのたて）\\n装備すると{1A}防御力が\\n·12··17·ポイントあがる",
+   "jp_show": "鉄の盾（てつのたて）\\n装備すると 防御力が\\n[12][17]ポイントあがる",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_394769249cc4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "シーアランドはね\\n{1A}とっても{1A}水のきれいなお国なのよ\\n{1A}いつまでも{1A}汚れないで欲しいな{1B}",
+   "jp_show": "シーアランドはね\\n とっても 水のきれいなお国なのよ\\n いつまでも 汚れないで欲しいな",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_8eaafcd92de5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=102;lines<=1",
+   "jp": "シーアランドってね\\n{1A}とっても水のきれいな{1A}お国なのに\\n{1A}すっかり汚れてしまって……\\n{1E}やっぱり{1A}邪帝ギールとその軍団が\\n{1A}こういうことを{1A}したみたいなの\\n{1A}ほんとに悪い奴らよねっ{1B}",
+   "jp_show": "シーアランドってね\\n とっても水のきれいな お国なのに\\n すっかり汚れてしまって……\\n{1E}やっぱり 邪帝ギールとその軍団が\\n こういうことを したみたいなの\\n ほんとに悪い奴らよねっ",
+   "legacy_len": 122
+  },
+  {
+   "unit_id": "u_6983576fe4e4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=100;lines<=1",
+   "jp": "よかったですな{1A}薬がみつかって{1B}\\n{1A}せっ者は{1A}ここに残りますわい\\n{1A}\\n{1E}思うに{1A}おぬしには{1A}せっ者に無い\\n{1A}勇気と能力が{1A}おありのようじゃ\\n{1A}きっと{1A}旅の目的を果たされよ{1B}",
+   "jp_show": "よかったですな 薬がみつかって \\n せっ者は ここに残りますわい\\n \\n{1E}思うに おぬしには せっ者に無い\\n 勇気と能力が おありのようじゃ\\n きっと 旅の目的を果たされよ",
+   "legacy_len": 149
+  },
+  {
+   "unit_id": "u_97eb3e56d0f5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "や{1A}これはこれは{1A}お嬢さん{1B}\\n{1A}せっ者{1A}トモホンと申します\\n{1A}旅をなさるとは{1A}勇気がありますな",
+   "jp_show": "や これはこれは お嬢さん \\n せっ者 トモホンと申します\\n 旅をなさるとは 勇気がありますな",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_c0ffcabbd0d2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "や{1A}これは＠Ｍどの{1B}\\n{1A}元気でなによりですな{1A}ハハハ\\n{1A}風の便りに{1A}活躍を聞いとりますぞ",
+   "jp_show": "や これは@Mどの \\n 元気でなによりですな ハハハ\\n 風の便りに 活躍を聞いとりますぞ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_3444916068b5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "＠Ｍどのは{1A}どうされました？\\n{1A}ドラゴンがいっしょとはいえ\\n{1A}お嬢さんお·11·人では{1A}たいへんじゃ",
+   "jp_show": "@Mどのは どうされました？\\n ドラゴンがいっしょとはいえ\\n お嬢さんお[11]人では たいへんじゃ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_06128d7bac2a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "＠Ｍどのは{1A}どうされました？\\n{1A}しかもドラゴンすら{1A}いないとは…\\n{1A}お嬢さん·11·人では危険すぎますぞ{1B}",
+   "jp_show": "@Mどのは どうされました？\\n しかもドラゴンすら いないとは…\\n お嬢さん[11]人では危険すぎますぞ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_1397a5fa28a6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=1",
+   "jp": "＠Ｍどのの勇気と愛情{1A}そして\\n{1A}ドラゴンの持つ力を合わせれば\\n{1A}必ずや{1A}ギールを倒せますじゃ{1B}",
+   "jp_show": "@Mどのの勇気と愛情 そして\\n ドラゴンの持つ力を合わせれば\\n 必ずや ギールを倒せますじゃ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_d0f1deff5c76",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "おお{1A}たいへんでしたじゃろう{1B}\\n{1A}よく{1A}ドラシンの草を……\\n{1A}これで{1A}ドラゴンは助かりますぞ{1B}",
+   "jp_show": "おお たいへんでしたじゃろう \\n よく ドラシンの草を……\\n これで ドラゴンは助かりますぞ",
+   "legacy_len": 88
+  },
+  {
+   "unit_id": "u_867c3362616d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=59",
+   "jp": "長老は\\nドラシンの草を\\n＠Ｄに与えた{1B}\\n＠Ｄの病気が{1A}治った{1B}\\n＠Ｄは元気になった{1B}\\n{1A}",
+   "jp_show": "長老は\\nドラシンの草を\\n@Dに与えた \\n@Dの病気が 治った \\n@Dは元気になった \\n",
+   "legacy_len": 88
+  },
+  {
+   "unit_id": "u_f08174e28ba3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "こ{1A}これは…{1B}{1A}たいへんじゃ{1B}\\n{1A}その昔より伝えられる\\n{1A}ドラゴン特有の{1A}病気の症状じゃ",
+   "jp_show": "こ これは… たいへんじゃ \\n その昔より伝えられる\\n ドラゴン特有の 病気の症状じゃ",
+   "legacy_len": 57
+  }
+ ]
+}

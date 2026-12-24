@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw320_b183_bank_141",
+ "fingerprint": "88704cb3f5f35cde",
+ "units": {
+  "u_b7cfca7874f1": {
+   "old": "Wait! Who goes there?\\n \\n",
+   "new": "Wait! Who's there?\\n \\n",
+   "round": 1
+  },
+  "u_9e27f5dae355": {
+   "old": "Ooh... It's a miracle, truly.\\n To meet you like this... sob sob\\n I am so very happy.",
+   "new": "Ooh... It's a miracle, truly.\\n To meet you like this... sob sob\\n I'm so happy.",
+   "round": 1
+  },
+  "u_1d94d08df867": {
+   "old": "madomi muBumiBumiBumi[10]",
+   "new": "madomi muBumi[10]",
+   "round": 2
+  },
+  "u_875729021c88": {
+   "old": "Hey, wait!\\n Who goes there?\\n \\n{1E}This is a shrine\\n tied to the Monbit.\\n No suspicious ones may pass.\\n{1E}Oh? Ooooh-\\n Th-the Great Priest! The Princess!\\n A-and a dragon...\\n{1E}Forgive me, I did not know...\\n This shrine hides\\n the Monbit's secret treasure.\\n{1E}Please,\\n go on through.\\n",
+   "new": "Hey, wait!\\n Who are you?\\n \\n{1E}This shrine belongs\\n to the Monbit.\\n No suspicious ones may pass.\\n{1E}Oh? Ooooh-\\n Th-the Great Priest! The Princess!\\n A-and a dragon...\\n{1E}Forgive me, I didn't know...\\n This shrine hides\\n the Monbit's secret treasure.\\n{1E}Please,\\n go through.\\n",
+   "round": 2
+  },
+  "u_d2f7dda39d6e": {
+   "old": "@[10] used Psi.\\n \\nThen...\\nStrangely, the letters on the stone tablet rose to the surface.\\nO visitor, this shrine is the royal shrine of the great and sacred Monbit.\\nThose with impure hearts are forbidden to enter.\\nNor is it a place for those who have died and become souls.\\nThose who lived with courage and a righteous heart, if they are kin to Monbit, the door of the shrine shall be opened to them.",
+   "new": "@[10] used Psi.\\n \\nThen...\\nOddly, the stone tablet's letters appeared.\\nVisitor, this shrine is the royal shrine of great, sacred Monbit.\\nImpure hearts may not enter.\\nNor is it for those who died and became souls.\\nThose who lived with courage and a righteous heart, if kin to Monbit, shall see its door opened.",
+   "round": 2
+  },
+  "u_b2de991dbe06": {
+   "old": "The power of the Great Priest's Sword\\n is just as written on the stone tablet.\\n \\n{1E}The Great Priest's Sword\\n can be wielded by none\\n but the Great Priest @M alone.\\n{1E}Join the dragon's power with the sword's power,\\n and surely destroy the Evil Emperor Gheel\\n and his army.\\n{1E}Please, for the people's sake,\\n restore the peaceful world\\n of the Monbit.",
+   "new": "The PriestSW's power\\nis just as the stone tablet says.\\n{1E}No one but the Great Priest @M\\ncan wield PriestSW.\\n{1E}Join the dragon's power with the sword's,\\nand surely destroy Evil Emperor Gheel\\nand his army.\\n{1E}Please, for the people,\\nbring back the peaceful world\\nof the Monbit.",
+   "round": 2
+  },
+  "u_f2873a7043b6": {
+   "old": "This is Stoke's shrine.\\n No suspicious folk\\n pass here.\\n{1E}Wh-? You are...\\n the Great Priest of the Monbit, and... and\\n the Princess, and even a dragon!\\n{1E}We once served\\n the Monbit royal family.\\n We have guarded this shrine.\\n{1E}To think we would meet you like this...\\n never even in our dreams...\\n Come, please pass through.",
+   "new": "This is Stoke's shrine.\\nNo idle folk\\nmay pass.\\n{1E}Wh-? You are...\\nthe Monbit Great Priest, and... and\\nthe Princess, and even a dragon!\\n{1E}We served\\nthe Monbit royal house.\\nWe guarded this shrine.\\n{1E}To meet you here...\\nnot even in my dreams...\\nNow, please pass through.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_927342d941fb": {
+   "old": "Now, go down these stairs,\\n and open the door sealing the Great Priest's Sword\\n with the Royal Seal.",
+   "draft": "Now go down these stairs and open\\nthe door sealing PriestSW\\nwith RoySeal. (75 characters)",
+   "why": "missing required term(s): 大神官 -> use \"Great Priest\"; still 8 B over slot (encoded 61 > slot 53)",
+   "round": 2
+  }
+ }
+}

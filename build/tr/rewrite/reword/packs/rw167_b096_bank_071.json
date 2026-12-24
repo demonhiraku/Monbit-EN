@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw167_b096_bank_071",
+ "source_batch": "b096_bank_071",
+ "scene": "bank_071",
+ "names": "邪王バーブ = Baab; 鋼鉄の盾 = Steel Shield (short: SteelSH); ベナマスの盾 = Venamas Shield (short: Venamas); 木のボーガン = Wood Bowgun (short: Wood Xbow); セイドン = Seidon",
+ "fingerprint": "2f8aab657c5fa7b9",
+ "rows": [
+  {
+   "unit_id": "u_60b3a9f6342b",
+   "class": "dialogue",
+   "jp": "ほんとか{1A}うそか知らねえけどな\\n{1A}ベナマスの盾てのが{1A}あってな\\n{1A}毒には{1A}めっぽう強いらしいぜ{1B}",
+   "jp_show": "ほんとか うそか知らねえけどな\\n ベナマスの盾てのが あってな\\n 毒には めっぽう強いらしいぜ",
+   "old_en": "I don't know if it's true or not, but there's this thing\\n called the Venamas Shield, and they say it's\\n awfully strong against poison.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "83",
+    "overflow_bytes": "31",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  }
+ ]
+}

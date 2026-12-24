@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw159_b093_bank_071",
+ "source_batch": "b093_bank_071",
+ "scene": "bank_071",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; ブラキール = Brakeel; 邪帝ギール = Gheel; アゼス = Azes; アルマ = Alma; トムス = Tomus; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "30c87605e3b15a2c",
+ "rows": [
+  {
+   "unit_id": "u_c168d24609bb",
+   "class": "dialogue",
+   "jp": "そうだよね{1B}{1A}ぼくたち子どもが\\n{1A}がんばって{1A}もっともっと住みよい\\n{1A}美しく平和な世界を{1A}つくるんだ",
+   "jp_show": "そうだよね ぼくたち子どもが\\n がんばって もっともっと住みよい\\n 美しく平和な世界を つくるんだ",
+   "old_en": "That's right. We kids will do our best\\nand build a better, more beautiful,\\nmore peaceful world to live in.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "70",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_085483b88d2b",
+   "class": "dialogue",
+   "jp": "あんな{1A}邪帝ギールになんか\\n{1A}負けてちゃいけないんだよね{1B}\\n{1A}旅の人も{1A}がんばってね{1B}",
+   "jp_show": "あんな 邪帝ギールになんか\\n 負けてちゃいけないんだよね \\n 旅の人も がんばってね",
+   "old_en": "We can't lose to the likes of Evil Emperor Gheel!\\nTraveler, you do your best too!",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "52",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9bf0a1efdb68",
+   "class": "dialogue",
+   "jp": "困ったなあ{1A}水は汚れてるし\\n{1A}海は死の海だし{1A}こんな世界で\\n{1A}おとなになるまで{1A}生きられるかな",
+   "jp_show": "困ったなあ 水は汚れてるし\\n 海は死の海だし こんな世界で\\n おとなになるまで 生きられるかな",
+   "old_en": "This is bad. The water's polluted,\\nthe sea is a sea of death. Can I even\\nlive to grow up in a world like this?",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "73",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_812040678f70",
+   "class": "dialogue",
+   "jp": "うわーん{1A}うわーん{1B}\\n{1A}みんな{1A}みんな{1A}影にされたよー{1B}\\n{1A}ブラキールに{1A}影にされちゃったー",
+   "jp_show": "うわーん うわーん \\n みんな みんな 影にされたよー \\n ブラキールに 影にされちゃったー",
+   "old_en": "Waaah! Waaah!\\nEveryone, everyone got turned into shadows!\\nBrakeel turned them into shadows!",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "65",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_49d3e92c4508",
+   "class": "dialogue",
+   "jp": "洗い物屋さんに{1A}行ってみました？\\n{1A}汚れた品物も{1A}れきいになって\\n{1A}見ちがえるように{1A}なるそうよ{1B}",
+   "jp_show": "洗い物屋さんに 行ってみました？\\n 汚れた品物も れきいになって\\n 見ちがえるように なるそうよ",
+   "old_en": "Have you tried the cleaning shop? They say\\ndirty goods become history and look brand new.",
+   "constraints": "max_slot=57;lines<=1",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "58",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1d14146432b1",
+   "class": "dialogue",
+   "jp": "いやいやいやいやいや{1B}\\n{1A}なんでも{1A}トムスの村じゃ\\n{1A}また{1A}漁をはじめたそうだね{1B}",
+   "jp_show": "いやいやいやいやいや \\n なんでも トムスの村じゃ\\n また 漁をはじめたそうだね",
+   "old_en": "Oh, no, no, no, no, no.\\nI hear they've started fishing again\\nin Tomus's village.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "49",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6568d0be615b",
+   "class": "dialogue",
+   "jp": "いやいやいやいやいや{1B}\\n{1A}ひどい目に{1A}会っちまったなー{1B}\\n{1A}ブラキールには{1A}まいったよ{1B}",
+   "jp_show": "いやいやいやいやいや \\n ひどい目に 会っちまったなー \\n ブラキールには まいったよ",
+   "old_en": "Oh, no, no, no, no, no.\\nWhat a terrible time you had.\\nBrakeel is too much for me.",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "51",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1852d34f3d80",
+   "class": "dialogue",
+   "jp": "長老さまはね\\n{1A}町の北{1A}左はしの家に\\n{1A}住んでいるんだぜ{1B}",
+   "jp_show": "長老さまはね\\n 町の北 左はしの家に\\n 住んでいるんだぜ",
+   "old_en": "The elder lives in the house\\nat the far left end of town's north side.",
+   "constraints": "max_slot=36;lines<=1",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "44",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=1"
+   }
+  }
+ ]
+}

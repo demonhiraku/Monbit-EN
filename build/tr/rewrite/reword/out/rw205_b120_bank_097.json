@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw205_b120_bank_097",
+ "fingerprint": "267ad0cbdb5018f7",
+ "units": {
+  "u_677c346cd8f5": {
+   "old": "Be careful on your sea adventures, you hear. \\n Since long ago, people have gone and drowned, \\n or been unable to get back from the islands.",
+   "new": "Mind the sea, you hear. \\n Long ago, some drowned, \\n or got stuck on islands.",
+   "round": 2
+  },
+  "u_4772d1238e31": {
+   "old": "The ones who've met with terrible trouble never come back, you know. \\n You'd best stop by the item shop.",
+   "new": "Those who meet awful trouble never return,\\n you know.\\n Stop by the item shop.",
+   "round": 2
+  },
+  "u_ba8b1e45032f": {
+   "old": "Tch, what a shame. \\n And I could have made the dragon even stronger for you... what a waste.",
+   "new": "Tch, what a waste.\\nI could've made the dragon\\nstronger for you...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

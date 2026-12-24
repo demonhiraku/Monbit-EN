@@ -1,0 +1,264 @@
+{
+"allow_write": true,
+"steps": [
+{
+"op": "boot",
+"media": "build/monbit_disc.cue",
+"bios": "build/vendor/stocksys/syscard3.pce"
+},
+{
+"op": "load_state",
+"file": "build/chestdialoguebreak.state"
+},
+{
+"op": "write",
+"area": "cdram",
+"offset": "0xB191",
+"bytes": "0d4f6e6c79204772656174205072696573742063616e2072616973652e0d6166746572203138380d4f6e6c79204772656174205072696573742063616e2072616973652c0d6166746572203138390d656e641e"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "input",
+"macro": [
+{
+"tap": "i"
+}
+]
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r0_0.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r0_1.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r0_2.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r0_3.png"
+},
+{
+"op": "input",
+"macro": [
+{
+"tap": "i"
+}
+]
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r1_0.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r1_1.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r1_2.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r1_3.png"
+},
+{
+"op": "input",
+"macro": [
+{
+"tap": "i"
+}
+]
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r2_0.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r2_1.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r2_2.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r2_3.png"
+},
+{
+"op": "input",
+"macro": [
+{
+"tap": "i"
+}
+]
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r3_0.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r3_1.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r3_2.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r3_3.png"
+},
+{
+"op": "input",
+"macro": [
+{
+"tap": "i"
+}
+]
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r4_0.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r4_1.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r4_2.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r4_3.png"
+},
+{
+"op": "input",
+"macro": [
+{
+"tap": "i"
+}
+]
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r5_0.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r5_1.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r5_2.png"
+},
+{
+"op": "frames",
+"n": 30
+},
+{
+"op": "screenshot",
+"save": "r5_3.png"
+}
+]
+}

@@ -1,0 +1,225 @@
+{
+ "batch_id": "b004_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_74677a13b44b",
+   "jp": "@[12]のＭＰが @[13]回復した"
+  },
+  {
+   "unit_id": "u_3421c1389bbe",
+   "jp": "@[12]は 復活した"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_be7e33cb9bbb",
+   "jp": "モンビットの印の輪に はめこまれた\\nアメリの印は 大自然の温もりで\\nオレンジ色の 輝きにみちた"
+  },
+  {
+   "unit_id": "u_80ee67600e4f",
+   "jp": "アメリの印から\\nオレンジ色の光が ほとばしり\\n@Dを 輝きに包んだ"
+  }
+ ],
+ "names": "アメリランド = Amerirand; カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; ベビードラゴン = Baby Dragon; チャイルドドラゴン = Child Dragon; ファイヤードラゴン = Fire Dragon; シードラゴン = Sea Dragon; スカイドラゴン = Sky Dragon; ドーラの実 = Dora Fruit (short: DoraFruit); ドラゴンの卵 = Dragon Egg (short: DragonEgg); 氷のテント = Ice Tent; ミルク = Milk; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_4cab8b6f17e7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=13;lines<=1",
+   "jp": "氷のテントがあらわれた{1B}",
+   "jp_show": "氷のテントがあらわれた",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_dba86e12ba18",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=44",
+   "jp": "なんと{1B}{1A}＠·10·は\\n頭を打った{1A}ショックで\\nその使い方を{1A}忘れてしまっている",
+   "jp_show": "なんと @[10]は\\n頭を打った ショックで\\nその使い方を 忘れてしまっている",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_bdf577645470",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=14",
+   "jp": "ロゾミグ今は{1A}つかえない",
+   "jp_show": "ロゾミグ今は つかえない",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_3be05278e02c",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=10",
+   "jp": "今は{1A}つかえない{1B}",
+   "jp_show": "今は つかえない",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_2a14e5ced901",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "ここで{1A}見ることはできない",
+   "jp_show": "ここで 見ることはできない",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_2a7f7c36c2f0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "モンビットの輪を手に入れていない",
+   "jp_show": "モンビットの輪を手に入れていない",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_9a6b9743df4e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=32",
+   "jp": "印には{1A}古い文字がきざまれています\\nどれを{1A}見ますか？",
+   "jp_show": "印には 古い文字がきざまれています\\nどれを 見ますか？",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_d3e1cd7e2d18",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=159",
+   "jp": "この輪は{1A}モンビットの大神官の証\\nモンビットの印を{1A}おさめる輪なり\\n·15·大陸の象徴たる{1A}·15·つの印をもって\\nモンビットの印は{1A}成されるものなり\\n印の力は{1A}ドラゴンを導くものなり\\n大神官の血をひきし者\\n印の輪を持つとき{1A}それに呼応して\\n北のほこらの{1A}扉は開かれよう",
+   "jp_show": "この輪は モンビットの大神官の証\\nモンビットの印を おさめる輪なり\\n[15]大陸の象徴たる [15]つの印をもって\\nモンビットの印は 成されるものなり\\n印の力は ドラゴンを導くものなり\\n大神官の血をひきし者\\n印の輪を持つとき それに呼応して\\n北のほこらの 扉は開かれよう",
+   "legacy_len": 264
+  },
+  {
+   "unit_id": "u_3a815c677d54",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=99",
+   "jp": "ユーアの印は{1A}ユーアランドの象徴\\n天の恵たる{1A}光を守る神を\\nあらわすものなり\\nユーアの印の力を{1A}祭だんにて使う時\\nドラゴンの卵は割れ{1A}その姿を\\n地上に現わそう",
+   "jp_show": "ユーアの印は ユーアランドの象徴\\n天の恵たる 光を守る神を\\nあらわすものなり\\nユーアの印の力を 祭だんにて使う時\\nドラゴンの卵は割れ その姿を\\n地上に現わそう",
+   "legacy_len": 153
+  },
+  {
+   "unit_id": "u_a59d74fd307f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=97",
+   "jp": "カリアの印は{1A}カリアランドの象徴\\n緑の大地を守る神を\\nあらわすものなり\\n大神官が{1A}カリアの印の力を使う時\\nベビードラゴンは{1A}進化し\\nチャイルドドラゴンとなろう",
+   "jp_show": "カリアの印は カリアランドの象徴\\n緑の大地を守る神を\\nあらわすものなり\\n大神官が カリアの印の力を使う時\\nベビードラゴンは 進化し\\nチャイルドドラゴンとなろう",
+   "legacy_len": 137
+  },
+  {
+   "unit_id": "u_84ac781eda26",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=97",
+   "jp": "シーアの印は{1A}シーアランドの象徴\\n清らかなる水を守る神を\\nあらわすものなり\\n大神官が{1A}シーアの印の力を使う時\\nチャイルドドラゴンは{1A}進化し\\nシードラゴンとなろう",
+   "jp_show": "シーアの印は シーアランドの象徴\\n清らかなる水を守る神を\\nあらわすものなり\\n大神官が シーアの印の力を使う時\\nチャイルドドラゴンは 進化し\\nシードラゴンとなろう",
+   "legacy_len": 157
+  },
+  {
+   "unit_id": "u_97a4776cfd1f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=100",
+   "jp": "アメリの印は{1A}アメリランドの象徴\\n大自然の温もりを守る神を\\nあらわすものなり\\n大神官が{1A}アメリの印の力を使う時\\nシードラゴンは{1A}進化し\\nファイヤードラゴンとなろう",
+   "jp_show": "アメリの印は アメリランドの象徴\\n大自然の温もりを守る神を\\nあらわすものなり\\n大神官が アメリの印の力を使う時\\nシードラゴンは 進化し\\nファイヤードラゴンとなろう",
+   "legacy_len": 159
+  },
+  {
+   "unit_id": "u_1397f5050578",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=55",
+   "jp": "む官が{1A}オースの印の力を使う時\\nファイヤードラゴンは{1A}進化し\\n大なる{1A}スカイドラゴンとなろう{1B}",
+   "jp_show": "む官が オースの印の力を使う時\\nファイヤードラゴンは 進化し\\n大なる スカイドラゴンとなろう",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_8e441f169674",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "＠Ｍはモンビットの印を使った",
+   "jp_show": "@Mはモンビットの印を使った",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_aaeb8922b63e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "しかし{1A}なにもおこらなかった",
+   "jp_show": "しかし なにもおこらなかった",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_dc99321fd867",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=30",
+   "jp": "＠Ｍは\\nモンビットの印の輪を\\n天高く{1A}かかげた",
+   "jp_show": "@Mは\\nモンビットの印の輪を\\n天高く かかげた",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_371f737463ae",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=53",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nカリアの印は{1A}大地の恵みたる\\n緑色の{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nカリアの印は 大地の恵みたる\\n緑色の 輝きにみちた",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_805d10bb2d94",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=39",
+   "jp": "カリアの印から\\n緑色の光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "カリアの印から\\n緑色の光が ほとばしり\\n@Dを 輝きに包んだ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_bb0f579aeafe",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=118",
+   "jp": "今{1A}カリアの印の力で\\n＠Ｄは{1A}チャイルドドラゴンに\\n進化した{1B}\\n＠Ｄは{1A}頭の角がのびた{1B}\\n戦うことが{1A}できるようになった{1B}\\n＠Ｄは{1A}ミルクを飲まなくなり\\nドーラの実を{1A}与えることが\\nできるようになった",
+   "jp_show": "今 カリアの印の力で\\n@Dは チャイルドドラゴンに\\n進化した \\n@Dは 頭の角がのびた \\n戦うことが できるようになった \\n@Dは ミルクを飲まなくなり\\nドーラの実を 与えることが\\nできるようになった",
+   "legacy_len": 167
+  },
+  {
+   "unit_id": "u_4eeb11c24920",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=50",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nシーアの印は{1A}清らかなる水の\\n青き{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nシーアの印は 清らかなる水の\\n青き 輝きにみちた",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_9fe744d0d600",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "シーアの印から\\n青き光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "シーアの印から\\n青き光が ほとばしり\\n@Dを 輝きに包んだ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_94447d742b39",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=114",
+   "jp": "今{1A}シーアの印の力で\\n＠Ｄは{1A}シードラゴンに\\n進化した{1B}\\n＠Ｄは{1A}水かきがはえた{1B}\\n＠Ｍたちを乗せて\\n泳ぐことが{1A}できるようになった{1B}\\n＠Ｄの{1A}傷がいえた{1B}\\n＠Ｄの体に{1A}力がみなぎった",
+   "jp_show": "今 シーアの印の力で\\n@Dは シードラゴンに\\n進化した \\n@Dは 水かきがはえた \\n@Mたちを乗せて\\n泳ぐことが できるようになった \\n@Dの 傷がいえた \\n@Dの体に 力がみなぎった",
+   "legacy_len": 156
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw212_b125_bank_101",
+ "source_batch": "b125_bank_101",
+ "scene": "bank_101",
+ "names": "オースランド = Ausland; シーアランド = Sealand; ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; ブーメラン = Boomerang (short: Bmrng); フープの玉 = Hoop Gem; 月のベール = Moon Veil; ムラサキ真珠 = Purple Pearl (short: PurPearl); 星のナイフ = Star Knife (short: StarKnife); 真実の玉 = Truth Orb (short: TrueOrb); エーデン = Eden; ノール = Noor; タリア = Talia; ウルバ = Ulba; モンビット族 = Monbit; トロプ族 = Trop",
+ "fingerprint": "93eb5de27e9ae91f",
+ "rows": [
+  {
+   "unit_id": "u_97af52c57ccd",
+   "class": "dialogue",
+   "jp": "＠Ｍさまを{1A}ご存知ですか？\\n{1A}ここユーアランドの光を\\n{1A}とり戻してくださった方ですのよ{1B}",
+   "jp_show": "@Mさまを ご存知ですか？\\n ここユーアランドの光を\\n とり戻してくださった方ですのよ",
+   "old_en": "Do you know @M?\\nThat person brought the light\\nback to Yourland here, you know.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "56",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_56c3227ce9a8",
+   "class": "dialogue",
+   "jp": "やはり{1A}あのうわさの町は\\n{1A}化け物のつくった{1A}幻だったんだな\\n{1A}オレの友達も{1A}かわいそうに…",
+   "jp_show": "やはり あのうわさの町は\\n 化け物のつくった 幻だったんだな\\n オレの友達も かわいそうに…",
+   "old_en": "So that rumored town was just\\nan illusion made by monsters.\\nMy friend... poor guy...",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "54",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_77d4b969d063",
+   "class": "dialogue",
+   "jp": "オレは{1A}うわさに聞く\\n{1A}どこかの島のすてき町のことなど\\n{1A}とても{1A}信用できないんだよ{1B}",
+   "jp_show": "オレは うわさに聞く\\n どこかの島のすてき町のことなど\\n とても 信用できないんだよ",
+   "old_en": "I just can't believe in some\\nwonderful town on an island\\nthat people talk about.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "53",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6d6b0da35837",
+   "class": "dialogue",
+   "jp": "海のどこかの島に\\n{1A}とてもすばらしい町がある{1A}という\\n{1A}話を{1A}聞いたことはあるかい？\\n{1E}オレは{1A}どうも信用できないんだ\\n{1A}世界中が{1A}ギールのために\\n{1A}ひどい目に{1A}あってるこの時に\\n{1E}そんな{1A}夢のような所が\\n{1A}あるとは{1A}思えないのだよ\\n{1A}オレは{1A}友達にも{1A}言ったんだ\\n{1E}でも{1A}友達は{1A}旅立ってしまった\\n{1A}そして{1A}それっきりなんだよ\\n{1A}ねえ君{1A}旅をしてるんだろ？\\n{1E}だったら{1A}この真実の玉をあげよう\\n{1A}家に代々伝わる{1A}宝なんだけどね\\n{1A}幻を消し{1A}真実を知る玉なんだよ\\n{1E}もしも{1A}うわさの町があったなら\\n{1A}きっと正体を{1A}あばけるはずだよ\\n{1A}さあ{1A}真実の玉を{1A}持ってけよ{1B}",
+   "jp_show": "海のどこかの島に\\n とてもすばらしい町がある という\\n 話を 聞いたことはあるかい？\\n{1E}オレは どうも信用できないんだ\\n 世界中が ギールのために\\n ひどい目に あってるこの時に\\n{1E}そんな 夢のような所が\\n あるとは 思えないのだよ\\n オレは 友達にも 言ったんだ\\n{1E}でも 友達は 旅立ってしまった\\n そして それっきりなんだよ\\n ねえ君 旅をしてるんだろ？\\n{1E}だったら この真実の玉をあげよう\\n 家に代々伝わる 宝なんだけどね\\n 幻を消し 真実を知る玉なんだよ\\n{1E}もしも うわさの町があったなら\\n きっと正体を あばけるはずだよ\\n さあ 真実の玉を 持ってけよ",
+   "old_en": "Have you heard the story of a\\nwonderful town on an island\\nsomewhere in the sea?\\n{1E}I just can't believe it.\\nWith the whole world suffering\\nbecause of Gheel right now,\\n{1E}I can't think such a dreamlike\\nplace could exist.\\nI told my friend that too.\\n{1E}But my friend set out on a journey,\\nand that was the last I heard.\\nHey, you're traveling, aren't you?\\n{1E}Then I'll give you this Truth Orb.\\nIt's a treasure passed down in my\\nfamily for generations.\\nIt dispels illusions and reveals truth.\\n{1E}If that rumored town exists,\\nit should expose its true nature.\\nCome on, take the Truth Orb.",
+   "constraints": "max_slot=327;lines<=1",
+   "fit": {
+    "src": "327",
+    "enc_bytes": "379",
+    "overflow_bytes": "52",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "28",
+    "pages": "12",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=327;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ab20f6b234b1",
+   "class": "dialogue",
+   "jp": "そうか…持っていくといいのに\\n{1A}もし{1A}持っていくなら\\n{1A}いつでも{1A}取りにおいでよ",
+   "jp_show": "そうか…持っていくといいのに\\n もし 持っていくなら\\n いつでも 取りにおいでよ",
+   "old_en": "I see... You should take it.\\nIf you decide to, come get it\\nanytime.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "47",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_53097e787281",
+   "class": "dialogue",
+   "jp": "この大陸には{1A}エローという\\n{1A}悪い奴がいたそうよ{1B}\\n{1A}でもね{1A}勇かんな人がいてね",
+   "jp_show": "この大陸には エローという\\n 悪い奴がいたそうよ \\n でもね 勇かんな人がいてね",
+   "old_en": "On this continent there was\\na bad fellow called Ero.\\nBut there was a brave person.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "53",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_393b7a349781",
+   "class": "dialogue",
+   "jp": "海を東へ{1A}ずっと{1A}ずうっと行くと\\n{1A}オースランドがあるんじゃ{1A}でもの\\n{1A}断崖絶壁の大陸なんだそうじゃ\\n{1E}\\nだもんで{1A}上陸するのはムリじゃと\\n{1A}そんでも{1A}ウルバの村とかは\\n{1A}上陸できるとか{1A}じいが言うとった",
+   "jp_show": "海を東へ ずっと ずうっと行くと\\n オースランドがあるんじゃ でもの\\n 断崖絶壁の大陸なんだそうじゃ\\n{1E}\\nだもんで 上陸するのはムリじゃと\\n そんでも ウルバの村とかは\\n 上陸できるとか じいが言うとった",
+   "old_en": "Go east across the sea, on and on,\\nand there's Ausland, but they say\\nit's a continent of sheer cliffs.\\n{1E}\\nSo you can't land there,\\nbut my grandpa said you can\\nland at places like Ulba village.",
+   "constraints": "max_slot=116;lines<=7",
+   "fit": {
+    "src": "116",
+    "enc_bytes": "124",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=116;jp_lines=7"
+   }
+  },
+  {
+   "unit_id": "u_d830788fd33b",
+   "class": "dialogue",
+   "jp": "オースランドの{1A}湾の中の島では\\n{1A}珍しいムラサキ真珠が\\n{1A}とれることがあるそうよ",
+   "jp_show": "オースランドの 湾の中の島では\\n 珍しいムラサキ真珠が\\n とれることがあるそうよ",
+   "old_en": "On the island in Ausland's bay,\\nthey say rare Purple Pearls\\ncan sometimes be found.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "56",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  }
+ ]
+}

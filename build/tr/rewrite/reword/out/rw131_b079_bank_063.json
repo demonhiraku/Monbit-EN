@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw131_b079_bank_063",
+ "fingerprint": "db101741406fc1ed",
+ "units": {
+  "u_69dd4b96342c": {
+   "old": "There's a village across the river too.\\nPenon village, where the Konda live.",
+   "new": "Across the river lies a village:\\nPenon, where the Konda live.",
+   "round": 2
+  },
+  "u_b83c497076ea": {
+   "old": "Well, well, are you travelers?\\nThen take my advice:\\nalways carry Doctor Grass.\\n{1E}After all, the monsters in this country\\nare said to be terribly poisonous.\\nSo equip yourselves well before you travel.",
+   "new": "Hey there, travelers?\\nSo take my advice:\\nalways carry Doctor Grass.\\n{1E}The monsters here are said\\nto be terribly poisonous.\\nSo gear up well before you travel.",
+   "round": 2
+  },
+  "u_13d5bcdeda3e": {
+   "old": "Well, well, hello, traveler!\\nHow nice of you to come to Yamp village.\\nWe're the Kokuru folk, you see.",
+   "new": "Well, well, hi, traveler!\\nSo you came to Yamp village!\\nWe're Kokuru folk, yes!",
+   "round": 2
+  },
+  "u_faccc34330b0": {
+   "old": "Well, well, travelers!\\nI hear Evil King Baab was defeated.\\nTraveling must be much easier now, eh?",
+   "new": "Hi, travelers!\\nEvil King Baab fell, I hear.\\nTravel's much easier, huh?",
+   "round": 2
+  },
+  "u_929dee12f885": {
+   "old": "To cross the eastern mountains,\\nride the rope basket\\nfrom the hut at their foot.",
+   "new": "To cross eastern peaks,\\nride a rope basket\\nfrom the hut below.",
+   "round": 2
+  },
+  "u_52e2d2371da5": {
+   "old": "Well, well, what a joy!\\nThe river, lake, and sea are clean again.\\nWe can live as we did long ago.",
+   "new": "Hi, hi, what joy!\\nThe river, lake and sea are clean now.\\nWe can live as before.",
+   "round": 2
+  },
+  "u_8d6950dfe550": {
+   "old": "Well, well, it's awful, I tell you.\\nThe river, lake, even the sea are fouled,\\nand it's all Evil King Baab's doing.\\n{1E}Now Evil King Baab has built a grand tower\\non the island in the lake,\\nand fancies himself king of Sealand.\\n{1E}We manage to get by somehow,\\nbut we can't rest easy wondering\\nwhen those evil monsters will attack us.",
+   "new": "Well, well, how awful!\\nThe rivers, lakes, even the sea are fouled\\nby Evil King Baab's doing.\\n{1E}Now Baab built a great tower\\non the lake island\\nand plays Sealand's king.\\n{1E}We live somehow,\\nbut can't relax about\\nwhen those evil monsters attack.",
+   "round": 2
+  },
+  "u_3d2f1878e561": {
+   "old": "Well, well, I'm the village chief.\\nAs you can see, it's a sorry state.\\nEvery drop of water is fouled...\\n{1E}All of it is the curse of Evil King Baab,\\nservant of Evil Emperor Gheel.\\nWhat will become of the world now...",
+   "new": "Hi, I'm the village chief.\\nAs you see, it's a sorry mess.\\nAll water's fouled...\\n{1E}All this is Evil King Baab's curse.\\nBaab serves Evil Emperor Gheel.\\nHow will the world fare now...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

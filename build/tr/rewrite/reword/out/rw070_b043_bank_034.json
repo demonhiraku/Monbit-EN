@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw070_b043_bank_034",
+ "fingerprint": "2b4998f09803eede",
+ "units": {
+  "u_be7abfef139f": {
+   "old": "Customer, you don't have\\n that much money.",
+   "new": "Customer, you lack\\n that much money.",
+   "round": 1
+  },
+  "u_4c14780f6c8d": {
+   "old": "Which one\\n shall we store for you?",
+   "new": "Which one\\n do we store?",
+   "round": 1
+  },
+  "u_1a9c946ebd00": {
+   "old": "@[10], you say?\\n I'm afraid we\\n can't store that.",
+   "new": "@[10], you say?\\n Sorry, we can't\\n store that.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

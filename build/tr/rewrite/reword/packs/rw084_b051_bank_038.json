@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw084_b051_bank_038",
+ "source_batch": "b051_bank_038",
+ "scene": "bank_038",
+ "names": "邪王エロー = Ero; 光のつゆ草 = Dewgrass; ミルク = Milk; ドイル = Doyle; マール = Marl; モンビット族 = Monbit",
+ "fingerprint": "40a8db68648d4bfc",
+ "rows": [
+  {
+   "unit_id": "u_d68c5005d412",
+   "class": "dialogue",
+   "jp": "邪王エローは{1A}光に弱いんだ{1B}\\n{1A}だから光を奪ったんだな\\n{1A}だったら{1A}光のつゆ草が{1A}あれば…\\n{1E}おっと{1A}悪いな{1A}ひとり言だよ\\n{1A}光のつゆ草か？{1A}よくは知らんが\\n{1A}ハスの池のほとりに{1A}あるそうだ{1B}",
+   "jp_show": "邪王エローは 光に弱いんだ \\n だから光を奪ったんだな\\n だったら 光のつゆ草が あれば…\\n{1E}おっと 悪いな ひとり言だよ\\n 光のつゆ草か？ よくは知らんが\\n ハスの池のほとりに あるそうだ",
+   "old_en": "Evil King Ero is weak to light.\\n So he stole it.\\n If we had Dewgrass of Light...\\n{1E}Oops, sorry. Just thinking out loud.\\n Dewgrass of Light? I don't know much,\\n but I hear it grows by Lotus Pond.",
+   "constraints": "max_slot=111;lines<=1",
+   "fit": {
+    "src": "111",
+    "enc_bytes": "131",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=111;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c899849d1088",
+   "class": "dialogue",
+   "jp": "ここは{1A}ドイルの村です",
+   "jp_show": "ここは ドイルの村です",
+   "old_en": "This is Doyle village.",
+   "constraints": "max_slot=12;lines<=1",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "14",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "139",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9a7a8f14a883",
+   "class": "dialogue",
+   "jp": "ここは{1A}ドイルの村です\\n{1A}光に勇気づけられて\\n{1A}こうして{1A}復興できましたの",
+   "jp_show": "ここは ドイルの村です\\n 光に勇気づけられて\\n こうして 復興できましたの",
+   "old_en": "This is Doyle village.\\n Encouraged by the light,\\n we rebuilt it like this.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "46",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ffa4e31b7696",
+   "class": "dialogue",
+   "jp": "ここは{1A}ドイルの村…だったんです\\n{1A}邪王エローのために\\n{1A}こんな{1A}ひどいことに",
+   "jp_show": "ここは ドイルの村…だったんです\\n 邪王エローのために\\n こんな ひどいことに",
+   "old_en": "This was Doyle village...\\n Evil King Ero did this\\n terrible thing to it.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "45",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_024582c5150e",
+   "class": "dialogue",
+   "jp": "ンモ{1A}ンモモォー{1B}",
+   "jp_show": "ンモ ンモモォー",
+   "old_en": "Moo, moo-mooo!",
+   "constraints": "max_slot=9;lines<=1",
+   "fit": {
+    "src": "9",
+    "enc_bytes": "10",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "103",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=9;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_03224a77c3a6",
+   "class": "markerless-plain",
+   "jp": "なんと{1A}牛は\\nミルクを{1A}飲ませてくれた",
+   "jp_show": "なんと 牛は\\nミルクを 飲ませてくれた",
+   "old_en": "Amazingly, the cow\\n let us drink its Milk.",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "29",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  },
+  {
+   "unit_id": "u_2017199eaed1",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは{1A}ミルクを飲んだ{1B}\\nちょっぴり{1A}元気がでた",
+   "jp_show": "@Mは ミルクを飲んだ \\nちょっぴり 元気がでた",
+   "old_en": "@M drank the Milk.\\n Felt a little better.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "31",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_4a5a844f68fa",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは{1A}ミルクを飲んだ{1B}\\nちょっぴり{1A}元気がでた",
+   "jp_show": "@Qは ミルクを飲んだ \\nちょっぴり 元気がでた",
+   "old_en": "@Q drank the Milk.\\n Felt a little better.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "31",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  }
+ ]
+}

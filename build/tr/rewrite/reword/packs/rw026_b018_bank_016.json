@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw026_b018_bank_016",
+ "source_batch": "b018_bank_016",
+ "scene": "bank_016",
+ "names": "アルゴール = Algoll; 邪王バーブ = Baab; バーマ = Bama; ブラキール = Brakeel; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; ゴーザミック = Gozamic; オオツノシシ = Great Boar; ギャダ = Gyada; マグーダ = Maguda; クインアント = Quinant; 邪王レッダ = Redda; スパイの男 = Spy; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "1f8d5e2109819d91",
+ "rows": [
+  {
+   "unit_id": "u_f3826d688284",
+   "class": "dialogue",
+   "jp": "ブフッ{1A}ブホッホホウ{1B}\\n{1A}レッダ強い{1B}{1A}強い{1B}\\n{1A}ギール様{1A}よろこぶ{1B}",
+   "jp_show": "ブフッ ブホッホホウ \\n レッダ強い 強い \\n ギール様 よろこぶ",
+   "old_en": "Bufu, buhohohou! \\n Redda's strong, so strong! \\n Lord Gheel will be pleased!",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "47",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4cb46bf9001c",
+   "class": "dialogue",
+   "jp": "ぐふっ{1A}ぐふふふふっ{1B}\\n{1A}エローよ{1B}{1A}レッダよ{1B}\\n{1A}見たか{1A}わが力を{1B}\\n{1E}ゴミ共めがっ{1B}\\n{1A}消えて{1A}なくなれい{1B}\\n{1A}ぐふっ{1A}ぐふふふふふ",
+   "jp_show": "ぐふっ ぐふふふふっ \\n エローよ レッダよ \\n 見たか わが力を \\n{1E}ゴミ共めがっ \\n 消えて なくなれい \\n ぐふっ ぐふふふふふ",
+   "old_en": "Guh, guhuhuhuhu! \\n Ero, Redda! \\n Did you see my power? \\n{1E}You trash! \\n Vanish and be gone! \\n Guh, guhuhuhuhuhu!",
+   "constraints": "max_slot=72;lines<=1",
+   "fit": {
+    "src": "72",
+    "enc_bytes": "80",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=72;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_eed11089f785",
+   "class": "dialogue",
+   "jp": "むほほほほ\\n{1A}所詮{1A}モンビット族など\\n{1A}われらが敵では{1A}ないわ",
+   "jp_show": "むほほほほ\\n 所詮 モンビット族など\\n われらが敵では ないわ",
+   "old_en": "Muhohohoho! \\n After all, Monbits like you \\n are no match for us!",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "42",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_35f77c1c2dad",
+   "class": "dialogue",
+   "jp": "私こそ\\n{1A}邪王の中の邪王\\n{1A}ブールよ{1B}",
+   "jp_show": "私こそ\\n 邪王の中の邪王\\n ブールよ",
+   "old_en": "I am the Evil King \\n of all Evil Kings, \\n Buul!",
+   "constraints": "max_slot=25;lines<=3",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "30",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6b3026be5b2e",
+   "class": "markerless-plain",
+   "jp": "ギャダを{1A}倒した",
+   "jp_show": "ギャダを 倒した",
+   "old_en": "Defeated Gyada.",
+   "constraints": "max_slot=10",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "13",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "111",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=10"
+   }
+  },
+  {
+   "unit_id": "u_95151ed0006a",
+   "class": "markerless-plain",
+   "jp": "バーマを{1A}倒した",
+   "jp_show": "バーマを 倒した",
+   "old_en": "Defeated Bama.",
+   "constraints": "max_slot=10",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "11",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "103",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=10"
+   }
+  },
+  {
+   "unit_id": "u_892ea1e623a0",
+   "class": "dialogue",
+   "jp": "グワッ{1B}{1A}こ{1A}これは\\n{1A}この力は……まさか\\n{1A}モ{1A}モン…ゲ{1A}ゲホッ{1B}\\nマグーダを{1A}倒した{1B}",
+   "jp_show": "グワッ こ これは\\n この力は……まさか\\n モ モン…ゲ ゲホッ \\nマグーダを 倒した",
+   "old_en": "Gwah! Th-this... \\n This power... no way... \\n M-Mon... g-guh! \\nDefeated Maguda.",
+   "constraints": "max_slot=50;lines<=4",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "53",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "132",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=4"
+   }
+  },
+  {
+   "unit_id": "u_654127cd2c33",
+   "class": "dialogue",
+   "jp": "ブファーッ{1B}{1B}\\n{1A}お{1A}おまえ{1A}つ{1A}強い{1B}\\n{1A}こ{1A}こんな…ブコッ\\n邪王レッダを{1A}倒した{1B}",
+   "jp_show": "ブファーッ \\n お おまえ つ 強い \\n こ こんな…ブコッ\\n邪王レッダを 倒した",
+   "old_en": "Bufaaah! \\n Y-you... s-strong... \\n Th-this... buko! \\nDefeated Evil King Redda.",
+   "constraints": "max_slot=48;lines<=4",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "55",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=4"
+   }
+  }
+ ]
+}

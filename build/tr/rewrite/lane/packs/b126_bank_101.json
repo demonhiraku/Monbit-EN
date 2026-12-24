@@ -1,0 +1,45 @@
+{
+ "batch_id": "b126_bank_101",
+ "scene": "bank_101",
+ "prev": [
+  {
+   "unit_id": "u_c4199cce6b41",
+   "jp": "月のベール（つきのべーる）\\n装備すると 防御力が\\n[12][16]ポイントあがる"
+  },
+  {
+   "unit_id": "u_aec42a438b6e",
+   "jp": "ると 防御力が\\n[12][10]ポイントあがる"
+  }
+ ],
+ "next": [],
+ "names": "ブーメラン = Boomerang (short: Bmrng); 月のベール = Moon Veil; 星のナイフ = Star Knife (short: StarKnife); 木のボーガン = Wood Bowgun (short: Wood Xbow)",
+ "rows": [
+  {
+   "unit_id": "u_721ba61e380f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=42",
+   "jp": "星のナイフ（ほしのないふ）\\n装備すると{1A}攻撃力が\\n·14··11·ポイントあがる",
+   "jp_show": "星のナイフ（ほしのないふ）\\n装備すると 攻撃力が\\n[14][11]ポイントあがる",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_ba55defb3847",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=59",
+   "jp": "ブーメラン（ぶーめらん）\\n装備すると{1A}遠・近の敵それぞれに\\n対して{1A}攻撃力が·14··14·ポイントあがる",
+   "jp_show": "ブーメラン（ぶーめらん）\\n装備すると 遠・近の敵それぞれに\\n対して 攻撃力が[14][14]ポイントあがる",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_9933dae2d0d4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=59",
+   "jp": "木のボーガン（きのぼーがん）\\n遠い敵に対して有効な{1A}飛び道具\\n攻撃力が{1A}·15··10·ポイントあがる",
+   "jp_show": "木のボーガン（きのぼーがん）\\n遠い敵に対して有効な 飛び道具\\n攻撃力が [15][10]ポイントあがる",
+   "legacy_len": 60
+  }
+ ]
+}

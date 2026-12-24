@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw047_b033_bank_030",
+ "fingerprint": "a0922873bb4f28fc",
+ "units": {
+  "u_860951600203": {
+   "old": "Mmmph!",
+   "new": "Mmph",
+   "round": 1
+  },
+  "u_7488d75e47f0": {
+   "old": "Oh, so you're the one\\n who saved Tokos village!\\n Well, you sure know how to do it!",
+   "new": "Oh, so you saved\\n Tokos village! Well,\\n you sure did it!",
+   "round": 2
+  },
+  "u_10a8c93fc378": {
+   "old": "Go east and you'll reach Tokos village.\\n But I hear that village has been\\n ruined by quicksand.",
+   "new": "Go east to Tokos village.\\n But I hear quicksand has\\n badly wrecked that village.",
+   "round": 2
+  },
+  "u_b264f87f2e84": {
+   "old": "My friend @M is the Great Priest\\n of the Monbit tribe, you know.\\n He set out to defeat Gheel.",
+   "new": "My friend @M is the Monbit\\n Great Priest, you know.\\n He left to defeat Gheel.",
+   "round": 2
+  },
+  "u_529840030cef": {
+   "old": "Suddenly, a world overflowing with light\\nbecomes a world of darkness...",
+   "new": "Light floods the world,\\nthen darkness...",
+   "round": 2
+  },
+  "u_c36cef2523c6": {
+   "old": "Waaah, waaah, waaah!\\n It's gone all dark and I'm scared!\\n Waaah, I wet myself!",
+   "new": "Waaah, waaah, waaah!\\n It's so dark and scary!\\n Waaah, I peed myself!",
+   "round": 3
+  },
+  "u_d935b8962c58": {
+   "old": "You're @M, big brother!\\n You're friends with the dragon, right?\\n That's amazing!",
+   "new": "Big Bro's @M, right?\\nThe dragon's your pal, right?\\nWow!",
+   "round": 2
+  },
+  "u_5e77e4d2c3bc": {
+   "old": "There are monsters outside the village,\\n so we can't leave without the elder's\\n permission, big brother.",
+   "new": "Monsters are beyond the village.\\nUnless the elder agrees\\nyou can't go, big brother",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

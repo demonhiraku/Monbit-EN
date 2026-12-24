@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw018_b010_bank_016",
+ "fingerprint": "5718c8f83c068c80",
+ "units": {
+  "u_6ce2ca7aaea5": {
+   "old": "@[10] (Glass)\\nA glass trinket made to look like a gem.",
+   "new": "@[10] (Glass)\\nA glass trinket posing as a gem.",
+   "round": 1
+  },
+  "u_25b3f8519d9c": {
+   "old": "@[10] (Pot of Captivity)\\nAn evil pot said to hold the people of Rolook\\ntown sealed inside by a curse.",
+   "new": "@[10] (Pot of Captivity)\\nAn evil pot that traps Rolook's people\\nin a curse.",
+   "round": 2
+  },
+  "u_f173a9288116": {
+   "old": "@[10] (Magnifying Glass)\\nA magnifier with a convex lens; a tool\\nfor seeing small things enlarged.",
+   "new": "@[10] (Magnifying Glass)\\nA convex lens for enlarging\\nsmall things to see.",
+   "round": 2
+  },
+  "u_79aeb8025ce6": {
+   "old": "@[10] (Arrowhead of Evil Bane)\\nA holy arrowhead with the power to break\\nthe barrier raised by the evil one.",
+   "new": "@[10] (Arrowhead of Evil Bane)\\nA holy arrowhead that breaks\\nthe evil one's barrier.",
+   "round": 2
+  },
+  "u_fff8fbabcc53": {
+   "old": "@[10] (Winning Ticket)\\nA ticket that lets you pick a treasure chest\\nat the racetrack.",
+   "new": "@[10] (Winning Ticket)\\nPick a chest at the track.",
+   "round": 2
+  },
+  "u_25ae67fc5e86": {
+   "old": "@[10] (Angel Arrow)\\nUsed on a distant enemy, the monster\\nstruck by the arrow becomes confused.",
+   "new": "@[10] (Angel Arrow)\\nShot from afar, it dazes\\nthe monster it hits.",
+   "round": 3
+  },
+  "u_3282afc61f4c": {
+   "old": "@[10] (Soft Powder)\\nAn ointment with an antidote effect, used\\nto pull out thorns.",
+   "new": "@[10] (Soft Powder)\\nSalve for thorns and\\ncuring poison.",
+   "round": 3
+  },
+  "u_3bd244a0cd18": {
+   "old": "@[10] (Broken Kettle)\\nA dented kettle with a hole in it.",
+   "new": "@[10] Kettle's broken,\\nbent, holed.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

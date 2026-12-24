@@ -1,0 +1,126 @@
+{
+ "batch_id": "b069_bank_053",
+ "scene": "bank_053",
+ "prev": [
+  {
+   "unit_id": "u_48546407bb27",
+   "jp": "きゃははっ 何連れているの？\\n ドラゴン？ うっそでーい\\n そんな ちっこいわけないじゃんか"
+  },
+  {
+   "unit_id": "u_c1968c6b2e29",
+   "jp": "わあ おねえちゃんの耳って\\n 長くて ふさふさしてて\\n とても かわいいんだねぇ"
+  }
+ ],
+ "next": [],
+ "names": "カリアランド = Karialand; シーアランド = Sealand; 邪帝ギール = Gheel; 邪王レッダ = Redda; オオハンマー = Great Hammer (short: BigHamr); トビー = Toby; カバロ = Kabaro; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_854fb4d62a3f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "トビーさんから{1A}聞いてるよ{1B}\\n{1A}おにいちゃんは{1A}大神官様でしょ？\\n{1A}すごいなー{1A}かっこいいなー{1B}",
+   "jp_show": "トビーさんから 聞いてるよ \\n おにいちゃんは 大神官様でしょ？\\n すごいなー かっこいいなー",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_275d22d792a3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "おお{1A}＠Ｍどの{1B}\\n{1A}ちょうど{1A}良い所へ来られました\\n{1A}溶岩固めの粉が{1A}できましたぞ{1B}",
+   "jp_show": "おお @Mどの \\n ちょうど 良い所へ来られました\\n 溶岩固めの粉が できましたぞ",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_e561a3253aae",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "準備は整いました\\n{1A}さあ{1A}私めもいっしょに行きますぞ\\n{1A}いざ{1A}邪王レッダを倒さん{1B}",
+   "jp_show": "準備は整いました\\n さあ 私めもいっしょに行きますぞ\\n いざ 邪王レッダを倒さん",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_5360f4ea4635",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "れん金術師のトビーが\\n再び{1A}仲間に加わった{1B}\\n{1A}",
+   "jp_show": "れん金術師のトビーが\\n再び 仲間に加わった \\n",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_51dd7e7fff40",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "このカリアランドの大陸より北に\\n{1A}シーアランドという\\n{1A}清らかな水の国があるそうですわ{1B}",
+   "jp_show": "このカリアランドの大陸より北に\\n シーアランドという\\n 清らかな水の国があるそうですわ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_5a23611922a0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "な{1B}{1A}知ってたかい？\\n{1A}モンビットの大神官さまが\\n{1A}旅に出られたという{1A}話を…",
+   "jp_show": "な 知ってたかい？\\n モンビットの大神官さまが\\n 旅に出られたという 話を…",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_9ff2ed2c46a0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "おい{1B}{1A}聞いたか？\\n{1A}モンビットは{1A}まだ\\n{1A}滅んでは{1A}いなかったそうだぜ{1B}",
+   "jp_show": "おい 聞いたか？\\n モンビットは まだ\\n 滅んでは いなかったそうだぜ",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_7a899329a97d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=109;lines<=1",
+   "jp": "邪帝ギールを{1A}倒すため\\n{1A}旅に出られたそうだ……おや…\\n{1A}いっしょに{1A}いるのはドラゴン？\\n{1E}もしや{1A}モンビットの大神官様{1B}\\n{1A}これは{1A}失礼いたしました\\n{1A}どうぞ気をつけて{1A}旅してください",
+   "jp_show": "邪帝ギールを 倒すため\\n 旅に出られたそうだ……おや…\\n いっしょに いるのはドラゴン？\\n{1E}もしや モンビットの大神官様 \\n これは 失礼いたしました\\n どうぞ気をつけて 旅してください",
+   "legacy_len": 158
+  },
+  {
+   "unit_id": "u_99effbf820d9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=62;lines<=3",
+   "jp": "ウホン{1A}カバロの村は行ったかね？\\n{1A}温泉で有名な{1A}村なんじゃそうじゃ\\n{1A}ウホン{1A}えーのう{1A}やっぱ温泉は…",
+   "jp_show": "ウホン カバロの村は行ったかね？\\n 温泉で有名な 村なんじゃそうじゃ\\n ウホン えーのう やっぱ温泉は…",
+   "legacy_len": 86
+  },
+  {
+   "unit_id": "u_dfa51e2cd546",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=42",
+   "jp": "オオハンマー（おおはんまー）\\n装備すると{1A}攻撃力が\\n·13··16·ポイントあがる",
+   "jp_show": "オオハンマー（おおはんまー）\\n装備すると 攻撃力が\\n[13][16]ポイントあがる",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_bd2b6dd7a0d8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=3",
+   "jp": "＠·11·さんは\\n{1A}持ち物がいっぱいだね\\n{1A}",
+   "jp_show": "@[11]さんは\\n 持ち物がいっぱいだね\\n",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_7f56dd0f2817",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=3",
+   "jp": "どれかを売るか\\n{1A}捨ててから\\n{1A}また来てく",
+   "jp_show": "どれかを売るか\\n 捨ててから\\n また来てく",
+   "legacy_len": 40
+  }
+ ]
+}

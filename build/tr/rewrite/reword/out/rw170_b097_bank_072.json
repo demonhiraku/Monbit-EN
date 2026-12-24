@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw170_b097_bank_072",
+ "fingerprint": "2014db0b9f0546bf",
+ "units": {
+  "u_9cf818e1052a": {
+   "old": "There's nothing we can do.\\nBut the rumor is Pterad lives\\non an island near here.",
+   "new": "We can't do anything.\\nBut the rumor is Pterad lives\\non an island near here.",
+   "round": 1
+  },
+  "u_f6f6c28582a1": {
+   "old": "Walking around so carelessly is\\ndangerous, you know.\\nWhat, you didn't know?\\n{1E}Lately a monster called Pterad\\nkeeps coming to this village\\nlooking for food.\\n{1E}So everyone tries not to go outside\\nmuch. You be careful too.",
+   "new": "Walking around so carelessly is\\ndangerous, you know.\\nWhat, you didn't know?\\n{1E}Lately a monster called Pterad\\nkeeps coming to this village\\nfor food.\\n{1E}So everyone stays in mostly.\\nYou be careful too.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

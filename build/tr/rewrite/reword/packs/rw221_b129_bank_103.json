@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw221_b129_bank_103",
+ "source_batch": "b129_bank_103",
+ "scene": "bank_103",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; シーラミック = Sheeramic; 水晶のナイフ = Crystal Knife (short: Crystal); カプル = Kaple; セリナ = Selina; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "6d037d3011388aa6",
+ "rows": [
+  {
+   "unit_id": "u_4e794c75ed59",
+   "class": "dialogue",
+   "jp": "お{1A}おまえさまが\\n{1A}海の悪玉{1A}シーラミックをっ{1B}{1B}\\n{1A}若いのに{1A}たいした勇気だねえ{1B}",
+   "jp_show": "お おまえさまが\\n 海の悪玉 シーラミックをっ \\n 若いのに たいした勇気だねえ",
+   "old_en": "Oh, you... you're the one who faced Sheeramic, the sea's villain! So young, and so brave!",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "59",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_410e464c2cce",
+   "class": "dialogue",
+   "jp": "のう{1A}おまえさま\\n{1A}海には{1A}シーラミックとかいう\\n{1A}とても悪い者が{1A}おるそうじゃよ\\n{1E}無理な旅をせんで{1A}命を大事にのう\\n{1A}わたしゃ{1A}これ以上{1A}邪悪の者に\\n{1A}人が傷つけられるのは{1A}見とう無い",
+   "jp_show": "のう おまえさま\\n 海には シーラミックとかいう\\n とても悪い者が おるそうじゃよ\\n{1E}無理な旅をせんで 命を大事にのう\\n わたしゃ これ以上 邪悪の者に\\n 人が傷つけられるのは 見とう無い",
+   "old_en": "Listen, you... they say out at sea there's a very wicked one called Sheeramic.\\n{1E}Don't take any reckless journeys, and treasure your life. I don't want to see people hurt by the evil one any more.",
+   "constraints": "max_slot=112;lines<=6",
+   "fit": {
+    "src": "112",
+    "enc_bytes": "123",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "9",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=112;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_e9c1997b8731",
+   "class": "dialogue",
+   "jp": "陸沿いに{1A}北の方へ行くと\\n{1A}セリナの村ってのが{1A}あるってよ\\n{1A}ずっと南は{1A}カプルの村だってさ",
+   "jp_show": "陸沿いに 北の方へ行くと\\n セリナの村ってのが あるってよ\\n ずっと南は カプルの村だってさ",
+   "old_en": "Go north along the coast and you'll find Selina's village. Way down south is Kaple's village.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "60",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_af1e37533ae7",
+   "class": "dialogue",
+   "jp": "前には{1A}氷のカベで\\n{1A}囲まれていたなんて\\n{1A}ウソのようだわ{1B}",
+   "jp_show": "前には 氷のカベで\\n 囲まれていたなんて\\n ウソのようだわ",
+   "old_en": "Hard to believe this was once surrounded by a wall of ice.",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "37",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0e32e74c3965",
+   "class": "dialogue",
+   "jp": "氷のカベに\\n{1A}囲まれてしまって\\n{1A}とても{1A}不安だわ{1B}",
+   "jp_show": "氷のカベに\\n 囲まれてしまって\\n とても 不安だわ",
+   "old_en": "Surrounded by a wall of ice... it makes me so uneasy.",
+   "constraints": "max_slot=30;lines<=1",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "33",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=30;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8666dfd5177d",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは武",
+   "jp_show": "いらっしゃい \\n うちは武",
+   "old_en": "Welcome. This is a weapon",
+   "constraints": "max_slot=14;lines<=3",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=14;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a968c204a8be",
+   "class": "record",
+   "jp": "器屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "器屋だよ\\n どんな用事かね？",
+   "old_en": "shop. What can I do for you?",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "19",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "96",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_3f38a5837c0f",
+   "class": "dialogue",
+   "jp": "昔から{1A}男たちは\\n{1A}海にあこがれ{1A}旅立ちました\\n{1A}でも{1A}何人が{1A}戻ってきたか…\\n{1E}あなたも{1A}海を渡って\\n{1A}旅を{1A}続けられるのなら\\n{1A}準備だけは{1A}忘れてはなりません",
+   "jp_show": "昔から 男たちは\\n 海にあこがれ 旅立ちました\\n でも 何人が 戻ってきたか…\\n{1E}あなたも 海を渡って\\n 旅を 続けられるのなら\\n 準備だけは 忘れてはなりません",
+   "old_en": "Since long ago, men have longed for the sea and set out on journeys. But how many ever came back...\\n{1E}If you too will cross the sea and continue your journey, don't forget to prepare.",
+   "constraints": "max_slot=97;lines<=6",
+   "fit": {
+    "src": "97",
+    "enc_bytes": "119",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=97;jp_lines=6"
+   }
+  }
+ ]
+}

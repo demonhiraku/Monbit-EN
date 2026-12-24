@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw312_b179_bank_130",
+ "fingerprint": "aae79e4c4df882c8",
+ "units": {
+  "u_db9e48bdc58d": {
+   "old": "If you're traveling under the floating continent,\\n please use this Hovercar.\\n Ah... um...\\n{1E}Please... do your best\\n against Evil Emperor Gheel.\\n I beg of you.",
+   "new": "If you're going under the floating continent,\\n please use this Hovercar.\\n Ah... um...\\n{1E}Please... do your best\\n against Evil Emperor Gheel.\\n I beg you.",
+   "round": 1
+  },
+  "u_5609baffee99": {
+   "old": "This is the Hovercar platform.\\n Oh, it's you.",
+   "new": "This is the Hovercar stop.\\n Oh, it's you.",
+   "round": 1
+  },
+  "u_620d96a69785": {
+   "old": "You don't look like one of\\n Evil Emperor Gheel's men, but...\\n \\n{1E}This is the Hovercar platform\\n for traveling underground.\\n I can't let strangers ride.",
+   "new": "You don't look like Gheel's\\n Evil Emperor's men, but...\\n \\n{1E}This is the Hovercar stop\\n for going underground.\\n Strangers can't ride here.",
+   "round": 2
+  },
+  "u_d79b96d42a0c": {
+   "old": "No... you seem different.\\n You have clear eyes.\\n And oddly long ears, but...\\n{1E}Eh... M-Monbit tribe?!\\n Forgive my rudeness.\\n Please go on through.",
+   "new": "No... you seem different.\\n Your eyes look clear.\\n And oddly long ears, but...\\n{1E}Eh... M-Monbit?!\\n Pardon me.\\n Please go through.",
+   "round": 2
+  },
+  "u_07e70c7dd924": {
+   "old": "Oh, you're of the Monbit tribe.\\n This is the underground vehicle,\\n the Hovercar platform.\\n{1E}If it's you, then\\n please ride as you like.\\n \\n{1E}Ah... that's right.\\n Our comrades are on the surface, but...\\n{1E}Everyone was made small\\n by Gheel's curse.\\n \\n{1E}If you can get to the surface,\\n I think you should take\\n a magnifying glass.\\n{1E}I think the magnifying glass\\n was left somewhere\\n down here...\\n{1E}Now, please go ahead.\\n Step onto the center\\n of the platform.",
+   "new": "So you're Monbit.\\n This is the underground vehicle,\\n the Hovercar platform.\\n{1E}If it's you, then\\n ride as you please.\\n \\n{1E}Ah... that's right.\\n Our comrades are on the surface, but...\\n{1E}Gheel's curse made\\n everyone small.\\n \\n{1E}If you can reach the surface,\\n I think you should take\\n a magnifying glass.\\n{1E}I think the magnifying glass\\n was left somewhere\\n down here...\\n{1E}Now, go ahead.\\n Step onto the center\\n of the platform.",
+   "round": 2
+  },
+  "u_9fe9a79154aa": {
+   "old": "I didn't know you were of the Monbit tribe.\\n Forgive my rudeness.\\n Please go on through.",
+   "new": "I didn't know you're Monbit.\\nSorry I was rude.\\nPlease pass.",
+   "round": 2
+  },
+  "u_343d199d4e55": {
+   "old": "The Spring of Revival is underground.\\n You should go there by Hovercar.\\n And, praying for your safety in battle...\\n{1E}Hooray, hooray, @M!\\n Hooray, hooray, @Q!\\n Hooray, hooray, @D!",
+   "new": "Below is the Spring of Revival.\\nBest to go by Hovercar.\\nAnd I pray you're safe in battle...\\n{1E}Hooray, hooray, @M!\\nHooray, hooray, @Q!\\nHooray, hooray, @D!",
+   "round": 2
+  },
+  "u_0d4ae31238b9": {
+   "old": "Ah, you lot!\\n Where did you come from?\\n Are you with Evil Emperor Gheel?",
+   "new": "Ah, you lot!\\nWhere're you from?\\nEvil Emperor Gheel's men?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

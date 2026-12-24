@@ -1,0 +1,160 @@
+{
+ "batch_id": "r197_b197_bank_169",
+ "names": "邪王バーブ = Baab; 邪王ビング = Bing; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; オーロラの鏡 = Aurora Mirror (short: Aurora); ランス = Reims; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_63a7c55b2015",
+   "class": "dialogue",
+   "jp": "邪帝ギール様{1B}{1A}このビングが\\n{1A}この者たちの{1A}魂をささげ\\n{1A}更なる忠誠を{1A}ちかいましょう{1B}",
+   "jp_show": "邪帝ギール様 このビングが\\n この者たちの 魂をささげ\\n 更なる忠誠を ちかいましょう",
+   "en": "Evil Emperor Gheel-sama! I, Bing, offer\\n these souls and swear more loyalty."
+  },
+  {
+   "unit_id": "u_4836b64765f3",
+   "class": "markerless-plain",
+   "jp": "＠·10·たちは\\nビングの{1A}言うことに\\n従った",
+   "jp_show": "@[10]たちは\\nビングの 言うことに\\n従った",
+   "en": "@[10] and the rest\\nobeyed Bing's words."
+  },
+  {
+   "unit_id": "u_2e3b3d7f10dc",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪が\\n光り輝いた{1B}\\n{1A}\\nオースの印は{1A}みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "jp_show": "モンビットの印の輪が\\n光り輝いた \\n \\nオースの印は みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "en": "The Monbit seal's ring\\nglowed bright.\\n \\nAus's seal was led\\ninto the Monbit seal's ring."
+  },
+  {
+   "unit_id": "u_18b14329b59d",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\nオースの印を\\n手に入れた",
+   "jp_show": "@[10]は\\nオースの印を\\n手に入れた",
+   "en": "@[10]\\ngot\\nAus's seal."
+  },
+  {
+   "unit_id": "u_6a47cd803232",
+   "class": "markerless-plain",
+   "jp": "瞬間{1A}オーロラの鏡は{1A}白く輝き\\n赤い光を\\nさえぎった",
+   "jp_show": "瞬間 オーロラの鏡は 白く輝き\\n赤い光を\\nさえぎった",
+   "en": "At once, Aurora shone white\\nblocking\\nthe red light."
+  },
+  {
+   "unit_id": "u_dac9dd2aafe0",
+   "class": "dialogue",
+   "jp": "ほほほ…\\n{1A}仕方のないことね\\n{1A}覚悟をして{1A}いただこうかしら{1B}",
+   "jp_show": "ほほほ…\\n 仕方のないことね\\n 覚悟をして いただこうかしら",
+   "en": "Ho ho ho...\\n So be it.\\n I suppose you'd best brace yourselves."
+  },
+  {
+   "unit_id": "u_4100444c2ec0",
+   "class": "dialogue",
+   "jp": "思えば{1A}エローもレッダも\\n{1A}バーブもブールも{1A}まったく\\n{1A}男たちときたら{1A}だらしのない…",
+   "jp_show": "思えば エローもレッダも\\n バーブもブールも まったく\\n 男たちときたら だらしのない…",
+   "en": "Come to think of it, Ero and Redda,\\n Baab and Buul too... really,\\n men are all such spineless creatures..."
+  },
+  {
+   "unit_id": "u_d0a351215d2f",
+   "class": "dialogue",
+   "jp": "モンビット族の大神官だとか\\n{1A}王女だとか言っても\\n{1A}このような{1A}子供らに…ほほほ…",
+   "jp_show": "モンビット族の大神官だとか\\n 王女だとか言っても\\n このような 子供らに…ほほほ…",
+   "en": "Great Priest of the Monbit, princess,\\n whatever you call them,\\n to think they'd be such children... ho ho ho..."
+  },
+  {
+   "unit_id": "u_21525fb2da18",
+   "class": "dialogue",
+   "jp": "ドラゴンとて{1A}先の大神官の方が\\n{1A}よほど立派に{1A}育てていたわ\\n{1A}でも{1A}我らの敵では{1A}なかったわ",
+   "jp_show": "ドラゴンとて 先の大神官の方が\\n よほど立派に 育てていたわ\\n でも 我らの敵では なかったわ",
+   "en": "Even the dragon, the former Great Priest\\n raised it far better.\\n But it was no match for us."
+  },
+  {
+   "unit_id": "u_477ca2b7a078",
+   "class": "dialogue",
+   "jp": "あなたたち{1A}私が{1A}女だからって\\n{1A}やさしくすると思ってたら\\n{1A}大きなまちがいよ{1A}ほほほほほ…",
+   "jp_show": "あなたたち 私が 女だからって\\n やさしくすると思ってたら\\n 大きなまちがいよ ほほほほほ…",
+   "en": "Think I'd go easy on you\\n since I'm a woman?\\n You're wrong. Ho ho ho ho ho..."
+  },
+  {
+   "unit_id": "u_1fcf7b2f8b8a",
+   "class": "markerless-plain",
+   "jp": "瞬間{1A}オーロラの鏡は{1A}輝きを放ち\\nビングの{1A}赤い光を\\nさえぎった{1B}\\n",
+   "jp_show": "瞬間 オーロラの鏡は 輝きを放ち\\nビングの 赤い光を\\nさえぎった \\n",
+   "en": "The Aurora Mirror shone at once\\nand stopped Bing's red light.\\n"
+  },
+  {
+   "unit_id": "u_13130a062342",
+   "class": "dialogue",
+   "jp": "ま…まあっ{1B}\\n{1A}それは{1A}オーロラの鏡ですね\\n{1A}\\n{1E}私は{1A}その鏡の輝きは\\n{1A}好きでは{1A}ありませんの\\n{1A}ね{1A}それを{1A}捨ててくださいな…",
+   "jp_show": "ま…まあっ \\n それは オーロラの鏡ですね\\n \\n{1E}私は その鏡の輝きは\\n 好きでは ありませんの\\n ね それを 捨ててくださいな…",
+   "en": "Wh... my!\\n That's the Aurora Mirror, isn't it.\\n \\n{1E}I don't\\n like that mirror's glow.\\n Now, please throw it away..."
+  },
+  {
+   "unit_id": "u_20a6dcb5b6cd",
+   "class": "markerless-plain",
+   "jp": "ビングは{1A}その瞳から\\n赤い光を放つと\\n＠·10·たちの目を{1A}射た",
+   "jp_show": "ビングは その瞳から\\n赤い光を放つと\\n@[10]たちの目を 射た",
+   "en": "Bing's eyes shot red light\\nat @[10]'s and their eyes."
+  },
+  {
+   "unit_id": "u_01d30da4a696",
+   "class": "markerless-plain",
+   "jp": "瞬間{1A}オーロラの鏡は{1A}白く輝き\\nビングの{1A}赤い光を\\nさえぎった{1B}\\n",
+   "jp_show": "瞬間 オーロラの鏡は 白く輝き\\nビングの 赤い光を\\nさえぎった \\n",
+   "en": "The Aurora Mirror shone white\\nblocking\\nBing's red light.\\n"
+  },
+  {
+   "unit_id": "u_84f43044cb92",
+   "class": "dialogue",
+   "jp": "う{1A}ううう…{1A}そ{1A}そうなの…\\n{1A}どうも{1A}私の言うことは\\n{1A}聞いて{1A}もらえないようね\\n{1E}仕方ないわね{1A}旅の方…\\n{1A}いいえ\\n{1A}モンビット族の{1A}生き残りさん{1B}",
+   "jp_show": "う ううう… そ そうなの…\\n どうも 私の言うことは\\n 聞いて もらえないようね\\n{1E}仕方ないわね 旅の方…\\n いいえ\\n モンビット族の 生き残りさん",
+   "en": "U... uuu... I... I see...\\n It seems you won't\\n listen to what I say.\\n{1E}It cannot be helped, traveler...\\n No,\\n survivor of the Monbit."
+  },
+  {
+   "unit_id": "u_952f6675b2c6",
+   "class": "dialogue",
+   "jp": "その通りよ{1A}私が{1A}邪王ビング{1B}\\n{1A}ギールさまに{1A}さからおうなんて\\n{1A}おバカさんね{1A}あなたたち",
+   "jp_show": "その通りよ 私が 邪王ビング \\n ギールさまに さからおうなんて\\n おバカさんね あなたたち",
+   "en": "That's right. To think you'd\\ndare defy me, Evil King Bing,\\nand Lord Gheel... You fools."
+  },
+  {
+   "unit_id": "u_65bc81e9fc15",
+   "class": "dialogue",
+   "jp": "ランスの村の男たちは{1A}りこうよ\\n{1A}あなたたちのように\\n{1A}命を落すまねは{1A}しなかったわ{1B}",
+   "jp_show": "ランスの村の男たちは りこうよ\\n あなたたちのように\\n 命を落すまねは しなかったわ",
+   "en": "The men of Reims village are clever.\\n Unlike you,\\n they didn't go and lose their lives."
+  },
+  {
+   "unit_id": "u_f961df688426",
+   "class": "dialogue",
+   "jp": "もう一度{1A}聞きます\\n{1A}オーロラの鏡を捨て\\n{1A}私の部下として{1A}働きなさい{1B}",
+   "jp_show": "もう一度 聞きます\\n オーロラの鏡を捨て\\n 私の部下として 働きなさい",
+   "en": "I ask again.\\n Throw away the Aurora Mirror\\n and work as my subordinate."
+  },
+  {
+   "unit_id": "u_0670de4e43f2",
+   "class": "markerless-plain",
+   "jp": "ビングは{1A}その瞳から\\n赤い光を放つと\\n＠·10·たちの目を{1A}射ぬいた",
+   "jp_show": "ビングは その瞳から\\n赤い光を放つと\\n@[10]たちの目を 射ぬいた",
+   "en": "Bing's eyes shone red, piercing @[10] and others' eyes."
+  },
+  {
+   "unit_id": "u_a87abeb4dc82",
+   "class": "dialogue",
+   "jp": "まあ{1A}よく来られました{1A}旅の方\\n{1A}私が{1A}城の主ビングですわ\\n{1A}",
+   "jp_show": "まあ よく来られました 旅の方\\n 私が 城の主ビングですわ\\n",
+   "en": "Welcome, traveler.\\n I am Bing, mistress of this castle."
+  },
+  {
+   "unit_id": "u_aba7f9d5b996",
+   "class": "dialogue",
+   "jp": "えっ{1B}？{1A}私が…{1A}邪王{1B}？\\n{1A}あら{1A}どこでそのような\\n{1A}根も葉もない{1A}うわさを…ほほ",
+   "jp_show": "えっ ？ 私が… 邪王 ？\\n あら どこでそのような\\n 根も葉もない うわさを…ほほ",
+   "en": "Eh? I... Evil King?\\n Oh, where'd you hear\\n such a baseless rumor... ho ho."
+  },
+  {
+   "unit_id": "u_5a340fe4758d",
+   "class": "record",
+   "jp": "ほ",
+   "jp_show": "ほ",
+   "en": "O"
+  }
+ ]
+}

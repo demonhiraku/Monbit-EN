@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw204_b120_bank_097",
+ "fingerprint": "1203d4f3fb2ac4d8",
+ "units": {
+  "u_cc10d4859efb": {
+   "old": "Well done, you. \\n I'm Dr. Bun, and that dragon you've got with you \\n{1E}is a fine one indeed. \\n With this, medicine is... \\n No, never mind that.",
+   "new": "Well done, you. \\n I'm Dr. Bun, and your dragon \\n{1E}is a fine one indeed. \\n With this, medicine is... \\n No, never mind that.",
+   "round": 1
+  },
+  "u_eee5b276e2c1": {
+   "old": "Watch closely now. \\n I'm sure you'll be surprised.\\n \\nDr. Bun made\\n@D\\ndrink the medicine.",
+   "new": "Watch closely now. \\n I'm sure you'll be surprised.\\n \\nDr. Bun made\\n@D\\ndrink it.",
+   "round": 1
+  },
+  "u_7c4766f9686e": {
+   "old": "Oh ho ho, is that so, is that so. \\n Then let's waste no time and try giving this medicine to the dragon.",
+   "new": "Oh ho ho, I see, I see. \\n Now let's feed this medicine to the dragon at once.",
+   "round": 2
+  },
+  "u_5015f27a62d5": {
+   "old": "Ahem! \\n I'm Dr. Bun, that's me. \\n Oh? Could it be a dragon...?\\n{1E}What! So dragons are still alive! \\n This is good timing. \\n It's a medicine I made, but...\\n{1E}Would you let me try it on your dragon? \\n It's a secret, but it's called evolution medicine, a medicine that makes a dragon grow.",
+   "new": "Ahem! \\n I'm Dr. Bun. \\n Oh? A dragon...?\\n{1E}What! Dragons still live! \\n Good timing. \\n It's a medicine I made, but...\\n{1E}May I test it on your dragon? \\n It's a secret, but it's evolution medicine, which grows a dragon.",
+   "round": 2
+  },
+  "u_9b8afc178f37": {
+   "old": "The medicine wore off.",
+   "new": "Drug ran out.",
+   "round": 2
+  },
+  "u_5b263e6deb9b": {
+   "old": "Owww, hot hot hot hot! Ouch! \\n Oh, that startled me! \\n Eek, hot hot hot, I'm done for!",
+   "new": "Ow ow, hot! Ouch! \\n Oh, I was scared! \\n Eek, hot, I give up!",
+   "round": 2
+  },
+  "u_439bf05f5295": {
+   "old": "How about that? Surprised, aren't you? \\n Right? It's good, isn't it? If you drink it...",
+   "new": "Surprised? Nice, eh?\\nEven drinking is fine...",
+   "round": 2
+  },
+  "u_fd6bdc415c7d": {
+   "old": "Ahem! \\n Even if I don't look it, I'm a scholar. Dr. Bun, that's me! \\n{1E}I've made a rather fine medicine, I have. \\n It's a secret, but shall I tell you? \\n Actually...\\n{1E}It's a thing called evolution medicine that makes a dragon grow all at once. \\n Well? Isn't that amazing?\\n{1E}But you see, I'd like to try it out, yet dragons seem to have gone extinct. \\n All that work on the medicine... what a shame.",
+   "new": "Ahem! \\n Though I look so, I'm a scholar: Dr. Bun! \\n{1E}I made a fine medicine. \\n It's secret, but shall I tell you? \\n Actually...\\n{1E}It's evolution medicine to make a dragon grow at once. \\n Well? Amazing, isn't it?\\n{1E}Yet I want to try it; dragons seem extinct. \\n Such medicine... what a shame.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

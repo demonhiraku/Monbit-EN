@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw284_b164_bank_119",
+ "source_batch": "b164_bank_119",
+ "scene": "bank_119",
+ "names": "邪帝ギール = Gheel; バスチ = Baschi; バニール = Banir; タルク = Tark; モンビット族 = Monbit",
+ "fingerprint": "27fc46471e174bd0",
+ "rows": [
+  {
+   "unit_id": "u_a620987cc02e",
+   "class": "dialogue",
+   "jp": "あっあなたこそは{1A}もしや…あの{1B}\\n{1A}\\n{1A}\\n{1E}やはり{1A}あなたが\\n{1A}大陸を{1A}そして町を救ったお方…\\n{1A}これは{1A}失礼をいたしました{1B}\\n{1E}そうじゃっ{1B}\\n{1A}どうか{1A}あなたの{1A}そのお名前を\\n{1A}この町に{1A}いただけませんか？\\n{1E}町を助けた方の{1A}お名前じゃ\\n{1A}人々も{1A}大喜びじゃろうし\\n{1A}勇気も{1A}わいてくるというもの{1B}\\n{1E}＠Ｍの町…{1A}うん{1B}\\n{1A}何がどうあっても{1A}この名にします\\n{1A}＠Ｍの町…うん{1A}うん{1B}\\n{1E}これからは{1A}＠Ｍの町と\\n{1A}呼びましょう{1B}\\n{1A}\\n{1E}＠Ｍ様{1A}良い名を\\n{1A}ありがとう{1A}ございました\\n{1A}また{1A}＠Ｍの町へ{1A}どうぞ{1B}",
+   "jp_show": "あっあなたこそは もしや…あの \\n \\n \\n{1E}やはり あなたが\\n 大陸を そして町を救ったお方…\\n これは 失礼をいたしました \\n{1E}そうじゃっ \\n どうか あなたの そのお名前を\\n この町に いただけませんか？\\n{1E}町を助けた方の お名前じゃ\\n 人々も 大喜びじゃろうし\\n 勇気も わいてくるというもの \\n{1E}@Mの町… うん \\n 何がどうあっても この名にします\\n @Mの町…うん うん \\n{1E}これからは @Mの町と\\n 呼びましょう \\n \\n{1E}@M様 良い名を\\n ありがとう ございました\\n また @Mの町へ どうぞ",
+   "old_en": "Ah, could you be... that...\\n \\n \\n{1E}As I thought, you're the one who saved\\n the continent, and the town...\\n Forgive my rudeness.\\n{1E}Yes, that's it!\\n Won't you please give your name\\n to this town?\\n{1E}The name of the one who saved the town!\\n The people will be overjoyed,\\n and it will give them courage.\\n{1E}@M Town... Yes.\\n No matter what, this is the name.\\n @M Town... Yes, yes.\\n{1E}From now on, we'll call it @M Town.\\n \\n{1E}@M, thank you so much for the fine name.\\n Please visit @M Town again.",
+   "constraints": "max_slot=300;lines<=1",
+   "fit": {
+    "src": "300",
+    "enc_bytes": "319",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "25",
+    "pages": "10",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=300;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_cdfdfde8ebef",
+   "class": "dialogue",
+   "jp": "邪悪の炎は{1A}永遠なりー\\n{1A}ウーラー{1B}{1A}ウーララー{1B}\\n{1A}ギールさまあ……",
+   "jp_show": "邪悪の炎は 永遠なりー\\n ウーラー ウーララー \\n ギールさまあ……",
+   "old_en": "The flame of evil is eternal-\\n Ooh-la, ooh-la-la,\\n Lord Gheel...",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "45",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "127",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b4fc9e486a40",
+   "class": "dialogue",
+   "jp": "ウーラー{1B}{1A}ウーラー{1B}",
+   "jp_show": "ウーラー ウーラー",
+   "old_en": "Ooh-la, ooh-la",
+   "constraints": "max_slot=11;lines<=3",
+   "fit": {
+    "src": "11",
+    "enc_bytes": "12",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "101",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=11;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9f705b797a8c",
+   "class": "dialogue",
+   "jp": "ふが…\\n{1A}何が{1A}どうなってんだ？\\n{1A}店に{1A}いたはずなのに…",
+   "jp_show": "ふが…\\n 何が どうなってんだ？\\n 店に いたはずなのに…",
+   "old_en": "Huh...\\n What on earth happened?\\n I was supposed to be in the shop...",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "43",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e28dcb49240c",
+   "class": "dialogue",
+   "jp": "何者だ{1B}\\n{1A}おまえは{1A}異教の者だな{1B}\\n{1A}",
+   "jp_show": "何者だ \\n おまえは 異教の者だな \\n",
+   "old_en": "Who are you?\\n You're a heretic, aren't you?",
+   "constraints": "max_slot=25;lines<=3",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "28",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "139",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_03ee349433c2",
+   "class": "dialogue",
+   "jp": "我らは\\n{1A}邪帝ギール様を{1A}信奉する者だ{1B}\\n{1A}よそ者は{1A}村に入るな{1B}\\n{1E}皆の衆{1B}\\n{1A}異端の者が{1A}ここにおるぞーっ{1B}\\n{1A}\\n{1E}帰れ{1B}{1A}帰れ{1B}\\n{1A}村から{1A}出て行け{1B}{1B}\\n{1A}",
+   "jp_show": "我らは\\n 邪帝ギール様を 信奉する者だ \\n よそ者は 村に入るな \\n{1E}皆の衆 \\n 異端の者が ここにおるぞーっ \\n \\n{1E}帰れ 帰れ \\n 村から 出て行け \\n",
+   "old_en": "We are followers of the Evil Emperor Gheel.\\n Outsiders must not enter the village.\\n{1E}Everyone!\\n There's a heretic here!\\n \\n{1E}Go away, go away!\\n Get out of the village!",
+   "constraints": "max_slot=101;lines<=1",
+   "fit": {
+    "src": "101",
+    "enc_bytes": "104",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=101;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_66ffb77a8a72",
+   "class": "dialogue",
+   "jp": "はあ…\\n{1A}どうしたんでしょ\\n{1A}頭が{1A}ボーッとして…",
+   "jp_show": "はあ…\\n どうしたんでしょ\\n 頭が ボーッとして…",
+   "old_en": "Huh...\\n What's going on?\\n My head feels fuzzy...",
+   "constraints": "max_slot=28;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "30",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "batch_id": "b083_bank_065",
+ "ok": true,
+ "units": {
+  "u_3310cafdc4a0": {
+   "faithful": "Yes, good work! \\n We've arrived at the western hut.\\n Please get down carefully.",
+   "final": "Yes, good work! \\n We've reached the western hut.\\n Please get down carefully."
+  },
+  "u_d5acfb268465": {
+   "faithful": "Yes, then here we go!\\n The hanging basket departs!",
+   "final": "Right, here we go!\\n The hanging basket departs!"
+  },
+  "u_7255f510bd32": {
+   "faithful": "This is the west side of Sealand. \\n Travel carefully, customer.",
+   "final": "This is the west side of Sealand. \\n Travel carefully, customer."
+  },
+  "u_5c0f733dab94": {
+   "faithful": "Yes, welcome, customer. \\n The fare is [11][10] gold. Will you ride?",
+   "final": "Welcome, customer. \\n The fare is [11][10] gold. Riding?"
+  },
+  "u_c1b0ef13be37": {
+   "faithful": "Then please step into the hanging basket, customer.\\n The fare is only [11][10] gold.\\n The hanging basket departs!",
+   "final": "Step into the hanging basket, customer.\\n The fare is only [11][10] gold.\\n The hanging basket departs!"
+  },
+  "u_6cc5b85d9044": {
+   "faithful": "Customer, that's a problem...\\n I'm running a business here, you know. \\n Come back when you have money.",
+   "final": "Customer, that's a problem...\\n I'm running a business here. \\n Come back when you have money."
+  },
+  "u_ea215d66c1f7": {
+   "faithful": "Oh, I see.\\n Then please come back when you want to ride again.",
+   "final": "Oh, I see.\\n Come back when you want to ride again."
+  },
+  "u_2c2221d5449b": {
+   "faithful": "Yes, customer, we've arrived!\\n This is the east side of Sealand. \\n Please get down carefully.",
+   "final": "Yes, customer, we've arrived!\\n This is the east side of Sealand. \\n Please get down carefully."
+  }
+ },
+ "bad": {}
+}

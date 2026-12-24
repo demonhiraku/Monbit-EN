@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw192_b112_bank_086",
+ "source_batch": "b112_bank_086",
+ "scene": "bank_086",
+ "names": "ブーメラン = Boomerang (short: Bmrng); 水晶のナイフ = Crystal Knife (short: Crystal); フープの玉 = Hoop Gem; 鉄仮面 = Iron Mask (short: IronMk); 魔法の玉 = Magic Orb (short: MagicOrb); 月のベール = Moon Veil; 星のナイフ = Star Knife (short: StarKnife); 星の盾 = Star Shield (short: StarSH); 鋼鉄の斧 = Steel Axe (short: SteelAX); 翼のドレス = Winged Dress (short: Wing)",
+ "fingerprint": "a8a0ece0aa7bc16b",
+ "rows": [
+  {
+   "unit_id": "u_37b56bd2de0a",
+   "class": "markerless-plain",
+   "jp": "星のナイフ（ほしのないふ）\\n装備すると{1A}攻撃力が\\n·13··15·ポイントあがる",
+   "jp_show": "星のナイフ（ほしのないふ）\\n装備すると 攻撃力が\\n[13][15]ポイントあがる",
+   "old_en": "Star Knife\\nWhen equipped, attack power rises\\nby [13][15] points.",
+   "constraints": "max_slot=42",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "43",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42"
+   }
+  },
+  {
+   "unit_id": "u_34c767cccb85",
+   "class": "dialogue",
+   "jp": "何をみたいのかね？\\n{1A}\\n",
+   "jp_show": "何をみたいのかね？\\n \\n",
+   "old_en": "What do you wish to see?",
+   "constraints": "max_slot=13;lines<=3",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=14;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0c77f30be718",
+   "class": "dialogue",
+   "jp": "どうです{1A}この町\\n{1A}気に入ったんじゃ{1A}ありませんか？\\n{1A}旅などやめて{1A}お住みなさいな{1B}",
+   "jp_show": "どうです この町\\n 気に入ったんじゃ ありませんか？\\n 旅などやめて お住みなさいな",
+   "old_en": "How do you like this town?\\n Don't you find it pleasing?\\n Give up traveling and live here.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "56",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  }
+ ]
+}

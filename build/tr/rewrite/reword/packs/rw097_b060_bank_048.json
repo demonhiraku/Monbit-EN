@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw097_b060_bank_048",
+ "source_batch": "b060_bank_048",
+ "scene": "bank_048",
+ "names": "ユーアランド = Yourland; バーマ = Bama; 邪帝ギール = Gheel; 邪王レッダ = Redda; つるのロープ = Vine Rope; タウリー = Taury; アルジ = Arji; モッコロ = Mokkoro; 大神官 = Great Priest; モンビット族 = Monbit; タルブ族 = Talb",
+ "fingerprint": "51ac309338959b3d",
+ "rows": [
+  {
+   "unit_id": "u_87574fd71f4d",
+   "class": "dialogue",
+   "jp": "ここはの{1A}タルブ族の村\\n{1A}モッコロと{1A}いうんじゃよ",
+   "jp_show": "ここはの タルブ族の村\\n モッコロと いうんじゃよ",
+   "old_en": "This is the Talb village.\\n My name is Mokkoro.",
+   "constraints": "max_slot=27;lines<=2",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "30",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_07775cdddc44",
+   "class": "dialogue",
+   "jp": "よおー{1A}あんた{1B}\\n{1A}覚えてっかい？{1A}ホレホレ\\n{1A}ユーアランドからの地下通路で…\\n{1E}参ったよなー{1B}{1A}もう恐くてよー\\n{1A}旅すんの{1A}俺{1A}やめたぜ{1B}\\n{1A}あんた続けるかい？{1A}達者でな{1B}",
+   "jp_show": "よおー あんた \\n 覚えてっかい？ ホレホレ\\n ユーアランドからの地下通路で…\\n{1E}参ったよなー もう恐くてよー\\n 旅すんの 俺 やめたぜ \\n あんた続けるかい？ 達者でな",
+   "old_en": "Hey, you.\\n Remember me? Come on, come on.\\n In the underground passage from Yourland...\\n{1E}\\nI was done for, so scared.\\n I quit traveling, you know.\\n Still going on? Take care.",
+   "constraints": "max_slot=100;lines<=1",
+   "fit": {
+    "src": "100",
+    "enc_bytes": "115",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=100;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_57e6f0e00179",
+   "class": "dialogue",
+   "jp": "おお{1A}大神官＠Ｍ様{1B}\\n{1A}お待ちしておりました\\n{1A}して{1A}遺跡に薬はありましたか？",
+   "jp_show": "おお 大神官@M様 \\n お待ちしておりました\\n して 遺跡に薬はありましたか？",
+   "old_en": "Oh, Great Priest @M.\\n We've been waiting for you.\\n Well, was there medicine in the ruins?",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "59",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9f922dc1402b",
+   "class": "dialogue",
+   "jp": "お{1A}おお{1B}{1A}それは＠·11·ですな\\n{1A}ああ{1A}なんと神に感謝すればよいか\\n{1A}＠Ｍ様{1A}ほんとにどうも……",
+   "jp_show": "お おお それは@[11]ですな\\n ああ なんと神に感謝すればよいか\\n @M様 ほんとにどうも……",
+   "old_en": "O-oh, so that's @[11].\\n Ah, how can I thank the gods?\\n Great Priest @M, truly, thank you...",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "63",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_af5d32f9b245",
+   "class": "dialogue",
+   "jp": "………そうですか…し{1A}しかし\\n{1A}アルジの北の遺跡には{1A}きっと\\n{1A}村人を治せる薬が{1A}あるはず…\\n{1E}どうか{1A}お願いいたします\\n{1A}私どもでは{1A}遺跡は調べられません\\n{1A}＠Ｍ様{1B}{1A}なんとか薬を{1B}",
+   "jp_show": "………そうですか…し しかし\\n アルジの北の遺跡には きっと\\n 村人を治せる薬が あるはず…\\n{1E}どうか お願いいたします\\n 私どもでは 遺跡は調べられません\\n @M様 なんとか薬を",
+   "old_en": ".........I see... B-but\\n surely the ruins north of Arji\\n hold medicine to cure the villagers...\\n{1E}\\nPlease, I beg you.\\n We can't search the ruins ourselves.\\n Great Priest @M, please, the medicine...",
+   "constraints": "max_slot=113;lines<=1",
+   "fit": {
+    "src": "113",
+    "enc_bytes": "123",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=113;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8c75efd3cf19",
+   "class": "dialogue",
+   "jp": "村人は{1A}みな元気になりました\\n{1A}神に感謝いたさねば…\\n{1A}＠Ｍ様の恩は{1A}忘れません{1B}",
+   "jp_show": "村人は みな元気になりました\\n 神に感謝いたさねば…\\n @M様の恩は 忘れません",
+   "old_en": "The villagers are all well again.\\n We must thank the gods...\\n We'll never forget Great Priest @M's kindness.",
+   "constraints": "max_slot=54;lines<=1",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "71",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=54;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7a9fa0526f8d",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1B}{1A}＠Ｍ様{1B}\\n{1A}おかげで{1A}村の人々は{1A}みんな\\n{1A}動けるように{1A}なりましたっ{1B}",
+   "jp_show": "@M様 @M様 \\n おかげで 村の人々は みんな\\n 動けるように なりましたっ",
+   "old_en": "Great Priest @M, Great Priest @M.\\n Thanks to you, all the villagers\\n can move again.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "56",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0b1da9a84f78",
+   "class": "dialogue",
+   "jp": "これは{1A}＠·11·といいます{1B}\\n{1A}モッコロの村人みんなの{1A}お礼です\\n{1A}どうぞ{1A}お受け取りください{1B}",
+   "jp_show": "これは @[11]といいます \\n モッコロの村人みんなの お礼です\\n どうぞ お受け取りください",
+   "old_en": "This is called @[11].\\n A thank-you from all of Mokkoro's villagers.\\n Please accept it.",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "56",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  }
+ ]
+}

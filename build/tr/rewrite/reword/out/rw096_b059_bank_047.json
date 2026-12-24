@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw096_b059_bank_047",
+ "fingerprint": "6062136caf672110",
+ "units": {
+  "u_800ea314a7be": {
+   "old": "Are you traveling too? Sorry, but it looks like you can't go any further than here.\\n{1E}Seems the door's been shut from the other side. Only, the door is a little chipped...\\n{1E}With a hole this small, there's no way we could ever get through.",
+   "new": "Are you traveling too? Sorry, but it seems you can't go past here.\\n{1E}Seems the door's been shut from the other side. Only, the door is a little chipped...\\n{1E}With a hole this small, there's no way we could ever get through.",
+   "round": 1
+  },
+  "u_c43d0cee42d6": {
+   "old": "Hey, I'm so glad! Your companion opened it for us. Sorry, I'm in a hurry... thanks!",
+   "new": "Wow, I'm so glad! Your pal opened it. Sorry, I'm rushing... thanks!",
+   "round": 2
+  },
+  "u_cfee99ae5e99": {
+   "old": "This door's been shut from the other side somehow, and we just can't get through...\\n{1E}A while ago, some strange little stone came along and went right through the chipped hole in that door.\\n{1E}With a hole this small, there's no way we could ever get through.",
+   "new": "Seems this door got shut from the other side, so we can't get through it...\\n{1E}Earlier, a weird little stone came by and slipped through the gap in that door.\\n{1E}A hole this tiny means there's no way we could ever pass through.",
+   "round": 2
+  },
+  "u_30ba0964cd62": {
+   "old": "This door's been shut from the other side somehow, and we just can't get through...\\n{1E}Oh? If it's your companion, they're small, so couldn't they slip through the chipped hole in the door to the other side?",
+   "new": "This door's shut from the other side, so we can't pass...\\n{1E}Oh? Your companion's small, so couldn't they slip through the chipped hole to the far side?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

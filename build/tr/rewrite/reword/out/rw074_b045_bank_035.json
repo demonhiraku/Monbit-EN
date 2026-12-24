@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw074_b045_bank_035",
+ "fingerprint": "4fbe9fc9e41dc450",
+ "units": {
+  "u_67d53d2d8cde": {
+   "old": "The Great Priest of the Monbit tribe is truly\\n our hero,\\n the one who gave us light.",
+   "new": "The Monbit tribe's Great Priest is truly\\n our hero,\\n who gave us light.",
+   "round": 1
+  },
+  "u_ef47334d754d": {
+   "old": "Do you know the tale\\n of Evolution Moss?\\n It seems to hide a mysterious power.\\n{1E}I don't know where it is,\\n but the old man who knows a lot in Eden town\\n might know.",
+   "new": "Know the tale of\\n Evolution Moss?\\n It hides a strange power, they say.\\n{1E}I don't know where it is,\\n but the wise old man in Eden town\\n may know.",
+   "round": 2
+  },
+  "u_ee92b3204462": {
+   "old": "Go west and you'll find Kabachi village.\\n There's a fortune-telling old man there,\\n famous for being very accurate.",
+   "new": "Kabachi village lies west.\\nAn old fortune-teller's there,\\nknown to be so accurate.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

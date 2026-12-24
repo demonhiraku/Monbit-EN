@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw370_b213_bank_193",
+ "source_batch": "b213_bank_193",
+ "scene": "bank_193",
+ "names": "邪帝ギール = Gheel",
+ "fingerprint": "5f4e45757597e4a3",
+ "rows": [
+  {
+   "unit_id": "u_54c2b1e1df89",
+   "class": "dialogue",
+   "jp": "へい{1A}へい\\n{1A}ウロついてんじゃ{1A}ねえよ{1B}\\n{1A}座らなきゃ{1A}始まんねーだろ{1B}",
+   "jp_show": "へい へい\\n ウロついてんじゃ ねえよ \\n 座らなきゃ 始まんねーだろ",
+   "old_en": "Hey, hey!\\n Quit wandering around!\\n It won't start unless you sit!",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "43",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "154",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3a0253931309",
+   "class": "dialogue",
+   "jp": "早く{1A}始めろーいっ{1B}\\n{1A}あらっ{1A}私としたことが…\\n{1A}おっほほほほっ",
+   "jp_show": "早く 始めろーいっ \\n あらっ 私としたことが…\\n おっほほほほっ",
+   "old_en": "Hurry up and start it!\\n Oh my, what was I thinking...\\n Oh ho ho ho ho!",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "46",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9228b2b90a2f",
+   "class": "dialogue",
+   "jp": "まったく{1A}ここに来てると\\n{1A}邪帝ギールなんて\\n{1A}忘れちまうぜ{1A}いや{1A}ホンマ",
+   "jp_show": "まったく ここに来てると\\n 邪帝ギールなんて\\n 忘れちまうぜ いや ホンマ",
+   "old_en": "Honestly, when you come here,\\n you forget all about the Evil Emperor Gheel.\\n Yeah, really!",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "57",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5a487828ea41",
+   "class": "dialogue",
+   "jp": "あたしね{1A}曲芸師さんの\\n{1A}サインを{1A}持ってんのよ\\n{1A}いいでしょー{1A}うふふっ",
+   "jp_show": "あたしね 曲芸師さんの\\n サインを 持ってんのよ\\n いいでしょー うふふっ",
+   "old_en": "You know, I've got\\n the acrobat's autograph.\\n Pretty nice, huh? Hee hee!",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "52",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_970eca0093bf",
+   "class": "dialogue",
+   "jp": "へい{1A}へーい\\n{1A}早く{1A}始めろーい{1B}",
+   "jp_show": "へい へーい\\n 早く 始めろーい",
+   "old_en": "Hey, heeey!\\n Hurry up and start it!",
+   "constraints": "max_slot=19;lines<=2",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "24",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=19;jp_lines=2"
+   }
+  }
+ ]
+}

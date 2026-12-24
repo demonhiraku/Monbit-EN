@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw208_b122_bank_098",
+ "fingerprint": "036803929bf14f56",
+ "units": {
+  "u_c75799b6a2d0": {
+   "old": "Yes, thank you, [11][10][10] gold. \\n Take your time and warm up.",
+   "new": "Much obliged, [11][10][10] gold. \\n Relax and get warm.",
+   "round": 2
+  },
+  "u_66cf80f73270": {
+   "old": "I know you want to get in the hot spring, \\n but come back once you've got the money. \\n It's [11][10][10] gold, okay?",
+   "new": "I see you want the hot spring, \\n but get the money first. \\n It's [11][10][10] gold, okay?",
+   "round": 2
+  },
+  "u_766717e393d8": {
+   "old": "Yes, thank you very much. \\n Please come to the undersea hot spring again.",
+   "new": "Yes, thanks!\\n Revisit the undersea hot spring.",
+   "round": 2
+  },
+  "u_8a1309cfe112": {
+   "old": "Traveler, don't soak too long \\n and get dizzy.",
+   "new": "Guest, don't soak too long \\n or get ill.",
+   "round": 2
+  },
+  "u_f3d7b059e5dd": {
+   "old": "Yes, welcome, traveler! \\n But say, traveler, \\n I've traveled pulling a cart myself, but \\n{1E}there sure are kind people in this world. \\n My cart got stuck in a rut \\n and I was in trouble, \\n{1E}and you helped me without a second thought... \\n Ah, that was a lifesaver. \\n \\n{1E}Oh, you... could it be... \\n Ah, no, excuse me. You just looked alike. \\n With the long ears... \\n{1E}By the way, traveler, \\n the undersea hot spring's bathing fee \\n for your whole party is [11][10][10] gold. \\n{1E}Will you go in? \\n",
+   "new": "Welcome, traveler! \\n Say, guest, \\n I've traveled pulling a cart too, \\n{1E}and there really are kind folks in this world. \\n My cart got stuck in a rut \\n and I was in trouble, \\n{1E}but you helped me at once... \\n Ah, that helped. \\n \\n{1E}Oh, you... could you be... \\n Ah, sorry. You looked alike. \\n The long ears... \\n{1E}Anyway, guest, \\n the undersea hot spring bath fee \\n for your party is [11][10][10] gold. \\n{1E}Will you go in? \\n",
+   "round": 2
+  },
+  "u_64521f3fd841": {
+   "old": "Yes, welcome, traveler! \\n But say, traveler, \\n I've traveled pulling a cart myself, but \\n{1E}there sure are cold-hearted people in this world. \\n My cart got stuck in a rut, \\n and when I hoped for help, \\n{1E}they just turned up their noses and walked off. \\n It was quite a struggle... heh heh. \\n You... could it be... \\n{1E}Ah, no, excuse me. You just looked alike. \\n Like that cold-hearted one... with the long ears... \\n Well, you can't count on people. \\n{1E}By the way, it's [11][10][10] gold, \\n will you go into the undersea hot spring? \\n",
+   "new": "Welcome, traveler!\\nBut what is it, friend?\\nI too hauled a cart when traveling,\\n{1E}yet some people are cold.\\nMy cart got stuck in a rut,\\nand when I sought help,\\n{1E}they coldly went off.\\nIt was a real struggle... heh heh.\\nYou... maybe...\\n{1E}Ah, sorry, you looked like one.\\nA cold one... with long ears...\\nWell, people aren't reliable.\\n{1E}By the way, it's [11][10][10] gold,\\nwill you enter the undersea hot spring?\\n",
+   "round": 2
+  },
+  "u_ecab64da5dd5": {
+   "old": "Traveler, don't soak too long \\n and get dizzy, heh heh heh.",
+   "new": "Guest, don't linger\\nor get dizzy, heh heh.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

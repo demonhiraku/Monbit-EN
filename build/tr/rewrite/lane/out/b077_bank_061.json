@@ -1,0 +1,23 @@
+{
+ "batch_id": "b077_bank_061",
+ "ok": true,
+ "units": {
+  "u_9794c2aa93ca": {
+   "faithful": "Kukukukuku! You fool! \\n You saw Porossa town, didn't you?\\n So you've come to be made a shadow like that, have you?",
+   "final": "Kukukukuku! You fool!\\n You saw Porossa town, didn't you?\\n So you came to be shadowed like that?"
+  },
+  "u_84711ef14f04": {
+   "faithful": "Kukuku! That a brat like you\\n would come to defeat me, Brakeel...\\n I've been underestimated! Kukuku!\\n{1E}Brat, if you're going to regret this, do it now.\\n Once you're dead, you won't even be able to regret it!\\n Ku, kukukukuku!",
+   "final": "Kukuku! A brat like you\\n coming to defeat Brakeel...\\n I've been underestimated! Kukuku!\\n{1E}Brat, if you'll regret this, do it now.\\n Once you're dead, you can't regret a thing!\\n Ku, kukukukuku!"
+  },
+  "u_8e4c13c60c62": {
+   "faithful": "[12][10]? [17] wa",
+   "final": "[12][10]? [17] is"
+  },
+  "u_a68f32c971f0": {
+   "faithful": "@[10]'s\\n attacks are sealed",
+   "final": "@[10]'s\\n attacks are sealed"
+  }
+ },
+ "bad": {}
+}

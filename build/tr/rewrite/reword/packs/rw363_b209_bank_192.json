@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw363_b209_bank_192",
+ "source_batch": "b209_bank_192",
+ "scene": "bank_192",
+ "names": "当たり券 = Winning Ticket (short: WinTix)",
+ "fingerprint": "88b64ff80e84ecd3",
+ "rows": [
+  {
+   "unit_id": "u_0fd8ccaa14ad",
+   "class": "dialogue",
+   "jp": "私{1A}交換所で{1A}箱を選んだら\\n{1A}必要ない物が{1A}当っちゃったわ\\n{1A}道具屋さんに{1A}売ろうかしら",
+   "jp_show": "私 交換所で 箱を選んだら\\n 必要ない物が 当っちゃったわ\\n 道具屋さんに 売ろうかしら",
+   "old_en": "When I picked a box at the exchange counter,\\n I won something I don't need.\\n Maybe I'll sell it to the item shop.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "70",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f40b51974999",
+   "class": "dialogue",
+   "jp": "どひゃーっ{1B}{1A}まいったな\\n{1A}今日は{1A}つきまくっちまってよぉ\\n{1A}当り",
+   "jp_show": "どひゃーっ まいったな\\n 今日は つきまくっちまってよぉ\\n 当り",
+   "old_en": "Whoa! I'm beat!\\n Today I'm on a crazy lucky streak!\\n Winning",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "44",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6b44ac0be82a",
+   "class": "dialogue",
+   "jp": "ひええーっ{1B}{1A}まいったな\\n{1A}今日は{1A}ついてねえやぁ\\n{1A}おかげで{1A}スッカラカンよ…",
+   "jp_show": "ひええーっ まいったな\\n 今日は ついてねえやぁ\\n おかげで スッカラカンよ…",
+   "old_en": "Yikes! I'm beat!\\n Today I've got no luck at all.\\n Thanks to that, I'm completely broke...",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "63",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_eb0e020ba259",
+   "class": "dialogue",
+   "jp": "はい{1A}いらっしゃい{1B}\\n{1A}ここは{1A}レース場の\\n{1A}券売所です",
+   "jp_show": "はい いらっしゃい \\n ここは レース場の\\n 券売所です",
+   "old_en": "Yes, welcome!\\n This is the racetrack's\\n ticket booth.",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "33",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  }
+ ]
+}

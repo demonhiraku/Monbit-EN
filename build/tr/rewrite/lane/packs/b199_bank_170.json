@@ -1,0 +1,108 @@
+{
+ "batch_id": "b199_bank_170",
+ "scene": "bank_170",
+ "prev": [],
+ "next": [],
+ "names": "邪帝ギール = Gheel; カウガウ = Kaugau; 進化のコケ = Evolution Moss (short: EvoMoss); デタスカ = Detaska (short: Detask); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_c9176618905d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "ほう{1B}{1A}ドラゴンを連れておるとは\\n{1A}おぬし{1A}モンビットの大神官か？\\n{1A}モンビットは{1A}まだおったのかい",
+   "jp_show": "ほう ドラゴンを連れておるとは\\n おぬし モンビットの大神官か？\\n モンビットは まだおったのかい",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_29b46234ed76",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=94;lines<=1",
+   "jp": "さあて{1A}おぬしの腕で\\n{1A}邪帝ギールを{1A}倒せるかのお？\\n{1A}ちょいとためして{1A}やろうかい{1B}\\n{1E}体力が{1A}なければ{1A}話にならんわ\\n{1A}どれ{1A}体力を{1A}満たしてやろう{1B}\\n{1A}デタスカ{1B}",
+   "jp_show": "さあて おぬしの腕で\\n 邪帝ギールを 倒せるかのお？\\n ちょいとためして やろうかい \\n{1E}体力が なければ 話にならんわ\\n どれ 体力を 満たしてやろう \\n デタスカ",
+   "legacy_len": 139
+  },
+  {
+   "unit_id": "u_92018152897d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=3",
+   "jp": "なんだぁ？{1A}その程度の腕で\\n{1A}邪帝ギールを",
+   "jp_show": "なんだぁ？ その程度の腕で\\n 邪帝ギールを",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_eb256897c4e6",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=32",
+   "jp": "倒しに行くだとぉ？\\n{1A}なぁにが大神官でぇい{1B}{1A}はははは",
+   "jp_show": "倒しに行くだとぉ？\\n なぁにが大神官でぇい はははは",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_1bbd2f2730fd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "モー{1B}{1A}モー{1B}\\n{1A}ムオーッ{1B}{1A}ホッホッホ{1B}\\n{1A}ばぁかめい{1B}{1A}俺はカウガウだ{1B}",
+   "jp_show": "モー モー \\n ムオーッ ホッホッホ \\n ばぁかめい 俺はカウガウだ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_80db7d888e10",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=1",
+   "jp": "ぼくが{1A}しゃべれるのはモォ\\n{1A}ぜーったい{1A}ないしょだモォー{1B}",
+   "jp_show": "ぼくが しゃべれるのはモォ\\n ぜーったい ないしょだモォー",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_6b981f964f72",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=93;lines<=6",
+   "jp": "よっ{1B}{1A}なんつってモォ\\n{1A}ぼくは{1A}しゃべれるんだモォ\\n{1A}どーしてだと思う？{1A}モォー\\n{1E}ぜーったい{1A}ないしょだけどモォ\\n{1A}進化のコケを{1A}なめたからだモォ\\n{1A}びっくり{1A}しただろ{1A}モォー",
+   "jp_show": "よっ なんつってモォ\\n ぼくは しゃべれるんだモォ\\n どーしてだと思う？ モォー\\n{1E}ぜーったい ないしょだけどモォ\\n 進化のコケを なめたからだモォ\\n びっくり しただろ モォー",
+   "legacy_len": 126
+  },
+  {
+   "unit_id": "u_dcf0bc83af6b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=23;lines<=3",
+   "jp": "君も{1A}進化のコケ{1A}欲しいかもぉ\\n{1A}\\n{1A}",
+   "jp_show": "君も 進化のコケ 欲しいかもぉ\\n \\n",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_0bdab31b54c3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=76;lines<=5",
+   "jp": "ぼくのことは\\n{1A}ぜーったい{1A}ないしょだモォ{1B}\\n{1A}じゃあ{1A}後の岩の間さがせモォ{1B}\\n{1E}ぼくが{1A}なめちゃったからモォ\\n{1A}ちょっとしか{1A}ないけどね{1A}モォー",
+   "jp_show": "ぼくのことは\\n ぜーったい ないしょだモォ \\n じゃあ 後の岩の間さがせモォ \\n{1E}ぼくが なめちゃったからモォ\\n ちょっとしか ないけどね モォー",
+   "legacy_len": 98
+  },
+  {
+   "unit_id": "u_843ad5a1a4ee",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "そうかい{1A}そんならいいけどモォ\\n{1A}ぼくが{1A}しゃべれるのはモォ\\n{1A}ぜーったい{1A}ないしょだモォー{1B}",
+   "jp_show": "そうかい そんならいいけどモォ\\n ぼくが しゃべれるのはモォ\\n ぜーったい ないしょだモォー",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_263db94b760f",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "＠·10·は\\n爆弾を{1A}投げてきた{1B}",
+   "jp_show": "@[10]は\\n爆弾を 投げてきた",
+   "legacy_len": 28
+  }
+ ]
+}

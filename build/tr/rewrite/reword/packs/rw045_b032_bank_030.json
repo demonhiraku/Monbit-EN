@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw045_b032_bank_030",
+ "source_batch": "b032_bank_030",
+ "scene": "bank_030",
+ "names": "邪帝ギール = Gheel; ノール = Noor; 大神官 = Great Priest; モンビット族 = Monbit; トンテ族 = Tonte",
+ "fingerprint": "73ad63161bf4c7fd",
+ "rows": [
+  {
+   "unit_id": "u_5dd9eafd1bc6",
+   "class": "dialogue",
+   "jp": "北のほこらに{1A}いくんだろ？\\n{1A}おいらに{1A}ついてこいよ{1B}",
+   "jp_show": "北のほこらに いくんだろ？\\n おいらに ついてこいよ",
+   "old_en": "You're going to the north shrine, right?\\n Come with me!",
+   "constraints": "max_slot=28;lines<=2",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "33",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "138",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_d93ea5e86a9a",
+   "class": "dialogue",
+   "jp": "へー{1A}そいつが\\n{1A}ドラゴンのタマゴか…\\n{1A}\\n{1E}探していたんだぜ{1B}\\n{1A}ギール様の{1A}ご命令でよ\\n{1A}悪いが{1A}タマゴはいただくぜ{1B}",
+   "jp_show": "へー そいつが\\n ドラゴンのタマゴか…\\n \\n{1E}探していたんだぜ \\n ギール様の ご命令でよ\\n 悪いが タマゴはいただくぜ",
+   "old_en": "Ohh, so that's\\nthe dragon's egg...\\n \\n{1E}We've been looking for it.\\n Lord Gheel's orders.\\n Sorry, but we'll take that egg.",
+   "constraints": "max_slot=67;lines<=1",
+   "fit": {
+    "src": "67",
+    "enc_bytes": "77",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=67;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_35cbebfbb62e",
+   "class": "dialogue",
+   "jp": "よし{1A}この事を長老様に報告だ{1B}\\n{1A}先に{1A}帰ってますね",
+   "jp_show": "よし この事を長老様に報告だ \\n 先に 帰ってますね",
+   "old_en": "Right, I'll report this to the elder.\\n I'm heading back first.",
+   "constraints": "max_slot=34;lines<=2",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "41",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_c42ea74dd163",
+   "class": "dialogue",
+   "jp": "オーイ{1B}{1A}まってくれよー",
+   "jp_show": "オーイ まってくれよー",
+   "old_en": "Hey! Wait for me!",
+   "constraints": "max_slot=12;lines<=1",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "13",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "109",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e9dd638d942f",
+   "class": "dialogue",
+   "jp": "村の外は{1A}とても危険なんだ\\n{1A}長老様の許しが無いと出せないよ",
+   "jp_show": "村の外は とても危険なんだ\\n 長老様の許しが無いと出せないよ",
+   "old_en": "Outside the village is very dangerous.\\n You can't go out without the elder's permission.",
+   "constraints": "max_slot=40;lines<=2",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "55",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_e42d2c937ebc",
+   "class": "dialogue",
+   "jp": "村の外には\\n{1A}化物たちが{1A}うようよいるぜ\\n{1A}気をつけて{1A}旅をするんだよ{1B}",
+   "jp_show": "村の外には\\n 化物たちが うようよいるぜ\\n 気をつけて 旅をするんだよ",
+   "old_en": "Outside the village,\\n monsters are swarming everywhere.\\n Be careful on your travels.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "51",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ba8b4b276cab",
+   "class": "dialogue",
+   "jp": "おお{1A}これはモンビット族のお方{1B}\\n{1A}長老様から{1A}聞いてます\\n{1A}どうぞ{1A}お通りください{1B}",
+   "jp_show": "おお これはモンビット族のお方 \\n 長老様から 聞いてます\\n どうぞ お通りください",
+   "old_en": "Oh, you're one of the Monbit!\\n The elder told me about you.\\n Please, go right ahead.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "54",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bc31dff6315d",
+   "class": "dialogue",
+   "jp": "世界には{1A}いろいろな種族が\\n{1A}いろいろな家に{1A}住んでいるんだ\\n{1A}ノールの村は{1A}トンテ族の村さ{1B}",
+   "jp_show": "世界には いろいろな種族が\\n いろいろな家に 住んでいるんだ\\n ノールの村は トンテ族の村さ",
+   "old_en": "Many races live in many kinds of houses\\n all over the world.\\n Noor's village is the Tonte village.",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "61",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  }
+ ]
+}

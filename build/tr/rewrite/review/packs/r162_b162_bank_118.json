@@ -1,0 +1,62 @@
+{
+ "batch_id": "r162_b162_bank_118",
+ "names": "竜のキバ = Dragon Fang (short: DrgnFang); 満月の盾 = Full Moon Shield (short: FullMoon); 黄金の鎧 = Golden Armor (short: GoldML); 勇者の盾 = Hero's Shield (short: HeroSH); 鉄のボーガン = Iron Bowgun (short: Iron Xbow); 流星のムチ = Meteor Whip (short: M.Whip); 霧のローブ = Mist Robe; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_1e08a9c3d23c",
+   "class": "dialogue",
+   "jp": "やややっ{1B}{1A}おおー{1B}\\n{1A}あなたは{1A}も{1A}もしや？\\n{1A}\\n{1E}大陸を救い{1A}町を復興させてくれた\\n{1A}うわさの{1A}勇気ある旅のお方では{1B}\\n{1A}これは{1A}失礼しました\\n{1E}まさか{1A}ほっ本当に\\n{1A}モンビットの大神官様が\\n{1A}こうして{1A}いらっしゃるとは{1B}\\n{1E}うむむ{1A}むむむむっ{1A}感動がっ\\n{1A}この感動が{1A}創作意欲を\\n{1A}わきたたせて{1A}くれましたっ{1B}\\n{1E}できます{1B}{1A}町の曲はできますぞ{1B}\\n{1A}今度{1A}町へいらした時には\\n{1A}町に{1A}音楽が{1A}流れてましょう{1B}\\n{1E}モンビットの大神官様\\n{1A}＠Ｍ様の{1A}勇気と力とその愛を\\n{1A}讃えた{1A}町の曲を作りますぞっ{1B}",
+   "jp_show": "やややっ おおー \\n あなたは も もしや？\\n \\n{1E}大陸を救い 町を復興させてくれた\\n うわさの 勇気ある旅のお方では \\n これは 失礼しました\\n{1E}まさか ほっ本当に\\n モンビットの大神官様が\\n こうして いらっしゃるとは \\n{1E}うむむ むむむむっ 感動がっ\\n この感動が 創作意欲を\\n わきたたせて くれましたっ \\n{1E}できます 町の曲はできますぞ \\n 今度 町へいらした時には\\n 町に 音楽が 流れてましょう \\n{1E}モンビットの大神官様\\n @M様の 勇気と力とその愛を\\n 讃えた 町の曲を作りますぞっ",
+   "en": "Wha-wha-what?! Ohhh! Are you...?\\n{1E}The famous brave traveler who saved the continent and rebuilt the towns? Forgive me!\\n{1E}No way... it's true! The Great Priest of the Monbit is here like this!\\n{1E}Mmm, mmmmm! I'm moved! This feeling has stirred my creative urge!\\n{1E}I can do it! I can make a town tune! Next time you visit, music will play in the town!\\n{1E}Great Priest of the Monbit! I'll compose a town tune praising @M's courage, strength, and love!"
+  },
+  {
+   "unit_id": "u_fb0d012ce508",
+   "class": "markerless-plain",
+   "jp": "竜のキバ（りゅうのきば）\\n戦闘中使うと{1A}すこしの間だけ\\n力が{1A}·12·倍にあがる",
+   "jp_show": "竜のキバ（りゅうのきば）\\n戦闘中使うと すこしの間だけ\\n力が [12]倍にあがる",
+   "en": "Dragon Fang\\nUsed in battle, strength is\\n[12]x for a short while."
+  },
+  {
+   "unit_id": "u_a1129d3f5b51",
+   "class": "record",
+   "jp": "鋼鉄のボーガン（はがねのぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·18··15·ポイントあがる",
+   "jp_show": "鋼鉄のボーガン（はがねのぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[18][15]ポイントあがる",
+   "en": "Steel Bowgun\\nEquip: Attack +[18][15] against\\nboth far and near enemies."
+  },
+  {
+   "unit_id": "u_cb2a2246085a",
+   "class": "markerless-plain",
+   "jp": "流星のムチ（りゅうせいのむち）\\n装備すると{1A}攻撃力が·18··15·ポイント\\nあがり{1A}連続攻撃ができる",
+   "jp_show": "流星のムチ（りゅうせいのむち）\\n装備すると 攻撃力が[18][15]ポイント\\nあがり 連続攻撃ができる",
+   "en": "Meteor Whip\\nEquip: Attack +[18][15], and\\nallows repeated attacks"
+  },
+  {
+   "unit_id": "u_6cec15e4dee5",
+   "class": "markerless-plain",
+   "jp": "霧のローブ（きりのろーぶ）\\n装備すると{1A}防御力が\\n·17··10·ポイントあがる",
+   "jp_show": "霧のローブ（きりのろーぶ）\\n装備すると 防御力が\\n[17][10]ポイントあがる",
+   "en": "Mist Robe\\nEquip: Defense +[17][10]"
+  },
+  {
+   "unit_id": "u_0bdd4299ac18",
+   "class": "markerless-plain",
+   "jp": "勇者の盾（ゆうしゃのたて）\\n装備すると{1A}防御力が\\n·15··15·ポイントあがる",
+   "jp_show": "勇者の盾（ゆうしゃのたて）\\n装備すると 防御力が\\n[15][15]ポイントあがる",
+   "en": "Hero's Shield\\nEquip: Defense +[15][15]"
+  },
+  {
+   "unit_id": "u_a477d19ba761",
+   "class": "markerless-plain",
+   "jp": "黄金の鎧（おうごんのよろい）\\n装備すると{1A}防御力が\\n·17··10·ポイントあがる",
+   "jp_show": "黄金の鎧（おうごんのよろい）\\n装備すると 防御力が\\n[17][10]ポイントあがる",
+   "en": "Golden Armor\\nEquip: Defense +[17][10]"
+  },
+  {
+   "unit_id": "u_3327cd47b601",
+   "class": "markerless-plain",
+   "jp": "満月の盾（まんげつのたて）\\n装備すると{1A}防御力が\\n·16··10·ポイントあがる",
+   "jp_show": "満月の盾（まんげつのたて）\\n装備すると 防御力が\\n[16][10]ポイントあがる",
+   "en": "Full Moon Shield\\nEquip: Defense +[16][10]"
+  }
+ ]
+}

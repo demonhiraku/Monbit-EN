@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw216_b127_bank_102",
+ "fingerprint": "0b1c01c36fe1e3d3",
+ "units": {
+  "u_6a97004b0d61": {
+   "old": "I'm so happy! \\nBecause Evil King Buul was defeated,\\nthis country is getting warm again...",
+   "new": "I'm so happy! \\nEvil King Buul is beaten,\\nso this country is warm again...",
+   "round": 1
+  },
+  "u_2b8c46c97401": {
+   "old": "My father in heaven\\nmust be happy too. \\nPeace for the whole world isn't far off now.",
+   "new": "My father in heaven\\nmust be happy too. \\nWorld peace isn't far off now.",
+   "round": 1
+  },
+  "u_d65b20910f61": {
+   "old": "No way! It's cold, I hate it! \\nThey say there's a paradise island somewhere! \\n{1E}I want to go there! \\nI want to eat tasty food on a warm island\\nand play to my heart's content!",
+   "new": "No way! It's cold, I hate it! \\nThey say there's a paradise island somewhere! \\n{1E}I want to go there! \\nI want to eat tasty food on a warm island\\nand play all I want!",
+   "round": 1
+  },
+  "u_8d76fceefc51": {
+   "old": "Yay! It's gotten warm,\\nso now I can finally play outside!",
+   "new": "Great, it's warm now,\\nso I can play outside!",
+   "round": 2
+  },
+  "u_75465f380511": {
+   "old": "My father was a warrior.\\nBut Gheel and his lot killed him.\\nMy poor father...\\n{1E}Among the evil ones, there are some\\nwho are very strong, who can merge,\\nsplit apart, or use combo attacks.\\n{1E}But he said, \"It's to protect you all.\\nI'm scared, but I'll muster my courage and go fight,\"\\nand then he left... boo hoo hoo.",
+   "new": "My dad was a warrior.\\nBut Gheel's lot killed him.\\nMy poor dad...\\n{1E}Some evil ones are very strong:\\nthey merge, split,\\nor use combo attacks.\\n{1E}But he said, \"It's to protect you all.\\nI'm scared, but I'll find the courage to go fight,\"\\nand then he left... boo hoo hoo.",
+   "round": 2
+  },
+  "u_ee891002db3d": {
+   "old": "Phew... when it's this cold, *cough*\\nit's hard on an old body like mine.\\nNot long ago, it wasn't like this...\\n{1E}Cough, cough. If you go south along the coast,\\nthere's a village called Trek.\\nBefore, you could get there from inland, though.",
+   "new": "Phew... this cold is tough on an old man, *cough*.\\nIt wasn't like this before...\\n{1E}Cough, cough. Go south along the coast\\nto Trek village. You used to get there\\nfrom inland, though.",
+   "round": 2
+  },
+  "u_6fbe3d3c2fc2": {
+   "old": "If you go east along the coast,\\nthere's a village called Zelus, or so...\\nI'm sure I've heard of it.",
+   "new": "Go east along the coast,\\nthey say Zelus's village is there...\\nI'm sure I heard that.",
+   "round": 2
+  },
+  "u_5994c8022ad4": {
+   "old": "Hey, if you're a traveler, you know it, right?\\nThat legendary island.\\nThey say it was actually an island of monsters.",
+   "new": "Hey, if you travel, you know, right?\\nThat fabled isle\\nwas a real monster isle, they say.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

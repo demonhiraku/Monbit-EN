@@ -1,0 +1,216 @@
+{
+ "batch_id": "b189_bank_154",
+ "scene": "bank_154",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_5998a2dc3c25",
+   "jp": "なんと \\n扉は ロックされている \\n出ることが できない"
+  },
+  {
+   "unit_id": "u_995c982edfae",
+   "jp": "@[10]は\\n念波を使った \\n \\nなんと \\n石像には スイッチがあった \\n"
+  }
+ ],
+ "names": "邪王ブール = Buul; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); 邪王 = Evil King; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_3ee196b922f7",
+   "class": "fullscan-candidate",
+   "role": "inline-candidate",
+   "constraints": "max_slot=28",
+   "jp": "だド邪悪の軍団は\\n待ち伏せを{1A}していた{1B}\\n{1A}",
+   "jp_show": "だド邪悪の軍団は\\n待ち伏せを していた \\n",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_dc3121dfe57a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=13;lines<=1",
+   "jp": "ここから先は{1A}とおさん{1B}",
+   "jp_show": "ここから先は とおさん",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_72c83398c35b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=26",
+   "jp": "邪悪の軍団は\\n待ち伏せを{1A}していた{1B}\\n{1A}",
+   "jp_show": "邪悪の軍団は\\n待ち伏せを していた \\n",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_dc4b2b6fbcc4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=1",
+   "jp": "おりゃー{1B}\\n{1A}これでも{1A}くらえい{1B}{1B}",
+   "jp_show": "おりゃー \\n これでも くらえい",
+   "legacy_len": 15
+  },
+  {
+   "unit_id": "u_69cc31e91ebe",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=1",
+   "jp": "どいつも{1A}こいつも\\n{1A}役にたたぬ{1A}やつらだわ{1B}\\n{1A}",
+   "jp_show": "どいつも こいつも\\n 役にたたぬ やつらだわ \\n",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_4537633489d5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=23;lines<=3",
+   "jp": "とはいえ\\n{1A}よくぞ{1A}ここまで{1A}来たものよ\\n{1A}",
+   "jp_show": "とはいえ\\n よくぞ ここまで 来たものよ\\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_bc0a005a0d4f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=3",
+   "jp": "フフフ{1A}だがな\\n{1A}ここへ来たのは\\n{1A}不運というものよ",
+   "jp_show": "フフフ だがな\\n ここへ来たのは\\n 不運というものよ",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_93516c8020fa",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "邪王の中の邪王である\\n{1A}このブールには\\n{1A}おまえの剣など{1A}通用せんぞ{1B}",
+   "jp_show": "邪王の中の邪王である\\n このブールには\\n おまえの剣など 通用せんぞ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_7967b0ed7c79",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "それどころか\\n{1A}剣をぬく前に{1A}おまえらなど\\n{1A}氷に固めて{1A}砕いてやるわ{1B}{1B}",
+   "jp_show": "それどころか\\n 剣をぬく前に おまえらなど\\n 氷に固めて 砕いてやるわ",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_6b6ccb9e5eed",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "ギールさま{1A}のちほど\\n{1A}冷凍ドラゴンなぞ\\n{1A}届けますので{1A}楽しみに…フフフフ",
+   "jp_show": "ギールさま のちほど\\n 冷凍ドラゴンなぞ\\n 届けますので 楽しみに…フフフフ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_6dee7b48ea44",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=58",
+   "jp": "モンビットの印の輪が\\n光りかがやいた{1B}\\n{1A}\\nアメリの印はみちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "jp_show": "モンビットの印の輪が\\n光りかがやいた \\n \\nアメリの印はみちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "legacy_len": 97
+  },
+  {
+   "unit_id": "u_4466bbdca5cb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "＠·10·は\\nアメリの印を\\n手に入れた",
+   "jp_show": "@[10]は\\nアメリの印を\\n手に入れた",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_f47359b8f203",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "なかなかのものよ\\n{1A}モンビット族の{1A}生き残りめが…\\n{1A}私だ{1B}{1A}ギールだよ",
+   "jp_show": "なかなかのものよ\\n モンビット族の 生き残りめが…\\n 私だ ギールだよ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_c91a96d035aa",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=3",
+   "jp": "おまえたちが\\n{1A}ここまで{1A}成長するとはな\\n{1A}たいしたものよ",
+   "jp_show": "おまえたちが\\n ここまで 成長するとはな\\n たいしたものよ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_eb71be4cdc4b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "モンビット族の王女までも\\n{1A}いっしょだったとは\\n{1A}少々{1A}おどろいたぞ{1B}",
+   "jp_show": "モンビット族の王女までも\\n いっしょだったとは\\n 少々 おどろいたぞ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_f0bfaf90f4c7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=1",
+   "jp": "それにしても\\n{1A}ブールめは{1A}大バカ者よ{1B}\\n{1A}",
+   "jp_show": "それにしても\\n ブールめは 大バカ者よ \\n",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_50b306ee099e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "邪王の中の邪王などと\\n{1A}ほざきおって…\\n{1A}情けない奴だわ",
+   "jp_show": "邪王の中の邪王などと\\n ほざきおって…\\n 情けない奴だわ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_1af446bc1c6b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "さて{1A}おまえたち\\n{1A}あくまでも{1A}わしを倒そうなどと\\n{1A}夢を見ておるようだが…",
+   "jp_show": "さて おまえたち\\n あくまでも わしを倒そうなどと\\n 夢を見ておるようだが…",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_50a2251e9251",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=3",
+   "jp": "賢い者であれば\\n{1A}無駄な努力は{1A}せぬものよ{1B}\\n{1A}",
+   "jp_show": "賢い者であれば\\n 無駄な努力は せぬものよ \\n",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_fc479502584c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "まして{1A}結果のわかりきった\\n{1A}苦難の旅を{1A}続けようとは…\\n{1A}まったく{1A}おろかなことだぞ{1B}",
+   "jp_show": "まして 結果のわかりきった\\n 苦難の旅を 続けようとは…\\n まったく おろかなことだぞ",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_9db6d304192e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "まあ{1A}せいぜい好きにせいっ\\n{1A}おまえたちが{1A}我が城へ来る日を\\n{1A}楽しみに{1A}待っておるわ{1B}",
+   "jp_show": "まあ せいぜい好きにせいっ\\n おまえたちが 我が城へ来る日を\\n 楽しみに 待っておるわ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_20e1451e450a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=3",
+   "jp": "ふふふ…\\n{1A}ふはは{1A}ふはははははは…\\n{1A}",
+   "jp_show": "ふふふ…\\n ふはは ふはははははは…\\n",
+   "legacy_len": 36
+  }
+ ]
+}

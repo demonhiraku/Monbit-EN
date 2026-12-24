@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw180_b103_bank_077",
+ "source_batch": "b103_bank_077",
+ "scene": "bank_077",
+ "names": "ジンタ = Jinta",
+ "fingerprint": "e804f0219f52991e",
+ "rows": [
+  {
+   "unit_id": "u_12d4e0e39e42",
+   "class": "dialogue",
+   "jp": "こ{1A}これは\\n{1A}私の命の{1A}恩人どの{1B}\\n{1A}\\n{1E}その節は\\n{1A}ありがとう{1A}ございました\\n{1A}\\n{1E}せっかく{1A}助かった命です{1B}\\n{1A}\\n{1A}\\n{1E}このジンタ\\n{1A}世界一の{1A}かじやを目指して\\n{1A}がんばります{1B}\\n{1E}あなたさまも\\n{1A}どうぞ{1A}がんばって\\n{1A}旅の目的を{1A}果たしてください{1B}",
+   "jp_show": "こ これは\\n 私の命の 恩人どの \\n \\n{1E}その節は\\n ありがとう ございました\\n \\n{1E}せっかく 助かった命です \\n \\n \\n{1E}このジンタ\\n 世界一の かじやを目指して\\n がんばります \\n{1E}あなたさまも\\n どうぞ がんばって\\n 旅の目的を 果たしてください",
+   "old_en": "Th-this is\\n my lifesaver!\\n \\n{1E}Thank you\\n for what you did then.\\n \\n{1E}My life was saved thanks to you.\\n \\n \\n{1E}I, Jinta,\\n will do my best to become\\n the world's greatest blacksmith.\\n{1E}You too,\\n please do your best\\n and fulfill your journey's purpose.",
+   "constraints": "max_slot=143;lines<=1",
+   "fit": {
+    "src": "143",
+    "enc_bytes": "149",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "12",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=143;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bece7101e5bf",
+   "class": "dialogue",
+   "jp": "また{1A}後できて下さい\\n{1A}最高の技をもって\\n{1A}剣を鍛えておきましょう{1B}",
+   "jp_show": "また 後できて下さい\\n 最高の技をもって\\n 剣を鍛えておきましょう",
+   "old_en": "Please come back later.\\n I will forge the sword\\n with my finest skill.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "43",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c9319e9a58ac",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}\\n{1A}\\n{1E}この{1A}かじやのジンタ\\n{1A}一生{1A}あなたさまの\\n{1A}ご恩は{1A}忘れません{1B}",
+   "jp_show": "ありがとう ございました \\n \\n \\n{1E}この かじやのジンタ\\n 一生 あなたさまの\\n ご恩は 忘れません",
+   "old_en": "Thank you very much.\\n \\n \\n{1E}I, Jinta the blacksmith,\\n will never forget your kindness\\n as long as I live.",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "65",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw400_b247_bank_135",
+ "source_batch": "b247_bank_135",
+ "scene": "bank_135",
+ "names": "(none)",
+ "fingerprint": "a112e6005b7fc87e",
+ "rows": [
+  {
+   "unit_id": "u_cd3052ec1a29",
+   "class": "markerless-plain",
+   "jp": "Ｒ{1A}うけた{1B}",
+   "jp_show": "Ｒ うけた",
+   "old_en": "R Received",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "9",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "75",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  }
+ ]
+}

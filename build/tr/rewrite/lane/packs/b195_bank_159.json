@@ -1,0 +1,90 @@
+{
+ "batch_id": "b195_bank_159",
+ "scene": "bank_159",
+ "prev": [],
+ "next": [],
+ "names": "オンアダ = Onada",
+ "rows": [
+  {
+   "unit_id": "u_80265ea74433",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "おう{1A}おう{1A}おう{1B}\\n{1A}まったく{1A}しつっこい奴らだぜ{1B}\\n{1A}よくも{1A}ここまで来たもんでい",
+   "jp_show": "おう おう おう \\n まったく しつっこい奴らだぜ \\n よくも ここまで来たもんでい",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_70aa0ac34bc4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "だがな{1A}これ以上奥へ\\n{1A}行かせるわけにゃ{1A}いかねえんだ{1B}\\n{1A}おーい{1A}みんなぁー…",
+   "jp_show": "だがな これ以上奥へ\\n 行かせるわけにゃ いかねえんだ \\n おーい みんなぁー…",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_96a8257bb0ef",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=1",
+   "jp": "みんな{1A}出てきて\\n{1A}こいつらを\\n{1A}たっぷり{1A}かわいがってやんな{1B}",
+   "jp_show": "みんな 出てきて\\n こいつらを\\n たっぷり かわいがってやんな",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_86e14a3522fc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=1",
+   "jp": "へっへっへっ\\n{1A}おまえら{1A}ほえづらかくなよ\\n{1A}後悔しても{1A}もう遅いぜっ{1B}",
+   "jp_show": "へっへっへっ\\n おまえら ほえづらかくなよ\\n 後悔しても もう遅いぜっ",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_e1fb3f70e293",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=1",
+   "jp": "くそっ{1A}くそっ{1A}くそーおっ{1B}\\n{1A}なめたまねを{1A}しゃーがって{1B}\\n{1A}",
+   "jp_show": "くそっ くそっ くそーおっ \\n なめたまねを しゃーがって \\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_cdc11bcf70d6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=1",
+   "jp": "こうなりゃ{1A}このあっしが\\n{1A}オンアダさまが\\n{1A}やったろうじゃねいかい{1B}",
+   "jp_show": "こうなりゃ このあっしが\\n オンアダさまが\\n やったろうじゃねいかい",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_5d3a51d6ed35",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=1",
+   "jp": "へっへっへ{1B}\\n{1A}あっしが{1A}そう簡単に\\n{1A}やられるもんかい{1B}",
+   "jp_show": "へっへっへ \\n あっしが そう簡単に\\n やられるもんかい",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_a837f0b42c1a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "へっへっへ{1B}{1A}悪いねぇ\\n{1A}あっしの{1A}しつこさは\\n{1A}天下一品なんすよ…",
+   "jp_show": "へっへっへ 悪いねぇ\\n あっしの しつこさは\\n 天下一品なんすよ…",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_3d1e917d02b9",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "なんと{1A}宝箱は\\nオンアダの{1A}仕掛けた\\n爆弾だった",
+   "jp_show": "なんと 宝箱は\\nオンアダの 仕掛けた\\n爆弾だった",
+   "legacy_len": 49
+  }
+ ]
+}

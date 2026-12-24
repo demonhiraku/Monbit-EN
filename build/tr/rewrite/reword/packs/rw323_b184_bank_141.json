@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw323_b184_bank_141",
+ "source_batch": "b184_bank_141",
+ "scene": "bank_141",
+ "names": "邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 光の杖 = Light Staff (short: LiteRD); 王家の証 = Royal Seal (short: RoySeal); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "d99ab2721cff0fda",
+ "rows": [
+  {
+   "unit_id": "u_68a12f59e38f",
+   "class": "dialogue",
+   "jp": "大神官＠Ｍ様\\n{1A}どうか{1A}あなた様の知恵と勇気\\n{1A}そして{1A}ドラゴンの力をもって\\n{1E}王女＠Ｑ様を守り\\n{1A}必ずや{1A}邪帝ギールの野望を\\n{1A}打ち破ってください{1B}",
+   "jp_show": "大神官@M様\\n どうか あなた様の知恵と勇気\\n そして ドラゴンの力をもって\\n{1E}王女@Q様を守り\\n 必ずや 邪帝ギールの野望を\\n 打ち破ってください",
+   "old_en": "Great Priest @M, with your wisdom and courage and the dragon's power,\\n{1E}protect Princess @Q and surely defeat the Evil Emperor Gheel's ambition.",
+   "constraints": "max_slot=100;lines<=1",
+   "fit": {
+    "src": "100",
+    "enc_bytes": "102",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=100;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6db8ccc363fe",
+   "class": "dialogue",
+   "jp": "これは…大神官＠Ｍ様{1B}\\n{1A}お父様に{1A}よう似てらっしゃる\\n{1A}ご無事で{1A}いらしたんですね{1B}\\n{1E}なっなんと{1A}王女＠Ｑ様も\\n{1A}ごいっしょとは\\n{1A}これを{1A}奇跡と言わずして…{1B}\\n{1E}王女＠Ｑ様には\\n{1A}王より預りし{1A}品がございます\\n{1A}この{1A}光の杖でございます{1B}\\n{1E}光の杖の{1A}聖なる輝きは\\n{1A}邪悪の者に{1A}大いなる打撃を\\n{1A}与えるものと{1A}聞いております\\n{1E}お身を{1A}お守りいただくためにも\\n{1A}この光の杖を\\n{1A}お持ちください{1B}",
+   "jp_show": "これは…大神官@M様 \\n お父様に よう似てらっしゃる\\n ご無事で いらしたんですね \\n{1E}なっなんと 王女@Q様も\\n ごいっしょとは\\n これを 奇跡と言わずして… \\n{1E}王女@Q様には\\n 王より預りし 品がございます\\n この 光の杖でございます \\n{1E}光の杖の 聖なる輝きは\\n 邪悪の者に 大いなる打撃を\\n 与えるものと 聞いております\\n{1E}お身を お守りいただくためにも\\n この光の杖を\\n お持ちください",
+   "old_en": "This is... Great Priest @M.\\nYou look so much like your father.\\nSo you were safe after all.\\n{1E}Wh-what, Princess @Q is with you too?\\nIf this is not a miracle, what is...\\n{1E}For Princess @Q, I have something the King entrusted to me.\\nIt is this Light Staff.\\n{1E}I hear the Light Staff's holy radiance deals a great blow to the evil one.\\n{1E}To protect yourself as well, please take this Light Staff.",
+   "constraints": "max_slot=249;lines<=1",
+   "fit": {
+    "src": "249",
+    "enc_bytes": "265",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "19",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=249;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e1d6bebb74ab",
+   "class": "dialogue",
+   "jp": "＠·10·様が{1A}必ず\\n{1A}邪帝ギールを{1A}倒されると\\n{1A}信じております{1B}",
+   "jp_show": "@[10]様が 必ず\\n 邪帝ギールを 倒されると\\n 信じております",
+   "old_en": "I believe @[10] will surely defeat the Evil Emperor Gheel.",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "39",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  }
+ ]
+}

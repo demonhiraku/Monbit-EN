@@ -1,0 +1,55 @@
+{
+ "batch_id": "r178_b178_bank_126",
+ "names": "オースランド = Ausland; 邪帝ギール = Gheel; クモ魔道 = Spider; 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_5c7882274213",
+   "class": "dialogue",
+   "jp": "やはり{1A}モンビット族の王家の\\n{1A}＠Ｑ様で{1A}ございますな{1B}\\n{1A}\\n{1E}モンビット族は{1A}最後まで\\n{1A}平和を守らんと{1A}戦ってくれました\\n{1A}なんとも{1A}言いようもないです…\\n{1E}この{1A}オースランドも\\n{1A}ギールのために{1A}すっかり\\n{1A}ご覧の{1A}ありさまですわい\\n{1E}しかも{1A}守り神の石像を奪われ\\n{1A}人心も{1A}乱れに乱れ\\n{1A}皆{1A}不安に{1A}おののいとります\\n{1E}石像様を奪ったのは\\n{1A}北の山脈の{1A}洞くつに巣くう\\n{1A}クモ魔道の{1A}仕わざですわい\\n{1E}なんとか{1A}石像様を…{1A}おっおお？\\n{1A}まっまさか{1A}そこに\\n{1A}お持ちに{1A}なっているのは…{1B}？\\n{1E}さすが{1A}＠Ｑ様じゃ\\n{1A}やさしきお姿からは{1A}想像できぬ\\n{1A}勇気を{1A}お持ちでらっしゃる{1B}\\n{1E}さあ{1A}そこへ…その台座へ\\n{1A}石像様を{1A}安置くだされ{1B}\\n{1A}お願いいたしまする",
+   "jp_show": "やはり モンビット族の王家の\\n @Q様で ございますな \\n \\n{1E}モンビット族は 最後まで\\n 平和を守らんと 戦ってくれました\\n なんとも 言いようもないです…\\n{1E}この オースランドも\\n ギールのために すっかり\\n ご覧の ありさまですわい\\n{1E}しかも 守り神の石像を奪われ\\n 人心も 乱れに乱れ\\n 皆 不安に おののいとります\\n{1E}石像様を奪ったのは\\n 北の山脈の 洞くつに巣くう\\n クモ魔道の 仕わざですわい\\n{1E}なんとか 石像様を… おっおお？\\n まっまさか そこに\\n お持ちに なっているのは… ？\\n{1E}さすが @Q様じゃ\\n やさしきお姿からは 想像できぬ\\n 勇気を お持ちでらっしゃる \\n{1E}さあ そこへ…その台座へ\\n 石像様を 安置くだされ \\n お願いいたしまする",
+   "en": "As I thought, you must be @Q of the Monbit royal family.\\n{1E}The Monbit fought to the end to keep peace. I have no words...\\n{1E}This Ausland, too, is in this state you see, all because of Gheel.\\n{1E}Worse, our guardian Stone Idol was stolen, the people's hearts are in chaos, and all tremble in fear.\\n{1E}The Spider Mage, nesting in caves of the northern mountains, stole the Stone Idol.\\n{1E}If only we could somehow... Oh? Oh my? Could what you carry there be...?\\n{1E}As expected of @Q! You have a courage one would never imagine from your gentle look.\\n{1E}Now, there... place the Stone Idol on that pedestal. I beg you."
+  },
+  {
+   "unit_id": "u_0cd35cd7f045",
+   "class": "dialogue",
+   "jp": "お父様の大神官どのは\\n{1A}勇猛果敢な{1A}お方でした\\n{1A}実に{1A}くやしゅうございますな、",
+   "jp_show": "お父様の大神官どのは\\n 勇猛果敢な お方でした\\n 実に くやしゅうございますな、",
+   "en": "Your father, the Great Priest, was brave and resolute.\\nWhat a bitter shame."
+  },
+  {
+   "unit_id": "u_fb3b4a87671a",
+   "class": "dialogue",
+   "jp": "この{1A}オースランドも\\n{1A}ギールのために{1A}すっかり\\n{1A}ご覧の{1A}ありさまですわい",
+   "jp_show": "この オースランドも\\n ギールのために すっかり\\n ご覧の ありさまですわい",
+   "en": "This Ausland, too, is in this state you see, all due to Gheel."
+  },
+  {
+   "unit_id": "u_b151cfef44c9",
+   "class": "dialogue",
+   "jp": "しかも{1A}守り神の石像様を奪われ\\n{1A}人心も{1A}乱れに乱れ\\n{1A}皆{1A}不安に{1A}おののいとります",
+   "jp_show": "しかも 守り神の石像様を奪われ\\n 人心も 乱れに乱れ\\n 皆 不安に おののいとります",
+   "en": "Our guardian Idol is stolen,\\nhearts are in turmoil\\nand all live in fear."
+  },
+  {
+   "unit_id": "u_61d45c6769eb",
+   "class": "dialogue-strict",
+   "jp": "石像様を奪ったのは\\n{1A}北の山脈の{1A}洞くつに巣くう\\n{1A}クモ魔道の{1A}仕わざですわい\\n{1E}なんとか{1A}石像を奪い返し\\n{1A}地に平和を{1A}人の心に希望を\\n{1A}取り戻したいものですがのう…",
+   "jp_show": "石像様を奪ったのは\\n 北の山脈の 洞くつに巣くう\\n クモ魔道の 仕わざですわい\\n{1E}なんとか 石像を奪い返し\\n 地に平和を 人の心に希望を\\n 取り戻したいものですがのう…",
+   "en": "The Spider Mage in the north cave took the Idol.{1E}We need it back for peace and hope."
+  },
+  {
+   "unit_id": "u_4b1495092541",
+   "class": "dialogue",
+   "jp": "なんとか{1A}石像を奪い返し\\n{1A}地に平和を{1A}人の心に希望を\\n{1A}取り戻したいものですがのう…",
+   "jp_show": "なんとか 石像を奪い返し\\n 地に平和を 人の心に希望を\\n 取り戻したいものですがのう…",
+   "en": "If only we could retake the Idol\\nand restore peace on earth and hope\\nto human hearts..."
+  },
+  {
+   "unit_id": "u_14c12491c604",
+   "class": "dialogue",
+   "jp": "やはり{1A}モンビット族の王家の\\n{1A}＠Ｑ様で{1A}ございますな{1B}\\n{1A}\\n{1E}モンビット族は{1A}最後まで\\n{1A}平和を守らんと{1A}戦ってくれました\\n{1A}なんとも{1A}言いようもないです…\\n{1E}この{1A}オースランドも\\n{1A}ギールのために{1A}すっかり\\n{1A}ご覧の{1A}ありさまですわい\\n{1E}しかも{1A}守り神の石像様を奪われ\\n{1A}人心も{1A}乱れに乱れ\\n{1A}皆{1A}不安に{1A}おののいとります\\n{1E}石像様を奪ったのは\\n{1A}北の山脈の{1A}洞くつに巣くう\\n{1A}クモ魔道の{1A}仕わざですわい\\n{1E}なんとか{1A}石像を奪い返し\\n{1A}地に平和を{1A}人の心に希望を\\n{1A}取り戻したいものですがのう…",
+   "jp_show": "やはり モンビット族の王家の\\n @Q様で ございますな \\n \\n{1E}モンビット族は 最後まで\\n 平和を守らんと 戦ってくれました\\n なんとも 言いようもないです…\\n{1E}この オースランドも\\n ギールのために すっかり\\n ご覧の ありさまですわい\\n{1E}しかも 守り神の石像様を奪われ\\n 人心も 乱れに乱れ\\n 皆 不安に おののいとります\\n{1E}石像様を奪ったのは\\n 北の山脈の 洞くつに巣くう\\n クモ魔道の 仕わざですわい\\n{1E}なんとか 石像を奪い返し\\n 地に平和を 人の心に希望を\\n 取り戻したいものですがのう…",
+   "en": "As I thought, you must be @Q of the Monbit royal family.\\n{1E}The Monbit fought to the very end to protect peace. I cannot find the words...\\n{1E}This Ausland, too, has been reduced to this state you see before you, all because of Gheel.\\n{1E}What's more, our guardian Stone Idol has been stolen, the people's hearts are in utter turmoil, and everyone trembles with fear.\\n{1E}It was the work of the Spider Mage, who nests in the caves of the northern mountains, that stole the Stone Idol.\\n{1E}If only we could somehow take back the Stone Idol, and restore peace to the land and hope to people's hearts..."
+  }
+ ]
+}

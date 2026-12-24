@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw359_b207_bank_186",
+ "fingerprint": "816bf01ad4df8784",
+ "units": {
+  "u_e7c227af2f8f": {
+   "old": "Oh, traveler.\\n \\n \\n{1E}Do you know Talia village on the eastern coast of Yourland?\\n \\n{1E}I hear someone in that village holds a treasure called the Truth Orb.\\n{1E}Sorry I can only tell you stories like this. Did it help your journey?",
+   "new": "Oh, traveler.\\n \\n \\n{1E}Do you know Talia village on the eastern coast of Yourland?\\n \\n{1E}I hear someone in that village holds a treasure called the Truth Orb.\\n{1E}Sorry I can only tell you stories like this. Did it help your trip?",
+   "round": 1
+  },
+  "u_933d91994bfa": {
+   "old": "Even so, how strong you travelers are! I'm sure you'll make a name for yourselves.",
+   "new": "Even so, how strong you travelers are! I'm sure you'll become famous.",
+   "round": 1
+  },
+  "u_4475bc9db0ed": {
+   "old": "Oh, is that true? I knew it... There's no town of Utopia in this world now.",
+   "new": "Really? I knew it... No town of Utopia exists in this world now.",
+   "round": 2
+  },
+  "u_70bfb283a524": {
+   "old": "I knew it... It's long been said monsters live in the sea, but the town of Utopia...\\n{1E}Ugh, brrr! What a terrible thing that was.",
+   "new": "I knew it... Monsters have long been said to live in the sea, but Utopia's town...\\n{1E}Ugh, brrr! What a terrible thing that was.",
+   "round": 2
+  },
+  "u_478fedc92aa4": {
+   "old": "If you've crossed the sea, you've heard of a very beautiful, wonderful town, haven't you?\\n{1E}That story sounds pretty suspicious to me. With the Truth Orb, I think you'd know what it's really like.\\n{1E}Try that Truth Orb in the town of rumor, and you'd learn the mystery too, though...",
+   "new": "If you travel across the sea, you've heard of a very lovely, nice town, right?\\n{1E}That story sounds shady. With the Truth Orb, you'd see what it's like.\\n{1E}Use the Truth Orb in that rumored town to learn the mystery too, though...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

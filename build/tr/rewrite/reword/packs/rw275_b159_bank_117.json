@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw275_b159_bank_117",
+ "source_batch": "b159_bank_117",
+ "scene": "bank_117",
+ "names": "カヤバシー = Kayabashi; リントン = Linton",
+ "fingerprint": "3cd165506554273c",
+ "rows": [
+  {
+   "unit_id": "u_480076735f27",
+   "class": "dialogue",
+   "jp": "やあ{1A}おれはカヤバシーだ{1B}\\n{1A}また{1A}来てくれたのかい\\n{1A}外のようすは{1A}どうかね？",
+   "jp_show": "やあ おれはカヤバシーだ \\n また 来てくれたのかい\\n 外のようすは どうかね？",
+   "old_en": "Hey, I'm Kayabashi.\\n You came back again?\\n How's it look outside?",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "43",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b42ff5fac0c3",
+   "class": "dialogue",
+   "jp": "そうか{1A}残念だなぁ…\\n{1A}また外にでも出て\\n{1A}思い出したら{1A}来てくれよ",
+   "jp_show": "そうか 残念だなぁ…\\n また外にでも出て\\n 思い出したら 来てくれよ",
+   "old_en": "I see... that's a shame.\\n If you go out again\\n and think of me, come back.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "45",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a8fd61b27343",
+   "class": "dialogue",
+   "jp": "やっぱり{1A}持っていくのかい？\\n{1A}それじゃあ\\n{1A}＠·11·をわたすよ",
+   "jp_show": "やっぱり 持っていくのかい？\\n それじゃあ\\n @[11]をわたすよ",
+   "old_en": "So you'll take it after all?\\n Then here,\\n take the @[11].",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "34",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  }
+ ]
+}

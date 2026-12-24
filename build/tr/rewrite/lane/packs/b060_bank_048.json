@@ -1,0 +1,216 @@
+{
+ "batch_id": "b060_bank_048",
+ "scene": "bank_048",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_574d5ce6ade7",
+   "jp": "おにいちゃんが\\n たすけてくれたんでしょっ \\n ぼくたちの むらを ありがと\\n{1E}でもね にしのほうにはね\\n もーっと こわいやつがいるってさ\\n せきぞう ぬすんだやつらしいよ"
+  },
+  {
+   "unit_id": "u_25cdafece9f8",
+   "jp": "この先の 洞くつの邪悪なる者\\n バーマによって モッコロの村人は\\n 口もきけぬような目に…うううっ\\n{1E}バーマは 邪帝ギールの部下\\n 邪王レッダの軍団の者で\\n 魔術を使う 恐ろしい奴です"
+  }
+ ],
+ "names": "ユーアランド = Yourland; バーマ = Bama; 邪帝ギール = Gheel; 邪王レッダ = Redda; つるのロープ = Vine Rope; タウリー = Taury; アルジ = Arji; モッコロ = Mokkoro; 大神官 = Great Priest; モンビット族 = Monbit; タルブ族 = Talb",
+ "rows": [
+  {
+   "unit_id": "u_67869ec8d482",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "タウリーさんから{1A}聞いてます\\n{1A}ありがとう{1A}ございました{1B}\\n{1A}気をつけて{1A}旅をしてください{1B}",
+   "jp_show": "タウリーさんから 聞いてます\\n ありがとう ございました \\n 気をつけて 旅をしてください",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_87574fd71f4d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=2",
+   "jp": "ここはの{1A}タルブ族の村\\n{1A}モッコロと{1A}いうんじゃよ",
+   "jp_show": "ここはの タルブ族の村\\n モッコロと いうんじゃよ",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_c0e218728ae9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "以前{1A}おれも{1A}旅してたんだけど\\n{1A}恐くなってな{1A}やめちまったよ\\n{1A}あんた偉いね{1A}女の子なのによ{1B}",
+   "jp_show": "以前 おれも 旅してたんだけど\\n 恐くなってな やめちまったよ\\n あんた偉いね 女の子なのによ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_07775cdddc44",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=100;lines<=1",
+   "jp": "よおー{1A}あんた{1B}\\n{1A}覚えてっかい？{1A}ホレホレ\\n{1A}ユーアランドからの地下通路で…\\n{1E}参ったよなー{1B}{1A}もう恐くてよー\\n{1A}旅すんの{1A}俺{1A}やめたぜ{1B}\\n{1A}あんた続けるかい？{1A}達者でな{1B}",
+   "jp_show": "よおー あんた \\n 覚えてっかい？ ホレホレ\\n ユーアランドからの地下通路で…\\n{1E}参ったよなー もう恐くてよー\\n 旅すんの 俺 やめたぜ \\n あんた続けるかい？ 達者でな",
+   "legacy_len": 105
+  },
+  {
+   "unit_id": "u_ac608f3c017b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "北西の方に{1A}大きな谷があります\\n{1A}その向こうに\\n{1A}気味の悪い{1A}洞くつがありますわ{1B}",
+   "jp_show": "北西の方に 大きな谷があります\\n その向こうに\\n 気味の悪い 洞くつがありますわ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_57e6f0e00179",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "おお{1A}大神官＠Ｍ様{1B}\\n{1A}お待ちしておりました\\n{1A}して{1A}遺跡に薬はありましたか？",
+   "jp_show": "おお 大神官@M様 \\n お待ちしておりました\\n して 遺跡に薬はありましたか？",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_9f922dc1402b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "お{1A}おお{1B}{1A}それは＠·11·ですな\\n{1A}ああ{1A}なんと神に感謝すればよいか\\n{1A}＠Ｍ様{1A}ほんとにどうも……",
+   "jp_show": "お おお それは@[11]ですな\\n ああ なんと神に感謝すればよいか\\n @M様 ほんとにどうも……",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_2677f6705c65",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=23",
+   "jp": "＠Ｍは\\nタウリーに\\n＠·11·を手渡した",
+   "jp_show": "@Mは\\nタウリーに\\n@[11]を手渡した",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_af5d32f9b245",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=113;lines<=1",
+   "jp": "………そうですか…し{1A}しかし\\n{1A}アルジの北の遺跡には{1A}きっと\\n{1A}村人を治せる薬が{1A}あるはず…\\n{1E}どうか{1A}お願いいたします\\n{1A}私どもでは{1A}遺跡は調べられません\\n{1A}＠Ｍ様{1B}{1A}なんとか薬を{1B}",
+   "jp_show": "………そうですか…し しかし\\n アルジの北の遺跡には きっと\\n 村人を治せる薬が あるはず…\\n{1E}どうか お願いいたします\\n 私どもでは 遺跡は調べられません\\n @M様 なんとか薬を",
+   "legacy_len": 157
+  },
+  {
+   "unit_id": "u_8c75efd3cf19",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=1",
+   "jp": "村人は{1A}みな元気になりました\\n{1A}神に感謝いたさねば…\\n{1A}＠Ｍ様の恩は{1A}忘れません{1B}",
+   "jp_show": "村人は みな元気になりました\\n 神に感謝いたさねば…\\n @M様の恩は 忘れません",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_287a1dd59f0c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "ありがとう{1A}ございました\\n{1A}さっそく{1A}この薬を\\n{1A}村の人々に{1A}与えてまいります{1B}",
+   "jp_show": "ありがとう ございました\\n さっそく この薬を\\n 村の人々に 与えてまいります",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_7a9fa0526f8d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "＠Ｍ様{1B}{1A}＠Ｍ様{1B}\\n{1A}おかげで{1A}村の人々は{1A}みんな\\n{1A}動けるように{1A}なりましたっ{1B}",
+   "jp_show": "@M様 @M様 \\n おかげで 村の人々は みんな\\n 動けるように なりましたっ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_0b1da9a84f78",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "これは{1A}＠·11·といいます{1B}\\n{1A}モッコロの村人みんなの{1A}お礼です\\n{1A}どうぞ{1A}お受け取りください{1B}",
+   "jp_show": "これは @[11]といいます \\n モッコロの村人みんなの お礼です\\n どうぞ お受け取りください",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_388319cc9145",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}おかげさまで{1A}村は救われました\\n{1A}安心して{1A}くらせます",
+   "jp_show": "ありがとう ございました \\n おかげさまで 村は救われました\\n 安心して くらせます",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_0897564ee2e6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=78;lines<=1",
+   "jp": "村長のタウリーさんを\\n{1A}助けていただき\\n{1A}ありがとう{1A}ございました{1B}\\n{1E}ところで\\n{1A}村の人々を{1A}治すための\\n{1A}薬は見つかったのでしょうか？",
+   "jp_show": "村長のタウリーさんを\\n 助けていただき\\n ありがとう ございました \\n{1E}ところで\\n 村の人々を 治すための\\n 薬は見つかったのでしょうか？",
+   "legacy_len": 104
+  },
+  {
+   "unit_id": "u_a51f475726fd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "ありがとう{1A}ございました\\n{1A}＠Ｍ様の{1A}ご恩は\\n{1A}きっと{1A}忘れませんわ{1B}",
+   "jp_show": "ありがとう ございました\\n @M様の ご恩は\\n きっと 忘れませんわ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_1d6bfd849ee3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "モンビット族の遺跡には\\n{1A}村人を{1A}治せるような薬が\\n{1A}あるかもしれないそうですね",
+   "jp_show": "モンビット族の遺跡には\\n 村人を 治せるような薬が\\n あるかもしれないそうですね",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_89db16b1e96f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "あたし{1A}おねえちゃんみてたら\\n{1A}ウサギさんの{1A}おにんぎょうを\\n{1A}ほしくなっちゃったわ{1B}",
+   "jp_show": "あたし おねえちゃんみてたら\\n ウサギさんの おにんぎょうを\\n ほしくなっちゃったわ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_460832dab2b8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "あたし{1A}おにいちゃんみてたら\\n{1A}ウサギさんの{1A}おにんぎょう\\n{1A}ほしくなっちゃったわ{1B}",
+   "jp_show": "あたし おにいちゃんみてたら\\n ウサギさんの おにんぎょう\\n ほしくなっちゃったわ",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_3205516de9bc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "つるのロープっていうのはね\\n{1A}スルスルのびる{1A}ふしぎなロープで\\n{1A}むらの{1A}たからものなのよ{1B}",
+   "jp_show": "つるのロープっていうのはね\\n スルスルのびる ふしぎなロープで\\n むらの たからものなのよ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_99c9c633413c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "ぼくたちのむらを\\n{1A}たすけてくれたひとに{1A}にてるね\\n{1A}おねえちゃんのその{1A}おみみ{1B}",
+   "jp_show": "ぼくたちのむらを\\n たすけてくれたひとに にてるね\\n おねえちゃんのその おみみ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_300d3a9ab75c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=1",
+   "jp": "ぼくたちのむらを\\n{1A}たすけてくれた{1A}ひとでしょっ{1B}\\n{1A}ありがと{1B}",
+   "jp_show": "ぼくたちのむらを\\n たすけてくれた ひとでしょっ \\n ありがと",
+   "legacy_len": 34
+  }
+ ]
+}

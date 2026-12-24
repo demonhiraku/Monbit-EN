@@ -1,0 +1,27 @@
+{
+ "batch_id": "r144_b144_bank_109",
+ "names": "鉄のボーガン = Iron Bowgun (short: Iron Xbow); 皮のムチ = Leather Whip (short: HideWH); 正義の盾 = Shield of Justice (short: JustSH); 鋼鉄の剣 = Steel Sword (short: SteelSW)",
+ "rows": [
+  {
+   "unit_id": "u_19e18d0842fa",
+   "class": "markerless-plain",
+   "jp": "鋼鉄の剣（はがねのけん）\\n装備すると{1A}攻撃力が\\n·16··15·ポイントあがる",
+   "jp_show": "鋼鉄の剣（はがねのけん）\\n装備すると 攻撃力が\\n[16][15]ポイントあがる",
+   "en": "Steel Sword\\nEquip: Attack +[16][15]"
+  },
+  {
+   "unit_id": "u_236953b6eb9a",
+   "class": "record",
+   "jp": "鉄のボーガン（てつのぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·16··12·ポイントあがる",
+   "jp_show": "鉄のボーガン（てつのぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[16][12]ポイントあがる",
+   "en": "Iron Bowgun\\nEquip: Attack +[16][12] against\\nboth far and near enemies."
+  },
+  {
+   "unit_id": "u_34dd9eb0029f",
+   "class": "markerless-plain",
+   "jp": "皮のムチ（かわのむち）\\n装備すると{1A}攻撃力が\\n·15··12·ポイントあがる",
+   "jp_show": "皮のムチ（かわのむち）\\n装備すると 攻撃力が\\n[15][12]ポイントあがる",
+   "en": "Leather Whip\\nEquip: Attack +[15][12]"
+  }
+ ]
+}

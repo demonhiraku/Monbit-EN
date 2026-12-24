@@ -1,0 +1,95 @@
+{
+ "batch_id": "b065_bank_051",
+ "ok": true,
+ "units": {
+  "u_51ef1cbabd8b": {
+   "faithful": "@M's\\nStrength went up by [11].",
+   "final": "@M's\\nStrength rose by [11]."
+  },
+  "u_0c2c04caa9b8": {
+   "faithful": "@Q's\\nStrength went up by [11].",
+   "final": "@Q's\\nStrength rose by [11]."
+  },
+  "u_85378d3820a9": {
+   "faithful": "@D's\\nStrength went up by [11].",
+   "final": "@D's\\nStrength rose by [11]."
+  },
+  "u_d799b89e83c7": {
+   "faithful": "The hot spring medicine took effect.\\n",
+   "final": "The hot spring medicine worked.\\n"
+  },
+  "u_41111663680b": {
+   "faithful": "@M's\\nAgility went up by [11].",
+   "final": "@M's\\nAgility rose by [11]."
+  },
+  "u_9eb5dd5e7011": {
+   "faithful": "@Q's\\nAgility went up by [11].",
+   "final": "@Q's\\nAgility rose by [11]."
+  },
+  "u_6d14964a1e34": {
+   "faithful": "@D's\\nAgility went up by [11].",
+   "final": "@D's\\nAgility rose by [11]."
+  },
+  "u_254588992053": {
+   "faithful": "@M's\\nWisdom went up by [11].",
+   "final": "@M's\\nWisdom rose by [11]."
+  },
+  "u_bce324f89e0a": {
+   "faithful": "@Q's\\nWisdom went up by [11].",
+   "final": "@Q's\\nWisdom rose by [11]."
+  },
+  "u_a2524e2a5d9e": {
+   "faithful": "@D's\\nWisdom went up by [11].",
+   "final": "@D's\\nWisdom rose by [11]."
+  },
+  "u_d08dec701af5": {
+   "faithful": "This is the village of the Toijin.\\n It is called Kabaro.\\n It is also known as the hot spring village.",
+   "final": "This is the Toijin village\\n of Kabaro.\\n Folks also call it the hot spring village."
+  },
+  "u_4f290599a850": {
+   "faithful": "Toby the alchemist is\\n the treasure of Kabaro village.\\n Everyone in the village respects him.",
+   "final": "Toby the alchemist is\\n Kabaro's treasure.\\n The whole village respects him."
+  },
+  "u_356ab5bcb22b": {
+   "faithful": "Thank you for\\n saving Toby, the treasure of our village.",
+   "final": "Thank you for\\n saving our treasure, Toby."
+  },
+  "u_d163d06bb042": {
+   "faithful": "This is terrible, terrible!\\n Toby the alchemist, who lives in our village,\\n has been carried off to the cave to the west!\\n{1E}Toby was trying to make a powder\\n that would harden the flowing lava.\\n Oh, what do we do, what do we do?",
+   "final": "Oh no, oh no!\\n Toby the alchemist from our village\\n was dragged off to the cave to the west!\\n{1E}He was trying to make a powder\\n to harden the flowing lava.\\n Oh, what do we do now?"
+  },
+  "u_4289f1a9971f": {
+   "faithful": "Oh, no, no!\\n Only villagers or the Monbit Great Priest\\n may enter this hot spring!",
+   "final": "Hey, hold on!\\n Only villagers or the Monbit Great Priest\\n can use this hot spring!"
+  },
+  "u_432dfcbfd56d": {
+   "faithful": "You are the Monbit Great Priest, I see.\\n I heard about you from Toby.\\n Please, go ahead and use the hot spring.",
+   "final": "The Monbit Great Priest, is it?\\n Toby told me about you.\\n Please, enjoy the hot spring."
+  },
+  "u_9f6a0d3ee9eb": {
+   "faithful": "Oh, no, no!\\n Outsiders cannot enter this hot spring\\n without the villagers' permission.",
+   "final": "Hey, hold on!\\n Outsiders can't enter this hot spring\\n without a villager's say-so."
+  },
+  "u_84870c3b6138": {
+   "faithful": "Hey, are you here for the hot spring cure too?\\n Nice hot water, isn't it?",
+   "final": "Hey, here for the hot spring cure too?\\n Nice hot water, huh?"
+  },
+  "u_ced5bc7bf319": {
+   "faithful": "Oh my, this is a mixed bath, you know.\\n My, you're turning red...\\n What an innocent one you are.",
+   "final": "Oh my, this is a mixed bath.\\n Goodness, you're blushing...\\n How innocent you are."
+  },
+  "u_0a9b9dbb1245": {
+   "faithful": "Hic! A dip in the hot spring and a drink,\\n you just can't quit this!\\n Whee! Ahh, that's good stuff!\\n{1E}Oh? Your companion there has quite\\n an inhuman face, doesn't he?\\n Just like the legendary dragon...\\n{1E}Whee! Nah, that can't be.\\n Maybe I've had a bit too much...\\n Hic! There, there, easy now.",
+   "final": "Hic! Hot spring and a drink,\\n can't beat this!\\n Whee! Ahh, that's the stuff!\\n{1E}Oh? Your friend there has a real\\n inhuman face, doesn't he?\\n Just like the legendary dragon...\\n{1E}Whee! Nah, can't be.\\n Guess I've had a bit too much...\\n Hic! There, there."
+  },
+  "u_15d5af0eaf88": {
+   "faithful": "If you mean the house of\\n Toby the alchemist,\\n it's on the second floor of the tool shop.",
+   "final": "Toby the alchemist's house\\n is on the second floor\\n of the tool shop."
+  },
+  "u_eb801f37d501": {
+   "faithful": "You look young, but\\n you're really something.\\n I've got to respect you.",
+   "final": "You look young, but\\n you're really something.\\n I sure respect you."
+  }
+ },
+ "bad": {}
+}

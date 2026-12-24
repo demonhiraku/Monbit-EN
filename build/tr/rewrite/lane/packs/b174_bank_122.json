@@ -1,0 +1,126 @@
+{
+ "batch_id": "b174_bank_122",
+ "scene": "bank_122",
+ "prev": [
+  {
+   "unit_id": "u_98b96e683b25",
+   "jp": "今を逃したら この幸運の玉という\\n 魔法の玉は 手に入りませんぜ\\n 信じて 受け取ってくださいよ"
+  },
+  {
+   "unit_id": "u_793dc786204c",
+   "jp": "へっへへへ へっ \\n あんたは 得しましたぜ \\n へへっ"
+  }
+ ],
+ "next": [],
+ "names": "オンアダ = Onada; 幸運の玉 = Lucky Orb (short: LuckyOrb); 魔法の玉 = Magic Orb (short: MagicOrb); 鋼鉄ボーガン = Steel Bowgun (short: StlXbow); 太陽の剣 = Sun Sword (short: SunSW); 風チャクラム = Wind Chakram (short: WindChk); バニール = Banir",
+ "rows": [
+  {
+   "unit_id": "u_df0b322010e2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "幸運の玉は{1A}魔法の玉さね\\n{1A}戦いの時に{1A}きっと\\n{1A}幸運が{1A}つきまといますぜ{1B}",
+   "jp_show": "幸運の玉は 魔法の玉さね\\n 戦いの時に きっと\\n 幸運が つきまといますぜ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_582aa30615ec",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "そいつを{1A}知っている者は皆\\n{1A}法をぬいて{1A}魔の玉と\\n{1A}呼んでやすがね…{1A}へへへ",
+   "jp_show": "そいつを 知っている者は皆\\n 法をぬいて 魔の玉と\\n 呼んでやすがね… へへへ",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_4e550f35a1a6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "縁があったら\\n{1A}また{1A}会いやしょう{1B}{1A}ただし…\\n{1A}あんたが{1A}無事だったらね{1A}へへへ",
+   "jp_show": "縁があったら\\n また 会いやしょう ただし…\\n あんたが 無事だったらね へへへ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_26dc0b331396",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "おら{1A}さっきまちがえたべ\\n{1A}ええ人なら·11·回{1A}悪い奴には·13·回\\n{1A}牛は{1A}鳴くんじゃったよ{1A}ははは",
+   "jp_show": "おら さっきまちがえたべ\\n ええ人なら[11]回 悪い奴には[13]回\\n 牛は 鳴くんじゃったよ ははは",
+   "legacy_len": 88
+  },
+  {
+   "unit_id": "u_112ac3318530",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "そういや{1A}この前な\\n{1A}オンアダという者が{1A}来たときにゃ\\n{1A}·13·回鳴きおったべな{1B}",
+   "jp_show": "そういや この前な\\n オンアダという者が 来たときにゃ\\n [13]回鳴きおったべな",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_d9be1106e1c5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=89;lines<=1",
+   "jp": "おらとこの牛は\\n{1A}ええ人なら·11·回{1A}悪い奴には·13·回\\n{1A}鳴くんじゃよ{1A}ははは\\n{1E}そういや{1A}この前な\\n{1A}オンアダという者が{1A}来たときにゃ\\n{1A}·13·回鳴きおったべな{1B}",
+   "jp_show": "おらとこの牛は\\n ええ人なら[11]回 悪い奴には[13]回\\n 鳴くんじゃよ ははは\\n{1E}そういや この前な\\n オンアダという者が 来たときにゃ\\n [13]回鳴きおったべな",
+   "legacy_len": 129
+  },
+  {
+   "unit_id": "u_28d9fa094fc8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=86;lines<=1",
+   "jp": "おらとこの牛は\\n{1A}かしこい{1A}牛だでよ\\n{1A}なにしろ{1A}あんた\\n{1E}悪い奴が来んと{1A}·11·回鳴いての\\n{1A}ええ人が来んと{1A}·13·回鳴くんじゃよ\\n{1A}かしこいべ{1B}？{1A}ははは",
+   "jp_show": "おらとこの牛は\\n かしこい 牛だでよ\\n なにしろ あんた\\n{1E}悪い奴が来んと [11]回鳴いての\\n ええ人が来んと [13]回鳴くんじゃよ\\n かしこいべ ？ ははは",
+   "legacy_len": 113
+  },
+  {
+   "unit_id": "u_331e81f4b9fe",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=92;lines<=1",
+   "jp": "バニールの町の名が\\n{1A}＠Ｍの町と{1A}呼ばれるように\\n{1A}なったそうだね\\n{1E}＠Ｍの町か…\\n{1A}うーん{1A}いい名前じゃないかな…\\n{1A}勇者を{1A}想像させるじゃないか{1B}",
+   "jp_show": "バニールの町の名が\\n @Mの町と 呼ばれるように\\n なったそうだね\\n{1E}@Mの町か…\\n うーん いい名前じゃないかな…\\n 勇者を 想像させるじゃないか",
+   "legacy_len": 111
+  },
+  {
+   "unit_id": "u_2e5f45d006c9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=78;lines<=6",
+   "jp": "バニールの町へは{1A}行ったかね？\\n{1A}立派に{1A}復興したそうだよ\\n{1A}\\n{1E}なんでも{1A}町には\\n{1A}聖なる武器を作る\\n{1A}職人さんが{1A}いるそうだね",
+   "jp_show": "バニールの町へは 行ったかね？\\n 立派に 復興したそうだよ\\n \\n{1E}なんでも 町には\\n 聖なる武器を作る\\n 職人さんが いるそうだね",
+   "legacy_len": 107
+  },
+  {
+   "unit_id": "u_1b304289c4b9",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=62",
+   "jp": "風チャクラム（かぜちゃくらむ）\\n装備すると遠・近どちらの敵に対しても\\n攻撃力が·11··11··10·ポイントあがる",
+   "jp_show": "風チャクラム（かぜちゃくらむ）\\n装備すると遠・近どちらの敵に対しても\\n攻撃力が[11][11][10]ポイントあがる",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_0eaff696f586",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=62",
+   "jp": "鋼鉄ボーガン（はがねぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·18··15·ポイントあがる",
+   "jp_show": "鋼鉄ボーガン（はがねぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[18][15]ポイントあがる",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_232a7eb97aa1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=45",
+   "jp": "太陽の剣（たいようのけん）\\n装備すると{1A}攻撃力が\\n·11··10··15·ポイントあがる",
+   "jp_show": "太陽の剣（たいようのけん）\\n装備すると 攻撃力が\\n[11][10][15]ポイントあがる",
+   "legacy_len": 51
+  }
+ ]
+}

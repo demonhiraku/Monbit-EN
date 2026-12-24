@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw139_b083_bank_065",
+ "fingerprint": "476d5df2f48e3679",
+ "units": {
+  "u_3310cafdc4a0": {
+   "old": "Yes, good work! \\n We've reached the western hut.\\n Please get down carefully.",
+   "new": "Nice work! \\n We're at the western hut.\\n Please get down carefully.",
+   "round": 1
+  },
+  "u_c1b0ef13be37": {
+   "old": "Step into the hanging basket, customer.\\n The fare is only [11][10] gold.\\n The hanging basket departs!",
+   "new": "Step in, customer.\\n Fare is just [11][10] gold.\\n The hanging basket departs!",
+   "round": 1
+  },
+  "u_6cc5b85d9044": {
+   "old": "Customer, that's a problem...\\n I'm running a business here. \\n Come back when you have money.",
+   "new": "Customer, that's a problem...\\n I'm a merchant here. \\n Come back with money.",
+   "round": 1
+  },
+  "u_2c2221d5449b": {
+   "old": "Yes, customer, we've arrived!\\n This is the east side of Sealand. \\n Please get down carefully.",
+   "new": "Yes, customer, we're here!\\n East Sealand it is. \\n Please get down carefully.",
+   "round": 2
+  },
+  "u_d5acfb268465": {
+   "old": "Right, here we go!\\n The hanging basket departs!",
+   "new": "Okay, the hanging basket\\nis off!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

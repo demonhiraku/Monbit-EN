@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw333_b191_bank_155",
+ "source_batch": "b191_bank_155",
+ "scene": "bank_155",
+ "names": "邪王ビング = Bing; 邪帝ギール = Gheel; オーロラの鏡 = Aurora Mirror (short: Aurora); ダンダの輪 = Danda Ring (short: Danda); ランス = Reims; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "f6eb92846bbf8337",
+ "rows": [
+  {
+   "unit_id": "u_0d8999e3a792",
+   "class": "dialogue",
+   "jp": "なに？{1A}邪帝ギールだ？\\n{1A}そんな奴は…ヒック…\\n{1A}おいらの手で{1A}ペペペンさ{1B}",
+   "jp_show": "なに？ 邪帝ギールだ？\\n そんな奴は…ヒック…\\n おいらの手で ペペペンさ",
+   "old_en": "What? Evil Emperor Gheel?\\n That guy... hic...\\n I'll flatten him with my own hands!",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "54",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_10684ab2b112",
+   "class": "dialogue",
+   "jp": "ケケケ{1A}そいつはよ\\n{1A}酔っぱらうとな\\n{1A}気が{1A}大きくなっちまうんさね",
+   "jp_show": "ケケケ そいつはよ\\n 酔っぱらうとな\\n 気が 大きくなっちまうんさね",
+   "old_en": "Heh heh heh, that's how it is.\\n When you get drunk,\\n you get big-headed, you see.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "56",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_93c1ffdf0867",
+   "class": "dialogue",
+   "jp": "いいねぇ…ここに居ると\\n{1A}商売なんて{1A}忘れちゃうね\\n{1A}もう{1A}道具屋なんてやだもんね",
+   "jp_show": "いいねぇ…ここに居ると\\n 商売なんて 忘れちゃうね\\n もう 道具屋なんてやだもんね",
+   "old_en": "This is nice... Being here,\\n I forget all about business.\\n I don't wanna run an item shop no more.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "62",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_561f45a56536",
+   "class": "dialogue",
+   "jp": "フーッ…\\n{1A}もう{1A}食べられましぇーん…\\n{1A}と言いつつ{1A}ムシャムシャ…",
+   "jp_show": "フーッ…\\n もう 食べられましぇーん…\\n と言いつつ ムシャムシャ…",
+   "old_en": "Phew...\\n I can't eat another bite...\\n ...he says while munching away...",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "43",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fbb622edd1f2",
+   "class": "dialogue",
+   "jp": "おお{1A}我らが\\n{1A}ビングさまぁ…\\n{1A}オーロラの鏡なんて…\\n{1E}きっと{1A}おいらが見つけて\\n{1A}ぶちこわしてやりますよぉ…\\n{1A}ビングさまぁ…",
+   "jp_show": "おお 我らが\\n ビングさまぁ…\\n オーロラの鏡なんて…\\n{1E}きっと おいらが見つけて\\n ぶちこわしてやりますよぉ…\\n ビングさまぁ…",
+   "old_en": "Oh, our\\n Lord Bing...\\n The Aurora Mirror, huh...\\n{1E}I'm sure I'll find it\\n and smash it to bits for you...\\n Lord Bing...",
+   "constraints": "max_slot=72;lines<=6",
+   "fit": {
+    "src": "72",
+    "enc_bytes": "74",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=72;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_2966e361c171",
+   "class": "dialogue",
+   "jp": "酒を飲めば{1A}飲むほど\\n{1A}料理を食べれば{1A}食べるほど\\n{1A}何か{1A}忘れていくようだ…\\n{1E}何かしに{1A}来たはずだったんだけど\\n{1A}…ま…いいかっ{1B}\\n{1A}楽しくやろっ{1A}楽しくねっ{1B}",
+   "jp_show": "酒を飲めば 飲むほど\\n 料理を食べれば 食べるほど\\n 何か 忘れていくようだ…\\n{1E}何かしに 来たはずだったんだけど\\n …ま…いいかっ \\n 楽しくやろっ 楽しくねっ",
+   "old_en": "The more I drink,\\n the more I eat,\\n the more I seem to forget something...\\n{1E}I was supposed to have come here for something,\\n but... well... whatever.\\n Let's have fun, have fun!",
+   "constraints": "max_slot=98;lines<=6",
+   "fit": {
+    "src": "98",
+    "enc_bytes": "111",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=98;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_7225769eb1b6",
+   "class": "dialogue",
+   "jp": "我らは{1A}すっかり\\n{1A}邪王ビングの{1A}邪悪な魔法で\\n{1A}ふぬけに{1A}されていたようです\\n{1E}あなたたちが{1A}ビングを\\n{1A}やっつけて{1A}くれたのですね{1B}\\n{1A}おかげで{1A}目がさめました\\n{1E}我らは{1A}一刻も早く{1A}村へ戻り\\n{1A}女や子供たちを{1A}安心させねば…\\n{1A}\\n{1E}幸い{1A}この部屋の邪悪な気は\\n{1A}消え去った{1A}ようです\\n{1A}\\n{1E}さあ{1A}我らと共に\\n{1A}ランスの村へ{1A}帰りましょう{1B}\\n{1A}\\n村の男は\\nダンダの輪を{1A}使った{1B}\\n{1A}",
+   "jp_show": "我らは すっかり\\n 邪王ビングの 邪悪な魔法で\\n ふぬけに されていたようです\\n{1E}あなたたちが ビングを\\n やっつけて くれたのですね \\n おかげで 目がさめました\\n{1E}我らは 一刻も早く 村へ戻り\\n 女や子供たちを 安心させねば…\\n \\n{1E}幸い この部屋の邪悪な気は\\n 消え去った ようです\\n \\n{1E}さあ 我らと共に\\n ランスの村へ 帰りましょう \\n \\n村の男は\\nダンダの輪を 使った \\n",
+   "old_en": "It seems we were all\\n turned into spineless fools\\n by Evil King Bing's evil magic.\\n{1E}So you are the ones who\\n defeated Bing.\\n Thanks to you, we've come to our senses.\\n{1E}We must return to the village at once\\n and set the women and children at ease...\\n \\n{1E}Fortunately, the evil presence in this room\\n seems to have vanished.\\n \\n{1E}Now, come with us\\n and return to the village of Reims.\\n \\nThe village men\\nused the Danda Ring.\\n",
+   "constraints": "max_slot=229;lines<=1",
+   "fit": {
+    "src": "229",
+    "enc_bytes": "258",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "20",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=229;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5c8c7d455b22",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nそれは\\nとても{1A}おいしそうな\\n焼きたての{1A}ホットケーキだった{1B}\\nみんなで\\nホットケーキを{1A}ほおばった{1B}\\nモグ{1A}モグ{1A}モグ\\nすると…\\nふしぎなことに\\n{1A}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nそれは\\nとても おいしそうな\\n焼きたての ホットケーキだった \\nみんなで\\nホットケーキを ほおばった \\nモグ モグ モグ\\nすると…\\nふしぎなことに\\n",
+   "old_en": "@[10] used\\nPsi.\\n \\nIt was\\nvery delicious-looking\\nfreshly baked hotcakes.\\nEveryone\\ndevoured the hotcakes.\\nMunch munch munch\\nThen...\\nstrangely enough,\\n",
+   "constraints": "max_slot=95",
+   "fit": {
+    "src": "95",
+    "enc_bytes": "104",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=95"
+   }
+  }
+ ]
+}

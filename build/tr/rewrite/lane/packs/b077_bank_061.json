@@ -1,0 +1,45 @@
+{
+ "batch_id": "b077_bank_061",
+ "scene": "bank_061",
+ "prev": [],
+ "next": [],
+ "names": "ブラキール = Brakeel; ポロッサ = Porossa",
+ "rows": [
+  {
+   "unit_id": "u_9794c2aa93ca",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "クククククッ{1A}バカな奴{1B}\\n{1A}ポロッサの町を{1A}見たであろうが\\n{1A}あのように{1A}影にされに来たか{1B}",
+   "jp_show": "クククククッ バカな奴 \\n ポロッサの町を 見たであろうが\\n あのように 影にされに来たか",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_84711ef14f04",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=103;lines<=1",
+   "jp": "クククッ{1A}おまえのような小僧が\\n{1A}このブラキールを{1A}倒しに来るとは\\n{1A}なめられたものよ{1A}クククッ\\n{1E}小僧{1A}後悔するなら{1A}今のうちよ\\n{1A}死んでは{1A}後悔もできんぞ{1B}\\n{1A}クク{1A}クククククッ",
+   "jp_show": "クククッ おまえのような小僧が\\n このブラキールを 倒しに来るとは\\n なめられたものよ クククッ\\n{1E}小僧 後悔するなら 今のうちよ\\n 死んでは 後悔もできんぞ \\n クク クククククッ",
+   "legacy_len": 152
+  },
+  {
+   "unit_id": "u_8e4c13c60c62",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=10",
+   "jp": "ゐ·12··10·？<8885?>{1A}ヂ·17·ゎ",
+   "jp_show": "ゐ[12][10]？<8885?> ヂ[17]ゎ",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_a68f32c971f0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠·10·は\\n攻撃を{1A}封じられている{1B}",
+   "jp_show": "@[10]は\\n攻撃を 封じられている",
+   "legacy_len": 30
+  }
+ ]
+}

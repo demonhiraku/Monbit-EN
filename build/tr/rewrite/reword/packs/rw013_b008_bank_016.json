@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw013_b008_bank_016",
+ "source_batch": "b008_bank_016",
+ "scene": "bank_016",
+ "names": "ベビードラゴン = Baby Dragon; バーマ = Bama; ドラゴンの卵 = Dragon Egg (short: DragonEgg); ミルク = Milk; おしゃぶり = Pacifier; 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "f802a14b1ba44278",
+ "rows": [
+  {
+   "unit_id": "u_ed976fa8c93e",
+   "class": "markerless-plain",
+   "jp": "＠·10·（おしゃぶり）\\nミルクよりも長くベビードラゴンの\\n泣き虫を{1A}抑えられる道具",
+   "jp_show": "@[10]（おしゃぶり）\\nミルクよりも長くベビードラゴンの\\n泣き虫を 抑えられる道具",
+   "old_en": "@[10]\\nA tool that keeps the Baby Dragon from\\ncrying longer than Milk does.",
+   "constraints": "max_slot=48",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "51",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48"
+   }
+  },
+  {
+   "unit_id": "u_f99cdda46f99",
+   "class": "markerless-plain",
+   "jp": "＠·10·（つるのろーぷ）\\n世界に一つしかない{1A}ふしぎな植物\\n使うと{1A}つるがみるみる伸びる",
+   "jp_show": "@[10]（つるのろーぷ）\\n世界に一つしかない ふしぎな植物\\n使うと つるがみるみる伸びる",
+   "old_en": "@[10]\\nA mysterious plant, the only one in the world.\\nWhen used, its vine stretches out fast.",
+   "constraints": "max_slot=52",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "61",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52"
+   }
+  },
+  {
+   "unit_id": "u_0d0ad88b525f",
+   "class": "markerless-plain",
+   "jp": "＠·10·（かみきれ）\\nバーマのいる{1A}洞くつの秘密が\\n書かれている紙片",
+   "jp_show": "@[10]（かみきれ）\\nバーマのいる 洞くつの秘密が\\n書かれている紙片",
+   "old_en": "@[10]\\nA scrap of paper on which the secret\\nof the cave where Bama is is written.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "53",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_1167e7ab96b6",
+   "class": "markerless-plain",
+   "jp": "＠·10·（いせきのくすり）\\nモンビット族に{1A}古くから伝わる\\n秘伝の薬",
+   "jp_show": "@[10]（いせきのくすり）\\nモンビット族に 古くから伝わる\\n秘伝の薬",
+   "old_en": "@[10]\\nA secret medicine handed down among\\nthe Monbit since ancient times.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "51",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  }
+ ]
+}

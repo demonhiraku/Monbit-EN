@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw099_b061_bank_048",
+ "source_batch": "b061_bank_048",
+ "scene": "bank_048",
+ "names": "カリアランド = Karialand; バーマ = Bama; 邪帝ギール = Gheel; 邪王レッダ = Redda; 大元気のコケ = Big Vigor Moss (short: BigMoss); 銅の盾 = Copper Shield (short: CopSH); 石像 = Stone Idol (short: Idol); タウリー = Taury; モッコロ = Mokkoro; モンビット族 = Monbit",
+ "fingerprint": "b55b10594a122cba",
+ "rows": [
+  {
+   "unit_id": "u_25cdafece9f8",
+   "class": "dialogue",
+   "jp": "この先の{1A}洞くつの邪悪なる者\\n{1A}バーマによって{1A}モッコロの村人は\\n{1A}口もきけぬような目に…うううっ\\n{1E}バーマは{1A}邪帝ギールの部下\\n{1A}邪王レッダの軍団の者で\\n{1A}魔術を使う{1A}恐ろしい奴です{1B}",
+   "jp_show": "この先の 洞くつの邪悪なる者\\n バーマによって モッコロの村人は\\n 口もきけぬような目に…うううっ\\n{1E}バーマは 邪帝ギールの部下\\n 邪王レッダの軍団の者で\\n 魔術を使う 恐ろしい奴です",
+   "old_en": "The evil one in the cave ahead, Bama, has left the Mokkoro villagers unable to even speak... ugh...\\n{1E}Bama serves Evil Emperor Gheel in Evil King Redda's army. He uses magic. He's terrifying.",
+   "constraints": "max_slot=117;lines<=6",
+   "fit": {
+    "src": "117",
+    "enc_bytes": "123",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=117;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_b0a72a1d5918",
+   "class": "dialogue",
+   "jp": "あたしの弟ったら{1A}甘ったれなの{1B}\\n{1A}おにいちゃん{1A}みたいに\\n{1A}しっかりした人に{1A}なれるかしら…",
+   "jp_show": "あたしの弟ったら 甘ったれなの \\n おにいちゃん みたいに\\n しっかりした人に なれるかしら…",
+   "old_en": "My little brother is such a baby. I wonder if I'll ever be as dependable as you, big brother...",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "64",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_24d06c21724c",
+   "class": "dialogue",
+   "jp": "あたし{1A}もうお外に出たいの\\n{1A}でも{1A}お外は恐いんでしょ？\\n{1A}おにいちゃん{1A}恐くないの？\\n{1E}そっかー{1B}{1A}強そうだもんね\\n{1A}んじゃ{1A}あたし宝物あげちゃうわ\\n{1A}これ{1A}＠·11·ていうのよ{1B}",
+   "jp_show": "あたし もうお外に出たいの\\n でも お外は恐いんでしょ？\\n おにいちゃん 恐くないの？\\n{1E}そっかー 強そうだもんね\\n んじゃ あたし宝物あげちゃうわ\\n これ @[11]ていうのよ",
+   "old_en": "I want to go outside. But it's scary out there, right? Aren't you scared, big brother?\\n{1E}Oh, I see! You're strong! Then I'll give you my treasure. It's called @[11].",
+   "constraints": "max_slot=97;lines<=1",
+   "fit": {
+    "src": "97",
+    "enc_bytes": "108",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=97;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_de5f2eea5d88",
+   "class": "dialogue",
+   "jp": "あたしの弟ったら{1A}甘ったれなの{1B}\\n{1A}お兄ちゃんみたいに\\n{1A}しっかりした人に{1A}なれるかしら…",
+   "jp_show": "あたしの弟ったら 甘ったれなの \\n お兄ちゃんみたいに\\n しっかりした人に なれるかしら…",
+   "old_en": "My little brother is such a baby. I wonder if I'll ever be as dependable as you, big brother...",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "64",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1a07fb576bf2",
+   "class": "dialogue",
+   "jp": "ほこらの{1A}守り神の石像が\\n{1A}この国を{1A}見守ってくださる限り\\n{1A}安心してくらせますわ{1B}",
+   "jp_show": "ほこらの 守り神の石像が\\n この国を 見守ってくださる限り\\n 安心してくらせますわ",
+   "old_en": "As long as the shrine's guardian Stone Idol watches over this land, we can live in peace.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "57",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2766eddd311f",
+   "class": "dialogue",
+   "jp": "カリアランドの{1A}守り神の石像を\\n{1A}ほこらに{1A}安置できるならば\\n{1A}溶岩の流れも{1A}止まりますのに…",
+   "jp_show": "カリアランドの 守り神の石像を\\n ほこらに 安置できるならば\\n 溶岩の流れも 止まりますのに…",
+   "old_en": "If only Karialand's guardian Stone Idol could be enshrined in the shrine, the lava flow would stop...",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "66",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw144_b085_bank_067",
+ "fingerprint": "97bd561840b90e8d",
+ "units": {
+  "u_8e1ff2fc06ef": {
+   "old": "Welcome, young one.\\n This is a fake-beard shop.\\n Putting on a beard to be popular, are you?",
+   "new": "Welcome, young one.\\n We sell fake beards here.\\n A beard to be popular, eh?",
+   "round": 2
+  },
+  "u_3510f5df7462": {
+   "old": "Ha ha ha, sorry for teasing you.\\n It's [11][10][10] gold, but will you wear it?",
+   "new": "Ha! Sorry I teased.\\nIt's [11][10][10] gold, wanna wear it?\\n",
+   "round": 2
+  },
+  "u_a3264920c562": {
+   "old": "Yeah, it's fine, it's fine.\\n That fake beard suits you well.\\n You look like an adult from any angle.",
+   "new": "Yeah, fine, fine.\\nFake beard suits you.\\nYou look grown-up all over.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

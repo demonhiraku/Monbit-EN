@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw098_b060_bank_048",
+ "source_batch": "b060_bank_048",
+ "scene": "bank_048",
+ "names": "ユーアランド = Yourland; バーマ = Bama; 邪帝ギール = Gheel; 邪王レッダ = Redda; つるのロープ = Vine Rope; タウリー = Taury; アルジ = Arji; モッコロ = Mokkoro; 大神官 = Great Priest; モンビット族 = Monbit; タルブ族 = Talb",
+ "fingerprint": "ebad525871ddfd6b",
+ "rows": [
+  {
+   "unit_id": "u_388319cc9145",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}おかげさまで{1A}村は救われました\\n{1A}安心して{1A}くらせます",
+   "jp_show": "ありがとう ございました \\n おかげさまで 村は救われました\\n 安心して くらせます",
+   "old_en": "Thank you so much.\\n Thanks to you, the village is saved.\\n We can live in peace now.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "51",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a51f475726fd",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました\\n{1A}＠Ｍ様の{1A}ご恩は\\n{1A}きっと{1A}忘れませんわ{1B}",
+   "jp_show": "ありがとう ございました\\n @M様の ご恩は\\n きっと 忘れませんわ",
+   "old_en": "Thank you so much.\\n I'll never forget\\n Great Priest @M's kindness.",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "44",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3205516de9bc",
+   "class": "dialogue",
+   "jp": "つるのロープっていうのはね\\n{1A}スルスルのびる{1A}ふしぎなロープで\\n{1A}むらの{1A}たからものなのよ{1B}",
+   "jp_show": "つるのロープっていうのはね\\n スルスルのびる ふしぎなロープで\\n むらの たからものなのよ",
+   "old_en": "The Vine Rope is a strange rope\\n that stretches out smoothly.\\n It's the village's treasure.",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "55",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_99c9c633413c",
+   "class": "dialogue",
+   "jp": "ぼくたちのむらを\\n{1A}たすけてくれたひとに{1A}にてるね\\n{1A}おねえちゃんのその{1A}おみみ{1B}",
+   "jp_show": "ぼくたちのむらを\\n たすけてくれたひとに にてるね\\n おねえちゃんのその おみみ",
+   "old_en": "You look like the one\\n who saved our village.\\n Those ears of yours, big sister.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "49",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_300d3a9ab75c",
+   "class": "dialogue",
+   "jp": "ぼくたちのむらを\\n{1A}たすけてくれた{1A}ひとでしょっ{1B}\\n{1A}ありがと{1B}",
+   "jp_show": "ぼくたちのむらを\\n たすけてくれた ひとでしょっ \\n ありがと",
+   "old_en": "You're the one who\\n saved our village, right?\\n Thank you.",
+   "constraints": "max_slot=32;lines<=1",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "35",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=32;jp_lines=1"
+   }
+  }
+ ]
+}

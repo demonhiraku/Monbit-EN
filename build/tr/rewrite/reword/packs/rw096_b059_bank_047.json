@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw096_b059_bank_047",
+ "source_batch": "b059_bank_047",
+ "scene": "bank_047",
+ "names": "(none)",
+ "fingerprint": "6062136caf672110",
+ "rows": [
+  {
+   "unit_id": "u_30ba0964cd62",
+   "class": "dialogue",
+   "jp": "この扉{1A}反対側から\\n{1A}閉められちまってるらしくてな\\n{1A}どうしても{1A}通れないんだけど…\\n{1E}おや？{1A}あんたのお連れさんなら\\n{1A}小さいし{1A}扉の欠けた穴から\\n{1A}向こうへ{1A}行けんじゃないかい？",
+   "jp_show": "この扉 反対側から\\n 閉められちまってるらしくてな\\n どうしても 通れないんだけど…\\n{1E}おや？ あんたのお連れさんなら\\n 小さいし 扉の欠けた穴から\\n 向こうへ 行けんじゃないかい？",
+   "old_en": "This door's been shut from the other side somehow, and we just can't get through...\\n{1E}Oh? If it's your companion, they're small, so couldn't they slip through the chipped hole in the door to the other side?",
+   "constraints": "max_slot=105;lines<=6",
+   "fit": {
+    "src": "105",
+    "enc_bytes": "138",
+    "overflow_bytes": "33",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=105;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_c43d0cee42d6",
+   "class": "dialogue",
+   "jp": "やー{1A}うれしいねー\\n{1A}お連れさんが{1A}開けてくれたぜ{1B}\\n{1A}悪いが急ぐんで…ありがとうよ{1B}",
+   "jp_show": "やー うれしいねー\\n お連れさんが 開けてくれたぜ \\n 悪いが急ぐんで…ありがとうよ",
+   "old_en": "Hey, I'm so glad! Your companion opened it for us. Sorry, I'm in a hurry... thanks!",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "56",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_cfee99ae5e99",
+   "class": "dialogue",
+   "jp": "この扉{1A}反対側から\\n{1A}閉められちまってるらしくてな\\n{1A}どうしても{1A}通れないんだけど…\\n{1E}さっき{1A}変な石ころがやって来てよ\\n{1A}そこの{1A}扉の欠けた穴から\\n{1A}通って行きやがった{1B}\\n{1E}こんな{1A}小さな穴じゃ\\n{1A}どうやったって{1A}俺たちじゃ\\n{1A}通ることは{1A}不可能だろうな{1B}",
+   "jp_show": "この扉 反対側から\\n 閉められちまってるらしくてな\\n どうしても 通れないんだけど…\\n{1E}さっき 変な石ころがやって来てよ\\n そこの 扉の欠けた穴から\\n 通って行きやがった \\n{1E}こんな 小さな穴じゃ\\n どうやったって 俺たちじゃ\\n 通ることは 不可能だろうな",
+   "old_en": "This door's been shut from the other side somehow, and we just can't get through...\\n{1E}A while ago, some strange little stone came along and went right through the chipped hole in that door.\\n{1E}With a hole this small, there's no way we could ever get through.",
+   "constraints": "max_slot=151;lines<=1",
+   "fit": {
+    "src": "151",
+    "enc_bytes": "163",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=151;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_800ea314a7be",
+   "class": "dialogue",
+   "jp": "あんたも{1A}旅してんのかい？\\n{1A}残念だけど{1A}ここから先へは\\n{1A}行けないみたいだぜ\\n{1E}どうも{1A}扉が反対側から\\n{1A}閉められちまってるらしくてな\\n{1A}ただ{1A}扉はちょいと欠けてるが…\\n{1E}こんな{1A}小さな穴じゃ\\n{1A}どうやったって{1A}俺たちじゃ\\n{1A}通ることは{1A}不可能だろうな{1B}",
+   "jp_show": "あんたも 旅してんのかい？\\n 残念だけど ここから先へは\\n 行けないみたいだぜ\\n{1E}どうも 扉が反対側から\\n 閉められちまってるらしくてな\\n ただ 扉はちょいと欠けてるが…\\n{1E}こんな 小さな穴じゃ\\n どうやったって 俺たちじゃ\\n 通ることは 不可能だろうな",
+   "old_en": "Are you traveling too? Sorry, but it looks like you can't go any further than here.\\n{1E}Seems the door's been shut from the other side. Only, the door is a little chipped...\\n{1E}With a hole this small, there's no way we could ever get through.",
+   "constraints": "max_slot=148;lines<=1",
+   "fit": {
+    "src": "148",
+    "enc_bytes": "152",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "11",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=148;jp_lines=1"
+   }
+  }
+ ]
+}

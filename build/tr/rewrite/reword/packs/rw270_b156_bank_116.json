@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw270_b156_bank_116",
+ "source_batch": "b156_bank_116",
+ "scene": "bank_116",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪帝ギール = Gheel; バニール = Banir; ガスタ = Gasta; リントン = Linton; ノートン = Norton; オーガ = Oga; ロールック = Rolook; コッコ族 = Kokko",
+ "fingerprint": "dc41cfb3d0eb008a",
+ "rows": [
+  {
+   "unit_id": "u_2b5d8901ab20",
+   "class": "dialogue",
+   "jp": "はて？{1A}おかしなことじゃ\\n{1A}このあいだまで\\n{1A}誰かに{1A}あやつられていたような…",
+   "jp_show": "はて？ おかしなことじゃ\\n このあいだまで\\n 誰かに あやつられていたような…",
+   "old_en": "Hmm? How strange.\\n Until recently,\\n it was as if someone was controlling me...",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "54",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_42a36d20a135",
+   "class": "dialogue",
+   "jp": "な{1A}なんだい{1A}あんた{1B}\\n{1A}妙な耳して…{1A}村の者じゃないね{1B}\\n{1A}出ておいきよ{1A}おいきったら{1B}",
+   "jp_show": "な なんだい あんた \\n 妙な耳して… 村の者じゃないね \\n 出ておいきよ おいきったら",
+   "old_en": "Wh-what are you?\\n With those strange ears... You're not from the village.\\n Get out, go on, get out!",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "65",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_52c7e2cecaa0",
+   "class": "dialogue",
+   "jp": "まあ{1A}旅の人\\n{1A}ノートンの村へ{1A}ようこそ{1B}\\n{1A}お疲れに{1A}なったでしょ{1B}？",
+   "jp_show": "まあ 旅の人\\n ノートンの村へ ようこそ \\n お疲れに なったでしょ ？",
+   "old_en": "Oh my, a traveler.\\n Welcome to the village of Norton.\\n You must be tired, aren't you?",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "52",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c62040259f9d",
+   "class": "dialogue",
+   "jp": "ふん{1B}\\n{1A}ここは{1A}ノートンの村よ{1B}\\n{1A}よそ者は{1A}出てってよ{1B}",
+   "jp_show": "ふん \\n ここは ノートンの村よ \\n よそ者は 出てってよ",
+   "old_en": "Hmph.\\n This is the village of Norton.\\n Outsiders, get out.",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "39",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0443ba25837a",
+   "class": "dialogue",
+   "jp": "なんだい{1A}おめーはっ{1B}\\n{1A}出てかないと{1A}ぼくの口ばしで\\n{1A}突っついてやるぞ{1B}",
+   "jp_show": "なんだい おめーはっ \\n 出てかないと ぼくの口ばしで\\n 突っついてやるぞ",
+   "old_en": "What do you want, you?\\n If you don't get out,\\n I'll peck you with my beak.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "47",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0b1762ae3cf9",
+   "class": "dialogue",
+   "jp": "バニールの町が\\n{1A}復興したそうね{1B}\\n{1A}きっと{1A}にぎやかだろうなー",
+   "jp_show": "バニールの町が\\n 復興したそうね \\n きっと にぎやかだろうなー",
+   "old_en": "I hear the town of Banir\\n has been rebuilt.\\n It must be lively now.",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "42",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "154",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_cbe297e37ca3",
+   "class": "dialogue",
+   "jp": "女性に{1A}気安く\\n{1A}声をかけないでよね{1B}\\n{1A}エッチ{1B}{1A}ツーン{1B}{1B}",
+   "jp_show": "女性に 気安く\\n 声をかけないでよね \\n エッチ ツーン",
+   "old_en": "Don't go casually\\n talking to a woman, you know.\\n Pervert. Hmph.",
+   "constraints": "max_slot=36;lines<=1",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "42",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_89a014f9bc54",
+   "class": "dialogue",
+   "jp": "やあねー{1A}あんた\\n{1A}人の家に\\n{1A}勝手に{1A}入って来ないでよ{1B}",
+   "jp_show": "やあねー あんた\\n 人の家に\\n 勝手に 入って来ないでよ",
+   "old_en": "How rude of you.\\n Don't just walk\\n into someone's house.",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "36",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  }
+ ]
+}

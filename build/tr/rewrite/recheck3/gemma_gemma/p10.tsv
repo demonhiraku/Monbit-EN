@@ -1,0 +1,147 @@
+1	Weee! Hic... It's happy, isn't it? The sake is delicious, and Lord Bing is beautiful, if you say so...	OK
+2	Teyandei! It is impossible that Lord Bing is the Evil King! Angel, our angel!	WRONG	high	Our English changes 'Teyandei!' to 'You fool!' and uses 'She's' instead of 'Angel' (the Japanese is a vocative/exclamation).	Teyandei! Lord Bing can't be the Evil King! Angel, our angel!
+3	Hic... Wee... Generally, something like Monbit, man. Yoe.	WRONG	high	Our English changes 'something like Monbit' to 'Monbits are weak'. The Japanese 'なんてなぁ' (nante naa) is an exclamation of disdain or frustration toward the subject, but it doesn't explicitly mean 'weak'. The reference translation 'something like Monbit' is a bit literal/clunky, but our English adds a specific descriptor ('weak') that isn't in the source.	Hic... wheee... Man, Monbits are something else. Yuck.
+4	Eh... hey, you!	OK
+5	It's nice... staying here, one forgets about business, doesn't one? I don't want to be a tool shop anymore, you know.	WRONG	high	Our English changes 'I don't want to be a tool shop' (the speaker's identity/role) to 'I do wanna run an item shop no more' (an action/desire). The reference uses 'tool shop' while our English uses 'item shop'.	I'm tired of running this tool shop.
+6	If I drink alcohol, the more I drink, if I eat food, the more I eat, it seems like I am forgetting something... I was supposed to have come for something... Well... it's fine! Let's have fun, let's have fun!	WRONG	high	Our English changes 'I came here for something' (a statement of purpose) into 'I came here for something, but...' (implying a contradiction or hesitation). 'Always mind' is a significant mistranslation of 'いいかっ' (it's fine/whatever), which conveys a sense of brushing off the thought rather than a command to pay attention.	The more I drink and eat, the more I forget... I was supposed to come here for something... but whatever! Let's have fun!
+7	@M's MP has recovered.	OK
+8	@Q's MP has recovered.	OK
+9	@D's MP has recovered.	OK
+10	@[10] has become able to attack!	OK
+11	Onada, as for the rest, let us leave it to this Evil King Buul.	WRONG	high	Our English changes the subject of the action. The Japanese says 'let us leave it to [Buul]', implying the speaker and Onada are handing the task over to Buul. Our English says 'leave the rest to me', implying the speaker is taking the task for themselves while addressing Buul.	Onada, leave the rest to Buul.
+12	That! This is a reward. Keep it!	WRONG	low	Our English changes 'Keep it' to 'Take it'. The Japanese '取っておけ' (totte oke) implies keeping/holding onto it, whereas 'Take it' can imply moving it from one place to another. Our English also adds 'Here' which is not in the Japanese.	This is your reward. Keep it!
+13	Do you want to take back that seal of Karia that we stole? Buhohohoho	OK
+14	@[10] obtained the mark of Karia.	OK
+15	Toby spoke to me!	WRONG	high	Our English uses 'you' instead of 'me'.	Toby spoke to you!
+16	@[M] Lord! Let's go outside as soon as possible! Danda! !	OK
+17	Lord @M! Will you solidify the lava above?	OK
+18	Lord @M! Will you solidify the lava below?	OK
+19	However, the comrades did not come!	OK
+20	Oh, oh, oh! They are truly persistent guys! You have some nerve coming all the way here.	MISSING	high	Our English leaves out 'You have some nerve coming all the way here.'	Oh, oh, oh. Such a stubborn bunch. You've got some nerve coming here.
+21	But, you see, I cannot let you go any further inside! Hey, everyone...	OK
+22	In this case, didn't this me do it, Lord Onada!	WRONG	high	The reference and Japanese are questions ('didn't I do it?'), whereas our English is a statement of intent ('I'll do it'). The Japanese implies the speaker is claiming they were the one who already did it, while our English implies they are about to do it now.	In this case, didn't I do it, Lord Onada?
+23	Rozuachi Mutsuode Voice Cast Ginga Banjo Kishino Yukimasa Inoue Mami	WRONG	high	Our English changes the order of the names (Banjo Ginga vs Ginga Banjo) and changes the first name 'Mami' to 'Asami'.	Voice Cast: Ginga Banjo, Yukimasa Kishino, Mami Inoue
+24	Voice Cast Masaharu Sato, Hiroko Emori, Hirohiko Kakegawa	OK
+25	Voice Cast Kohei Miyauchi Akiko Maji Yushi	WRONG	high	Our English replaces 'Maji Yushi' with 'Sekine Takeshi Maji'. The Japanese only lists three names: Miyauchi Kohei, Sekine Akiko, and Maji Yushi. Our English adds a fourth name (Sekine) and swaps the order/identity of the second name.	Voice Cast: Kohei Miyauchi, Akiko Sekine, Yushi Maji
+26	Producer Eiji Aoyama Toshinori Koyama	OK
+27	Director Kajino Ryutaro	OK
+28	Character design Junichi Suzuki (C-Project)	OK
+29	Map design Honma Yuki (C Project)	OK
+30	Scenario Message Kazuo Enomoto (C-Project)	OK
+31	Chief Programmer Kenji Kikuchi	OK
+32	Programmer Abe Toshiya Wakabayashi Tetsuya	OK
+33	Designer Toshio Okada Tomoaki Sato Taisuke	WRONG	high	Our English swaps the first names and last names of the first two designers (Hisao vs Toshio, Urita vs Sato). The reference lists 'Tomoaki Sato' as one person, but our English splits them into 'Tomoaki Urita' and 'Taisuke Sato'.	Designers: Toshio Okada, Tomoaki Sato, Taisuke Sato
+34	Designer Maki Ito Yumi Mukai	OK
+35	Technical Advisor Masahiro Tobita	NAME	high	The surname is different. Reference says 'Tobita', our English says 'Hida'.	Technical Advisor Masahiro Tobita
+36	Sound Director Toshiki Takimoto	NAME	high	The first name is different. Reference says 'Toshiki', our English says 'Toshiaki'.	Sound Director Toshiki Takimoto
+37	Composition: Nozomi Nakahashi SE Composition: Masahiro Nakamura CD-AUDIO: Yoshiaki Inoue	WRONG	high	Our English uses 'Music' instead of 'Composition'. The first name 'Nozomu' is spelled differently than the reference 'Nozomi'. The last name 'Masaaki' is spelled differently than the reference 'Yoshiaki'.	Composition: Nozomu Nakahashi SE Composition: Masahiro Nakamura CD-AUDIO: Masaaki Inoue
+38	Ending theme	OK
+39	Lyrics: Nozomi Tosawa Composition: Koji Makaino Arrangement: Mitsuo Hagita	WRONG	high	Our English uses 'Music' instead of 'Composition'. The first name is 'Nobumi' instead of 'Nozomi'.	Lyrics: Nozomi Tosawa Composition: Koji Makaino Arrangement: Mitsuo Hagita
+40	Ending theme cooperation Fan House Merry-go-round	WRONG	high	Our English uses 'Fun House' instead of 'Fan House'.	Ending Theme Cooperation Fan House Merry-Go-Round
+41	Burning Publishers IPA	OK
+42	Title logo design Hideaki Shimada (BGS)	OK
+43	Assistant Nakamura Nanae Nishino Mihoko	OK
+44	Assistant Nakazawa Emi Kanazawa Masako	OK
+45	Cooperation Matsumoto Tsuneo (Caramel Mama)	OK
+46	Special Thanks Akira Sakuma Shoji Masuda	OK
+47	Omaki Takahisa Akamatsu Naoto	NAME	high	Our English changes the surname 'Omaki' to 'Omagari'.	Takahisa Omaki Naoto Akamatsu
+48	Hiroshi Matsuo Kazuhiko Kitade	WRONG	high	The first name is 'Hiroshi' in the reference but 'Hiroyuki' in our English.	Hiroshi Matsuo Kazuhiko Kitade
+49	Chiba Keiichi Nakahara Kazuhiko	OK
+50	Special Thanks Keigo Yasuda Masanori Wake	OK
+51	Kawada Tadayuki Takatsu Toshiyuki Ichizawa Yasuhiro	OK
+52	Hiroshi Matsuura Tsuguyuki Yamamoto	WRONG	high	The first name is different. The Japanese says 'Hiroshi' (浩司), but our English says 'Koji'.	Hiroshi Matsuura Tsuguyuki Yamamoto
+53	Nagayama Yutaka Nakada Shinichi Sawaguchi Takeshi	NAME	high	Our English changes 'Nakada' to 'Nakata'.	Yutaka Nagayama Shinichi Nakada Takeshi Sawaguchi
+54	Special Thanks Yasuhiro Fujii Isao Kobayashi	OK
+55	Takahashi Mitsuhiro Tsubota Kazuo	OK
+56	Tomihide Tomita Shoichi Tanahata	WRONG	high	The first name of the first person is 'Masahide' in our English but 'Tomihide' in the reference. The last name of the second person is 'Tabata' in our English but 'Tanahata' in the reference.	Tomihide Tomita Shoichi Tanahata
+57	Executive Producer Shinichi Nakamoto	OK
+58	Project Sea Project	OK
+59	Produced HUDSON SOFT	OK
+60	Ma[12]	OK
+61	[10][10]	OK
+62	@[10] obtained the mark of Ous.	OK
+63	U uuuu… Yo yes, that's right… It seems that what I say cannot be heard, can it? It can't be helped, the traveler… No, the Monbit survivor!	WRONG	high	Our English changes 'cannot be heard' (passive/ability) to 'won't listen' (active/will). The reference includes 'can it?' as a tag question, which our English omits.	U... uuu... Yes, that's right... It seems you won't hear what I'm saying. Oh well, traveler... No, Monbit survivor!
+64	That is the proof, your father, the Great Priest is... fahaha fahahahahahahaha	OK
+65	Well, fine. I shall decide to wait for you all here.	OK
+66	I have not relied on those people from the start. The things I believe in are...	WRONG	high	The English says the opposite of the Japanese. The Japanese says 'I have not relied on them' (あてにはしとらん), but the English says 'I always relied on them'.	I haven't relied on them from the start. What I believe in is...
+67	Moo! Moo! Muoh! Hohoho! Fool! I am Kaugau!	OK
+68	@[10] threw a bomb!	OK
+69	Yo! It is me. I am Onada. Do you remember me?	OK
+70	Shall I return the Royal Seal that I stole from the Monbit and placed there?	WRONG	high	Our English uses 'took' instead of 'stole'.	Shall I return the Royal Seal that I stole from the Monbit and placed there?
+71	Now, take the Royal Seal that is there!	OK
+72	is not enough!	OK
+73	Kya! I was surprised! It was just a little bit more and I would have been stepped on!	OK
+74	In the floating castle, as promised, we made a hole! Please sneak in from the castle's hole and surely defeat that hateful Gheel! !	OK
+75	We were made small by the curse of the Evil Emperor Gheel. That Gheel is a terrible guy...	OK
+76	I see! You all fought against Gheel, didn't you! That guy is amazing!!	OK
+77	Let's all come and open a hole so that you can sneak into the castle!	OK
+78	Hey! Hey! It is us! Please do not step on us.	OK
+79	You are going to the lower world, right!? In that case, please use the elevator of light, because we have tidied up the collapsed rocks for you! Please chase Gheel quickly! If it is @[10]-san, we expect that you will surely return us to our original forms! Please do your best!	OK
+80	Hey! Hey! Please be careful—Please don't step on me!	OK
+81	Hi! You found us! We were made this small for the sake of Gheel.	WRONG	high	The reference says 'for the sake of Gheel' (implying a purpose or benefit for him), while our English says 'Gheel shrank us' (implying Gheel is the actor performing the action).	Hey, you found us! We were shrunk for Gheel.
+82	Damn it... How frustrating! To be occupied by that Gheel's floating castle...	MISSING	high	The entire second clause regarding Gheel occupying the floating castle is missing.	Darn it... how frustrating! Gheel occupied the floating castle...
+83	Please! Please save us! Gheel is in the floating castle.	OK
+84	Taste the terror of evil to your heart's content!!	OK
+85	Fuhahahaha! You all, know that there is no longer any way to escape!	OK
+86	Lord Gheel, it is Ero. I will never be late again!	OK
+87	Buul has appeared. Now, for the sake of Lord Gheel, let us join forces and fight!	OK
+88	Hohohoho... I am Bing. Leave these insects to us [15] Evil Kings!	OK
+89	Go! BlkDrg!	OK
+90	Nu nu nu oooooh! You all, to the very end, will you challenge this Gheel!	OK
+91	Oh, followers of my will! You have done well to defeat the evil emperor Gheel!	OK
+92	Before Gheel appears in the world again, with your power, smash the evil ambition!	OK
+93	@M has been resurrected.	OK
+94	@Q has been resurrected.	OK
+95	@D has been resurrected.	OK
+96	You all are the last hope capable of bringing peace to this world.	OK
+97	Now is the time to entrust my will to you all. And the proof of that will...	OK
+98	To the dragon you raised, I shall bestow great power!	OK
+99	Only you are the ones who can block that and build the peace that people wish for and dream of!	WRONG	high	Our English replaces 'that' with 'him'. The Japanese 'それを' (sore o) is a general pronoun for 'that' (referring to a previous action or entity), whereas 'him' specifies a person.	You alone can stop that and build the peace that people wish for and dream of.
+100	Come, you all, with my will, head toward the Great Volcano of Karialand!	WRONG	low	Our English says 'you two' while the Japanese 'そなたたち' is plural (you all).	Come, all of you. With my will, head for Karialand's great volcano.
+101	It is good to choose the mark of the spell.	WRONG	high	Our English changes 'spell' to 'Charm'.	Choose the mark of the spell.
+102	Before Gheel appears in the world again, with your power, smash the evil ambition! The dragon that became a holy dragon will calm the great volcano and will descend into the crater. Now go! With your power, destroy Evil Emperor Gheel! !	OK
+103	[10]Ma	OK
+104	We will also be careful so as not to be deceived by monsters!	OK
+105	It is @[10], isn't it! Is that okay?	OK
+106	When withdrawing, we will take a storage fee of [11][10]G, is that okay?	OK
+107	@[10] used @[11]'s magic!	OK
+108	Do you want to exchange for [11] winning tickets?	OK
+109	The ticket is like this!	OK
+110	No, no, customer, the ticket is [11][10][10] gold! Come after you have the money!	OK
+111	Race result announcement	OK
+112	The race ticket that was bought ended up being a loss.	OK
+113	It was a shame, customer! You lost. Let's have you keep the race ticket! If you want to play again, please do come!	WRONG	high	Our English changes the meaning of the ticket exchange: the reference says the customer keeps the ticket ('Let's have you keep'), while our English says the NPC takes it ('I'll take'). Our English also removes the invitation to return.	Too bad, sir. Keep the losing ticket! Come back anytime!
+114	It is very sad and I cannot speak without tears. Uuuu... Cushion!	WRONG	high	Our English says 'can tell it without tears' while the Japanese and reference say 'cannot speak without tears' (opposite meaning). Our English adds 'you know' and replaces 'Uuuu' with 'sniffle'.	It's so sad I can't speak without tears... *sniff*
+115	Yes! Welcome to our troupe's hut. A fun moment with dancing, magic tricks, and acrobatics, that is for only [15][10] gold.	OK
+116	Eh? Is that so? It is a pity. Please come again!	OK
+117	Then I will take [15][10] gold!	OK
+118	This is welcome, customer! I am the leader of the performance troupe!	OK
+119	Ah, *cough* one-two, one-two, currently testing the microphone... ah.	OK
+120	Ladies, Arnd, Gentelman! Welcome to our circus today!	WRONG	high	Our English replaces 'Arnd' with 'and'. The reference translates '曲芸団' as 'circus', while our English uses 'troupe'.	Ladies, Arnd, Gentlemen! Welcome to our troupe today!
+121	Thank you for waiting for a long time. Part [11] is Kawiko-chan's dance! I will give a warning to the customers. I request that you do not touch the dancers! Well then, beginning, beginning!	NAME	high	Our English translates 'カワイコちゃん' (Kawiko-chan) as 'the cute girls' instead of the specific name 'Kawiko-chan'.	Part [11] is Kawiko-chan's dance!
+122	Whew whew, Orachia, the dance is the greatest pleasure!	WRONG	high	Our English changes 'the dance' to 'the dancing' and 'greatest pleasure' to 'the best part'. It also interprets 'おらちあ' (Orachia) as 'For us' (likely a dialectal or specific character phrasing) rather than a name.	Whee, whee! Orachia, the dance is the best part!
+123	Waaaaah waaaaah Mommy... I am lost!	OK
+124	No way the army of evil would attack a place like this... Shiver shiver	OK
+125	Eh, how about caramel ice cream in the hot spring!	WRONG	low	Our English adds the term 'missy' which is not in the Japanese or the reference. The Japanese ends with a drawn-out 'su-kaaa' (asking a question), while our English uses a question mark.	Hey! How about some caramel ice cream?
+126	I fell for the [12]th dancer from the right.	OK
+127	Since it is this much fun, [15][10] gold is cheap, isn't it?	OK
+128	My favorite is the magician! Today too, I intend to throw in the coins.	OK
+129	Thank you very much! How much we have been waiting for this moment!	OK
+130	Please look, we were able to return to our original forms!	OK
+131	The peaceful world that I waited and waited for has finally... finally been realized, hasn't it!	OK
+132	The people of the world did not lose hope at any time.	OK
+133	And now, the wish has been granted. It is thanks to you all.	WRONG	high	Our English changes 'the wish' to 'their wish'. The Japanese '望み' (nozomi) is a general 'wish' and does not specify ownership.	And now, the wish has come true. It's all thanks to you.
+134	Thank you very much for saving this world that was about to be evilly conquered!	OK
+135	Above all else, first, I must inform the people of the world below of the arrival of peace.	WRONG	low	Our English uses 'we' instead of 'I'.	First, I must tell the people of the lower world that peace has come.
+136	Now is the time that you can ring the bell of peace again!	OK
+137	Announce the arrival of peace to the people of the world, and wishing for the time of eternal peace, let us ring the bell of peace!	OK
+138	Now! Please listen! To the sound of the bell of peace that echoes throughout the world!	OK
+139	Now, peace has been revived!!	OK
+140	~ @M's Town ~	OK
+141	~ Tara's Village ~	OK
+142	~ Bimaal's Town ~	OK
+143	~ Kabaro's Village ~	OK
+144	~ Castle of Pearls ~	OK
+145	~ Eden's Town ~	OK
+146	~ Noor's Village ~	OK
+147	shadow	OK

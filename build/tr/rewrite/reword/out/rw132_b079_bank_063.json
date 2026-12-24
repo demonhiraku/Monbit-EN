@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw132_b079_bank_063",
+ "fingerprint": "cf13261c2d6d3445",
+ "units": {
+  "u_c667089c453f": {
+   "old": "It's @[10], right?\\nThank you very much.",
+   "new": "@[10], is it?\\nMany thanks to you.",
+   "round": 2
+  },
+  "u_3263ce103f14": {
+   "old": "Iron Bow\\nWhen equipped, raises attack power by [13][16] points\\nagainst both distant and close enemies.",
+   "new": "Iron Bow\\nEquipped, it adds [13][16] attack points\\nvs. both far and near foes.",
+   "round": 2
+  },
+  "u_26f925eda419": {
+   "old": "In Penon village across the river, they say\\nyou can dig up a strange stone\\nthat makes iron stick to it.",
+   "new": "Across the river, Penon village has\\na strange stone that sticks iron.",
+   "round": 2
+  },
+  "u_266865afdde9": {
+   "old": "He was saying there's a girl in town\\nwith long ears, young and cute.\\nWhat nonsense he talks.",
+   "new": "He said a girl in town\\nhas long ears, is young and cute.\\nWhat nonsense.",
+   "round": 2
+  },
+  "u_2d6593871ffc": {
+   "old": "Well, well, hello there.\\nGo east and there's a path through the forest,\\nand they say you can see the tower on the lake's island.",
+   "new": "Hi! East in the woods a path\\nlets you see the lake island's tower, they say.",
+   "round": 2
+  },
+  "u_1b2b0a5b7fab": {
+   "old": "A long-eared human, no, a Monbit...\\n...but they all serve Gheel now.\\nOh? Your ears are long too, aren't they?",
+   "new": "A long-eared human, no, a Monbit.\\n...but all now serve Gheel.\\nOh? Yours are long too!",
+   "round": 2
+  },
+  "u_c078ca82efd0": {
+   "old": "Honestly, my husband talks about nothing\\nbut women, whatever the subject.\\nJust the other day, he was on about town gossip.",
+   "new": "Hubby only talks of women,\\nwhatever we say;\\nhe tells town gossip too.",
+   "round": 2
+  },
+  "u_60ea236e717c": {
+   "old": "Well, well, what is it? Need something?\\nSomething worth telling a traveler...\\n...Oh, that's right, did you know?\\n{1E}Cross the mountains to the east and there's a town,\\nand I heard a rumor that\\nthere's a long-eared girl there.\\n{1E}And they say she's awfully cute.\\nI'd love to see her once, I would.\\nOh? Your ears are long too, aren't they?",
+   "new": "Hey, what's up? Need something?\\nSomething for a traveler?\\n...Oh, did you know?\\n{1E}Over the east hills is a town,\\nand I heard a rumor:\\na long-eared girl lives there.\\n{1E}They say she's very cute.\\nI'd love to see her once.\\nOh? Your ears are long too!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

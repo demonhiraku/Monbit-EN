@@ -1,0 +1,27 @@
+{
+ "batch_id": "b262_bank_197",
+ "scene": "bank_197",
+ "prev": [],
+ "next": [],
+ "names": "ビマール = Bimaal; カバロ = Kabaro",
+ "rows": [
+  {
+   "unit_id": "u_b3ad6bdc802a",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=17",
+   "jp": "{1A}{1A}{1A}{1A}〜{1A}ビマールの町{1A}〜",
+   "jp_show": "〜 ビマールの町 〜",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_0f2f984ca5e5",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=16",
+   "jp": "{1A}{1A}{1A}{1A}〜{1A}カバロの村{1A}〜",
+   "jp_show": "〜 カバロの村 〜",
+   "legacy_len": 30
+  }
+ ]
+}

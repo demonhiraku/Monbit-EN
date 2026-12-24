@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw035_b023_bank_019",
+ "source_batch": "b023_bank_019",
+ "scene": "bank_019",
+ "names": "トモホン = Tomohon; アルマ = Alma",
+ "fingerprint": "443d3d1b5170f2ba",
+ "rows": [
+  {
+   "unit_id": "u_2946bb2d3544",
+   "class": "ui-string",
+   "jp": "旅の少年",
+   "jp_show": "旅の少年",
+   "old_en": "Traveling Boy",
+   "constraints": "max_slot=8",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "9",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "94",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8"
+   }
+  },
+  {
+   "unit_id": "u_d31931c8c553",
+   "class": "markerless-plain",
+   "jp": "ぁけ<886C?>こ{1A}·17··18·さどっっ",
+   "jp_show": "ぁけ<886C?>こ [17][18]さどっっ",
+   "old_en": "ake...ko [17][18]sadott",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "14",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "114",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_e87a3e1d6552",
+   "class": "dialogue",
+   "jp": "いや{1A}いや{1A}けっこうですよ\\n{1A}むりを{1A}しないでくださいな\\n{1A}ま{1A}なんとかなるでしょうから…",
+   "jp_show": "いや いや けっこうですよ\\n むりを しないでくださいな\\n ま なんとかなるでしょうから…",
+   "old_en": "No, no, it's fine.\\n Don't strain yourself.\\n I'm sure it'll work out somehow...",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "48",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_cf927b071436",
+   "class": "dialogue",
+   "jp": "ええっ{1B}{1A}あ{1A}いや…ははは\\n{1A}けっ{1A}けっこう{1A}つめたいんですね\\n{1A}ほかに{1A}人が通るのをまちますよ{1B}",
+   "jp_show": "ええっ あ いや…ははは\\n けっ けっこう つめたいんですね\\n ほかに 人が通るのをまちますよ",
+   "old_en": "Eh? Ah, no... ha ha ha.\\n It's, it's pretty cold, isn't it.\\n I'll wait for someone else to pass by.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "62",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b56b323b9c5b",
+   "class": "markerless-plain",
+   "jp": "グッ{1A}ググ{1A}ググ\\n荷車は{1A}うごかない{1B}\\n力が{1A}たりないようだ",
+   "jp_show": "グッ ググ ググ\\n荷車は うごかない \\n力が たりないようだ",
+   "old_en": "Grr, grr, grr.\\nThe cart won't move.\\nNot enough strength, it seems.",
+   "constraints": "max_slot=34",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "44",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34"
+   }
+  },
+  {
+   "unit_id": "u_e14b7223ae85",
+   "class": "dialogue",
+   "jp": "やっぱり{1A}だめですか…\\n{1A}こまったなあ{1A}ぐずぐずしてると\\n{1A}化け物でも{1A}出てきそうだ…\\n{1E}しかたがありません{1A}ほかにだれか\\n{1A}旅の人でも{1A}通るのをまちましょう\\n{1A}どうも{1A}すいませんでした…",
+   "jp_show": "やっぱり だめですか…\\n こまったなあ ぐずぐずしてると\\n 化け物でも 出てきそうだ…\\n{1E}しかたがありません ほかにだれか\\n 旅の人でも 通るのをまちましょう\\n どうも すいませんでした…",
+   "old_en": "No good after all, huh...\\n What a fix. If we dawdle,\\n a monster might show up...\\n{1E}Can't be helped. Let's wait for another traveler to pass by.\\n Sorry about that...",
+   "constraints": "max_slot=103;lines<=6",
+   "fit": {
+    "src": "103",
+    "enc_bytes": "106",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=103;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_47493d319302",
+   "class": "markerless-plain",
+   "jp": "ぁ蝋マドこ",
+   "jp_show": "ぁ蝋マドこ",
+   "old_en": "aro...mado...ko",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "13",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "93",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  },
+  {
+   "unit_id": "u_f2c8f63cb974",
+   "class": "markerless-plain",
+   "jp": "電光石火の一撃",
+   "jp_show": "電光石火の一撃",
+   "old_en": "A lightning-fast blow",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  }
+ ]
+}

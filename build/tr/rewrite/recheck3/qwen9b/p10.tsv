@@ -1,0 +1,147 @@
+1	Hee... hic... I'm so happy. The sake is delicious, and Lord Bing is beautiful...	OK
+2	You fool! Lord Bing can't be the Evil King! She is an angel, our angel!	OK
+3	Hic... hee... Anyway, Monbits are... yikes... yikes!	OK
+4	Eh... hey, you!	OK
+5	It's nice... Being here, I forget about business. I don't want to run an item shop anymore.	OK
+6	The more I drink, the more I eat, the more I seem to forget... I came here for something, but... well... never mind! Let's have fun, let's have fun!	WRONG	high	The Japanese says 'm... ii ka' (well... it's fine / whatever) and 'tanoshiku yarou' (let's have fun / let's do it happily). The English translates 'ii ka' as 'always mind' which is a significant error. 'Always mind' implies continuing to worry or remember, whereas the character is dismissing the forgotten purpose ('never mind' or 'whatever'). This changes the character's attitude from dismissive to potentially persistent.	I came here for something, but... well... never mind! Let's have fun, let's have fun!
+7	@M's MP was restored.	OK
+8	@Q's MP was restored.	OK
+9	@D's MP has recovered.	OK
+10	@[10] can now use attacks!	OK
+11	Onada, I will leave the rest to you, Evil King Buul.	WRONG	high	The Japanese says 'leave the rest to me' (implying the speaker is Buul talking to Onada), whereas the English says 'leave the rest to me, Evil King Buul' which is grammatically awkward and could imply the speaker is telling Onada to leave it to Buul, or simply a translation error of who is speaking. The Japanese structure 'Onada yo... makuasetemoraou' means 'Onada, I will entrust the rest to [someone else, implied Buul]'. Wait, re-reading: 'Onada yo, ato wa kono jakuou Buul ni makuasetemoraou'. This means 'Onada, I will leave the rest to this Evil King Buul'. The speaker is likely someone else (maybe a boss or ally) talking to Onada about Buul. The English 'Onada, leave the rest to me, Evil King Buul' makes the speaker identify as Buul, which contradicts the Japanese 'to Buul'.	Onada, I'll leave the rest to you, Evil King Buul.
+12	There! This is a reward. Keep it!	OK
+13	Do you want to take back that Karia's seal we stole? Buhohhoho!	OK
+14	@[10] obtained Karia's seal.	OK
+15	Toby came to talk to you!	OK
+16	@M, sir! Let's get out as soon as possible! Danda!	OK
+17	Lord @M! Shall we harden the lava above?	OK
+18	Lord @M! Shall we harden the lava below?	OK
+19	However, the companions did not come!	OK
+20	Oh, oh, oh! They are absolutely a stubborn bunch! They actually made it this far!	MISSING	high	The Japanese ends with 'yoku mo koko made kita mon de i' (They actually made it this far!). The English translation completely omits this final sentence, which expresses surprise or admiration at the enemies' persistence.	Oh, oh, oh! Such a stubborn bunch! They actually made it this far!
+21	But, no! I cannot let you go any deeper! Hey, everyone...	OK
+22	If it comes to this, I, this fellow, will do it for Lord Onada!	OK
+23	Voice Acting: Rozoatchi Mutsuyo De, Seino no Shutsuen: Ginga, Sanjaku, Kishino, Yukimasa, Kishino, Asami, Inoue	UNCLEAR	high	The Japanese text is garbled and appears to be a mix of a character name ('Rozoatchi Mutsuyo De'), a phrase ('Seino no Shutsuen' - Voice Acting), and a list of names. The English interprets this as a standard 'Voice Cast' credit. The Japanese list of names is also messy and potentially incorrect or misaligned compared to the English list. The English seems to be a corrected/cleaned version of the messy Japanese input, but the Japanese itself is likely an error in the source script or a specific stylistic choice that is hard to parse literally. Given the instruction to judge based on the provided text, the English is a much clearer interpretation of what is likely intended (a voice cast list), whereas the Japanese is nonsensical as written.	Voice Cast: Banjo Ginga, Yukimasa Kishino, Asami Inoue
+24	Voice Acting: Masaharu Sato, Hiroko Emori, Hirohiko Kakegawa	OK
+25	Voice acting: Yuki Miyako, Akiko Sekine, Yushi Mashida	WRONG	high	The Japanese lists three names: Miyako Yuki, Akiko Sekine, and Yushi Mashida. The English lists three names but uses different first names (Kohei vs Yuki, Takeshi vs Yushi) and misses the middle name 'Yuki' for the first person if interpreted strictly, though 'Kohei' is a common name for Miyako. However, 'Maji' in English is a surname, while 'Mashida' is the surname in Japanese. The order of names might be swapped or misattributed. Specifically, 'Maji' in English corresponds to 'Mashida' in Japanese, but the first name 'Takeshi' is not in the Japanese text for that entry. The Japanese has 'Yushi' (Yoshi) for the third person, while English has 'Takeshi'. This is a significant name error.	Voice Cast: Yuki Miyako, Akiko Sekine, Yushi Mashida
+26	Producer: Eiji Aoyama, Toshinori Koyama	OK
+27	Director: Ryutaro Kajino	OK
+28	Character Design: Junichi Suzuki (C Project)	OK
+29	Map Design: Yuki Honma (C Project)	OK
+30	Scenario and Messages: Kazuo Enomoto (C Project)	OK
+31	Chief Programmer: Kenji Kikuchi	OK
+32	Programmer: Toshiya Abe, Tetsuya Wakabayashi	OK
+33	Designer Okada Hisao, Urita Tomoaki, Sato Taisuke	OK
+34	Designer Ito Maki, Mukai Yumi	OK
+35	Technical Advisor Hida Masahiro	OK
+36	Sound Director Takimoto Toshiaki	OK
+37	Composition: Nozomu Nakahashi; SE Composition: Masahiro Nakamura; CD-AUDIO: Masaaki Inoue	OK
+38	Ending Theme	OK
+39	Lyrics: Tozawa Nobumi; Composition: Makaino Koji; Arrangement: Hagita Mitsuo	OK
+40	Ending Theme Cooperation: Fun House, Merry-Go-Round	OK
+41	Burning Publishers IPA	OK
+42	Title Logo Design Hideaki Shimada (BGS)	OK
+43	Assistant Nanae Nakamura, Mihoko Nishino	OK
+44	Assistant Emi Nakazawa, Masako Kanazawa	OK
+45	Cooperation Tsuneo Matsumoto (Caramel Mama)	OK
+46	Special Thanks Akira Sakuma, Shoji Masuda	OK
+47	Takahisa Omagari, Naoto Akamatsu	OK
+48	Hiroyuki Matsuo, Kazuhiko Kitade	OK
+49	Chiba Keiichi, Nakahara Kazuhiko	OK
+50	Special Thanks: Yasuda Keigo, Wake Masanori	OK
+51	Kawada Tadayuki, Takatsu Toshiyuki, Ichizawa Yasuhiro	OK
+52	Matsuura Koji, Yamamoto Tsuguyuki	OK
+53	Nagayama Yutaka, Nakata Shinichi, Sawaguchi Takeshi	OK
+54	Special Thanks: Fujii Yasuhiro, Kobayashi Isao	OK
+55	Takahashi Mitsuhiro, Tsubota Kazuo	OK
+56	Tomita Masahide, Tabata Shoichi	OK
+57	Executive Producer Shinichi Nakamoto	OK
+58	Planning: Sea Project	OK
+59	Production: HUDSON SOFT	OK
+60	Ma[12]	OK
+61	[10][10]	OK
+62	@[10] obtained Aus's seal.	OK
+63	U... uuu... I... I see... It seems you won't listen to what I say. It cannot be helped, traveler... No, survivor of the Monbit!	OK
+64	As proof, your father, the Great Priest... Fuhaha, fuhahahahahaha!	OK
+65	Well, it's fine. I will decide to wait for you right here.	OK
+66	I never trusted those scoundrels from the start. What I believe in is...	WRONG	high	The Japanese says the speaker 'never trusted' them ('ate ni hashiran'), while the English says 'always relied on them'. This is an opposite meaning.	From the start, I never trusted those scoundrels. What I believe in is...
+67	Moo! Moo! Moooo! Ho ho ho! You fool! I am Kaugau!	OK
+68	[Name] threw a bomb!	OK
+69	Hey! It's me! It's Onada! Do you remember me?	OK
+70	Shall I return the Royal Seal that I took from the Monbit tribe and left there?	OK
+71	Now then, take the Royal Seal that is there!	OK
+72	But [it/that] is not enough!	OK
+73	Eek! I was surprised! I was almost stepped on just a moment ago!	OK
+74	As promised, we opened a hole in the Floating Castle! Sneak in through the hole in the castle and surely defeat that hateful Gheel!	OK
+75	We were shrunk by Evil Emperor Gheel's curse. That guy Gheel is really terrible...	OK
+76	I see! So you folks fought Gheel! That guy is amazing!	OK
+77	We will all go together and open a hole so that you can sneak into the castle!	OK
+78	Hey! Hey! It's us! Please don't step on us!	OK
+79	You are going to the lower world, right? Then please use the Elevator of Light. We cleared away the broken rocks for you! Hurry and chase Gheel! We hope Mr. @[10] will surely return us to our original forms. Do your best!	OK
+80	Hey! Hey! Be careful! Don't step on us!	OK
+81	Hey! You found us! We were made this small for Gheel.	OK
+82	Damn it... how frustrating! To be occupied by that scoundrel Gheel's floating castle...	MISSING	high	The Japanese specifies 'that scoundrel Gheel's floating castle' as the thing being occupied. The English drops the specific target ('floating castle') and the descriptor ('scoundrel'), making the frustration less specific.	Damn it... how frustrating! To have the floating castle occupied by that scoundrel Gheel...
+83	Please! Please help us! Gheel is in the floating castle.	OK
+84	Savor the terror of evil thoroughly, you fools!	OK
+85	Hahaha! Know that you have no way left to escape!	OK
+86	Lord Gheel, this is Ero. I will never be late again!	OK
+87	Buul has arrived. Now, for Lord Gheel's sake, let us join forces and fight!	OK
+88	Hohohoho... I am Bing. Leave these insects to us [15] Evil Kings!	OK
+89	Go, BlkDrg!	OK
+90	Nnnnnnnooooooo! Do you truly dare to challenge this Gheel forever!	OK
+91	Oh, my followers who obey my will! You have done well in defeating the Evil Emperor Gheel!	OK
+92	Before Gheel appears in the world again, crush his evil ambition with your power!	OK
+93	@M has revived.	OK
+94	@Q has revived.	OK
+95	@D has revived.	OK
+96	You are the last hope capable of bringing peace to this world.	OK
+97	Now is the time to entrust my will to you, and as proof of that will...	OK
+98	I will grant it to the dragon you raised as a great power!	OK
+99	Only you can build the peace that people wish for and dream of, and stop him!	OK
+100	Come, you two. With my will, head for Karialand's great volcano!	OK
+101	Choose the mark of Charm well.	OK
+102	Before Gheel returns to the world, crush his evil ambition by your power! The dragon, who became a sacred dragon, will calm the great volcano and descend into the crater. Go now! With your power, destroy the Evil Emperor Gheel!	MISSING	high	The Japanese ends with 'Destroy the Evil Emperor Gheel!' (邪帝ギールを滅ぼすのだ!), while the English stops at 'Now go.' The final command to destroy Gheel is missing in the English version.	Before Gheel returns to the world, crush his evil ambition by your power. The dragon, now a sacred dragon, will calm the great volcano and descend into the crater. Go now! With your power, destroy the Evil Emperor Gheel!
+103	[10]ma	OK
+104	We'll be careful too, so we don't get tricked by monsters!	OK
+105	It is @[10], right? Is that okay?	OK
+106	When withdrawing, I will take the storage fee of [11][10]G, is that okay?	OK
+107	@[10] used @[11]'s magic!	OK
+108	Will you exchange for [11] Winning Tickets?	OK
+109	The tickets are like this!	OK
+110	No, no, customer. Tickets are [11][10][10] gold! Come here after you have money!	OK
+111	Race results announcement	OK
+112	The race ticket you bought missed (the target).	OK
+113	What a pity, sir! You missed. We will take the race ticket! If you feel like playing again, please come again!	MISSING	high	The English omits the specific reason for the pity ("You missed"/"はずれた") and the instruction that the ticket is being taken as a result. It also drops the invitation to return if the player wants to play again.	Too bad, sir! You missed. We'll take the ticket. Come back if you want to play again!
+114	It is so very sad that I cannot tell it without tears, you know... uh-uh-uh... *sniff*! *sniffle*!	WRONG	high	The Japanese explicitly states the speaker *cannot* tell the story without crying ("涙なしでは 語れない"), whereas the English says they *can* tell it without tears ("I can tell it without tears"). This is an opposite meaning.	It's so very sad I can't tell it without tears, you know... uh-uh-uh... *sniff*! *sniffle*!
+115	Hai! Welcome to our troupe's hut. There is dancing, magic, and acrobatics. That is a fun time. That is just [15][10] gold.	OK
+116	Eh? So that is the case? It is a pity. Please come again!	OK
+117	Then, we will take [15][10] gold!	OK
+118	This is... Welcome, customer! I am the leader of this troupe!	OK
+119	Ah, ahem. One, two, one, two. Currently testing the microphone... ah.	OK
+120	Ladies and Gentlemen! Today, welcome to our troupe!	OK
+121	We have kept you waiting for a long time. Part [11] is Kawai-kochan's dance. Please note to our customers: We ask that you do not touch the dancers. Then, begin, begin!	OK
+122	Hee hee, the Oreachia dance is the most fun!	OK
+123	Waaah, waaah... Mommy... I'm lost!	OK
+124	Surely the evil army won't come attacking a place like this... (trembling)	OK
+125	Hey! How about caramel ice cream, missy?	OK
+126	I-I... I've fallen for the [12]th dancer from the right...	OK
+127	Since this is all the fun you can get, [15][10] gold is cheap, isn't it?	OK
+128	My favorite is the magician. I'm planning to toss him a tip today too.	OK
+129	Thank you very much! How long we of us waited for this time!	OK
+130	Look! We were able to return to our original forms!	OK
+131	The peaceful world that we waited for has finally... finally come to reality, isn't it!	OK
+132	The people of the world never lost hope, not even at any time.	OK
+133	And now the wish has been fulfilled. It is thanks to you.	OK
+134	Thank you for saving this world that was about to be conquered by evil!	OK
+135	Above all, first, we must not fail to let the people of the lower world know the arrival of peace.	OK
+136	Now it is possible to ring the bell of peace once again!	OK
+137	Announce the arrival of peace to the people of the world, and ring the bell of peace wishing for an eternal time of peace!	OK
+138	Now! Please listen! To the sound of the bell of peace ringing out across the world!	OK
+139	Now, peace has been revived!	OK
+140	~ @M's Town ~	OK
+141	~ Tara's Village ~	OK
+142	~ Bimaal's Town ~	OK
+143	~ Kabaro's Village ~	OK
+144	~ Pearl Castle ~	OK
+145	Eden Town	OK
+146	Noor Village	OK
+147	Shadow	OK

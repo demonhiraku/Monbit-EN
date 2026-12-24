@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw035_b023_bank_019",
+ "fingerprint": "443d3d1b5170f2ba",
+ "units": {
+  "u_d31931c8c553": {
+   "old": "ake...ko [17][18]sadott",
+   "new": "ake...ko [17][18]sado",
+   "round": 1
+  },
+  "u_e87a3e1d6552": {
+   "old": "No, no, it's fine.\\n Don't strain yourself.\\n I'm sure it'll work out somehow...",
+   "new": "No, no, it's fine.\\n Don't push yourself.\\n It'll work out somehow...",
+   "round": 1
+  },
+  "u_47493d319302": {
+   "old": "aro...mado...ko",
+   "new": "aro...ma",
+   "round": 1
+  },
+  "u_f2c8f63cb974": {
+   "old": "A lightning-fast blow",
+   "new": "A lightning-fast hit",
+   "round": 1
+  },
+  "u_2946bb2d3544": {
+   "old": "Traveling Boy",
+   "new": "Boy Traveler",
+   "round": 2
+  },
+  "u_e14b7223ae85": {
+   "old": "No good after all, huh...\\n What a fix. If we dawdle,\\n a monster might show up...\\n{1E}Can't be helped. Let's wait for another traveler to pass by.\\n Sorry about that...",
+   "new": "No good after all, huh...\\n What a fix. If we linger,\\n a monster might appear...\\n{1E}Can't be helped. Let's wait for some other traveler to pass.\\n Sorry about that...",
+   "round": 2
+  },
+  "u_b56b323b9c5b": {
+   "old": "Grr, grr, grr.\\nThe cart won't move.\\nNot enough strength, it seems.",
+   "new": "Grr, grr, grr.\\nThe cart stays still.\\nI'm too weak.",
+   "round": 2
+  },
+  "u_cf927b071436": {
+   "old": "Eh? Ah, no... ha ha ha.\\n It's, it's pretty cold, isn't it.\\n I'll wait for someone else to pass by.",
+   "new": "Eh? Ah, no... hahaha.\\nIt's, it's so cold, huh.\\nI'll wait for another to pass.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

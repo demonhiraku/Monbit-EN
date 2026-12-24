@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw369_b212_bank_193",
+ "fingerprint": "3a250561088be3ef",
+ "units": {
+  "u_efb0f2395429": {
+   "old": "Part [12]: Let us show you\\n the great and mysterious\\n magic! \\n{1E}A word of caution to our guests:\\n Please do not throw empty cans or trash\\n onto the stage.\\n{1E}Now then,\\n let the show begin, begin! \\n",
+   "new": "Part [12]: See the great\\n and mysterious magic! \\n{1E}Guests, please note:\\n Do not throw empty cans or trash\\n onto the stage.\\n{1E}Now then,\\n let the show begin, begin! \\n",
+   "round": 1
+  },
+  "u_1fca8c5340ec": {
+   "old": "Hee hee.\\n I snuck out on Mom again\\n to come see the show.",
+   "new": "Hee hee.\\n I snuck out on Mom again\\n to watch the show.\\n",
+   "round": 1
+  },
+  "u_3895d218f59a": {
+   "old": "I bring my lunch\\n and come watch every day.",
+   "new": "I bring my lunch\\n and come watch daily.\\n",
+   "round": 1
+  },
+  "u_458aa6a06f3b": {
+   "old": "Honestly, in a world like this,\\n watching the troupe's show is\\n the only thing I've got to look forward to... right?",
+   "new": "Honestly, in a world like this,\\n watching the troupe is\\n my only joy... right?\\n",
+   "round": 1
+  },
+  "u_4fbdb25c1d20": {
+   "old": "Oh dear, that child of mine...\\n Always scurrying off\\n somewhere or other.",
+   "new": "Oh dear, my child...\\n Always scurrying off\\n somewhere or other.\\n",
+   "round": 1
+  },
+  "u_af082def2af8": {
+   "old": "No, no, no, no...\\n Thank you so very much\\n for that tremendous applause! \\n{1E}Well, well, next\\n for your enjoyment,\\n our troupe's pride and joy...\\n{1E}The art of ring tossing! \\n You'll be telling your grandchildren about this,\\n and you won't be disappointed! \\n{1E}Today's final grand acrobatics! \\n Let the show begin, begin! \\n",
+   "new": "No, no, no, no...\\n Thank you so much\\n for that great applause! \\n{1E}Well, well, next\\n for your enjoyment,\\n our troupe's pride...\\n{1E}The art of ring tossing! \\n You'll tell your grandkids of this,\\n and won't be let down! \\n{1E}Today's last grand acrobatics! \\n Let the show begin, begin! \\n",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

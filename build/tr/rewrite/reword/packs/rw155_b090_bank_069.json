@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw155_b090_bank_069",
+ "source_batch": "b090_bank_069",
+ "scene": "bank_069",
+ "names": "邪帝ギール = Gheel; ビマール = Bimaal; ポロッサ = Porossa",
+ "fingerprint": "d274acefd8a677a1",
+ "rows": [
+  {
+   "unit_id": "u_8af0eff3cb92",
+   "class": "dialogue",
+   "jp": "あーきもちええ{1B}\\n{1A}あんたあ{1A}じょうずじゃがねえ\\n{1A}なんぞ{1A}礼をしたいもんじゃが…\\n{1E}あいにく{1A}村長とはいうものの\\n{1A}このおばば{1A}やれるもん持っとらん\\n{1A}忘れんで{1A}またよってくりょ{1B}",
+   "jp_show": "あーきもちええ \\n あんたあ じょうずじゃがねえ\\n なんぞ 礼をしたいもんじゃが…\\n{1E}あいにく 村長とはいうものの\\n このおばば やれるもん持っとらん\\n 忘れんで またよってくりょ",
+   "old_en": "Ah, that feels good.\\n You're quite skilled, aren't you.\\n I'd like to give you something in thanks...\\n{1E}Sadly, though I'm called the chief,\\n this old granny has nothing to give.\\n Don't forget me. Come by again.",
+   "constraints": "max_slot=97;lines<=1",
+   "fit": {
+    "src": "97",
+    "enc_bytes": "133",
+    "overflow_bytes": "36",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=97;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ab9b5cc9e885",
+   "class": "dialogue",
+   "jp": "いいわねえ{1A}旅ができるなんて…\\n{1A}私たちも{1A}自由に旅のできる\\n{1A}平和な世界に{1A}なってほしいなあ{1B}",
+   "jp_show": "いいわねえ 旅ができるなんて…\\n 私たちも 自由に旅のできる\\n 平和な世界に なってほしいなあ",
+   "old_en": "How nice, being able to travel...\\n I hope the world becomes peaceful\\n so we can travel freely too.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "62",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2db1cfa079df",
+   "class": "dialogue",
+   "jp": "こんにちは{1A}あなたも旅の人ね\\n{1A}こないだも{1A}旅の人が来たのよ\\n{1A}今日は{1A}村の外を散歩してるわ{1B}",
+   "jp_show": "こんにちは あなたも旅の人ね\\n こないだも 旅の人が来たのよ\\n 今日は 村の外を散歩してるわ",
+   "old_en": "Hello. You're a traveler too, aren't you.\\n A traveler came the other day as well.\\n Today they're out walking outside the village.",
+   "constraints": "max_slot=58;lines<=1",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "82",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=1"
+   }
+  }
+ ]
+}

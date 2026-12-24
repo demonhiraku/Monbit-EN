@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw102_b063_bank_049",
+ "fingerprint": "638dd2cca9d5ef2d",
+ "units": {
+  "u_303c5b06cd80": {
+   "old": "Copper Armor\\nWhen equipped, defense power\\nrises by [13][10] points.",
+   "new": "Copper Armor\\nEquipped, defense rises\\nby [13][10] points.",
+   "round": 1
+  },
+  "u_e6447a1ab581": {
+   "old": "The eerie castle to the south\\n is Evil King Redda's castle.",
+   "new": "The creepy castle south\\n is Evil King Redda's.",
+   "round": 2
+  },
+  "u_7a00563dd42d": {
+   "old": "no help for it.",
+   "new": "No choice.",
+   "round": 2
+  },
+  "u_595c09804c7f": {
+   "old": "Wooden Bow\\nWhen equipped, attack power rises\\nby [12][14] points against both\\nfar and near enemies.",
+   "new": "Wooden Bow\\nEquipped, it adds [12][14] attack\\npoints against enemies,\\nnear or far.",
+   "round": 2
+  },
+  "u_72e9127e77a2": {
+   "old": "The monsters won't come to the\\n village anymore, right?\\n Ah, what a relief. Thank you.",
+   "new": "No monsters come to\\nthe village anymore, right?\\nSo glad! Thanks.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

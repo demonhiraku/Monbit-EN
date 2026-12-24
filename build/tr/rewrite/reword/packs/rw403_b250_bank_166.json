@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw403_b250_bank_166",
+ "source_batch": "b250_bank_166",
+ "scene": "bank_166",
+ "names": "(none)",
+ "fingerprint": "295f6781de2e8e48",
+ "rows": [
+  {
+   "unit_id": "u_cfdcf6bb3b75",
+   "class": "markerless-plain",
+   "jp": "·19··10·ぇマ？·10··16·マ{1A}",
+   "jp_show": "[19][10]ぇマ？[10][16]マ",
+   "old_en": "[19][10]Huh?[10][16]ma",
+   "constraints": "max_slot=9",
+   "fit": {
+    "src": "9",
+    "enc_bytes": "10",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "83",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=9"
+   }
+  }
+ ]
+}

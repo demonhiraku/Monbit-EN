@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw082_b050_bank_037",
+ "fingerprint": "fdda0aa8c38dca68",
+ "units": {
+  "u_2939ce4d2c6a": {
+   "old": "There's a pretty pond to the north. Dad says they used to play with boats there long ago.\\n{1E}I wanna go too!",
+   "new": "There's a pretty pond to the north. Dad says they once played with boats there.\\n{1E}I wanna go too!",
+   "round": 1
+  },
+  "u_1c351d1213f6": {
+   "old": "You are the one who will become the savior.\\nWith the power you and the dragon hold, you must defeat Gheel.",
+   "new": "You are the one who will be the savior.\\nWith your and the dragon's power, you must defeat Gheel.",
+   "round": 1
+  },
+  "u_e657cc2f8784": {
+   "old": "Could you be one of the Monbit...?\\nHurry and bring the dragon to life, and destroy Gheel.",
+   "new": "Are you one of the Monbit...?\\nHurry, bring the dragon to life and destroy Gheel.",
+   "round": 1
+  },
+  "u_6956f772af18": {
+   "old": "You can reach the neighboring country, Karialand, by taking the underground passage far to the north.",
+   "new": "The underground passage far north leads to neighboring Karialand.",
+   "round": 1
+  },
+  "u_d27838b9ba2b": {
+   "old": "Have you seen the Monbit ruins?\\nThey say dragons have been born there since long ago. It's a place where you can feel a mysterious power.",
+   "new": "Seen the Monbit ruins?\\nDragons are said to be born there long ago. It feels mysterious there.",
+   "round": 2
+  },
+  "u_5a808b8a96ff": {
+   "old": "The world is in chaos because of Evil Emperor Gheel, and it's gone pitch dark...\\n{1E}What are we supposed to do?\\nShamefully, we have neither the courage nor the strength to take back the Stone Idol.",
+   "new": "Evil Emperor Gheel has wrecked the world, and it's pitch black...\\n{1E}What can we do?\\nSadly, we've no nerve or strength to retake the Stone Idol.",
+   "round": 3
+  },
+  "u_b88c35b626ec": {
+   "old": "They say a fortune-teller lives in Kabachi Village.",
+   "new": "Kabachi Village has a seer,\\nthey say.",
+   "round": 2
+  },
+  "u_ef5d1c9ad3a8": {
+   "old": "Koma Fortresses are running wild everywhere, and monsters have moved into the southern cave.\\nWhat will become of this country?",
+   "new": "Koma Fortress rampages about; monsters live in the south cave.\\nWhat will become of this country?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

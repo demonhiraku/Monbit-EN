@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw077_b047_bank_036",
+ "fingerprint": "88800b1e72afbfd8",
+ "units": {
+  "u_603acc3a4321": {
+   "old": "Beyond the mountain to the south,\\n there's a rocky spot that sparkles in the light.",
+   "new": "Beyond the mountain south,\\n a rocky spot glitters in the light.",
+   "round": 1
+  },
+  "u_e94e322c4fc2": {
+   "old": "I saw it!\\n A monster carrying the Stone Idol\\n heading for the cave to the east.",
+   "new": "I saw it!\\n A monster with the Stone Idol\\n went to the east cave.",
+   "round": 1
+  },
+  "u_3a83178d6b44": {
+   "old": "The village fortune-teller\\n uses light\\n to tell fortunes, I hear.",
+   "new": "I hear the village seer\\n reads fortunes\\n with light.",
+   "round": 2
+  },
+  "u_39528b0a71ab": {
+   "old": "Right? Right? Right?\\n I'm pretty, aren't I?",
+   "new": "Yes? Yes? Yes?\\nI'm pretty, no?",
+   "round": 2
+  },
+  "u_6ded55d44216": {
+   "old": "My, what an\\n unappealing child you are.\\n You'll never get a girlfriend, you know.",
+   "new": "My, what a\\n charmless child.\\n No girlfriend for you.",
+   "round": 2
+  },
+  "u_d287b6023872": {
+   "old": "Have you heard?\\n I hear there's a Stone Man on the rocky mountain, far east of Eden Town.",
+   "new": "Heard this?\\n They say a Stone Man is on the rocky mountain east of Eden Town.",
+   "round": 2
+  },
+  "u_4a5d3042cf63": {
+   "old": "The sea has gotten completely filthy.\\n This must be Gheel's doing too.\\n And now even the light... what a mess.",
+   "new": "The sea's all dirty now.\\n Surely Gheel's to blame.\\n And even light... how awful.",
+   "round": 3
+  },
+  "u_569be3b1ee58": {
+   "old": "Have you heard?\\n The Stone Man of the rocky mountain, far east of Eden Town, has gone on a journey.",
+   "new": "Heard this?\\n Far east of Eden Town, the rocky mountain's Stone Man set out.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

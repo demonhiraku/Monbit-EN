@@ -1,0 +1,41 @@
+{
+ "batch_id": "r204_b204_bank_182",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_8bc2dc2441d3",
+   "class": "dialogue",
+   "jp": "私は{1A}平和を見守る神として\\n{1A}二度と再び{1A}邪帝ギールが\\n{1A}その姿を{1A}見せること無きよう\\n{1E}このカリアランドの大火山を\\n{1A}封印することとしよう{1B}\\n{1A}\\n{1E}そなたたちは{1A}地上へ戻り\\n{1A}世界の人々に{1A}平和の訪れを\\n{1A}一刻も早く{1A}伝えるのだ{1B}\\n{1E}そして{1A}この後も{1A}人々を助け\\n{1A}永遠に平和がつづくよう{1A}努力し\\n{1A}見守ってゆくことだ\\n{1E}この{1A}かけがえのない平和な世界を\\n{1A}守りつづけることこそ{1A}残されし\\n{1A}モンビット族のつとめ\\n{1E}聖竜＠Ｄと{1A}力を合せ\\n{1A}互いの信頼を忘れず{1A}人々を愛し\\n{1A}知恵と勇気にて{1A}平和を守れ{1B}\\n{1E}さあ{1A}行くがよい{1B}\\n{1A}ほどなく{1A}この火山は\\n{1A}封印されよう{1B}",
+   "jp_show": "私は 平和を見守る神として\\n 二度と再び 邪帝ギールが\\n その姿を 見せること無きよう\\n{1E}このカリアランドの大火山を\\n 封印することとしよう \\n \\n{1E}そなたたちは 地上へ戻り\\n 世界の人々に 平和の訪れを\\n 一刻も早く 伝えるのだ \\n{1E}そして この後も 人々を助け\\n 永遠に平和がつづくよう 努力し\\n 見守ってゆくことだ\\n{1E}この かけがえのない平和な世界を\\n 守りつづけることこそ 残されし\\n モンビット族のつとめ\\n{1E}聖竜@Dと 力を合せ\\n 互いの信頼を忘れず 人々を愛し\\n 知恵と勇気にて 平和を守れ \\n{1E}さあ 行くがよい \\n ほどなく この火山は\\n 封印されよう",
+   "en": "As the god who guards peace, I will seal Karialand's great volcano so Evil Emperor Gheel never returns.\\n{1E}Return to the surface and quickly tell the world that peace has come.\\n{1E}From now on, help the people and watch over them so peace lasts forever.\\n{1E}Guarding this precious peace is the duty left to the Monbit.\\n{1E}Join forces with the holy dragon @D, trust each other, love the people, and guard peace with wisdom and courage.\\n{1E}Now go.\\n{1E}Soon this volcano will be sealed."
+  },
+  {
+   "unit_id": "u_085da4a93dd1",
+   "class": "dialogue",
+   "jp": "息絶え{1A}倒れたる者よ{1B}\\n{1A}我が力にて{1A}復活せよ{1B}\\n{1A}再び{1A}力を与えん{1B}",
+   "jp_show": "息絶え 倒れたる者よ \\n 我が力にて 復活せよ \\n 再び 力を与えん",
+   "en": "O breathless fallen one: revive by my power! I grant you strength anew."
+  },
+  {
+   "unit_id": "u_05c78ccef942",
+   "class": "markerless-plain",
+   "jp": "＠·11·は{1A}復活した{1B}\\n＠·11·の体に\\n力が{1A}みなぎった",
+   "jp_show": "@[11]は 復活した \\n@[11]の体に\\n力が みなぎった",
+   "en": "@[11] has revived. Power fills @[11]'s body."
+  },
+  {
+   "unit_id": "u_120a91efcdfa",
+   "class": "dialogue",
+   "jp": "戦いに{1A}傷つきし者よ{1B}\\n{1A}我が力にて{1A}傷を治さん\\n{1A}再び{1A}力を与えん{1B}",
+   "jp_show": "戦いに 傷つきし者よ \\n 我が力にて 傷を治さん\\n 再び 力を与えん",
+   "en": "O one wounded in battle: by my power, I heal your wounds. I grant you strength once more."
+  },
+  {
+   "unit_id": "u_6cc55169120b",
+   "class": "markerless-plain",
+   "jp": "＠·11·の傷が{1A}いえた{1B}\\n＠·11·の体に\\n力が{1A}みなぎった",
+   "jp_show": "@[11]の傷が いえた \\n@[11]の体に\\n力が みなぎった",
+   "en": "@[11]'s wounds close. Power fills @[11]'s body."
+  }
+ ]
+}

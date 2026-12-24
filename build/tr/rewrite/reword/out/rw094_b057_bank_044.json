@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw094_b057_bank_044",
+ "fingerprint": "fb62c2a2b3712284",
+ "units": {
+  "u_b523e2d9279d": {
+   "old": "Hi-hi-hi-hi-hi!\\n What's this? Come to take\\n back your egg, boy?",
+   "new": "Hi-hi-hi-hi-hi!\\n What's this? Come for\\n your egg, boy?",
+   "round": 1
+  },
+  "u_7df63570d5c4": {
+   "old": "Your belongings are full.\\nTo get the precious Dragon Egg,\\nthrow something away.",
+   "new": "Your items are full.\\nTo get the precious Dragon Egg,\\ndiscard something.",
+   "round": 1
+  },
+  "u_bb04f99d7b17": {
+   "old": "@M threw away\\n@[11] and got\\nthe Dragon Egg.",
+   "new": "@M dropped\\n@[11] and got\\nthe Dragon Egg.",
+   "round": 1
+  },
+  "u_30c5ed62cc17": {
+   "old": "@[11]'s HP\\nrecovered by @[12] points.",
+   "new": "@[11]'s HP\\ngained @[12] points back.",
+   "round": 1
+  },
+  "u_a8a130062e73": {
+   "old": "@[11] cannot be thrown away.",
+   "new": "@[11] can't be tossed.",
+   "round": 2
+  },
+  "u_6517f9401bc9": {
+   "old": "Fool!\\n You're prey for my fierce formic acid!",
+   "new": "Fool!\\nMy wild formic acid\\neats you!",
+   "round": 2
+  },
+  "u_c8453da6cb0a": {
+   "old": "It's Eggman!\\n@M was attacked.",
+   "new": "It's Eggman!\\n@M got hit.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

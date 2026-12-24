@@ -1,0 +1,75 @@
+{
+ "batch_id": "b079_bank_063",
+ "ok": true,
+ "units": {
+  "u_13d5bcdeda3e": {
+   "faithful": "Well, well, hello there, traveler!\\nHow nice of you to come all the way to Yamp village.\\nWe're the Kokuru folk, you see.",
+   "final": "Well, well, hello, traveler!\\nHow nice of you to come to Yamp village.\\nWe're the Kokuru folk, you see."
+  },
+  "u_69dd4b96342c": {
+   "faithful": "There's a village on the far bank of the river too.\\nIt's Penon village, where the Konda live.",
+   "final": "There's a village across the river too.\\nPenon village, where the Konda live."
+  },
+  "u_faccc34330b0": {
+   "faithful": "Well, well, travelers!\\nI hear Evil King Baab has been defeated.\\nTraveling must be much easier now, eh?",
+   "final": "Well, well, travelers!\\nI hear Evil King Baab was defeated.\\nTraveling must be much easier now, eh?"
+  },
+  "u_b83c497076ea": {
+   "faithful": "Well, well, are you travelers?\\nThen let me give you some good advice:\\nalways carry Doctor Grass with you.\\n{1E}After all, the monsters in this country\\nare said to be terribly poisonous.\\nSo equip yourselves well before you travel, you hear?",
+   "final": "Well, well, are you travelers?\\nThen take my advice:\\nalways carry Doctor Grass.\\n{1E}After all, the monsters in this country\\nare said to be terribly poisonous.\\nSo equip yourselves well before you travel."
+  },
+  "u_929dee12f885": {
+   "faithful": "To cross the mountains to the east,\\nyou have to ride the rope basket\\nfrom the hut at the foot of the mountains.",
+   "final": "To cross the eastern mountains,\\nride the rope basket\\nfrom the hut at their foot."
+  },
+  "u_52e2d2371da5": {
+   "faithful": "Well, well, what a joy!\\nThe river, the lake, and the sea are all clean again.\\nWe can live as we did long ago.",
+   "final": "Well, well, what a joy!\\nThe river, lake, and sea are clean again.\\nWe can live as we did long ago."
+  },
+  "u_8d6950dfe550": {
+   "faithful": "Well, well, it's awful, I tell you.\\nThe river, the lake, even the sea are all fouled,\\nand it's all Evil King Baab's doing.\\n{1E}Now Evil King Baab has built a grand tower\\non the island in the lake,\\nand he fancies himself king of Sealand.\\n{1E}We manage to get by somehow,\\nbut we can't rest easy wondering\\nwhen those evil monsters will attack us.",
+   "final": "Well, well, it's awful, I tell you.\\nThe river, lake, even the sea are fouled,\\nand it's all Evil King Baab's doing.\\n{1E}Now Evil King Baab has built a grand tower\\non the island in the lake,\\nand fancies himself king of Sealand.\\n{1E}We manage to get by somehow,\\nbut we can't rest easy wondering\\nwhen those evil monsters will attack us."
+  },
+  "u_f22d325df98d": {
+   "faithful": "Well, well, well, and one more well!\\nNow that Evil King Baab has fallen,\\nthe water has turned clean again... but...",
+   "final": "Well, well, well, and one more well!\\nNow that Evil King Baab has fallen,\\nthe water is clean again... but..."
+  },
+  "u_3d2f1878e561": {
+   "faithful": "Well, well, I'm the village chief.\\nAs you can see, it's a sorry state.\\nEvery drop of water is fouled...\\n{1E}And all of it is the curse of Evil King Baab,\\nservant of Evil Emperor Gheel.\\nWhat will become of the world now, I wonder...",
+   "final": "Well, well, I'm the village chief.\\nAs you can see, it's a sorry state.\\nEvery drop of water is fouled...\\n{1E}All of it is the curse of Evil King Baab,\\nservant of Evil Emperor Gheel.\\nWhat will become of the world now..."
+  },
+  "u_c078ca82efd0": {
+   "faithful": "Honestly, my husband talks about nothing\\nbut women, whatever the subject.\\nJust the other day, he was going on about town gossip.",
+   "final": "Honestly, my husband talks about nothing\\nbut women, whatever the subject.\\nJust the other day, he was on about town gossip."
+  },
+  "u_266865afdde9": {
+   "faithful": "He was saying there's a girl in town\\nwith long ears, young and cute.\\nSuch nonsense he talks.",
+   "final": "He was saying there's a girl in town\\nwith long ears, young and cute.\\nWhat nonsense he talks."
+  },
+  "u_1b2b0a5b7fab": {
+   "faithful": "A long-eared human, no, a Monbit...\\n...but they all belong to Gheel now.\\nOh? Your ears are long too, aren't they?",
+   "final": "A long-eared human, no, a Monbit...\\n...but they all serve Gheel now.\\nOh? Your ears are long too, aren't they?"
+  },
+  "u_60ea236e717c": {
+   "faithful": "Well, well, what is it? Need something?\\nSomething worth telling a traveler...\\n...Oh, that's right, did you know?\\n{1E}If you cross the mountains to the east, there's a town,\\nand I heard a rumor that\\nthere's a long-eared girl there.\\n{1E}And they say she's awfully cute.\\nI'd love to see her once, I would.\\nOh? Your ears are long too, aren't they?",
+   "final": "Well, well, what is it? Need something?\\nSomething worth telling a traveler...\\n...Oh, that's right, did you know?\\n{1E}Cross the mountains to the east and there's a town,\\nand I heard a rumor that\\nthere's a long-eared girl there.\\n{1E}And they say she's awfully cute.\\nI'd love to see her once, I would.\\nOh? Your ears are long too, aren't they?"
+  },
+  "u_2d6593871ffc": {
+   "faithful": "Well, well, hello there.\\nIf you go east, there's a path through the forest,\\nand they say you can see the tower on the lake's island.",
+   "final": "Well, well, hello there.\\nGo east and there's a path through the forest,\\nand they say you can see the tower on the lake's island."
+  },
+  "u_3263ce103f14": {
+   "faithful": "Iron Bow\\nWhen equipped, raises attack power by [13][16] points\\nagainst both distant and close enemies.",
+   "final": "Iron Bow\\nWhen equipped, raises attack power by [13][16] points\\nagainst both distant and close enemies."
+  },
+  "u_c667089c453f": {
+   "faithful": "It's @[10], right?\\nThank you very much.",
+   "final": "It's @[10], right?\\nThank you very much."
+  },
+  "u_26f925eda419": {
+   "faithful": "In Penon village across the river, they say\\nyou can dig up a strange stone\\nthat makes iron stick to it.",
+   "final": "In Penon village across the river, they say\\nyou can dig up a strange stone\\nthat makes iron stick to it."
+  }
+ },
+ "bad": {}
+}

@@ -1,0 +1,225 @@
+{
+ "batch_id": "b010_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_48c668c7d16c",
+   "jp": "@[10]（さらまんのふえ）\\n笛の音を聞いた 子供たちを\\nあやつる ことができる魔笛"
+  },
+  {
+   "unit_id": "u_3839088a9b78",
+   "jp": "@[10]（しんじつのたま）\\nいつわりの姿を あばき\\n本当の姿を写しだす ふしぎの玉"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_04359a4a95ca",
+   "jp": "@[10]（せいれいのみず）\\n邪悪なる 呪いの炎を消すという\\n精霊の宿った水"
+  },
+  {
+   "unit_id": "u_a44f5fc44baf",
+   "jp": "@[10]（つぶれたなべ）\\n使い物にならなくなった 古いナベ"
+  }
+ ],
+ "names": "ゴーザミック = Gozamic; ドーラの実 = Dora Fruit (short: DoraFruit); ガラス = Glass; ロールック = Rolook; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_d5449eae4a27",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=64",
+   "jp": "＠·10·（ふっかつのほしずな）\\n不幸にして{1A}死んでしまった仲間を\\n完全な体で復活させられる{1A}魔法の砂",
+   "jp_show": "@[10]（ふっかつのほしずな）\\n不幸にして 死んでしまった仲間を\\n完全な体で復活させられる 魔法の砂",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_2e481d8e2d20",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=60",
+   "jp": "＠·10·（ふっかつのぞう）\\n不幸にして{1A}全滅してしまった時\\n戦いの後{1A}全員を完全な体に復活",
+   "jp_show": "@[10]（ふっかつのぞう）\\n不幸にして 全滅してしまった時\\n戦いの後 全員を完全な体に復活",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_c60ce195a580",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=30",
+   "jp": "＠·10·（よごれたどれす）\\nうす汚れた{1A}古そうなドレス",
+   "jp_show": "@[10]（よごれたどれす）\\nうす汚れた 古そうなドレス",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_38c879a2a1fa",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "＠·10·（よごれたほうせき）\\nうす汚れた{1A}輝きのない宝石",
+   "jp_show": "@[10]（よごれたほうせき）\\nうす汚れた 輝きのない宝石",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_fb45f446ed38",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "＠·10·（きのにんぎょう）\\n自分の身がわりに{1A}攻撃を受ける\\n堅い木でできた{1A}魔法の人形",
+   "jp_show": "@[10]（きのにんぎょう）\\n自分の身がわりに 攻撃を受ける\\n堅い木でできた 魔法の人形",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_923da80b3c94",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=62",
+   "jp": "＠·10·（こおりのてんと）\\n雪原なら{1A}どこにでも張れる{1A}魔法の\\nテントで{1A}泊まるとＨＰとＭＰが回復",
+   "jp_show": "@[10]（こおりのてんと）\\n雪原なら どこにでも張れる 魔法の\\nテントで 泊まるとＨＰとＭＰが回復",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_e939c9a2ab7f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=54",
+   "jp": "＠·10·（じんかのらんぷ）\\n炎のカベを作り出し{1A}猛吹雪を防ぐと\\n伝えられる{1A}ふしぎなランプ",
+   "jp_show": "@[10]（じんかのらんぷ）\\n炎のカベを作り出し 猛吹雪を防ぐと\\n伝えられる ふしぎなランプ",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_7b40d502be04",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "＠·10·（うつくしいどれす）\\n細かいししゅうが{1A}施された\\nきらびやかなドレス",
+   "jp_show": "@[10]（うつくしいどれす）\\n細かいししゅうが 施された\\nきらびやかなドレス",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_2b80bb52beec",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "＠·10·（どらごなっつ）\\nドーラの実よりも{1A}強力な実",
+   "jp_show": "@[10]（どらごなっつ）\\nドーラの実よりも 強力な実",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_ea1612fa57b8",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "＠·10·（ろうやのかぎ）\\nゴーザミックが住む塔の\\n牢屋を開ける{1A}カギ",
+   "jp_show": "@[10]（ろうやのかぎ）\\nゴーザミックが住む塔の\\n牢屋を開ける カギ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_25ae67fc5e86",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=44",
+   "jp": "＠·10·（てんしのや）\\n遠い敵に使うと{1A}矢の当った魔物が\\n混乱する",
+   "jp_show": "@[10]（てんしのや）\\n遠い敵に使うと 矢の当った魔物が\\n混乱する",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_6ce2ca7aaea5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "＠·10·（がらす）\\n宝石に見せかけた\\nガラスの細工品",
+   "jp_show": "@[10]（がらす）\\n宝石に見せかけた\\nガラスの細工品",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_3bd244a0cd18",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=29",
+   "jp": "＠·10·（こわれたやかん）\\n穴のあいた{1A}つぶれたヤカン",
+   "jp_show": "@[10]（こわれたやかん）\\n穴のあいた つぶれたヤカン",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_fff8fbabcc53",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "＠·10·（あたりけん）\\nレース場で{1A}宝箱選びのできる券",
+   "jp_show": "@[10]（あたりけん）\\nレース場で 宝箱選びのできる券",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_25b3f8519d9c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "＠·10·（とらわれのつぼ）\\nロールックの町の人々が{1A}呪いで\\n封じ込められてるという{1A}邪悪のツボ",
+   "jp_show": "@[10]（とらわれのつぼ）\\nロールックの町の人々が 呪いで\\n封じ込められてるという 邪悪のツボ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_f173a9288116",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=52",
+   "jp": "＠·10·（むしめがね）\\n凸レンズで作った{1A}拡大鏡\\n小さな物を{1A}大きくして見る道具",
+   "jp_show": "@[10]（むしめがね）\\n凸レンズで作った 拡大鏡\\n小さな物を 大きくして見る道具",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_64e61d827494",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=49",
+   "jp": "＠·10·（はれつきのこ）\\n邪悪の軍団に投げつけると{1A}破裂し\\nダメージを与えられる",
+   "jp_show": "@[10]（はれつきのこ）\\n邪悪の軍団に投げつけると 破裂し\\nダメージを与えられる",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_79aeb8025ce6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "＠·10·（はじゃのやじり）\\n邪悪の者が張った{1A}結界を\\n打ち破る力を秘めた{1A}聖なる矢じり",
+   "jp_show": "@[10]（はじゃのやじり）\\n邪悪の者が張った 結界を\\n打ち破る力を秘めた 聖なる矢じり",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_3282afc61f4c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "＠·10·（やわらかこ）\\nトゲをぬくために用いる\\n効果ばつ群の{1A}なんこう",
+   "jp_show": "@[10]（やわらかこ）\\nトゲをぬくために用いる\\n効果ばつ群の なんこう",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_03712962daa9",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=57",
+   "jp": "＠·10·（おーろらのかがみ）\\nマリネオ魔法に{1A}かかった仲間を\\n正気にもどす力を持つ{1A}聖なる鏡",
+   "jp_show": "@[10]（おーろらのかがみ）\\nマリネオ魔法に かかった仲間を\\n正気にもどす力を持つ 聖なる鏡",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_1db92e045322",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=27",
+   "jp": "＠·10·（ぼろいかさ）\\n穴のあいた{1A}ボロボロのカサ",
+   "jp_show": "@[10]（ぼろいかさ）\\n穴のあいた ボロボロのカサ",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_8a141635f9a6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=66",
+   "jp": "＠·10·（せいなるげんせき）\\nモンビット族に伝わる{1A}神秘的な鉱石\\n武器に加工すると{1A}破邪の力が備わる",
+   "jp_show": "@[10]（せいなるげんせき）\\nモンビット族に伝わる 神秘的な鉱石\\n武器に加工すると 破邪の力が備わる",
+   "legacy_len": 57
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "batch_id": "b237_bank_032",
+ "scene": "bank_032",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_33172218104d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=82",
+   "jp": "＊＊{1A}警告{1B}{1B}{1A}＊＊\\nファイルをセーブする\\n容量が足りません{1B}\\n一度リセットして\\nいらないファイルを消してから\\nゲームをスタートして下さい",
+   "jp_show": "＊＊ 警告 ＊＊\\nファイルをセーブする\\n容量が足りません \\n一度リセットして\\nいらないファイルを消してから\\nゲームをスタートして下さい",
+   "legacy_len": 112
+  },
+  {
+   "unit_id": "u_93e603556871",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "ロードするファイルを\\n選んでください",
+   "jp_show": "ロードするファイルを\\n選んでください",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_aa4728ea37ff",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=12",
+   "jp": "少々お待ちください",
+   "jp_show": "少々お待ちください",
+   "legacy_len": 12
+  },
+  {
+   "unit_id": "u_14886af62748",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=8",
+   "jp": "ロードしました",
+   "jp_show": "ロードしました",
+   "legacy_len": 6
+  },
+  {
+   "unit_id": "u_05567d8f25e0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=9",
+   "jp": "ロードできません",
+   "jp_show": "ロードできません",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_bfe544d0add1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=35",
+   "jp": "その後\\n不安と恐怖の支配する\\n暗黒の時は{1A}流れた",
+   "jp_show": "その後\\n不安と恐怖の支配する\\n暗黒の時は 流れた",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_162e827e5e94",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=58",
+   "jp": "だが{1A}世界の人々は{1A}いつか\\nいつの日にか{1A}邪悪の魔族を倒し\\n平和の時を{1A}とり戻してくれる",
+   "jp_show": "だが 世界の人々は いつか\\nいつの日にか 邪悪の魔族を倒し\\n平和の時を とり戻してくれる",
+   "legacy_len": 84
+  },
+  {
+   "unit_id": "u_32621349fd0e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=49",
+   "jp": "大いなる人が{1A}現れることを信じ\\n希望の灯を{1A}失うことは無かった\\nそして{1A}今…",
+   "jp_show": "大いなる人が 現れることを信じ\\n希望の灯を 失うことは無かった\\nそして 今…",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_ea9c33cd698e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=7",
+   "jp": "タ·18·ダ·19·ダ{1A}ダ",
+   "jp_show": "タ[18]ダ[19]ダ ダ",
+   "legacy_len": 0
+  }
+ ]
+}

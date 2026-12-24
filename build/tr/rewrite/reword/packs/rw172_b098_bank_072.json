@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw172_b098_bank_072",
+ "source_batch": "b098_bank_072",
+ "scene": "bank_072",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; 鉄の弓 = Iron Bow (short: IronBW); 木のボーガン = Wood Bowgun (short: Wood Xbow); ブン = Bun; ムスク = Musk; ポロッサ = Porossa; トムス = Tomus; モンビット族 = Monbit",
+ "fingerprint": "0899883b4e69a11b",
+ "rows": [
+  {
+   "unit_id": "u_c0f57de5ae1a",
+   "class": "dialogue",
+   "jp": "その村には{1A}ブンさんていう\\n{1A}はかせが{1A}いるんだってさ{1B}\\n{1A}いったい{1A}何を研究してんだろうね",
+   "jp_show": "その村には ブンさんていう\\n はかせが いるんだってさ \\n いったい 何を研究してんだろうね",
+   "old_en": "In that village, there's a scholar\\nnamed Bun, they say.\\nI wonder what he's researching.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "56",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0327efbf7ff4",
+   "class": "dialogue",
+   "jp": "トムスの村の{1A}すぐ東に\\n{1A}ムスクの村が{1A}あるんですって{1B}\\n{1A}でも{1A}間に高い山があってね",
+   "jp_show": "トムスの村の すぐ東に\\n ムスクの村が あるんですって \\n でも 間に高い山があってね",
+   "old_en": "Just east of Tomus's village,\\nthere's a village called Musk, they say.\\nBut there's a tall mountain in between.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "72",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d14e1eab1c7a",
+   "class": "dialogue",
+   "jp": "ムスクの村へ{1A}行くには\\n{1A}海を渡って行かないと\\n{1A}ならないそうなよ{1B}",
+   "jp_show": "ムスクの村へ 行くには\\n 海を渡って行かないと\\n ならないそうなよ",
+   "old_en": "To get to the village of Musk,\\nyou have to cross the sea,\\nthey say.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "43",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8c73bf19dd0c",
+   "class": "dialogue",
+   "jp": "海には{1A}いろいろな島があるそうよ\\n{1A}怪物のいる{1A}島ばっかりなのかしら\\n{1A}いいえ…\\n{1E}きっと{1A}きれいなお姫さまの住む\\n{1A}美しい島だって{1A}あるかも…\\n{1A}あたし{1A}そう信じてるのよ{1B}",
+   "jp_show": "海には いろいろな島があるそうよ\\n 怪物のいる 島ばっかりなのかしら\\n いいえ…\\n{1E}きっと きれいなお姫さまの住む\\n 美しい島だって あるかも…\\n あたし そう信じてるのよ",
+   "old_en": "There are all sorts of islands in the sea,\\nthey say. Are they all monster islands?\\nNo...\\n{1E}Surely there's a beautiful island\\nwhere a lovely princess lives...\\nI believe so.",
+   "constraints": "max_slot=99;lines<=6",
+   "fit": {
+    "src": "99",
+    "enc_bytes": "112",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=99;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_b4064d76637b",
+   "class": "markerless-plain",
+   "jp": "鉄の弓（てつのゆみ）\\n遠い敵に対して有効な{1A}飛び道具\\n攻撃力が{1A}·13··16·ポイントあがる",
+   "jp_show": "鉄の弓（てつのゆみ）\\n遠い敵に対して有効な 飛び道具\\n攻撃力が [13][16]ポイントあがる",
+   "old_en": "Iron Bow\\nA ranged weapon good against distant foes.\\nAttack power rises by [13][16] points.",
+   "constraints": "max_slot=56",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "59",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "141",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56"
+   }
+  },
+  {
+   "unit_id": "u_d205083490aa",
+   "class": "markerless-plain",
+   "jp": "木のボーガン（ぼーがん）\\n遠い敵に対して有効な{1A}飛び道具\\n攻撃力が{1A}·15··10·ポイントあがる",
+   "jp_show": "木のボーガン（ぼーがん）\\n遠い敵に対して有効な 飛び道具\\n攻撃力が [15][10]ポイントあがる",
+   "old_en": "Wood Bowgun\\nA ranged weapon good against distant foes.\\nAttack power rises by [15][10] points.",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "59",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  },
+  {
+   "unit_id": "u_8c3f64d9c5d3",
+   "class": "dialogue",
+   "jp": "どれかを売るか\\n{1A}捨ててから\\n{1A}また来てくださいね{1B}",
+   "jp_show": "どれかを売るか\\n 捨ててから\\n また来てくださいね",
+   "old_en": "Sell or throw away one of them,\\nthen please come back again.",
+   "constraints": "max_slot=29;lines<=3",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "38",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e6ff3643bb1b",
+   "class": "dialogue",
+   "jp": "しっかり力を{1A}たくわえて\\n{1A}きっちり装備を{1A}ととのえて\\n{1A}それから考えなさいよ{1B}\\n{1E}悪がしこい{1A}化け物がいるからね{1B}\\n{1A}この辺の化け物は{1A}かわいいもんさ\\n{1A}妙な力を持つ奴は{1A}少ないからな",
+   "jp_show": "しっかり力を たくわえて\\n きっちり装備を ととのえて\\n それから考えなさいよ \\n{1E}悪がしこい 化け物がいるからね \\n この辺の化け物は かわいいもんさ\\n 妙な力を持つ奴は 少ないからな",
+   "old_en": "Build up your strength and get your\\nequipment in order, then think about it.\\n{1E}There are cunning monsters out there.\\nThe ones around here are tame.\\nFew of them have strange powers.",
+   "constraints": "max_slot=108;lines<=1",
+   "fit": {
+    "src": "108",
+    "enc_bytes": "118",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=108;jp_lines=1"
+   }
+  }
+ ]
+}

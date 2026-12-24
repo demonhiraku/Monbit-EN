@@ -1,0 +1,18 @@
+{
+ "batch_id": "b244_bank_131",
+ "scene": "bank_131",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_b2ca809ed2d7",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "邪悪の者の{1A}先制攻撃{1B}",
+   "jp_show": "邪悪の者の 先制攻撃",
+   "legacy_len": 22
+  }
+ ]
+}

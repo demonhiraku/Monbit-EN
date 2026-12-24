@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw202_b119_bank_095",
+ "fingerprint": "86ccd6d16f2936b9",
+ "units": {
+  "u_a2619986047e": {
+   "old": "Then... answering the song, the cave entrance opened.",
+   "new": "Then... the song made the cave entrance open.",
+   "round": 1
+  },
+  "u_d8264bf3df9d": {
+   "old": "My name is Baschi.\\n I speak to the one who holds the Anti-Evil Arrowhead.\\n{1E}That arrowhead is the strongest of all,\\n and since it pierces anything,\\n it will also break through the evil barrier.\\n{1E}O one of courage and a righteous heart,\\n before the door of evil, without hesitation,\\n strike down with the Anti-Evil Arrowhead.",
+   "new": "I am Baschi.\\n I tell the holder of the BaneTip.\\n{1E}The BaneTip is strongest and pierces all, so it breaks the evil barrier.\\n{1E}O brave, righteous-hearted one, before evil's door, strike down the BaneTip without hesitation.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,51 @@
+{
+ "batch_id": "b112_bank_086",
+ "ok": true,
+ "units": {
+  "u_662c618d57dd": {
+   "faithful": "Boomerang\\nWhen equipped, attack power rises by [12][12] points against both distant and close enemies.",
+   "final": "Boomerang\\nWhen equipped, attack power rises\\nby [12][12] points vs. far and near foes."
+  },
+  "u_37b56bd2de0a": {
+   "faithful": "Star Knife\\nWhen equipped, attack power rises by [13][15] points.",
+   "final": "Star Knife\\nWhen equipped, attack power rises\\nby [13][15] points."
+  },
+  "u_3243b32ba39e": {
+   "faithful": "Steel Axe\\nWhen equipped, attack power rises by [14][15] points.",
+   "final": "Steel Axe\\nWhen equipped, attack power rises\\nby [14][15] points."
+  },
+  "u_34c767cccb85": {
+   "faithful": "What do you wish to see?\\n \\n",
+   "final": "What do you wish to see?"
+  },
+  "u_cd6326cfcb5f": {
+   "faithful": "Hoop Gem\\nA magic gem that instantly moves you to any village or town you have visited before.\\nIt can be used forever.\\n \\n",
+   "final": "Hoop Gem\\nA magic gem that instantly moves you\\nto any village or town you have visited.\\nIt can be used forever."
+  },
+  "u_0c77f30be718": {
+   "faithful": "How do you like this town?\\n Don't you find it to your liking?\\n Give up your travels and settle down here.",
+   "final": "How do you like this town?\\n Don't you find it pleasing?\\n Give up traveling and live here."
+  },
+  "u_3ed508fd7b1a": {
+   "faithful": "Moon Veil\\nWhen equipped, defense rises by [12][10] points.",
+   "final": "Moon Veil\\nWhen equipped, defense rises\\nby [12][10] points."
+  },
+  "u_85007f49dbe2": {
+   "faithful": "Winged Dress\\nWhen equipped, defense rises by [13][17] points.",
+   "final": "Winged Dress\\nWhen equipped, defense rises\\nby [13][17] points."
+  },
+  "u_463217f328a9": {
+   "faithful": "Iron Mask\\nWhen equipped, defense rises by [12][10] points.",
+   "final": "Iron Mask\\nWhen equipped, defense rises\\nby [12][10] points."
+  },
+  "u_26856e39ea0c": {
+   "faithful": "Star Shield\\nWhen equipped, defense rises by [13][12] points.",
+   "final": "Star Shield\\nWhen equipped, defense rises\\nby [13][12] points."
+  },
+  "u_abcfea91c4c1": {
+   "faithful": "@[10] can now use magic.",
+   "final": "@[10] can now use magic."
+  }
+ },
+ "bad": {}
+}

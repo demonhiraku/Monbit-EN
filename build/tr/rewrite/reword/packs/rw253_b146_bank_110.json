@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw253_b146_bank_110",
+ "source_batch": "b146_bank_110",
+ "scene": "bank_110",
+ "names": "邪王ブール = Buul; ゴーザミック = Gozamic; 神火のランプ = Holy Fire Lamp (short: Holy Lamp); ププ = Pupu",
+ "fingerprint": "30bd6c7481307399",
+ "rows": [
+  {
+   "unit_id": "u_4795a99e1c30",
+   "class": "fullscan-candidate",
+   "jp": "ププ{1A}プペ{1A}ププウン",
+   "jp_show": "ププ プペ ププウン",
+   "old_en": "Pupu pupe pupuun",
+   "constraints": "max_slot=11",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "15",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "118",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=10"
+   }
+  },
+  {
+   "unit_id": "u_a31551bcdd80",
+   "class": "dialogue",
+   "jp": "えれえこっただよ{1A}あんた{1B}\\n{1A}村の宝物{1A}神火のランプがな\\n{1A}邪悪の者に{1A}盗まれちまったよ{1B}\\n{1E}神火のランプてのはな\\n{1A}えれえ吹雪ん時に{1A}村のみんなを\\n{1A}守ってくれる大事な物なんだよ…",
+   "jp_show": "えれえこっただよ あんた \\n 村の宝物 神火のランプがな\\n 邪悪の者に 盗まれちまったよ \\n{1E}神火のランプてのはな\\n えれえ吹雪ん時に 村のみんなを\\n 守ってくれる大事な物なんだよ…",
+   "old_en": "What a terrible thing, you!\\nThe village treasure, the Holy Fire Lamp,\\nwas stolen by the evil one!\\n{1E}The Holy Fire Lamp is\\nwhat protects everyone in the village\\nduring terrible blizzards...",
+   "constraints": "max_slot=111;lines<=1",
+   "fit": {
+    "src": "111",
+    "enc_bytes": "125",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=111;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_02aeda4d9d4f",
+   "class": "dialogue",
+   "jp": "私も一度{1A}行ったことがあるわ\\n{1A}東の森の先にある{1A}",
+   "jp_show": "私も一度 行ったことがあるわ\\n 東の森の先にある",
+   "old_en": "I've been there once too.\\nIt's beyond the eastern forest.",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "36",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_82b45919d365",
+   "class": "record",
+   "jp": "あの遺跡にね\\n{1A}入れないけど{1A}神秘を感じたわ{1B}",
+   "jp_show": "あの遺跡にね\\n 入れないけど 神秘を感じたわ",
+   "old_en": "That ruin...\\nI couldn't enter, but I felt its mystery.",
+   "constraints": "max_slot=29",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "36",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "141",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29"
+   }
+  }
+ ]
+}

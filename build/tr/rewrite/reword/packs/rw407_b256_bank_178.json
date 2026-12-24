@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw407_b256_bank_178",
+ "source_batch": "b256_bank_178",
+ "scene": "bank_178",
+ "names": "(none)",
+ "fingerprint": "2f5c2525217b1d89",
+ "rows": [
+  {
+   "unit_id": "u_3a07952989e5",
+   "class": "markerless-plain",
+   "jp": "ぱおぱ·10·け",
+   "jp_show": "ぱおぱ[10]け",
+   "old_en": "Paopa[10]ke",
+   "constraints": "max_slot=6",
+   "fit": {
+    "src": "6",
+    "enc_bytes": "7",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "67",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=6"
+   }
+  }
+ ]
+}

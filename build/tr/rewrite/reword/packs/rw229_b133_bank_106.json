@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw229_b133_bank_106",
+ "source_batch": "b133_bank_106",
+ "scene": "bank_106",
+ "names": "アルゴール = Algoll; 復活の星砂 = Revival Sand (short: RevivSand); ウタル = Utal; ギフル族 = Gifuru",
+ "fingerprint": "cdba2d1585a8a191",
+ "rows": [
+  {
+   "unit_id": "u_8f0b6524f015",
+   "class": "dialogue",
+   "jp": "お母さんたちは{1A}あぶないから\\n{1A}外に出ちゃ{1A}だめっていうのよ\\n{1A}でも{1A}お外で遊びたいもの{1A}私",
+   "jp_show": "お母さんたちは あぶないから\\n 外に出ちゃ だめっていうのよ\\n でも お外で遊びたいもの 私",
+   "old_en": "Mom and the others say it's dangerous, so I can't go out. But I want to play outside!",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "57",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_dcc0a83dbac6",
+   "class": "dialogue",
+   "jp": "しまった{1B}\\n{1A}見張りをしていたのに\\n{1A}また{1A}子供たちが{1B}",
+   "jp_show": "しまった \\n 見張りをしていたのに\\n また 子供たちが",
+   "old_en": "Oh no! I was on watch, and the kids are gone again!",
+   "constraints": "max_slot=32;lines<=1",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "34",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7b85a14c33e0",
+   "class": "dialogue",
+   "jp": "最近{1A}おかしなことに\\n{1A}子供たちが{1A}消えてしまうんだ\\n{1A}こうして{1A}見張りをしるのだが…",
+   "jp_show": "最近 おかしなことに\\n 子供たちが 消えてしまうんだ\\n こうして 見張りをしるのだが…",
+   "old_en": "Lately, strange as it sounds, children keep vanishing. I'm keeping watch like this, but...",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "62",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6d9467bb792e",
+   "class": "dialogue",
+   "jp": "この村は{1A}ウタルの村\\n{1A}私たちは{1A}ギフル族です\\n{1A}カボチャの家に{1A}住んでますのよ",
+   "jp_show": "この村は ウタルの村\\n 私たちは ギフル族です\\n カボチャの家に 住んでますのよ",
+   "old_en": "This is Utal Village. We are the Gifuru. We live in pumpkin houses.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "47",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f3eb30db1661",
+   "class": "dialogue",
+   "jp": "この村は{1A}ウタルの村\\n{1A}私たちは{1A}ギフル族です\\n{1A}カボチャの家に{1A}住んでますの\\n{1E}今{1A}村では{1A}ふしぎな事件が\\n{1A}おきてますのよ{1B}\\n{1A}子供が{1A}消えてしまうんです{1B}",
+   "jp_show": "この村は ウタルの村\\n 私たちは ギフル族です\\n カボチャの家に 住んでますの\\n{1E}今 村では ふしぎな事件が\\n おきてますのよ \\n 子供が 消えてしまうんです",
+   "old_en": "This is Utal Village. We are the Gifuru. We live in pumpkin houses.\\n{1E}Right now, something strange is happening here. Children are disappearing.",
+   "constraints": "max_slot=93;lines<=6",
+   "fit": {
+    "src": "93",
+    "enc_bytes": "97",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=93;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_db2c50c2fc4b",
+   "class": "markerless-plain",
+   "jp": "＠·10·が\\n＠·12·の道具袋から\\n＠·11·を{1A}手渡した",
+   "jp_show": "@[10]が\\n@[12]の道具袋から\\n@[11]を 手渡した",
+   "old_en": "@[10] took @[11] from @[12]'s tool bag and handed it over.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "37",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_8eacc9f06aac",
+   "class": "dialogue",
+   "jp": "なんとも{1A}ふしぎな出来事ですじゃ\\n{1A}どこからともなく{1A}笛の音がしての\\n",
+   "jp_show": "なんとも ふしぎな出来事ですじゃ\\n どこからともなく 笛の音がしての\\n",
+   "old_en": "What a strange affair. From somewhere, a flute's sound comes...",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "44",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_26c323e8ff37",
+   "class": "record",
+   "jp": "すると{1A}ワシら頭がボーッとして",
+   "jp_show": "すると ワシら頭がボーッとして",
+   "old_en": "Then our heads went all fuzzy...",
+   "constraints": "max_slot=16",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "21",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16"
+   }
+  }
+ ]
+}

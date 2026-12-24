@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw185_b107_bank_081",
+ "source_batch": "b107_bank_081",
+ "scene": "bank_081",
+ "names": "バクーン = Bakun; アイスバク = Icebak; 捕われのツボ = Trapped Jar (short: Trapped)",
+ "fingerprint": "e5b33fa9c1e65d30",
+ "rows": [
+  {
+   "unit_id": "u_eae88c4b00b1",
+   "class": "dialogue",
+   "jp": "人間どもに\\n{1A}悪夢を見させたり\\n{1A}夢を見なくさせたのは{1A}おれ様よ\\n{1E}町の人間も\\n{1A}このアイスバク様が\\n{1A}捕われのツボに{1A}とじ込めたのよ\\n{1E}助けたければ\\n{1A}このアイスバク様を\\n{1A}倒すことだぜ{1B}{1A}バフフフフ…\\n{1E}注意しとくがな\\n{1A}バクーンではなく{1A}アイスバクだ{1B}\\n{1A}これは{1A}夢ではないぞ{1B}\\n{1E}夢ではないが\\n{1A}悪夢以上の悪夢を\\n{1A}見せて{1A}くれるわっ{1B}",
+   "jp_show": "人間どもに\\n 悪夢を見させたり\\n 夢を見なくさせたのは おれ様よ\\n{1E}町の人間も\\n このアイスバク様が\\n 捕われのツボに とじ込めたのよ\\n{1E}助けたければ\\n このアイスバク様を\\n 倒すことだぜ バフフフフ…\\n{1E}注意しとくがな\\n バクーンではなく アイスバクだ \\n これは 夢ではないぞ \\n{1E}夢ではないが\\n 悪夢以上の悪夢を\\n 見せて くれるわっ",
+   "old_en": "I'm the one who gave the humans nightmares and took away their dreams!\\n{1E}I, the great Icebak, sealed the townsfolk in the Trapped Jar!\\n{1E}Want to save them? Then defeat me, the great Icebak! Bafufufufu...\\n{1E}One warning: I'm not Bakun, I'm Icebak! This is no dream!\\n{1E}No dream, but I'll show you a nightmare worse than any nightmare!",
+   "constraints": "max_slot=201;lines<=1",
+   "fit": {
+    "src": "201",
+    "enc_bytes": "219",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "15",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=201;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6c7f6233c5a6",
+   "class": "markerless-plain",
+   "jp": "＠·10·たちは{1A}目が覚めた{1B}\\n＠·10·たちは\\n夢を{1A}見ていたようだ",
+   "jp_show": "@[10]たちは 目が覚めた \\n@[10]たちは\\n夢を 見ていたようだ",
+   "old_en": "@[10] and the others woke up.\\n@[10] and the others\\nseem to have been dreaming.",
+   "constraints": "max_slot=35",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "51",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35"
+   }
+  },
+  {
+   "unit_id": "u_e5ca5616fefe",
+   "class": "dialogue",
+   "jp": "バフ{1A}バフー{1B}\\n{1A}よくも{1A}おれ様の悪夢の呪術に\\n{1A}びびらなかったもんだな{1B}\\n{1E}人間どもに\\n{1A}悪夢を見させたり\\n{1A}夢を見せなくしたのは{1A}おれ様よ\\n{1E}町の人間も\\n{1A}このバクーン様が\\n{1A}捕われのツボに{1A}閉じ込めたのよ\\n{1E}助けたければ{1A}このおれ様を……\\n{1A}おっと{1A}このアイスバク様を\\n{1A}倒すことだぜ{1B}{1A}バフフフフ…\\n{1E}注意しておくがな\\n{1A}これは{1A}夢ではないぞ{1B}\\n{1A}\\n{1E}夢ではないが\\n{1A}悪夢以上の悪夢を\\n{1A}見せて{1A}くれるわっ{1B}",
+   "jp_show": "バフ バフー \\n よくも おれ様の悪夢の呪術に\\n びびらなかったもんだな \\n{1E}人間どもに\\n 悪夢を見させたり\\n 夢を見せなくしたのは おれ様よ\\n{1E}町の人間も\\n このバクーン様が\\n 捕われのツボに 閉じ込めたのよ\\n{1E}助けたければ このおれ様を……\\n おっと このアイスバク様を\\n 倒すことだぜ バフフフフ…\\n{1E}注意しておくがな\\n これは 夢ではないぞ \\n \\n{1E}夢ではないが\\n 悪夢以上の悪夢を\\n 見せて くれるわっ",
+   "old_en": "Bafu, bafuu! You didn't flinch at my nightmare curse, huh?\\n{1E}I'm the one who gave the humans nightmares and took away their dreams!\\n{1E}I, the great Bakun, sealed the townsfolk in the Trapped Jar!\\n{1E}Want to save them? Then defeat me... oops, the great Icebak! Bafufufufu...\\n{1E}One warning: this is no dream!\\n \\n{1E}No dream, but I'll show you a nightmare worse than any nightmare!",
+   "constraints": "max_slot=246;lines<=1",
+   "fit": {
+    "src": "246",
+    "enc_bytes": "248",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "17",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=246;jp_lines=1"
+   }
+  }
+ ]
+}

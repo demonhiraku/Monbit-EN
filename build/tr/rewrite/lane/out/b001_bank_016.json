@@ -1,0 +1,95 @@
+{
+ "batch_id": "b001_bank_016",
+ "ok": true,
+ "units": {
+  "u_a6545f600e66": {
+   "faithful": "@[10] has fallen.",
+   "final": "@[10] has fallen."
+  },
+  "u_00b0a478fabe": {
+   "faithful": "@M used Psi.",
+   "final": "@M used Psi."
+  },
+  "u_edb2314d9cdb": {
+   "faithful": "@Q used Psi.",
+   "final": "@Q used Psi."
+  },
+  "u_c8aff20e5cf7": {
+   "faithful": "But...\\nI could not sense anything.",
+   "final": "But...\\nnothing was sensed."
+  },
+  "u_3ccedeceef3f": {
+   "faithful": "You cannot ride here.",
+   "final": "Can't ride here."
+  },
+  "u_f2a4d138d222": {
+   "faithful": "@D got on and soared up.",
+   "final": "@D got on and soared up."
+  },
+  "u_21aa248e14f1": {
+   "faithful": "@D descended.",
+   "final": "@D descended."
+  },
+  "u_c0d59683dcf2": {
+   "faithful": "You cannot fly right now.",
+   "final": "Can't fly right now."
+  },
+  "u_613e4f0b6f1d": {
+   "faithful": "You cannot land here.",
+   "final": "Can't land here."
+  },
+  "u_1200a4b82729": {
+   "faithful": "The holy dragon @D\\nspread its great wings and flapped them.",
+   "final": "The holy dragon @D\\nbeat its great wings."
+  },
+  "u_a7c500917ea0": {
+   "faithful": "You cannot use it right now.",
+   "final": "Can't use it now."
+  },
+  "u_1d0ba1fdb80a": {
+   "faithful": "@[10]\\ndid something pointless.",
+   "final": "@[10]\\ndid something pointless."
+  },
+  "u_040ee8bd23f6": {
+   "faithful": "@[10]\\ncould not hand @[11]\\nto @[12].",
+   "final": "@[10]\\ncould not give @[11]\\nto @[12]."
+  },
+  "u_460725716d34": {
+   "faithful": "@[10]\\nhanded @[11]\\nto @[12].",
+   "final": "@[10]\\ngave @[11]\\nto @[12]."
+  },
+  "u_f99a71a32319": {
+   "faithful": "@[12]\\ntook @[11] out of\\n@[10]'s item bag.",
+   "final": "@[12]\\ntook @[11] from\\n@[10]'s item bag."
+  },
+  "u_57f3a4cba1af": {
+   "faithful": "@[10]\\nput @[11]\\ninto @[12]'s item bag.",
+   "final": "@[10]\\nput @[11]\\nin @[12]'s item bag."
+  },
+  "u_808e27b81eb0": {
+   "faithful": "@[12]\\nput @[11]\\ninto the item bag.",
+   "final": "@[12]\\nput @[11]\\nin the item bag."
+  },
+  "u_74865a0fe14d": {
+   "faithful": "@[12]'s\\nitem bag is full,\\nso no more items can be held.",
+   "final": "@[12]'s\\nitem bag is full.\\nNo more items can be held."
+  },
+  "u_297917e0033c": {
+   "faithful": "Threw away @[11]\\nfrom @[10]'s item bag.",
+   "final": "Threw away @[11]\\nfrom @[10]'s item bag."
+  },
+  "u_5b03090d1159": {
+   "faithful": "Could not throw away @[11].",
+   "final": "Could not throw away @[11]."
+  },
+  "u_beb0528f0dc8": {
+   "faithful": "You cannot equip it right now.",
+   "final": "Can't equip that now."
+  },
+  "u_b490d676439f": {
+   "faithful": "What!\\n@[11]\\nwas cursed!",
+   "final": "What!\\n@[11]\\nwas cursed!"
+  }
+ },
+ "bad": {}
+}

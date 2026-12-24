@@ -1,0 +1,207 @@
+{
+ "batch_id": "b251_bank_167",
+ "scene": "bank_167",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_737ee186323f",
+   "jp": "アシスタント 中村 奈々絵\\n 西野 美保子"
+  },
+  {
+   "unit_id": "u_48f1987a43a4",
+   "jp": "アシスタント 中沢 栄美\\n 金沢 昌子"
+  }
+ ],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_9747d93e5ba6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=73",
+   "jp": "ロゾァチむツょデ声の出演{1A}{1A}{1A}{1A}{1A}{1A}銀河{1A}{1A}万丈\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}岸野{1A}{1A}幸正\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}井上{1A}{1A}麻美",
+   "jp_show": "ロゾァチむツょデ声の出演 銀河 万丈\\n 岸野 幸正\\n 井上 麻美",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_95e947a06e24",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=65",
+   "jp": "声の出演{1A}{1A}{1A}{1A}{1A}{1A}佐藤{1A}{1A}正治\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}江森{1A}{1A}浩子\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}掛川{1A}{1A}裕彦",
+   "jp_show": "声の出演 佐藤 正治\\n 江森 浩子\\n 掛川 裕彦",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_3e7d55be236d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=65",
+   "jp": "声の出演{1A}{1A}{1A}{1A}{1A}{1A}宮内{1A}{1A}幸平\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}関根{1A}{1A}明子\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}真地{1A}{1A}勇志",
+   "jp_show": "声の出演 宮内 幸平\\n 関根 明子\\n 真地 勇志",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_3e3133769a2b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=26",
+   "jp": "制作・総指揮{1A}{1A}{1A}{1A}工藤{1A}{1A}裕司",
+   "jp_show": "制作・総指揮 工藤 裕司",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_757447478713",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "プロデューサー{1A}{1A}{1A}青山{1A}{1A}英治\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}小山{1A}{1A}俊典",
+   "jp_show": "プロデューサー 青山 英治\\n 小山 俊典",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_adecdfb5b37f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "ディレクター{1A}{1A}{1A}{1A}梶野{1A}竜太郎",
+   "jp_show": "ディレクター 梶野 竜太郎",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_21c36866ba0c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=50",
+   "jp": "キャラクターデザイン\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}鈴木{1A}{1A}潤一\\n{1A}{1A}{1A}{1A}{1A}{1A}（シープロジェクト）",
+   "jp_show": "キャラクターデザイン\\n 鈴木 潤一\\n （シープロジェクト）",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_68693f68ca72",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=47",
+   "jp": "マップデザイン\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}本間{1A}{1A}友貴\\n{1A}{1A}{1A}{1A}{1A}{1A}（シープロジェクト）",
+   "jp_show": "マップデザイン\\n 本間 友貴\\n （シープロジェクト）",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_5f47b83f65ab",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=49",
+   "jp": "シナリオメッセージ\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}榎本{1A}{1A}一夫\\n{1A}{1A}{1A}{1A}{1A}{1A}（シープロジェクト）",
+   "jp_show": "シナリオメッセージ\\n 榎本 一夫\\n （シープロジェクト）",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_9e625b29eaf4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=30",
+   "jp": "チーフプログラマー\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}菊池{1A}{1A}賢次",
+   "jp_show": "チーフプログラマー\\n 菊池 賢次",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_e3beb00271f1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "プログラマー{1A}{1A}{1A}{1A}安部{1A}{1A}利也\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}若林{1A}{1A}哲也",
+   "jp_show": "プログラマー 安部 利也\\n 若林 哲也",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_b77018f66cf3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=62",
+   "jp": "デザイナー{1A}{1A}{1A}{1A}{1A}岡田{1A}{1A}寿夫\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}瓜田{1A}{1A}智昭\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}佐藤{1A}{1A}太亮",
+   "jp_show": "デザイナー 岡田 寿夫\\n 瓜田 智昭\\n 佐藤 太亮",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_6ce1f3b956bd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "デザイナー{1A}{1A}{1A}{1A}{1A}伊藤{1A}{1A}真希\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}向井{1A}{1A}由美",
+   "jp_show": "デザイナー 伊藤 真希\\n 向井 由美",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_8345dc3c3c07",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=32",
+   "jp": "テクニカルアドバイザー\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}飛田{1A}{1A}雅宏",
+   "jp_show": "テクニカルアドバイザー\\n 飛田 雅宏",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_29e7340d9d49",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "サウンドディレクター\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}滝本{1A}{1A}利昭",
+   "jp_show": "サウンドディレクター\\n 滝本 利昭",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_5d18939598a0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=75",
+   "jp": "作曲{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}中橋{1A}{1A}{1A}望\\nＳＥ作曲{1A}{1A}{1A}{1A}{1A}{1A}中村{1A}{1A}正弘\\nＣＤ−ＡＵＤＩＯ{1A}{1A}井上{1A}{1A}雅明",
+   "jp_show": "作曲 中橋 望\\nＳＥ作曲 中村 正弘\\nＣＤ−ＡＵＤＩＯ 井上 雅明",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_1bfc3a54d703",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=49",
+   "jp": "エンディングテーマ\\n{1A}",
+   "jp_show": "エンディングテーマ\\n",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_a52af642031f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=64",
+   "jp": "作詞{1A}{1A}{1A}戸沢{1A}{1A}暢美\\n{1A}{1A}{1A}{1A}{1A}作曲{1A}{1A}{1A}馬飼野{1A}康二\\n{1A}{1A}{1A}{1A}{1A}編曲{1A}{1A}{1A}萩田{1A}{1A}光男",
+   "jp_show": "作詞 戸沢 暢美\\n 作曲 馬飼野 康二\\n 編曲 萩田 光男",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_c0590646a3ed",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=47",
+   "jp": "エンディングテーマ協力\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}ファンハウス\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}メリーゴーランド",
+   "jp_show": "エンディングテーマ協力\\n ファンハウス\\n メリーゴーランド",
+   "legacy_len": 116
+  },
+  {
+   "unit_id": "u_5cbd31b5333f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "バーニングパブリッシャーズ\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}ＩＰＡ",
+   "jp_show": "バーニングパブリッシャーズ\\n ＩＰＡ",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_a35dfc09cd25",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=53",
+   "jp": "タイトルロゴデザイン\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}島田{1A}{1A}英明\\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}（ＢＧＳ）",
+   "jp_show": "タイトルロゴデザイン\\n 島田 英明\\n （ＢＧＳ）",
+   "legacy_len": 40
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw153_b090_bank_069",
+ "fingerprint": "ac3e7872194680ef",
+ "units": {
+  "u_055c29248715": {
+   "old": "I hear there's a laundry shop\\n in the town of Porossa.",
+   "new": "I hear Porossa town has\\n a laundry shop.",
+   "round": 1
+  },
+  "u_ef0830c84656": {
+   "old": "They say it washes even dirty things\\n really well and makes them sparkle.",
+   "new": "I hear it cleans dirty things\\n and makes them shine.",
+   "round": 2
+  },
+  "u_a3d78c3d8077": {
+   "old": "Huh? Ah, yes, that's me.\\n I'm this village's chief.\\n The chief's old granny, heh heh.",
+   "new": "Huh? Ah, that's me.\\n I'm the village chief.\\n The chief's granny, heh heh.",
+   "round": 2
+  },
+  "u_1a29eaadf97e": {
+   "old": "This pot got caught in my net.\\n It's dirty, but it's a fine shape.\\n I meant to give it to you.\\n{1E}If you can carry this pot,\\n please take it with you.",
+   "new": "My net snagged this pot.\\n It's dirty, but a fine shape.\\n I meant to give it to you.\\n{1E}If you can carry it,\\n please take it.",
+   "round": 2
+  },
+  "u_86526bf95058": {
+   "old": "It's a dirty pot, but\\n if you sell it, it'll fetch a little money.\\n Thank you so much.",
+   "new": "It's a dirty pot, but\\n selling it earns a little.\\n Thanks so much.",
+   "round": 2
+  },
+  "u_f5fbb827a822": {
+   "old": "A long-eared girl? I don't know her.\\n Oh, but a traveler came to the village.\\n I think they're still here...\\n{1E}They might have heard something\\n on their travels.\\n Go find them and ask.",
+   "new": "A long-eared girl? I don't know her.\\n Oh, but a traveler came to the village.\\n I think they're still here...\\n{1E}They may know something\\n from their trip.\\n Go ask them.",
+   "round": 2
+  },
+  "u_4fe4813bf79e": {
+   "old": "The house next door is the village chief's.\\n The chief is an old woman.\\n She often says her shoulders are stiff.",
+   "new": "The next house is the chief's.\\n She's elderly.\\n She often says her shoulders hurt.",
+   "round": 2
+  },
+  "u_cbade35b2c20": {
+   "old": "Huh? Oh, it's you.\\n I won't forget you rubbed my shoulders.\\n I've been waiting. I must thank you.",
+   "new": "Eh? Oh you! I recall\\nthe shoulder rub. I waited,\\nso I must thank you.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

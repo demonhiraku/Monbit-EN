@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw331_b190_bank_154",
+ "fingerprint": "5b3dbc60bda963f2",
+ "units": {
+  "u_f6a03144740a": {
+   "old": "@[10] pressed \\nthe Stone Idol's \\nswitch.",
+   "new": "@[10] pressed \\nStone Idol's \\nswitch.",
+   "round": 1
+  },
+  "u_8e3c145018bf": {
+   "old": "Then... \\nA staircase appeared.",
+   "new": "Then... \\nStairs appeared.",
+   "round": 1
+  },
+  "u_9c467e07c45c": {
+   "old": "@[10] \\nstarted to move.",
+   "new": "@[10] \\nbegan moving.",
+   "round": 1
+  },
+  "u_983f683395af": {
+   "old": "Th-thank you! \\nMy hand... my hand...\\nAh... aah... aaaaaah!",
+   "new": "Th-thanks! \\nMy hand...\\nAh... aah... aaaaah!",
+   "round": 2
+  },
+  "u_0fd8ba8fc0e6": {
+   "old": "Onada ran out of strength \\nand fell.",
+   "new": "Onada grew weak \\nand fell down.",
+   "round": 2
+  },
+  "u_70a07af9ea47": {
+   "old": "@[10] stopped \\npressing \\nthe Stone Idol's switch.",
+   "new": "@[10] stopped\\npressing\\nIdol's switch.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

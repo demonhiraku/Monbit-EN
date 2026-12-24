@@ -1,0 +1,95 @@
+{
+ "batch_id": "b006_bank_016",
+ "ok": true,
+ "units": {
+  "u_f60eb9a6f80e": {
+   "faithful": "<@[10]> MP cost @[11]\\nAbout [12][15][10] points to [11] nearby enemies\\nAbout [11][12][15] points to all distant enemies\\n@[12] piercing light magic",
+   "final": "<@[10]> MP cost @[11]\\nAbout [12][15][10] points to [11] nearby enemies\\nAbout [11][12][15] points to all distant enemies\\n@[12] piercing light magic"
+  },
+  "u_e554ae7359b6": {
+   "faithful": "<@[10]> MP cost @[11]\\nAbout [18][15] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "final": "<@[10]> MP cost @[11]\\nAbout [18][15] points to all nearby enemies\\n@[12] vacuum slash magic"
+  },
+  "u_ed7c0cfbca1a": {
+   "faithful": "<@[10]> MP cost @[11]\\nAbout [11][13][15] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "final": "<@[10]> MP cost @[11]\\nAbout [11][13][15] points to all nearby enemies\\n@[12] vacuum slash magic"
+  },
+  "u_2e1b1701d8b7": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that lures [11] distant enemies with no sign of approaching closer to you",
+   "final": "<@[10]> MP cost @[11]\\nLures [11] distant enemies that show no sign of approaching closer to you"
+  },
+  "u_3eb3e906fe99": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that cuts the defense of a row of enemies in half",
+   "final": "<@[10]> MP cost @[11]\\nCuts the defense of a row of enemies in half"
+  },
+  "u_1ad39575a97d": {
+   "faithful": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "final": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to all nearby enemies\\n@[12] vacuum slash magic"
+  },
+  "u_1afd2d66b2c4": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that lets the whole party escape outside in an instant from inside a tower or the depths of a cave",
+   "final": "<@[10]> MP cost @[11]\\nLets the whole party escape outside in an instant from a tower or deep cave"
+  },
+  "u_d0f533bc1297": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that restores [11][18][10] points of HP to [11] people",
+   "final": "<@[10]> MP cost @[11]\\nRestores [11][18][10] HP to [11] people"
+  },
+  "u_5b7525babbcd": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that restores [12][10][10] points of HP to all party members",
+   "final": "<@[10]> MP cost @[11]\\nRestores [12][10][10] HP to all party members"
+  },
+  "u_be723847d78f": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that fully restores the HP of all party members",
+   "final": "<@[10]> MP cost @[11]\\nFully restores the HP of all party members"
+  },
+  "u_c19c62cae3fd": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that revives [11] fallen party members with half their HP restored",
+   "final": "<@[10]> MP cost @[11]\\nRevives [11] fallen party members with half their HP restored"
+  },
+  "u_aff710b1075b": {
+   "faithful": "@[10]> MP cost @[11]\\nMagic that revives [11] fallen party members with their HP fully restored",
+   "final": "@[10]> MP cost @[11]\\nRevives [11] fallen party members with their HP fully restored"
+  },
+  "u_bf06e3c5d44b": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that erases the effects of magic and abilities cast on enemies",
+   "final": "<@[10]> MP cost @[11]\\nErases the effects of magic and abilities cast on enemies"
+  },
+  "u_455838b650cc": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that removes the poison from a poisoned body and cures it",
+   "final": "<@[10]> MP cost @[11]\\nRemoves the poison from a poisoned body and cures it"
+  },
+  "u_cd50c8db8cf3": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that steals an enemy's HP and restores your own HP by that amount",
+   "final": "<@[10]> MP cost @[11]\\nSteals an enemy's HP and restores your own HP by that amount"
+  },
+  "u_8617f7fee127": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that raises the attack power of [11] party members to [12] times its normal value for the duration of the battle",
+   "final": "<@[10]> MP cost @[11]\\nRaises the attack power of [11] party members to [12] times for the battle"
+  },
+  "u_c206c4cca9e5": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that shares up to half of your own MP with a party member",
+   "final": "<@[10]> MP cost @[11]\\nShares up to half of your own MP with a party member"
+  },
+  "u_6d41ac412748": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that steals an enemy's MP and restores your own MP by that amount",
+   "final": "<@[10]> MP cost @[11]\\nSteals an enemy's MP and restores your own MP by that amount"
+  },
+  "u_6dc0b8fd9c29": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that wraps [11] people in a mirror of light and reflects enemy magic attacks right back",
+   "final": "<@[10]> MP cost @[11]\\nWraps [11] people in a mirror of light that reflects enemy magic attacks right back"
+  },
+  "u_32a314c718e0": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that creates a bubble protecting all party members from enemy magic attacks",
+   "final": "<@[10]> MP cost @[11]\\nCreates a bubble protecting all party members from enemy magic attacks"
+  },
+  "u_cc736a37a0b6": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that creates an invisible wall protecting all party members from enemy attacks",
+   "final": "<@[10]> MP cost @[11]\\nCreates an invisible wall protecting all party members from enemy attacks"
+  },
+  "u_a810dbb5c3b4": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that seals away all the magic power of enemies who use magic",
+   "final": "<@[10]> MP cost @[11]\\nSeals away all the magic power of enemies who use magic"
+  }
+ },
+ "bad": {}
+}

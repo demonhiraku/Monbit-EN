@@ -1,0 +1,225 @@
+{
+ "batch_id": "b036_bank_030",
+ "scene": "bank_030",
+ "prev": [
+  {
+   "unit_id": "u_5b7e553dd367",
+   "jp": "どうもありがとう \\n \\n"
+  },
+  {
+   "unit_id": "u_16472a82eaf0",
+   "jp": "悪いけど@[10]は\\n 買い取ることはできないね \\n"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_1f5473ce6412",
+   "jp": "邪悪の者らに さとられぬよう\\n 勇気ある者に 育ててほしい\\n やがて いよいよなる時"
+  },
+  {
+   "unit_id": "u_db92ab7016c7",
+   "jp": "この子に すべてを語り\\n モンビットの印を手に\\n 北のほこらを 訪ねさせるように"
+  }
+ ],
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 旅人の服 = Traveler's Clothes (short: Traveler); 旅のナイフ = Trip Knife; 元気のコケ = Vigor Moss (short: Vigor); アゼス = Azes; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_0e4222ddfd3d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=20;lines<=3",
+   "jp": "ほかに何か\\n{1A}売ってくれるかね？\\n{1A}",
+   "jp_show": "ほかに何か\\n 売ってくれるかね？\\n",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_e5ba3565b63b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=14;lines<=3",
+   "jp": "何をみたいのかね？\\n{1A}\\n{1A}",
+   "jp_show": "何をみたいのかね？\\n \\n",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_2ae57e37bdac",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=55",
+   "jp": "元気のコケ（げんきのこけ）\\n傷ついた体に使うと{1A}体力を\\n·12··15·ポイント回復する{1A}薬のコケ",
+   "jp_show": "元気のコケ（げんきのこけ）\\n傷ついた体に使うと 体力を\\n[12][15]ポイント回復する 薬のコケ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_8524840b217f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "旅のナイフ（たびのないふ）\\n装備すると{1A}攻撃力が\\n·17·ポイントあがる",
+   "jp_show": "旅のナイフ（たびのないふ）\\n装備すると 攻撃力が\\n[17]ポイントあがる",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_2f27a5851731",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=43",
+   "jp": "旅人の服（たびびとのふく）\\n装備すると{1A}防御力が\\n·16·ポイントあがる",
+   "jp_show": "旅人の服（たびびとのふく）\\n装備すると 防御力が\\n[16]ポイントあがる",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_b1577dfd927b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=16;lines<=3",
+   "jp": "ほかのも\\n{1A}見てみるかい？\\n{1A}",
+   "jp_show": "ほかのも\\n 見てみるかい？\\n",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_bd1d4e4eb803",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "おお{1B}{1A}あなたはモンビット族{1B}\\n{1A}大神官＠Ｍどのの他にも\\n{1A}いらっしゃったとは…",
+   "jp_show": "おお あなたはモンビット族 \\n 大神官@Mどのの他にも\\n いらっしゃったとは…",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_6179f17ad192",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "お願いいたします{1B}\\n{1A}どうか{1A}モンビット族の力で\\n{1A}世界を{1A}お救いください{1B}",
+   "jp_show": "お願いいたします \\n どうか モンビット族の力で\\n 世界を お救いください",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_084a9edb3615",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=104;lines<=1",
+   "jp": "モンビットの大神官{1A}＠Ｍどの\\n{1A}全世界の民は{1A}今や\\n{1A}あなたに{1A}すがる他はありません\\n{1E}·15·人の邪王を{1A}打ち倒し\\n{1A}必ずや{1A}邪帝ギールの野望を\\n{1A}阻止してくだされ{1B}",
+   "jp_show": "モンビットの大神官 @Mどの\\n 全世界の民は 今や\\n あなたに すがる他はありません\\n{1E}[15]人の邪王を 打ち倒し\\n 必ずや 邪帝ギールの野望を\\n 阻止してくだされ",
+   "legacy_len": 150
+  },
+  {
+   "unit_id": "u_3129228d19c1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "＠Ｍは\\n＠·10·ゴールドを手に入れた",
+   "jp_show": "@Mは\\n@[10]ゴールドを手に入れた",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_f6f0b02367e5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "モンビット族のかたき{1A}いや\\n{1A}全世界の人々の敵{1A}邪帝ギール{1B}\\n{1A}必ずや{1A}倒してくだされ{1B}",
+   "jp_show": "モンビット族のかたき いや\\n 全世界の人々の敵 邪帝ギール \\n 必ずや 倒してくだされ",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_abdc5d7b13af",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "おお{1A}待っとったぞ{1B}\\n{1A}いま{1A}こちらの旅のお方にな\\n{1A}恐しい話を{1A}聞いたとこじゃ",
+   "jp_show": "おお 待っとったぞ \\n いま こちらの旅のお方にな\\n 恐しい話を 聞いたとこじゃ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_ba3ccdf65863",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "知っての通り{1A}世界の平和は\\n{1A}邪帝ギールと·15·人の邪王に奪われ\\n{1A}民",
+   "jp_show": "知っての通り 世界の平和は\\n 邪帝ギールと[15]人の邪王に奪われ\\n 民",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_a4380eb98184",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "は{1A}不安と恐怖におびえておる",
+   "jp_show": "は 不安と恐怖におびえておる",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_e0a7c2e8adde",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=59;lines<=3",
+   "jp": "その·15·人の邪王のひとり{1A}エローが\\n{1A}ついに{1A}このユーアランドにまで\\n{1A}邪悪の軍団を伴い{1A}現れたのじゃ",
+   "jp_show": "その[15]人の邪王のひとり エローが\\n ついに このユーアランドにまで\\n 邪悪の軍団を伴い 現れたのじゃ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_f71f84edb85a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "このままでは{1A}世界は征服され\\n{1A}邪悪の魔界と{1A}化してしまう\\n{1A}そこでじゃ{1A}実はの…",
+   "jp_show": "このままでは 世界は征服され\\n 邪悪の魔界と 化してしまう\\n そこでじゃ 実はの…",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_70f9e9ecd6c4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "うちあけねば{1A}ならぬことがある\\n{1A}それは{1A}遠い日{1A}そなたがまだ\\n{1A}目も開かぬ{1A}幼き頃じゃった…",
+   "jp_show": "うちあけねば ならぬことがある\\n それは 遠い日 そなたがまだ\\n 目も開かぬ 幼き頃じゃった…",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_5762976fa930",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "邪帝ギールとの戦いに敗れた\\n{1A}モンビット族の大神官どのは\\n{1A}傷つき{1A}息絶えるその時",
+   "jp_show": "邪帝ギールとの戦いに敗れた\\n モンビット族の大神官どのは\\n 傷つき 息絶えるその時",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_0a950d7809ae",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "従者アゼスどのを呼び\\n{1A}守り切れなかった{1A}平和への\\n{1A}願いを{1A}託されたそうじゃ",
+   "jp_show": "従者アゼスどのを呼び\\n 守り切れなかった 平和への\\n 願いを 託されたそうじゃ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_deb59b6728d3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=3",
+   "jp": "アゼスどのは{1A}邪悪の軍団より逃れ\\n{1A}邪帝ギールの目の届かぬ{1A}遠く\\n{1A}この村へ{1A}たどり着かれてのう",
+   "jp_show": "アゼスどのは 邪悪の軍団より逃れ\\n 邪帝ギールの目の届かぬ 遠く\\n この村へ たどり着かれてのう",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_f21ca67ca74f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "わしに{1A}ひとりの幼な子と\\n{1A}大神官の証{1A}モンビットの印を預け\\n{1A}こう{1A}告げたのじゃ",
+   "jp_show": "わしに ひとりの幼な子と\\n 大神官の証 モンビットの印を預け\\n こう 告げたのじゃ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_b699a7bcbc9d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "この子こそ{1A}大神官の血をひきし\\n{1A}モンビット族最後のひとり\\n{1A}平和への望みを{1A}つなぐお方だ",
+   "jp_show": "この子こそ 大神官の血をひきし\\n モンビット族最後のひとり\\n 平和への望みを つなぐお方だ",
+   "legacy_len": 83
+  }
+ ]
+}

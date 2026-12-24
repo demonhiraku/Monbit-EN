@@ -1,0 +1,45 @@
+{
+ "batch_id": "b202_bank_173",
+ "scene": "bank_173",
+ "prev": [
+  {
+   "unit_id": "u_a8fd58404d1f",
+   "jp": "はははははは\\n 甘いわ おまえたち \\n"
+  },
+  {
+   "unit_id": "u_b1a23eee8c45",
+   "jp": "私が そうたやすく\\n この浮遊大陸へ 入れるとでも\\n 思うてかっ"
+  }
+ ],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_912802f4b3f7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "にしても{1A}岩の下じきにならぬとは\\n{1A}運のよい{1A}奴めらよのう\\n{1A}ふふふふ…",
+   "jp_show": "にしても 岩の下じきにならぬとは\\n 運のよい 奴めらよのう\\n ふふふふ…",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_0663b11741e9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "そこの岩を{1A}どけぬ限り\\n{1A}わしの元へは{1A}来れまいが？\\n{1A}",
+   "jp_show": "そこの岩を どけぬ限り\\n わしの元へは 来れまいが？\\n",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_5d883c4f774f",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=38",
+   "jp": "さて{1A}どうするものかな\\n{1A}ええ{1A}おまえたち\\n{1A}ふふふ…{1A}ふはははははは…",
+   "jp_show": "さて どうするものかな\\n ええ おまえたち\\n ふふふ… ふはははははは…",
+   "legacy_len": 76
+  }
+ ]
+}

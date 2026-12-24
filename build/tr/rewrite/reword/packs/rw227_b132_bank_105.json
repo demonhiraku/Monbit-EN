@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw227_b132_bank_105",
+ "source_batch": "b132_bank_105",
+ "scene": "bank_105",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; カリアランド = Karialand; 邪王ブール = Buul; 邪帝ギール = Gheel; シーラミック = Sheeramic; フープの玉 = Hoop Gem; ムラサキ真珠 = Purple Pearl (short: PurPearl); ダオカン = Daokan; カプル = Kaple; ロールック = Rolook; タリア = Talia; トレーク = Trek; ポコ族 = Poko",
+ "fingerprint": "11891c0b4739a7bc",
+ "rows": [
+  {
+   "unit_id": "u_1ad49fdabf95",
+   "class": "markerless-plain",
+   "jp": "ぢ·12·うロケはチ{1A}？け",
+   "jp_show": "ぢ[12]うロケはチ ？け",
+   "old_en": "Location: [12]?ke",
+   "constraints": "max_slot=10",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "12",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "98",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=10"
+   }
+  },
+  {
+   "unit_id": "u_adfaebeed6e6",
+   "class": "dialogue",
+   "jp": "ひえー{1A}この寒い中\\n{1A}よく{1A}カプルの村まで来ましたねえ\\n{1A}私達{1A}ポコ族の村に{1A}ようこそ{1B}",
+   "jp_show": "ひえー この寒い中\\n よく カプルの村まで来ましたねえ\\n 私達 ポコ族の村に ようこそ",
+   "old_en": "Brrr! In this freezing cold,\\nyou came all the way to Kaple.\\nWelcome to our Poko village.",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "59",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_973ca09e4a1a",
+   "class": "dialogue",
+   "jp": "前は{1A}氷山など無かったんだぜ\\n{1A}だから{1A}北にあるロールックの町へ\\n{1A}買い出しにも{1A}行けたんだがね",
+   "jp_show": "前は 氷山など無かったんだぜ\\n だから 北にあるロールックの町へ\\n 買い出しにも 行けたんだがね",
+   "old_en": "Before, there were no icebergs at all.\\nSo we could go shopping in the town of\\nRolook to the north, too.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "67",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ebf70920d452",
+   "class": "dialogue",
+   "jp": "知っとったかい？{1A}トンネルをさ\\n{1A}このアメリランドと{1A}となりの\\n{1A}オースランドとの間に{1A}あるんだ\\n{1E}この海のトンネルを{1A}くぐればよ\\n{1A}アメリランドの東へまわるにゃ\\n{1A}とても近いはずだぜ{1B}",
+   "jp_show": "知っとったかい？ トンネルをさ\\n このアメリランドと となりの\\n オースランドとの間に あるんだ\\n{1E}この海のトンネルを くぐればよ\\n アメリランドの東へまわるにゃ\\n とても近いはずだぜ",
+   "old_en": "Did you know? There's a tunnel\\nbetween Amerirand and the\\nneighboring Ausland.\\n{1E}Go through this sea tunnel and\\ngetting around to the east of\\nAmerirand should be very quick.",
+   "constraints": "max_slot=98;lines<=6",
+   "fit": {
+    "src": "98",
+    "enc_bytes": "119",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=98;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_7cfa99b4ad47",
+   "class": "dialogue",
+   "jp": "カリアランドの近くに\\n{1A}小さなお城のある国が{1A}あるそうよ\\n{1A}行ってみたことあるの？",
+   "jp_show": "カリアランドの近くに\\n 小さなお城のある国が あるそうよ\\n 行ってみたことあるの？",
+   "old_en": "Near Karialand, there's a country\\nwith a small castle, they say.\\nHave you ever been there?",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "56",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c4083287d610",
+   "class": "dialogue",
+   "jp": "氷山が{1A}大陸を囲んどった時は\\n{1A}道もなくて{1A}えらい苦労したぜ\\n{1A}暖かくなって{1A}よかったよなあ",
+   "jp_show": "氷山が 大陸を囲んどった時は\\n 道もなくて えらい苦労したぜ\\n 暖かくなって よかったよなあ",
+   "old_en": "When the icebergs surrounded the continent,\\nthere were no roads and it was terribly hard.\\nIt's good that it got warm, isn't it.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "83",
+    "overflow_bytes": "27",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9b429f1e534d",
+   "class": "dialogue",
+   "jp": "トレークの村じゃ{1A}氷山を砕いて\\n{1A}なんとか道を{1A}開こうと\\n{1A}ダオカンさんが{1A}頑張っとるそうだ",
+   "jp_show": "トレークの村じゃ 氷山を砕いて\\n なんとか道を 開こうと\\n ダオカンさんが 頑張っとるそうだ",
+   "old_en": "In Trek village, they say Daokan is\\nworking hard to smash the icebergs\\nand somehow open a road.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "64",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3075b22bef84",
+   "class": "dialogue",
+   "jp": "あたいの{1A}毛糸のパンツ\\n{1A}かわいいでしょん{1B}？\\n{1A}母ちゃんが{1A}あんでくれたんよ{1B}",
+   "jp_show": "あたいの 毛糸のパンツ\\n かわいいでしょん ？\\n 母ちゃんが あんでくれたんよ",
+   "old_en": "My woolen underpants,\\naren't they cute?\\nMy mom knitted them for me.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "48",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  }
+ ]
+}

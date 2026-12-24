@@ -1,0 +1,216 @@
+{
+ "batch_id": "b145_bank_110",
+ "scene": "bank_110",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_4795a99e1c30",
+   "jp": "ププ プペ ププウン"
+  },
+  {
+   "unit_id": "u_7e3f64564c8c",
+   "jp": "おお \\n また あなたに会えるとは…\\n いち段と力を つけられたようだ"
+  }
+ ],
+ "names": "神火のランプ = Holy Fire Lamp (short: Holy Lamp); ププ = Pupu; マランゼ = Maranze; ターラ = Tara; モンビット族 = Monbit; ノス族 = Nos",
+ "rows": [
+  {
+   "unit_id": "u_68d433b226ac",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "やれ{1A}やれだ\\n{1A}雪も溶けて{1A}やっと村の衆も\\n{1A}元気が出てきただよ{1B}",
+   "jp_show": "やれ やれだ\\n 雪も溶けて やっと村の衆も\\n 元気が出てきただよ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_8ea032f1a025",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "こりゃ{1A}びっくりした{1B}\\n{1A}あんた方{1A}よく氷山を越えて\\n{1A}来ることが{1A}できただねえ",
+   "jp_show": "こりゃ びっくりした \\n あんた方 よく氷山を越えて\\n 来ることが できただねえ",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_ab3b01ccd4ec",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "マランゼの村へ{1A}ようこそ{1B}\\n{1A}お疲れでしょう\\n{1A}温泉宿も{1A}ございますわよ",
+   "jp_show": "マランゼの村へ ようこそ \\n お疲れでしょう\\n 温泉宿も ございますわよ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_4ab41e37663b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "まあ{1A}あなた方\\n{1A}よく{1A}このマランゼの村へ{1B}\\n{1A}お寒かったでしょうねえ",
+   "jp_show": "まあ あなた方\\n よく このマランゼの村へ \\n お寒かったでしょうねえ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_8c6169ae94b5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "ぼくたち{1A}ノス族のおうちは\\n{1A}土のカマクラなんだよ\\n{1A}えへへ{1A}かわいっしょ{1B}？",
+   "jp_show": "ぼくたち ノス族のおうちは\\n 土のカマクラなんだよ\\n えへへ かわいっしょ ？",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_9c4822dd2773",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "ぼくたち{1A}ノス族のおうちは\\n{1A}カマクラなんだよ\\n{1A}えへへ{1A}かわいっしょ{1B}？",
+   "jp_show": "ぼくたち ノス族のおうちは\\n カマクラなんだよ\\n えへへ かわいっしょ ？",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_271ed9e9f791",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "いや{1A}これは{1A}これはどーも{1B}\\n{1A}あの勇者のお婆を{1A}助けてくれた\\n{1A}ほんーとの勇者様{1B}{1B}",
+   "jp_show": "いや これは これはどーも \\n あの勇者のお婆を 助けてくれた\\n ほんーとの勇者様",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_8ac8daf84afd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=63;lines<=1",
+   "jp": "勇者のお婆ちゃんのお孫さんは\\n{1A}ターラの村にいるって{1A}聞いてるよ\\n{1A}北東の森の向こうの{1A}半島の村さ{1B}",
+   "jp_show": "勇者のお婆ちゃんのお孫さんは\\n ターラの村にいるって 聞いてるよ\\n 北東の森の向こうの 半島の村さ",
+   "legacy_len": 97
+  },
+  {
+   "unit_id": "u_f1b8ab042210",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=59;lines<=3",
+   "jp": "へえー{1B}{1A}海を越えて来たのかい？\\n{1A}そいつぁすげえや{1B}{1A}勇気があるね\\n{1A}この村にも{1A}勇者がいるんだよ{1B}",
+   "jp_show": "へえー 海を越えて来たのかい？\\n そいつぁすげえや 勇気があるね\\n この村にも 勇者がいるんだよ",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_ea666a48de7f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "村の勇者のお婆様は\\n{1A}ターラの村で{1A}元気に\\n{1A}おすごしのことと{1A}思いますわ{1B}",
+   "jp_show": "村の勇者のお婆様は\\n ターラの村で 元気に\\n おすごしのことと 思いますわ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_c2ebea7cf04b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "まあ{1B}{1A}村の勇者様を…\\n{1A}よかったわ{1A}ご無事で{1B}\\n{1A}ありがとう{1A}ございました{1B}",
+   "jp_show": "まあ 村の勇者様を…\\n よかったわ ご無事で \\n ありがとう ございました",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_38f4e8301330",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=105;lines<=1",
+   "jp": "村に住む勇者様が\\n{1A}神火のランプを{1A}取り返すために\\n{1A}西にある塔へ{1A}向かわれたのです\\n{1E}ですが…どうなされたのか\\n{1A}なかなか{1A}戻ってこられませんの\\n{1A}勇者様が{1A}心配ですわ{1B}",
+   "jp_show": "村に住む勇者様が\\n 神火のランプを 取り返すために\\n 西にある塔へ 向かわれたのです\\n{1E}ですが…どうなされたのか\\n なかなか 戻ってこられませんの\\n 勇者様が 心配ですわ",
+   "legacy_len": 154
+  },
+  {
+   "unit_id": "u_10c3218fc1a5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "あー{1A}この歳になるとのう\\n{1A}欲しいもんは{1A}ありゃせん{1A}ただ…\\n{1A}昔のような平和が{1A}欲しいだけじゃ",
+   "jp_show": "あー この歳になるとのう\\n 欲しいもんは ありゃせん ただ…\\n 昔のような平和が 欲しいだけじゃ",
+   "legacy_len": 86
+  },
+  {
+   "unit_id": "u_424df7a1e9c7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=107;lines<=6",
+   "jp": "あー{1A}この辺は{1A}雪ばかりでのう\\n{1A}これといって{1A}珍しいもんは…\\n{1A}あーそうじゃの…\\n{1E}東の方の森を{1A}越えて行くとな\\n{1A}モンビット族の{1A}遺跡があったのう\\n{1A}ただし{1A}ふつうの人は入れんがの",
+   "jp_show": "あー この辺は 雪ばかりでのう\\n これといって 珍しいもんは…\\n あーそうじゃの…\\n{1E}東の方の森を 越えて行くとな\\n モンビット族の 遺跡があったのう\\n ただし ふつうの人は入れんがの",
+   "legacy_len": 161
+  },
+  {
+   "unit_id": "u_1652df2a632c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "雪と氷が消えちゃったら\\n{1A}なんだか{1A}さみしーなー\\n{1A}かき氷が{1A}食べたくなっちゃった",
+   "jp_show": "雪と氷が消えちゃったら\\n なんだか さみしーなー\\n かき氷が 食べたくなっちゃった",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_f6669e572661",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "ぼくもう{1A}あきちゃったよ\\n{1A}おうちの中ばかりで遊んでんの…\\n{1A}でも{1A}お外は寒いし{1A}うーん",
+   "jp_show": "ぼくもう あきちゃったよ\\n おうちの中ばかりで遊んでんの…\\n でも お外は寒いし うーん",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_d46678c0c5e3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "勇者のお婆ちゃんは\\n{1A}ターラの村で{1A}孫娘さんと\\n{1A}くらしてるんだってね{1B}",
+   "jp_show": "勇者のお婆ちゃんは\\n ターラの村で 孫娘さんと\\n くらしてるんだってね",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_81c76e9d6c74",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "勇者様{1A}だいじょうぶかなあ…\\n{1A}西の塔の化け者に\\n{1A}勝てるんだろうか？",
+   "jp_show": "勇者様 だいじょうぶかなあ…\\n 西の塔の化け者に\\n 勝てるんだろうか？",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_0d4fdaef0d19",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "雪や氷が無くなって\\n{1A}お外でも{1A}遊べるようになったのに\\n{1A}",
+   "jp_show": "雪や氷が無くなって\\n お外でも 遊べるようになったのに\\n",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_c8cc49e2a2af",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "ずーっと北の方にね\\n{1A}旅人のための{1A}山小屋があるわよ\\n{1A}その少し南に{1A}ターラの村があるの",
+   "jp_show": "ずーっと北の方にね\\n 旅人のための 山小屋があるわよ\\n その少し南に ターラの村があるの",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_542df19c7bc7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "あたしたちの村の{1A}勇者様は\\n{1A}いつも{1A}いろんな話をしてくれて\\n{1A}遊んでくれるのよ",
+   "jp_show": "あたしたちの村の 勇者様は\\n いつも いろんな話をしてくれて\\n 遊んでくれるのよ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_82fab3cf6bd6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "あたしのペットの{1A}ププちゃんよ{1B}\\n{1A}ププちゃんを抱いて寝ると\\n{1A}あったかくて{1A}きもちいーんだ、",
+   "jp_show": "あたしのペットの ププちゃんよ \\n ププちゃんを抱いて寝ると\\n あったかくて きもちいーんだ、",
+   "legacy_len": 62
+  }
+ ]
+}

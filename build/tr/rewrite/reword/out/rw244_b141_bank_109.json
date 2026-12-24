@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw244_b141_bank_109",
+ "fingerprint": "a4b61e2af90a2a24",
+ "units": {
+  "u_7bb6d2c2186d": {
+   "old": "Then the Evil King Buul\\n must hold Ameri's seal,\\n I suppose.",
+   "new": "Then Evil King Buul\\n must hold Ameri's seal,\\n I suppose.",
+   "round": 1
+  },
+  "u_0776cc6c3f58": {
+   "old": "Oh, how terrible...\\n Has the army of the evil one\\n finally come into the village?",
+   "new": "Oh, how awful...\\n Has the evil one's army\\n finally come into the village?",
+   "round": 1
+  },
+  "u_1b88594c9247": {
+   "old": "Oh, what a thing this is!\\n Will the world be conquered\\n by Gheel just like this...?",
+   "new": "Oh, what a thing!\\n Will Gheel conquer the world\\n just like this...?",
+   "round": 1
+  },
+  "u_2b2793f23d5b": {
+   "old": "Oh my, from Maranze Village...",
+   "new": "Well, in Maranze Village...\\n \\n",
+   "round": 2
+  },
+  "u_c1a80d752672": {
+   "old": "Just who are you people?\\n What sort of people are you,\\n that Seidon would help you...?",
+   "new": "What kind of people are you,\\n that Seidon would help you...?",
+   "round": 2
+  },
+  "u_1b8f508dfc8f": {
+   "old": "Grandma,\\n how good of you to come.\\n I'm so happy.",
+   "new": "Grandma,\\n how nice you came.\\n I'm so glad.",
+   "round": 2
+  },
+  "u_7b5b412363db": {
+   "old": "Oh, you folks,\\n so you made it through safely?\\n Well, well...\\n{1E}You've got a bump on your head.\\n Are you all right?\\n Do be careful... hee hee hee.",
+   "new": "Oh, you folks,\\nare you okay?\\nMy, my...\\n{1E}A lump on your head!\\nAre you all right?\\nTake care... hee hee hee.",
+   "round": 2
+  },
+  "u_03083b0f6159": {
+   "old": "Thank you for rescuing\\n my grandma and bringing\\n her here.\\n{1E}By the way, strange things\\n have been happening in this\\n village lately...\\n{1E}There have been far too many\\n earthquakes, and I am so uneasy.\\n\\n{1E}Even as it is, everyone lives\\n in fear because of the Evil Emperor Gheel.\\n{1E}What on earth could happen\\n on top of all that?\\n I am so worried.",
+   "new": "Thank you for saving\\nmy grandma and bringing\\nher here.\\n{1E}By the way, strange things\\nhave been going on here\\nlately...\\n{1E}There are too many\\nearthquakes, and I'm so uneasy.\\n{1E}Everyone still lives\\nin fear of Evil Emperor Gheel.\\n{1E}What on earth could happen\\non top of all that?\\nI'm so worried.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

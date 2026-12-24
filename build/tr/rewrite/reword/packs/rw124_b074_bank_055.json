@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw124_b074_bank_055",
+ "source_batch": "b074_bank_055",
+ "scene": "bank_055",
+ "names": "チャイルドドラゴン = Child Dragon; ドーラの実 = Dora Fruit (short: DoraFruit); タウリー = Taury; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "2145c80933a52f87",
+ "rows": [
+  {
+   "unit_id": "u_868e3b071252",
+   "class": "dialogue",
+   "jp": "何者じゃっ{1B}{1A}怪しい奴めっ{1B}\\n{1A}ここは{1A}モンビットの遺跡じゃっ{1B}\\n{1A}年はとっても{1A}まだまだ…\\n{1E}お前のような{1A}こぞっこにゃ\\n{1A}負けんぞっ{1B}{1A}さあさあ\\n{1A}判ったら{1A}さっさと帰らんかっ{1B}",
+   "jp_show": "何者じゃっ 怪しい奴めっ \\n ここは モンビットの遺跡じゃっ \\n 年はとっても まだまだ…\\n{1E}お前のような こぞっこにゃ\\n 負けんぞっ さあさあ\\n 判ったら さっさと帰らんかっ",
+   "old_en": "Who goes there? You suspicious one!\\nThis is the Monbit ruins!\\nOld I may be, but I'm still...\\n{1E}I won't lose to a brat like you!\\nNow, if you understand,\\nhurry up and go home!",
+   "constraints": "max_slot=103;lines<=1",
+   "fit": {
+    "src": "103",
+    "enc_bytes": "120",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=103;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f3fac6c6c3a8",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n我ら{1A}モンビットの使命は\\nいかなる{1A}災いからも\\n人々を{1A}守ることにあり\\n病もまた{1A}人々を苦しめる\\n大いなる災いなり\\n病は{1A}邪の気より生ずるものなり\\n邪の気のため{1A}苦しむ者たちあれば\\nこの地に置きし{1A}薬を与えるべし\\n必ずや{1A}邪の気を断ち切らん{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n我ら モンビットの使命は\\nいかなる 災いからも\\n人々を 守ることにあり\\n病もまた 人々を苦しめる\\n大いなる災いなり\\n病は 邪の気より生ずるものなり\\n邪の気のため 苦しむ者たちあれば\\nこの地に置きし 薬を与えるべし\\n必ずや 邪の気を断ち切らん",
+   "old_en": "@[10] used\\nPsi.\\n\\nThen, strangely,\\nletters rose on the stone tablet.\\n\\nOur Monbit mission is\\nto protect the people\\nfrom any calamity.\\nSickness too is a great calamity\\nthat torments the people.\\nSickness is born of evil energy.\\nIf any suffer from evil energy,\\ngive them the medicine placed in this land.\\nWe shall surely cut off the evil energy.",
+   "constraints": "max_slot=203",
+   "fit": {
+    "src": "203",
+    "enc_bytes": "222",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "19",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=203"
+   }
+  },
+  {
+   "unit_id": "u_fe4ad79a8594",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nドラゴンを導く者{1A}大神官よ{1B}\\n·12·つの印を持った時{1A}ドラゴンに向い\\n印より輝き出す{1A}神の光を当てよ\\n光に包まれし時{1A}偉大なドラゴンの\\nその秘めたる力は{1A}目覚めよう{1B}\\nその時{1A}ドーラの実を持つならば\\nそれを与え{1A}勇気をつけるべし{1B}\\nドラゴンは{1A}印の放つ神の光により\\n進化を重ね{1A}偉大な力を身に備えよう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nドラゴンを導く者 大神官よ \\n[12]つの印を持った時 ドラゴンに向い\\n印より輝き出す 神の光を当てよ\\n光に包まれし時 偉大なドラゴンの\\nその秘めたる力は 目覚めよう \\nその時 ドーラの実を持つならば\\nそれを与え 勇気をつけるべし \\nドラゴンは 印の放つ神の光により\\n進化を重ね 偉大な力を身に備えよう",
+   "old_en": "@[10] used\\nPsi.\\n\\nThen, strangely,\\nletters rose on the stone tablet.\\n\\nGreat Priest, guide of the dragon:\\nwith [12] seals, face the dragon\\nand shine on it the divine light from the seals.\\nWrapped in light, the great dragon's\\nhidden power shall awaken.\\nIf you hold Dora Fruit then,\\ngive it to it to stir its courage.\\nBy the divine light of the seals, the dragon\\nshall evolve again and again and gain great power.",
+   "constraints": "max_slot=242",
+   "fit": {
+    "src": "242",
+    "enc_bytes": "270",
+    "overflow_bytes": "28",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "21",
+    "pages": "7",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=242"
+   }
+  },
+  {
+   "unit_id": "u_1ab5d19e59a0",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n我らが偉大なる友{1A}ドラゴンは\\nベビーの間は{1A}戦う術を知らず\\nただ身を守り{1A}隠れるのみ多し\\nやがて{1A}チャイルドドラゴンへと\\n進化せし時{1A}忘れてはならぬ事あり\\nドーラの実を{1A}与えることだ\\nドーラの実こそは{1A}ドラゴンに\\n知恵と勇気と愛の力を\\n目覚めさせるであろう{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n我らが偉大なる友 ドラゴンは\\nベビーの間は 戦う術を知らず\\nただ身を守り 隠れるのみ多し\\nやがて チャイルドドラゴンへと\\n進化せし時 忘れてはならぬ事あり\\nドーラの実を 与えることだ\\nドーラの実こそは ドラゴンに\\n知恵と勇気と愛の力を\\n目覚めさせるであろう",
+   "old_en": "@[10] used\\nPsi.\\n\\nThen, strangely,\\nletters rose on the stone tablet.\\n\\nOur great friend the dragon,\\nas a baby, knows no way to fight;\\nmostly it just guards itself and hides.\\nWhen at last it evolves into a\\nChild Dragon, do not forget this:\\ngive it Dora Fruit.\\nDora Fruit will awaken in the dragon\\nthe power of wisdom, courage, and love.",
+   "constraints": "max_slot=209",
+   "fit": {
+    "src": "209",
+    "enc_bytes": "224",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "17",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=209"
+   }
+  },
+  {
+   "unit_id": "u_6c4c7bfd3cf4",
+   "class": "record",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n薬を求め{1A}来たりし者よ\\n能力ある者ならば{1A}像の前にて使え{1B}\\n心正しき者の求めならば{1A}与えよう{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n薬を求め 来たりし者よ\\n能力ある者ならば 像の前にて使え \\n心正しき者の求めならば 与えよう",
+   "old_en": "@[10] used\\nPsi.\\n\\nThen, strangely,\\nletters rose on the stone tablet.\\n\\nYou who came seeking medicine:\\nif you have power, use it before the statue.\\nIf one with a righteous heart asks, it shall be given.",
+   "constraints": "max_slot=114",
+   "fit": {
+    "src": "114",
+    "enc_bytes": "131",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "12",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=114"
+   }
+  },
+  {
+   "unit_id": "u_97d3e99a8dd8",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n我らが偉大なる友{1A}ドラゴンは\\n角が生える時{1A}神秘の力も目覚めよう\\n食を欲し{1A}鳴くことも止むべし\\nその時{1A}ドラゴンを育て導きし者よ\\nドーラの実を持ちて{1A}それを与えよ\\n神秘なる力を{1A}引き出すためなり\\nドラゴンを育て導かんとする者よ\\n心して{1A}愛と勇気のある行動をせよ\\nドラゴンは{1A}より偉大な友となろう{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n我らが偉大なる友 ドラゴンは\\n角が生える時 神秘の力も目覚めよう\\n食を欲し 鳴くことも止むべし\\nその時 ドラゴンを育て導きし者よ\\nドーラの実を持ちて それを与えよ\\n神秘なる力を 引き出すためなり\\nドラゴンを育て導かんとする者よ\\n心して 愛と勇気のある行動をせよ\\nドラゴンは より偉大な友となろう",
+   "old_en": "@[10] used\\nPsi.\\n\\nThen, strangely,\\nletters rose on the stone tablet.\\n\\nOur great friend the dragon:\\nwhen horns grow, mysterious power shall awaken too.\\nIts hunger and its cries shall cease.\\nThen, you who raise and guide the dragon,\\ntake Dora Fruit and give it to it,\\nto draw out its mysterious power.\\nYou who would raise and guide the dragon,\\nbe mindful and act with love and courage.\\nThe dragon shall become an even greater friend.",
+   "constraints": "max_slot=240",
+   "fit": {
+    "src": "240",
+    "enc_bytes": "286",
+    "overflow_bytes": "46",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "21",
+    "pages": "7",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=240"
+   }
+  },
+  {
+   "unit_id": "u_a2c5027f1145",
+   "class": "markerless-plain",
+   "jp": "なんと\\n像の中には\\n＠·11·が入っていた",
+   "jp_show": "なんと\\n像の中には\\n@[11]が入っていた",
+   "old_en": "Amazingly,\\ninside the statue\\nwas @[11].",
+   "constraints": "max_slot=23",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "29",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23"
+   }
+  },
+  {
+   "unit_id": "u_dcee22da581e",
+   "class": "markerless-plain",
+   "jp": "像の中は{1A}からっぽだった",
+   "jp_show": "像の中は からっぽだった",
+   "old_en": "The inside of the statue was empty.",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "24",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw248_b143_bank_109",
+ "fingerprint": "511406643f50b96d",
+ "units": {
+  "u_6fc8f70b5fd1": {
+   "old": "Well, I'm not saying it's free, you know. I'll give you a thank-you gift.",
+   "new": "I'm not saying it's free, mind you. I'll repay you.",
+   "round": 2
+  },
+  "u_0c3b8c836214": {
+   "old": "That's right, do you know the Dora Fruit? Let's give you that.",
+   "new": "Oh yes, do you know the Dora Fruit?\\nLet's give it to you.",
+   "round": 2
+  },
+  "u_e9a6a16a85e9": {
+   "old": "Come on, please, I'm begging you. Come on, a once-in-a-lifetime favor!",
+   "new": "Please, I'm begging you!\\nCome on, I'm begging you!\\n",
+   "round": 2
+  },
+  "u_10c661372ee4": {
+   "old": "When in trouble, we help each other, you see. Now then, please continue your journey in good spirits.",
+   "new": "In trouble, we help each other.\\nNow, keep your travels safe.",
+   "round": 2
+  },
+  "u_5c3cda9579b3": {
+   "old": "Ehehehehe, you saved me.\\n{1E}Oops, that's not right. The thank-you gift was the Dora Fruit, wasn't it?\\n{1E}Sorry, forgive me. I got it wrong.\\n{1E}Actually, what I have is @[11], you see.\\n{1E}Please forgive me, come on. Here, please take the @[11].",
+   "new": "Heheheh, you saved me!\\n \\n{1E}Oops, my bad.\\nThe thank-you gift was Dora Fruit, right?\\n \\n{1E}Sorry, forgive me.\\nI got it wrong.\\n \\n{1E}Truth is, what I have\\nis @[11].\\n \\n{1E}Please forgive me, eh?\\nHere, take @[11].",
+   "round": 2
+  },
+  "u_d802dfeba307": {
+   "old": "I don't know what happened, but you seem to be in trouble. Let's revive your companions too.",
+   "new": "I know not what,\\nbut you're troubled.\\nLet's revive your allies too.",
+   "round": 2
+  },
+  "u_6e1d8e52e970": {
+   "old": "When in trouble, we help each other. Rest easy, I will perform the Charm of Revival for free, as a special favor.",
+   "new": "In trouble, we aid each other.\\nRest easy-I'll give a free\\nRevival Charm, just once.",
+   "round": 2
+  },
+  "u_fdedd09c9b74": {
+   "old": "When in trouble, we help each other. Please keep traveling without losing heart.",
+   "new": "Aid each other in need.\\nNever quit traveling.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,162 @@
+{
+ "batch_id": "b079_bank_063",
+ "scene": "bank_063",
+ "prev": [],
+ "next": [],
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 邪帝ギール = Gheel; ドクトリ草 = Doctor Grass (short: Doctgrass); 鉄の弓 = Iron Bow (short: IronBW); ペノン = Penon; ヤンプ = Yamp; コクル族 = Kokuru; コンダ族 = Konda; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_13d5bcdeda3e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "やあやあ{1A}これはこれは{1A}旅の人\\n{1A}よくまあ{1A}ヤンプの村へきましたな\\n{1A}わしら{1A}コクル族のもんですわい",
+   "jp_show": "やあやあ これはこれは 旅の人\\n よくまあ ヤンプの村へきましたな\\n わしら コクル族のもんですわい",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_69dd4b96342c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=2",
+   "jp": "川のむこう岸にも{1A}村がありますわ\\n{1A}コンダ族の住む{1A}ペノンの村よ",
+   "jp_show": "川のむこう岸にも 村がありますわ\\n コンダ族の住む ペノンの村よ",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_faccc34330b0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "やあやあ{1A}旅の人たち{1B}\\n{1A}邪王バーブが{1A}やられたそうだね\\n{1A}だいぶ{1A}旅もしやすくなったろうよ",
+   "jp_show": "やあやあ 旅の人たち \\n 邪王バーブが やられたそうだね\\n だいぶ 旅もしやすくなったろうよ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_b83c497076ea",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=110;lines<=6",
+   "jp": "やあやあ{1A}旅の人たちかい？\\n{1A}それじゃ{1A}悪いことはいわん\\n{1A}ドクトリ草を{1A}必ず持っときなよ\\n{1E}なんせ{1A}この国の化け物ときたら\\n{1A}やたら毒を持ってるらしいからね\\n{1A}充分装備して{1A}旅しなせえよ",
+   "jp_show": "やあやあ 旅の人たちかい？\\n それじゃ 悪いことはいわん\\n ドクトリ草を 必ず持っときなよ\\n{1E}なんせ この国の化け物ときたら\\n やたら毒を持ってるらしいからね\\n 充分装備して 旅しなせえよ",
+   "legacy_len": 154
+  },
+  {
+   "unit_id": "u_929dee12f885",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "東の山脈をこえるにはね\\n{1A}ふもとの小屋から\\n{1A}つりかごに{1A}乗せてもらうのよ{1B}",
+   "jp_show": "東の山脈をこえるにはね\\n ふもとの小屋から\\n つりかごに 乗せてもらうのよ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_52e2d2371da5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "やあやあ{1A}うれしいこった{1B}\\n{1A}川も湖も海も{1A}きれいになってな\\n{1A}わしら{1A}昔のように生活できますわ",
+   "jp_show": "やあやあ うれしいこった \\n 川も湖も海も きれいになってな\\n わしら 昔のように生活できますわ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_8d6950dfe550",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=170;lines<=9",
+   "jp": "やあやあ{1A}ひでえもんですわい\\n{1A}川も湖も海でさえも{1A}汚れちまって\\n{1A}みんな{1A}邪王バーブのしわざでな\\n{1E}今じゃ{1A}邪王バーブは\\n{1A}湖の島に{1A}たいそうな搭を築いてな\\n{1A}シーアランドの{1A}王様きどりさね\\n{1E}わしら{1A}なんとか生活しとるものの\\n{1A}いつ{1A}あの邪悪な化け物らに\\n{1A}おそわれるか{1A}気が気じゃねえです",
+   "jp_show": "やあやあ ひでえもんですわい\\n 川も湖も海でさえも 汚れちまって\\n みんな 邪王バーブのしわざでな\\n{1E}今じゃ 邪王バーブは\\n 湖の島に たいそうな搭を築いてな\\n シーアランドの 王様きどりさね\\n{1E}わしら なんとか生活しとるものの\\n いつ あの邪悪な化け物らに\\n おそわれるか 気が気じゃねえです",
+   "legacy_len": 277
+  },
+  {
+   "unit_id": "u_f22d325df98d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "やあやあやあ{1A}もひとつ{1A}やあ{1B}\\n{1A}あの邪王バーブが{1A}倒れての\\n{1A}水がきれいに戻りました…が…",
+   "jp_show": "やあやあやあ もひとつ やあ \\n あの邪王バーブが 倒れての\\n 水がきれいに戻りました…が…",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_3d2f1878e561",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=118;lines<=6",
+   "jp": "やあやあ{1A}わしは村長ですわい\\n{1A}まったく{1A}ごらんの通りですわい\\n{1A}水という水は{1A}みな汚れてのう…\\n{1E}これもみな{1A}邪帝ギールの配下\\n{1A}邪王バーブの呪いの{1A}せいですわい\\n{1A}この先{1A}世界はどうなることやら…",
+   "jp_show": "やあやあ わしは村長ですわい\\n まったく ごらんの通りですわい\\n 水という水は みな汚れてのう…\\n{1E}これもみな 邪帝ギールの配下\\n 邪王バーブの呪いの せいですわい\\n この先 世界はどうなることやら…",
+   "legacy_len": 185
+  },
+  {
+   "unit_id": "u_c078ca82efd0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "まったく{1A}うちの人ときたら\\n{1A}何話すにも{1A}女の話だよ\\n{1A}この間も{1A}町のうわさだってね",
+   "jp_show": "まったく うちの人ときたら\\n 何話すにも 女の話だよ\\n この間も 町のうわさだってね",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_266865afdde9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "町にゃ{1A}耳が長くて\\n{1A}若くて{1A}かわいい娘がいるそうだと\\n{1A}くだらないこと{1A}いってたよ{1B}",
+   "jp_show": "町にゃ 耳が長くて\\n 若くて かわいい娘がいるそうだと\\n くだらないこと いってたよ",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_1b2b0a5b7fab",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=1",
+   "jp": "耳が長い人間ていや{1A}モンビット族\\n{1A}…でも{1A}みんなギールにねえ{1B}\\n{1A}おや？{1A}あんたも耳が長いんだねえ",
+   "jp_show": "耳が長い人間ていや モンビット族\\n …でも みんなギールにねえ \\n おや？ あんたも耳が長いんだねえ",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_60ea236e717c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=165;lines<=1",
+   "jp": "やあやあ{1A}なんだい{1A}用かね？\\n{1A}旅の人に話してやれるようなこと…\\n{1A}…そういや{1A}知っとるかね{1B}\\n{1E}東の山をこえると{1A}町があってな\\n{1A}うわさに{1A}聞いたんだが\\n{1A}耳の長い女の子が{1A}いるそうだよ\\n{1E}それがまた{1A}とびきりかわいいとか\\n{1A}一度{1A}見てみてえもんよ{1A}な{1B}\\n{1A}おや？{1A}あんたも耳が長いんだね",
+   "jp_show": "やあやあ なんだい 用かね？\\n 旅の人に話してやれるようなこと…\\n …そういや 知っとるかね \\n{1E}東の山をこえると 町があってな\\n うわさに 聞いたんだが\\n 耳の長い女の子が いるそうだよ\\n{1E}それがまた とびきりかわいいとか\\n 一度 見てみてえもんよ な \\n おや？ あんたも耳が長いんだね",
+   "legacy_len": 267
+  },
+  {
+   "unit_id": "u_2d6593871ffc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "やあやあ{1A}こんちは{1B}\\n{1A}東へ行くと{1A}森の中に道があってね\\n{1A}湖の島の搭が{1A}見えるんだってさ",
+   "jp_show": "やあやあ こんちは \\n 東へ行くと 森の中に道があってね\\n 湖の島の搭が 見えるんだってさ",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_3263ce103f14",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=57",
+   "jp": "鉄の弓（てつのゆみ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·13··16·ポイントあがる",
+   "jp_show": "鉄の弓（てつのゆみ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[13][16]ポイントあがる",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_c667089c453f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=20;lines<=3",
+   "jp": "＠·10·だね。\\n{1A}どうもありがとう{1B}\\n{1A}",
+   "jp_show": "@[10]だね。\\n どうもありがとう \\n",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_26f925eda419",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "川むこうのペノンの村ではね\\n{1A}鉄がくっついちゃう\\n{1A}ふしぎな石が{1A}とれるんだって{1B}",
+   "jp_show": "川むこうのペノンの村ではね\\n 鉄がくっついちゃう\\n ふしぎな石が とれるんだって",
+   "legacy_len": 72
+  }
+ ]
+}

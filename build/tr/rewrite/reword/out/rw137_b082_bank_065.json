@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw137_b082_bank_065",
+ "fingerprint": "76bf8a31b55e8ebb",
+ "units": {
+  "u_ede8a7876ab9": {
+   "old": "It pulled something in...\\n \\n \\nWhy, it was an empty can!\\n@[10] threw away the empty can.\\n",
+   "new": "It pulled something in...\\n \\n \\nWhy, it's an empty can!\\n@[10] tossed the empty can.\\n",
+   "round": 1
+  },
+  "u_a0f4b61154b9": {
+   "old": "@[10] used @[11].\\nBut it didn't pull anything in.",
+   "new": "@[10] used @[11].\\nBut nothing was pulled in.",
+   "round": 1
+  },
+  "u_103b118abaa5": {
+   "old": "O-oh, that's the gondola's @[10]!\\nThank you, traveler.\\nNow I can move the gondola.\\n@M handed the @[10] to the man.",
+   "new": "O-oh, that's the gondola's @[10]!\\nThank you, traveler.\\nNow I can move the gondola.\\n@M handed @[10] to the man.",
+   "round": 1
+  },
+  "u_9b9fda9e5370": {
+   "old": "That Magnet Stone sure is handy.\\nHow about I let you have it for [15][10][10] gold...?\\n",
+   "new": "That Magnet Stone sure is handy.\\nWhat if I sell it for [15][10][10] gold...?",
+   "round": 1
+  },
+  "u_61825584bb79": {
+   "old": "N-now, traveler, please, just this once,\\n[15][10][10] gold for the Magnet Stone.\\n",
+   "new": "S-sir, please, just this once,\\n[15][10][10] gold for Magnet Stone.",
+   "round": 2
+  },
+  "u_03079bbb36e0": {
+   "old": "Oh, hello, welcome.\\nYou came all this way down such a dangerous road.\\nYou want to ride the gondola, right?\\n{1E}I'm sorry, but the truth is...\\nI dropped the important Metal Bolt that moves\\nthe gondola somewhere.\\n{1E}Without it, it won't move at all.\\nI think I dropped it in the grass down below,\\nbut the grass is deep and I can't find it.\\n{1E}Traveler, isn't there some way\\nyou could find the Metal Bolt?\\nI'm really in a fix here.",
+   "new": "Hi, welcome!\\nYou came all this way down a dangerous road.\\nYou want to ride the gondola, right?\\n{1E}Sorry, but the truth is...\\nI dropped the Metal Bolt that runs it\\nsomewhere.\\n{1E}Without it, it won't move at all.\\nI think I dropped it in the grass below,\\nbut it's deep and I can't find it.\\n{1E}Traveler, can you find\\nthe Metal Bolt somehow?\\nI'm really stuck.",
+   "round": 2
+  },
+  "u_23b6af63211a": {
+   "old": "It pulled something in...",
+   "new": "Something stuck...",
+   "round": 2
+  },
+  "u_30544db2418f": {
+   "old": "Oh, hello there, traveler.\\nHuh? The Magnet Stone? I see...\\nSo with that, the Metal Bolt would go clink...\\n{1E}Sorry about this, traveler.\\nIt's in the grass down below. The one I dropped.\\nPlease, I'm begging you for that Metal Bolt.",
+   "new": "Hello, customer.\\nHuh? The Magnet Stone? I see...\\nSo the Bolt goes clink...\\n{1E}Sorry, customer.\\nI dropped one in the grass below.\\nPlease, I beg you for that Metal Bolt.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

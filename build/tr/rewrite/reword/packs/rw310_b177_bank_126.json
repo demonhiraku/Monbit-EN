@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw310_b177_bank_126",
+ "source_batch": "b177_bank_126",
+ "scene": "bank_126",
+ "names": "オースランド = Ausland; 邪帝ギール = Gheel; クモ魔道 = Spider; 大神官の剣 = Great Priest's Sword (short: PriestSW); 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "a3e945616706233a",
+ "rows": [
+  {
+   "unit_id": "u_1d160d36625a",
+   "class": "dialogue",
+   "jp": "これは{1A}ごきげんうるわしゅう\\n{1A}ご無事で{1A}なによりです\\n{1A}お…{1A}大神官の剣をお持ちか？\\n{1E}なるほど{1A}それでこのほこらへ…\\n{1A}では{1A}さっそく石像様のお力を\\n{1A}借りるが{1A}よいでしょう\\n{1E}オースランドの石像様は\\n{1A}愛をもって{1A}人々の生活を見守り\\n{1A}あたたかな心を{1A}育んでくれます\\n{1E}その愛のお力が{1A}大神官の剣に\\n{1A}正義の力を{1A}宿しましょう{1B}\\n{1A}",
+   "jp_show": "これは ごきげんうるわしゅう\\n ご無事で なによりです\\n お… 大神官の剣をお持ちか？\\n{1E}なるほど それでこのほこらへ…\\n では さっそく石像様のお力を\\n 借りるが よいでしょう\\n{1E}オースランドの石像様は\\n 愛をもって 人々の生活を見守り\\n あたたかな心を 育んでくれます\\n{1E}その愛のお力が 大神官の剣に\\n 正義の力を 宿しましょう \\n",
+   "old_en": "Ah, how wonderful to see you safe and well.\\nOh... Do you have the Great Priest's Sword?\\n{1E}I see, so that is why you came to this shrine...\\nThen let us borrow the Stone Idol's power at once.\\n{1E}The Stone Idol of Ausland watches over the people's lives with love\\nand nurtures warm hearts.\\n{1E}May that power of love bestow the power of justice\\nupon the Great Priest's Sword.",
+   "constraints": "max_slot=205;lines<=12",
+   "fit": {
+    "src": "205",
+    "enc_bytes": "237",
+    "overflow_bytes": "32",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "16",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=205;jp_lines=12"
+   }
+  },
+  {
+   "unit_id": "u_a9bd23d4a58d",
+   "class": "dialogue",
+   "jp": "さあ{1A}そこへ…その台座へ\\n{1A}石像様を{1A}安置くだされ{1B}\\n{1A}お願いいたしまする",
+   "jp_show": "さあ そこへ…その台座へ\\n 石像様を 安置くだされ \\n お願いいたしまする",
+   "old_en": "Now then, over there... onto that pedestal,\\nplease enshrine the Stone Idol.\\nI beg of you.",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "59",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0d968b14fcef",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}ありがとう{1A}ございました{1B}\\n{1A}\\n{1E}これで{1A}オースランドの地には\\n{1A}再び{1A}神の栄光が注がれて\\n{1A}美しさを{1A}とり戻すでしょう{1B}\\n{1E}また{1A}乱れた{1A}人々の心も\\n{1A}平静さを{1A}とり戻すことでしょう{1B}\\n{1A}\\n{1E}さあ{1A}外へ出て\\n{1A}その目で{1A}お確かめください{1B}\\n{1A}オースランドの{1A}よみがえる様を{1B}",
+   "jp_show": "ありがとう ございました \\n ありがとう ございました \\n \\n{1E}これで オースランドの地には\\n 再び 神の栄光が注がれて\\n 美しさを とり戻すでしょう \\n{1E}また 乱れた 人々の心も\\n 平静さを とり戻すことでしょう \\n \\n{1E}さあ 外へ出て\\n その目で お確かめください \\n オースランドの よみがえる様を",
+   "old_en": "Thank you so very much.\\nThank you so very much.\\n\\n{1E}Now the glory of the gods will once again pour down upon the land of Ausland,\\nand it will regain its beauty.\\n{1E}And the troubled hearts of the people, too,\\nwill regain their calm.\\n\\n{1E}Now, go outside\\nand see for yourself.\\nBehold Ausland reborn.",
+   "constraints": "max_slot=173;lines<=1",
+   "fit": {
+    "src": "173",
+    "enc_bytes": "192",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=173;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_90b7d505f59b",
+   "class": "dialogue",
+   "jp": "や{1B}{1A}その耳{1A}その尻尾{1B}\\n{1A}正義に燃ゆる{1A}その目の輝きは…{1B}\\n{1A}",
+   "jp_show": "や その耳 その尻尾 \\n 正義に燃ゆる その目の輝きは… \\n",
+   "old_en": "Oh, those ears, that tail...\\nThat gleam in your eyes, burning with justice...",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "48",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1d745303a93a",
+   "class": "dialogue",
+   "jp": "お父様の大神官どのは\\n{1A}勇猛果敢な{1A}お方でした\\n{1A}実に{1A}くやしゅうございますなぁ\\n{1E}この{1A}オースランドも\\n{1A}ギールのために{1A}すっかり\\n{1A}ご覧の{1A}ありさまですわい\\n{1E}しかも{1A}守り神の石像様を奪われ\\n{1A}人心も{1A}乱れに乱れ\\n{1A}皆{1A}不安に{1A}おののいとります\\n{1E}石像様を奪ったのは\\n{1A}北の山脈の{1A}洞くつに巣くう\\n{1A}クモ魔道の{1A}仕わざですわい\\n{1E}なんとか{1A}石像様を…{1A}おっおお？\\n{1A}まっまさか{1A}そこに\\n{1A}お持ちに{1A}なっているのは…{1B}？\\n{1E}我らが{1A}守り神の石像様{1B}{1B}\\n{1A}なんと{1A}こんなに\\n{1A}うれしいことは{1A}ございません{1B}\\n{1E}さすが{1A}＠Ｍ様じゃ\\n{1A}お父様にも{1A}負けぬ\\n{1A}勇気が{1A}おありになる{1B}\\n{1E}さあ{1A}そこへ…その台座へ\\n{1A}石像様を{1A}安置くだされ{1B}\\n{1A}お願いいたしまする",
+   "jp_show": "お父様の大神官どのは\\n 勇猛果敢な お方でした\\n 実に くやしゅうございますなぁ\\n{1E}この オースランドも\\n ギールのために すっかり\\n ご覧の ありさまですわい\\n{1E}しかも 守り神の石像様を奪われ\\n 人心も 乱れに乱れ\\n 皆 不安に おののいとります\\n{1E}石像様を奪ったのは\\n 北の山脈の 洞くつに巣くう\\n クモ魔道の 仕わざですわい\\n{1E}なんとか 石像様を… おっおお？\\n まっまさか そこに\\n お持ちに なっているのは… ？\\n{1E}我らが 守り神の石像様 \\n なんと こんなに\\n うれしいことは ございません \\n{1E}さすが @M様じゃ\\n お父様にも 負けぬ\\n 勇気が おありになる \\n{1E}さあ そこへ…その台座へ\\n 石像様を 安置くだされ \\n お願いいたしまする",
+   "old_en": "Your father, the Great Priest,\\nwas a brave and daring man.\\nTruly, it is a bitter shame.\\n{1E}This Ausland, too,\\nhas been reduced to the state you see\\nall because of Gheel.\\n{1E}What is more, the guardian Stone Idol was taken,\\nthe people's hearts are in utter turmoil,\\nand everyone trembles with fear.\\n{1E}It was the work of the Spider, who nests in the caves\\nof the northern mountains,\\nthat stole the Stone Idol.\\n{1E}Somehow, the Stone Idol... Oh, oh?\\nD-don't tell me that what you hold there\\nis...?\\n{1E}Our guardian Stone Idol!\\nI could not be happier\\nthan this!\\n{1E}As expected of @M!\\nYou have a courage that rivals\\nyour father's.\\n{1E}Now then, over there... onto that pedestal,\\nplease enshrine the Stone Idol.\\nI beg of you.",
+   "constraints": "max_slot=393;lines<=1",
+   "fit": {
+    "src": "393",
+    "enc_bytes": "468",
+    "overflow_bytes": "75",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "36",
+    "pages": "15",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=393;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_398edd9c2517",
+   "class": "dialogue",
+   "jp": "や{1B}{1A}その耳{1A}その尻尾{1B}\\n{1A}愛をたたえし{1A}温かきその瞳は…{1B}\\n{1A}",
+   "jp_show": "や その耳 その尻尾 \\n 愛をたたえし 温かきその瞳は… \\n",
+   "old_en": "Oh, those ears, that tail...\\nThose warm eyes, praising love...",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "41",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "141",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  }
+ ]
+}

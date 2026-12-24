@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw193_b113_bank_087",
+ "source_batch": "b113_bank_087",
+ "scene": "bank_087",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; ムラサキ真珠 = Purple Pearl (short: PurPearl)",
+ "fingerprint": "cbd8a24ce9ce31fc",
+ "rows": [
+  {
+   "unit_id": "u_699cdf5c0125",
+   "class": "fullscan-candidate",
+   "jp": "う{1A}ううーん…",
+   "jp_show": "う ううーん…",
+   "old_en": "Ugh... ughhh...",
+   "constraints": "max_slot=9",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "10",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "85",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8"
+   }
+  },
+  {
+   "unit_id": "u_d4286184b5fc",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}あなたは…\\n{1A}ありがとう{1B}\\n{1A}助けに{1A}来てくださったのね{1B}",
+   "jp_show": "まあ あなたは…\\n ありがとう \\n 助けに 来てくださったのね",
+   "old_en": "Oh, you...\\n Thank you.\\n You came to help me, didn't you?",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "37",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3a2d3383247d",
+   "class": "markerless-plain",
+   "jp": "王女＠Ｑが\\n＠Ｍと＠Ｄの\\n旅の仲間に{1A}加わった",
+   "jp_show": "王女@Qが\\n@Mと@Dの\\n旅の仲間に 加わった",
+   "old_en": "Princess @Q\\njoined @M and @D\\nas a traveling companion.",
+   "constraints": "max_slot=36",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "43",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36"
+   }
+  },
+  {
+   "unit_id": "u_7b4df4f68749",
+   "class": "dialogue",
+   "jp": "ごめんなさい{1B}{1A}気にしないで…\\n{1A}ただ{1A}片方が無いと\\n{1A}不安な{1A}気がしただけなの{1B}",
+   "jp_show": "ごめんなさい 気にしないで…\\n ただ 片方が無いと\\n 不安な 気がしただけなの",
+   "old_en": "Sorry, don't mind it...\\n It's just that with one missing,\\n I felt uneasy, that's all.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "53",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c95520c2e2b3",
+   "class": "dialogue",
+   "jp": "ギャー{1B}{1A}元気ギャ？{1A}よく来たな\\n{1A}オレの言った通り{1A}南の小島に\\n{1A}ムラサキ真珠は{1A}あったギャ？",
+   "jp_show": "ギャー 元気ギャ？ よく来たな\\n オレの言った通り 南の小島に\\n ムラサキ真珠は あったギャ？",
+   "old_en": "Gyaa! Genki-gya? You came!\\n Just like I said, the Purple Pearl\\n was on the small southern island, gya?",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "73",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9b82fc12431f",
+   "class": "dialogue",
+   "jp": "おまえは{1A}勇気も力もあるギャ\\n{1A}海にゃ{1A}こえー奴もいるギャでな\\n{1A}気をつけてな{1A}元気でな{1A}ギャー{1B}",
+   "jp_show": "おまえは 勇気も力もあるギャ\\n 海にゃ こえー奴もいるギャでな\\n 気をつけてな 元気でな ギャー",
+   "old_en": "You've got courage and strength, gya.\\n There are scary guys in the sea too, gya,\\n so be careful. Stay well, gyaa!",
+   "constraints": "max_slot=57;lines<=1",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "75",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6075c0e6c7e5",
+   "class": "dialogue",
+   "jp": "ギャー{1B}{1A}ギャー{1B}\\n{1A}\\n{1A}\\nプテラードが{1A}舞い降りて来た{1B}\\n{1A}\\n{1A}\\n{1E}ギャー{1B}{1A}なんギャ{1A}おまえは{1B}\\n{1A}オレのえさだギャ\\n{1A}よこどりは{1A}ゆるさんギャー{1B}",
+   "jp_show": "ギャー ギャー \\n \\n \\nプテラードが 舞い降りて来た \\n \\n \\n{1E}ギャー なんギャ おまえは \\n オレのえさだギャ\\n よこどりは ゆるさんギャー",
+   "old_en": "Gyaa, gyaa!\\n \\n \\nPterad swooped down.\\n \\n \\n{1E}Gyaa! What's this, gya? You're\\n my prey, gya!\\n I won't let you steal it, gyaa!",
+   "constraints": "max_slot=79;lines<=9",
+   "fit": {
+    "src": "79",
+    "enc_bytes": "81",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=79;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_abcd58e91996",
+   "class": "dialogue",
+   "jp": "ありがとう{1B}{1A}もう悪さしないギャ\\n{1A}許してもらった{1A}お礼に\\n{1A}ムラサキ真珠のこと{1A}教えるギャ",
+   "jp_show": "ありがとう もう悪さしないギャ\\n 許してもらった お礼に\\n ムラサキ真珠のこと 教えるギャ",
+   "old_en": "Thank you. I won't be bad anymore, gya.\\n As thanks for forgiving me,\\n I'll tell you about the Purple Pearl, gya.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "77",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  }
+ ]
+}

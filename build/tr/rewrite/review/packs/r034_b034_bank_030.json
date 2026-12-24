@@ -1,0 +1,160 @@
+{
+ "batch_id": "r034_b034_bank_030",
+ "names": "父の手紙 = Father's Letter (short: Dad Note); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_8e74285b137b",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n父の手紙を{1A}読んだ",
+   "jp_show": "@Mは\\n父の手紙を 読んだ",
+   "en": "@M read Father's Letter."
+  },
+  {
+   "unit_id": "u_e4b4cb555333",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}{1A}温泉宿屋です\\n{1A}泊りは·13·ゴールド{1A}泊りますか？\\n{1A}",
+   "jp_show": "いらっしゃい 温泉宿屋です\\n 泊りは[13]ゴールド 泊りますか？\\n",
+   "en": "Welcome to the hot spring inn.\\n A night costs [13] gold. Stay?\\n"
+  },
+  {
+   "unit_id": "u_36d2047b8370",
+   "class": "dialogue",
+   "jp": "そうですか\\n{1A}また{1A}お疲れの時にでも{1A}どうぞ{1B}",
+   "jp_show": "そうですか\\n また お疲れの時にでも どうぞ",
+   "en": "I see.\\n Come again when you're tired."
+  },
+  {
+   "unit_id": "u_a0000b389992",
+   "class": "dialogue",
+   "jp": "困りましたね\\n{1A}お金が{1A}たりませんよ",
+   "jp_show": "困りましたね\\n お金が たりませんよ",
+   "en": "Oh dear.\\n You lack the money.\\n"
+  },
+  {
+   "unit_id": "u_2cff596a29d0",
+   "class": "dialogue",
+   "jp": "おお{1A}モンビット族の方でしたら\\n{1A}温泉は無料です{1B}{1A}泊りますか？\\n{1A}",
+   "jp_show": "おお モンビット族の方でしたら\\n 温泉は無料です 泊りますか？\\n",
+   "en": "Oh, for a Monbit,\\n the hot spring is free. Will you stay?\\n"
+  },
+  {
+   "unit_id": "u_1602114679e0",
+   "class": "dialogue",
+   "jp": "それでは\\n{1A}ごゆっくり{1A}どうぞ{1B}",
+   "jp_show": "それでは\\n ごゆっくり どうぞ",
+   "en": "Then\\n do relax and enjoy.\\n"
+  },
+  {
+   "unit_id": "u_8b87414828b0",
+   "class": "dialogue",
+   "jp": "疲れは{1A}とれましたか？\\n{1A}では{1A}元気に\\n{1A}旅を{1A}続けてくださいね{1B}",
+   "jp_show": "疲れは とれましたか？\\n では 元気に\\n 旅を 続けてくださいね",
+   "en": "Are you rested?\\n Then keep on your journey\\n in good spirits.\\n"
+  },
+  {
+   "unit_id": "u_ea5b64a18f4e",
+   "class": "dialogue",
+   "jp": "おお{1A}＠Ｍどの\\n{1A}ご無念で{1A}ございましたなぁ\\n{1A}我がまじないにて{1A}復活なされ{1B}",
+   "jp_show": "おお @Mどの\\n ご無念で ございましたなぁ\\n 我がまじないにて 復活なされ",
+   "en": "Oh, @M.\\n What a shame.\\n I'll revive you with my Charm."
+  },
+  {
+   "unit_id": "u_d497504747d5",
+   "class": "dialogue",
+   "jp": "＠Ｍどのは{1A}最後の希望の星\\n{1A}邪悪の者に{1A}屈してはなりませぬ\\n{1A}くじけず{1A}旅をお続けくだされ{1B}",
+   "jp_show": "@Mどのは 最後の希望の星\\n 邪悪の者に 屈してはなりませぬ\\n くじけず 旅をお続けくだされ",
+   "en": "@M is the star of final hope.\\n Do not yield to the evil one.\\n Keep going and never give up."
+  },
+  {
+   "unit_id": "u_08e1bd70d8c4",
+   "class": "dialogue",
+   "jp": "わしは{1A}まじない師じゃ\\n{1A}どんな用で{1A}まいったのじゃな？",
+   "jp_show": "わしは まじない師じゃ\\n どんな用で まいったのじゃな？",
+   "en": "I am a Charm master.\\n What brings you here?"
+  },
+  {
+   "unit_id": "u_41fa0505b539",
+   "class": "dialogue",
+   "jp": "まじないをすれば{1A}再び{1A}ここへ\\n{1A}戻れましょう{1B}{1A}よいかな？\\n{1A}",
+   "jp_show": "まじないをすれば 再び ここへ\\n 戻れましょう よいかな？\\n",
+   "en": "A Charm lets you return\\n here again. Is that OK?\\n"
+  },
+  {
+   "unit_id": "u_3b16a4206fa7",
+   "class": "dialogue",
+   "jp": "復活の{1A}まじないをするのなら\\n{1A}＠·10·ゴールドじゃが{1A}よいかな？",
+   "jp_show": "復活の まじないをするのなら\\n @[10]ゴールドじゃが よいかな？",
+   "en": "The Charm of Revival costs\\n @[10] gold. Is that all right?"
+  },
+  {
+   "unit_id": "u_135ea4f85c34",
+   "class": "dialogue",
+   "jp": "のろいをとく{1A}まじないをするのなら\\n{1A}＠·10·ゴールドじゃが{1A}よいかな？",
+   "jp_show": "のろいをとく まじないをするのなら\\n @[10]ゴールドじゃが よいかな？",
+   "en": "The Charm to lift the curse costs\\n @[10] gold. Is that all right?"
+  },
+  {
+   "unit_id": "u_86e0a1426a17",
+   "class": "dialogue",
+   "jp": "なるほど{1A}では\\n{1A}教えてしんぜよう",
+   "jp_show": "なるほど では\\n 教えてしんぜよう",
+   "en": "I see. Then\\n let me teach you."
+  },
+  {
+   "unit_id": "u_2d5e05483854",
+   "class": "dialogue",
+   "jp": "ではまた{1A}用事のある時に\\n{1A}おいでくだされよ{1B}",
+   "jp_show": "ではまた 用事のある時に\\n おいでくだされよ",
+   "en": "Then come again\\n when you need me."
+  },
+  {
+   "unit_id": "u_b2f5f1c592bf",
+   "class": "dialogue",
+   "jp": "それでは{1A}まじなう前に\\n{1A}まじないの{1A}しるしは\\n{1A}どこに{1A}しるしましょうかな？",
+   "jp_show": "それでは まじなう前に\\n まじないの しるしは\\n どこに しるしましょうかな？",
+   "en": "Before I cast the Charm,\\n where do I put\\n the Charm's mark?\\n"
+  },
+  {
+   "unit_id": "u_24a0d82cedff",
+   "class": "dialogue",
+   "jp": "確かに{1A}セーブのまじないは\\n{1A}いたしましたぞ{1B}",
+   "jp_show": "確かに セーブのまじないは\\n いたしましたぞ",
+   "en": "I've surely cast the\\n Charm of Saving."
+  },
+  {
+   "unit_id": "u_9845293429fd",
+   "class": "dialogue",
+   "jp": "うーむ{1A}セーブのまじないが\\n{1A}効きませんな",
+   "jp_show": "うーむ セーブのまじないが\\n 効きませんな",
+   "en": "Hmm, the Saving Charm\\n is no use."
+  },
+  {
+   "unit_id": "u_734d5cbf9dff",
+   "class": "dialogue",
+   "jp": "悪いが{1A}まじないをするには\\n{1A}お金が{1A}たりないようじゃのお\\n{1A}また{1A}来てくださらんか",
+   "jp_show": "悪いが まじないをするには\\n お金が たりないようじゃのお\\n また 来てくださらんか",
+   "en": "Sorry, but you lack the money\\n to cast the Charm.\\n Will you come again?"
+  },
+  {
+   "unit_id": "u_f7af30a9317d",
+   "class": "dialogue",
+   "jp": "復活させる人は\\n{1A}いないようじゃの{1B}",
+   "jp_show": "復活させる人は\\n いないようじゃの",
+   "en": "There seems to be no one\\n to revive."
+  },
+  {
+   "unit_id": "u_f3b19b548cd7",
+   "class": "markerless-plain",
+   "jp": "どなたを{1A}復活させるのじゃな？",
+   "jp_show": "どなたを 復活させるのじゃな？",
+   "en": "Who shall I revive?"
+  },
+  {
+   "unit_id": "u_748ee31c4463",
+   "class": "dialogue",
+   "jp": "では{1A}＠·10·さんに\\n{1A}復活のまじないをしましょう{1B}",
+   "jp_show": "では @[10]さんに\\n 復活のまじないをしましょう",
+   "en": "Then I'll cast the Charm of Revival\\n on @[10]."
+  }
+ ]
+}

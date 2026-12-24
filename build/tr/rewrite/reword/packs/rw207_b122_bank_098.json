@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw207_b122_bank_098",
+ "source_batch": "b122_bank_098",
+ "scene": "bank_098",
+ "names": "(none)",
+ "fingerprint": "a39d3f070a6f31df",
+ "rows": [
+  {
+   "unit_id": "u_d50816e29460",
+   "class": "dialogue",
+   "jp": "ようこそ{1A}名物の海底温泉へ{1B}\\n{1A}美しい海を眺めて{1A}ゆったり温泉{1B}\\n{1A}魚もおどる{1A}大浴場ですよ{1B}\\n{1E}お客さん{1A}旅の疲れもふっとぶよ{1B}\\n{1A}入湯料は{1A}·11··10··10·ゴールド{1B}\\n{1A}中のだんなに{1A}払ってくださいな{1B}",
+   "jp_show": "ようこそ 名物の海底温泉へ \\n 美しい海を眺めて ゆったり温泉 \\n 魚もおどる 大浴場ですよ \\n{1E}お客さん 旅の疲れもふっとぶよ \\n 入湯料は [11][10][10]ゴールド \\n 中のだんなに 払ってくださいな",
+   "old_en": "Welcome to our famous undersea hot spring! \\n Soak at your leisure while gazing at the beautiful sea. \\n Even the fish dance in our grand bathhouse! \\n{1E}Traveler, your journey's weariness will vanish! \\n The bathing fee is [11][10][10] gold. \\n Please pay the man inside.",
+   "constraints": "max_slot=121;lines<=1",
+   "fit": {
+    "src": "121",
+    "enc_bytes": "162",
+    "overflow_bytes": "41",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=121;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f5ba3536a282",
+   "class": "dialogue",
+   "jp": "ようこそ{1A}名物の海底温泉へ{1B}\\n{1A}",
+   "jp_show": "ようこそ 名物の海底温泉へ \\n",
+   "old_en": "Welcome to our famous undersea hot spring! \\n",
+   "constraints": "max_slot=22;lines<=3",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "29",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_af67151dc21c",
+   "class": "record",
+   "jp": "ですが{1A}お客さま{1A}あいすいません\\n{1A}ごぞんじのように{1A}海が汚れてて",
+   "jp_show": "ですが お客さま あいすいません\\n ごぞんじのように 海が汚れてて",
+   "old_en": "But, traveler, I'm so sorry... \\n As you know, the sea has become polluted.",
+   "constraints": "max_slot=36",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "47",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36"
+   }
+  },
+  {
+   "unit_id": "u_08dff44ab00e",
+   "class": "dialogue",
+   "jp": "海底温泉は{1A}お休みなんですの\\n{1A}それに{1A}だんなさまも出かけてて…\\n{1A}また{1A}いらしてみてくださいな",
+   "jp_show": "海底温泉は お休みなんですの\\n それに だんなさまも出かけてて…\\n また いらしてみてくださいな",
+   "old_en": "The undersea hot spring is closed. \\n Besides, my husband is out... \\n Please come again sometime.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "62",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_eaed9c9e1d88",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}疲れは{1A}とれましたか？\\n{1A}ぜひ{1A}また来てくださいね{1B}",
+   "jp_show": "ありがとう ございました \\n 疲れは とれましたか？\\n ぜひ また来てくださいね",
+   "old_en": "Thank you very much. \\n Did that ease your weariness? \\n Please do come again.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "46",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_047339ba5fb2",
+   "class": "dialogue",
+   "jp": "あなたでしたら{1A}海底温泉はタダ{1B}\\n{1A}旅先での親切は{1A}忘れません\\n{1A}さあ{1A}どうぞ入ってください{1B}",
+   "jp_show": "あなたでしたら 海底温泉はタダ \\n 旅先での親切は 忘れません\\n さあ どうぞ入ってください",
+   "old_en": "For you, the undersea hot spring is free. \\n I won't forget your kindness on the road. \\n Now, please go on in.",
+   "constraints": "max_slot=57;lines<=1",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "71",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9cfe1859a7a0",
+   "class": "dialogue",
+   "jp": "はい{1A}いらっしゃい{1B}\\n{1A}あ{1B}{1A}どうも{1A}あなたでしたか\\n{1A}荷車の親切は{1A}忘れられませんや\\n{1E}さあ{1A}えんりょしないでくたさい{1B}\\n{1A}海底温泉は{1A}タダでどうぞ{1B}\\n{1A}ささ{1A}どうぞお入りください{1B}",
+   "jp_show": "はい いらっしゃい \\n あ どうも あなたでしたか\\n 荷車の親切は 忘れられませんや\\n{1E}さあ えんりょしないでくたさい \\n 海底温泉は タダでどうぞ \\n ささ どうぞお入りください",
+   "old_en": "Yes, welcome! \\n Ah, oh my, it's you! \\n I can't forget your kindness with the cart. \\n{1E}Now, don't be shy. \\n The undersea hot spring is free for you. \\n Come, come, please go on in.",
+   "constraints": "max_slot=102;lines<=1",
+   "fit": {
+    "src": "102",
+    "enc_bytes": "115",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=102;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_19896f3a4b40",
+   "class": "dialogue",
+   "jp": "はい{1A}いらっしゃい{1A}旅の人{1B}\\n{1A}おや？{1A}なんと{1A}あなたは…\\n{1A}いやいや{1A}そのせつは{1A}どうも{1B}\\n{1E}ほら{1A}あっしですよ{1B}{1A}荷車の…{1B}\\n{1A}押し上げてもらって{1A}助かりました\\n{1A}よく{1A}たずねてもらいました\\n{1E}旅先での{1A}人のあたたかさは\\n{1A}忘れることは{1A}できませんや\\n{1A}ぜひ{1A}お礼をさせてくださいな{1B}\\n{1E}こうしましょ{1B}{1A}海底温泉はタダ{1B}\\n{1A}あなたに{1A}入っていただけるなら\\n{1A}こんな{1A}うれしいことはないすよ\\n{1E}何度でも{1A}利用してくださいね{1B}\\n{1A}さあ{1A}どうぞ{1A}どうぞ\\n{1A}ゆっくり{1A}入ってってください{1B}",
+   "jp_show": "はい いらっしゃい 旅の人 \\n おや？ なんと あなたは…\\n いやいや そのせつは どうも \\n{1E}ほら あっしですよ 荷車の… \\n 押し上げてもらって 助かりました\\n よく たずねてもらいました\\n{1E}旅先での 人のあたたかさは\\n 忘れることは できませんや\\n ぜひ お礼をさせてくださいな \\n{1E}こうしましょ 海底温泉はタダ \\n あなたに 入っていただけるなら\\n こんな うれしいことはないすよ\\n{1E}何度でも 利用してくださいね \\n さあ どうぞ どうぞ\\n ゆっくり 入ってってください",
+   "old_en": "Yes, welcome, traveler! \\n Oh? Why, you're... \\n No, no, thank you for the other day. \\n{1E}Look, it's me! The cart... \\n You pushed it up for me and saved me. \\n I'm glad you came by. \\n{1E}The warmth of people on the road \\n is something I can never forget. \\n Please let me repay you. \\n{1E}Here's what we'll do: the undersea hot spring is free. \\n If you'll go in, \\n nothing could make me happier. \\n{1E}Use it as often as you like. \\n Now, go on, go on. \\n Take your time and enjoy your soak.",
+   "constraints": "max_slot=266;lines<=1",
+   "fit": {
+    "src": "266",
+    "enc_bytes": "298",
+    "overflow_bytes": "32",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "21",
+    "pages": "7",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=266;jp_lines=1"
+   }
+  }
+ ]
+}

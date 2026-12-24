@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw374_b217_bank_078",
+ "fingerprint": "480c1bdae3212a31",
+ "units": {
+  "u_3df69e517425": {
+   "old": "Show \\nPraying for peace in the world...",
+   "new": "Show \\nPraying for peace on earth...",
+   "round": 1
+  },
+  "u_c85b62dfc31e": {
+   "old": "Gigi. With this power of Sheeba...\\n \\n",
+   "new": "Gigi. By Sheeba's power...\\n \\n",
+   "round": 1
+  },
+  "u_e4083928d933": {
+   "old": "To defeat the evil one,\\nyou must not forget the heart of love\\nand the power of the dragon. Gigi.\\n{1E}\\nGigi. Sheeba will go on protecting\\nthe royal house. \\nPraying for peace in the world...",
+   "new": "To defeat the evil one,\\nremember the heart of love\\nand the dragon's power. Gigi.\\n{1E}\\nGigi. Sheeba will still guard\\nthe royal house. \\nPraying for world peace...",
+   "round": 1
+  },
+  "u_14d365c1c9eb": {
+   "old": "To defeat the evil one,\\nyou must not forget the heart of love\\nand the power of the dragon. Gigi.",
+   "new": "To beat the evil one,\\nrecall the heart of love\\nand the dragon's power. Gigi.",
+   "round": 2
+  },
+  "u_95120b814b19": {
+   "old": "@[10] used Psi. \\n \\nThen, strangely, letters rose\\nfrom the stone tablet. \\n \\nO you who inherit Monbit blood,\\nO you of ability with a righteous heart,\\nuse your ability at the altar.\\nThen the entrance to the sacred ground\\nshall open its door of its own accord\\nto invite you in.",
+   "new": "@[10] used Psi. \\n \\nThen, oddly, letters rose\\nfrom the stone tablet. \\n \\nO heir to Monbit blood,\\nO righteous one with power,\\nuse your power at the altar.\\nThen the entrance to the sacred ground\\nwill open its door itself\\nto invite you in.",
+   "round": 2
+  },
+  "u_f5ede6292c86": {
+   "old": "@[10] used Psi. \\n \\nThen, strangely, letters rose\\nfrom the stone tablet. \\n \\nThe Monbit Great Priest\\nshall raise and guide the dragon\\nand guard the royal house.\\nWhat is called Dragon Nuts......... \\n \\n \\nThe stone tablet is broken.\\nIt cannot be read any further. \\n",
+   "new": "@[10] used Psi. \\n \\nThen oddly letters rose\\nfrom the stone slab. \\n \\nThe Monbit Great Priest\\nmust raise and guide the dragon\\nand guard the royal house.\\nSo-called Dragon Nuts......... \\n \\n \\nThe tablet's broken.\\nNo more is legible. \\n",
+   "round": 2
+  },
+  "u_5ce2a0f2cf87": {
+   "old": "@[10] used Psi. \\n \\nThen, strangely, letters rose\\nfrom the stone tablet. \\n \\nO you who come here,\\nthis land is sacred ground where we Monbit\\nrevere and worship the royal house.\\nThe wicked-hearted may not enter.\\nShould any intrude, we shall use our power\\nto expel them.",
+   "new": "@[10] used Psi. \\n \\nThen oddly, letters rose\\nfrom the stone tablet. \\n \\nO you who come,\\nthis land is sacred ground where we Monbit\\nrevere and worship the royal house.\\nNo wicked-hearted may enter.\\nWe shall expel intruders by power.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_97f463ca6678": {
+   "old": "Gigi. Sheeba will go on protecting\\nthe royal house. \\nPraying for peace in the world...",
+   "draft": "Gigi. Sheeba still guards\\nthe royal house.\\nPraying for peace...",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

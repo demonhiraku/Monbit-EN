@@ -1,0 +1,126 @@
+{
+ "batch_id": "b214_bank_195",
+ "scene": "bank_195",
+ "prev": [],
+ "next": [],
+ "names": "邪帝ギール = Gheel; 大神官 = Great Priest",
+ "rows": [
+  {
+   "unit_id": "u_4b2666304170",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}あたしたち{1A}どんなにこの時を\\n{1A}待っていたことか{1B}",
+   "jp_show": "ありがとう ございました \\n あたしたち どんなにこの時を\\n 待っていたことか",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_0839e214172d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=1",
+   "jp": "見てください\\n{1A}おれたち{1A}元の姿に\\n{1A}戻れたんですよっ{1B}",
+   "jp_show": "見てください\\n おれたち 元の姿に\\n 戻れたんですよっ",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_f688703ecf55",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=1",
+   "jp": "うれしくて{1A}うれしくて\\n{1A}こんな{1A}感激は{1A}ありません{1B}\\n{1A}",
+   "jp_show": "うれしくて うれしくて\\n こんな 感激は ありません \\n",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_e22fa09650f7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "待ちに待った\\n{1A}平和な世界が{1A}やっと…\\n{1A}やっと{1A}実現したんですね{1B}",
+   "jp_show": "待ちに待った\\n 平和な世界が やっと…\\n やっと 実現したんですね",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_25e1ac6f185c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "おおっ{1B}{1A}大神官どの{1B}\\n{1A}よくぞ{1A}よくぞ{1A}邪帝ギールを\\n",
+   "jp_show": "おおっ 大神官どの \\n よくぞ よくぞ 邪帝ギールを\\n",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_01c6bbcdc17f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "世界の人々は{1A}いついかなる時も\\n{1A}希望を失うことは\\n{1A}ありませんでした",
+   "jp_show": "世界の人々は いついかなる時も\\n 希望を失うことは\\n ありませんでした",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_82e686d060a9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "そして{1A}今\\n{1A}望みは{1A}かなえられたのです\\n{1A}あなたたちの{1A}おかげです",
+   "jp_show": "そして 今\\n 望みは かなえられたのです\\n あなたたちの おかげです",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_2dac408a978d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "邪悪に{1A}征服されようとしていた\\n{1A}この世界を{1A}救っていただき\\n{1A}ありがとう{1A}ございました{1B}",
+   "jp_show": "邪悪に 征服されようとしていた\\n この世界を 救っていただき\\n ありがとう ございました",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_1cf9460429bf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "なによりも{1A}まず{1A}下界の\\n{1A}世界の人々に{1A}平和の訪れを\\n{1A}知らさねば{1A}なりません",
+   "jp_show": "なによりも まず 下界の\\n 世界の人々に 平和の訪れを\\n 知らさねば なりません",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_884e0c2303e4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "今こそ{1A}再び\\n{1A}平和の鐘を{1A}鳴らすことが\\n{1A}できるのです{1B}",
+   "jp_show": "今こそ 再び\\n 平和の鐘を 鳴らすことが\\n できるのです",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_a08faf0ea218",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=64;lines<=1",
+   "jp": "世界の人々に{1A}平和の訪れを告げ\\n{1A}永遠なる{1A}平和の時を願って\\n{1A}平和の鐘を{1A}鳴らしましょう{1B}",
+   "jp_show": "世界の人々に 平和の訪れを告げ\\n 永遠なる 平和の時を願って\\n 平和の鐘を 鳴らしましょう",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_0c5c9490a41a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "さあ{1B}{1A}お聞きください{1B}\\n{1A}世界中に{1A}鳴りひびく\\n{1A}平和の鐘の音をっ{1B}",
+   "jp_show": "さあ お聞きください \\n 世界中に 鳴りひびく\\n 平和の鐘の音をっ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_3d4a8aa78bb5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=25;lines<=1",
+   "jp": "今こそ{1A}平和は\\n{1A}よみがえったのです{1B}{1B}\\n{1A}",
+   "jp_show": "今こそ 平和は\\n よみがえったのです \\n",
+   "legacy_len": 27
+  }
+ ]
+}

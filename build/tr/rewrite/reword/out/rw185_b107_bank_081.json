@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw185_b107_bank_081",
+ "fingerprint": "e5b33fa9c1e65d30",
+ "units": {
+  "u_eae88c4b00b1": {
+   "old": "I'm the one who gave the humans nightmares and took away their dreams!\\n{1E}I, the great Icebak, sealed the townsfolk in the Trapped Jar!\\n{1E}Want to save them? Then defeat me, the great Icebak! Bafufufufu...\\n{1E}One warning: I'm not Bakun, I'm Icebak! This is no dream!\\n{1E}No dream, but I'll show you a nightmare worse than any nightmare!",
+   "new": "I gave humans nightmares and took their dreams away!\\n{1E}I, great Icebak, locked the townsfolk in the Trapped Jar!\\n{1E}Want to save them? Then beat me, great Icebak! Bafufufufu...\\n{1E}One warning: I'm Icebak, not Bakun! This is no dream!\\n{1E}No dream, but I'll show you a nightmare worse than any nightmare!",
+   "round": 2
+  },
+  "u_e5ca5616fefe": {
+   "old": "Bafu, bafuu! You didn't flinch at my nightmare curse, huh?\\n{1E}I'm the one who gave the humans nightmares and took away their dreams!\\n{1E}I, the great Bakun, sealed the townsfolk in the Trapped Jar!\\n{1E}Want to save them? Then defeat me... oops, the great Icebak! Bafufufufu...\\n{1E}One warning: this is no dream!\\n \\n{1E}No dream, but I'll show you a nightmare worse than any nightmare!",
+   "new": "Bafu, bafuu! You never flinched at my nightmare curse, huh?\\n{1E}I'm the one who gave humans nightmares and took their dreams away!\\n{1E}I, great Bakun, locked the townsfolk in the Trapped Jar!\\n{1E}Want to save them? Then beat me... oops, great Icebak! Bafufufufu...\\n{1E}One warning: this is no dream!\\n \\n{1E}No dream, but I'll show you a nightmare worse than any nightmare!",
+   "round": 2
+  },
+  "u_6c7f6233c5a6": {
+   "old": "@[10] and the others woke up.\\n@[10] and the others\\nseem to have been dreaming.",
+   "new": "@[10] & co. woke.\\n@[10] & co.\\nseem to have dreamt.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

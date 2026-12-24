@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw058_b038_bank_033",
+ "source_batch": "b038_bank_033",
+ "scene": "bank_033",
+ "names": "ミルク = Milk; エーデン = Eden; トコス = Tokos; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "b73e639549382905",
+ "rows": [
+  {
+   "unit_id": "u_32f248cc8273",
+   "class": "dialogue",
+   "jp": "エーデンの町は\\n{1A}にぎやかなんだってね\\n{1A}あづかり屋も{1A}あるそうですね{1B}",
+   "jp_show": "エーデンの町は\\n にぎやかなんだってね\\n あづかり屋も あるそうですね",
+   "old_en": "I hear the town of Eden is lively.\\nAnd they say there's a storage shop too.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "47",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_636c57f8a797",
+   "class": "dialogue",
+   "jp": "村の北東に{1A}エーデンの町が\\n{1A}あるのだが{1A}流砂のために\\n{1A}行き来が{1A}できなくなってしまった",
+   "jp_show": "村の北東に エーデンの町が\\n あるのだが 流砂のために\\n 行き来が できなくなってしまった",
+   "old_en": "The town of Eden is northeast of the village,\\nbut the quicksand\\nhas cut off all travel.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "58",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_83722929d08e",
+   "class": "dialogue",
+   "jp": "あなたは{1A}村を救ってくれた\\n{1A}勇者さまの{1A}お仲間ですか？\\n{1A}だって{1A}耳が長いですもの",
+   "jp_show": "あなたは 村を救ってくれた\\n 勇者さまの お仲間ですか？\\n だって 耳が長いですもの",
+   "old_en": "Are you a friend of the hero who saved our village?\\nAfter all, your ears are long.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "51",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_deded88cddc3",
+   "class": "dialogue",
+   "jp": "あなたは{1A}流砂を止めてくれた\\n{1A}勇者でしょ{1B}\\n{1A}はい{1A}覚えていますとも{1B}",
+   "jp_show": "あなたは 流砂を止めてくれた\\n 勇者でしょ \\n はい 覚えていますとも",
+   "old_en": "You're the hero who stopped the quicksand, right?\\nYes, of course I remember you.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "54",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "131",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_478dabf1fafd",
+   "class": "dialogue",
+   "jp": "あーよかった{1A}流砂がきえた{1B}\\n{1A}一時は{1A}どうなるかと{1A}思った{1B}",
+   "jp_show": "あーよかった 流砂がきえた \\n 一時は どうなるかと 思った",
+   "old_en": "Ah, thank goodness, the quicksand is gone.\\nI wondered what would become of us.",
+   "constraints": "max_slot=36;lines<=1",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "50",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4885a4f33132",
+   "class": "dialogue",
+   "jp": "ここは{1A}トコスの村です",
+   "jp_show": "ここは トコスの村です",
+   "old_en": "This is Tokos village.",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "14",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "143",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_1f4814f94a04",
+   "class": "dialogue",
+   "jp": "光は消えるわ{1A}流砂はおきるわ{1B}\\n{1A}牛も{1A}びっくりしちまって\\n{1A}ミルクを{1A}出さなくなっちまった{1B}",
+   "jp_show": "光は消えるわ 流砂はおきるわ \\n 牛も びっくりしちまって\\n ミルクを 出さなくなっちまった",
+   "old_en": "The light goes out, the quicksand comes,\\nand the cows got a fright\\nand stopped giving Milk.",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "62",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f97a803368f2",
+   "class": "dialogue",
+   "jp": "くっ{1A}くそ{1B}{1A}邪悪の化け物に\\n{1A}やられてしまった{1B}\\n{1A}村まで今一歩なのに{1A}動",
+   "jp_show": "くっ くそ 邪悪の化け物に\\n やられてしまった \\n 村まで今一歩なのに 動",
+   "old_en": "D-damn... an evil monster got me.\\nI was one step from the village, but I can't move",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "54",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  }
+ ]
+}

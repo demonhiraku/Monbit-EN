@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw161_b093_bank_071",
+ "source_batch": "b093_bank_071",
+ "scene": "bank_071",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; ブラキール = Brakeel; 邪帝ギール = Gheel; アゼス = Azes; アルマ = Alma; トムス = Tomus; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "2b23e3f956c3b839",
+ "rows": [
+  {
+   "unit_id": "u_c96fb44824c3",
+   "class": "dialogue",
+   "jp": "アルマの村にゃあよ\\n{1A}海底温泉とかってのが{1A}あるそうな\\n{1A}このババも{1A}一度行ってみたいによ",
+   "jp_show": "アルマの村にゃあよ\\n 海底温泉とかってのが あるそうな\\n このババも 一度行ってみたいによ",
+   "old_en": "Not in Alma's village, but they say there's\\nan undersea hot spring there.\\nEven this old granny wants to go once.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "75",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0f5750425454",
+   "class": "dialogue",
+   "jp": "ほこらから出て\\n{1A}ずうっと東へ行った{1A}海辺に\\n{1A}アルマの村が{1A}あるそうよ{1B}",
+   "jp_show": "ほこらから出て\\n ずうっと東へ行った 海辺に\\n アルマの村が あるそうよ",
+   "old_en": "They say Alma's village is on the shore,\\nstraight east from the shrine.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "46",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d3aab481639e",
+   "class": "dialogue",
+   "jp": "くくくっ{1A}なんと{1A}まあ{1A}あんた\\n{1A}あたしが{1A}生きてる内に{1A}次つぎと\\n{1A}邪王が倒れ{1A}国がよみがえりよる\\n{1E}こりゃあ{1A}あんた{1A}このばば\\n{1A}ますます長生きして{1A}あのギールが\\n{1A}やられよるのを見にゃ{1A}死ねんよ{1B}",
+   "jp_show": "くくくっ なんと まあ あんた\\n あたしが 生きてる内に 次つぎと\\n 邪王が倒れ 国がよみがえりよる\\n{1E}こりゃあ あんた このばば\\n ますます長生きして あのギールが\\n やられよるのを見にゃ 死ねんよ",
+   "old_en": "Heh heh heh. Well, well, while I'm still alive,\\nthe Evil King keeps falling one after another\\nand the country keeps reviving.\\n{1E}My, my, this old granny will live even longer.\\nI can't die until I see that Gheel get done in.",
+   "constraints": "max_slot=112;lines<=6",
+   "fit": {
+    "src": "112",
+    "enc_bytes": "150",
+    "overflow_bytes": "38",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=112;jp_lines=6"
+   }
+  }
+ ]
+}

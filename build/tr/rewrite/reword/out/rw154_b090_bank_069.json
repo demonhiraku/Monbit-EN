@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw154_b090_bank_069",
+ "fingerprint": "ed7dcc23408f8144",
+ "units": {
+  "u_5e4293ebcf13": {
+   "old": "Oh, I see, I see.\\n You look like a good child,\\n but you're quite cold-hearted.",
+   "new": "Oh, I see, I see.\\n You seem a good child,\\n but you're quite cold-hearted.",
+   "round": 1
+  },
+  "u_9cad4e779a01": {
+   "old": "Huh? Oh, it's you.\\n Did you sell the dirty pot?\\n I'll never forget your kindness as long as I live.",
+   "new": "Huh? Oh, it's you.\\n Did the dirty pot sell?\\n I'll never forget this favor.",
+   "round": 2
+  },
+  "u_3522bc78de73": {
+   "old": "Huh? Who are you?\\n When you get old, your memory\\n gets terribly bad, you know.",
+   "new": "Huh? Who are you?\\n Old age makes memory\\n awful bad, you know.",
+   "round": 2
+  },
+  "u_5813545a8cd6": {
+   "old": "However, @[10]'s\\n belongings are full,\\n so @[11] cannot be taken.",
+   "new": "But @[10]'s bag\\n is full, so @[11]\\n can't be taken.",
+   "round": 2
+  },
+  "u_579a8a75b90f": {
+   "old": "Huh? Ah, nice weather, isn't it.\\n Eh? Oh, what is it, me?\\n I'm the chief's old granny.",
+   "new": "Huh? Ah, fine weather, eh.\\n Eh? Oh, what, me?\\n I'm the chief's granny.",
+   "round": 2
+  },
+  "u_8e41d0be97e1": {
+   "old": "You've come to a good place.\\n How about rubbing my shoulders for me?",
+   "new": "You're in a good place.\\n Would you rub my shoulders?",
+   "round": 2
+  },
+  "u_1611d8f9b502": {
+   "old": "Oh, that would help a lot.\\n Then go on and rub them.",
+   "new": "That helps a lot.\\n Now go rub them.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_bd003e49f6d2": {
+   "old": "Huh? Oh, it's you.\\n I was glad you rubbed my shoulders.\\n I won't forget. I'll surely thank you.",
+   "draft": "Huh? Oh-you\\nGlad you rubbed my shoulder\\nI won't forget to surely repay",
+   "why": "still 2 B over slot (encoded 52 > slot 50)",
+   "round": 2
+  }
+ }
+}

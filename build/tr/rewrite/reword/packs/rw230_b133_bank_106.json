@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw230_b133_bank_106",
+ "source_batch": "b133_bank_106",
+ "scene": "bank_106",
+ "names": "アルゴール = Algoll; 復活の星砂 = Revival Sand (short: RevivSand); ウタル = Utal; ギフル族 = Gifuru",
+ "fingerprint": "69d9c4e77b28e559",
+ "rows": [
+  {
+   "unit_id": "u_d3e54c8e8e5b",
+   "class": "dialogue",
+   "jp": "わけがわからんようになっての\\n{1A}気がつくと{1A}子供が消えてるんじゃ\\n{1A}まったく{1A}奇怪なことじゃて…\\n{1E}ん…{1B}{1A}やや{1A}この音は…\\n{1A}これじゃ{1A}この笛の音じゃ{1B}\\n{1A}これを聞くと{1A}か{1A}体が……",
+   "jp_show": "わけがわからんようになっての\\n 気がつくと 子供が消えてるんじゃ\\n まったく 奇怪なことじゃて…\\n{1E}ん… やや この音は…\\n これじゃ この笛の音じゃ \\n これを聞くと か 体が……",
+   "old_en": "We lose all sense of things, and when we come to, the child is gone. Truly bizarre...\\n{1E}Hm... Oh, this sound... That's it, this flute! When you hear it, your, your body...",
+   "constraints": "max_slot=108;lines<=1",
+   "fit": {
+    "src": "108",
+    "enc_bytes": "111",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=108;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c6e9957e5f9a",
+   "class": "markerless-plain",
+   "jp": "ふしぎな笛の音が{1A}聞こえてきた{1B}\\nどうしたことか{1A}＠·10·たちは\\n動くことが{1A}できなくなった",
+   "jp_show": "ふしぎな笛の音が 聞こえてきた \\nどうしたことか @[10]たちは\\n動くことが できなくなった",
+   "old_en": "A mysterious flute sound came drifting in. For some reason, @[10] and the others could no longer move.",
+   "constraints": "max_slot=50",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "66",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50"
+   }
+  }
+ ]
+}

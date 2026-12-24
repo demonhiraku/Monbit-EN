@@ -1,0 +1,27 @@
+{
+ "batch_id": "b218_bank_078",
+ "scene": "bank_078",
+ "prev": [
+  {
+   "unit_id": "u_355297575dd7",
+   "jp": "@Dの\\n傷が 治った"
+  },
+  {
+   "unit_id": "u_103cc432b1c1",
+   "jp": "@Dは\\n息を吹きかえした"
+  }
+ ],
+ "next": [],
+ "names": "ナップル弾 = Napple Bomb (short: Napple)",
+ "rows": [
+  {
+   "unit_id": "u_412cde2f733e",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "＠·10·は\\nナップル弾を{1A}投げた{1B}",
+   "jp_show": "@[10]は\\nナップル弾を 投げた",
+   "legacy_len": 23
+  }
+ ]
+}

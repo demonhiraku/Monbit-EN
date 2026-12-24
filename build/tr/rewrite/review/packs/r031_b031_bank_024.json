@@ -1,0 +1,83 @@
+{
+ "batch_id": "r031_b031_bank_024",
+ "names": "オンアダ = Onada; エルパ = Elpa",
+ "rows": [
+  {
+   "unit_id": "u_e5af7da46b1d",
+   "class": "record",
+   "jp": "＠Ｓは\\n念波を{1A}使った{1B}\\n{1A}\\n＠Ｓは\\n立て札の\\n文字を{1A}読んだ{1B}",
+   "jp_show": "@Sは\\n念波を 使った \\n \\n@Sは\\n立て札の\\n文字を 読んだ",
+   "en": "@S used Psi. \\n \\n@S read the sign's writing."
+  },
+  {
+   "unit_id": "u_95b6d1f9e5a1",
+   "class": "dialogue",
+   "jp": "なだれ注意{1B}\\n{1A}大声を出すな{1B}\\n{1A}{1A}{1A}−エルパの村・村長−",
+   "jp_show": "なだれ注意 \\n 大声を出すな \\n −エルパの村・村長−",
+   "en": "Beware of avalanches \\n Do not shout \\n - Elpa Village Mayor -"
+  },
+  {
+   "unit_id": "u_b8262d7f4376",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n＠·11·ポイントの\\nダメージを{1A}受けた",
+   "jp_show": "@Mは\\n@[11]ポイントの\\nダメージを 受けた",
+   "en": "@M took @[11] points of damage."
+  },
+  {
+   "unit_id": "u_07e1d1f965ff",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\n＠·11·ポイントの\\nダメージを{1A}受けた",
+   "jp_show": "@Qは\\n@[11]ポイントの\\nダメージを 受けた",
+   "en": "@Q took @[11] points of damage."
+  },
+  {
+   "unit_id": "u_4ef4078adce6",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは\\n＠·11·ポイントの\\nダメージを{1A}受けた",
+   "jp_show": "@Dは\\n@[11]ポイントの\\nダメージを 受けた",
+   "en": "@D took @[11] points of damage."
+  },
+  {
+   "unit_id": "u_7fbb0551b704",
+   "class": "dialogue",
+   "jp": "ヤッホー{1B}\\n{1A}ヤッホーイ{1B}\\n{1A}",
+   "jp_show": "ヤッホー \\n ヤッホーイ \\n",
+   "en": "Yoo-hoo! \\n Yoo-hoo!"
+  },
+  {
+   "unit_id": "u_b2d3f2b55225",
+   "class": "dialogue",
+   "jp": "あっしだよぉー\\n{1A}オンアダでーい{1B}\\n{1A}",
+   "jp_show": "あっしだよぉー\\n オンアダでーい \\n",
+   "en": "It's me! \\n It's Onada!"
+  },
+  {
+   "unit_id": "u_6f84bfbd29ea",
+   "class": "dialogue",
+   "jp": "なだれに\\n{1A}注意してくんなーっ{1B}\\n{1A}",
+   "jp_show": "なだれに\\n 注意してくんなーっ \\n",
+   "en": "Watch out for avalanches, y'hear!"
+  },
+  {
+   "unit_id": "u_a3aaa709729d",
+   "class": "dialogue",
+   "jp": "たっしゃでなー\\n{1A}あーばよっと{1B}\\n{1A}",
+   "jp_show": "たっしゃでなー\\n あーばよっと \\n",
+   "en": "Stay well, now! \\n Bye!"
+  },
+  {
+   "unit_id": "u_88d74b9bd219",
+   "class": "markerless-plain",
+   "jp": "なんと…\\nなだれが{1A}おきてしまった",
+   "jp_show": "なんと…\\nなだれが おきてしまった",
+   "en": "Oh no... \\n An avalanche hit!"
+  },
+  {
+   "unit_id": "u_c8b6d4ed746e",
+   "class": "record",
+   "jp": "＠·10·は\\nようすをみている{1B}",
+   "jp_show": "@[10]は\\nようすをみている",
+   "en": "@[10]\\nwatches closely"
+  }
+ ]
+}

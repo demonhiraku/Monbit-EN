@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw170_b097_bank_072",
+ "source_batch": "b097_bank_072",
+ "scene": "bank_072",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; アルマ = Alma; トムス = Tomus; 大神官 = Great Priest; モンビット族 = Monbit; ロシル族 = Rosil",
+ "fingerprint": "2014db0b9f0546bf",
+ "rows": [
+  {
+   "unit_id": "u_9cf818e1052a",
+   "class": "dialogue",
+   "jp": "わしらには{1A}何もできんよ\\n{1A}ただな{1A}プテラードは{1A}この近くの\\n{1A}島に住むという{1A}うわさだぜ{1B}",
+   "jp_show": "わしらには 何もできんよ\\n ただな プテラードは この近くの\\n 島に住むという うわさだぜ",
+   "old_en": "There's nothing we can do.\\nBut the rumor is Pterad lives\\non an island near here.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "52",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f6f6c28582a1",
+   "class": "dialogue",
+   "jp": "あんた{1A}のんびり歩いてると\\n{1A}あぶねえぞ{1B}\\n{1A}なんだ{1A}知らねえのか？\\n{1E}この村じゃ{1A}ここんとこ\\n{1A}プテラードつう{1A}怪物が{1A}たびたび\\n{1A}えさを探しに{1A}やってくるのさ\\n{1E}だもんでよ{1A}みんな\\n{1A}あまり外へ{1A}出ないようにしてんだ\\n{1A}あんたも{1A}気をつけなよ{1B}",
+   "jp_show": "あんた のんびり歩いてると\\n あぶねえぞ \\n なんだ 知らねえのか？\\n{1E}この村じゃ ここんとこ\\n プテラードつう 怪物が たびたび\\n えさを探しに やってくるのさ\\n{1E}だもんでよ みんな\\n あまり外へ 出ないようにしてんだ\\n あんたも 気をつけなよ",
+   "old_en": "Walking around so carelessly is\\ndangerous, you know.\\nWhat, you didn't know?\\n{1E}Lately a monster called Pterad\\nkeeps coming to this village\\nlooking for food.\\n{1E}So everyone tries not to go outside\\nmuch. You be careful too.",
+   "constraints": "max_slot=133;lines<=1",
+   "fit": {
+    "src": "133",
+    "enc_bytes": "147",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "12",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=133;jp_lines=1"
+   }
+  }
+ ]
+}

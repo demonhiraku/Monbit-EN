@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw130_b078_bank_062",
+ "fingerprint": "a73cf0e8b973bdc9",
+ "units": {
+  "u_b5a453e89433": {
+   "old": "Oh my, oh my, good heavens...\\n The Monbit princess, all alone[11]?\\n What became of @M?",
+   "new": "Oh my, oh my, good heavens...\\n The Monbit princess, all alone[11]?\\n Where is @M?",
+   "round": 1
+  },
+  "u_f15fbe76c8c1": {
+   "old": "A dragon still lives\\n in this world? What a surprise.\\n Then you are of the Monbit...?",
+   "new": "A dragon lives in this world?\\n What a shock. So you're of\\n the Monbit...?",
+   "round": 2
+  },
+  "u_efb915f0aa2f": {
+   "old": "is to protect the pure pond.\\n But one old man[11] alone...\\n{1E}@M, as soon as you can,\\n heal the dragon and with its power\\n bring peace to the world.",
+   "new": "is to guard the pure pond.\\n But one old man[11] alone...\\n{1E}@M, as soon as you can,\\n heal the dragon and use its power\\n to bring peace to the world.",
+   "round": 2
+  },
+  "u_258abfe6f0d0": {
+   "old": "Search the shore of this island's pure pond.\\n Surely\\n the Drashin Herb will be there.",
+   "new": "Search this island's pure pond shore.\\nThe Drashin Herb will surely\\nbe there.",
+   "round": 2
+  },
+  "u_e111ece946e1": {
+   "old": "The Great Priest's son, hmm.\\n To crush the Evil Emperor Gheel's ambition,\\n the dragon's power is truly needed.",
+   "new": "Great Priest's son, eh.\\nTo end Evil Emperor Gheel's ambition,\\nwe do need the dragon's power.",
+   "round": 2
+  },
+  "u_f0d932044613": {
+   "old": "Oh my, how good of you to come.\\n It has been so long since I saw anyone.\\n What? You seek the Drashin Herb?",
+   "new": "Oh my, how nice you came.\\n I've seen no one in ages.\\n What? Hunting Drashin Herb?",
+   "round": 2
+  },
+  "u_ef9b44a6707a": {
+   "old": "The Drashin Herb is\\n a precious herb that cures the dragon's illness.\\n It grows only on this island.\\n{1E}Old I may be, but I am not done yet...\\n This island's pure pond, I shall\\n surely guard to the very end.",
+   "new": "Drashin Herb\\ncures dragon illness; a rare herb.\\nIt grows only on this island.\\n{1E}Though old, I'm not done yet...\\nI'll guard this island's\\npure pond always.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

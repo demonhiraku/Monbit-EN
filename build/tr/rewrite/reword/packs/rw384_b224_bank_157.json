@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw384_b224_bank_157",
+ "source_batch": "b224_bank_157",
+ "scene": "bank_157",
+ "names": "邪王バーブ = Baab; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; オンアダ = Onada; 邪王レッダ = Redda; セイドン = Seidon; 邪王 = Evil King",
+ "fingerprint": "4097d521a867695a",
+ "rows": [
+  {
+   "unit_id": "u_39ff4b8878db",
+   "class": "dialogue",
+   "jp": "フフフ…{1A}オンアダよ\\n{1A}私は{1A}あの者たちが邪王とは\\n{1A}とても{1A}恥かしいぞ",
+   "jp_show": "フフフ… オンアダよ\\n 私は あの者たちが邪王とは\\n とても 恥かしいぞ",
+   "old_en": "Heh heh heh... Onada, it's utterly\\nshameful that those fellows\\nare called Evil Kings.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "59",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_530acf271738",
+   "class": "dialogue",
+   "jp": "私こそは\\n{1A}邪帝ギールさまの{1A}信頼厚き\\n{1A}邪王の中の邪王よ{1B}",
+   "jp_show": "私こそは\\n 邪帝ギールさまの 信頼厚き\\n 邪王の中の邪王よ",
+   "old_en": "I am the one deeply trusted\\nby Evil Emperor Gheel,\\nthe Evil King among Evil Kings.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "54",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c5d7dd8109e0",
+   "class": "dialogue",
+   "jp": "フフフ{1A}まあ{1A}見ておるがよい\\n{1A}部下も{1A}待ちぶせさせておるのでな\\n{1A}あやつらの旅も{1A}これまでよ",
+   "jp_show": "フフフ まあ 見ておるがよい\\n 部下も 待ちぶせさせておるのでな\\n あやつらの旅も これまでよ",
+   "old_en": "Heh heh heh, well, just watch.\\nI have my men lying in wait too.\\nTheir journey ends here.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "60",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1a5b8f692da7",
+   "class": "dialogue",
+   "jp": "ブールさま{1A}頼みましたぜ\\n{1A}邪帝ギールさまも{1A}楽しみにして\\n{1A}いらっしゃいますからね",
+   "jp_show": "ブールさま 頼みましたぜ\\n 邪帝ギールさまも 楽しみにして\\n いらっしゃいますからね",
+   "old_en": "Lord Buul, I'm counting on you.\\nEvil Emperor Gheel is looking\\nforward to it as well.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "56",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_32c733baf351",
+   "class": "dialogue",
+   "jp": "では{1A}ブールさま\\n{1A}あっしは{1A}これにて…\\n{1A}",
+   "jp_show": "では ブールさま\\n あっしは これにて…\\n",
+   "old_en": "Well then, Lord Buul,\\nI shall take my leave...",
+   "constraints": "max_slot=23;lines<=3",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "28",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=23;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b26959afc2f2",
+   "class": "dialogue",
+   "jp": "オンアダよ\\n{1A}城の床は{1A}すべりやすいのでな\\n{1A}気をつけろよ{1A}フフフ…",
+   "jp_show": "オンアダよ\\n 城の床は すべりやすいのでな\\n 気をつけろよ フフフ…",
+   "old_en": "Onada, the castle floor is slippery,\\nso watch your step. Heh heh heh...",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "48",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_57307a8230a5",
+   "class": "dialogue",
+   "jp": "へへへっ{1A}ブールさま\\n{1A}まさか{1A}すべって落ちたりは\\n{1A}しませんや…{1A}では{1A}よろしく{1B}",
+   "jp_show": "へへへっ ブールさま\\n まさか すべって落ちたりは\\n しませんや… では よろしく",
+   "old_en": "Heh heh heh, Lord Buul, surely\\nyou won't slip and fall...\\nWell then, I leave it to you.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "59",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  }
+ ]
+}

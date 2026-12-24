@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw304_b174_bank_122",
+ "source_batch": "b174_bank_122",
+ "scene": "bank_122",
+ "names": "オンアダ = Onada; 幸運の玉 = Lucky Orb (short: LuckyOrb); 魔法の玉 = Magic Orb (short: MagicOrb); 鋼鉄ボーガン = Steel Bowgun (short: StlXbow); 太陽の剣 = Sun Sword (short: SunSW); 風チャクラム = Wind Chakram (short: WindChk); バニール = Banir",
+ "fingerprint": "72df3c2e0be87c89",
+ "rows": [
+  {
+   "unit_id": "u_df0b322010e2",
+   "class": "dialogue",
+   "jp": "幸運の玉は{1A}魔法の玉さね\\n{1A}戦いの時に{1A}きっと\\n{1A}幸運が{1A}つきまといますぜ{1B}",
+   "jp_show": "幸運の玉は 魔法の玉さね\\n 戦いの時に きっと\\n 幸運が つきまといますぜ",
+   "old_en": "The Lucky Orb is a magic orb.\\n In battle, good luck will surely\\n follow you around.",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "57",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_582aa30615ec",
+   "class": "dialogue",
+   "jp": "そいつを{1A}知っている者は皆\\n{1A}法をぬいて{1A}魔の玉と\\n{1A}呼んでやすがね…{1A}へへへ",
+   "jp_show": "そいつを 知っている者は皆\\n 法をぬいて 魔の玉と\\n 呼んでやすがね… へへへ",
+   "old_en": "Everyone who knows it\\n breaks the law and calls it the\\n cursed orb... heh heh heh.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "51",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4e550f35a1a6",
+   "class": "dialogue",
+   "jp": "縁があったら\\n{1A}また{1A}会いやしょう{1B}{1A}ただし…\\n{1A}あんたが{1A}無事だったらね{1A}へへへ",
+   "jp_show": "縁があったら\\n また 会いやしょう ただし…\\n あんたが 無事だったらね へへへ",
+   "old_en": "If fate allows,\\n we'll meet again. But...\\n only if you're still alive. Heh heh heh.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "57",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "154",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_26dc0b331396",
+   "class": "dialogue",
+   "jp": "おら{1A}さっきまちがえたべ\\n{1A}ええ人なら·11·回{1A}悪い奴には·13·回\\n{1A}牛は{1A}鳴くんじゃったよ{1A}ははは",
+   "jp_show": "おら さっきまちがえたべ\\n ええ人なら[11]回 悪い奴には[13]回\\n 牛は 鳴くんじゃったよ ははは",
+   "old_en": "I got it wrong before, I did.\\n For a good person it moos [11] times, for a bad one [13] times.\\n That's how my cow moos, ha ha ha.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "78",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_112ac3318530",
+   "class": "dialogue",
+   "jp": "そういや{1A}この前な\\n{1A}オンアダという者が{1A}来たときにゃ\\n{1A}·13·回鳴きおったべな{1B}",
+   "jp_show": "そういや この前な\\n オンアダという者が 来たときにゃ\\n [13]回鳴きおったべな",
+   "old_en": "Come to think of it, a while back,\\n when a fellow named Onada came by,\\n it mooed [13] times, it did.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "61",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d9be1106e1c5",
+   "class": "dialogue",
+   "jp": "おらとこの牛は\\n{1A}ええ人なら·11·回{1A}悪い奴には·13·回\\n{1A}鳴くんじゃよ{1A}ははは\\n{1E}そういや{1A}この前な\\n{1A}オンアダという者が{1A}来たときにゃ\\n{1A}·13·回鳴きおったべな{1B}",
+   "jp_show": "おらとこの牛は\\n ええ人なら[11]回 悪い奴には[13]回\\n 鳴くんじゃよ ははは\\n{1E}そういや この前な\\n オンアダという者が 来たときにゃ\\n [13]回鳴きおったべな",
+   "old_en": "My cow here\\n moos [11] times for a good person and [13] times for a bad one.\\n Ha ha ha.\\n{1E}Come to think of it, a while back,\\n when a fellow named Onada came by,\\n it mooed [13] times, it did.",
+   "constraints": "max_slot=89;lines<=1",
+   "fit": {
+    "src": "89",
+    "enc_bytes": "114",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=89;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_28d9fa094fc8",
+   "class": "dialogue",
+   "jp": "おらとこの牛は\\n{1A}かしこい{1A}牛だでよ\\n{1A}なにしろ{1A}あんた\\n{1E}悪い奴が来んと{1A}·11·回鳴いての\\n{1A}ええ人が来んと{1A}·13·回鳴くんじゃよ\\n{1A}かしこいべ{1B}？{1A}ははは",
+   "jp_show": "おらとこの牛は\\n かしこい 牛だでよ\\n なにしろ あんた\\n{1E}悪い奴が来んと [11]回鳴いての\\n ええ人が来んと [13]回鳴くんじゃよ\\n かしこいべ ？ ははは",
+   "old_en": "My cow here\\n is a clever cow, it is.\\n After all, when a bad one comes\\n{1E}it moos [11] times, and when a good one comes it moos [13] times.\\n Clever, isn't it? Ha ha ha.",
+   "constraints": "max_slot=86;lines<=1",
+   "fit": {
+    "src": "86",
+    "enc_bytes": "98",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=86;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_331e81f4b9fe",
+   "class": "dialogue",
+   "jp": "バニールの町の名が\\n{1A}＠Ｍの町と{1A}呼ばれるように\\n{1A}なったそうだね\\n{1E}＠Ｍの町か…\\n{1A}うーん{1A}いい名前じゃないかな…\\n{1A}勇者を{1A}想像させるじゃないか{1B}",
+   "jp_show": "バニールの町の名が\\n @Mの町と 呼ばれるように\\n なったそうだね\\n{1E}@Mの町か…\\n うーん いい名前じゃないかな…\\n 勇者を 想像させるじゃないか",
+   "old_en": "I hear the town of Banir\\n has come to be called\\n the town of @M.\\n{1E}The town of @M, huh...\\n Hmm, that's a nice name, isn't it...\\n It makes you think of a hero.",
+   "constraints": "max_slot=92;lines<=1",
+   "fit": {
+    "src": "92",
+    "enc_bytes": "105",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=92;jp_lines=1"
+   }
+  }
+ ]
+}

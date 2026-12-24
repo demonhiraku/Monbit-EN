@@ -1,0 +1,245 @@
+[
+ {
+  "provider": "nous",
+  "model": "stepfun/step-3.7-flash:free",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "provider": "nous",
+  "model": "tencent/hy4-flash:free",
+  "score": 37,
+  "max": 48,
+  "perfect_rows": 2,
+  "seconds": 7.2,
+  "usage": {
+   "prompt_tokens": 659,
+   "completion_tokens": 246,
+   "total_tokens": 905,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost": 0,
+   "cost_details": {
+    "source": "free_path",
+    "floor_applied": false
+   }
+  },
+  "rows": [
+   {
+    "offset": "0X136B27",
+    "target": 37,
+    "text": "If we fight more, I die.\\nForgive me!",
+    "parse": 1,
+    "ascii": 1,
+    "bytes": 1,
+    "width": 1,
+    "lines": 1,
+    "names": 1
+   },
+   {
+    "offset": "0X136C2A",
+    "target": 124,
+    "text": "Wh-Why you...\\nWhere got such power?\\nWhat is this...?\\nHearts saving people,\\nHearts loving friends,\\nGave such power...?\\nGefufufu.\\nI am Knight of Magic Sea,\\nSheelamic!",
+    "parse": 1,
+    "ascii": 1,
+    "bytes": 0,
+    "width": 1,
+    "lines": 0,
+    "names": 0
+   },
+   {
+    "offset": "0X136CD5",
+    "target": 47,
+    "text": "Babafu!\\nS-Such a thing...\\nIt's a dream. Beat Bakuda.",
+    "parse": 1,
+    "ascii": 1,
+    "bytes": 0,
+    "width": 1,
+    "lines": 1,
+    "names": 1
+   },
+   {
+    "offset": "0X136D1F",
+    "target": 51,
+    "text": "Gumogumoe!\\nTh-This...\\nGumomo... No...\\nBeat Spider Mage.",
+    "parse": 1,
+    "ascii": 1,
+    "bytes": 0,
+    "width": 1,
+    "lines": 1,
+    "names": 0
+   },
+   {
+    "offset": "0X136DBF",
+    "target": 44,
+    "text": "Kikishome...\\nOnada-sama too...\\nBeat Onada.",
+    "parse": 1,
+    "ascii": 1,
+    "bytes": 1,
+    "width": 1,
+    "lines": 1,
+    "names": 1
+   },
+   {
+    "offset": "0X136E51",
+    "target": 35,
+    "text": "Thanks.\\nWe can now go\\nto true heaven.",
+    "parse": 1,
+    "ascii": 1,
+    "bytes": 0,
+    "width": 1,
+    "lines": 1,
+    "names": 1
+   },
+   {
+    "offset": "0X136E76",
+    "target": 48,
+    "text": "Babafu!\\nS-Such a thing...\\nIt's a dream. Beat Ice Baku.",
+    "parse": 1,
+    "ascii": 1,
+    "bytes": 0,
+    "width": 0,
+    "lines": 1,
+    "names": 1
+   },
+   {
+    "offset": "0X136EEB",
+    "target": 31,
+    "text": "Kugutsu-ba avenged\\nLord Evil King Buul.",
+    "parse": 1,
+    "ascii": 1,
+    "bytes": 0,
+    "width": 1,
+    "lines": 1,
+    "names": 0
+   }
+  ]
+ },
+ {
+  "provider": "nous",
+  "model": "upstage/solar-mini4:free",
+  "score": 22,
+  "max": 48,
+  "perfect_rows": 0,
+  "seconds": 4.8,
+  "usage": {
+   "prompt_tokens": 705,
+   "completion_tokens": 340,
+   "total_tokens": 1045,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost": 0,
+   "cost_details": {
+    "source": "free_path",
+    "floor_applied": false
+   }
+  },
+  "rows": [
+   {
+    "offset": "0X136B27",
+    "target": 37,
+    "text": "37\t1 If we fight more, I die.\\nForgive me!",
+    "parse": 1,
+    "ascii": 0,
+    "bytes": 0,
+    "width": 0,
+    "lines": 1,
+    "names": 1
+   },
+   {
+    "offset": "0X136C2A",
+    "target": 124,
+    "text": "124\t1 Why you guys?\\nWhere did that power come from?\\nWhat is this......\\nThe heart to save people\\nThe heart to love friends\\nThis much power......\\nOh, you, you\\nI am the Knight of the Sea of Magic\\nI am Seiramic!",
+    "parse": 1,
+    "ascii": 0,
+    "bytes": 0,
+    "width": 0,
+    "lines": 0,
+    "names": 0
+   },
+   {
+    "offset": "0X136CD5",
+    "target": 47,
+    "text": "47\t1 Bahfuh!\\nThat can't be!\\nIt's a dream, it can't be!\\nWe defeated Bakuda",
+    "parse": 1,
+    "ascii": 0,
+    "bytes": 0,
+    "width": 1,
+    "lines": 1,
+    "names": 1
+   },
+   {
+    "offset": "0X136D1F",
+    "target": 51,
+    "text": "51\t1 Gumoogumo-ette!\\nKo... this......\\nGumo-tto... you fool......\\nWe defeated the Spider Magic",
+    "parse": 1,
+    "ascii": 0,
+    "bytes": 0,
+    "width": 0,
+    "lines": 1,
+    "names": 0
+   },
+   {
+    "offset": "0X136DBF",
+    "target": 44,
+    "text": "44\t1 Kikkisho-me......\\nOnada-sama too\\nThis is it......\\nWe defeated Onada",
+    "parse": 1,
+    "ascii": 0,
+    "bytes": 0,
+    "width": 1,
+    "lines": 1,
+    "names": 1
+   },
+   {
+    "offset": "0X136E51",
+    "target": 35,
+    "text": "35\t1 Thank you\\nThanks to you, we can go to the true heaven",
+    "parse": 1,
+    "ascii": 0,
+    "bytes": 0,
+    "width": 0,
+    "lines": 1,
+    "names": 1
+   },
+   {
+    "offset": "0X136E76",
+    "target": 48,
+    "text": "48\t1 Bahfuh!\\nThat can't be!\\nIt's a dream, it can't be!\\nWe defeated Ice Bak",
+    "parse": 1,
+    "ascii": 0,
+    "bytes": 0,
+    "width": 1,
+    "lines": 1,
+    "names": 0
+   },
+   {
+    "offset": "0X136EEB",
+    "target": 31,
+    "text": "31\t1 Evil King Boor-dono\\nThe revenge is taken by Kugutsu-ba",
+    "parse": 1,
+    "ascii": 0,
+    "bytes": 0,
+    "width": 0,
+    "lines": 1,
+    "names": 0
+   }
+  ]
+ }
+]

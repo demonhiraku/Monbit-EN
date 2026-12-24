@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw198_b116_bank_090",
+ "source_batch": "b116_bank_090",
+ "scene": "bank_090",
+ "names": "ムラサキ真珠 = Purple Pearl (short: PurPearl); 復活の像 = Revival Idol (short: RevIdol); モンビット族 = Monbit",
+ "fingerprint": "5f81956365b68354",
+ "rows": [
+  {
+   "unit_id": "u_dc0e3fd01173",
+   "class": "dialogue",
+   "jp": "それがあれば{1A}ネコになった姫が\\n{1A}人間に{1A}もどることができる…\\n{1A}ああ{1A}うれしや{1A}うううう…っ",
+   "jp_show": "それがあれば ネコになった姫が\\n 人間に もどることができる…\\n ああ うれしや うううう…っ",
+   "old_en": "With that, the princess who became a cat can be human again... Ah, I'm so happy, boo hoo hoo...",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "63",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4ecfd6d7d8da",
+   "class": "dialogue",
+   "jp": "では{1A}旅のお方よ\\n{1A}その·14·つの真珠と{1A}城の宝と\\n{1A}ひきかえじゃ{1B}",
+   "jp_show": "では 旅のお方よ\\n その[14]つの真珠と 城の宝と\\n ひきかえじゃ",
+   "old_en": "Now then, traveler, I'll trade the castle's treasure for those [14] pearls.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "45",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8d7991fc150f",
+   "class": "dialogue",
+   "jp": "さあ{1A}これが城の宝\\n{1A}＠·11·じゃ{1B}\\n{1A}\\n{1E}\\nもしも{1A}皆が\\n{1A}戦いに{1A}敗れるようなことがあれば\\n{1A}この像が{1A}奇跡をおこすじゃろう{1B}\\n＠·10·は\\nムラサキ真珠を{1A}·14·つ\\n王様に手渡した{1B}\\nそして\\n復活の像を受け取った{1B}\\n{1A}",
+   "jp_show": "さあ これが城の宝\\n @[11]じゃ \\n \\n{1E}\\nもしも 皆が\\n 戦いに 敗れるようなことがあれば\\n この像が 奇跡をおこすじゃろう \\n@[10]は\\nムラサキ真珠を [14]つ\\n王様に手渡した \\nそして\\n復活の像を受け取った \\n",
+   "old_en": "Here, this is the castle's treasure, @[11].\\n\\n{1E}\\nIf everyone should ever be defeated in battle, this idol will work a miracle.\\n@[10] handed [14] Purple Pearls to the King.\\nAnd received the Revival Idol.",
+   "constraints": "max_slot=125;lines<=13",
+   "fit": {
+    "src": "125",
+    "enc_bytes": "131",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=125;jp_lines=13"
+   }
+  },
+  {
+   "unit_id": "u_bd39f797e185",
+   "class": "dialogue",
+   "jp": "やっ{1A}やったあー{1B}{1B}\\n{1A}姫よ{1A}わしのかわいい姫よ\\n{1A}さぞ{1A}つらかったであろうのお{1B}",
+   "jp_show": "やっ やったあー \\n 姫よ わしのかわいい姫よ\\n さぞ つらかったであろうのお",
+   "old_en": "We... we did it! Princess, my dear princess, it must have been so hard for you.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "51",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bd248c51d0ee",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}うれしいわ\\n{1A}よく{1A}いらしてくださいました\\n{1A}",
+   "jp_show": "まあ うれしいわ\\n よく いらしてくださいました\\n",
+   "old_en": "Oh, how wonderful! Thank you so much for coming.",
+   "constraints": "max_slot=27;lines<=3",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "31",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_17213ce4af5d",
+   "class": "dialogue",
+   "jp": "それにしても\\n{1A}あなたは{1A}勇気のある女の子ね\\n{1A}旅ができて{1A}うらやましいわ",
+   "jp_show": "それにしても\\n あなたは 勇気のある女の子ね\\n 旅ができて うらやましいわ",
+   "old_en": "Even so, you're a brave girl. I envy you for being able to travel.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "44",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8ff619b21435",
+   "class": "dialogue",
+   "jp": "くれぐれも{1A}気をつけて\\n{1A}旅をなさってね\\n{1A}無事を{1A}祈ってるわ{1B}",
+   "jp_show": "くれぐれも 気をつけて\\n 旅をなさってね\\n 無事を 祈ってるわ",
+   "old_en": "Please be very careful on your journey. I'm praying for your safety.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "43",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_28fc4bd33a99",
+   "class": "dialogue",
+   "jp": "どうか{1A}気をつけて\\n{1A}旅を{1A}おつづたくださいね\\n{1A}ご無事を{1A}祈ってますわ",
+   "jp_show": "どうか 気をつけて\\n 旅を おつづたくださいね\\n ご無事を 祈ってますわ",
+   "old_en": "Please be careful and continue your journey. I'm praying for your safety.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "47",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  }
+ ]
+}

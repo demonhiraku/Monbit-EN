@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw066_b042_bank_034",
+ "source_batch": "b042_bank_034",
+ "scene": "bank_034",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 光のつゆ草 = Dewgrass; ドーラの実 = Dora Fruit (short: DoraFruit); フープの輪 = Hoop Ring; 皮の鎧 = Leather Armor (short: HideML); 皮の兜 = Leather Helm (short: HideHL); 皮の盾 = Leather Shield (short: HideSH); ミルク = Milk; ププ = Pupu; 石像 = Stone Idol (short: Idol); マール = Marl; モンビット族 = Monbit",
+ "fingerprint": "2398f2597fff8adc",
+ "rows": [
+  {
+   "unit_id": "u_0a793d77008b",
+   "class": "dialogue",
+   "jp": "世界中の人々を{1A}苦しめているのは\\n{1A}邪帝ギールっていう悪者でしょ？\\n{1A}恐くて{1A}お外に出られないの",
+   "jp_show": "世界中の人々を 苦しめているのは\\n 邪帝ギールっていう悪者でしょ？\\n 恐くて お外に出られないの",
+   "old_en": "The one tormenting people all over the world\\nis a villain called the Evil Emperor Gheel, right?\\nI'm scared, so I can't go outside.",
+   "constraints": "max_slot=61;lines<=3",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "86",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_71e46d09a815",
+   "class": "dialogue",
+   "jp": "世界の国々には{1A}その国の守り神の\\n{1A}石像が一体ずつ{1A}安置されてます\\n{1A}この国の石像は{1A}光の守り神様よ{1B}",
+   "jp_show": "世界の国々には その国の守り神の\\n 石像が一体ずつ 安置されてます\\n この国の石像は 光の守り神様よ",
+   "old_en": "Each country of the world enshrines one\\nStone Idol of its guardian deity.\\nThis country's Stone Idol is the guardian of light.",
+   "constraints": "max_slot=71;lines<=3",
+   "fit": {
+    "src": "71",
+    "enc_bytes": "83",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=71;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4c420cd2ad6c",
+   "class": "dialogue",
+   "jp": "うちのおじいちゃんはね\\n{1A}町いちばんの{1A}もの知りなのよ\\n{1A}今{1A}釣りをしに{1A}行ってるわ{1B}",
+   "jp_show": "うちのおじいちゃんはね\\n 町いちばんの もの知りなのよ\\n 今 釣りをしに 行ってるわ",
+   "old_en": "My grandpa is the most knowledgeable\\nperson in town. Right now he's gone\\noff fishing.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "59",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fe15789c3bf1",
+   "class": "dialogue",
+   "jp": "どーでい{1B}{1A}この町は{1B}\\n{1A}わしが{1A}設計したんだぜ{1B}\\n{1A}ときどき{1A}遊びに来てくんな{1B}",
+   "jp_show": "どーでい この町は \\n わしが 設計したんだぜ \\n ときどき 遊びに来てくんな",
+   "old_en": "How do you like it? I designed this town.\\nCome by to visit now and then.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "48",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b4ff9c571e9d",
+   "class": "dialogue",
+   "jp": "たまには{1A}遊びにおいで\\n{1A}何にもないけどのう\\n{1A}",
+   "jp_show": "たまには 遊びにおいで\\n 何にもないけどのう\\n",
+   "old_en": "Come visit sometime.\\nThere's nothing here, though.",
+   "constraints": "max_slot=26;lines<=3",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "31",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "147",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4ae097c43667",
+   "class": "dialogue",
+   "jp": "おや？{1A}また来たのかい\\n{1A}うれしいねえ{1B}{1A}あんたぐらいさ\\n{1A}この島へ{1A}遊びに来てくれるのは",
+   "jp_show": "おや？ また来たのかい\\n うれしいねえ あんたぐらいさ\\n この島へ 遊びに来てくれるのは",
+   "old_en": "Oh? You've come again? That makes me happy.\\nYou're about the only one who comes\\nto visit this island.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "64",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e28bab6beeea",
+   "class": "dialogue",
+   "jp": "おや？{1A}よく島へ渡れたねえ\\n{1A}人と話すのは{1A}久しぶりじゃて\\n{1A}ホレ{1B}{1A}ドーラの実をやろう{1B}",
+   "jp_show": "おや？ よく島へ渡れたねえ\\n 人と話すのは 久しぶりじゃて\\n ホレ ドーラの実をやろう",
+   "old_en": "Oh? You made it across to the island well.\\nIt's been a long time since I talked with a person.\\nHere, I'll give you a Dora Fruit.",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "86",
+    "overflow_bytes": "35",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_44a3b3e3d108",
+   "class": "markerless-plain",
+   "jp": "＠·10·が\\n＠·11·を受け取り\\n＠·12·の道具袋に入れた",
+   "jp_show": "@[10]が\\n@[11]を受け取り\\n@[12]の道具袋に入れた",
+   "old_en": "@[10] received @[11]\\nand put it in @[12]'s tool bag.",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "34",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  }
+ ]
+}

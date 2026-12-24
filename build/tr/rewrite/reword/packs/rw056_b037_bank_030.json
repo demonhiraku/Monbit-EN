@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw056_b037_bank_030",
+ "source_batch": "b037_bank_030",
+ "scene": "bank_030",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; アゼス = Azes; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "a4c09d37633af812",
+ "rows": [
+  {
+   "unit_id": "u_1f5473ce6412",
+   "class": "dialogue",
+   "jp": "邪悪の者らに{1A}さとられぬよう\\n{1A}勇気ある者に{1A}育ててほしい\\n{1A}やがて{1A}いよいよなる時",
+   "jp_show": "邪悪の者らに さとられぬよう\\n 勇気ある者に 育ててほしい\\n やがて いよいよなる時",
+   "old_en": "Raise him among the brave, so the evil ones don't notice.\\n Soon the true time will come.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "54",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_db92ab7016c7",
+   "class": "dialogue",
+   "jp": "この子に{1A}すべてを語り\\n{1A}モンビットの印を手に\\n{1A}北のほこらを{1A}訪ねさせるように",
+   "jp_show": "この子に すべてを語り\\n モンビットの印を手に\\n 北のほこらを 訪ねさせるように",
+   "old_en": "Tell this child everything, and send him with the Monbit seal to the northern shrine.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "52",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c81d6c744d04",
+   "class": "dialogue",
+   "jp": "それだけ{1A}言い残すと\\n{1A}アゼスどのは{1A}行く先も告げず\\n{1A}また{1A}旅へと{1A}出られたのじゃ",
+   "jp_show": "それだけ 言い残すと\\n アゼスどのは 行く先も告げず\\n また 旅へと 出られたのじゃ",
+   "old_en": "After saying only that, Lord Azes set off on his travels again, telling no one where he went.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "58",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d47a05dde65f",
+   "class": "dialogue",
+   "jp": "そして今や{1A}そなたは\\n{1A}すぐれた知恵と{1A}勇気をもつ\\n{1A}若者に成長した…{1A}おわかりか？",
+   "jp_show": "そして今や そなたは\\n すぐれた知恵と 勇気をもつ\\n 若者に成長した… おわかりか？",
+   "old_en": "And now you've grown into a youth of great wisdom and courage... do you understand?",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "54",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c6eee1f57f32",
+   "class": "dialogue",
+   "jp": "モンビット族とともに\\n{1A}ドラゴンも滅び{1A}その卵さえも\\n{1A}邪悪の者らに{1A}焼き払われたとか…",
+   "jp_show": "モンビット族とともに\\n ドラゴンも滅び その卵さえも\\n 邪悪の者らに 焼き払われたとか…",
+   "old_en": "The dragons perished with the Monbit, and even their eggs were burned by the evil ones, they say...",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "63",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_74735b5b21f7",
+   "class": "dialogue",
+   "jp": "このユーアランドの大陸にまで\\n{1A}邪悪の軍団が{1A}おしよせた今\\n{1A}あなたに{1A}すがる他ありませぬ",
+   "jp_show": "このユーアランドの大陸にまで\\n 邪悪の軍団が おしよせた今\\n あなたに すがる他ありませぬ",
+   "old_en": "Now that the army of evil has reached even Yourland, we have no one to turn to but you.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "55",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_48e6b1223bdc",
+   "class": "dialogue",
+   "jp": "あなたの{1A}大神官たる能力と勇気\\n{1A}そして{1A}知恵をもって\\n{1A}世界の民を{1A}お救いくだされ",
+   "jp_show": "あなたの 大神官たる能力と勇気\\n そして 知恵をもって\\n 世界の民を お救いくだされ",
+   "old_en": "With your power as the Great Priest, your courage, and your wisdom, please save the people of the world.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "67",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_dad0fc16feb8",
+   "class": "dialogue",
+   "jp": "北のほこらの入口は{1A}開かずの扉\\n{1A}じゃが{1A}そのモンビットの印が\\n{1A}きっと{1A}招き入れてくれましょう",
+   "jp_show": "北のほこらの入口は 開かずの扉\\n じゃが そのモンビットの印が\\n きっと 招き入れてくれましょう",
+   "old_en": "The northern shrine's entrance is a door that won't open. But that Monbit seal will surely let you in.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "63",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  }
+ ]
+}

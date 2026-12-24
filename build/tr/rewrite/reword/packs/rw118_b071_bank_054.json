@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw118_b071_bank_054",
+ "source_batch": "b071_bank_054",
+ "scene": "bank_054",
+ "names": "邪帝ギール = Gheel; ドーラの実 = Dora Fruit (short: DoraFruit); ナーナ = Naana; トモホン = Tomohon; ヤンプ = Yamp; モンビット族 = Monbit",
+ "fingerprint": "5f52ad104ba9d75f",
+ "rows": [
+  {
+   "unit_id": "u_35086d0d6fe3",
+   "class": "dialogue",
+   "jp": "せっ者{1A}トモホンと申す者\\n{1A}先の戦いで{1A}ギールに敗れましてな\\n{1A}いわば落武者ですわい{1A}ハハハ\\n{1E}え{1B}？{1A}おぬし·11·人で毒の島へ…\\n{1A}それは大変なことで{1A}ありますぞ{1B}\\n{1A}途中{1A}どんな化物に出会うやら\\n{1E}しかし{1A}ドラゴンのためとあれば\\n{1A}門を開けねば{1A}なりませんな\\n{1A}うーむ…\\n{1E}どれ{1A}せっ者お手伝いいたそう{1B}\\n{1A}なーに{1A}困った時はおたがいさま\\n{1A}では{1A}まいりますか…ハハハハ",
+   "jp_show": "せっ者 トモホンと申す者\\n 先の戦いで ギールに敗れましてな\\n いわば落武者ですわい ハハハ\\n{1E}え ？ おぬし[11]人で毒の島へ…\\n それは大変なことで ありますぞ \\n 途中 どんな化物に出会うやら\\n{1E}しかし ドラゴンのためとあれば\\n 門を開けねば なりませんな\\n うーむ…\\n{1E}どれ せっ者お手伝いいたそう \\n なーに 困った時はおたがいさま\\n では まいりますか…ハハハハ",
+   "old_en": "I am Tomohon, a humble one.\\n Gheel beat me in the last battle.\\n A defeated warrior, so to speak. Ha ha ha.\\n{1E}Eh? You're going to the Poison Island [11] alone...\\n That's a terrible thing, it is.\\n Who knows what monsters you'll meet on the way.\\n{1E}But if it's for the dragon's sake,\\n I suppose I must open the gate.\\n Hmm...\\n{1E}Well then, this humble one will lend a hand.\\n We help each other in times of trouble.\\n Shall we be off, then... Ha ha ha ha.",
+   "constraints": "max_slot=215;lines<=1",
+   "fit": {
+    "src": "215",
+    "enc_bytes": "286",
+    "overflow_bytes": "71",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "23",
+    "pages": "7",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=215;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7b2fb9578042",
+   "class": "dialogue",
+   "jp": "門の外は{1A}邪悪な者がうろついてる\\n{1A}悪いが{1A}村を守るため\\n{1A}門を開けることは{1A}できんのだ{1B}",
+   "jp_show": "門の外は 邪悪な者がうろついてる\\n 悪いが 村を守るため\\n 門を開けることは できんのだ",
+   "old_en": "The evil one prowls outside the gate.\\n Sorry, but to protect the village,\\n I cannot open the gate.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "62",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4d0a943c48b2",
+   "class": "dialogue",
+   "jp": "あれ{1A}あれ{1B}{1A}ドラゴン連れてる{1B}",
+   "jp_show": "あれ あれ ドラゴン連れてる",
+   "old_en": "Oh, oh, you've got a dragon with you!",
+   "constraints": "max_slot=17;lines<=3",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "25",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_31648cd1a6f6",
+   "class": "record",
+   "jp": "す{1A}すっげーなー{1B}\\n{1A}けどさ{1A}なんだか変だよ…",
+   "jp_show": "す すっげーなー \\n けどさ なんだか変だよ…",
+   "old_en": "Th-that's amazing!\\n But you know, something seems off...",
+   "constraints": "max_slot=25",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "38",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  },
+  {
+   "unit_id": "u_dc9b1e6efcc8",
+   "class": "dialogue",
+   "jp": "おっと{1B}{1A}こいつあ{1A}病気だぜ{1B}\\n{1A}こんな所にいちゃ{1A}いけないや\\n{1A}村長さんの家に{1A}つれて行こう{1B}",
+   "jp_show": "おっと こいつあ 病気だぜ \\n こんな所にいちゃ いけないや\\n 村長さんの家に つれて行こう",
+   "old_en": "Whoa, this one's sick!\\n It can't stay in a place like this.\\n Let's take it to the chief's house.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "62",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d9784548d501",
+   "class": "dialogue",
+   "jp": "旅をするのも{1A}楽じゃないよな\\n{1A}まして{1A}世界がこんなありさまじゃ\\n{1A}何が起きることやら……",
+   "jp_show": "旅をするのも 楽じゃないよな\\n まして 世界がこんなありさまじゃ\\n 何が起きることやら……",
+   "old_en": "Traveling isn't easy, is it.\\n Especially with the world in this state.\\n Who knows what will happen...",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "64",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b57b42d47cf3",
+   "class": "dialogue",
+   "jp": "やあ{1B}{1A}旅をしてるのかね？\\n{1A}勇気があるんだなあ\\n{1A}どうだね{1A}外のようすは…",
+   "jp_show": "やあ 旅をしてるのかね？\\n 勇気があるんだなあ\\n どうだね 外のようすは…",
+   "old_en": "Hey, are you traveling?\\n You're brave.\\n So, how are things outside...?",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "46",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a6ac3a0c1aae",
+   "class": "dialogue",
+   "jp": "村の北{1A}毒の沼の島より\\n{1A}さらに川沿いを{1A}東へ行けば\\n{1A}ヤンプの村が{1A}ありますわ{1B}",
+   "jp_show": "村の北 毒の沼の島より\\n さらに川沿いを 東へ行けば\\n ヤンプの村が ありますわ",
+   "old_en": "North of the village, past the Poison Swamp Island,\\n go further east along the river,\\n and you'll find Yamp's village.",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "78",
+    "overflow_bytes": "27",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "batch_id": "b102_bank_076",
+ "scene": "bank_076",
+ "prev": [],
+ "next": [],
+ "names": "邪王ブール = Buul; クグツーバ = Kugutuba; 石像 = Stone Idol (short: Idol)",
+ "rows": [
+  {
+   "unit_id": "u_8574cc11b705",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "ゐロゾぃ{1A}ぉロゾぃ{1B}ぉロゾぃ？ぉロゾ·12·ブゾ",
+   "jp_show": "ゐロゾぃ ぉロゾぃ ぉロゾぃ？ぉロゾ[12]ブゾ",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_212305bbafb2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=3",
+   "jp": "なんと{1B}\\n{1A}おまえたちが\\n{1A}邪王ブールどのを…{1B}",
+   "jp_show": "なんと \\n おまえたちが\\n 邪王ブールどのを…",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_9aa4c7517d2a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=96;lines<=1",
+   "jp": "ゆ{1A}許せぬ{1B}\\n{1A}\\n{1A}\\n{1E}おまえらなどに\\n{1A}石像を{1A}渡して\\n{1A}なるものかっ{1B}{1B}\\n{1E}だんじて\\n{1A}生きては\\n{1A}ここを{1A}出さんぞ{1B}{1B}\\n{1E}思い知れ{1B}\\n{1A}この{1A}クグツーバの力をっ{1B}{1B}\\n{1A}",
+   "jp_show": "ゆ 許せぬ \\n \\n \\n{1E}おまえらなどに\\n 石像を 渡して\\n なるものかっ \\n{1E}だんじて\\n 生きては\\n ここを 出さんぞ \\n{1E}思い知れ \\n この クグツーバの力をっ \\n",
+   "legacy_len": 123
+  },
+  {
+   "unit_id": "u_60ed4f5ee2de",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=28",
+   "jp": "素早さが＠·11·になった{1B}\\n知恵が＠·12·になった{1B}",
+   "jp_show": "素早さが@[11]になった \\n知恵が@[12]になった",
+   "legacy_len": 44
+  }
+ ]
+}

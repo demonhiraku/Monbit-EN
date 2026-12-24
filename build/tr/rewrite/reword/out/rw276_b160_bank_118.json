@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw276_b160_bank_118",
+ "fingerprint": "d3fdde9ca8fe1889",
+ "units": {
+  "u_f8f9525e351b": {
+   "old": "In the desert ringed by mountains\\nnear town, there are ruins\\nof the Monbit.",
+   "new": "In the mountain-ringed desert\\nnear town are ruins of\\nthe Monbit.",
+   "round": 1
+  },
+  "u_0692c5576ca4": {
+   "old": "Lovely music in this town, isn't it?\\nThey say it's a song praising\\nthe hero, @M.",
+   "new": "Lovely music here, isn't it?\\nThey say it praises the hero, @M.",
+   "round": 1
+  },
+  "u_6b8fdaba1c53": {
+   "old": "...If only cheerful music were\\nplaying in town, we'd find\\nour courage...",
+   "new": "...If only town had cheerful music,\\nwe'd find our courage...",
+   "round": 1
+  },
+  "u_f1d5ff493018": {
+   "old": "Lovely tune in this town, isn't it?\\nIt's the hero's song, for saving us.\\nHanakashi composed it.",
+   "new": "Lovely tune here, isn't it?\\nIt's the hero's song for saving us.\\nHanakashi composed it.",
+   "round": 1
+  },
+  "u_4c2b4e1e919e": {
+   "old": "It's the name given to us by the brave\\ntraveler who saved the continent and town.\\n{1E}The town of @M... right?\\nA lovely name, isn't it?\\nFull of hope and dreams.",
+   "new": "The brave traveler who saved the\\ncontinent and town gave us this name.\\n{1E}The town, @M... right?\\nLovely name, isn't it?\\nFull of hope and dreams.",
+   "round": 2
+  },
+  "u_c4bdd0bc98fa": {
+   "old": "Welcome to Banir's town, traveler.\\nCan you believe this town was\\nburied underground until recently?",
+   "new": "Welcome to Banir, traveler\\nCan you believe this town\\nwas underground till lately?",
+   "round": 2
+  },
+  "u_c521b034309d": {
+   "old": "Welcome to @M's town, traveler.\\nCan you believe this town was\\nburied underground until recently?",
+   "new": "Welcome to @M's town, traveler.\\nIt was buried till lately-can you\\nbelieve it?",
+   "round": 2
+  },
+  "u_992110f4d455": {
+   "old": "Come to think of it, they say Sealand has\\na land ringed by mountains, like the\\ndesert near town.\\n{1E}I hear there's some kind of shrine\\nor something tied to the Monbit\\nthere.",
+   "new": "Come to think of it, Sealand has a\\nmountain-ringed land like the desert\\nby town, they say.\\n{1E}I hear some kind of shrine's\\ntied to the Monbit there.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

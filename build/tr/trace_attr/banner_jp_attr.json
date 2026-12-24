@@ -1,0 +1,129 @@
+{
+ "blocks": [
+  {
+   "bank": 128,
+   "chain": [],
+   "count": 16,
+   "first_seq": 14561,
+   "hi": 279,
+   "key": [
+    "word",
+    "80:5B63"
+   ],
+   "kind": "word",
+   "last_seq": 15333,
+   "lo": 264,
+   "mpr": [
+    "FF",
+    "F8",
+    "80",
+    "81",
+    "82",
+    "83",
+    "86",
+    "00"
+   ],
+   "pc": 23395,
+   "routine": null,
+   "shape": "fill",
+   "values": 1
+  },
+  {
+   "bank": 128,
+   "chain": [
+    "80:4456",
+    "80:5C99"
+   ],
+   "count": 16,
+   "first_seq": 125517,
+   "hi": 279,
+   "key": [
+    "word",
+    "4250"
+   ],
+   "kind": "word",
+   "last_seq": 125742,
+   "lo": 264,
+   "mpr": [
+    "FF",
+    "F8",
+    "80",
+    "81",
+    "82",
+    "85",
+    "86",
+    "00"
+   ],
+   "pc": 17021,
+   "routine": "4250",
+   "shape": "copy/stamp",
+   "values": 15
+  }
+ ],
+ "boundary": {
+  "vce-color": 160056,
+  "vce-nonblack": 160056
+ },
+ "first": {
+  "bank": 128,
+  "chain": [],
+  "cycles": 961921479,
+  "kind": "word",
+  "mpr": [
+   "FF",
+   "F8",
+   "80",
+   "81",
+   "82",
+   "83",
+   "86",
+   "00"
+  ],
+  "pc": 23395,
+  "pc_seq": 14560,
+  "routine": null,
+  "seq": 14561,
+  "value": 0,
+  "vdc": "VDC1",
+  "vram": 264
+ },
+ "in_range": 32,
+ "last": {
+  "bank": 128,
+  "chain": [
+   "80:4456",
+   "80:5C99"
+  ],
+  "cycles": 963445278,
+  "kind": "word",
+  "mpr": [
+   "FF",
+   "F8",
+   "80",
+   "81",
+   "82",
+   "85",
+   "86",
+   "00"
+  ],
+  "pc": 17021,
+  "pc_seq": 125741,
+  "routine": "4250",
+  "seq": 125742,
+  "value": 422,
+  "vdc": "VDC1",
+  "vram": 279
+ },
+ "last_seq": 356729,
+ "lines": 356730,
+ "per_pc": {
+  "80:427D": 16,
+  "80:5B63": 16
+ },
+ "ranges": [
+  "0108-0117",
+  "19B0-1A4F"
+ ],
+ "trace": "build/scratch/gg_runs/name_banner_attr_20261208_115007/name_banner_attr.txt",
+ "vram_writes_total": 5141
+}

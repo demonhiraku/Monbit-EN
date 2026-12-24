@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw044_b031_bank_024",
+ "source_batch": "b031_bank_024",
+ "scene": "bank_024",
+ "names": "オンアダ = Onada; エルパ = Elpa",
+ "fingerprint": "c60c0073912fbbb3",
+ "rows": [
+  {
+   "unit_id": "u_6f84bfbd29ea",
+   "class": "dialogue",
+   "jp": "なだれに\\n{1A}注意してくんなーっ{1B}\\n{1A}",
+   "jp_show": "なだれに\\n 注意してくんなーっ \\n",
+   "old_en": "Watch out for avalanches, y'hear!",
+   "constraints": "max_slot=20;lines<=1",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "21",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a3aaa709729d",
+   "class": "dialogue",
+   "jp": "たっしゃでなー\\n{1A}あーばよっと{1B}\\n{1A}",
+   "jp_show": "たっしゃでなー\\n あーばよっと \\n",
+   "old_en": "Stay well, now! \\n Bye-bye!",
+   "constraints": "max_slot=18;lines<=1",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "19",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "94",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_88d74b9bd219",
+   "class": "markerless-plain",
+   "jp": "なんと…\\nなだれが{1A}おきてしまった",
+   "jp_show": "なんと…\\nなだれが おきてしまった",
+   "old_en": "Oh no... \\n An avalanche has struck!",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "22",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  },
+  {
+   "unit_id": "u_c8b6d4ed746e",
+   "class": "record",
+   "jp": "＠·10·は\\nようすをみている{1B}",
+   "jp_show": "@[10]は\\nようすをみている",
+   "old_en": "@[10] is watching the situation.",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "20",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  }
+ ]
+}

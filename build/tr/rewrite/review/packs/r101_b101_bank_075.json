@@ -1,0 +1,34 @@
+{
+ "batch_id": "r101_b101_bank_075",
+ "names": "ゴーザミック = Gozamic; 神火のランプ = Holy Fire Lamp (short: Holy Lamp); マランゼ = Maranze; ターラ = Tara",
+ "rows": [
+  {
+   "unit_id": "u_7af4d614d862",
+   "class": "dialogue",
+   "jp": "おっ{1B}{1A}神火のランプを…{1B}\\n{1A}なんと{1A}うわさのゴーザミックを\\n{1A}倒したと{1A}言われるのか{1B}？",
+   "jp_show": "おっ 神火のランプを… \\n なんと うわさのゴーザミックを\\n 倒したと 言われるのか ？",
+   "en": "Oh! The Holy Fire Lamp...\\nYou mean you defeated the rumored Gozamic?"
+  },
+  {
+   "unit_id": "u_c233bdddeb38",
+   "class": "dialogue",
+   "jp": "これはすごい{1B}{1B}\\n{1A}たのもしい方が{1A}来られたものだ\\n{1A}さあ{1A}お通りください{1B}",
+   "jp_show": "これはすごい \\n たのもしい方が 来られたものだ\\n さあ お通りください",
+   "en": "Amazing! A most reliable one has come.\\nNow, please come in."
+  },
+  {
+   "unit_id": "u_fcc937cb3180",
+   "class": "dialogue",
+   "jp": "ごきげんよう{1B}\\n{1A}いつでも{1A}ターラの村へ\\n{1A}いらしてください",
+   "jp_show": "ごきげんよう \\n いつでも ターラの村へ\\n いらしてください",
+   "en": "Good day. Please visit Tara Village anytime."
+  },
+  {
+   "unit_id": "u_ee554491d2a3",
+   "class": "dialogue",
+   "jp": "む？{1A}見なれぬ奴{1B}\\n{1A}マランゼの村の{1A}西の塔の魔物\\n{1A}ゴーザミックの仲間か{1B}？\\n{1E}ちがうのであれば…\\n{1A}どうだ{1A}証拠に{1A}神火のランプを\\n{1A}持ってきて{1A}見せてみろ{1B}\\n{1E}でなければ\\n{1A}ターラの村へ\\n{1A}入れるわけにはいかん{1B}{1B}",
+   "jp_show": "む？ 見なれぬ奴 \\n マランゼの村の 西の塔の魔物\\n ゴーザミックの仲間か ？\\n{1E}ちがうのであれば…\\n どうだ 証拠に 神火のランプを\\n 持ってきて 見せてみろ \\n{1E}でなければ\\n ターラの村へ\\n 入れるわけにはいかん",
+   "en": "Hm? You're a stranger.\\nAre you with Gozamic, the monster in Maranze Village's west tower?\\n{1E}If not... prove it. Bring me the Holy Fire Lamp to see.\\n{1E}Otherwise, you can't enter Tara Village."
+  }
+ ]
+}

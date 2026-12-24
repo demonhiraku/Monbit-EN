@@ -1,0 +1,132 @@
+{
+ "batch_id": "r076_b076_bank_058",
+ "names": "カリアランド = Karialand; マグーダ = Maguda; 邪王レッダ = Redda; 石像 = Stone Idol (short: Idol); トビー = Toby; カバロ = Kabaro",
+ "rows": [
+  {
+   "unit_id": "u_5b67ec9bfc1f",
+   "class": "dialogue",
+   "jp": "グオッ{1B}{1A}誰だあ{1A}おまえは？\\n{1A}おれの奪った{1A}石像を取りに来たか\\n{1A}グオッホッホ{1B}{1A}ちょうどいい…",
+   "jp_show": "グオッ 誰だあ おまえは？\\n おれの奪った 石像を取りに来たか\\n グオッホッホ ちょうどいい…",
+   "en": "Guoh! Who are you? After the Stone Idol I stole? Guohohoho, just in time..."
+  },
+  {
+   "unit_id": "u_5e95e582bd30",
+   "class": "dialogue",
+   "jp": "ここにいる男といっしょに\\n{1A}溶岩の池に{1A}たたき落してやるぜ{1B}\\n{1A}グオッホッホッ{1B}",
+   "jp_show": "ここにいる男といっしょに\\n 溶岩の池に たたき落してやるぜ \\n グオッホッホッ",
+   "en": "I'll knock you and the man here into the lava pool! Guohohoho!"
+  },
+  {
+   "unit_id": "u_1e2a480fdd72",
+   "class": "dialogue",
+   "jp": "はっ{1A}はっ{1A}はぁ…{1A}ふうーっ\\n{1A}ど{1A}どうも{1A}どうも…\\n{1A}",
+   "jp_show": "はっ はっ はぁ… ふうーっ\\n ど どうも どうも…\\n",
+   "en": "Hah, hah, haa... phew... Th-thanks a lot..."
+  },
+  {
+   "unit_id": "u_550f40e9d44a",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}もう少しで{1A}溶岩の池の中へ\\n{1A}落されるところでした{1B}",
+   "jp_show": "ありがとう ございました \\n もう少しで 溶岩の池の中へ\\n 落されるところでした",
+   "en": "Thank you so much. A moment more and I'd have fallen into the lava pool."
+  },
+  {
+   "unit_id": "u_26918c906672",
+   "class": "dialogue",
+   "jp": "私{1A}カバロの村の者で\\n{1A}れん金術師の{1A}トビーといいます\\n{1A}",
+   "jp_show": "私 カバロの村の者で\\n れん金術師の トビーといいます\\n",
+   "en": "I'm from Kabaro village. I am Toby, an alchemist."
+  },
+  {
+   "unit_id": "u_577acdea8ae3",
+   "class": "dialogue",
+   "jp": "見てこられたと{1A}思いますが\\n{1A}このカリアランドは{1A}火山と溶岩で\\n{1A}とても{1A}ひどいありさまです",
+   "jp_show": "見てこられたと 思いますが\\n このカリアランドは 火山と溶岩で\\n とても ひどいありさまです",
+   "en": "As you have seen, Karialand is in a terrible state, with volcanoes and lava."
+  },
+  {
+   "unit_id": "u_40a4e472fe78",
+   "class": "dialogue",
+   "jp": "こうなりましたのも\\n{1A}邪悪の者{1A}邪王レッダの\\n{1A}しわざなのです",
+   "jp_show": "こうなりましたのも\\n 邪悪の者 邪王レッダの\\n しわざなのです",
+   "en": "This was all the doing of the evil one, Evil King Redda."
+  },
+  {
+   "unit_id": "u_a7bae7d07ef7",
+   "class": "dialogue",
+   "jp": "奴らは{1A}自分たちの\\n{1A}住みよい大陸にしようと\\n{1A}緑の大地を{1A}奪ったのです{1B}",
+   "jp_show": "奴らは 自分たちの\\n 住みよい大陸にしようと\\n 緑の大地を 奪ったのです",
+   "en": "They stole the green land to make a continent they could live in easily."
+  },
+  {
+   "unit_id": "u_08c6059de34c",
+   "class": "dialogue",
+   "jp": "私は{1A}流れ出す溶岩だけでも\\n{1A}くい止めようと{1A}溶岩を固める\\n{1A}薬を{1A}作ろうとしたのですが…",
+   "jp_show": "私は 流れ出す溶岩だけでも\\n くい止めようと 溶岩を固める\\n 薬を 作ろうとしたのですが…",
+   "en": "I tried to make a medicine to harden the lava, to at least stop the lava flowing out, but..."
+  },
+  {
+   "unit_id": "u_ff049a5d288d",
+   "class": "dialogue",
+   "jp": "邪王レッダの部下\\n{1A}マグーダに{1A}捕えられて…\\n{1A}ほんとに{1A}助かりました{1B}",
+   "jp_show": "邪王レッダの部下\\n マグーダに 捕えられて…\\n ほんとに 助かりました",
+   "en": "I was captured by Maguda, one of Evil King Redda's underlings... I'm truly saved."
+  },
+  {
+   "unit_id": "u_7ae14e76dbf8",
+   "class": "dialogue",
+   "jp": "私も{1A}少しは\\n{1A}腕に{1A}覚えがあります\\n{1A}どうか{1A}仲間にしてください{1B}",
+   "jp_show": "私も 少しは\\n 腕に 覚えがあります\\n どうか 仲間にしてください",
+   "en": "I have some skill of my own. Please let me join your party."
+  },
+  {
+   "unit_id": "u_d798b2520b95",
+   "class": "dialogue",
+   "jp": "自分たちの住む{1A}この大陸を\\n{1A}奴らの自由に{1A}させておくなど\\n{1A}がまんがなりません{1B}",
+   "jp_show": "自分たちの住む この大陸を\\n 奴らの自由に させておくなど\\n がまんがなりません",
+   "en": "I can't stand by while they do as they please with the continent we live on."
+  },
+  {
+   "unit_id": "u_f8a91f503ab3",
+   "class": "dialogue",
+   "jp": "そこの宝箱には{1A}マグーダの奪った\\n{1A}大陸の{1A}守り神の石像があるはず\\n{1A}まずは{1A}それを持ってほこらへ…",
+   "jp_show": "そこの宝箱には マグーダの奪った\\n 大陸の 守り神の石像があるはず\\n まずは それを持ってほこらへ…",
+   "en": "In that treasure chest there should be the Stone Idol of the continent's guardian deity, which Maguda stole. First, take it to the shrine..."
+  },
+  {
+   "unit_id": "u_030d5f0a74b4",
+   "class": "dialogue",
+   "jp": "ほこらに{1A}石像を安置すれば\\n{1A}失なわれた緑も\\n{1A}よみがえって{1A}まいりましょう",
+   "jp_show": "ほこらに 石像を安置すれば\\n 失なわれた緑も\\n よみがえって まいりましょう",
+   "en": "If we enshrine the Stone Idol in the shrine, the lost greenery should be restored as well."
+  },
+  {
+   "unit_id": "u_045de37b507d",
+   "class": "dialogue",
+   "jp": "そして{1A}邪王レッダを倒し\\n{1A}カリアランドを{1A}救わなければ…\\n{1A}さあ{1A}いっしょに行きましょう{1B}",
+   "jp_show": "そして 邪王レッダを倒し\\n カリアランドを 救わなければ…\\n さあ いっしょに行きましょう",
+   "en": "And we must defeat Evil King Redda and save Karialand... Come, let us go together."
+  },
+  {
+   "unit_id": "u_82bb73f06bf1",
+   "class": "markerless-plain",
+   "jp": "れん金術師のトビーが\\n旅の仲間に{1A}加わった",
+   "jp_show": "れん金術師のトビーが\\n旅の仲間に 加わった",
+   "en": "Toby the alchemist joined the party."
+  },
+  {
+   "unit_id": "u_6376320ed4ad",
+   "class": "dialogue",
+   "jp": "や{1A}やめてくれー{1B}\\n{1A}たっ{1A}たすけてくれー{1B}",
+   "jp_show": "や やめてくれー \\n たっ たすけてくれー",
+   "en": "S-stop it! H-help me!"
+  },
+  {
+   "unit_id": "u_2d262489d20f",
+   "class": "record",
+   "jp": "＠·10·は\\n魔法を{1A}封じられている{1B}",
+   "jp_show": "@[10]は\\n魔法を 封じられている",
+   "en": "@[10]'s magic is sealed."
+  }
+ ]
+}

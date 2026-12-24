@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw377_b218_bank_078",
+ "source_batch": "b218_bank_078",
+ "scene": "bank_078",
+ "names": "ナップル弾 = Napple Bomb (short: Napple)",
+ "fingerprint": "84be041347591574",
+ "rows": [
+  {
+   "unit_id": "u_412cde2f733e",
+   "class": "record",
+   "jp": "＠·10·は\\nナップル弾を{1A}投げた{1B}",
+   "jp_show": "@[10]は\\nナップル弾を 投げた",
+   "old_en": "@[10] threw a Napple Bomb.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "19",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  }
+ ]
+}

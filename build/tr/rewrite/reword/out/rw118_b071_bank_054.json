@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw118_b071_bank_054",
+ "fingerprint": "5f52ad104ba9d75f",
+ "units": {
+  "u_dc9b1e6efcc8": {
+   "old": "Whoa, this one's sick!\\n It can't stay in a place like this.\\n Let's take it to the chief's house.",
+   "new": "Whoa, this one's sick!\\n It can't stay here.\\n Let's take it to the chief's house.",
+   "round": 1
+  },
+  "u_31648cd1a6f6": {
+   "old": "Th-that's amazing!\\n But you know, something seems off...",
+   "new": "Wow, that's wild!\\n But it feels odd...",
+   "round": 2
+  },
+  "u_b57b42d47cf3": {
+   "old": "Hey, are you traveling?\\n You're brave.\\n So, how are things outside...?",
+   "new": "Hi, are you traveling?\\n You're brave.\\n So, what's it like out there...?",
+   "round": 2
+  },
+  "u_4d0a943c48b2": {
+   "old": "Oh, oh, you've got a dragon with you!",
+   "new": "Hey, you brought a dragon!",
+   "round": 2
+  },
+  "u_7b2fb9578042": {
+   "old": "The evil one prowls outside the gate.\\n Sorry, but to protect the village,\\n I cannot open the gate.",
+   "new": "An evil one roams outside the gate.\\n Sorry, but to guard the village,\\n I can't open it.",
+   "round": 2
+  },
+  "u_a6ac3a0c1aae": {
+   "old": "North of the village, past the Poison Swamp Island,\\n go further east along the river,\\n and you'll find Yamp's village.",
+   "new": "North of town, past Poison Swamp Isle,\\neast up the river is Yamp's village.",
+   "round": 2
+  },
+  "u_d9784548d501": {
+   "old": "Traveling isn't easy, is it.\\n Especially with the world in this state.\\n Who knows what will happen...",
+   "new": "Travel isn't easy, huh?\\nWith the world as it is,\\nwho knows what's to come...",
+   "round": 2
+  },
+  "u_35086d0d6fe3": {
+   "old": "I am Tomohon, a humble one.\\n Gheel beat me in the last battle.\\n A defeated warrior, so to speak. Ha ha ha.\\n{1E}Eh? You're going to the Poison Island [11] alone...\\n That's a terrible thing, it is.\\n Who knows what monsters you'll meet on the way.\\n{1E}But if it's for the dragon's sake,\\n I suppose I must open the gate.\\n Hmm...\\n{1E}Well then, this humble one will lend a hand.\\n We help each other in times of trouble.\\n Shall we be off, then... Ha ha ha ha.",
+   "new": "I'm Tomohon, a humble one.\\nGheel beat me last fight.\\nA fallen warrior, so to say. Ha ha ha.\\n{1E}Eh? You go to Poison Island [11] alone...\\nThat is awful indeed.\\nWhat monsters await on the way?\\n{1E}But for the dragon's sake,\\nthe gate must be opened.\\nHmm...\\n{1E}Well, I'll help.\\nWe help each other in need.\\nShall we go... Ha ha ha ha.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

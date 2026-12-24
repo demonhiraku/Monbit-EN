@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw231_b134_bank_106",
+ "fingerprint": "9f34a0cb17cf56be",
+ "units": {
+  "u_04918331def4": {
+   "old": "Another child has vanished? We... we truly\\ndon't know what to do... ahh...\\n{1E}Eh? You say you could see what became\\nof the children...?\\n{1E}Th-then, do you think you could bring\\nthe children back to the village?\\n{1E}Please, I beg you. Could you look into\\nwhere they went? I ask on behalf of\\nthe whole village.",
+   "new": "Another child has vanished? We... we truly\\ndon't know what to do... ahh...\\n{1E}Eh? You say you could see what became\\nof the children...?\\n{1E}Th-then, do you think you could bring\\nthe children back to the village?\\n{1E}Please, I beg you. Could you look into\\nwhere they went? I ask for the whole\\nvillage.",
+   "round": 1
+  },
+  "u_3f2dd30ee2c1": {
+   "old": "To think we would have become\\nthe evil one... What a terrible\\nplace that was.",
+   "new": "To think we'd become\\nthe evil one... What a\\nterrible place that was.",
+   "round": 2
+  },
+  "u_560d81d50bc5": {
+   "old": "The elder was saying something about\\nthe village incident... Did you not meet him?\\n{1E}He said he was going to step outside\\nfor a bit and went out, so I think\\nhe's out there.",
+   "new": "The elder mentioned something about\\nthe village incident... Didn't you see him?\\n{1E}He said he'd go out a bit and left,\\nso I think he's outside now.",
+   "round": 2
+  },
+  "u_4ab103be369c": {
+   "old": "If you go east across the sea,\\nthey say you can reach\\na continent called Karialand.",
+   "new": "East by sea, they say, is\\na continent named Karialand.",
+   "round": 2
+  },
+  "u_b571328fbb5c": {
+   "old": "Sniffle, sniffle...\\nYou know, all my friends went\\nsomewhere... sniffle.",
+   "new": "Sniff sniff...\\nY'know, all my friends went\\naway... sniff.",
+   "round": 2
+  },
+  "u_4aeca4305925": {
+   "old": "What's this? You, off on a carefree trip\\nwhile something terrible is happening\\nin our village?",
+   "new": "What? You're traveling so carefree\\nwhile our village faces a crisis?",
+   "round": 2
+  },
+  "u_c6d572bc6a03": {
+   "old": "Heh heh, my child came home too.\\nI said some awful things before...\\nI'm so ashamed. Sorry about that...",
+   "new": "Heh heh, my kid's back too.\\nI said bad things before.\\nI'm so ashamed... I'm sorry...",
+   "round": 2
+  },
+  "u_fb186271cae7": {
+   "old": "Huh? Wh-what happened?\\nMy body wouldn't move and my head was fuzzy,\\nand I couldn't make sense of anything... Oh, my...",
+   "new": "Huh? W-what happened?\\nI froze. My head was hazy,\\nNothing made sense, oh my...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw111_b068_bank_053",
+ "source_batch": "b068_bank_053",
+ "scene": "bank_053",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; ハレツキノコ = Burst Shroom (short: BurstShroom); 石像 = Stone Idol (short: Idol); トビー = Toby; リスカ = Riska; トルポノ = Torpono; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "9a6d5c3a39d92a9e",
+ "rows": [
+  {
+   "unit_id": "u_2eb936f84681",
+   "class": "dialogue",
+   "jp": "トルポノの町に{1A}ようこそ{1B}\\n{1A}東には{1A}ハレツキノコで有名な\\n{1A}リスカの村があるのよ",
+   "jp_show": "トルポノの町に ようこそ \\n 東には ハレツキノコで有名な\\n リスカの村があるのよ",
+   "old_en": "Welcome to Torpono Town. To the east is Riska Village, famous for Burst Shroom.",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "53",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e469e767b38f",
+   "class": "dialogue",
+   "jp": "邪王レッダを{1A}倒したあの方も\\n{1A}あなたのように{1A}耳が長かったわ\\n{1A}伝説の{1A}モンビット族のように",
+   "jp_show": "邪王レッダを 倒したあの方も\\n あなたのように 耳が長かったわ\\n 伝説の モンビット族のように",
+   "old_en": "The one who defeated Evil King Redda had long ears like yours, just like the legendary Monbit.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "64",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_393086db0085",
+   "class": "dialogue",
+   "jp": "石像を取り戻してくださり\\n{1A}邪王レッダを{1A}倒されたのも\\n{1A}あなた方でしたのね{1B}",
+   "jp_show": "石像を取り戻してくださり\\n 邪王レッダを 倒されたのも\\n あなた方でしたのね",
+   "old_en": "So you're the ones who got the Stone Idol back and defeated Evil King Redda.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "51",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_750f779898c5",
+   "class": "dialogue",
+   "jp": "どなたか{1A}守り神の石像を\\n{1A}取り戻して{1A}くださったのね{1B}\\n{1A}町は炎で{1A}全滅するところでした",
+   "jp_show": "どなたか 守り神の石像を\\n 取り戻して くださったのね \\n 町は炎で 全滅するところでした",
+   "old_en": "Someone got the guardian Stone Idol back, did they? The town was about to be wiped out by fire.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "62",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6cacc8761b0d",
+   "class": "dialogue",
+   "jp": "あなたは{1A}勇気がありますな\\n{1A}化け物のうろつく中を\\n{1A}旅を{1A}なされているのだから",
+   "jp_show": "あなたは 勇気がありますな\\n 化け物のうろつく中を\\n 旅を なされているのだから",
+   "old_en": "You have courage, traveling about with monsters roaming around like this.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "47",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a0f6ee710440",
+   "class": "dialogue",
+   "jp": "あんた達が{1A}来てくれなかったら\\n{1A}この町は{1A}いやカリアランドは\\n{1A}どうなっていたか…ありがとう{1B}",
+   "jp_show": "あんた達が 来てくれなかったら\\n この町は いやカリアランドは\\n どうなっていたか…ありがとう",
+   "old_en": "If you all hadn't come, what would have become of this town... no, of Karialand? Thank you.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "59",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0c8cba98dd04",
+   "class": "dialogue",
+   "jp": "あんたが{1A}トビーさんを\\n{1A}助けてくれた人かい？\\n{1A}噂どおりの{1A}立派な人だねえ",
+   "jp_show": "あんたが トビーさんを\\n 助けてくれた人かい？\\n 噂どおりの 立派な人だねえ",
+   "old_en": "Are you the one who saved Toby? You're as fine a person as the rumors say.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "48",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_765cd8c1e93d",
+   "class": "dialogue",
+   "jp": "れん金術師のトビーさんかい？\\n{1A}この上の家に{1A}いると思うぜ{1B}\\n{1A}何か{1A}作ってるようだったな",
+   "jp_show": "れん金術師のトビーさんかい？\\n この上の家に いると思うぜ \\n 何か 作ってるようだったな",
+   "old_en": "The alchemist Toby? I think he's in the house above here. Seemed to be making something.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "57",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  }
+ ]
+}

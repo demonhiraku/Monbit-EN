@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw044_b031_bank_024",
+ "fingerprint": "c60c0073912fbbb3",
+ "units": {
+  "u_6f84bfbd29ea": {
+   "old": "Watch out for avalanches, y'hear!",
+   "new": "Beware avalanches, y'hear!",
+   "round": 1
+  },
+  "u_a3aaa709729d": {
+   "old": "Stay well, now! \\n Bye-bye!",
+   "new": "Stay well, now! \\n Bye!",
+   "round": 1
+  },
+  "u_88d74b9bd219": {
+   "old": "Oh no... \\n An avalanche has struck!",
+   "new": "Oh no... \\n An avalanche hit!",
+   "round": 1
+  },
+  "u_c8b6d4ed746e": {
+   "old": "@[10] is watching the situation.",
+   "new": "@[10] watches the scene.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

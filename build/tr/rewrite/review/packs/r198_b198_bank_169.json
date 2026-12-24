@@ -1,0 +1,97 @@
+{
+ "batch_id": "r198_b198_bank_169",
+ "names": "邪帝ギール = Gheel; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_d97fe805faf1",
+   "class": "dialogue",
+   "jp": "私は{1A}先祖代々{1A}この城に住む者\\n{1A}人々に{1A}憎まれるようなことは\\n{1A}これっぽっちも{1A}ございませんわ\\n{1E}そんなことは{1A}気にせずに\\n{1A}せっかく{1A}いらしたんですもの\\n{1A}遊んでいって{1A}くださいな\\n{1E}あちらの部屋に\\n{1A}お食事も{1A}用意してございます\\n{1A}旅の話でも{1A}聞かせてください\\n{1E}近所の村の男たちも{1A}遊びに来て\\n{1A}すっかり{1A}ここが\\n{1A}気に入ったようですのよ\\n{1E}さあ{1A}さあ\\n{1A}えんりょ{1A}なさらずに\\n{1A}あちらの部屋へ…",
+   "jp_show": "私は 先祖代々 この城に住む者\\n 人々に 憎まれるようなことは\\n これっぽっちも ございませんわ\\n{1E}そんなことは 気にせずに\\n せっかく いらしたんですもの\\n 遊んでいって くださいな\\n{1E}あちらの部屋に\\n お食事も 用意してございます\\n 旅の話でも 聞かせてください\\n{1E}近所の村の男たちも 遊びに来て\\n すっかり ここが\\n 気に入ったようですのよ\\n{1E}さあ さあ\\n えんりょ なさらずに\\n あちらの部屋へ…",
+   "en": "We've lived in this castle for generations.\\nI've done nothing at all\\nthat people would hate.\\n{1E}Never mind that.\\nSince you came so far,\\nplease enjoy your stay.\\n{1E}In that room,\\na meal awaits you too.\\nTell me of your travels.\\n{1E}Men from the nearby village come to play too,\\nand seem quite\\nfond of this place.\\n{1E}Come, come,\\ndon't hold back.\\nTo that room over there..."
+  },
+  {
+   "unit_id": "u_aa2857f2795c",
+   "class": "dialogue",
+   "jp": "それが証拠に{1A}おまえの父\\n{1A}大神官は……\\n{1A}ふはは{1A}ふははははははっ",
+   "jp_show": "それが証拠に おまえの父\\n 大神官は……\\n ふはは ふははははははっ",
+   "en": "As proof, your father,\\n the Great Priest...\\n Fuhaha, fuhahahahahaha!"
+  },
+  {
+   "unit_id": "u_800ced04f2b8",
+   "class": "dialogue",
+   "jp": "あてにもならぬ{1A}ドラゴンなど\\n{1A}野に放ち{1A}もちっと剣に\\n{1A}みがきをかけたがよいぞ{1A}ふふふ",
+   "jp_show": "あてにもならぬ ドラゴンなど\\n 野に放ち もちっと剣に\\n みがきをかけたがよいぞ ふふふ",
+   "en": "A useless dragon like that--\\n let it loose in the wild and\\n sharpen your sword more, hmm? Fufufu."
+  },
+  {
+   "unit_id": "u_2c9cd107b70b",
+   "class": "dialogue",
+   "jp": "まあ{1A}よいわ\\n{1A}私は{1A}おまえたちを\\n{1A}ここで{1A}待つことにしよう",
+   "jp_show": "まあ よいわ\\n 私は おまえたちを\\n ここで 待つことにしよう",
+   "en": "Well, fine.\\n I'll wait for you\\n right here."
+  },
+  {
+   "unit_id": "u_c1c6a66672aa",
+   "class": "dialogue",
+   "jp": "決して{1A}臆して{1A}逃げるでないぞ{1B}\\n{1A}必ず{1A}この邪帝ギールの元へ\\n{1A}来るのだぞ{1B}{1A}はは…ははははは…",
+   "jp_show": "決して 臆して 逃げるでないぞ \\n 必ず この邪帝ギールの元へ\\n 来るのだぞ はは…ははははは…",
+   "en": "Don't cower and flee.\\nYou must come to me, Evil Emperor Gheel,\\nfor sure. Haha...hahahaha..."
+  },
+  {
+   "unit_id": "u_906adb3ec668",
+   "class": "dialogue",
+   "jp": "ふうむ…\\n{1A}来たか{1A}ここまで…\\n{1A}恐れを知らぬ{1A}者たちよな",
+   "jp_show": "ふうむ…\\n 来たか ここまで…\\n 恐れを知らぬ 者たちよな",
+   "en": "Hmm...\\n You came this far...\\n You fear nothing, don't you?"
+  },
+  {
+   "unit_id": "u_a6ec85bcd1bd",
+   "class": "dialogue",
+   "jp": "このギール\\n{1A}なかなかに{1A}感心させられたぞ\\n{1A}だがな…",
+   "jp_show": "このギール\\n なかなかに 感心させられたぞ\\n だがな…",
+   "en": "This Gheel\\n is quite impressed.\\n But, well..."
+  },
+  {
+   "unit_id": "u_9b55ed8d8862",
+   "class": "dialogue",
+   "jp": "おまえたち\\n{1A}·15·人の邪王を{1A}倒したとて\\n{1A}いい気に{1A}なるではないぞ",
+   "jp_show": "おまえたち\\n [15]人の邪王を 倒したとて\\n いい気に なるではないぞ",
+   "en": "Don't get cocky\\n just because you beat\\n [15] Evil Kings."
+  },
+  {
+   "unit_id": "u_36c183ad6c8a",
+   "class": "dialogue",
+   "jp": "私は{1A}はなから\\n{1A}あ奴らなど{1A}あてにはしとらん\\n{1A}私の信ずるものは…",
+   "jp_show": "私は はなから\\n あ奴らなど あてにはしとらん\\n 私の信ずるものは…",
+   "en": "From the start, I\\n never relied on them.\\n What I believe in is..."
+  },
+  {
+   "unit_id": "u_0fd43a82420a",
+   "class": "dialogue",
+   "jp": "力よ{1B}{1A}このギール自身の持つ\\n{1A}天に流れし{1A}妖星ギールより得た\\n{1A}偉大なる{1A}邪悪のパワーよ{1B}{1B}",
+   "jp_show": "力よ このギール自身の持つ\\n 天に流れし 妖星ギールより得た\\n 偉大なる 邪悪のパワーよ",
+   "en": "Power! The mighty evil power\\n Gheel himself bears, drawn\\n from comet Gheel in the sky!"
+  },
+  {
+   "unit_id": "u_b74b799b9549",
+   "class": "dialogue",
+   "jp": "この力こそが{1A}邪悪の軍団を生み\\n{1A}モンビット族を滅ぼし{1A}そして\\n{1A}世界を屈服させたる{1A}源よ{1B}",
+   "jp_show": "この力こそが 邪悪の軍団を生み\\n モンビット族を滅ぼし そして\\n 世界を屈服させたる 源よ",
+   "en": "This power is the source that birthed the army of evil,\\n destroyed the Monbit tribe, and\\n brought the world to its knees."
+  },
+  {
+   "unit_id": "u_ed879d1c2568",
+   "class": "dialogue",
+   "jp": "ドラゴンを{1A}育てあげようと\\n{1A}進化させようとも\\n{1A}私の力には{1A}決して及ばぬわ{1B}",
+   "jp_show": "ドラゴンを 育てあげようと\\n 進化させようとも\\n 私の力には 決して及ばぬわ",
+   "en": "Whether you raise dragons\\n or evolve them,\\n they can't match my power."
+  },
+  {
+   "unit_id": "u_db748383aed1",
+   "class": "record",
+   "jp": "＠·11·に\\nふりかかっていた\\n効力が消えた{1B}",
+   "jp_show": "@[11]に\\nふりかかっていた\\n効力が消えた",
+   "en": "The effect on @[11] wore off"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw355_b205_bank_184",
+ "source_batch": "b205_bank_184",
+ "scene": "bank_184",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; ドラズーガ = Drazga; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "12c7b3ec03fbbcfb",
+ "rows": [
+  {
+   "unit_id": "u_d8a12e913f9f",
+   "class": "dialogue",
+   "jp": "よくぞ{1A}我が元まで来た\\n{1A}モンビット族最後の{1A}大神官よ{1B}\\n{1A}そして王女よ{1A}ドラゴンよ{1B}\\n{1E}旅の行く先々にて{1A}人々を\\n{1A}苦しみより救い{1A}助けてきたこと\\n{1A}私には{1A}よくわかっている",
+   "jp_show": "よくぞ 我が元まで来た\\n モンビット族最後の 大神官よ \\n そして王女よ ドラゴンよ \\n{1E}旅の行く先々にて 人々を\\n 苦しみより救い 助けてきたこと\\n 私には よくわかっている",
+   "old_en": "You have come well to my side,\\n last Great Priest of the Monbit.\\n And Princess, and dragon.\\n{1E}I know well how, wherever your journey took you,\\n you saved people from suffering\\n and helped them.",
+   "constraints": "max_slot=109;lines<=6",
+   "fit": {
+    "src": "109",
+    "enc_bytes": "125",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=109;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_203ac21a2f88",
+   "class": "dialogue",
+   "jp": "傷つきし者よ{1B}\\n{1A}我が力にて{1A}治さん{1B}\\n{1A}再び{1A}力を与えん{1B}",
+   "jp_show": "傷つきし者よ \\n 我が力にて 治さん \\n 再び 力を与えん",
+   "old_en": "O wounded one,\\n I shall heal you with my power.\\n I shall grant you strength again.",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "52",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_616b77d7f624",
+   "class": "markerless-plain",
+   "jp": "＠Ｍの傷が{1A}いえた{1B}\\n＠Ｍの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Mの傷が いえた \\n@Mの体に\\n力が みなぎった",
+   "old_en": "@M's wounds have healed.\\nPower surges\\nthrough @M's body.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "42",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_c07868bd81c1",
+   "class": "markerless-plain",
+   "jp": "＠Ｑの傷が{1A}いえた{1B}\\n＠Ｑの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Qの傷が いえた \\n@Qの体に\\n力が みなぎった",
+   "old_en": "@Q's wounds have healed.\\nPower surges\\nthrough @Q's body.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "42",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_a2d36a99fdbc",
+   "class": "markerless-plain",
+   "jp": "＠Ｄの傷が{1A}いえた{1B}\\n＠Ｄの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Dの傷が いえた \\n@Dの体に\\n力が みなぎった",
+   "old_en": "@D's wounds have healed.\\nPower surges\\nthrough @D's body.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "42",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_4a3e4e2a112a",
+   "class": "dialogue",
+   "jp": "光も緑も{1A}清らかなる水も\\n{1A}暖かき大地も{1A}すべて世界には\\n{1A}欠かすことのできぬ{1A}大切なもの",
+   "jp_show": "光も緑も 清らかなる水も\\n 暖かき大地も すべて世界には\\n 欠かすことのできぬ 大切なもの",
+   "old_en": "Light, greenery, pure water,\\n and warm earth are all things\\n the world cannot do without, precious things.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "68",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7898f0927ff0",
+   "class": "dialogue",
+   "jp": "思いやりのある{1A}あたたかな心\\n{1A}信頼と友情{1A}そして愛と勇気\\n{1A}それも皆{1A}人々には{1A}大切なもの",
+   "jp_show": "思いやりのある あたたかな心\\n 信頼と友情 そして愛と勇気\\n それも皆 人々には 大切なもの",
+   "old_en": "A warm heart full of compassion,\\n trust and friendship, and love and courage,\\n all of these too are precious to people.",
+   "constraints": "max_slot=60;lines<=3",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "76",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6a51f46e5bc6",
+   "class": "dialogue",
+   "jp": "大切なものを汚し{1A}奪おうとする\\n{1A}邪悪の者らと{1A}よく戦い\\n{1A}取り戻してきてくれた",
+   "jp_show": "大切なものを汚し 奪おうとする\\n 邪悪の者らと よく戦い\\n 取り戻してきてくれた",
+   "old_en": "You fought well against the evil ones\\n who try to defile and steal what is precious,\\n and you won it back.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "65",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  }
+ ]
+}

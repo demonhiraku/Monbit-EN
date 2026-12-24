@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw311_b178_bank_126",
+ "fingerprint": "91d786e999d71dd7",
+ "units": {
+  "u_5c7882274213": {
+   "old": "As I thought, you must be @Q of the Monbit royal family.\\n{1E}The Monbit fought to the very end to protect peace. I cannot find the words...\\n{1E}This Ausland, too, has been reduced to this state you see before you, all because of Gheel.\\n{1E}What's more, our guardian Stone Idol has been stolen, the people's hearts are in utter turmoil, and everyone trembles with fear.\\n{1E}It was the work of the Spider, who nest in the caves of the northern mountains, that stole the Stone Idol.\\n{1E}If only we could somehow... Oh? Oh my? Could it be that what you carry there is...?\\n{1E}As expected of @Q! You possess a courage that one would never imagine from your gentle appearance.\\n{1E}Now then, there... place the Stone Idol upon that pedestal. I beg of you.",
+   "new": "As I thought, you must be @Q of the Monbit royal family.\\n{1E}The Monbit fought to the end to keep peace. I have no words...\\n{1E}This Ausland, too, is in this state you see, all because of Gheel.\\n{1E}Worse, our guardian Stone Idol was stolen, the people's hearts are in chaos, and all tremble in fear.\\n{1E}The Spider, nesting in caves of the northern mountains, stole the Stone Idol.\\n{1E}If only we could somehow... Oh? Oh my? Could what you carry there be...?\\n{1E}As expected of @Q! You have a courage one would never imagine from your gentle look.\\n{1E}Now, there... place the Stone Idol on that pedestal. I beg you.",
+   "round": 1
+  },
+  "u_0cd35cd7f045": {
+   "old": "Your father, the Great Priest, was a brave and resolute man.\\nIt truly is a bitter shame.",
+   "new": "Your father, the Great Priest, was a brave and resolute man.\\nWhat a bitter shame.",
+   "round": 1
+  },
+  "u_fb3b4a87671a": {
+   "old": "This Ausland, too, has been reduced to this state you see before you, all because of Gheel.",
+   "new": "This Ausland, too, is in this state you see, all due to Gheel.",
+   "round": 1
+  },
+  "u_14c12491c604": {
+   "old": "As I thought, you must be @Q of the Monbit royal family.\\n{1E}The Monbit fought to the very end to protect peace. I cannot find the words...\\n{1E}This Ausland, too, has been reduced to this state you see before you, all because of Gheel.\\n{1E}What's more, our guardian Stone Idol has been stolen, the people's hearts are in utter turmoil, and everyone trembles with fear.\\n{1E}It was the work of the Spider, who nest in the caves of the northern mountains, that stole the Stone Idol.\\n{1E}If only we could somehow take back the Stone Idol, and restore peace to the land and hope to people's hearts...",
+   "new": "As I thought, you must be @Q of the Monbit royal family.\\n{1E}The Monbit fought to the end to keep peace. I have no words...\\n{1E}This Ausland, too, is in this state you see, all because of Gheel.\\n{1E}Worse, our guardian Stone Idol was stolen, the people's hearts are in chaos, and all tremble in fear.\\n{1E}The Spider, nesting in caves of the northern mountains, stole the Stone Idol.\\n{1E}If only we could take it back and restore peace and hope...",
+   "round": 1
+  },
+  "u_4b1495092541": {
+   "old": "If only we could somehow take back the Stone Idol, and restore peace to the land and hope to people's hearts...",
+   "new": "If only we could retake the Idol\\nand restore peace on earth and hope\\nto human hearts...",
+   "round": 2
+  },
+  "u_61d45c6769eb": {
+   "old": "It was the work of the Spider, who nest in the caves of the northern mountains, that stole the Stone Idol.\\n{1E}If only we could somehow take back the Stone Idol, and restore peace to the land and hope to people's hearts...",
+   "new": "Spider took Idol in north mountain cave.{1E}I wish it back for peace and hope.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw232_b134_bank_106",
+ "source_batch": "b134_bank_106",
+ "scene": "bank_106",
+ "names": "カリアランド = Karialand; イムカ = Imuka; トーイ = Toi",
+ "fingerprint": "966661d2724e79e2",
+ "rows": [
+  {
+   "unit_id": "u_01179aa881c6",
+   "class": "dialogue",
+   "jp": "おまえ様が{1A}うちの孫を\\n{1A}助けてくださったのじゃね\\n{1A}なんと{1A}勇気のある方じゃ{1B}",
+   "jp_show": "おまえ様が うちの孫を\\n 助けてくださったのじゃね\\n なんと 勇気のある方じゃ",
+   "old_en": "So you're the one who saved\\nmy grandchild.\\nWhat a brave person you are.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "48",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_68638a89d004",
+   "class": "dialogue",
+   "jp": "孫は{1A}とても元気で\\n{1A}今{1A}となりで遊んでますじゃ\\n{1A}ありがとう{1A}ございました{1B}",
+   "jp_show": "孫は とても元気で\\n 今 となりで遊んでますじゃ\\n ありがとう ございました",
+   "old_en": "My grandchild is doing very well and is playing right beside me now. Thank you very much.",
+   "constraints": "max_slot=44;lines<=1",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "58",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=44;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c97ec01e18d8",
+   "class": "dialogue",
+   "jp": "どうしたことじゃ\\n{1A}どうしたことじゃ\\n{1A}孫が{1A}どこぞへ消えてしまった{1B}",
+   "jp_show": "どうしたことじゃ\\n どうしたことじゃ\\n 孫が どこぞへ消えてしまった",
+   "old_en": "What is going on? What is going on? My grandchild has vanished somewhere.",
+   "constraints": "max_slot=37;lines<=1",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "47",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=37;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5b41bf66aa51",
+   "class": "dialogue",
+   "jp": "子供たちを{1A}化け物から\\n{1A}助けてくださった方ですね\\n{1A}なんと{1A}お礼を言ってよいか{1B}",
+   "jp_show": "子供たちを 化け物から\\n 助けてくださった方ですね\\n なんと お礼を言ってよいか",
+   "old_en": "You're the one who saved the children\\nfrom the monsters, aren't you?\\nHow can I ever thank you enough?",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "64",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ca0db63b746b",
+   "class": "dialogue",
+   "jp": "心配だわ{1A}うちの子ときたら\\n{1A}止めるのもきかずに\\n{1A}また{1A}外へ遊びに出てしまって…",
+   "jp_show": "心配だわ うちの子ときたら\\n 止めるのもきかずに\\n また 外へ遊びに出てしまって…",
+   "old_en": "I'm so worried. That child of mine\\nwouldn't listen when I tried to stop them\\nand went out to play again...",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "68",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  }
+ ]
+}

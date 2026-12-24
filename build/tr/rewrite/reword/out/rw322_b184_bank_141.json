@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw322_b184_bank_141",
+ "fingerprint": "420f2451aab5b87d",
+ "units": {
+  "u_81ba8a20beba": {
+   "old": "With the Royal Seal, the seal on the sword God granted the Monbit will break.\\n{1E}That sword is the legendary Great Priest's Sword.\\nUse its power to strike down the Evil Emperor Gheel.",
+   "new": "With the Royal Seal, the seal on the sword God gave the Monbit breaks.\\n{1E}That sword is the legendary Great Priest's Sword.\\nUse its power to strike down Evil Emperor Gheel.",
+   "round": 1
+  },
+  "u_1524ff93cec5": {
+   "old": "Well, this shrine is where the treasured sword God granted the Monbit is kept.",
+   "new": "Well, this shrine keeps the treasured sword God granted the Monbit.",
+   "round": 1
+  },
+  "u_1a4e28efd5aa": {
+   "old": "When Gheel attacked, we took the King's command and have guarded it ever since.",
+   "new": "When Gheel attacked, we obeyed the King and have guarded it ever since.",
+   "round": 1
+  },
+  "u_2b9b44a31751": {
+   "old": "Gheel probably thinks it is just a decorative mark, but it is the key to breaking the seal below.",
+   "new": "Gheel likely thinks it is just a decorative mark, but it is the key to the seal below.",
+   "round": 1
+  },
+  "u_703b2ca229bd": {
+   "old": "It could not be taken from the castle, and that fiend the Evil Emperor Gheel carried it off.",
+   "new": "It couldn't leave the castle, and that fiend Evil Emperor Gheel took it away.",
+   "round": 2
+  },
+  "u_307061dc70a4": {
+   "old": "It seems @[10] can no longer carry anything, so I will give it to @[12] instead.",
+   "new": "@[10] can't carry things now, so I'll give it to @[12] instead.",
+   "round": 2
+  },
+  "u_4cd1eb049342": {
+   "old": "Then grasp the treasured sword and, with its power, strike down the army of evil.\\n{1E}That sword is the legendary Great Priest's Sword.",
+   "new": "Then take the treasured sword and use its power to crush the evil army.\\n{1E}That sword is the legendary Great Priest's Sword.",
+   "round": 2
+  },
+  "u_8951b2342855": {
+   "old": "Now go down these stairs and break the seal on the Great Priest's Sword with the Royal Seal.",
+   "new": "Now go down these stairs;\\nunseal Great Priest's Sword\\nwith RoySeal.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

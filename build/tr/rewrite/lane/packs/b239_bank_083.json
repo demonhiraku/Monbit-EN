@@ -1,0 +1,18 @@
+{
+ "batch_id": "b239_bank_083",
+ "scene": "bank_083",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_cf6ac8e64a10",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=14",
+   "jp": "＠·11·の\\n目が{1A}くらんだ{1B}",
+   "jp_show": "@[11]の\\n目が くらんだ",
+   "legacy_len": 24
+  }
+ ]
+}

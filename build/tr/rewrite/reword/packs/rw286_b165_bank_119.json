@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw286_b165_bank_119",
+ "source_batch": "b165_bank_119",
+ "scene": "bank_119",
+ "names": "オースランド = Ausland; 邪帝ギール = Gheel; クモ魔道 = Spider; オーロラの鏡 = Aurora Mirror (short: Aurora); ププ = Pupu; 精霊の水 = Spirit Water (short: SpritWtr); 石像 = Stone Idol (short: Idol); バニール = Banir; ベラン = Beran; ガスタ = Gasta; リントン = Linton; ナスト族 = Nast",
+ "fingerprint": "fca9093365bb8908",
+ "rows": [
+  {
+   "unit_id": "u_ff744af732c2",
+   "class": "dialogue",
+   "jp": "あたし{1A}こんな…こんな\\n{1A}邪帝ギールの支配する世界になんか\\n{1A}生まれなきゃ{1A}よかったわ{1B}",
+   "jp_show": "あたし こんな…こんな\\n 邪帝ギールの支配する世界になんか\\n 生まれなきゃ よかったわ",
+   "old_en": "I... I wish I hadn't been born\\n into a world ruled by\\n Evil Emperor Gheel like this.\\n",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "54",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "154",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_71212f8f6761",
+   "class": "dialogue",
+   "jp": "オースランドの\\n{1A}石像のほこらは{1A}山脈の向こう\\n{1A}森の湖の地に{1A}ありますわ",
+   "jp_show": "オースランドの\\n 石像のほこらは 山脈の向こう\\n 森の湖の地に ありますわ",
+   "old_en": "The shrine of the Stone Idol\\n in Ausland is beyond the mountains,\\n in the land of the forest lake.\\n",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "61",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3ccbc502c64e",
+   "class": "dialogue",
+   "jp": "ガスタの村じゃさ\\n{1A}化け物を{1A}ブタにしちゃったってさ\\n{1A}おっもしろいこと{1A}したよね{1B}",
+   "jp_show": "ガスタの村じゃさ\\n 化け物を ブタにしちゃったってさ\\n おっもしろいこと したよね",
+   "old_en": "In Gasta Village, they say\\n someone turned a monster into a pig.\\n What a funny thing to do.\\n",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "59",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2f22b4dcd28e",
+   "class": "dialogue",
+   "jp": "うちの村にはね\\n{1A}オーロラの鏡っていう\\n{1A}宝物が{1A}あるんだってさ\\n{1E}でも\\n{1A}女の人が{1A}持たなきゃ\\n{1A}宝の持ちぐされなんだって{1B}",
+   "jp_show": "うちの村にはね\\n オーロラの鏡っていう\\n 宝物が あるんだってさ\\n{1E}でも\\n 女の人が 持たなきゃ\\n 宝の持ちぐされなんだって",
+   "old_en": "In our village, they say\\n there's a treasure called\\n the Aurora Mirror.\\n{1E}But they say\\n if a woman doesn't hold it,\\n it's a waste of a treasure.\\n",
+   "constraints": "max_slot=72;lines<=1",
+   "fit": {
+    "src": "72",
+    "enc_bytes": "86",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=72;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_97ece5c5dae9",
+   "class": "dialogue",
+   "jp": "なんだか\\n{1A}ひどい{1A}悪夢を{1A}見てたようだ…\\n{1A}ああ{1A}やれやれだよ",
+   "jp_show": "なんだか\\n ひどい 悪夢を 見てたようだ…\\n ああ やれやれだよ",
+   "old_en": "It seems I was having\\n a terrible nightmare...\\n Ah, what a relief.\\n",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "42",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3b3b9481df42",
+   "class": "dialogue",
+   "jp": "そこの洞くつで\\n{1A}クモ魔道を{1A}倒されたのは\\n{1A}もしや{1A}旅の方では…？\\n{1E}うれしゅうございます\\n{1A}主人の…いや{1A}村の有志の者たちも\\n{1A}これで{1A}うかばれます…うううっ",
+   "jp_show": "そこの洞くつで\\n クモ魔道を 倒されたのは\\n もしや 旅の方では…？\\n{1E}うれしゅうございます\\n 主人の…いや 村の有志の者たちも\\n これで うかばれます…うううっ",
+   "old_en": "Was it you, traveler, who\\n defeated the Spider in that cave\\n over there...?\\n{1E}I am so glad.\\n My master... no, the village volunteers\\n can rest in peace now... ohhh.\\n",
+   "constraints": "max_slot=96;lines<=6",
+   "fit": {
+    "src": "96",
+    "enc_bytes": "103",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=96;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_e0d9a7c6338f",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました\\n{1A}少しすれば{1A}みなも気付いて\\n{1A}村も{1A}元通りとなりましょう{1B}",
+   "jp_show": "ありがとう ございました\\n 少しすれば みなも気付いて\\n 村も 元通りとなりましょう",
+   "old_en": "Thank you very much.\\n In a little while everyone will notice,\\n and the village will return to normal.\\n",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "63",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3577eeedb63a",
+   "class": "dialogue",
+   "jp": "あなたは{1A}ベランの村の恩人\\n{1A}せめて{1A}お名前を…\\n{1A}\\n{1E}あ{1A}いや…やぼは申しますまい\\n{1A}あなたの{1A}眼差しを見れば\\n{1A}よく{1A}わかります\\n{1E}おそらくは{1A}秘めたる\\n{1A}固い意志を{1A}お持ちになっての旅\\n{1A}お聞きは{1A}しますまい\\n{1E}どうか{1A}気をつけてください\\n{1A}この地より先{1A}山を越えると\\n{1A}邪悪の力は{1A}増々強くなりますから",
+   "jp_show": "あなたは ベランの村の恩人\\n せめて お名前を…\\n \\n{1E}あ いや…やぼは申しますまい\\n あなたの 眼差しを見れば\\n よく わかります\\n{1E}おそらくは 秘めたる\\n 固い意志を お持ちになっての旅\\n お聞きは しますまい\\n{1E}どうか 気をつけてください\\n この地より先 山を越えると\\n 邪悪の力は 増々強くなりますから",
+   "old_en": "You are the benefactor of Beran Village.\\n At least tell me your name...\\n \\n{1E}Ah, no... I won't be so rude.\\n Looking at your eyes,\\n I understand well.\\n{1E}You travel, I suspect, with\\n a firm, hidden will.\\n I won't ask.\\n{1E}Please take care.\\n Beyond this land, past the mountains,\\n the power of evil grows ever stronger.\\n",
+   "constraints": "max_slot=184;lines<=12",
+   "fit": {
+    "src": "184",
+    "enc_bytes": "199",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "15",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=184;jp_lines=12"
+   }
+  }
+ ]
+}

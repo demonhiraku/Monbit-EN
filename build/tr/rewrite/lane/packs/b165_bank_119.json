@@ -1,0 +1,225 @@
+{
+ "batch_id": "b165_bank_119",
+ "scene": "bank_119",
+ "prev": [
+  {
+   "unit_id": "u_03ee349433c2",
+   "jp": "我らは\\n 邪帝ギール様を 信奉する者だ \\n よそ者は 村に入るな \\n{1E}皆の衆 \\n 異端の者が ここにおるぞーっ \\n \\n{1E}帰れ 帰れ \\n 村から 出て行け \\n"
+  },
+  {
+   "unit_id": "u_66ffb77a8a72",
+   "jp": "はあ…\\n どうしたんでしょ\\n 頭が ボーッとして…"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_44df657ad79e",
+   "jp": "おおっ \\n あなたは… ？\\n"
+  },
+  {
+   "unit_id": "u_9e41168a5a6c",
+   "jp": "た 助かりました\\n 正気の方に\\n お会いできるとは\\n{1E}この ベランの村人たちは\\n すっかり 邪悪の炎に魅せられ\\n 気がふれて しまいました\\n{1E}邪悪の炎は\\n 精霊の水を かけなければ\\n 消すことは できないのです\\n{1E}精霊の水は\\n リントンの町に伝わる\\n 宝だと 聞いてます\\n{1E}町は 破壊されても\\n きっと誰かが 精霊の水を持って\\n 地下にでも 隠れているのでは…\\n{1E}あなたに ここまで来られた\\n 勇気と力が おありならば…\\n お願いします \\n{1E}リントンの町で\\n 精霊の水を 手に入れて\\n 邪悪の炎を 消してください \\n{1E}ベランの村人を\\n 正気に 戻してください \\n"
+  }
+ ],
+ "names": "オースランド = Ausland; 邪帝ギール = Gheel; クモ魔道 = Spider; オーロラの鏡 = Aurora Mirror (short: Aurora); ププ = Pupu; 精霊の水 = Spirit Water (short: SpritWtr); 石像 = Stone Idol (short: Idol); バニール = Banir; ベラン = Beran; ガスタ = Gasta; リントン = Linton; ナスト族 = Nast",
+ "rows": [
+  {
+   "unit_id": "u_c32b0e5c4195",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=3",
+   "jp": "きゃーっ{1B}{1B}\\n{1A}ここに{1A}異教の者がいるわ{1B}\\n{1A}",
+   "jp_show": "きゃーっ \\n ここに 異教の者がいるわ \\n",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_d832f47bfeef",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=65;lines<=1",
+   "jp": "邪帝ギール様の炎を\\n{1A}汚す者が\\n{1A}入りこんでいるわよーっ{1B}{1B}\\n{1E}帰れ{1B}{1A}帰れ{1B}\\n{1A}村から{1A}出て行け{1B}{1B}\\n{1A}",
+   "jp_show": "邪帝ギール様の炎を\\n 汚す者が\\n 入りこんでいるわよーっ \\n{1E}帰れ 帰れ \\n 村から 出て行け \\n",
+   "legacy_len": 92
+  },
+  {
+   "unit_id": "u_c6a98b8aab3a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "＠Ｓは\\n精霊の水を使った",
+   "jp_show": "@Sは\\n精霊の水を使った",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_3c78df45c0e4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=1",
+   "jp": "こんにちは{1B}\\n{1A}ベランの村へ{1A}ようこそ\\n{1A}ここは{1A}ナスト族の村よ",
+   "jp_show": "こんにちは \\n ベランの村へ ようこそ\\n ここは ナスト族の村よ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_1857cd1ccbe5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "わしら\\n{1A}邪帝ギールを\\n{1A}うやまっていたなんて…\\n{1E}うー\\n{1A}ブルブルブルッ\\n{1A}とっとんでもねー{1B}{1B}",
+   "jp_show": "わしら\\n 邪帝ギールを\\n うやまっていたなんて…\\n{1E}うー\\n ブルブルブルッ\\n とっとんでもねー",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_525ca0a1793a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=1",
+   "jp": "ぼく\\n{1A}邪帝ギールなんて{1A}大キライだっ{1B}\\n{1A}ねっ{1B}{1A}ほんとだよ",
+   "jp_show": "ぼく\\n 邪帝ギールなんて 大キライだっ \\n ねっ ほんとだよ",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_8fa2ad0f91a2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "石像様のお力が\\n{1A}大陸を{1A}また元のように…\\n{1A}ううう{1A}ありがたい…うううっ",
+   "jp_show": "石像様のお力が\\n 大陸を また元のように…\\n ううう ありがたい…うううっ",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_12266c233768",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=136;lines<=9",
+   "jp": "おいらたちを{1A}だましたのは\\n{1A}すぐそこの{1A}洞くつに巣くってる\\n{1A}クモ魔道の{1A}しわざなんだよ\\n{1E}クモ魔道は\\n{1A}守り神の石像を\\n{1A}奪っちまったんだ\\n{1E}石像を{1A}取り返して\\n{1A}邪悪の呪いを{1A}払いさらないと\\n{1A}この大陸は{1A}荒廃したままだ",
+   "jp_show": "おいらたちを だましたのは\\n すぐそこの 洞くつに巣くってる\\n クモ魔道の しわざなんだよ\\n{1E}クモ魔道は\\n 守り神の石像を\\n 奪っちまったんだ\\n{1E}石像を 取り返して\\n 邪悪の呪いを 払いさらないと\\n この大陸は 荒廃したままだ",
+   "legacy_len": 181
+  },
+  {
+   "unit_id": "u_aa77407c63ce",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "バニールの町が\\n{1A}地中から{1A}姿を現したそうよ{1B}\\n{1A}また{1A}大陸も活気づくわねー",
+   "jp_show": "バニールの町が\\n 地中から 姿を現したそうよ \\n また 大陸も活気づくわねー",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_d876f8801e8a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "町には{1A}ププっていう\\n{1A}動物が{1A}いるんでしょ{1B}？\\n{1A}かわいんだろうな、",
+   "jp_show": "町には ププっていう\\n 動物が いるんでしょ ？\\n かわいんだろうな、",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_ff744af732c2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "あたし{1A}こんな…こんな\\n{1A}邪帝ギールの支配する世界になんか\\n{1A}生まれなきゃ{1A}よかったわ{1B}",
+   "jp_show": "あたし こんな…こんな\\n 邪帝ギールの支配する世界になんか\\n 生まれなきゃ よかったわ",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_71212f8f6761",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "オースランドの\\n{1A}石像のほこらは{1A}山脈の向こう\\n{1A}森の湖の地に{1A}ありますわ",
+   "jp_show": "オースランドの\\n 石像のほこらは 山脈の向こう\\n 森の湖の地に ありますわ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_3ccbc502c64e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "ガスタの村じゃさ\\n{1A}化け物を{1A}ブタにしちゃったってさ\\n{1A}おっもしろいこと{1A}したよね{1B}",
+   "jp_show": "ガスタの村じゃさ\\n 化け物を ブタにしちゃったってさ\\n おっもしろいこと したよね",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_2f22b4dcd28e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=72;lines<=1",
+   "jp": "うちの村にはね\\n{1A}オーロラの鏡っていう\\n{1A}宝物が{1A}あるんだってさ\\n{1E}でも\\n{1A}女の人が{1A}持たなきゃ\\n{1A}宝の持ちぐされなんだって{1B}",
+   "jp_show": "うちの村にはね\\n オーロラの鏡っていう\\n 宝物が あるんだってさ\\n{1E}でも\\n 女の人が 持たなきゃ\\n 宝の持ちぐされなんだって",
+   "legacy_len": 110
+  },
+  {
+   "unit_id": "u_97ece5c5dae9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "なんだか\\n{1A}ひどい{1A}悪夢を{1A}見てたようだ…\\n{1A}ああ{1A}やれやれだよ",
+   "jp_show": "なんだか\\n ひどい 悪夢を 見てたようだ…\\n ああ やれやれだよ",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_3b3b9481df42",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=96;lines<=6",
+   "jp": "そこの洞くつで\\n{1A}クモ魔道を{1A}倒されたのは\\n{1A}もしや{1A}旅の方では…？\\n{1E}うれしゅうございます\\n{1A}主人の…いや{1A}村の有志の者たちも\\n{1A}これで{1A}うかばれます…うううっ",
+   "jp_show": "そこの洞くつで\\n クモ魔道を 倒されたのは\\n もしや 旅の方では…？\\n{1E}うれしゅうございます\\n 主人の…いや 村の有志の者たちも\\n これで うかばれます…うううっ",
+   "legacy_len": 153
+  },
+  {
+   "unit_id": "u_4b91404d3e4b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=87;lines<=6",
+   "jp": "村の近くの{1A}洞くつへは\\n{1A}有志の者が{1A}何人も行きました\\n{1A}でも{1A}誰も……うっうう\\n{1E}私の主人も\\n{1A}帰っては{1A}来ませんでした\\n{1A}うっううう…",
+   "jp_show": "村の近くの 洞くつへは\\n 有志の者が 何人も行きました\\n でも 誰も……うっうう\\n{1E}私の主人も\\n 帰っては 来ませんでした\\n うっううう…",
+   "legacy_len": 122
+  },
+  {
+   "unit_id": "u_e0d9a7c6338f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "ありがとう{1A}ございました\\n{1A}少しすれば{1A}みなも気付いて\\n{1A}村も{1A}元通りとなりましょう{1B}",
+   "jp_show": "ありがとう ございました\\n 少しすれば みなも気付いて\\n 村も 元通りとなりましょう",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_3577eeedb63a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=184;lines<=12",
+   "jp": "あなたは{1A}ベランの村の恩人\\n{1A}せめて{1A}お名前を…\\n{1A}\\n{1E}あ{1A}いや…やぼは申しますまい\\n{1A}あなたの{1A}眼差しを見れば\\n{1A}よく{1A}わかります\\n{1E}おそらくは{1A}秘めたる\\n{1A}固い意志を{1A}お持ちになっての旅\\n{1A}お聞きは{1A}しますまい\\n{1E}どうか{1A}気をつけてください\\n{1A}この地より先{1A}山を越えると\\n{1A}邪悪の力は{1A}増々強くなりますから",
+   "jp_show": "あなたは ベランの村の恩人\\n せめて お名前を…\\n \\n{1E}あ いや…やぼは申しますまい\\n あなたの 眼差しを見れば\\n よく わかります\\n{1E}おそらくは 秘めたる\\n 固い意志を お持ちになっての旅\\n お聞きは しますまい\\n{1E}どうか 気をつけてください\\n この地より先 山を越えると\\n 邪悪の力は 増々強くなりますから",
+   "legacy_len": 254
+  },
+  {
+   "unit_id": "u_11ed1f7245a2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "さあ{1A}その精霊の水で\\n{1A}村人を狂わせる{1A}邪悪の炎を\\n{1A}消し去ってください{1B}",
+   "jp_show": "さあ その精霊の水で\\n 村人を狂わせる 邪悪の炎を\\n 消し去ってください",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_cbe10b597ae0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=128;lines<=1",
+   "jp": "なっなんと\\n{1A}あなたは{1A}精霊の水を\\n{1A}お持ちに{1A}なったのですか{1B}\\n{1E}ありがとう{1A}ございます\\n{1A}それがあれば\\n{1A}村人は{1A}正気に戻れましょう{1B}\\n{1E}さあ{1A}その精霊の水で\\n{1A}村人を狂わせる{1A}邪悪の炎を\\n{1A}消し去ってください{1B}",
+   "jp_show": "なっなんと\\n あなたは 精霊の水を\\n お持ちに なったのですか \\n{1E}ありがとう ございます\\n それがあれば\\n 村人は 正気に戻れましょう \\n{1E}さあ その精霊の水で\\n 村人を狂わせる 邪悪の炎を\\n 消し去ってください",
+   "legacy_len": 182
+  },
+  {
+   "unit_id": "u_c5ac33a6a3a3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=76;lines<=1",
+   "jp": "リントンの町で\\n{1A}精霊の水を{1A}手に入れて\\n{1A}邪悪の炎を{1A}消してください{1B}\\n{1E}ベランの村人を\\n{1A}正気に{1A}戻してください{1B}\\n{1A}",
+   "jp_show": "リントンの町で\\n 精霊の水を 手に入れて\\n 邪悪の炎を 消してください \\n{1E}ベランの村人を\\n 正気に 戻してください \\n",
+   "legacy_len": 121
+  }
+ ]
+}

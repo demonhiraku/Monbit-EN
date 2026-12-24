@@ -1,0 +1,160 @@
+{
+ "batch_id": "r002_b002_bank_016",
+ "names": "マスーラ = Masura",
+ "rows": [
+  {
+   "unit_id": "u_d69cb177846f",
+   "class": "markerless-plain",
+   "jp": "今は{1A}見ることができない",
+   "jp_show": "今は 見ることができない",
+   "en": "You can't see it now."
+  },
+  {
+   "unit_id": "u_44d5a0a0003c",
+   "class": "markerless-plain",
+   "jp": "＠·11·が落ちていた",
+   "jp_show": "@[11]が落ちていた",
+   "en": "@[11] lay there."
+  },
+  {
+   "unit_id": "u_fa3f469b4fe5",
+   "class": "markerless-plain",
+   "jp": "道具袋がいっぱいです\\nなにかを{1A}すてますか？\\n{1A}",
+   "jp_show": "道具袋がいっぱいです\\nなにかを すてますか？\\n",
+   "en": "Your item bag is full.\\nThrow something away?\\n"
+  },
+  {
+   "unit_id": "u_30ce39eb9b97",
+   "class": "markerless-plain",
+   "jp": "＠·11·をすててもいいですか？\\n{1A}",
+   "jp_show": "@[11]をすててもいいですか？\\n",
+   "en": "Throw away @[11]?\\n"
+  },
+  {
+   "unit_id": "u_ff47b0bf83b5",
+   "class": "markerless-plain",
+   "jp": "＠·10·の道具袋から\\n＠·12·をすてた",
+   "jp_show": "@[10]の道具袋から\\n@[12]をすてた",
+   "en": "Threw @[12] out of @[10]'s bag."
+  },
+  {
+   "unit_id": "u_80b28f605595",
+   "class": "markerless-plain",
+   "jp": "＠·12·はすてることが\\nできません",
+   "jp_show": "@[12]はすてることが\\nできません",
+   "en": "@[12] can't be discarded."
+  },
+  {
+   "unit_id": "u_69c7d1b830e7",
+   "class": "markerless-plain",
+   "jp": "＠·11·を\\n＠·10·の道具袋にしまった",
+   "jp_show": "@[11]を\\n@[10]の道具袋にしまった",
+   "en": "Put @[11] in @[10]'s item bag."
+  },
+  {
+   "unit_id": "u_1c628e60b8b7",
+   "class": "markerless-plain",
+   "jp": "ミュージック・ルームでございます。\\nデータを変更しますか？\\n{1A}",
+   "jp_show": "ミュージック・ルームでございます。\\nデータを変更しますか？\\n",
+   "en": "This is the Music Room.\\nChange the data?\\n"
+  },
+  {
+   "unit_id": "u_e476e6b9b7a3",
+   "class": "markerless-plain",
+   "jp": "ミュージック＠·10·に変わります",
+   "jp_show": "ミュージック@[10]に変わります",
+   "en": "Switching to Music @[10]."
+  },
+  {
+   "unit_id": "u_5b53c815fd76",
+   "class": "markerless-plain",
+   "jp": "ＥＦＦＥＣＴ{1A}ＮＯ．＠·11·",
+   "jp_show": "ＥＦＦＥＣＴ ＮＯ．@[11]",
+   "en": "EFFECT NO. @[11]"
+  },
+  {
+   "unit_id": "u_c6ee8b54a253",
+   "class": "markerless-plain",
+   "jp": "ＭＵＳＩＣ{1A}ＮＯ．＠·11·",
+   "jp_show": "ＭＵＳＩＣ ＮＯ．@[11]",
+   "en": "MUSIC NO. @[11]"
+  },
+  {
+   "unit_id": "u_a2c0e719eb7f",
+   "class": "record",
+   "jp": "ブタになってしまったので\\n何も{1A}することが{1A}できない{1B}",
+   "jp_show": "ブタになってしまったので\\n何も することが できない",
+   "en": "You're a pig now,\\nso you can do nothing."
+  },
+  {
+   "unit_id": "u_7eff326338ed",
+   "class": "markerless-plain",
+   "jp": "今は{1A}つかえない",
+   "jp_show": "今は つかえない",
+   "en": "Can't use now."
+  },
+  {
+   "unit_id": "u_61582ec0642b",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n魔法を{1A}封じられている",
+   "jp_show": "@Mは\\n魔法を 封じられている",
+   "en": "@M's magic is sealed."
+  },
+  {
+   "unit_id": "u_d4edaa2a7135",
+   "class": "markerless-plain",
+   "jp": "復活させる人がいない",
+   "jp_show": "復活させる人がいない",
+   "en": "No one to revive."
+  },
+  {
+   "unit_id": "u_133f2c960b15",
+   "class": "markerless-plain",
+   "jp": "ＭＰがたりない",
+   "jp_show": "ＭＰがたりない",
+   "en": "Not enough MP."
+  },
+  {
+   "unit_id": "u_c0d6b497294b",
+   "class": "markerless-plain",
+   "jp": "＠·10·は＠·11·の魔法を\\n使った",
+   "jp_show": "@[10]は@[11]の魔法を\\n使った",
+   "en": "@[10] used @[11]'s magic."
+  },
+  {
+   "unit_id": "u_4f1fe97047e3",
+   "class": "markerless-plain",
+   "jp": "しかし……\\n何も{1A}意味がなかった",
+   "jp_show": "しかし……\\n何も 意味がなかった",
+   "en": "But...\\nit was all for nothing."
+  },
+  {
+   "unit_id": "u_6189dc822b0e",
+   "class": "markerless-plain",
+   "jp": "＠·12·のＨＰが＠·13·回復した",
+   "jp_show": "@[12]のＨＰが@[13]回復した",
+   "en": "@[12]'s HP rose by @[13]."
+  },
+  {
+   "unit_id": "u_21b22e38168b",
+   "class": "markerless-plain",
+   "jp": "＠·10·は復活した",
+   "jp_show": "@[10]は復活した",
+   "en": "@[10] was revived."
+  },
+  {
+   "unit_id": "u_25cd801ee0bd",
+   "class": "markerless-plain",
+   "jp": "＠·12·の毒が消えた",
+   "jp_show": "@[12]の毒が消えた",
+   "en": "@[12] is cured."
+  },
+  {
+   "unit_id": "u_01884905d29c",
+   "class": "markerless-plain",
+   "jp": "＠·12·のＭＰが＠·13·回復した",
+   "jp_show": "@[12]のＭＰが@[13]回復した",
+   "en": "@[12]'s MP rose by @[13]."
+  }
+ ]
+}

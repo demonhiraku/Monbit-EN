@@ -1,0 +1,20 @@
+{
+ "batch_id": "r262_b262_bank_197",
+ "names": "ビマール = Bimaal; カバロ = Kabaro",
+ "rows": [
+  {
+   "unit_id": "u_b3ad6bdc802a",
+   "class": "record",
+   "jp": "{1A}{1A}{1A}{1A}〜{1A}ビマールの町{1A}〜",
+   "jp_show": "〜 ビマールの町 〜",
+   "en": "~ Town of Bimaal ~"
+  },
+  {
+   "unit_id": "u_0f2f984ca5e5",
+   "class": "record",
+   "jp": "{1A}{1A}{1A}{1A}〜{1A}カバロの村{1A}〜",
+   "jp_show": "〜 カバロの村 〜",
+   "en": "~ Village of Kabaro ~"
+  }
+ ]
+}

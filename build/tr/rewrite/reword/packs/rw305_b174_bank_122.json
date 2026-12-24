@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw305_b174_bank_122",
+ "source_batch": "b174_bank_122",
+ "scene": "bank_122",
+ "names": "オンアダ = Onada; 幸運の玉 = Lucky Orb (short: LuckyOrb); 魔法の玉 = Magic Orb (short: MagicOrb); 鋼鉄ボーガン = Steel Bowgun (short: StlXbow); 太陽の剣 = Sun Sword (short: SunSW); 風チャクラム = Wind Chakram (short: WindChk); バニール = Banir",
+ "fingerprint": "92e2f5a8e854f593",
+ "rows": [
+  {
+   "unit_id": "u_2e5f45d006c9",
+   "class": "dialogue",
+   "jp": "バニールの町へは{1A}行ったかね？\\n{1A}立派に{1A}復興したそうだよ\\n{1A}\\n{1E}なんでも{1A}町には\\n{1A}聖なる武器を作る\\n{1A}職人さんが{1A}いるそうだね",
+   "jp_show": "バニールの町へは 行ったかね？\\n 立派に 復興したそうだよ\\n \\n{1E}なんでも 町には\\n 聖なる武器を作る\\n 職人さんが いるそうだね",
+   "old_en": "Have you been to the town of Banir?\\n I hear it's been splendidly rebuilt.\\n \\n{1E}I hear there's a craftsman in town\\n who makes sacred weapons.",
+   "constraints": "max_slot=78;lines<=6",
+   "fit": {
+    "src": "78",
+    "enc_bytes": "88",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=78;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_1b304289c4b9",
+   "class": "record",
+   "jp": "風チャクラム（かぜちゃくらむ）\\n装備すると遠・近どちらの敵に対しても\\n攻撃力が·11··11··10·ポイントあがる",
+   "jp_show": "風チャクラム（かぜちゃくらむ）\\n装備すると遠・近どちらの敵に対しても\\n攻撃力が[11][11][10]ポイントあがる",
+   "old_en": "Wind Chakram\\nWhen equipped, attack power rises by [11][11][10] points\\nagainst both distant and close enemies.",
+   "constraints": "max_slot=62",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "68",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62"
+   }
+  },
+  {
+   "unit_id": "u_0eaff696f586",
+   "class": "record",
+   "jp": "鋼鉄ボーガン（はがねぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·18··15·ポイントあがる",
+   "jp_show": "鋼鉄ボーガン（はがねぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[18][15]ポイントあがる",
+   "old_en": "Steel Bowgun\\nWhen equipped, attack power rises by [18][15] points\\nagainst both distant and close enemies.",
+   "constraints": "max_slot=62",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "68",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62"
+   }
+  }
+ ]
+}

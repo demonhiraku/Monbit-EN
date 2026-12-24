@@ -1,0 +1,95 @@
+{
+ "batch_id": "b025_bank_019",
+ "ok": true,
+ "units": {
+  "u_9920c330bfcc": {
+   "faithful": "Attack power became @[11]. \\nDefense power became @[12].",
+   "final": "Attack became @[11]. \\nDefense became @[12]."
+  },
+  "u_4f27dbd3dbee": {
+   "faithful": "Agility became @[11]. \\nWisdom became @[12].",
+   "final": "Agility became @[11]. \\nWisdom became @[12]."
+  },
+  "u_dc4740a5cf59": {
+   "faithful": "Learned the magic of @[11].",
+   "final": "Learned @[11] magic."
+  },
+  "u_09d5fb800558": {
+   "faithful": "@[11]'s HP recovered by @[12] points.",
+   "final": "@[11]'s HP recovered \\nby @[12] points."
+  },
+  "u_dcb1d3935d62": {
+   "faithful": "Drained @[11]'s HP.",
+   "final": "Drained @[11]'s HP."
+  },
+  "u_23b3e52fae92": {
+   "faithful": "@[11]'s MP recovered by @[12] points.",
+   "final": "@[11]'s MP recovered \\nby @[12] points."
+  },
+  "u_e335032db3bb": {
+   "faithful": "Drained @[11]'s MP.",
+   "final": "Drained @[11]'s MP."
+  },
+  "u_b647a3ed8fdf": {
+   "faithful": "@[10]'s barrier vanished.",
+   "final": "@[10]'s \\nbarrier faded."
+  },
+  "u_266e3d5faf70": {
+   "faithful": "@[11] raised a barrier.",
+   "final": "@[11] \\nraised a barrier."
+  },
+  "u_5e6eeac91c77": {
+   "faithful": "@[10]'s bubble vanished.",
+   "final": "@[10]'s \\nbubble faded."
+  },
+  "u_9771bb6d66e2": {
+   "faithful": "@[11] was wrapped in a bubble.",
+   "final": "@[11] was \\nwrapped in a bubble."
+  },
+  "u_fb3adc7cff11": {
+   "faithful": "@[10]'s wall of light vanished.",
+   "final": "@[10]'s \\nwall of light faded."
+  },
+  "u_0790b1a48994": {
+   "faithful": "A wall of light appeared on @[11].",
+   "final": "A wall of light \\nappeared on @[11]."
+  },
+  "u_ab50d250ac71": {
+   "faithful": "@[10] is now able to attack.",
+   "final": "@[10] can \\nattack now."
+  },
+  "u_1c3fd3166994": {
+   "faithful": "@[11]'s attacks were sealed.",
+   "final": "@[11]'s \\nattacks were sealed."
+  },
+  "u_fcbd66c1fbdf": {
+   "faithful": "@[10] is now able to use magic.",
+   "final": "@[10] can \\nuse magic now."
+  },
+  "u_d4bc38181094": {
+   "faithful": "@[11]'s magic was sealed.",
+   "final": "@[11]'s \\nmagic was sealed."
+  },
+  "u_47b1297d54a7": {
+   "faithful": "@[10] is now able to move.",
+   "final": "@[10] can \\nmove now."
+  },
+  "u_0ce390175026": {
+   "faithful": "@[10] began to move.",
+   "final": "@[10] \\nstarted to move."
+  },
+  "u_361bbb3dfea4": {
+   "faithful": "@[11]'s movement was sealed.",
+   "final": "@[11]'s \\nmovement was sealed."
+  },
+  "u_a6873e6db74e": {
+   "faithful": "@[10]'s @[11] went up.",
+   "final": "@[10]'s \\n@[11] went up."
+  },
+  "u_8dae16a2690a": {
+   "faithful": "@[10]'s @[11] went down.",
+   "final": "@[10]'s \\n@[11] went down."
+  }
+ },
+ "bad": {}
+}

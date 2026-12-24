@@ -1,0 +1,95 @@
+{
+ "batch_id": "b082_bank_065",
+ "ok": true,
+ "units": {
+  "u_bcc33c57ea4d": {
+   "faithful": "@[10] used the Magnet Stone.\\n",
+   "final": "@[10] used the Magnet Stone.\\n"
+  },
+  "u_ede8a7876ab9": {
+   "faithful": "It pulled something in...\\n \\n \\nWhy, it was an empty can!\\n@[10] threw away the empty can.\\n",
+   "final": "It pulled something in...\\n \\n \\nWhy, it was an empty can!\\n@[10] threw away the empty can.\\n"
+  },
+  "u_25ba2b460bf4": {
+   "faithful": "@[10] used\\nthe Magnet Stone.",
+   "final": "@[10] used\\nthe Magnet Stone."
+  },
+  "u_23b6af63211a": {
+   "faithful": "It pulled something in...",
+   "final": "It pulled something in..."
+  },
+  "u_f0ccd9053021": {
+   "faithful": "Why, it\\nfound\\n@[11]",
+   "final": "Why, it\\nfound\\n@[11]"
+  },
+  "u_a0f4b61154b9": {
+   "faithful": "@[10] used @[11].\\nBut it didn't pull anything in.",
+   "final": "@[10] used @[11].\\nBut it didn't pull anything in."
+  },
+  "u_893de13a733f": {
+   "faithful": "Tomohon spoke to them.\\n \\n",
+   "final": "Tomohon spoke to them.\\n \\n"
+  },
+  "u_2ddec0249763": {
+   "faithful": "@M, I understand how you feel,\\nbut we can't afford to dawdle.",
+   "final": "@M, I understand how you feel,\\nbut we can't afford to dawdle."
+  },
+  "u_30544db2418f": {
+   "faithful": "Oh, hello there, traveler.\\nHuh? The Magnet Stone? I see...\\nSo with that, the Metal Bolt would go clink...\\n{1E}Sorry about this, traveler.\\nIt's in the grass down below. The one I dropped.\\nPlease, I'm begging you for that Metal Bolt.",
+   "final": "Oh, hello there, traveler.\\nHuh? The Magnet Stone? I see...\\nSo with that, the Metal Bolt would go clink...\\n{1E}Sorry about this, traveler.\\nIt's in the grass down below. The one I dropped.\\nPlease, I'm begging you for that Metal Bolt."
+  },
+  "u_03079bbb36e0": {
+   "faithful": "Oh, hello, welcome.\\nYou came all this way down such a dangerous road.\\nYou want to ride the gondola, right?\\n{1E}I'm sorry, but the truth is...\\nI dropped the important Metal Bolt that moves\\nthe gondola somewhere.\\n{1E}Without it, it won't move at all.\\nI think I dropped it in the grass down below,\\nbut the grass is deep and I can't find it.\\n{1E}Traveler, isn't there some way\\nyou could find the Metal Bolt?\\nI'm really in a fix here.",
+   "final": "Oh, hello, welcome.\\nYou came all this way down such a dangerous road.\\nYou want to ride the gondola, right?\\n{1E}I'm sorry, but the truth is...\\nI dropped the important Metal Bolt that moves\\nthe gondola somewhere.\\n{1E}Without it, it won't move at all.\\nI think I dropped it in the grass down below,\\nbut the grass is deep and I can't find it.\\n{1E}Traveler, isn't there some way\\nyou could find the Metal Bolt?\\nI'm really in a fix here."
+  },
+  "u_103b118abaa5": {
+   "faithful": "O-oh, that's the gondola's @[10]!\\nThank you, traveler.\\nNow I can move the gondola.\\n@M handed the @[10] to the man.",
+   "final": "O-oh, that's the gondola's @[10]!\\nThank you, traveler.\\nNow I can move the gondola.\\n@M handed the @[10] to the man."
+  },
+  "u_9b9fda9e5370": {
+   "faithful": "That Magnet Stone sure is handy.\\nHow about I let you have it for [15][10][10] gold...?\\n",
+   "final": "That Magnet Stone sure is handy.\\nHow about I let you have it for [15][10][10] gold...?\\n"
+  },
+  "u_0a9e98267590": {
+   "faithful": "No, come on, please, traveler...\\nThe Magnet Stone for [15][10][10] gold.\\n",
+   "final": "No, come on, please, traveler...\\nThe Magnet Stone for [15][10][10] gold.\\n"
+  },
+  "u_61825584bb79": {
+   "faithful": "N-now, traveler, please, just this once,\\n[15][10][10] gold for the Magnet Stone.\\n",
+   "final": "N-now, traveler, please, just this once,\\n[15][10][10] gold for the Magnet Stone.\\n"
+  },
+  "u_58e6c2f8efd3": {
+   "faithful": "Hmm, is that so...no deal, huh?\\nI'm a man too. I'll give up.\\nYes, I've given up.",
+   "final": "Hmm, is that so...no deal, huh?\\nI'm a man too. I'll give up.\\nYes, I've given up."
+  },
+  "u_8d0df4e89bae": {
+   "faithful": "Oh, is that so?\\nWhy, thank you very much.\\nHere, [15][10][10] gold for you.\\n@M received [15][10][10] gold\\nand handed the @[10]\\nto the man.",
+   "final": "Oh, is that so?\\nWhy, thank you very much.\\nHere, [15][10][10] gold for you.\\n@M received [15][10][10] gold\\nand handed the @[10]\\nto the man."
+  },
+  "u_524479636ce5": {
+   "faithful": "Now then, traveler, please board the gondola.\\nOver mountains and valleys, I'll carry you to the eastern hut.\\nThe fare is free this time. It's my thanks.",
+   "final": "Now then, traveler, please board the gondola.\\nOver mountains and valleys, I'll carry you to the eastern hut.\\nThe fare is free this time. It's my thanks."
+  },
+  "u_a038d76f2d16": {
+   "faithful": "Yes, welcome, you've come a long way.\\nThis is the eastern gondola hut.\\nBimaal town is just ahead.",
+   "final": "Yes, welcome, you've come a long way.\\nThis is the eastern gondola hut.\\nBimaal town is just ahead."
+  },
+  "u_d4e98a60331b": {
+   "faithful": "Yes, welcome, traveler.\\nThe gondola is [11][10] gold. Will you ride?",
+   "final": "Yes, welcome, traveler.\\nThe gondola is [11][10] gold. Will you ride?"
+  },
+  "u_f96f5f2e10b4": {
+   "faithful": "Right then, please board the gondola.\\nI've received the [11][10] gold fare.\\nNow, it's moving, so be careful...",
+   "final": "Right then, please board the gondola.\\nI've received the [11][10] gold fare.\\nNow, it's moving, so be careful..."
+  },
+  "u_7cd6c7c62e12": {
+   "faithful": "Oh dear, that's a problem, traveler.\\nCome back again when you have\\n[11][10] gold.",
+   "final": "Oh dear, that's a problem, traveler.\\nCome back again when you have\\n[11][10] gold."
+  },
+  "u_03f082c43098": {
+   "faithful": "I see, you'll pass, then?\\nIf you ever feel like riding again,\\nplease do come by.",
+   "final": "I see, you'll pass, then?\\nIf you ever feel like riding again,\\nplease do come by."
+  }
+ },
+ "bad": {}
+}

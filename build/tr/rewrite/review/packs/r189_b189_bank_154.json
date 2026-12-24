@@ -1,0 +1,153 @@
+{
+ "batch_id": "r189_b189_bank_154",
+ "names": "邪王ブール = Buul; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); 邪王 = Evil King; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_dc3121dfe57a",
+   "class": "dialogue",
+   "jp": "ここから先は{1A}とおさん{1B}",
+   "jp_show": "ここから先は とおさん",
+   "en": "You cannot pass."
+  },
+  {
+   "unit_id": "u_72c83398c35b",
+   "class": "markerless-plain",
+   "jp": "邪悪の軍団は\\n待ち伏せを{1A}していた{1B}\\n{1A}",
+   "jp_show": "邪悪の軍団は\\n待ち伏せを していた \\n",
+   "en": "The evil army was lying in ambush."
+  },
+  {
+   "unit_id": "u_dc4b2b6fbcc4",
+   "class": "dialogue",
+   "jp": "おりゃー{1B}\\n{1A}これでも{1A}くらえい{1B}{1B}",
+   "jp_show": "おりゃー \\n これでも くらえい",
+   "en": "Hraaah! Take this!"
+  },
+  {
+   "unit_id": "u_69cc31e91ebe",
+   "class": "dialogue",
+   "jp": "どいつも{1A}こいつも\\n{1A}役にたたぬ{1A}やつらだわ{1B}\\n{1A}",
+   "jp_show": "どいつも こいつも\\n 役にたたぬ やつらだわ \\n",
+   "en": "Every last one of them is useless!"
+  },
+  {
+   "unit_id": "u_4537633489d5",
+   "class": "dialogue",
+   "jp": "とはいえ\\n{1A}よくぞ{1A}ここまで{1A}来たものよ\\n{1A}",
+   "jp_show": "とはいえ\\n よくぞ ここまで 来たものよ\\n",
+   "en": "Still, you have done well to come this far."
+  },
+  {
+   "unit_id": "u_bc0a005a0d4f",
+   "class": "dialogue",
+   "jp": "フフフ{1A}だがな\\n{1A}ここへ来たのは\\n{1A}不運というものよ",
+   "jp_show": "フフフ だがな\\n ここへ来たのは\\n 不運というものよ",
+   "en": "Heh heh. But coming here was bad luck."
+  },
+  {
+   "unit_id": "u_93516c8020fa",
+   "class": "dialogue",
+   "jp": "邪王の中の邪王である\\n{1A}このブールには\\n{1A}おまえの剣など{1A}通用せんぞ{1B}",
+   "jp_show": "邪王の中の邪王である\\n このブールには\\n おまえの剣など 通用せんぞ",
+   "en": "I am Buul, the Evil King among Evil Kings. Your sword is useless!"
+  },
+  {
+   "unit_id": "u_7967b0ed7c79",
+   "class": "dialogue",
+   "jp": "それどころか\\n{1A}剣をぬく前に{1A}おまえらなど\\n{1A}氷に固めて{1A}砕いてやるわ{1B}{1B}",
+   "jp_show": "それどころか\\n 剣をぬく前に おまえらなど\\n 氷に固めて 砕いてやるわ",
+   "en": "Before you draw your swords, I will freeze you in ice and shatter you!"
+  },
+  {
+   "unit_id": "u_6b6ccb9e5eed",
+   "class": "dialogue",
+   "jp": "ギールさま{1A}のちほど\\n{1A}冷凍ドラゴンなぞ\\n{1A}届けますので{1A}楽しみに…フフフフ",
+   "jp_show": "ギールさま のちほど\\n 冷凍ドラゴンなぞ\\n 届けますので 楽しみに…フフフフ",
+   "en": "Gheel-sama, I will deliver the freezing dragon later, so look forward to it... heh heh heh heh."
+  },
+  {
+   "unit_id": "u_6dee7b48ea44",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪が\\n光りかがやいた{1B}\\n{1A}\\nアメリの印はみちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "jp_show": "モンビットの印の輪が\\n光りかがやいた \\n \\nアメリの印はみちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "en": "The ring of the Monbit seal shone brightly.\\n \\nAmeri's seal was guided into that ring."
+  },
+  {
+   "unit_id": "u_4466bbdca5cb",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\nアメリの印を\\n手に入れた",
+   "jp_show": "@[10]は\\nアメリの印を\\n手に入れた",
+   "en": "@[10] got Ameri's seal."
+  },
+  {
+   "unit_id": "u_f47359b8f203",
+   "class": "dialogue",
+   "jp": "なかなかのものよ\\n{1A}モンビット族の{1A}生き残りめが…\\n{1A}私だ{1B}{1A}ギールだよ",
+   "jp_show": "なかなかのものよ\\n モンビット族の 生き残りめが…\\n 私だ ギールだよ",
+   "en": "Quite impressive, you surviving Monbit... I am Gheel."
+  },
+  {
+   "unit_id": "u_c91a96d035aa",
+   "class": "dialogue",
+   "jp": "おまえたちが\\n{1A}ここまで{1A}成長するとはな\\n{1A}たいしたものよ",
+   "jp_show": "おまえたちが\\n ここまで 成長するとはな\\n たいしたものよ",
+   "en": "To think you would grow this much... Remarkable."
+  },
+  {
+   "unit_id": "u_eb71be4cdc4b",
+   "class": "dialogue",
+   "jp": "モンビット族の王女までも\\n{1A}いっしょだったとは\\n{1A}少々{1A}おどろいたぞ{1B}",
+   "jp_show": "モンビット族の王女までも\\n いっしょだったとは\\n 少々 おどろいたぞ",
+   "en": "Even the Monbit princess was with you... I am a little surprised."
+  },
+  {
+   "unit_id": "u_f0bfaf90f4c7",
+   "class": "dialogue",
+   "jp": "それにしても\\n{1A}ブールめは{1A}大バカ者よ{1B}\\n{1A}",
+   "jp_show": "それにしても\\n ブールめは 大バカ者よ \\n",
+   "en": "Even so, that Buul is a great fool."
+  },
+  {
+   "unit_id": "u_50b306ee099e",
+   "class": "dialogue",
+   "jp": "邪王の中の邪王などと\\n{1A}ほざきおって…\\n{1A}情けない奴だわ",
+   "jp_show": "邪王の中の邪王などと\\n ほざきおって…\\n 情けない奴だわ",
+   "en": "He calls himself the Evil King of Evil Kings... How sad."
+  },
+  {
+   "unit_id": "u_1af446bc1c6b",
+   "class": "dialogue",
+   "jp": "さて{1A}おまえたち\\n{1A}あくまでも{1A}わしを倒そうなどと\\n{1A}夢を見ておるようだが…",
+   "jp_show": "さて おまえたち\\n あくまでも わしを倒そうなどと\\n 夢を見ておるようだが…",
+   "en": "Now then, you lot. It seems you still dream of beating me..."
+  },
+  {
+   "unit_id": "u_50a2251e9251",
+   "class": "dialogue",
+   "jp": "賢い者であれば\\n{1A}無駄な努力は{1A}せぬものよ{1B}\\n{1A}",
+   "jp_show": "賢い者であれば\\n 無駄な努力は せぬものよ \\n",
+   "en": "A wise one wastes no effort on futile things."
+  },
+  {
+   "unit_id": "u_fc479502584c",
+   "class": "dialogue",
+   "jp": "まして{1A}結果のわかりきった\\n{1A}苦難の旅を{1A}続けようとは…\\n{1A}まったく{1A}おろかなことだぞ{1B}",
+   "jp_show": "まして 結果のわかりきった\\n 苦難の旅を 続けようとは…\\n まったく おろかなことだぞ",
+   "en": "Much less continue a journey with a known outcome... Utterly foolish."
+  },
+  {
+   "unit_id": "u_9db6d304192e",
+   "class": "dialogue",
+   "jp": "まあ{1A}せいぜい好きにせいっ\\n{1A}おまえたちが{1A}我が城へ来る日を\\n{1A}楽しみに{1A}待っておるわ{1B}",
+   "jp_show": "まあ せいぜい好きにせいっ\\n おまえたちが 我が城へ来る日を\\n 楽しみに 待っておるわ",
+   "en": "Well, do as you please. I will wait with pleasure for the day you come to my castle."
+  },
+  {
+   "unit_id": "u_20e1451e450a",
+   "class": "dialogue",
+   "jp": "ふふふ…\\n{1A}ふはは{1A}ふはははははは…\\n{1A}",
+   "jp_show": "ふふふ…\\n ふはは ふはははははは…\\n",
+   "en": "Heh heh... Fuhaha, fuhahahahaha..."
+  }
+ ]
+}

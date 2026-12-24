@@ -1,0 +1,216 @@
+{
+ "batch_id": "b084_bank_067",
+ "scene": "bank_067",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_f0ca00e00d49",
+   "jp": "え えへへ へへ ひひひひっ\\n ひゃはっ なは ギャハハハハッ\\n ごめん 笑いじょうごなんだケケケ"
+  },
+  {
+   "unit_id": "u_ff8df9ed4cd9",
+   "jp": "よー よー おねーちゃん \\n あいしてるよーっ \\n そら おどれ おどれーいっ"
+  }
+ ],
+ "names": "邪王バーブ = Baab; 邪帝ギール = Gheel; ビマール = Bimaal; トムス = Tomus; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_9d5e007672e0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "＠Ｍは{1A}酔いから{1A}覚めた{1B}\\nつけヒゲは{1A}酔って落としたらしい",
+   "jp_show": "@Mは 酔いから 覚めた \\nつけヒゲは 酔って落としたらしい",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_38631c1ee151",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "＠Ｍは{1A}酒場から出た\\n悪いことをしたようで\\nすこし{1A}後悔している",
+   "jp_show": "@Mは 酒場から出た\\n悪いことをしたようで\\nすこし 後悔している",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_a1e602dd1146",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=100;lines<=1",
+   "jp": "あらま{1A}あなた{1A}お耳が長いのね{1B}\\n{1A}えっ{1B}？{1A}モンビット族{1B}\\n{1A}じゃ…{1A}じゃあ{1A}そこの…\\n{1E}そこのお店にいる{1A}女の子も\\n{1A}あなたと同じ{1A}モンビット族の\\n{1A}お仲間なのかしら…？",
+   "jp_show": "あらま あなた お耳が長いのね \\n えっ ？ モンビット族 \\n じゃ… じゃあ そこの…\\n{1E}そこのお店にいる 女の子も\\n あなたと同じ モンビット族の\\n お仲間なのかしら…？",
+   "legacy_len": 156
+  },
+  {
+   "unit_id": "u_22ac9fdedcea",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "あらあら{1A}どちらからいらしたの？\\n{1A}たいへんでしたでしょう{1A}旅は{1B}\\n{1A}ここは{1A}ビマールの町ですのよ",
+   "jp_show": "あらあら どちらからいらしたの？\\n たいへんでしたでしょう 旅は \\n ここは ビマールの町ですのよ",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_69f3515c46c8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=109;lines<=1",
+   "jp": "さすがに{1A}モンビット族のお方{1B}\\n{1A}わかりますとも{1A}あなたさまでしょ\\n{1A}バーブを倒してくださったのは{1B}\\n{1E}ほっほっほっ{1A}ゆかいですなあ\\n{1A}ギールめ{1A}くやしがってましょうな\\n{1A}老体にも{1A}元気がでてきましたわ{1B}",
+   "jp_show": "さすがに モンビット族のお方 \\n わかりますとも あなたさまでしょ\\n バーブを倒してくださったのは \\n{1E}ほっほっほっ ゆかいですなあ\\n ギールめ くやしがってましょうな\\n 老体にも 元気がでてきましたわ",
+   "legacy_len": 151
+  },
+  {
+   "unit_id": "u_c67bf2feb209",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=160;lines<=1",
+   "jp": "見ればわかりますじゃよ\\n{1A}あなたさまは{1A}モンビット族ですな\\n{1A}ご一族は{1A}よく戦ってくださった\\n{1E}しかしのう{1A}邪帝ギールの力は\\n{1A}あまりに強大でした…\\n{1A}さすがのドラゴンでさえも…\\n{1E}あ{1A}いやいや{1A}つまらんことをつい\\n{1A}…年をとりますと{1A}弱気でのう\\n{1A}命は{1A}大切にしてくださいませよ{1B}",
+   "jp_show": "見ればわかりますじゃよ\\n あなたさまは モンビット族ですな\\n ご一族は よく戦ってくださった\\n{1E}しかしのう 邪帝ギールの力は\\n あまりに強大でした…\\n さすがのドラゴンでさえも…\\n{1E}あ いやいや つまらんことをつい\\n …年をとりますと 弱気でのう\\n 命は 大切にしてくださいませよ",
+   "legacy_len": 217
+  },
+  {
+   "unit_id": "u_5c732038e43a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "どうでい{1B}{1A}りっぱな{1A}ヒゲだろ？\\n{1A}実はこれ{1A}つけヒゲなんだぜ\\n{1A}ヒゲ屋のおやじから{1A}買ったのさ{1B}",
+   "jp_show": "どうでい りっぱな ヒゲだろ？\\n 実はこれ つけヒゲなんだぜ\\n ヒゲ屋のおやじから 買ったのさ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_aebb4c57a9af",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=7;lines<=1",
+   "jp": "モオー{1A}モオー",
+   "jp_show": "モオー モオー",
+   "legacy_len": 9
+  },
+  {
+   "unit_id": "u_0a873780ec4b",
+   "class": "fullscan-candidate",
+   "role": "inline-candidate",
+   "constraints": "max_slot=5",
+   "jp": "ンモーッ",
+   "jp_show": "ンモーッ",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_62f53c9fd6af",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "なんでもな{1A}この先ずっと東には\\n{1A}半島があってな{1A}そこには\\n{1A}モンビット族の遺跡が{1A}あるそうだ",
+   "jp_show": "なんでもな この先ずっと東には\\n 半島があってな そこには\\n モンビット族の遺跡が あるそうだ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_35452d7b8749",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "まったく…\\n{1A}うちのやどろくときたら\\n{1A}また酒場に{1A}入りびたってるよ{1B}",
+   "jp_show": "まったく…\\n うちのやどろくときたら\\n また酒場に 入りびたってるよ",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_e6d7684232f4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "ずっとずっと東の海岸に\\n{1A}トムスの村ってのが{1A}あるってさ",
+   "jp_show": "ずっとずっと東の海岸に\\n トムスの村ってのが あるってさ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_1b4d717b9582",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=47",
+   "jp": "いや{1A}まったくほんとに\\n{1A}実に{1A}りっぱなヒゲですね{1A}だんな\\n{1A}つけヒゲかと{1A}思いましたよ{1B}",
+   "jp_show": "いや まったくほんとに\\n 実に りっぱなヒゲですね だんな\\n つけヒゲかと 思いましたよ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_edd7a784d5c3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "や{1B}{1A}いらっしゃい{1B}\\n{1A}だんなさん{1A}りっぱなヒゲですなあ\\n{1A}さ{1A}どうぞどうぞ{1A}中へ{1B}",
+   "jp_show": "や いらっしゃい \\n だんなさん りっぱなヒゲですなあ\\n さ どうぞどうぞ 中へ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_c5e5b6fe8421",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "や{1B}{1A}いらっしゃい{1B}\\n{1A}ありゃ{1A}だめだよ{1A}ここは酒場だ{1B}\\n{1A}子どもは{1A}かえった{1A}かえった{1B}",
+   "jp_show": "や いらっしゃい \\n ありゃ だめだよ ここは酒場だ \\n 子どもは かえった かえった",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_7f67b44bc67f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "おや{1A}おや{1A}だんなさん\\n{1A}もう{1A}酔っぱらっちまったのかい？\\n{1A}おくで{1A}ゆっくりして来なよ",
+   "jp_show": "おや おや だんなさん\\n もう 酔っぱらっちまったのかい？\\n おくで ゆっくりして来なよ",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_2014084ba1fe",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "ヒゲのだんなさん{1A}飲んでいけ\\n{1A}いっぱい{1A}·13··10·ゴールドだ{1B}\\n{1A}",
+   "jp_show": "ヒゲのだんなさん 飲んでいけ\\n いっぱい [13][10]ゴールドだ \\n",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_5627308f0dff",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=1",
+   "jp": "そうこなくっちゃ{1B}\\n{1A}はいよ{1A}だんな{1A}やってくれよ{1B}",
+   "jp_show": "そうこなくっちゃ \\n はいよ だんな やってくれよ",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_6e2b0156ff85",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=76",
+   "jp": "へい·13··10·ゴールドだ{1A}まいど{1B}\\n＠Ｍは{1A}お酒を飲んでしまった{1B}\\n{1A}\\n＠Ｍは{1A}気分が変になった{1B}\\n＠Ｍは{1A}酔っぱらってしまった{1B}\\n{1A}",
+   "jp_show": "へい[13][10]ゴールドだ まいど \\n@Mは お酒を飲んでしまった \\n \\n@Mは 気分が変になった \\n@Mは 酔っぱらってしまった \\n",
+   "legacy_len": 112
+  },
+  {
+   "unit_id": "u_e16bcdb8cf4f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "なんでい{1A}だんなったら\\n{1A}お金持って来なきゃ{1A}だめですぜ{1B}\\n{1A}ひやかしは{1A}よしてください{1B}",
+   "jp_show": "なんでい だんなったら\\n お金持って来なきゃ だめですぜ \\n ひやかしは よしてください",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_425500153b33",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "なんだ{1A}だんなさん\\n{1A}飲まないのかい？{1A}ここは酒場だ\\n{1A}だったら{1A}また来なよ{1B}",
+   "jp_show": "なんだ だんなさん\\n 飲まないのかい？ ここは酒場だ\\n だったら また来なよ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_422f56c937c1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=15;lines<=1",
+   "jp": "ウ{1A}ウイーッ{1A}ヒック{1A}ヒック{1B}",
+   "jp_show": "ウ ウイーッ ヒック ヒック",
+   "legacy_len": 13
+  }
+ ]
+}

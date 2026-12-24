@@ -1,0 +1,216 @@
+{
+ "batch_id": "b038_bank_033",
+ "scene": "bank_033",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_00d8f36275f8",
+   "jp": "兵士は @[11]を\\n使った \\n"
+  },
+  {
+   "unit_id": "u_ffba208d7f26",
+   "jp": "あ ありがとう ございます \\n 元気が 出てまいりました \\n これで村へ帰れます"
+  }
+ ],
+ "names": "ミルク = Milk; エーデン = Eden; トコス = Tokos; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_34e21ad2d61d",
+   "class": "fullscan-candidate",
+   "role": "inline-candidate",
+   "constraints": "max_slot=26",
+   "jp": "おお{1A}勇者＠Ｍさん{1B}\\n{1A}お元気ですか？",
+   "jp_show": "おお 勇者@Mさん \\n お元気ですか？",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_18d33b875a75",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "なに{1B}{1A}アリの化け物共を\\n{1A}退治しなすったって？\\n{1A}なんと{1A}勇気のある若者だ{1B}",
+   "jp_show": "なに アリの化け物共を\\n 退治しなすったって？\\n なんと 勇気のある若者だ",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_40968b292388",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "アリの化け物共は{1A}ギ酸を\\n{1A}吐きかけてくるそうだ{1B}\\n{1A}とても{1A}俺達にはたちうちできん{1B}",
+   "jp_show": "アリの化け物共は ギ酸を\\n 吐きかけてくるそうだ \\n とても 俺達にはたちうちできん",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_3909fda76ad0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=80;lines<=1",
+   "jp": "あ{1A}あなたが連れているのは\\n{1A}ドラゴンでは？\\n{1A}\\n{1E}そ{1A}それでは{1A}あなたは…\\n{1A}モンビット族の{1A}大神官どの{1B}\\n{1A}おお{1A}希望が出てまいりました{1B}",
+   "jp_show": "あ あなたが連れているのは\\n ドラゴンでは？\\n \\n{1E}そ それでは あなたは…\\n モンビット族の 大神官どの \\n おお 希望が出てまいりました",
+   "legacy_len": 123
+  },
+  {
+   "unit_id": "u_6bdb15d425a1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=101;lines<=6",
+   "jp": "邪悪の者共を{1A}倒すにゃ\\n{1A}ドラゴンでもいないと{1A}無理だよな\\n{1A}でも{1A}ドラゴンがいたって\\n{1E}ドラゴンを{1A}操ることのできる\\n{1A}モンビット族が{1A}いなければなー\\n{1A}ああ{1A}もう絶望だ……",
+   "jp_show": "邪悪の者共を 倒すにゃ\\n ドラゴンでもいないと 無理だよな\\n でも ドラゴンがいたって\\n{1E}ドラゴンを 操ることのできる\\n モンビット族が いなければなー\\n ああ もう絶望だ……",
+   "legacy_len": 145
+  },
+  {
+   "unit_id": "u_32f248cc8273",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "エーデンの町は\\n{1A}にぎやかなんだってね\\n{1A}あづかり屋も{1A}あるそうですね{1B}",
+   "jp_show": "エーデンの町は\\n にぎやかなんだってね\\n あづかり屋も あるそうですね",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_8807d2600547",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "流砂が{1A}消えました{1B}\\n{1A}おかげで{1A}町へも\\n{1A}行けるように{1A}なりました{1B}",
+   "jp_show": "流砂が 消えました \\n おかげで 町へも\\n 行けるように なりました",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_636c57f8a797",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "村の北東に{1A}エーデンの町が\\n{1A}あるのだが{1A}流砂のために\\n{1A}行き来が{1A}できなくなってしまった",
+   "jp_show": "村の北東に エーデンの町が\\n あるのだが 流砂のために\\n 行き来が できなくなってしまった",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_83722929d08e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "あなたは{1A}村を救ってくれた\\n{1A}勇者さまの{1A}お仲間ですか？\\n{1A}だって{1A}耳が長いですもの",
+   "jp_show": "あなたは 村を救ってくれた\\n 勇者さまの お仲間ですか？\\n だって 耳が長いですもの",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_deded88cddc3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "あなたは{1A}流砂を止めてくれた\\n{1A}勇者でしょ{1B}\\n{1A}はい{1A}覚えていますとも{1B}",
+   "jp_show": "あなたは 流砂を止めてくれた\\n 勇者でしょ \\n はい 覚えていますとも",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_478dabf1fafd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=1",
+   "jp": "あーよかった{1A}流砂がきえた{1B}\\n{1A}一時は{1A}どうなるかと{1A}思った{1B}",
+   "jp_show": "あーよかった 流砂がきえた \\n 一時は どうなるかと 思った",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_f4e5fb0fc31d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "た{1A}たいへんだーっ{1B}\\n{1A}い{1A}家が流砂に\\n{1A}のみこまれちゃうよーっ{1B}{1B}{1B}",
+   "jp_show": "た たいへんだーっ \\n い 家が流砂に\\n のみこまれちゃうよーっ",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_4885a4f33132",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=12",
+   "jp": "ここは{1A}トコスの村です",
+   "jp_show": "ここは トコスの村です",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_0185e31a10c3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=2",
+   "jp": "ひゃあ{1B}\\n{1A}今日も元気{1B}{1A}ミルクがうまいぜ{1B}",
+   "jp_show": "ひゃあ \\n 今日も元気 ミルクがうまいぜ",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_1f4814f94a04",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "光は消えるわ{1A}流砂はおきるわ{1B}\\n{1A}牛も{1A}びっくりしちまって\\n{1A}ミルクを{1A}出さなくなっちまった{1B}",
+   "jp_show": "光は消えるわ 流砂はおきるわ \\n 牛も びっくりしちまって\\n ミルクを 出さなくなっちまった",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_2ed038c64d82",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=5;lines<=1",
+   "jp": "んもーっ{1B}",
+   "jp_show": "んもーっ",
+   "legacy_len": 4
+  },
+  {
+   "unit_id": "u_858b869b2e55",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=7;lines<=1",
+   "jp": "んももぉーっ{1B}",
+   "jp_show": "んももぉーっ",
+   "legacy_len": 6
+  },
+  {
+   "unit_id": "u_f97a803368f2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "くっ{1A}くそ{1B}{1A}邪悪の化け物に\\n{1A}やられてしまった{1B}\\n{1A}村まで今一歩なのに{1A}動",
+   "jp_show": "くっ くそ 邪悪の化け物に\\n やられてしまった \\n 村まで今一歩なのに 動",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_bd8221b2a688",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=4",
+   "jp": "けんのだ",
+   "jp_show": "けんのだ",
+   "legacy_len": 5
+  },
+  {
+   "unit_id": "u_15382b940476",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=4",
+   "jp": "旅のお方{1B}{1A}も{1A}もし\\n{1A}＠·11·を{1A}お持ちなら\\n{1A}いただけんか？\\n{1A}",
+   "jp_show": "旅のお方 も もし\\n @[11]を お持ちなら\\n いただけんか？\\n",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_de3f9c6441e2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "そ{1A}そうですか…残念です\\n{1A}ワシも{1A}ここでくち果てるのか…{1B}\\n{1A}今一度{1A}妻に会いたかった{1B}",
+   "jp_show": "そ そうですか…残念です\\n ワシも ここでくち果てるのか… \\n 今一度 妻に会いたかった",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_7c0cdc4c6f41",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "＠·10·は{1A}兵士に\\n＠·11·を{1A}渡した",
+   "jp_show": "@[10]は 兵士に\\n@[11]を 渡した",
+   "legacy_len": 34
+  }
+ ]
+}

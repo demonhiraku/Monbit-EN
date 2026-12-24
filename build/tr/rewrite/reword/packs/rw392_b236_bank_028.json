@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw392_b236_bank_028",
+ "source_batch": "b236_bank_028",
+ "scene": "bank_028",
+ "names": "(none)",
+ "fingerprint": "ff640331175dfd91",
+ "rows": [
+  {
+   "unit_id": "u_5b544dc1c9d6",
+   "class": "markerless-plain",
+   "jp": "タッぷサをウ？{1A}·13·",
+   "jp_show": "タッぷサをウ？ [13]",
+   "old_en": "Tap Sawo? [13]",
+   "constraints": "max_slot=9",
+   "fit": {
+    "src": "9",
+    "enc_bytes": "11",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "79",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=9"
+   }
+  }
+ ]
+}

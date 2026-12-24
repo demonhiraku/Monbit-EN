@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw126_b075_bank_057",
+ "fingerprint": "66e1d4ac8259b7dd",
+ "units": {
+  "u_5397388a5ab0": {
+   "old": "Would you investigate the ruins for us?\\nAnd if there is medicine there,\\ncould you please give it to us?",
+   "new": "Please check the ruins for us.\\nIf you find medicine,\\nplease give it to us.",
+   "round": 1
+  },
+  "u_fa94ef0f226d": {
+   "old": "Please, I beg you.\\nPlease save the people\\nof Mokkoro Village.",
+   "new": "I beg you, please.\\nSave the people\\nof Mokkoro Village.",
+   "round": 1
+  },
+  "u_c7d1da51cab7": {
+   "old": "I will tell this to the guardian\\nwho protects the ruins.\\n",
+   "new": "I'll tell the guardian\\nwho protects the ruins.\\n",
+   "round": 1
+  },
+  "u_e924d63cab44": {
+   "old": "@[11] takes\\n@[12] damage",
+   "new": "@[12] damage\\nto @[11]",
+   "round": 2
+  },
+  "u_10d06a0fbe07": {
+   "old": "I will return to Mokkoro Village,\\npray to God that the medicine is found,\\nand wait for you.",
+   "new": "I'll return to Mokkoro Village,\\npray to God for medicine,\\nand wait for you.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

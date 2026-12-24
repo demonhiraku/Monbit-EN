@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw028_b019_bank_016",
+ "source_batch": "b019_bank_016",
+ "scene": "bank_016",
+ "names": "雪男 = Ape; バクーン = Bakun; バンガー = Banger; 邪王ビング = Bing; 邪黒竜 = BlkDrg; デムンガ = Demunga; アイスバク = Icebak; クグツーバ = Kugutuba; メガデムンガ = Mega Demunga; オンアダ = Onada; プテラード = Pterad; サトリメス = Satrimes; シーラミック = Sheeramic; クモ魔道 = Spider; スパイの男 = Spy; モンビット族 = Monbit",
+ "fingerprint": "c1e88c9f6be2628d",
+ "rows": [
+  {
+   "unit_id": "u_cf90f335df74",
+   "class": "markerless-plain",
+   "jp": "神化のランプは\\n炎のかべを{1A}つくりだした",
+   "jp_show": "神化のランプは\\n炎のかべを つくりだした",
+   "old_en": "The Lamp of Deification\\ncreated a wall of flame.",
+   "constraints": "max_slot=24",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "32",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24"
+   }
+  },
+  {
+   "unit_id": "u_22602813da92",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\n音もなく{1A}くずれさった",
+   "jp_show": "@[11]は\\n音もなく くずれさった",
+   "old_en": "@[11]\\ncrumbled away without a sound.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "24",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_2c2339e9f8df",
+   "class": "markerless-plain",
+   "jp": "クグツーバは\\n戦いの{1A}かまえをとった{1B}\\n",
+   "jp_show": "クグツーバは\\n戦いの かまえをとった \\n",
+   "old_en": "Kugutuba\\ntook a battle stance. \\n",
+   "constraints": "max_slot=67",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "22",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "154",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20"
+   }
+  },
+  {
+   "unit_id": "u_9a7efa8cc6fd",
+   "class": "dialogue",
+   "jp": "フフフ……\\n{1E}おまえらは{1A}すでに\\n{1A}おれさまの{1A}てのなかに\\n{1A}いるぞ{1B}{1A}フフフ……",
+   "jp_show": "フフフ……\\n{1E}おまえらは すでに\\n おれさまの てのなかに\\n いるぞ フフフ……",
+   "old_en": "Heh heh heh...\\n{1E}You're already\\nin the palm of my hand,\\nheh heh heh...",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "49",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "3",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_74b7bc6a0edf",
+   "class": "dialogue",
+   "jp": "おまえたち{1A}まったく\\n{1A}むこう見ずな{1A}種族だね\\n{1A}",
+   "jp_show": "おまえたち まったく\\n むこう見ずな 種族だね\\n",
+   "old_en": "You people are a truly\\nreckless race, aren't you?\\n",
+   "constraints": "max_slot=28;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "33",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "119",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5745117baa1d",
+   "class": "markerless-plain",
+   "jp": "デムンガは\\n戦いの{1A}かまえをとった",
+   "jp_show": "デムンガは\\n戦いの かまえをとった",
+   "old_en": "Demunga\\ntook a battle stance.",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "20",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "147",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  },
+  {
+   "unit_id": "u_1da59bff38fc",
+   "class": "markerless-plain",
+   "jp": "メガデムンガは\\n戦いの{1A}かまえをとった",
+   "jp_show": "メガデムンガは\\n戦いの かまえをとった",
+   "old_en": "Mega Demunga\\ntook a battle stance.",
+   "constraints": "max_slot=21",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "24",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "136",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21"
+   }
+  },
+  {
+   "unit_id": "u_b05357e415be",
+   "class": "dialogue",
+   "jp": "ゲフフフフ\\n{1A}ひさびさの{1A}えさが\\n{1A}やって来きたわい{1B}",
+   "jp_show": "ゲフフフフ\\n ひさびさの えさが\\n やって来きたわい",
+   "old_en": "Gefufufu\\nSome fresh prey has\\ncome along at last!",
+   "constraints": "max_slot=28;lines<=1",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "32",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "136",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=1"
+   }
+  }
+ ]
+}

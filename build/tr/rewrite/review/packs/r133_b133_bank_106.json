@@ -1,0 +1,160 @@
+{
+ "batch_id": "r133_b133_bank_106",
+ "names": "アルゴール = Algoll; 復活の星砂 = Revival Sand (short: RevivSand); ウタル = Utal; ギフル族 = Gifuru",
+ "rows": [
+  {
+   "unit_id": "u_d6e605e6a64e",
+   "class": "dialogue",
+   "jp": "私{1A}これからは\\n{1A}お母さんたちの言うこと\\n{1A}ちゃんと{1A}聞くようにするわ{1B}",
+   "jp_show": "私 これからは\\n お母さんたちの言うこと\\n ちゃんと 聞くようにするわ",
+   "en": "From now on, I'll listen to what my mom and the others say."
+  },
+  {
+   "unit_id": "u_8f0b6524f015",
+   "class": "dialogue",
+   "jp": "お母さんたちは{1A}あぶないから\\n{1A}外に出ちゃ{1A}だめっていうのよ\\n{1A}でも{1A}お外で遊びたいもの{1A}私",
+   "jp_show": "お母さんたちは あぶないから\\n 外に出ちゃ だめっていうのよ\\n でも お外で遊びたいもの 私",
+   "en": "Mom and the rest say going out is too dangerous. But I want to play outside!"
+  },
+  {
+   "unit_id": "u_3ed0256424d7",
+   "class": "dialogue",
+   "jp": "子供たちを{1A}救っていただき\\n{1A}ありがとう{1A}ございました{1B}\\n{1A}安心して{1A}外で遊ばせられますよ",
+   "jp_show": "子供たちを 救っていただき\\n ありがとう ございました \\n 安心して 外で遊ばせられますよ",
+   "en": "Thank you for saving the children. Now they can play outside in peace."
+  },
+  {
+   "unit_id": "u_dcc0a83dbac6",
+   "class": "dialogue",
+   "jp": "しまった{1B}\\n{1A}見張りをしていたのに\\n{1A}また{1A}子供たちが{1B}",
+   "jp_show": "しまった \\n 見張りをしていたのに\\n また 子供たちが",
+   "en": "Oh no! I was on watch, and the kids are gone again!"
+  },
+  {
+   "unit_id": "u_7b85a14c33e0",
+   "class": "dialogue",
+   "jp": "最近{1A}おかしなことに\\n{1A}子供たちが{1A}消えてしまうんだ\\n{1A}こうして{1A}見張りをしるのだが…",
+   "jp_show": "最近 おかしなことに\\n 子供たちが 消えてしまうんだ\\n こうして 見張りをしるのだが…",
+   "en": "Oddly, kids have been vanishing lately. I'm on watch like this, but..."
+  },
+  {
+   "unit_id": "u_122ea0c30914",
+   "class": "dialogue",
+   "jp": "まさか{1A}村の近くに\\n{1A}化け物が{1A}住んでいただなんて\\n{1A}なんて{1A}恐しい事なんでしょう",
+   "jp_show": "まさか 村の近くに\\n 化け物が 住んでいただなんて\\n なんて 恐しい事なんでしょう",
+   "en": "To think a monster lived so near the village... How awful!"
+  },
+  {
+   "unit_id": "u_0061bf7b22fd",
+   "class": "dialogue",
+   "jp": "村にいる{1A}旅の人が\\n{1A}妙な事を{1A}言ってたのですけど\\n{1A}事件と{1A}関係あるのかしら？",
+   "jp_show": "村にいる 旅の人が\\n 妙な事を 言ってたのですけど\\n 事件と 関係あるのかしら？",
+   "en": "A traveler in the village said something odd. Could it be related to this?"
+  },
+  {
+   "unit_id": "u_6d9467bb792e",
+   "class": "dialogue",
+   "jp": "この村は{1A}ウタルの村\\n{1A}私たちは{1A}ギフル族です\\n{1A}カボチャの家に{1A}住んでますのよ",
+   "jp_show": "この村は ウタルの村\\n 私たちは ギフル族です\\n カボチャの家に 住んでますのよ",
+   "en": "This is Utal Village. We're the Gifuru. We live in pumpkin houses."
+  },
+  {
+   "unit_id": "u_f3eb30db1661",
+   "class": "dialogue",
+   "jp": "この村は{1A}ウタルの村\\n{1A}私たちは{1A}ギフル族です\\n{1A}カボチャの家に{1A}住んでますの\\n{1E}今{1A}村では{1A}ふしぎな事件が\\n{1A}おきてますのよ{1B}\\n{1A}子供が{1A}消えてしまうんです{1B}",
+   "jp_show": "この村は ウタルの村\\n 私たちは ギフル族です\\n カボチャの家に 住んでますの\\n{1E}今 村では ふしぎな事件が\\n おきてますのよ \\n 子供が 消えてしまうんです",
+   "en": "This is Utal Village. We're the Gifuru. We live in pumpkin houses.\\n{1E}now, something strange is happening here. Kids are disappearing."
+  },
+  {
+   "unit_id": "u_03551a420396",
+   "class": "dialogue",
+   "jp": "お願いじゃ{1B}{1A}子供たちが心配です\\n{1A}行方を{1A}調べていただけんか？\\n{1A}どうか{1A}おたのみ申しますじゃ{1B}",
+   "jp_show": "お願いじゃ 子供たちが心配です\\n 行方を 調べていただけんか？\\n どうか おたのみ申しますじゃ",
+   "en": "Please, I'm so worried about the children. Will you find where they went? I beg you."
+  },
+  {
+   "unit_id": "u_1ba9cb939492",
+   "class": "dialogue",
+   "jp": "あなたに{1A}助けていただいたこと\\n{1A}村の子供たちは{1A}きっと\\n{1A}大人になっても{1A}忘れんでしょう{1B}",
+   "jp_show": "あなたに 助けていただいたこと\\n 村の子供たちは きっと\\n 大人になっても 忘れんでしょう",
+   "en": "The village children will never forget, even grown up, that you saved them."
+  },
+  {
+   "unit_id": "u_2c2d97ec8def",
+   "class": "dialogue",
+   "jp": "これは{1A}皆{1A}消えた子供たち…{1B}\\n{1A}おお{1A}よかった{1A}よかった\\n{1A}さ{1A}早く{1A}家へ入りなさい{1B}{1B}",
+   "jp_show": "これは 皆 消えた子供たち… \\n おお よかった よかった\\n さ 早く 家へ入りなさい",
+   "en": "These are all the missing children... Oh, thank goodness! Now hurry inside."
+  },
+  {
+   "unit_id": "u_b23be5747129",
+   "class": "dialogue",
+   "jp": "アルゴールという{1A}化け物に…\\n{1A}そうだったのですか{1B}\\n{1A}なんと{1A}お礼をすればよいか…\\n{1E}そうじゃ{1B}{1A}これをお持ちください\\n{1A}村に伝わる宝{1A}復活の星砂です\\n{1A}それと…\\n{1E}その恐ろしい{1A}＠·11·は\\n{1A}わしが{1A}責任をもって\\n{1A}お預かり{1A}いたしましょう",
+   "jp_show": "アルゴールという 化け物に…\\n そうだったのですか \\n なんと お礼をすればよいか…\\n{1E}そうじゃ これをお持ちください\\n 村に伝わる宝 復活の星砂です\\n それと…\\n{1E}その恐ろしい @[11]は\\n わしが 責任をもって\\n お預かり いたしましょう",
+   "en": "A monster called Algoll... So that was it. How can I ever thank you...\\n{1E}Yes, take this. It's our village treasure, Revival Sand. And...\\n{1E}That dreadful @[11], I'll take responsibility and hold it for you."
+  },
+  {
+   "unit_id": "u_f9e84e40e3c7",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n＠·11·を\\n手渡した",
+   "jp_show": "@[10]は\\n@[11]を\\n手渡した",
+   "en": "@[10] handed over @[11]."
+  },
+  {
+   "unit_id": "u_db2c50c2fc4b",
+   "class": "markerless-plain",
+   "jp": "＠·10·が\\n＠·12·の道具袋から\\n＠·11·を{1A}手渡した",
+   "jp_show": "@[10]が\\n@[12]の道具袋から\\n@[11]を 手渡した",
+   "en": "@[10] gave @[11] from @[12]'s item bag."
+  },
+  {
+   "unit_id": "u_e8f7e8aa7f0c",
+   "class": "markerless-plain",
+   "jp": "＠·12·は\\n＠·11·を\\n手渡した",
+   "jp_show": "@[12]は\\n@[11]を\\n手渡した",
+   "en": "@[12] handed over @[11]."
+  },
+  {
+   "unit_id": "u_5e6060ddfa6c",
+   "class": "dialogue",
+   "jp": "もしも{1A}お仲間が息絶えた時\\n{1A}その星砂を{1A}お使いください{1B}\\n{1A}ありがとう{1A}ございました{1B}",
+   "jp_show": "もしも お仲間が息絶えた時\\n その星砂を お使いください \\n ありがとう ございました",
+   "en": "If a companion ever falls, please use that Revival Sand. Thank you so much."
+  },
+  {
+   "unit_id": "u_ae4a878a2beb",
+   "class": "dialogue",
+   "jp": "わしは{1A}村の長老ですじゃ\\n{1A}村の者たちに{1A}事件のこと\\n{1A}聞きなされましたかの",
+   "jp_show": "わしは 村の長老ですじゃ\\n 村の者たちに 事件のこと\\n 聞きなされましたかの",
+   "en": "I'm the village elder. Have the villagers told you about the incident?"
+  },
+  {
+   "unit_id": "u_8eacc9f06aac",
+   "class": "dialogue",
+   "jp": "なんとも{1A}ふしぎな出来事ですじゃ\\n{1A}どこからともなく{1A}笛の音がしての\\n",
+   "jp_show": "なんとも ふしぎな出来事ですじゃ\\n どこからともなく 笛の音がしての\\n",
+   "en": "How strange. A flute sounds from somewhere..."
+  },
+  {
+   "unit_id": "u_26c323e8ff37",
+   "class": "record",
+   "jp": "すると{1A}ワシら頭がボーッとして",
+   "jp_show": "すると ワシら頭がボーッとして",
+   "en": "Then our heads got hazy..."
+  },
+  {
+   "unit_id": "u_d3e54c8e8e5b",
+   "class": "dialogue",
+   "jp": "わけがわからんようになっての\\n{1A}気がつくと{1A}子供が消えてるんじゃ\\n{1A}まったく{1A}奇怪なことじゃて…\\n{1E}ん…{1B}{1A}やや{1A}この音は…\\n{1A}これじゃ{1A}この笛の音じゃ{1B}\\n{1A}これを聞くと{1A}か{1A}体が……",
+   "jp_show": "わけがわからんようになっての\\n 気がつくと 子供が消えてるんじゃ\\n まったく 奇怪なことじゃて…\\n{1E}ん… やや この音は…\\n これじゃ この笛の音じゃ \\n これを聞くと か 体が……",
+   "en": "We lose all sense of things, and when we come to, the child is gone. Truly bizarre...\\n{1E}Hm... Oh, this sound... That's it, this flute! Hearing it, your, your body..."
+  },
+  {
+   "unit_id": "u_c6e9957e5f9a",
+   "class": "markerless-plain",
+   "jp": "ふしぎな笛の音が{1A}聞こえてきた{1B}\\nどうしたことか{1A}＠·10·たちは\\n動くことが{1A}できなくなった",
+   "jp_show": "ふしぎな笛の音が 聞こえてきた \\nどうしたことか @[10]たちは\\n動くことが できなくなった",
+   "en": "A strange flute sound came. Somehow, @[10] and the rest can't move now."
+  }
+ ]
+}

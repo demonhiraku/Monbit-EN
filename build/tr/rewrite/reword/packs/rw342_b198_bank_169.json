@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw342_b198_bank_169",
+ "source_batch": "b198_bank_169",
+ "scene": "bank_169",
+ "names": "邪帝ギール = Gheel; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "87cdc7527d2c8724",
+ "rows": [
+  {
+   "unit_id": "u_d97fe805faf1",
+   "class": "dialogue",
+   "jp": "私は{1A}先祖代々{1A}この城に住む者\\n{1A}人々に{1A}憎まれるようなことは\\n{1A}これっぽっちも{1A}ございませんわ\\n{1E}そんなことは{1A}気にせずに\\n{1A}せっかく{1A}いらしたんですもの\\n{1A}遊んでいって{1A}くださいな\\n{1E}あちらの部屋に\\n{1A}お食事も{1A}用意してございます\\n{1A}旅の話でも{1A}聞かせてください\\n{1E}近所の村の男たちも{1A}遊びに来て\\n{1A}すっかり{1A}ここが\\n{1A}気に入ったようですのよ\\n{1E}さあ{1A}さあ\\n{1A}えんりょ{1A}なさらずに\\n{1A}あちらの部屋へ…",
+   "jp_show": "私は 先祖代々 この城に住む者\\n 人々に 憎まれるようなことは\\n これっぽっちも ございませんわ\\n{1E}そんなことは 気にせずに\\n せっかく いらしたんですもの\\n 遊んでいって くださいな\\n{1E}あちらの部屋に\\n お食事も 用意してございます\\n 旅の話でも 聞かせてください\\n{1E}近所の村の男たちも 遊びに来て\\n すっかり ここが\\n 気に入ったようですのよ\\n{1E}さあ さあ\\n えんりょ なさらずに\\n あちらの部屋へ…",
+   "old_en": "I have lived in this castle for generations.\\n I have done nothing at all\\n for people to hate me for.\\n{1E}Never mind that.\\n You came all this way,\\n so please stay and enjoy yourselves.\\n{1E}A meal is waiting in that room.\\n Please tell me tales of your travels.\\n{1E}The men from the nearby village come to play too,\\n and they seem to have quite\\n taken a liking to this place.\\n{1E}Come, come,\\n don't hold back.\\n To that room over there...",
+   "constraints": "max_slot=235;lines<=15",
+   "fit": {
+    "src": "235",
+    "enc_bytes": "257",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "18",
+    "pages": "8",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=235;jp_lines=15"
+   }
+  },
+  {
+   "unit_id": "u_800ced04f2b8",
+   "class": "dialogue",
+   "jp": "あてにもならぬ{1A}ドラゴンなど\\n{1A}野に放ち{1A}もちっと剣に\\n{1A}みがきをかけたがよいぞ{1A}ふふふ",
+   "jp_show": "あてにもならぬ ドラゴンなど\\n 野に放ち もちっと剣に\\n みがきをかけたがよいぞ ふふふ",
+   "old_en": "A useless dragon like that--\\n let it loose in the wild and\\n sharpen your sword more, hmm? Fufufu.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "67",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c1c6a66672aa",
+   "class": "dialogue",
+   "jp": "決して{1A}臆して{1A}逃げるでないぞ{1B}\\n{1A}必ず{1A}この邪帝ギールの元へ\\n{1A}来るのだぞ{1B}{1A}はは…ははははは…",
+   "jp_show": "決して 臆して 逃げるでないぞ \\n 必ず この邪帝ギールの元へ\\n 来るのだぞ はは…ははははは…",
+   "old_en": "Never cower and run.\\n You must come to me, Evil Emperor Gheel,\\n without fail. Haha...hahahaha...",
+   "constraints": "max_slot=59;lines<=3",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "63",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_906adb3ec668",
+   "class": "dialogue",
+   "jp": "ふうむ…\\n{1A}来たか{1A}ここまで…\\n{1A}恐れを知らぬ{1A}者たちよな",
+   "jp_show": "ふうむ…\\n 来たか ここまで…\\n 恐れを知らぬ 者たちよな",
+   "old_en": "Hmm...\\n So you've come this far...\\n You know no fear, do you?",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "39",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a6ec85bcd1bd",
+   "class": "dialogue",
+   "jp": "このギール\\n{1A}なかなかに{1A}感心させられたぞ\\n{1A}だがな…",
+   "jp_show": "このギール\\n なかなかに 感心させられたぞ\\n だがな…",
+   "old_en": "This Gheel\\n is quite impressed.\\n But, you see...",
+   "constraints": "max_slot=30;lines<=3",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "31",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "125",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9b55ed8d8862",
+   "class": "dialogue",
+   "jp": "おまえたち\\n{1A}·15·人の邪王を{1A}倒したとて\\n{1A}いい気に{1A}なるではないぞ",
+   "jp_show": "おまえたち\\n [15]人の邪王を 倒したとて\\n いい気に なるではないぞ",
+   "old_en": "Don't get cocky\\n just because you defeated\\n [15] Evil Kings.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "40",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_36c183ad6c8a",
+   "class": "dialogue",
+   "jp": "私は{1A}はなから\\n{1A}あ奴らなど{1A}あてにはしとらん\\n{1A}私の信ずるものは…",
+   "jp_show": "私は はなから\\n あ奴らなど あてにはしとらん\\n 私の信ずるものは…",
+   "old_en": "From the start, I\\n never counted on those fellows.\\n What I believe in is...",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "45",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0fd43a82420a",
+   "class": "dialogue",
+   "jp": "力よ{1B}{1A}このギール自身の持つ\\n{1A}天に流れし{1A}妖星ギールより得た\\n{1A}偉大なる{1A}邪悪のパワーよ{1B}{1B}",
+   "jp_show": "力よ このギール自身の持つ\\n 天に流れし 妖星ギールより得た\\n 偉大なる 邪悪のパワーよ",
+   "old_en": "Power! The great evil power\\n this Gheel himself holds,\\n gained from the comet Gheel in the heavens!",
+   "constraints": "max_slot=60;lines<=3",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "63",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=3"
+   }
+  }
+ ]
+}

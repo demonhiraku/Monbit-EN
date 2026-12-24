@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw319_b182_bank_137",
+ "fingerprint": "93f1a7af32e8f69f",
+ "units": {
+  "u_0c8e46c294ec": {
+   "old": "Looking at you, as expected,\\nyou cannot hide your fatigue so far.\\nYou are panting, are you not?",
+   "new": "As I see it, you can't hide\\nyour fatigue. You're panting, aren't you?",
+   "round": 1
+  },
+  "u_e931a3d7345d": {
+   "old": "You have done well to come this far.\\nIt is about time you\\nfound ease here.",
+   "new": "You did well to come this far.\\nIt's about time you\\nfound ease here.",
+   "round": 1
+  },
+  "u_513697b72979": {
+   "old": "@[10]'s\\n@[11] has returned.",
+   "new": "@[10]'s\\n@[11] is back.",
+   "round": 1
+  },
+  "u_9a827f26e336": {
+   "old": "Fu fu fu fu fu... Then\\nshall we leave the talk at about that?\\nI am a busy man, after all.",
+   "new": "Fu fu fu fu fu... So\\nlet's end the talk here.\\nI'm a busy man, you see.",
+   "round": 2
+  },
+  "u_7b14722f2505": {
+   "old": "Now then, you lot,\\nat last let me be entertained\\nby this Evil Emperor Gheel.",
+   "new": "Now, you lot,\\nlet me enjoy Evil Emperor\\nGheel at last.",
+   "round": 2
+  },
+  "u_4329ca95ffc4": {
+   "old": "Ha ha\\nha ha ha ha ha ha...\\nHere I come.",
+   "new": "Ha ha\\nha ha ha ha ha...\\nOff I go!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

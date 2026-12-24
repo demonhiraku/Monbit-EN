@@ -1,0 +1,160 @@
+{
+ "batch_id": "r065_b065_bank_051",
+ "names": "つるのロープ = Vine Rope; トビー = Toby; カバロ = Kabaro; モッコロ = Mokkoro; 大神官 = Great Priest; モンビット族 = Monbit; トイジン族 = Toijin",
+ "rows": [
+  {
+   "unit_id": "u_51ef1cbabd8b",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n力が{1A}·11·つ上った",
+   "jp_show": "@Mは\\n力が [11]つ上った",
+   "en": "@M gained\\n[11] Strength."
+  },
+  {
+   "unit_id": "u_0c2c04caa9b8",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\n力が{1A}·11·つ上った",
+   "jp_show": "@Qは\\n力が [11]つ上った",
+   "en": "@Q gained\\n[11] Strength."
+  },
+  {
+   "unit_id": "u_85378d3820a9",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは\\n力が{1A}·11·つ上った",
+   "jp_show": "@Dは\\n力が [11]つ上った",
+   "en": "@D's\\nStrength grew [11]."
+  },
+  {
+   "unit_id": "u_d799b89e83c7",
+   "class": "markerless-plain",
+   "jp": "温泉の薬が{1A}効いた{1B}\\n{1A}\\n{1A}",
+   "jp_show": "温泉の薬が 効いた \\n \\n",
+   "en": "The spring drug worked.\\n"
+  },
+  {
+   "unit_id": "u_41111663680b",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\nすばやさが{1A}·11·つ上った",
+   "jp_show": "@Mは\\nすばやさが [11]つ上った",
+   "en": "@M's\\nAgility rose by [11]."
+  },
+  {
+   "unit_id": "u_9eb5dd5e7011",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\nすばやさが{1A}·11·つ上った",
+   "jp_show": "@Qは\\nすばやさが [11]つ上った",
+   "en": "@Q's\\nAgility rose by [11]."
+  },
+  {
+   "unit_id": "u_6d14964a1e34",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは\\nすばやさが{1A}·11·つ上った",
+   "jp_show": "@Dは\\nすばやさが [11]つ上った",
+   "en": "@D's\\nAgility rose by [11]."
+  },
+  {
+   "unit_id": "u_254588992053",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\nちえが{1A}·11·つ上った",
+   "jp_show": "@Mは\\nちえが [11]つ上った",
+   "en": "@M's\\nWisdom gained [11]."
+  },
+  {
+   "unit_id": "u_bce324f89e0a",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\nちえが{1A}·11·つ上った",
+   "jp_show": "@Qは\\nちえが [11]つ上った",
+   "en": "@Q's\\nWisdom gained [11]."
+  },
+  {
+   "unit_id": "u_a2524e2a5d9e",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは\\nちえが{1A}·11·つ上った",
+   "jp_show": "@Dは\\nちえが [11]つ上った",
+   "en": "@D's\\nWisdom gained [11]."
+  },
+  {
+   "unit_id": "u_d08dec701af5",
+   "class": "dialogue",
+   "jp": "ここは{1A}トイジン族の村\\n{1A}カバロといいます\\n{1A}別名{1A}温泉の村ともいいますのよ{1B}",
+   "jp_show": "ここは トイジン族の村\\n カバロといいます\\n 別名 温泉の村ともいいますのよ",
+   "en": "This is the Toijin village\\n of Kabaro.\\n Folks also call it the hot spring village."
+  },
+  {
+   "unit_id": "u_4f290599a850",
+   "class": "dialogue",
+   "jp": "れん金術師のトビーさんは\\n{1A}カバロの村の{1A}宝です\\n{1A}村の者は{1A}みな尊敬しています{1B}",
+   "jp_show": "れん金術師のトビーさんは\\n カバロの村の 宝です\\n 村の者は みな尊敬しています",
+   "en": "Toby the alchemist is\\n Kabaro's treasure.\\n The whole village respects him."
+  },
+  {
+   "unit_id": "u_356ab5bcb22b",
+   "class": "dialogue",
+   "jp": "村の宝{1A}トビーさんを\\n{1A}助けていただき\\n{1A}ありがとう{1A}ございました{1B}",
+   "jp_show": "村の宝 トビーさんを\\n 助けていただき\\n ありがとう ございました",
+   "en": "Thank you for\\n saving our treasure, Toby."
+  },
+  {
+   "unit_id": "u_d163d06bb042",
+   "class": "dialogue",
+   "jp": "たいへんだ{1B}{1A}たいへんだ{1B}\\n{1A}村に住む{1A}れん金術師トビーさんが\\n{1A}西のどうくつに連れ去られちまった\\n{1E}トビーさんは{1A}流れ出る溶岩を\\n{1A}固める粉を{1A}つくろうとしてたんだ\\n{1A}ああ{1A}どうしよう{1A}どうしよう{1B}",
+   "jp_show": "たいへんだ たいへんだ \\n 村に住む れん金術師トビーさんが\\n 西のどうくつに連れ去られちまった\\n{1E}トビーさんは 流れ出る溶岩を\\n 固める粉を つくろうとしてたんだ\\n ああ どうしよう どうしよう",
+   "en": "Oh no, oh no!\\n Toby the alchemist from our village\\n was dragged off to the cave to the west!\\n{1E}He was trying to make a powder\\n to harden the flowing lava.\\n Oh, what do we do now?"
+  },
+  {
+   "unit_id": "u_4289f1a9971f",
+   "class": "dialogue",
+   "jp": "あ{1A}いかん{1A}いかん{1B}\\n{1A}この温泉に入れるのは{1A}村の者か\\n{1A}モンビットの大神官様だけだぞ{1B}",
+   "jp_show": "あ いかん いかん \\n この温泉に入れるのは 村の者か\\n モンビットの大神官様だけだぞ",
+   "en": "Hold on!\\n Only villagers or the Monbit Great Priest\\n may enter this hot spring!"
+  },
+  {
+   "unit_id": "u_432dfcbfd56d",
+   "class": "dialogue",
+   "jp": "モンビットの大神官様ですね{1B}\\n{1A}トビーさんから{1A}聞いてます\\n{1A}どうぞ{1A}温泉をお使いください{1B}",
+   "jp_show": "モンビットの大神官様ですね \\n トビーさんから 聞いてます\\n どうぞ 温泉をお使いください",
+   "en": "Monbit Great Priest, right?\\nToby let me know.\\nPlease use the hot spring."
+  },
+  {
+   "unit_id": "u_9f6a0d3ee9eb",
+   "class": "dialogue",
+   "jp": "あ{1A}いかん{1A}いかん{1B}\\n{1A}この温泉には{1A}よそ者は入れんぞ\\n{1A}村の者の許しが{1A}なければな{1B}",
+   "jp_show": "あ いかん いかん \\n この温泉には よそ者は入れんぞ\\n 村の者の許しが なければな",
+   "en": "Hold on!\\n Outsiders can't use this hot spring\\n without a villager's say-so."
+  },
+  {
+   "unit_id": "u_84870c3b6138",
+   "class": "dialogue",
+   "jp": "やあ{1A}あんたも湯治かい？\\n{1A}いい湯だなーとくりゃってか{1B}",
+   "jp_show": "やあ あんたも湯治かい？\\n いい湯だなーとくりゃってか",
+   "en": "Hi, you here for a cure too?\\n Nice hot spa, eh?"
+  },
+  {
+   "unit_id": "u_ced5bc7bf319",
+   "class": "dialogue",
+   "jp": "あら{1B}{1A}ここは混浴なのよ\\n{1A}まあ{1A}赤くなっちゃったりして…\\n{1A}うぶな方ね{1B}",
+   "jp_show": "あら ここは混浴なのよ\\n まあ 赤くなっちゃったりして…\\n うぶな方ね",
+   "en": "Oh my, this is a mixed bath.\\n Goodness, you're blushing...\\n How innocent you are."
+  },
+  {
+   "unit_id": "u_0a9b9dbb1245",
+   "class": "dialogue",
+   "jp": "ヒック{1A}温泉入って一杯\\n{1A}こいつあ{1A}やめらんねーな\\n{1A}ウイッ{1A}あー{1A}うんめえや{1B}\\n{1E}おや{1A}お連れさんたら{1A}ずいぶん\\n{1A}人間ばなれした{1A}顔してやんすね\\n{1A}まるで{1A}伝説の{1A}ドラゴン…\\n{1E}ウーイッ{1A}そんなはずねーか\\n{1A}少し{1A}飲みすぎちまったかな…\\n{1A}ヒック{1B}{1A}こりゃこりゃっと{1B}",
+   "jp_show": "ヒック 温泉入って一杯\\n こいつあ やめらんねーな\\n ウイッ あー うんめえや \\n{1E}おや お連れさんたら ずいぶん\\n 人間ばなれした 顔してやんすね\\n まるで 伝説の ドラゴン…\\n{1E}ウーイッ そんなはずねーか\\n 少し 飲みすぎちまったかな…\\n ヒック こりゃこりゃっと",
+   "en": "Hic! Hot spring and a drink,\\n can't beat it!\\n Whee! Ah, so good!\\n{1E}Oh? Your friend has a real\\n inhuman face, doesn't he?\\n Just like the legendary dragon...\\n{1E}Whee! Nah, no way.\\n Guess I drank too much...\\n Hic! Easy now."
+  },
+  {
+   "unit_id": "u_15d5af0eaf88",
+   "class": "dialogue",
+   "jp": "れんきんじゅつしの\\n{1A}トビーちゃまの{1A}おうちだったら\\n{1A}どうぐやさんの{1A}にかいだよ",
+   "jp_show": "れんきんじゅつしの\\n トビーちゃまの おうちだったら\\n どうぐやさんの にかいだよ",
+   "en": "Toby the alchemist's house\\n is on the second floor\\n of the tool shop."
+  },
+  {
+   "unit_id": "u_eb801f37d501",
+   "class": "dialogue",
+   "jp": "あんた{1A}見たとこ若いのに\\n{1A}たいしたもんだね\\n{1A}おいら{1A}ソンケーしちゃうね{1B}",
+   "jp_show": "あんた 見たとこ若いのに\\n たいしたもんだね\\n おいら ソンケーしちゃうね",
+   "en": "Young as you seem,\\n you're quite something.\\n I sure respect you."
+  }
+ ]
+}

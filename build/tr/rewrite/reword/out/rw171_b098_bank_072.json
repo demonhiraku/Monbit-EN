@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw171_b098_bank_072",
+ "fingerprint": "a921962107d5d78c",
+ "units": {
+  "u_64f62cf50aca": {
+   "old": "The seas and islands have had all\\nsorts of monsters living there for ages.\\nSo when you cross the sea,",
+   "new": "Monsters have long lived in the\\nseas and islands.\\nSo when you cross the sea,",
+   "round": 2
+  },
+  "u_bed75e9504eb": {
+   "old": "If you go south from the village\\nand cross the sea,\\nthere's a village called Musk, they say.",
+   "new": "Across the sea, south of\\nthe village, Musk village\\nis said to be.",
+   "round": 2
+  },
+  "u_7eb38952389b": {
+   "old": "But sometimes even dragons couldn't\\nprotect them, and then everyone\\nwas wiped out, they say.\\n{1E}The sea sure is scary.",
+   "new": "But even dragons sometimes can't\\nprotect them, and then all die,\\nthey say.\\n{1E}The sea is scary.",
+   "round": 2
+  },
+  "u_d48035d8a055": {
+   "old": "The people who used to live here\\nmoved to the town of Porossa.\\n{1E}They said they'd start a business,\\na dishwashing shop or something.\\nI wonder if they're doing well?",
+   "new": "The folks who lived here before\\nmoved to Porossa town.\\n{1E}They said they'd open a shop,\\na dishwashing one or so.\\nI wonder if they're doing well?",
+   "round": 2
+  },
+  "u_d43cc2d09d9b": {
+   "old": "With the sea this dirty, the folks in\\nTomus's village must be in trouble.\\nIt's a fishing village, after all...",
+   "new": "The sea's so dirty that Tomus's village\\nmust be worried.\\nIt's a fishing village after all...",
+   "round": 2
+  },
+  "u_7595990e4075": {
+   "old": "Thank goodness, the sea is beautiful again.\\nThe folks in Tomus's village must be\\nhauling nets like in the old days.",
+   "new": "Great, the lovely sea's back.\\nTomus's village folk must also\\nhaul nets like long ago.",
+   "round": 2
+  },
+  "u_f3b347d813e4": {
+   "old": "Well? Aren't my earrings cute?\\nCollecting them is my hobby.\\nOh, yes, do you know?\\n{1E}About earrings that convey your feelings...\\nLong ago, the Monbit are said to have used them.\\nI wonder if they really existed?",
+   "new": "Well? Are my earrings cute?\\nI collect them as a hobby.\\nOh yes, do you know?\\n{1E}Of earrings that show emotion...\\nI hear the Monbit once wore them.\\nDid they truly exist?",
+   "round": 2
+  },
+  "u_6a8a1f49ee0d": {
+   "old": "Everyone asked the Monbit, and crossed\\nto the islands and continents\\nwith dragons protecting them, they say.",
+   "new": "All asked Monbit's dragons\\nto guard their crossing\\nto islands and continents.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

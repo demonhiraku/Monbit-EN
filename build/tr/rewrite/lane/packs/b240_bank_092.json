@@ -1,0 +1,27 @@
+{
+ "batch_id": "b240_bank_092",
+ "scene": "bank_092",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_54eac5109314",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=23",
+   "jp": "宝箱には\\n＠·11·ゴールドが{1A}入っていた",
+   "jp_show": "宝箱には\\n@[11]ゴールドが 入っていた",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_5a5d0fa51fd1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "宝箱には\\n＠·11·が{1A}入っていた",
+   "jp_show": "宝箱には\\n@[11]が 入っていた",
+   "legacy_len": 26
+  }
+ ]
+}

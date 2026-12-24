@@ -1,0 +1,153 @@
+{
+ "batch_id": "r134_b134_bank_106",
+ "names": "カリアランド = Karialand; イムカ = Imuka; トーイ = Toi",
+ "rows": [
+  {
+   "unit_id": "u_fb186271cae7",
+   "class": "dialogue",
+   "jp": "ハッ{1B}{1A}ど{1A}どうなったんじゃ？\\n{1A}体が動かず{1A}頭がボーッとしてたが\\n{1A}何がなんだか……お{1B}{1A}なんと…",
+   "jp_show": "ハッ ど どうなったんじゃ？\\n 体が動かず 頭がボーッとしてたが\\n 何がなんだか……お なんと…",
+   "en": "Huh? Wh-what happened?\\nMy body wouldn't move and my head was fuzzy,\\nand I couldn't make sense of anything... Oh, my..."
+  },
+  {
+   "unit_id": "u_04918331def4",
+   "class": "dialogue",
+   "jp": "また{1A}子供が消えてしまったか{1B}\\n{1A}もう{1A}わしらには…まったく\\n{1A}どうしたらよいか…ああ…\\n{1E}え{1B}？\\n{1A}あなたは{1A}子供がどうなったのか\\n{1A}見ることが{1A}できたじゃと…{1B}\\n{1E}そ{1A}それでは{1A}どうじゃろう\\n{1A}子供たちを{1A}村へ連れ戻すことは\\n{1A}できんのじゃろうか？\\n{1E}お願いじゃ{1B}\\n{1A}行方を{1A}調べていただけんか？\\n{1A}村人を代表して{1A}たのみますじゃ{1B}",
+   "jp_show": "また 子供が消えてしまったか \\n もう わしらには…まったく\\n どうしたらよいか…ああ…\\n{1E}え ？\\n あなたは 子供がどうなったのか\\n 見ることが できたじゃと… \\n{1E}そ それでは どうじゃろう\\n 子供たちを 村へ連れ戻すことは\\n できんのじゃろうか？\\n{1E}お願いじゃ \\n 行方を 調べていただけんか？\\n 村人を代表して たのみますじゃ",
+   "en": "Another child has vanished? We... we truly\\ndon't know what to do... ahh...\\n{1E}Eh? You say you could see what became\\nof the children...?\\n{1E}Th-then, do you think you could bring\\nthe children back to the village?\\n{1E}Please, I beg you. Could you look into\\nwhere they went? I ask for the whole\\nvillage."
+  },
+  {
+   "unit_id": "u_c6d572bc6a03",
+   "class": "dialogue",
+   "jp": "へへ{1A}うちの子も帰ってきました\\n{1A}この前は{1A}ひどい事言っちまって\\n{1A}お恥かしいですや…すんませんね…",
+   "jp_show": "へへ うちの子も帰ってきました\\n この前は ひどい事言っちまって\\n お恥かしいですや…すんませんね…",
+   "en": "Heh heh, my kid's back too.\\nI said bad things before.\\nI'm so ashamed... I'm sorry..."
+  },
+  {
+   "unit_id": "u_4aeca4305925",
+   "class": "dialogue",
+   "jp": "なんだい{1A}あんたはのんきに旅して\\n{1A}わしらの村じゃ\\n{1A}たいへんな事が{1A}おきてるのに{1B}",
+   "jp_show": "なんだい あんたはのんきに旅して\\n わしらの村じゃ\\n たいへんな事が おきてるのに",
+   "en": "What's this? You, off on a carefree trip\\nwhile something terrible is happening\\nin our village?"
+  },
+  {
+   "unit_id": "u_492fd6de1509",
+   "class": "dialogue",
+   "jp": "それとも{1A}ナニかい？\\n{1A}あんた{1A}どうにかしてくれる力でも\\n{1A}持ってるつうのかよ？{1A}え？\\n{1E}人さまの事だと{1A}思いやがって{1B}\\n{1A}このご時勢に{1A}旅だとお\\n{1A}帰ってくれ{1B}{1A}帰れよお{1B}{1B}",
+   "jp_show": "それとも ナニかい？\\n あんた どうにかしてくれる力でも\\n 持ってるつうのかよ？ え？\\n{1E}人さまの事だと 思いやがって \\n このご時勢に 旅だとお\\n 帰ってくれ 帰れよお",
+   "en": "Or what? You saying you've got some\\npower to fix this? Huh?\\n{1E}Easy for you to say! Traveling\\nat a time like this? Go home, go on home!"
+  },
+  {
+   "unit_id": "u_9deda27394e8",
+   "class": "dialogue",
+   "jp": "ぼくたち{1A}子供が\\n{1A}邪悪の者の手先にされるところを\\n{1A}助けてくれて{1A}ありがとう{1B}",
+   "jp_show": "ぼくたち 子供が\\n 邪悪の者の手先にされるところを\\n 助けてくれて ありがとう",
+   "en": "Thank you for saving us kids from being\\nmade into minions of the evil one."
+  },
+  {
+   "unit_id": "u_2f6e9253dca0",
+   "class": "dialogue",
+   "jp": "ぼくたちを\\n{1A}助けてくれて{1A}ありがとう{1B}",
+   "jp_show": "ぼくたちを\\n 助けてくれて ありがとう",
+   "en": "Thank you for\\nsaving us."
+  },
+  {
+   "unit_id": "u_b571328fbb5c",
+   "class": "dialogue",
+   "jp": "ぐすん{1A}ぐすん…\\n{1A}あのね{1A}お友だちがね{1A}みーんな\\n{1A}どっか{1A}いっちゃったの{1A}ぐすっ",
+   "jp_show": "ぐすん ぐすん…\\n あのね お友だちがね みーんな\\n どっか いっちゃったの ぐすっ",
+   "en": "Sniff sniff...\\nY'know, all my friends went\\naway... sniff."
+  },
+  {
+   "unit_id": "u_3f2dd30ee2c1",
+   "class": "dialogue",
+   "jp": "あたしたちが\\n{1A}邪悪の者になってしまうだなんて\\n{1A}とんでもないところだったのね{1B}",
+   "jp_show": "あたしたちが\\n 邪悪の者になってしまうだなんて\\n とんでもないところだったのね",
+   "en": "To think we'd become\\nevil ones... That was\\na close call!"
+  },
+  {
+   "unit_id": "u_d6ca8e9a3d33",
+   "class": "dialogue",
+   "jp": "みんな{1A}どこへ\\n{1A}行っちゃったのかしら…？\\n{1A}つまんないなー",
+   "jp_show": "みんな どこへ\\n 行っちゃったのかしら…？\\n つまんないなー",
+   "en": "I wonder where everyone\\nwent...?\\nIt's so boring."
+  },
+  {
+   "unit_id": "u_5eee72d84e78",
+   "class": "dialogue",
+   "jp": "わーい{1B}{1A}わーい{1B}\\n{1A}よかったあ{1A}みーんなが\\n{1A}帰ってこれてさ{1B}{1B}",
+   "jp_show": "わーい わーい \\n よかったあ みーんなが\\n 帰ってこれてさ",
+   "en": "Yay, yay!\\nI'm so glad! Everyone\\nmade it back!"
+  },
+  {
+   "unit_id": "u_ed24bf29a08d",
+   "class": "dialogue",
+   "jp": "どうしちゃったのかな？\\n{1A}イムカちゃんも{1A}トーイちゃんも\\n{1A}みんな{1A}いなくなっちゃったよ",
+   "jp_show": "どうしちゃったのかな？\\n イムカちゃんも トーイちゃんも\\n みんな いなくなっちゃったよ",
+   "en": "I wonder what happened?\\nImuka and Toi and everyone\\nare all gone."
+  },
+  {
+   "unit_id": "u_4ab103be369c",
+   "class": "dialogue",
+   "jp": "海を東へ行くと\\n{1A}カリアランドという\\n{1A}大陸へ行けるそうですわね{1B}",
+   "jp_show": "海を東へ行くと\\n カリアランドという\\n 大陸へ行けるそうですわね",
+   "en": "If you go east across the sea,\\nthey say you can reach\\na continent called Karialand."
+  },
+  {
+   "unit_id": "u_560d81d50bc5",
+   "class": "dialogue",
+   "jp": "長老さまが{1A}村の事件のことで\\n{1A}何か言ってましたけど…\\n{1A}会いませんでしたか？\\n{1E}ちょっと{1A}外へ出てみるとか言って\\n{1A}出かけたのですけど\\n{1A}外に{1A}いらっしゃると思いますわ",
+   "jp_show": "長老さまが 村の事件のことで\\n 何か言ってましたけど…\\n 会いませんでしたか？\\n{1E}ちょっと 外へ出てみるとか言って\\n 出かけたのですけど\\n 外に いらっしゃると思いますわ",
+   "en": "The elder was saying something about\\nthe village incident... Did you not meet him?\\n{1E}He said he was going to step outside\\nfor a bit and went out, so I think\\nhe's out there."
+  },
+  {
+   "unit_id": "u_01179aa881c6",
+   "class": "dialogue",
+   "jp": "おまえ様が{1A}うちの孫を\\n{1A}助けてくださったのじゃね\\n{1A}なんと{1A}勇気のある方じゃ{1B}",
+   "jp_show": "おまえ様が うちの孫を\\n 助けてくださったのじゃね\\n なんと 勇気のある方じゃ",
+   "en": "So you're the one who saved\\nmy grandchild.\\nWhat a brave person you are."
+  },
+  {
+   "unit_id": "u_68638a89d004",
+   "class": "dialogue",
+   "jp": "孫は{1A}とても元気で\\n{1A}今{1A}となりで遊んでますじゃ\\n{1A}ありがとう{1A}ございました{1B}",
+   "jp_show": "孫は とても元気で\\n 今 となりで遊んでますじゃ\\n ありがとう ございました",
+   "en": "My grandchild is doing very well and is playing right beside me now. Thank you very much."
+  },
+  {
+   "unit_id": "u_c97ec01e18d8",
+   "class": "dialogue",
+   "jp": "どうしたことじゃ\\n{1A}どうしたことじゃ\\n{1A}孫が{1A}どこぞへ消えてしまった{1B}",
+   "jp_show": "どうしたことじゃ\\n どうしたことじゃ\\n 孫が どこぞへ消えてしまった",
+   "en": "What is going on? What is going on? My grandchild has vanished somewhere."
+  },
+  {
+   "unit_id": "u_5b41bf66aa51",
+   "class": "dialogue",
+   "jp": "子供たちを{1A}化け物から\\n{1A}助けてくださった方ですね\\n{1A}なんと{1A}お礼を言ってよいか{1B}",
+   "jp_show": "子供たちを 化け物から\\n 助けてくださった方ですね\\n なんと お礼を言ってよいか",
+   "en": "You're the one who saved the children\\nfrom the monsters, aren't you?\\nHow can I ever thank you enough?"
+  },
+  {
+   "unit_id": "u_ca4c79591104",
+   "class": "dialogue",
+   "jp": "えーっ{1B}{1B}\\n{1A}うちの子が{1A}消えた{1B}？\\n{1A}うーん…バタッ{1B}",
+   "jp_show": "えーっ \\n うちの子が 消えた ？\\n うーん…バタッ",
+   "en": "Whaaat?\\nMy child vanished?\\nUgh... thud."
+  },
+  {
+   "unit_id": "u_ca0db63b746b",
+   "class": "dialogue",
+   "jp": "心配だわ{1A}うちの子ときたら\\n{1A}止めるのもきかずに\\n{1A}また{1A}外へ遊びに出てしまって…",
+   "jp_show": "心配だわ うちの子ときたら\\n 止めるのもきかずに\\n また 外へ遊びに出てしまって…",
+   "en": "I'm so worried. That child of mine\\nwouldn't listen when I tried to stop them\\nand went out to play again..."
+  },
+  {
+   "unit_id": "u_cbc8b8923a4d",
+   "class": "dialogue",
+   "jp": "あたし{1A}いなくなっちゃって\\n{1A}おじいちゃん{1A}心配させちゃった\\n{1A}今度から{1A}気をつけなくちゃ{1B}",
+   "jp_show": "あたし いなくなっちゃって\\n おじいちゃん 心配させちゃった\\n 今度から 気をつけなくちゃ",
+   "en": "I disappeared and made Grandpa worry.\\nI have to be more careful from now on."
+  }
+ ]
+}

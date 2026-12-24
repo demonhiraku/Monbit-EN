@@ -1,0 +1,69 @@
+{
+ "batch_id": "r195_b195_bank_159",
+ "names": "オンアダ = Onada",
+ "rows": [
+  {
+   "unit_id": "u_80265ea74433",
+   "class": "dialogue",
+   "jp": "おう{1A}おう{1A}おう{1B}\\n{1A}まったく{1A}しつっこい奴らだぜ{1B}\\n{1A}よくも{1A}ここまで来たもんでい",
+   "jp_show": "おう おう おう \\n まったく しつっこい奴らだぜ \\n よくも ここまで来たもんでい",
+   "en": "Oh, oh, oh. \\n Such a stubborn bunch. \\n You really made it this far."
+  },
+  {
+   "unit_id": "u_70aa0ac34bc4",
+   "class": "dialogue",
+   "jp": "だがな{1A}これ以上奥へ\\n{1A}行かせるわけにゃ{1A}いかねえんだ{1B}\\n{1A}おーい{1A}みんなぁー…",
+   "jp_show": "だがな これ以上奥へ\\n 行かせるわけにゃ いかねえんだ \\n おーい みんなぁー…",
+   "en": "But I can't let you go any deeper. \\n Hey, everybody..."
+  },
+  {
+   "unit_id": "u_96a8257bb0ef",
+   "class": "dialogue",
+   "jp": "みんな{1A}出てきて\\n{1A}こいつらを\\n{1A}たっぷり{1A}かわいがってやんな{1B}",
+   "jp_show": "みんな 出てきて\\n こいつらを\\n たっぷり かわいがってやんな",
+   "en": "All of you, come out \\n and give them \\n lots of love."
+  },
+  {
+   "unit_id": "u_86e14a3522fc",
+   "class": "dialogue",
+   "jp": "へっへっへっ\\n{1A}おまえら{1A}ほえづらかくなよ\\n{1A}後悔しても{1A}もう遅いぜっ{1B}",
+   "jp_show": "へっへっへっ\\n おまえら ほえづらかくなよ\\n 後悔しても もう遅いぜっ",
+   "en": "Heh heh heh. \\n Don't come crying to me, you lot. \\n Regretting it is too late now."
+  },
+  {
+   "unit_id": "u_e1fb3f70e293",
+   "class": "dialogue",
+   "jp": "くそっ{1A}くそっ{1A}くそーおっ{1B}\\n{1A}なめたまねを{1A}しゃーがって{1B}\\n{1A}",
+   "jp_show": "くそっ くそっ くそーおっ \\n なめたまねを しゃーがって \\n",
+   "en": "Damn it, damn it, daaamn it! \\n You dare pull a trick like that on me!"
+  },
+  {
+   "unit_id": "u_cdc11bcf70d6",
+   "class": "dialogue",
+   "jp": "こうなりゃ{1A}このあっしが\\n{1A}オンアダさまが\\n{1A}やったろうじゃねいかい{1B}",
+   "jp_show": "こうなりゃ このあっしが\\n オンアダさまが\\n やったろうじゃねいかい",
+   "en": "If it's come to this, \\n I'll do it for Lord Onada!"
+  },
+  {
+   "unit_id": "u_5d3a51d6ed35",
+   "class": "dialogue",
+   "jp": "へっへっへ{1B}\\n{1A}あっしが{1A}そう簡単に\\n{1A}やられるもんかい{1B}",
+   "jp_show": "へっへっへ \\n あっしが そう簡単に\\n やられるもんかい",
+   "en": "Heh heh heh. \\n You think I'd fall that easily?"
+  },
+  {
+   "unit_id": "u_a837f0b42c1a",
+   "class": "dialogue",
+   "jp": "へっへっへ{1B}{1A}悪いねぇ\\n{1A}あっしの{1A}しつこさは\\n{1A}天下一品なんすよ…",
+   "jp_show": "へっへっへ 悪いねぇ\\n あっしの しつこさは\\n 天下一品なんすよ…",
+   "en": "Heh heh heh, sorry about that. \\n My stubbornness is \\n second to none, you know..."
+  },
+  {
+   "unit_id": "u_3d1e917d02b9",
+   "class": "markerless-plain",
+   "jp": "なんと{1A}宝箱は\\nオンアダの{1A}仕掛けた\\n爆弾だった",
+   "jp_show": "なんと 宝箱は\\nオンアダの 仕掛けた\\n爆弾だった",
+   "en": "Surprise! Onada had set \\n a bomb in the chest."
+  }
+ ]
+}

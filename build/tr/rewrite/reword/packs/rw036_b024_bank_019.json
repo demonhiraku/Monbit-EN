@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw036_b024_bank_019",
+ "source_batch": "b024_bank_019",
+ "scene": "bank_019",
+ "names": "復活の像 = Revival Idol (short: RevIdol)",
+ "fingerprint": "25e7fe3024840bb3",
+ "rows": [
+  {
+   "unit_id": "u_bf47b53927b3",
+   "class": "markerless-plain",
+   "jp": "邪悪の痛撃",
+   "jp_show": "邪悪の痛撃",
+   "old_en": "Evil one's painful strike",
+   "constraints": "max_slot=10",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "16",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=10"
+   }
+  },
+  {
+   "unit_id": "u_d57e974cbc2a",
+   "class": "markerless-plain",
+   "jp": "＠·10·の{1A}攻撃ミス",
+   "jp_show": "@[10]の 攻撃ミス",
+   "old_en": "@[10]'s attack missed",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "14",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_58a81f31e46e",
+   "class": "markerless-plain",
+   "jp": "＠·11·に\\n＠·12·のダメージ",
+   "jp_show": "@[11]に\\n@[12]のダメージ",
+   "old_en": "@[11] takes @[12] damage",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  },
+  {
+   "unit_id": "u_081be8dee153",
+   "class": "markerless-plain",
+   "jp": "＠·10·達は\\n逃げだした",
+   "jp_show": "@[10]達は\\n逃げだした",
+   "old_en": "@[10] and the others fled",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "16",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  },
+  {
+   "unit_id": "u_52eaec0bcae8",
+   "class": "markerless-plain",
+   "jp": "しかし…\\n行手を{1A}ふさがれた",
+   "jp_show": "しかし…\\n行手を ふさがれた",
+   "old_en": "But... the way ahead was blocked",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "22",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_f4fa10f6cde5",
+   "class": "markerless-plain",
+   "jp": "相手が{1A}いなかった",
+   "jp_show": "相手が いなかった",
+   "old_en": "There was no opponent",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "13",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_86bc9371b34f",
+   "class": "markerless-plain",
+   "jp": "＠·11·は\\n傷つき{1A}息たえた",
+   "jp_show": "@[11]は\\n傷つき 息たえた",
+   "old_en": "@[11] was wounded and fell",
+   "constraints": "max_slot=16",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "17",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16"
+   }
+  },
+  {
+   "unit_id": "u_5b78c0ea0f65",
+   "class": "markerless-plain",
+   "jp": "…と{1A}その時\\n復活の像は{1A}＠Ｍ達を\\n復活させた",
+   "jp_show": "…と その時\\n復活の像は @M達を\\n復活させた",
+   "old_en": "...And then, the Revival Idol revived @M and the others",
+   "constraints": "max_slot=34",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "38",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34"
+   }
+  }
+ ]
+}

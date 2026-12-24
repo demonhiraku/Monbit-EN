@@ -1,0 +1,160 @@
+{
+ "batch_id": "r160_b160_bank_118",
+ "names": "オースランド = Ausland; シーアランド = Sealand; 邪帝ギール = Gheel; 聖なる原石 = Holy Ore; ププ = Pupu; ハナカシ = Hanakashi; バニール = Banir; トレモ = Tremo; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_c521b034309d",
+   "class": "dialogue",
+   "jp": "＠Ｍの町へ{1A}ようこそ{1B}\\n{1A}旅の方{1A}この間まで{1A}この町が\\n{1A}地中に埋ってたって{1A}信じられる？",
+   "jp_show": "@Mの町へ ようこそ \\n 旅の方 この間まで この町が\\n 地中に埋ってたって 信じられる？",
+   "en": "Welcome to @M's town, traveler.\\nIt was buried till lately-can you\\nbelieve it?"
+  },
+  {
+   "unit_id": "u_c4bdd0bc98fa",
+   "class": "dialogue",
+   "jp": "バニールの町へ{1A}ようこそ{1B}\\n{1A}旅の方{1A}この間まで{1A}この町が\\n{1A}地中に埋ってたって{1A}信じられる？",
+   "jp_show": "バニールの町へ ようこそ \\n 旅の方 この間まで この町が\\n 地中に埋ってたって 信じられる？",
+   "en": "Welcome to Banir, traveler\\nCan you believe this town\\nwas underground till lately?"
+  },
+  {
+   "unit_id": "u_f8f9525e351b",
+   "class": "dialogue",
+   "jp": "町のそばにある\\n{1A}山に囲まれた{1A}砂漠には\\n{1A}モンビット族の{1A}遺跡があるのよ",
+   "jp_show": "町のそばにある\\n 山に囲まれた 砂漠には\\n モンビット族の 遺跡があるのよ",
+   "en": "In the desert ringed by mountains\\nnear town, there are ruins\\nof the Monbit."
+  },
+  {
+   "unit_id": "u_992110f4d455",
+   "class": "dialogue",
+   "jp": "そういやぁ{1A}シーアランドにも\\n{1A}町の近くの{1A}砂漠のように\\n{1A}山に囲まれた土地が{1A}あるそうだ\\n{1E}モンビット族に{1A}ゆかりのある\\n{1A}ほこらだかなんだか\\n{1A}あるとかいう{1A}話しだよ",
+   "jp_show": "そういやぁ シーアランドにも\\n 町の近くの 砂漠のように\\n 山に囲まれた土地が あるそうだ\\n{1E}モンビット族に ゆかりのある\\n ほこらだかなんだか\\n あるとかいう 話しだよ",
+   "en": "Come to think of it, Sealand has a\\nmountain-ringed land like the desert\\nby town, they say.\\n{1E}I hear some kind of shrine's\\ntied to the Monbit there."
+  },
+  {
+   "unit_id": "u_0c3f84c8b8c0",
+   "class": "dialogue",
+   "jp": "んモーッ{1B}{1A}んモーッ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "んモーッ んモーッ \\n \\n",
+   "en": "Moo! Moo!"
+  },
+  {
+   "unit_id": "u_64608f9e83a1",
+   "class": "dialogue",
+   "jp": "モォー{1A}モォー\\n{1A}\\n{1A}",
+   "jp_show": "モォー モォー\\n \\n",
+   "en": "Moo, moo."
+  },
+  {
+   "unit_id": "u_0692c5576ca4",
+   "class": "dialogue",
+   "jp": "この町の音楽{1A}すてきでしょ{1B}？\\n{1A}勇者{1A}＠Ｍ様を\\n{1A}讃えた曲なんだってさ{1B}",
+   "jp_show": "この町の音楽 すてきでしょ ？\\n 勇者 @M様を\\n 讃えた曲なんだってさ",
+   "en": "Lovely music in this town, isn't it?\\nThey say it's a song praising\\nthe hero, @M."
+  },
+  {
+   "unit_id": "u_d0224feec8a5",
+   "class": "dialogue",
+   "jp": "また{1A}邪悪な化け物が\\n{1A}やって来るかも{1A}しんないし\\n{1A}ぼくたち{1A}とっても不安",
+   "jp_show": "また 邪悪な化け物が\\n やって来るかも しんないし\\n ぼくたち とっても不安",
+   "en": "More evil monsters might come again.\\nWe're really worried."
+  },
+  {
+   "unit_id": "u_6b8fdaba1c53",
+   "class": "record",
+   "jp": "めて{1A}町に\\n{1A}明るい音楽でも\\n{1A}流れていれば{1A}勇気もわくのに…",
+   "jp_show": "めて 町に\\n 明るい音楽でも\\n 流れていれば 勇気もわくのに…",
+   "en": "...If only town had cheerful music,\\nwe'd find our courage..."
+  },
+  {
+   "unit_id": "u_f1d5ff493018",
+   "class": "dialogue",
+   "jp": "この町の曲{1A}すてきでしょ？\\n{1A}町を救ってくれた{1A}勇者の曲なの\\n{1A}ハナカシさんが{1A}作曲したのよ{1B}",
+   "jp_show": "この町の曲 すてきでしょ？\\n 町を救ってくれた 勇者の曲なの\\n ハナカシさんが 作曲したのよ",
+   "en": "Lovely tune here, isn't it?\\nIt's the hero's song for saving us.\\nHanakashi composed it."
+  },
+  {
+   "unit_id": "u_21909fd209cf",
+   "class": "dialogue",
+   "jp": "町の作曲家{1A}ハナカシさんは\\n{1A}みんなを{1A}元気づけようと\\n{1A}必死に{1A}町の曲を考えてんのよ",
+   "jp_show": "町の作曲家 ハナカシさんは\\n みんなを 元気づけようと\\n 必死に 町の曲を考えてんのよ",
+   "en": "Hanakashi, the town composer,\\nis working hard on a town song\\nto cheer everyone up."
+  },
+  {
+   "unit_id": "u_31afd2603cb7",
+   "class": "dialogue",
+   "jp": "この町は{1A}バニールから\\n{1A}＠Ｍという名前に\\n{1A}変わったのよ{1B}",
+   "jp_show": "この町は バニールから\\n @Mという名前に\\n 変わったのよ",
+   "en": "This town changed its name\\nfrom Banir to @M."
+  },
+  {
+   "unit_id": "u_4c2b4e1e919e",
+   "class": "dialogue",
+   "jp": "大陸や町を{1A}救ってくださった\\n{1A}勇気ある旅の方から\\n{1A}いただいた名前なの\\n{1E}＠Ｍの町…{1A}ねっ{1B}\\n{1A}とてもいい名前でしょ\\n{1A}希望と夢に{1A}あふれる名だわっ{1B}",
+   "jp_show": "大陸や町を 救ってくださった\\n 勇気ある旅の方から\\n いただいた名前なの\\n{1E}@Mの町… ねっ \\n とてもいい名前でしょ\\n 希望と夢に あふれる名だわっ",
+   "en": "The brave traveler who saved the\\ncontinent and town gave us this name.\\n{1E}The town, @M... right?\\nLovely name, isn't it?\\nFull of hope and dreams."
+  },
+  {
+   "unit_id": "u_b8265f2eeab0",
+   "class": "dialogue",
+   "jp": "町長さまは\\n{1A}町の名前を{1A}変えたいのですって\\n{1A}\\n{1E}私も{1A}そう思うわ\\n{1A}みんなが{1A}希望を持てるような\\n{1A}新しい名前に{1A}してほしいもの",
+   "jp_show": "町長さまは\\n 町の名前を 変えたいのですって\\n \\n{1E}私も そう思うわ\\n みんなが 希望を持てるような\\n 新しい名前に してほしいもの",
+   "en": "I hear the mayor wants to\\nchange the town's name.\\n{1E}I agree. I want a new name\\nthat gives everyone hope."
+  },
+  {
+   "unit_id": "u_978e49c81309",
+   "class": "dialogue",
+   "jp": "あちしの家は\\n{1A}町一番の{1A}高い家じゃよ\\n{1A}くほほほ\\n{1E}そんなもんで\\n{1A}地中に{1A}町が埋っていた時\\n{1A}一番上が{1A}出てたんじゃとさ{1A}ほほ",
+   "jp_show": "あちしの家は\\n 町一番の 高い家じゃよ\\n くほほほ\\n{1E}そんなもんで\\n 地中に 町が埋っていた時\\n 一番上が 出てたんじゃとさ ほほ",
+   "en": "My house is the tallest in town,\\nheh heh heh.\\n{1E}So when the town was buried,\\nthe very top stuck out,\\nthey say. Heh heh."
+  },
+  {
+   "unit_id": "u_f4cd21bd35f5",
+   "class": "dialogue",
+   "jp": "オースランドの{1A}いちばん南の\\n{1A}トレモの村って\\n{1A}だいじょうぶなのかな？\\n{1E}だって{1A}そこから\\n{1A}すぐ西の海へ行くと\\n{1A}ギールの城が{1A}あるって話だよ{1B}",
+   "jp_show": "オースランドの いちばん南の\\n トレモの村って\\n だいじょうぶなのかな？\\n{1E}だって そこから\\n すぐ西の海へ行くと\\n ギールの城が あるって話だよ",
+   "en": "I wonder if Tremo Village, the\\nsouthernmost in Ausland, is all right?\\n{1E}They say if you go straight west\\nfrom there to the sea, Gheel's\\ncastle is there."
+  },
+  {
+   "unit_id": "u_2f35c544ef0f",
+   "class": "dialogue",
+   "jp": "なんと{1A}この部屋は\\n{1A}地下·15·階ではなく\\n{1A}·11·階だったとはな、",
+   "jp_show": "なんと この部屋は\\n 地下[15]階ではなく\\n [11]階だったとはな、",
+   "en": "What! This room is on\\nfloor [11], not\\nbasement floor [15]!"
+  },
+  {
+   "unit_id": "u_d7e854884644",
+   "class": "dialogue",
+   "jp": "まさか{1A}町ごと\\n{1A}地中に{1A}埋れていたとは\\n{1A}誰が{1A}想像したろうか{1B}",
+   "jp_show": "まさか 町ごと\\n 地中に 埋れていたとは\\n 誰が 想像したろうか",
+   "en": "Who could imagine the whole\\ntown was buried\\nunderground?"
+  },
+  {
+   "unit_id": "u_5acb4dd0c21f",
+   "class": "dialogue",
+   "jp": "モンビットの遺跡にゃ\\n{1A}悪い者が{1A}入って来れんように\\n{1A}仕掛けが{1A}してあるそうだ\\n{1E}石板でも読めれば\\n{1A}何か{1A}わかるのだろうが\\n{1A}わしらにゃ{1A}読めねえしな",
+   "jp_show": "モンビットの遺跡にゃ\\n 悪い者が 入って来れんように\\n 仕掛けが してあるそうだ\\n{1E}石板でも読めれば\\n 何か わかるのだろうが\\n わしらにゃ 読めねえしな",
+   "en": "They say the Monbit ruins have a trap\\nso evil ones can't get in.\\n{1E}Reading the stone tablet might\\ntell us something, but\\nwe can't read it."
+  },
+  {
+   "unit_id": "u_52860043799a",
+   "class": "dialogue",
+   "jp": "モンビットって{1A}偉大だったんだね\\n{1A}あれだけの遺跡を\\n{1A}残した種族なんだものね\\n{1E}復活して{1A}ドラゴンを引き連れ\\n{1A}ギールを{1A}倒してくれる…\\n{1A}なんてことは{1A}無いだろうかねぅ",
+   "jp_show": "モンビットって 偉大だったんだね\\n あれだけの遺跡を\\n 残した種族なんだものね\\n{1E}復活して ドラゴンを引き連れ\\n ギールを 倒してくれる…\\n なんてことは 無いだろうかねぅ",
+   "en": "The Monbit were great, weren't they?\\nThey left ruins like that.\\n{1E}Might they revive, bring dragons,\\nand defeat Gheel...\\nor something like that?"
+  },
+  {
+   "unit_id": "u_80fd2f4b01e1",
+   "class": "dialogue",
+   "jp": "モンビットの遺跡には\\n{1A}聖なる原石っていう{1A}宝が\\n{1A}隠されているって話だよ\\n{1E}その他にも{1A}きっと\\n{1A}モンビットの物が\\n{1A}何か{1A}あるんだろうね",
+   "jp_show": "モンビットの遺跡には\\n 聖なる原石っていう 宝が\\n 隠されているって話だよ\\n{1E}その他にも きっと\\n モンビットの物が\\n 何か あるんだろうね",
+   "en": "They say a treasure called the Holy Ore\\nis hidden in the Monbit ruins.\\n{1E}There must surely be other\\nMonbit things there too."
+  },
+  {
+   "unit_id": "u_96fa413f7e38",
+   "class": "dialogue",
+   "jp": "ププちゃんを{1A}大事に大事に\\n{1A}やさしく{1A}飼ってあげて\\n{1A}ちょうだいざますわよっ{1B}{1A}ね{1B}",
+   "jp_show": "ププちゃんを 大事に大事に\\n やさしく 飼ってあげて\\n ちょうだいざますわよっ ね",
+   "en": "Please take good, good care of Pupu\\nand raise her gently, all right?"
+  }
+ ]
+}

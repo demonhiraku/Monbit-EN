@@ -1,0 +1,160 @@
+{
+ "batch_id": "r070_b070_bank_054",
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; トモホン = Tomohon; ゴラン = Golan; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_37db2471a7a8",
+   "class": "dialogue",
+   "jp": "旅の方{1A}ゴランの村へようこそ{1B}\\n{1A}ここは国境の村とも{1A}言ってね\\n{1A}北方は{1A}シーアランドなのよ{1B}",
+   "jp_show": "旅の方 ゴランの村へようこそ \\n ここは国境の村とも 言ってね\\n 北方は シーアランドなのよ",
+   "en": "Traveler, welcome to Golan village.\\n It's the border village.\\n Sealand lies north of here."
+  },
+  {
+   "unit_id": "u_dc70bd7c8c04",
+   "class": "dialogue",
+   "jp": "モンビット族の大神官様が\\n{1A}印を使うことによって{1A}ドラゴンは\\n{1A}進化するそうですね{1B}",
+   "jp_show": "モンビット族の大神官様が\\n 印を使うことによって ドラゴンは\\n 進化するそうですね",
+   "en": "I hear the Monbit Great Priest's seal\\n makes the dragon evolve, right?"
+  },
+  {
+   "unit_id": "u_20712a46c564",
+   "class": "dialogue",
+   "jp": "地割れのために{1A}村が別れちゃって\\n{1A}お店は{1A}みーんな\\n{1A}橋向こうに{1A}いっちゃったのよ",
+   "jp_show": "地割れのために 村が別れちゃって\\n お店は みーんな\\n 橋向こうに いっちゃったのよ",
+   "en": "The crack split the village in two,\\n so all the shops\\n went across the bridge."
+  },
+  {
+   "unit_id": "u_a968000e79b0",
+   "class": "dialogue",
+   "jp": "村の地割れに{1A}橋をかけられたのは\\n{1A}あなたと{1A}＠Ｄさんのおかげ\\n{1A}村人は皆{1A}感謝してます",
+   "jp_show": "村の地割れに 橋をかけられたのは\\n あなたと @Dさんのおかげ\\n 村人は皆 感謝してます",
+   "en": "Thanks to you and @D,\\n a bridge now spans the crack.\\n All the villagers thank you."
+  },
+  {
+   "unit_id": "u_94ba0be95d0e",
+   "class": "dialogue",
+   "jp": "始めのうちは{1A}化け物を\\n{1A}やっつけようとしたが\\n{1A}·14·対·11·でもかないやしねえ{1B}",
+   "jp_show": "始めのうちは 化け物を\\n やっつけようとしたが\\n [14]対[11]でもかないやしねえ",
+   "en": "At first I tried to fight monsters,\\n but [14] vs [11] was no contest."
+  },
+  {
+   "unit_id": "u_a035348398f4",
+   "class": "dialogue",
+   "jp": "弱っちまったよ{1B}\\n{1A}みんなで橋をかけたと思うと\\n{1A}化け物が来て{1A}壊して行きよるんだ",
+   "jp_show": "弱っちまったよ \\n みんなで橋をかけたと思うと\\n 化け物が来て 壊して行きよるんだ",
+   "en": "I'm at a loss!\\n We all built the bridge, then\\n a monster came and broke it."
+  },
+  {
+   "unit_id": "u_55d06ea6e358",
+   "class": "dialogue",
+   "jp": "やっぱり{1A}橋は\\n{1A}丸太で組んで渡すのが\\n{1A}てっとり早いよな{1B}",
+   "jp_show": "やっぱり 橋は\\n 丸太で組んで渡すのが\\n てっとり早いよな",
+   "en": "After all, a bridge of lashed logs\\n is the quickest way\\n to get across."
+  },
+  {
+   "unit_id": "u_d2262a358add",
+   "class": "dialogue",
+   "jp": "村に橋をかけたものの\\n{1A}自分じゃ{1A}渡ったことねえんだ\\n{1A}だって{1A}高所恐怖症なんだ…俺",
+   "jp_show": "村に橋をかけたものの\\n 自分じゃ 渡ったことねえんだ\\n だって 高所恐怖症なんだ…俺",
+   "en": "We built the village bridge,\\n but I've never crossed it myself.\\n I fear heights... me."
+  },
+  {
+   "unit_id": "u_e7564054be1c",
+   "class": "dialogue",
+   "jp": "ひでえ{1B}{1A}ひどすぎる{1B}\\n{1A}奴がいる限り\\n{1A}この村にゃ平和はこねぅ",
+   "jp_show": "ひでえ ひどすぎる \\n 奴がいる限り\\n この村にゃ平和はこねぅ",
+   "en": "Terrible, just terrible.\\n As long as he's around,\\n this village will never know peace."
+  },
+  {
+   "unit_id": "u_497cc3a27aba",
+   "class": "dialogue",
+   "jp": "ひでえよな\\n{1A}橋をかけたとたん\\n{1A}化け物がやって来て{1A}壊しちまう{1B}",
+   "jp_show": "ひでえよな\\n 橋をかけたとたん\\n 化け物がやって来て 壊しちまう",
+   "en": "It's awful.\\n The moment we build the bridge,\\n the monster comes and smashes it."
+  },
+  {
+   "unit_id": "u_80b18ff419f4",
+   "class": "dialogue",
+   "jp": "やっぱ\\n{1A}地割れには{1A}早いとこ\\n{1A}橋をかけんとな",
+   "jp_show": "やっぱ\\n 地割れには 早いとこ\\n 橋をかけんとな",
+   "en": "We've got to get a bridge\\n over that crack\\n as soon as we can."
+  },
+  {
+   "unit_id": "u_e8f07eeb67f8",
+   "class": "dialogue",
+   "jp": "ギールの邪悪な軍団の中には\\n{1A}分裂や合体する物もいるとか…\\n{1A}旅をする者は{1A}気をつけんとな{1B}",
+   "jp_show": "ギールの邪悪な軍団の中には\\n 分裂や合体する物もいるとか…\\n 旅をする者は 気をつけんとな",
+   "en": "They say Gheel's evil army has\\n things that split and merge...\\n Travelers must be careful."
+  },
+  {
+   "unit_id": "u_1f028126a92b",
+   "class": "dialogue",
+   "jp": "こんな{1A}ツノのある化け物には\\n{1A}ツノを生やした{1A}ドラゴンでなきゃ\\n{1A}とても{1A}対抗できんぞい{1B}",
+   "jp_show": "こんな ツノのある化け物には\\n ツノを生やした ドラゴンでなきゃ\\n とても 対抗できんぞい",
+   "en": "Against a horned monster like this,\\n only a horned dragon\\n can stand a chance."
+  },
+  {
+   "unit_id": "u_a1eb673c36ed",
+   "class": "dialogue",
+   "jp": "えれえこったい\\n{1A}せっかく橋をかけても\\n{1A}化け物が来て{1A}壊しちまうんだ",
+   "jp_show": "えれえこったい\\n せっかく橋をかけても\\n 化け物が来て 壊しちまうんだ",
+   "en": "What a mess.\\n A monster comes and ruins\\n the bridge we build."
+  },
+  {
+   "unit_id": "u_8bc4fdb764b8",
+   "class": "dialogue",
+   "jp": "地割れに橋をかけたいが\\n{1A}まだ{1A}もう少し時間が\\n{1A}かかるようだな",
+   "jp_show": "地割れに橋をかけたいが\\n まだ もう少し時間が\\n かかるようだな",
+   "en": "I want to bridge the crack,\\n but it looks like it'll still take\\n a little more time."
+  },
+  {
+   "unit_id": "u_9488c20ce3e4",
+   "class": "dialogue",
+   "jp": "いやー{1A}この橋には苦労しました{1B}\\n{1A}＠Ｄさんの{1A}おかげてす\\n{1A}いずれ{1A}もっと強くなられますな{1B}",
+   "jp_show": "いやー この橋には苦労しました \\n @Dさんの おかげてす\\n いずれ もっと強くなられますな",
+   "en": "This bridge was a lot of trouble.\\n It's all thanks to @D,\\n who'll grow stronger someday."
+  },
+  {
+   "unit_id": "u_8631c2350be5",
+   "class": "dialogue",
+   "jp": "この化け物に{1A}みんな困ってんだ\\n{1A}みんなで力を併せたって\\n{1A}橋を架けるくらいしかできんし…",
+   "jp_show": "この化け物に みんな困ってんだ\\n みんなで力を併せたって\\n 橋を架けるくらいしかできんし…",
+   "en": "Everyone's stuck with this monster.\\n Together, all we can do is\\n build a bridge..."
+  },
+  {
+   "unit_id": "u_059facc77cbf",
+   "class": "dialogue",
+   "jp": "せっかく{1A}みんなで\\n{1A}橋をかけても{1A}そのたんびに\\n{1A}化け物が来て{1A}橋を壊しよる\\n{1E}よーし{1A}みんな{1B}\\n{1A}めげずにもう一度\\n{1A}村のために{1A}橋をかけよーぜ{1B}",
+   "jp_show": "せっかく みんなで\\n 橋をかけても そのたんびに\\n 化け物が来て 橋を壊しよる\\n{1E}よーし みんな \\n めげずにもう一度\\n 村のために 橋をかけよーぜ",
+   "en": "Each time we build a bridge,\\na monster comes to break it.\\n{1E}Come on, everyone, don't give up!\\nLet's rebuild it for the village!"
+  },
+  {
+   "unit_id": "u_e989bd40f07f",
+   "class": "dialogue",
+   "jp": "旅の人かい？{1A}悪いなあ\\n{1A}まだ当分{1A}地割れの向こうへ\\n{1A}行くことは無理のようだぜ{1B}",
+   "jp_show": "旅の人かい？ 悪いなあ\\n まだ当分 地割れの向こうへ\\n 行くことは無理のようだぜ",
+   "en": "You a traveler? Sorry.\\n Looks like there's no way\\n across the crack for now."
+  },
+  {
+   "unit_id": "u_a21ef379590e",
+   "class": "dialogue",
+   "jp": "すいませーん{1B}\\n{1A}どいてくださーい{1B}",
+   "jp_show": "すいませーん \\n どいてくださーい",
+   "en": "Excuse me!\\n Coming through!"
+  },
+  {
+   "unit_id": "u_1f334aeda54d",
+   "class": "dialogue",
+   "jp": "ブヒ{1A}ブヒヒッ\\n{1A}何度{1A}橋をかけたって\\n{1A}俺様が{1A}ぶっこわしてやるぜ{1B}",
+   "jp_show": "ブヒ ブヒヒッ\\n 何度 橋をかけたって\\n 俺様が ぶっこわしてやるぜ",
+   "en": "Oink, oink-oink!\\n No matter how many bridges you build,\\n I'll smash 'em to bits!"
+  },
+  {
+   "unit_id": "u_fcd853b546b9",
+   "class": "dialogue",
+   "jp": "ブヒヒッ{1A}なんだ？{1A}そりゃ…\\n{1A}とかげだか{1A}カエルだか\\n{1A}変なもん{1A}連れてやがるな{1B}",
+   "jp_show": "ブヒヒッ なんだ？ そりゃ…\\n とかげだか カエルだか\\n 変なもん 連れてやがるな",
+   "en": "Oink-oink, what's this? That's...\\n a lizard or a frog or something.\\n You're hauling around some weird thing."
+  }
+ ]
+}

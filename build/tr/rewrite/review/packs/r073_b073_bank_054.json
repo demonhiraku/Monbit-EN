@@ -1,0 +1,48 @@
+{
+ "batch_id": "r073_b073_bank_054",
+ "names": "ドラシンの草 = Drashin Herb (short: Drashin); トモホン = Tomohon; ゴラン = Golan",
+ "rows": [
+  {
+   "unit_id": "u_9492a40a2632",
+   "class": "dialogue",
+   "jp": "この病気は{1A}ドラゴンの成長期に\\n{1A}かかりやすいのじゃ\\n{1A}\\n{1E}通常よりも{1A}早い成長のため\\n{1A}体が{1A}耐えられなかったのじゃろう\\n{1A}この病気を治すには\\n{1E}ドラシンの草を{1A}与えることじゃ\\n{1A}そうすれば{1A}ドラゴンの体も\\n{1A}成長の早さに{1A}慣れるはずじゃ\\n{1E}ドラシンの草は{1A}村の北にある\\n{1A}毒の沼の島にだけ{1A}生えているとか\\n{1A}見つけるのは{1A}大変かも知れぬが…\\n{1E}長い時間{1A}ほっといては大変じゃ\\n{1A}ひとつ{1A}急いでドラシンの草を…{1B}\\n{1A}おっと{1A}じゃがその前に\\n{1E}·11·人で行くには{1A}危険が多いゆえ\\n{1A}必ず{1A}右のまじない師に\\n{1A}まじないを頼んで{1A}ゆかれよ{1B}",
+   "jp_show": "この病気は ドラゴンの成長期に\\n かかりやすいのじゃ\\n \\n{1E}通常よりも 早い成長のため\\n 体が 耐えられなかったのじゃろう\\n この病気を治すには\\n{1E}ドラシンの草を 与えることじゃ\\n そうすれば ドラゴンの体も\\n 成長の早さに 慣れるはずじゃ\\n{1E}ドラシンの草は 村の北にある\\n 毒の沼の島にだけ 生えているとか\\n 見つけるのは 大変かも知れぬが…\\n{1E}長い時間 ほっといては大変じゃ\\n ひとつ 急いでドラシンの草を… \\n おっと じゃがその前に\\n{1E}[11]人で行くには 危険が多いゆえ\\n 必ず 右のまじない師に\\n まじないを頼んで ゆかれよ",
+   "en": "This illness strikes growing dragons easily.\\n \\n{1E}Faster-than-usual growth likely overwhelmed their bodies.\\n To cure it,\\n{1E}give the dragon Drashin.\\n Its body should adapt to the fast growth.\\n{1E}Drashin Herb grows only on the island in the poison swamp north of the village.\\n Finding it may be hard, but...\\n{1E}We can't leave it long.\\n So hurry and get Drashin...\\n Oh, but first,\\n{1E}A party of [11] is risky,\\n so be sure to ask the Charm user on the right\\n to cast a Charm on you first."
+  },
+  {
+   "unit_id": "u_48b7555e930f",
+   "class": "dialogue",
+   "jp": "トモホンが仲間になったのなら\\n{1A}一安心じゃ\\n{1A}\\n{1E}ドラシンの草は{1A}毒の沼の島じゃ\\n{1A}ドラゴンのため\\n{1A}いや{1A}仲間のために{1A}急ぐのじゃ{1B}",
+   "jp_show": "トモホンが仲間になったのなら\\n 一安心じゃ\\n \\n{1E}ドラシンの草は 毒の沼の島じゃ\\n ドラゴンのため\\n いや 仲間のために 急ぐのじゃ",
+   "en": "If Tomohon has joined you, that's a relief.\\n \\n{1E}Drashin Herb is on the island in the poisonous swamp.\\n For the dragon's sake,\\n no, for your comrade's sake, hurry."
+  },
+  {
+   "unit_id": "u_b14ec7263739",
+   "class": "dialogue",
+   "jp": "ドラシンの草は{1A}村の北にある\\n{1A}毒の沼の島に{1A}生えているはずじゃ\\n{1A}急ぐのじゃ{1B}{1A}＠Ｍどの",
+   "jp_show": "ドラシンの草は 村の北にある\\n 毒の沼の島に 生えているはずじゃ\\n 急ぐのじゃ @Mどの",
+   "en": "Drashin Herb should grow on an isle in a toxic bog north of town.\\n Hurry, @M."
+  },
+  {
+   "unit_id": "u_9f871ff9324f",
+   "class": "dialogue",
+   "jp": "どうも{1A}こんにちは{1B}\\n{1A}わしは{1A}ゴランの村の村長ですわい\\n{1A}よく{1A}いらっしゃいましたな",
+   "jp_show": "どうも こんにちは \\n わしは ゴランの村の村長ですわい\\n よく いらっしゃいましたな",
+   "en": "Well, hello there.\\n I'm the chief of Golan village.\\n Welcome, welcome."
+  },
+  {
+   "unit_id": "u_234d949ee0ee",
+   "class": "dialogue",
+   "jp": "確かに{1A}セーブのまじないは\\n{1A}い",
+   "jp_show": "確かに セーブのまじないは\\n い",
+   "en": "The Save Charm is cast!"
+  },
+  {
+   "unit_id": "u_241cd49dee7c",
+   "class": "markerless-plain",
+   "jp": "＠·11·の{1A}攻撃{1B}",
+   "jp_show": "@[11]の 攻撃",
+   "en": "@[11]'s attack"
+  }
+ ]
+}

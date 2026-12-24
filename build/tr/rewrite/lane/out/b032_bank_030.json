@@ -1,0 +1,95 @@
+{
+ "batch_id": "b032_bank_030",
+ "ok": true,
+ "units": {
+  "u_c59efe069fa8": {
+   "faithful": "I hear there's a treasure chest in your house.\\n What's stored inside it?",
+   "final": "I hear your house has a treasure chest.\\n What's inside it?"
+  },
+  "u_5dd9eafd1bc6": {
+   "faithful": "You're going to the shrine in the north, right?\\n Come along with me!",
+   "final": "You're going to the north shrine, right?\\n Come with me!"
+  },
+  "u_530e4a31b26c": {
+   "faithful": "This here's the north shrine.\\n I'll wait right here for you.",
+   "final": "This is the north shrine.\\n I'll wait here for you."
+  },
+  "u_d93ea5e86a9a": {
+   "faithful": "Ohh, so that's\\nthe dragon's egg...\\n \\n{1E}We've been looking for it.\\n By Lord Gheel's orders.\\n Sorry, but we'll be taking that egg.",
+   "final": "Ohh, so that's\\nthe dragon's egg...\\n \\n{1E}We've been looking for it.\\n Lord Gheel's orders.\\n Sorry, but we'll take that egg."
+  },
+  "u_7bd7cdd217bc": {
+   "faithful": "The village elder told us\\nto go check up on how @M is doing.",
+   "final": "The elder told us\\nto go check on @M."
+  },
+  "u_35cbebfbb62e": {
+   "faithful": "All right, I'll report this to the elder.\\n I'm heading back first.",
+   "final": "Right, I'll report this to the elder.\\n I'm heading back first."
+  },
+  "u_b6d82543e5f6": {
+   "faithful": "To think there was a spy among the villagers...\\n We can't afford to be careless either.\\n @M, you be careful too.",
+   "final": "A spy among the villagers...\\n We can't be careless either.\\n @M, you be careful too."
+  },
+  "u_c42ea74dd163": {
+   "faithful": "Hey! Wait for me!",
+   "final": "Hey! Wait for me!"
+  },
+  "u_be03386d5b20": {
+   "faithful": "Hey, @M.\\n That ability of yours called Psi\\n can see right inside boxes, right?",
+   "final": "Hey, @M.\\n Your Psi ability\\n can see inside boxes, right?"
+  },
+  "u_d59a140c5e74": {
+   "faithful": "Hey, @M.\\n The elder was looking for you.\\n Come along with me.",
+   "final": "Hey, @M.\\n The elder was looking for you.\\n Come with me."
+  },
+  "u_e9dd638d942f": {
+   "faithful": "Outside the village is very dangerous.\\n I can't let you out without the elder's permission.",
+   "final": "Outside the village is very dangerous.\\n You can't go out without the elder's permission."
+  },
+  "u_e42d2c937ebc": {
+   "faithful": "Outside the village,\\n monsters are swarming everywhere.\\n Travel carefully, you hear?",
+   "final": "Outside the village,\\n monsters are swarming everywhere.\\n Be careful on your travels."
+  },
+  "u_c91f3d14bcee": {
+   "faithful": "No, no.\\n It's dangerous outside.\\n You must not go out.",
+   "final": "No, no.\\n It's dangerous outside.\\n You must not go out."
+  },
+  "u_ba8b4b276cab": {
+   "faithful": "Oh, you're one of the Monbit!\\n I've heard about you from the elder.\\n Please, go right through.",
+   "final": "Oh, you're one of the Monbit!\\n The elder told me about you.\\n Please, go right ahead."
+  },
+  "u_bc31dff6315d": {
+   "faithful": "In this world, various races\\n live in various kinds of houses.\\n Noor's village is the Tonte village.",
+   "final": "Many races live in many kinds of houses\\n all over the world.\\n Noor's village is the Tonte village."
+  },
+  "u_fdc6ce6ee6a6": {
+   "faithful": "If you're going traveling,\\n stop by the general store.\\n They've got all sorts of items there.",
+   "final": "If you're going traveling,\\n stop by the general store.\\n They've got all sorts of items."
+  },
+  "u_732c662cc0d4": {
+   "faithful": "Welcome home... Oh my,\\nyou're not the Great Priest.\\n \\n{1E}Your ears are long,\\n and you looked so alike,\\n so I made a mistake.",
+   "final": "Welcome home... Oh my,\\nyou're not the Great Priest.\\n \\n{1E}Your ears are long,\\n and you looked so alike,\\n so I made a mistake."
+  },
+  "u_d7c68f9a4eb4": {
+   "faithful": "Right now, the world is about to be\\n destroyed by the Evil Emperor Gheel\\n and his army of evil.",
+   "final": "Right now, the world is about to be\\n destroyed by the Evil Emperor Gheel\\n and his army of evil."
+  },
+  "u_019d1205bca2": {
+   "faithful": "Kyaa! What's going on?\\n It's gone pitch black!\\n Help! I'm scared, I'm scared!",
+   "final": "Kyaa! What's going on?\\n It's gone pitch black!\\n Help! I'm scared, I'm scared!"
+  },
+  "u_4b0a0e0cf7ce": {
+   "faithful": "Welcome home.\\n Great Priest of the Monbit,\\n Lord @M.\\n{1E}Please be sure to defeat\\n the Evil Emperor Gheel with your power, Lord @M.\\n",
+   "final": "Welcome home.\\n Great Priest of the Monbit,\\n Lord @M.\\n{1E}Please defeat the Evil Emperor Gheel\\n with your power, Lord @M.\\n"
+  },
+  "u_bfabb35cd376": {
+   "faithful": "Ohh, your ears are long.\\n You're like the Monbit,\\n the ones who got wiped out.",
+   "final": "Ohh, your ears are long.\\n You're like the Monbit,\\n the ones who got wiped out."
+  },
+  "u_863580293075": {
+   "faithful": "Moo! Moo!",
+   "final": "Moo! Moo!"
+  }
+ },
+ "bad": {}
+}

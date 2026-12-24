@@ -1,0 +1,160 @@
+{
+ "batch_id": "r021_b021_bank_016",
+ "names": "バンガー = Banger; 邪王ビング = Bing; 邪黒竜 = BlkDrg; 邪王ブール = Buul; デムンガ = Demunga; 邪帝ギール = Gheel; アイスバク = Icebak; クグツーバ = Kugutuba; メガデムンガ = Mega Demunga; オンアダ = Onada; プテラード = Pterad; サトリメス = Satrimes; シーラミック = Sheeramic; クモ魔道 = Spider; オーロラの鏡 = Aurora Mirror (short: Aurora); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_3ecca0879e99",
+   "class": "markerless-plain",
+   "jp": "デムンガを{1A}倒した",
+   "jp_show": "デムンガを 倒した",
+   "en": "Demunga beaten"
+  },
+  {
+   "unit_id": "u_596d9109ebbb",
+   "class": "markerless-plain",
+   "jp": "メガデムンガを{1A}倒した",
+   "jp_show": "メガデムンガを 倒した",
+   "en": "Mega Demunga down"
+  },
+  {
+   "unit_id": "u_f59dc397e0e6",
+   "class": "dialogue",
+   "jp": "きっ{1A}きしょーめ……\\n{1A}オンアダ様も\\n{1A}こ{1A}これで……\\nオンアダを{1A}倒した{1B}",
+   "jp_show": "きっ きしょーめ……\\n オンアダ様も\\n こ これで……\\nオンアダを 倒した",
+   "en": "D-damn you...\\n Lord Onada too...\\n N-now...\\nDefeated Onada"
+  },
+  {
+   "unit_id": "u_c7832ba31bdb",
+   "class": "markerless-plain",
+   "jp": "邪黒竜を{1A}倒した",
+   "jp_show": "邪黒竜を 倒した",
+   "en": "Beat Black Dragon"
+  },
+  {
+   "unit_id": "u_d0f027eb01f3",
+   "class": "markerless-plain",
+   "jp": "プテラードを{1A}倒した",
+   "jp_show": "プテラードを 倒した",
+   "en": "Defeated Pterad"
+  },
+  {
+   "unit_id": "u_abcf51b40657",
+   "class": "markerless-plain",
+   "jp": "バンガーを{1A}倒した",
+   "jp_show": "バンガーを 倒した",
+   "en": "Defeated Banger"
+  },
+  {
+   "unit_id": "u_41c6de56e386",
+   "class": "markerless-plain",
+   "jp": "シーラミックを{1A}倒した",
+   "jp_show": "シーラミックを 倒した",
+   "en": "Defeated Sheeramic"
+  },
+  {
+   "unit_id": "u_a5ba719bfb3b",
+   "class": "markerless-plain",
+   "jp": "サトリメスを{1A}倒した",
+   "jp_show": "サトリメスを 倒した",
+   "en": "Defeated Satrimes"
+  },
+  {
+   "unit_id": "u_1a07a0bbe9ec",
+   "class": "markerless-plain",
+   "jp": "その時{1A}＠Ｍの頭に\\nタマシイたちの声が\\n聞こえてきた{1B}\\n",
+   "jp_show": "その時 @Mの頭に\\nタマシイたちの声が\\n聞こえてきた \\n",
+   "en": "Then the voices of the souls\\n reached @M's ears\\n"
+  },
+  {
+   "unit_id": "u_dd6a7e24050f",
+   "class": "dialogue",
+   "jp": "ありがとう{1B}\\n{1A}おかげで{1A}私たちは\\n{1A}真の天国へ{1A}行けます{1B}",
+   "jp_show": "ありがとう \\n おかげで 私たちは\\n 真の天国へ 行けます",
+   "en": "Thank you.\\n Thanks to you, we can\\n go to the true heaven."
+  },
+  {
+   "unit_id": "u_96dbb1ac80c5",
+   "class": "dialogue",
+   "jp": "バ{1A}バフッ{1B}\\n{1A}そ{1A}そんなことが……\\n{1A}夢だ{1A}夢にちがいない{1B}\\nアイスバクを{1A}倒した{1B}",
+   "jp_show": "バ バフッ \\n そ そんなことが……\\n 夢だ 夢にちがいない \\nアイスバクを 倒した",
+   "en": "B-bwah!\\n S-such a thing...\\n It's a dream, it has to be!\\nBeat Icebak"
+  },
+  {
+   "unit_id": "u_1c6de435b782",
+   "class": "dialogue",
+   "jp": "ばふふふふ……\\n{1A}残念だったね{1B}\\n{1A}ばふふふふ……\\n{1E}覚めることのない\\n{1A}悪夢の世界を\\n{1A}さまようがいいぜ{1B}",
+   "jp_show": "ばふふふふ……\\n 残念だったね \\n ばふふふふ……\\n{1E}覚めることのない\\n 悪夢の世界を\\n さまようがいいぜ",
+   "en": "Bahahahaha...\\n Too bad for you.\\n Bahahahaha...\\n{1E}Roam forever in a\\n nightmare where you\\n never wake up!"
+  },
+  {
+   "unit_id": "u_8b41435609f0",
+   "class": "dialogue",
+   "jp": "邪王ブールどの{1B}\\n{1A}仇は{1A}クグツーバが\\n{1A}とりましたぞ{1B}",
+   "jp_show": "邪王ブールどの \\n 仇は クグツーバが\\n とりましたぞ",
+   "en": "Evil King Buul,\\n Kugutuba has avenged\\n you!"
+  },
+  {
+   "unit_id": "u_8ad2a384eacc",
+   "class": "dialogue",
+   "jp": "クピピーッ\\n{1A}あての{1A}実力を\\n{1A}思いしったか{1B}",
+   "jp_show": "クピピーッ\\n あての 実力を\\n 思いしったか",
+   "en": "Kupipi!\\n Now you know\\n my true power!"
+  },
+  {
+   "unit_id": "u_0c11cd68dbfb",
+   "class": "dialogue",
+   "jp": "グモモモ{1A}愚かなり\\n{1A}モンビットの大神官{1B}\\n{1A}\\n{1E}その程度で\\n{1A}我に{1A}たち向かうとは\\n{1A}笑止千万{1B}{1A}グモモモ{1B}",
+   "jp_show": "グモモモ 愚かなり\\n モンビットの大神官 \\n \\n{1E}その程度で\\n 我に たち向かうとは\\n 笑止千万 グモモモ",
+   "en": "Gumomomo, you fool,\\n Great Priest of the Monbit.\\n \\n{1E}To face me\\n with such weak power\\n is absurd, gumomomo."
+  },
+  {
+   "unit_id": "u_31dee0752e63",
+   "class": "dialogue",
+   "jp": "おまえたちの\\n{1A}愚かしさには\\n{1A}あきれたよ{1A}キヒヒ・・\\n{1E}我らが{1A}偉大なる帝\\n{1A}ギール様に{1A}さからえば\\n{1A}こうなるのさ{1B}",
+   "jp_show": "おまえたちの\\n 愚かしさには\\n あきれたよ キヒヒ・・\\n{1E}我らが 偉大なる帝\\n ギール様に さからえば\\n こうなるのさ",
+   "en": "Your foolishness\\n appalls me.\\n Kihihi...\\n{1E}This is what happens\\n when you defy our great\\n Emperor Gheel!"
+  },
+  {
+   "unit_id": "u_53ef160b6178",
+   "class": "dialogue",
+   "jp": "よ{1B}{1A}さすがデムンガ{1B}\\n{1A}たいしたもんだねぇ\\n{1A}ギール様も{1A}おお喜びよ{1B}",
+   "jp_show": "よ さすがデムンガ \\n たいしたもんだねぇ\\n ギール様も おお喜びよ",
+   "en": "Wow, Demunga!\\nWhat a feat!\\nLord Gheel will be thrilled."
+  },
+  {
+   "unit_id": "u_2329b1f937e5",
+   "class": "dialogue",
+   "jp": "けっ{1B}{1A}ざまあねぇや\\n{1A}メガデムンガよ\\n{1A}よく{1A}やったぜっ{1B}",
+   "jp_show": "けっ ざまあねぇや\\n メガデムンガよ\\n よく やったぜっ",
+   "en": "Heh, serves you right.\\n Mega Demunga,\\n you did well!"
+  },
+  {
+   "unit_id": "u_bed1ec640330",
+   "class": "dialogue",
+   "jp": "へっへへへ\\n{1A}あつしの実力が\\n{1A}わかったかい{1B}",
+   "jp_show": "へっへへへ\\n あつしの実力が\\n わかったかい",
+   "en": "Heh heh heh.\\n Now you know\\n my true power!"
+  },
+  {
+   "unit_id": "u_5d61e60c5b53",
+   "class": "dialogue",
+   "jp": "ふふふふ\\n{1A}無念であったな\\n{1A}せめて{1A}あの世にて\\n{1E}この{1A}シーラミックに\\n{1A}倒されたことを\\n{1A}じまんするがいい{1B}",
+   "jp_show": "ふふふふ\\n 無念であったな\\n せめて あの世にて\\n{1E}この シーラミックに\\n 倒されたことを\\n じまんするがいい",
+   "en": "Fufufu.\\n How sad for you.\\n At least, in the next world,\\n{1E}boast that Sheeramic\\n here slew you!"
+  },
+  {
+   "unit_id": "u_659c0ea098be",
+   "class": "dialogue",
+   "jp": "うひひひひ\\n{1A}おいしそうだこと\\n{1A}さあて……",
+   "jp_show": "うひひひひ\\n おいしそうだこと\\n さあて……",
+   "en": "Uhihihihi.\\n You look tasty.\\n Now then..."
+  },
+  {
+   "unit_id": "u_a73f7ed580d5",
+   "class": "dialogue",
+   "jp": "ばふふふふ……\\n{1A}残念だったね{1B}\\n{1A}ばふふふふ……",
+   "jp_show": "ばふふふふ……\\n 残念だったね \\n ばふふふふ……",
+   "en": "Bahahahaha...\\n Too bad for you.\\n Bahahahaha..."
+  }
+ ]
+}

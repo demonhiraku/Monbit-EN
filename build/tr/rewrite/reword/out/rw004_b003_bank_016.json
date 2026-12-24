@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw004_b003_bank_016",
+ "fingerprint": "8936bf53a7056cb2",
+ "units": {
+  "u_74677a13b44b": {
+   "old": "@[12]'s MP recovered by @[13].",
+   "new": "@[12]'s MP rose by @[13].",
+   "round": 1
+  },
+  "u_f053011089a1": {
+   "old": "A hidden door lies here.\\nKeep the order: rain... star... sun,\\nand set the heavy one upon it.\\n{1E}Then the door shall open.\\nO God, save me... Taury.",
+   "new": "A hidden door is here.\\nIn order: rain... star... sun,\\nplace the heavy one on it.\\n{1E}Then the door opens.\\nO God, save me... Taury.",
+   "round": 2
+  },
+  "u_31d41a512c1d": {
+   "old": "@D can still only drink Milk.",
+   "new": "@D drinks just Milk.",
+   "round": 3
+  }
+ },
+ "unfit": {}
+}

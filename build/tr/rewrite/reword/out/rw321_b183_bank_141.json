@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw321_b183_bank_141",
+ "fingerprint": "10d6b2a6904c3266",
+ "units": {
+  "u_0e746fa3e46c": {
+   "old": "Then I shall guide you\\n to the entrance to the underground.\\n",
+   "new": "Then I will guide you\\n to the underground entrance.\\n",
+   "round": 1
+  },
+  "u_dac0c881b49a": {
+   "old": "Oh, you are...\\n the Great Priest @M, I see.\\n You are the very image of your father.\\n{1E}And Princess @Q\\n is with you too... and you have\\n raised the dragon this far.\\n{1E}Good, truly good.\\n All that patience has paid off.\\n It must have been hard for you...\\n{1E}O God, God of the Monbit,\\n God of peace,\\n bless these people-",
+   "new": "Oh, you are...\\n the Great Priest @M, I see.\\n You look just like your father.\\n{1E}And Princess @Q\\n is with you too... and you have\\n raised the dragon this far.\\n{1E}Good, truly good.\\n Your patience has paid off.\\n It must have been hard...\\n{1E}O God, God of the Monbit,\\n God of peace,\\n bless these people-",
+   "round": 1
+  },
+  "u_241fe852800a": {
+   "old": "@M's wounds have healed.\\nPower surged through\\n@M's body.",
+   "new": "@M's wounds healed.\\nPower filled @M's body.",
+   "round": 2
+  },
+  "u_7b8e955e27db": {
+   "old": "@D's wounds have healed.\\nPower surged through\\n@D's body.",
+   "new": "@D's wounds heal.\\nPower fills @D's\\nbody.",
+   "round": 2
+  },
+  "u_390c9733a859": {
+   "old": "Princess @Q's wounds have healed.\\nPower surged through\\nPrincess @Q's body.",
+   "new": "Princess @Q's wounds healed;\\npower fills\\n@Q's body.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

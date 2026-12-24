@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw358_b206_bank_184",
+ "source_batch": "b206_bank_184",
+ "scene": "bank_184",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel",
+ "fingerprint": "79f8e3a9d9db0f1f",
+ "rows": [
+  {
+   "unit_id": "u_5e90f0daae2b",
+   "class": "dialogue",
+   "jp": "確かに{1A}私の力にて\\n{1A}記録は{1A}済ましおいたぞ{1B}\\n{1A}",
+   "jp_show": "確かに 私の力にて\\n 記録は 済ましおいたぞ \\n",
+   "old_en": "Indeed, I have finished\\nthe recording with my power.",
+   "constraints": "max_slot=31;lines<=3",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "32",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=31;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d8cd80c89b4f",
+   "class": "dialogue",
+   "jp": "うーむ{1A}神である私の力でも\\n{1A}記録に失敗してしまったようだ\\n{1A}すまぬ{1B}",
+   "jp_show": "うーむ 神である私の力でも\\n 記録に失敗してしまったようだ\\n すまぬ",
+   "old_en": "Hmm... Even with my power as a god,\\nthe recording seems to have failed.\\nForgive me.",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "54",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_998f618c8e3b",
+   "class": "dialogue",
+   "jp": "では{1A}そなたたち…\\n{1A}\\n{1A}\\n{1E}ギールが再び{1A}世界に現れる前に\\n{1A}そなたたちの力にて\\n{1A}邪悪なる野望を{1A}打ち砕け{1B}\\n{1E}聖竜となりし{1A}ドラゴンは\\n{1A}大火山を鎮め\\n{1A}火口内へと{1A}舞い降りよう\\n{1E}いざ{1A}行け{1B}\\n{1A}そなたたちの力で\\n{1A}邪帝ギールを{1A}滅ぼすのだ{1B}{1B}",
+   "jp_show": "では そなたたち…\\n \\n \\n{1E}ギールが再び 世界に現れる前に\\n そなたたちの力にて\\n 邪悪なる野望を 打ち砕け \\n{1E}聖竜となりし ドラゴンは\\n 大火山を鎮め\\n 火口内へと 舞い降りよう\\n{1E}いざ 行け \\n そなたたちの力で\\n 邪帝ギールを 滅ぼすのだ",
+   "old_en": "Now then, you two...\\n{1E}Before Gheel appears in the world again,\\nshatter his evil ambition with your power.\\n{1E}The dragon that became the sacred dragon\\nwill calm the great volcano\\nand descend into the crater.\\n{1E}Now go.\\nWith your power, destroy Evil Emperor Gheel.",
+   "constraints": "max_slot=155;lines<=1",
+   "fit": {
+    "src": "155",
+    "enc_bytes": "167",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "12",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=155;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0a2857580b57",
+   "class": "dialogue",
+   "jp": "そうか{1B}{1A}ならば心して\\n{1A}気力と体力を{1A}充実させて\\n{1A}ギールに{1A}挑むことだ{1B}",
+   "jp_show": "そうか ならば心して\\n 気力と体力を 充実させて\\n ギールに 挑むことだ",
+   "old_en": "I see. Then prepare yourself,\\nfill up your spirit and stamina,\\nand challenge Gheel.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "56",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "154",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d9d9983a5ab1",
+   "class": "dialogue",
+   "jp": "ギールが再び{1A}世界に現れる前に\\n{1A}そなたたちの力にて\\n{1A}邪悪なる野望を{1A}打ち砕け{1B}\\n{1E}聖竜となりし{1A}ドラゴンは\\n{1A}大火山を鎮め\\n{1A}火口内へと{1A}舞い降りよう\\n{1E}いざ{1A}行け{1B}\\n{1A}そなたたちの力で\\n{1A}邪帝ギールを{1A}滅ぼすのだ{1B}{1B}",
+   "jp_show": "ギールが再び 世界に現れる前に\\n そなたたちの力にて\\n 邪悪なる野望を 打ち砕け \\n{1E}聖竜となりし ドラゴンは\\n 大火山を鎮め\\n 火口内へと 舞い降りよう\\n{1E}いざ 行け \\n そなたたちの力で\\n 邪帝ギールを 滅ぼすのだ",
+   "old_en": "Before Gheel appears in the world again,\\nshatter his evil ambition with your power.\\n{1E}The dragon that became the sacred dragon\\nwill calm the great volcano\\nand descend into the crater.\\n{1E}Now go.\\nWith your power, destroy Evil Emperor Gheel.",
+   "constraints": "max_slot=139;lines<=1",
+   "fit": {
+    "src": "139",
+    "enc_bytes": "152",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=139;jp_lines=1"
+   }
+  }
+ ]
+}

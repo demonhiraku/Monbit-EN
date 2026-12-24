@@ -1,0 +1,160 @@
+{
+ "batch_id": "r048_b048_bank_036",
+ "names": "カリアランド = Karialand; 邪王エロー = Ero; 邪帝ギール = Gheel; 光のつゆ草 = Dewgrass; 丈夫な服 = Sturdy Clothes (short: Sturdy); ドイル = Doyle; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_93194c3dda8f",
+   "class": "dialogue",
+   "jp": "ねっねっねっ{1A}お姉さん\\n{1A}モンビット族の人じゃない{1B}？\\n{1A}",
+   "jp_show": "ねっねっねっ お姉さん\\n モンビット族の人じゃない ？\\n",
+   "en": "Hey, hey, hey, miss!\\nAren't you a Monbit?"
+  },
+  {
+   "unit_id": "u_e028cd6f4393",
+   "class": "dialogue",
+   "jp": "それじゃ\\n{1A}ドラゴンを連れてた{1A}お兄ちゃんと\\n{1A}お友達なのね{1B}",
+   "jp_show": "それじゃ\\n ドラゴンを連れてた お兄ちゃんと\\n お友達なのね",
+   "en": "So you're friends with the boy\\nwho had the dragon!"
+  },
+  {
+   "unit_id": "u_73eba975a75a",
+   "class": "dialogue",
+   "jp": "ドラゴンを{1A}あやつれるなんて…\\n{1A}お兄ちゃんは{1A}モンビットさんね{1B}\\n{1A}お願いよ{1A}強いドラゴンを育てて\\n{1E}きっと{1A}邪帝ギールを\\n{1A}やっつけてくださいね{1B}\\n{1A}一生のお願いよ{1B}{1A}お兄ちゃん{1B}",
+   "jp_show": "ドラゴンを あやつれるなんて…\\n お兄ちゃんは モンビットさんね \\n お願いよ 強いドラゴンを育てて\\n{1E}きっと 邪帝ギールを\\n やっつけてくださいね \\n 一生のお願いよ お兄ちゃん",
+   "en": "You can control a dragon...\\nSo you're a Monbit, boy.\\nPlease raise a strong dragon.\\n{1E}And be sure to beat Evil Emperor Gheel!\\nI beg you, boy, with all my heart!"
+  },
+  {
+   "unit_id": "u_8550a015c154",
+   "class": "dialogue",
+   "jp": "前にね{1A}占いのおじいちゃんがね\\n{1A}遺跡で{1A}ドラゴンが誕生するぞ{1B}\\n{1A}なんて言ってたのよ\\n{1E}占いのおじいちゃん{1A}よく当るの\\n{1A}だから{1A}きっとドラゴンが生まれて\\n{1A}世界を救ってくれると思うわ{1B}",
+   "jp_show": "前にね 占いのおじいちゃんがね\\n 遺跡で ドラゴンが誕生するぞ \\n なんて言ってたのよ\\n{1E}占いのおじいちゃん よく当るの\\n だから きっとドラゴンが生まれて\\n 世界を救ってくれると思うわ",
+   "en": "The fortune-telling old man said\\nthat a dragon would be born in the ruins.\\n{1E}He's often right, you know.\\nSo I'm sure a dragon will be born\\nand save the world."
+  },
+  {
+   "unit_id": "u_8bbea05a7b7a",
+   "class": "dialogue",
+   "jp": "ずっと{1A}北には{1A}行ってみたかい？\\n{1A}ハスの池の森があって{1A}その先には\\n{1A}カリアランドへの入口があるんだ",
+   "jp_show": "ずっと 北には 行ってみたかい？\\n ハスの池の森があって その先には\\n カリアランドへの入口があるんだ",
+   "en": "Ever gone far north?\\nThere's Lotus Pond Forest, and past it\\nis the way into Karialand."
+  },
+  {
+   "unit_id": "u_1ea2b8068fdd",
+   "class": "dialogue",
+   "jp": "東の洞くつにいる{1A}化け物は\\n{1A}雷をあやつるそうだ\\n{1A}くわばら{1A}くわばら",
+   "jp_show": "東の洞くつにいる 化け物は\\n 雷をあやつるそうだ\\n くわばら くわばら",
+   "en": "The monster in the eastern cave\\nis said to control lightning.\\nHeaven forbid, heaven forbid."
+  },
+  {
+   "unit_id": "u_6613b9e7a19d",
+   "class": "markerless-plain",
+   "jp": "丈夫な服（じょうぶなふく）\\n装備すると{1A}防御力が\\n·11··10·ポイントあがる",
+   "jp_show": "丈夫な服（じょうぶなふく）\\n装備すると 防御力が\\n[11][10]ポイントあがる",
+   "en": "Sturdy Clothes\\nEquip: Defense +[11][10]"
+  },
+  {
+   "unit_id": "u_1b6b8f72f8d3",
+   "class": "dialogue",
+   "jp": "北の山を{1A}ひとつこえた所に\\n{1A}ハスの池があって{1A}そこには\\n{1A}光のつゆ草が生えています",
+   "jp_show": "北の山を ひとつこえた所に\\n ハスの池があって そこには\\n 光のつゆ草が生えています",
+   "en": "Over one mountain to the north is a lotus pond,\\nand Dewgrass grows there."
+  },
+  {
+   "unit_id": "u_d0d42a624337",
+   "class": "dialogue",
+   "jp": "光のつゆ草さえあれば\\n{1A}いかな邪王といえど\\n{1A}ひとたまりも{1A}ありますまい{1B}",
+   "jp_show": "光のつゆ草さえあれば\\n いかな邪王といえど\\n ひとたまりも ありますまい",
+   "en": "With Dewgrass, even the Evil King\\nwon't stand a chance."
+  },
+  {
+   "unit_id": "u_10b4a34bb4b6",
+   "class": "dialogue",
+   "jp": "光のつゆ草を{1A}用意なされよ\\n{1A}その時までに{1A}コマ要塞の居所を\\n{1A}占っておきましょうぞ{1B}",
+   "jp_show": "光のつゆ草を 用意なされよ\\n その時までに コマ要塞の居所を\\n 占っておきましょうぞ",
+   "en": "Prepare Dewgrass.\\nBy then I will divine the location\\nof the Koma Fortress."
+  },
+  {
+   "unit_id": "u_8ce93bd8d384",
+   "class": "markerless-plain",
+   "jp": "{1A}わしの占いでは\\n{1A}エローは{1A}ドイルの村の北東\\n{1A}台地の地下に{1A}隠れとるはずじゃ\\n{1A}さんざん人々を苦しめた報いを…\\n{1A}よろしく頼みますぞ\\n{1A}大神官の息子{1A}＠Ｍどの",
+   "jp_show": "わしの占いでは\\n エローは ドイルの村の北東\\n 台地の地下に 隠れとるはずじゃ\\n さんざん人々を苦しめた報いを…\\n よろしく頼みますぞ\\n 大神官の息子 @Mどの",
+   "en": "My divination says Ero hides under the plateau\\nnortheast of Doyle Village.\\nFor all the pain he caused...\\nI leave it to you, Great Priest's son, @M."
+  },
+  {
+   "unit_id": "u_6ce7c0c9bde8",
+   "class": "record",
+   "jp": "わしの占いでは\\n{1A}エローは{1A}ドイルの村の北東\\n{1A}台地の地下に{1A}隠れとるはずじゃ\\n{1A}さんざん人々を苦しめた報いを…\\n{1A}よろしく頼みますぞ\\n{1A}大神官の息子{1A}＠Ｍどの{1B}",
+   "jp_show": "わしの占いでは\\n エローは ドイルの村の北東\\n 台地の地下に 隠れとるはずじゃ\\n さんざん人々を苦しめた報いを…\\n よろしく頼みますぞ\\n 大神官の息子 @Mどの",
+   "en": "My divination says Ero hides beneath\\nthe plateau northeast of Doyle Village.\\nFor all the suffering he caused...\\nI leave it to you, Great Priest's son @M."
+  },
+  {
+   "unit_id": "u_24612bc4ac3c",
+   "class": "dialogue",
+   "jp": "おお{1A}あなたは{1B}\\n{1A}\\n",
+   "jp_show": "おお あなたは \\n \\n",
+   "en": "Oh, you are"
+  },
+  {
+   "unit_id": "u_d9e5a3240643",
+   "class": "dialogue",
+   "jp": "やはり{1A}わしの占いは{1A}当りました\\n{1A}モンビット族の{1A}王女さまですな{1B}\\n{1A}ならば…",
+   "jp_show": "やはり わしの占いは 当りました\\n モンビット族の 王女さまですな \\n ならば…",
+   "en": "My divination was indeed right.\\nYou're the Monbit princess?\\nThen..."
+  },
+  {
+   "unit_id": "u_36e1c23bc81d",
+   "class": "dialogue",
+   "jp": "きっと{1A}王女さまと＠Ｍどのが\\n{1A}この邪悪に満ちた世界を\\n{1A}お救いくださることでしょう{1B}",
+   "jp_show": "きっと 王女さまと@Mどのが\\n この邪悪に満ちた世界を\\n お救いくださることでしょう",
+   "en": "Surely the princess and @M\\nwill save this world full of evil."
+  },
+  {
+   "unit_id": "u_a50374382302",
+   "class": "dialogue",
+   "jp": "おお{1A}＠Ｍどの{1B}\\n{1A}あなたこそ{1A}世界を救う\\n{1A}救世主どのじゃ{1B}",
+   "jp_show": "おお @Mどの \\n あなたこそ 世界を救う\\n 救世主どのじゃ",
+   "en": "Oh, @M!\\nYou are the savior who will save the world!"
+  },
+  {
+   "unit_id": "u_3777458b3c92",
+   "class": "dialogue",
+   "jp": "おお{1A}＠Ｍどの{1B}\\n{1A}\\n{1A}\\n{1E}ユーアの印を{1A}手に入れた今\\n{1A}モンビットの遺跡にたちより\\n{1A}ドラゴンを誕生させる事です{1B}\\n{1E}ドラゴンを仲間にしてこそ\\n{1A}モンビット族の大神官\\n{1A}よろしく頼みますぞ{1B}",
+   "jp_show": "おお @Mどの \\n \\n \\n{1E}ユーアの印を 手に入れた今\\n モンビットの遺跡にたちより\\n ドラゴンを誕生させる事です \\n{1E}ドラゴンを仲間にしてこそ\\n モンビット族の大神官\\n よろしく頼みますぞ",
+   "en": "Oh, @M!\\n{1E}With Yua's seal in hand,\\nstop at the Monbit ruins\\nand birth the dragon.\\n{1E}Only with the dragon as ally\\ncan you win. As Great Priest\\nof the Monbit, I trust you."
+  },
+  {
+   "unit_id": "u_2b175ca4b522",
+   "class": "dialogue",
+   "jp": "タップに乗れば{1A}台地もひと飛び{1B}\\n{1A}さあ{1A}今すぐ{1A}行かれますかな？\\n{1A}",
+   "jp_show": "タップに乗れば 台地もひと飛び \\n さあ 今すぐ 行かれますかな？\\n",
+   "en": "Ride the Tap and the plateau's a leap away.\\nCan you go now?"
+  },
+  {
+   "unit_id": "u_1d15131d6ce6",
+   "class": "dialogue",
+   "jp": "では{1A}タップにお乗り下さい{1B}\\n{1A}頼みましたぞ{1A}＠Ｍどの{1B}",
+   "jp_show": "では タップにお乗り下さい \\n 頼みましたぞ @Mどの",
+   "en": "Board the Tap now.\\nI'm counting on you, @M."
+  },
+  {
+   "unit_id": "u_c1f0b471f890",
+   "class": "dialogue",
+   "jp": "そうですな{1A}邪王エローを倒すには\\n{1A}それなりの{1A}準備がいりましょう\\n{1A}エローは{1A}光に弱いでしょうからな",
+   "jp_show": "そうですな 邪王エローを倒すには\\n それなりの 準備がいりましょう\\n エローは 光に弱いでしょうからな",
+   "en": "Yes. To beat Evil King Ero\\nyou'll need proper prep.\\nEro is weak to light, after all."
+  },
+  {
+   "unit_id": "u_9481ef964cb7",
+   "class": "dialogue",
+   "jp": "おお{1A}よく来られました{1B}\\n{1A}大神官の息子{1A}＠Ｍどの{1B}\\n{1A}今{1A}占っていたところです",
+   "jp_show": "おお よく来られました \\n 大神官の息子 @Mどの \\n 今 占っていたところです",
+   "en": "Oh, welcome.\\nSon of the Great Priest, @M.\\nI was just divining."
+  },
+  {
+   "unit_id": "u_dc4dc602a8c0",
+   "class": "dialogue",
+   "jp": "やはり{1A}邪王エローは{1A}闇の魔物\\n{1A}光をおそれて{1A}コマ要塞ごと\\n{1A}どこぞに{1A}隠れたようですな…\\n{1E}エローを倒すには\\n{1A}きょうれつな光が{1A}必要ですなあ…\\n{1A}そうじゃ{1B}{1A}＠Ｍどの{1B}\\n{1E}北の山を{1A}ひとつこえた所に\\n{1A}ハスの池があって{1A}そこには\\n{1A}光のつゆ草が生えていますぞ{1B}\\n{1E}光のつゆ草さえあれば\\n{1A}いかな邪王といえど\\n{1A}ひとたまりも{1A}ありますまい{1B}\\n{1E}光のつゆ草を{1A}用意なされよ\\n{1A}その時までに{1A}コマ要塞の居所を\\n{1A}占っておきましょうぞ{1B}",
+   "jp_show": "やはり 邪王エローは 闇の魔物\\n 光をおそれて コマ要塞ごと\\n どこぞに 隠れたようですな…\\n{1E}エローを倒すには\\n きょうれつな光が 必要ですなあ…\\n そうじゃ @Mどの \\n{1E}北の山を ひとつこえた所に\\n ハスの池があって そこには\\n 光のつゆ草が生えていますぞ \\n{1E}光のつゆ草さえあれば\\n いかな邪王といえど\\n ひとたまりも ありますまい \\n{1E}光のつゆ草を 用意なされよ\\n その時までに コマ要塞の居所を\\n 占っておきましょうぞ",
+   "en": "As I thought, Evil King Ero is a dark creature.\\nFearing the light, he seems to have hidden\\nsomewhere with the whole Koma Fortress...\\n{1E}To defeat Ero, strong light is needed...\\nYes, @M.\\n{1E}Past one mountain to the north is a lotus pond,\\nand Dewgrass grows there.\\n{1E}With Dewgrass, even the Evil King\\nwon't stand a chance.\\n{1E}Prepare Dewgrass.\\nBy then I'll divine where\\nthe Koma Fortress lies."
+  }
+ ]
+}

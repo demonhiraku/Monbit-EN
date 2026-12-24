@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw317_b181_bank_130",
+ "source_batch": "b181_bank_130",
+ "scene": "bank_130",
+ "names": "邪帝ギール = Gheel; 王家の証 = Royal Seal (short: RoySeal)",
+ "fingerprint": "5efbfa3e84902cee",
+ "rows": [
+  {
+   "unit_id": "u_1ea90a106293",
+   "class": "dialogue",
+   "jp": "世界に君臨し{1A}支配するのは\\n{1A}唯一{1A}この私\\n{1A}邪帝ギールなのだ{1B}{1A}ふふふ…",
+   "jp_show": "世界に君臨し 支配するのは\\n 唯一 この私\\n 邪帝ギールなのだ ふふふ…",
+   "old_en": "The one who reigns over and rules the world is none other than me, Evil Emperor Gheel. Heh heh heh...",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "67",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1bc8ce45ee1c",
+   "class": "dialogue",
+   "jp": "おまえたち{1A}残念だったな\\n{1A}戦うこともできず{1A}そこで\\n{1A}朽ち果ててしまおうとは…",
+   "jp_show": "おまえたち 残念だったな\\n 戦うこともできず そこで\\n 朽ち果ててしまおうとは…",
+   "old_en": "Too bad for you all. To think you'd rot away right there without even being able to fight...",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "59",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1fd28d3d7b7b",
+   "class": "dialogue",
+   "jp": "なあに{1A}心配することはない\\n{1A}楽に{1A}眠らせてやろう\\n{1A}永遠にな…{1A}はは…はははははは…",
+   "jp_show": "なあに 心配することはない\\n 楽に 眠らせてやろう\\n 永遠にな… はは…はははははは…",
+   "old_en": "What, nothing to worry about. I'll let you sleep easily. Forever... ha ha... ha ha ha ha ha ha...",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "61",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_79531418faf1",
+   "class": "dialogue",
+   "jp": "あっ{1B}{1A}こっこりゃひどい{1B}\\n{1A}みんな{1A}毒ガスに…\\n{1A}",
+   "jp_show": "あっ こっこりゃひどい \\n みんな 毒ガスに…\\n",
+   "old_en": "Ah, oh no, this is terrible! Everyone's been hit by poison gas...",
+   "constraints": "max_slot=28;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "42",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_158ed97d270c",
+   "class": "dialogue",
+   "jp": "＠·10·さん{1B}{1A}＠·10·さん{1B}\\n{1A}しっかりしてください{1B}\\n{1A}",
+   "jp_show": "@[10]さん @[10]さん \\n しっかりしてください \\n",
+   "old_en": "@[10], @[10], please pull yourself together!",
+   "constraints": "max_slot=28;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "29",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d77a0906820b",
+   "class": "dialogue",
+   "jp": "お？{1A}まだ{1A}息がある…\\n{1A}おーい{1A}みんな来てくれー{1B}\\n{1A}\\n{1E}みんなで{1A}＠·10·さんたちを\\n{1A}浮遊仙人様の所へ\\n{1A}お運びするんだっ{1B}\\n{1E}よーし…\\n{1A}せーのっ{1B}\\n{1A}\\n{1E}ワッセ{1A}ワッセ\\n{1A}ワッセ{1A}ワッセ{1A}ワッセ…\\n{1A}",
+   "jp_show": "お？ まだ 息がある…\\n おーい みんな来てくれー \\n \\n{1E}みんなで @[10]さんたちを\\n 浮遊仙人様の所へ\\n お運びするんだっ \\n{1E}よーし…\\n せーのっ \\n \\n{1E}ワッセ ワッセ\\n ワッセ ワッセ ワッセ…\\n",
+   "old_en": "Oh? Still breathing... Hey, everyone, come here!\\n{1E}Everyone, carry @[10] and the others to the Floating Sage's place!\\n{1E}All right... one, two!\\n{1E}Heave-ho, heave-ho, heave-ho, heave-ho, heave-ho...",
+   "constraints": "max_slot=116;lines<=1",
+   "fit": {
+    "src": "116",
+    "enc_bytes": "135",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=116;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw006_b004_bank_016",
+ "fingerprint": "f7c41ac0e547eb3e",
+ "units": {
+  "u_dc99321fd867": {
+   "old": "@M raised the ring of the Monbit seal\\nhigh into the sky",
+   "new": "@M held the Monbit seal ring\\nhigh in the sky",
+   "round": 1
+  },
+  "u_371f737463ae": {
+   "old": "Karia's seal, set in the Monbit seal ring,\\nglowed with green light,\\nthe blessing of the earth.",
+   "new": "Karia's seal, in the Monbit seal ring,\\nglowed green with the earth's blessing.",
+   "round": 1
+  },
+  "u_bb0f579aeafe": {
+   "old": "By the power of Karia's seal,\\n@D evolved into a Child Dragon.\\n@D's head horns grew longer.\\nIt can now fight.\\n@D no longer drinks Milk,\\nand can now be fed Dora Fruit.",
+   "new": "By Karia's seal's power,\\n@D evolved into a Child Dragon.\\n@D's head horns grew longer.\\nIt can now fight.\\n@D no longer drinks Milk,\\nand can now be fed Dora Fruit.",
+   "round": 1
+  },
+  "u_4eeb11c24920": {
+   "old": "Shia's seal, set in the Monbit seal ring,\\nglowed with the blue radiance\\nof pure water.",
+   "new": "Shia's seal, in the Monbit seal ring,\\nglowed blue with pure water's radiance.",
+   "round": 1
+  },
+  "u_94447d742b39": {
+   "old": "By the power of Shia's seal,\\n@D evolved into a Sea Dragon.\\n@D grew webbing.\\nIt can now carry @M and the others\\nand swim.\\n@D's wounds healed.\\nPower surged through @D's body.",
+   "new": "By Shia's seal's power,\\n@D became a Sea Dragon.\\n@D grew webbing.\\nIt can now carry @M and the rest\\nand swim.\\n@D's wounds healed.\\nPower filled @D's body.",
+   "round": 2
+  },
+  "u_9fe744d0d600": {
+   "old": "From Shia's seal,\\na blue light burst forth\\nand wrapped @D in radiance.",
+   "new": "Shia's seal flared blue,\\nwrapping @D in light.",
+   "round": 2
+  },
+  "u_805d10bb2d94": {
+   "old": "From Karia's seal,\\na green light burst forth\\nand enveloped @D in radiance.",
+   "new": "Karia's seal shot green light,\\nbathing @D in glow.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

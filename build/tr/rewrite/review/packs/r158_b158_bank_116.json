@@ -1,0 +1,27 @@
+{
+ "batch_id": "r158_b158_bank_116",
+ "names": "隼ブーメラン = Falcon Boomerang (short: Falcon); 勇者の剣 = Hero's Sword (short: HeroSW)",
+ "rows": [
+  {
+   "unit_id": "u_b86d4097bd94",
+   "class": "dialogue",
+   "jp": "気に入りませんか？\\n{1A}また{1A}気が向いたら{1A}来てください\\n{1A}半額にさせて{1A}いただきますよ",
+   "jp_show": "気に入りませんか？\\n また 気が向いたら 来てください\\n 半額にさせて いただきますよ",
+   "en": "Not to your liking? Come back when you feel like it, and I'll halve the price."
+  },
+  {
+   "unit_id": "u_f06b2f557d7b",
+   "class": "markerless-plain",
+   "jp": "勇者の剣（ゆうしゃのけん）\\n装備すると{1A}攻撃力が\\n·18··13·ポイントあがる",
+   "jp_show": "勇者の剣（ゆうしゃのけん）\\n装備すると 攻撃力が\\n[18][13]ポイントあがる",
+   "en": "Hero's Sword\\nEquip: Attack +[18][13]"
+  },
+  {
+   "unit_id": "u_b25855f67d3f",
+   "class": "markerless-plain",
+   "jp": "隼ブーメラン（はやぶさぶーめらん）\\n装備すると{1A}遠・近の敵それぞれに\\n対して{1A}攻撃力が·17··15·ポイントあがる",
+   "jp_show": "隼ブーメラン（はやぶさぶーめらん）\\n装備すると 遠・近の敵それぞれに\\n対して 攻撃力が[17][15]ポイントあがる",
+   "en": "Falcon Boomerang\\nEquip: Attack +[17][15] against\\nboth far and near enemies."
+  }
+ ]
+}

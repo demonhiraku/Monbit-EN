@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw279_b161_bank_118",
+ "fingerprint": "a04f1bc9e0057068",
+ "units": {
+  "u_0ae5b0bb46fe": {
+   "old": "After all, I must quickly compose a town song to encourage the people.",
+   "new": "After all, I must quickly make a town song to cheer the people.",
+   "round": 1
+  },
+  "u_034e8271ab6d": {
+   "old": "From now on, as long as this song plays, the people will rouse their courage and protect the town from evil.",
+   "new": "From now on, while this song plays, the people will take heart and guard the town from evil.",
+   "round": 2
+  },
+  "u_137d335ccbe6": {
+   "old": "I can do it. I can make the town song. Next time you come to town, music will be playing.\\n{1E}Great Priest of the Monbit, @M, I will compose a town song praising your courage, strength, and love!",
+   "new": "I can! I can make the town song. Next time you visit town, music will play.\\n{1E}Great Priest of the Monbit, @M, I'll write a town song praising your courage, power, and love!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

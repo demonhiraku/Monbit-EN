@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw256_b148_bank_111",
+ "fingerprint": "72a83bb61c3382ba",
+ "units": {
+  "u_e1f0eb344b56": {
+   "old": "They say he's a giant you have to look up at.\\n{1E}Some folks have even seen his huge footprints.\\nI'm getting scared.",
+   "new": "They say he's a giant you must look up at.\\n{1E}Some have even seen his huge footprints.\\nI'm getting scared.",
+   "round": 1
+  },
+  "u_e1fb07aff989": {
+   "old": "I don't even want to look at that jar anymore.\\n{1E}I don't want to remember being shut up in there.",
+   "new": "I don't even want to see that jar anymore.\\n{1E}I don't want to recall being shut up in there.",
+   "round": 1
+  },
+  "u_fc6ddd92f533": {
+   "old": "There's always been an eerie cave at the southern cape.\\n{1E}It's a perfect cave for the evil one to lurk in.\\nOh, so scary, so scary.",
+   "new": "An eerie cave has always been at the southern cape.\\n{1E}It's a perfect cave for the evil one to lurk in.\\nOh, so scary, so scary.",
+   "round": 1
+  },
+  "u_f13244dcb996": {
+   "old": "I hear you can now reach the village\\nthat was cut off by the iceberg.",
+   "new": "I hear you can now reach the village\\nthat the iceberg had cut off.",
+   "round": 1
+  },
+  "u_5e5dbb6cc479": {
+   "old": "Hmmph...\\nHmm hmmph...",
+   "new": "Ugh...\\nMm mm...",
+   "round": 2
+  },
+  "u_93c13f9f8ced": {
+   "old": "My child went to see the acrobat troupe again.\\nWhat a troublesome child.",
+   "new": "My child went to the acrobats again.\\nWhat a handful.",
+   "round": 2
+  },
+  "u_880248e795d7": {
+   "old": "Honestly, my old grandpa, I tell you.\\n{1E}No sooner is he home than he's off to the racetrack again.\\nHonestly, grumble grumble grumble...",
+   "new": "My grandpa, I tell you!\\n{1E}He's home and off to the races again.\\nHonestly, grumble grumble...",
+   "round": 2
+  },
+  "u_6b0cdf530f78": {
+   "old": "Good grief.\\nTo think even an old man like me would be shut in the ice.\\n{1E}The Evil Emperor Gheel truly has no blood or tears in him.\\n{1E}Even so, where on earth has my old grandpa gone...",
+   "new": "Good grief.\\nTo think they shut even an old man like me in ice.\\n{1E}The Evil Emperor Gheel truly has no blood or tears.\\n{1E}Still, where has my grandpa gone...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

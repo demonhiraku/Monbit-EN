@@ -1,0 +1,95 @@
+{
+ "batch_id": "b007_bank_016",
+ "ok": true,
+ "units": {
+  "u_5840e05a1637": {
+   "faithful": "<@[10]> MP cost @[11]\\nA sure-kill magic that reliably defeats [11] enemies\\nBut it seems there are enemies it doesn't work on",
+   "final": "<@[10]> MP cost @[11]\\nSure-kill magic that defeats [11] enemies\\nBut some enemies seem immune"
+  },
+  "u_7c9a7f6705ff": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that lets you reliably retreat from battle\\nBut it seems there are enemies it doesn't work on",
+   "final": "<@[10]> MP cost @[11]\\nMagic that reliably lets you flee battle\\nBut some enemies seem immune"
+  },
+  "u_e45910da863d": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that raises the defense of all allies\\nby [12] times for the duration of the battle",
+   "final": "<@[10]> MP cost @[11]\\nRaises all allies' defense by [12]x\\nfor the whole battle"
+  },
+  "u_6c522fab2187": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] atmospheric explosion magic dealing about\\n[11][11][10] points to all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] atmospheric blast: about [11][11][10]\\npoints to all enemies"
+  },
+  "u_5b96e9651a93": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] atmospheric explosion magic dealing about\\n[11][16][10] points to all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] atmospheric blast: about [11][16][10]\\npoints to all enemies"
+  },
+  "u_06384cbd3534": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that blinds enemies and causes their\\nattacks to miss",
+   "final": "<@[10]> MP cost @[11]\\nBlinds enemies so their attacks\\nmiss"
+  },
+  "u_44b477589be5": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] fireball magic dealing about [13][10][10] points\\nto [11] enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] fireball: about [13][10][10] points\\nto [11] enemies"
+  },
+  "u_90cd093288f0": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] fireball magic dealing about [13][16][10] points\\nto [11] enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] fireball: about [13][16][10] points\\nto [11] enemies"
+  },
+  "u_098ce02ef789": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] fireball magic dealing about [14][10][10] points\\nto [11] enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] fireball: about [14][10][10] points\\nto [11] enemies"
+  },
+  "u_e17fd99f5a0e": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] flame magic dealing about [11][10][10] points\\nto all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] flame: about [11][10][10] points\\nto all enemies"
+  },
+  "u_47d0dca06a08": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] flame magic dealing about [11][13][15] points\\nto all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] flame: about [11][13][15] points\\nto all enemies"
+  },
+  "u_c0926acad940": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] flame magic dealing about [11][18][10] points\\nto all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] flame: about [11][18][10] points\\nto all enemies"
+  },
+  "u_7451b8f44675": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] ultrasonic magic dealing about [18][10] points\\nto distant enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] ultrasound: about [18][10] points\\nto distant enemies"
+  },
+  "u_8195c9548bcc": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that puts enemies to sleep and seals all\\ntheir actions for as long as it lasts",
+   "final": "<@[10]> MP cost @[11]\\nPuts enemies to sleep, sealing all\\ntheir actions while it lasts"
+  },
+  "u_1017a1ddef37": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that sows confusion among enemies\\nand makes them fight each other",
+   "final": "<@[10]> MP cost @[11]\\nConfuses enemies so they fight\\neach other"
+  },
+  "u_3f26be4d4cee": {
+   "faithful": "<@[10]> MP cost @[11]\\nMagic that splits the earth and buries nearby\\nenemies deep underground",
+   "final": "<@[10]> MP cost @[11]\\nSplits the earth, burying nearby\\nenemies deep underground"
+  },
+  "u_f827c21587b7": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] lightning bolt magic dealing about\\n[11][13][15] points to all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] lightning: about [11][13][15]\\npoints to all enemies"
+  },
+  "u_680ebabcb654": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] lightning bolt magic dealing about\\n[11][16][15] points to all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] lightning: about [11][16][15]\\npoints to all enemies"
+  },
+  "u_653cba4bb82b": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] lightning bolt magic dealing about\\n[13][10][10] points to all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] lightning: about [13][10][10]\\npoints to all enemies"
+  },
+  "u_263226fd38a4": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] tornado magic dealing about [12][10][10] points\\nto all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] tornado: about [12][10][10] points\\nto all enemies"
+  },
+  "u_14da707648c4": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] ultimate great calamity magic dealing about\\n[15][10][10] points to all enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] ultimate great calamity: about\\n[15][10][10] points to all enemies"
+  },
+  "u_39a546fc7fe7": {
+   "faithful": "<@[10]> MP cost @[11]\\n@[12] ultrasonic magic dealing about [16][10] points\\nto distant enemies",
+   "final": "<@[10]> MP cost @[11]\\n@[12] ultrasound: about [16][10] points\\nto distant enemies"
+  }
+ },
+ "bad": {}
+}

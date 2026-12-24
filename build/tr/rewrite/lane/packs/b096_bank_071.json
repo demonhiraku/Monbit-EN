@@ -1,0 +1,126 @@
+{
+ "batch_id": "b096_bank_071",
+ "scene": "bank_071",
+ "prev": [
+  {
+   "unit_id": "u_6db2ebb97d9f",
+   "jp": "なんと おどろいたことに\\n@[11]は 洗ってみたら\\n本当は @[12]だった"
+  },
+  {
+   "unit_id": "u_9cae630462d9",
+   "jp": "うちの お父ちゃん\\n 新商売とかいうて はじめたけど\\n 水が汚れてちゃ しょうもないわ"
+  }
+ ],
+ "next": [],
+ "names": "邪王バーブ = Baab; 鋼鉄の盾 = Steel Shield (short: SteelSH); ベナマスの盾 = Venamas Shield (short: Venamas); 木のボーガン = Wood Bowgun (short: Wood Xbow); セイドン = Seidon",
+ "rows": [
+  {
+   "unit_id": "u_d5d321af4793",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "うちの{1A}お父ちゃん\\n{1A}新商売とかいうて{1A}はじめたけど\\n{1A}あんなんで{1A}もうかんのやろか？",
+   "jp_show": "うちの お父ちゃん\\n 新商売とかいうて はじめたけど\\n あんなんで もうかんのやろか？",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_726467ff0b37",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "クオッ{1A}クオーン{1B}\\n{1A}クオッ……",
+   "jp_show": "クオッ クオーン \\n クオッ……",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_6c0a9b915741",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "よかったわあ{1B}{1A}池のセイドンの子\\n{1A}水がきれいになったんで\\n{1A}海へ帰ることが{1A}できたのよ{1B}",
+   "jp_show": "よかったわあ 池のセイドンの子\\n 水がきれいになったんで\\n 海へ帰ることが できたのよ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_7bf35b8b577e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "かわいそうにね{1A}池のセイドンの子\\n{1A}早くお母さんに{1A}会いたいだろうに\\n{1A}川も海も{1A}汚れててはねえ…",
+   "jp_show": "かわいそうにね 池のセイドンの子\\n 早くお母さんに 会いたいだろうに\\n 川も海も 汚れててはねえ…",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_79204e49e521",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "邪王バーブを{1A}倒されるとは…{1B}\\n{1A}あなたは{1A}なんと強い方だ{1B}\\n{1A}私たちは{1A}しあわせ者です{1B}",
+   "jp_show": "邪王バーブを 倒されるとは… \\n あなたは なんと強い方だ \\n 私たちは しあわせ者です",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_ab6fb2c8df50",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "邪王バーブは{1A}毒を武器に\\n{1A}成り上がったと聞いています\\n{1A}その毒には{1A}気をつけてください{1B}",
+   "jp_show": "邪王バーブは 毒を武器に\\n 成り上がったと聞いています\\n その毒には 気をつけてください",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_c6852fab8574",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=95;lines<=1",
+   "jp": "そうですか{1B}\\n{1A}長老さまから{1A}ぬけ道のことを\\n{1A}お聞きに{1A}なったのですね\\n{1E}では{1A}私に{1A}ついて来てください\\n{1A}邪王バーブのいる島へ行く\\n{1A}ひみつのぬけ道を{1A}おしえます{1B}",
+   "jp_show": "そうですか \\n 長老さまから ぬけ道のことを\\n お聞きに なったのですね\\n{1E}では 私に ついて来てください\\n 邪王バーブのいる島へ行く\\n ひみつのぬけ道を おしえます",
+   "legacy_len": 103
+  },
+  {
+   "unit_id": "u_794f41068172",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=1",
+   "jp": "ここです{1B}\\n{1A}それでは{1A}気をつけて",
+   "jp_show": "ここです \\n それでは 気をつけて",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_e4290d78ae11",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=74;lines<=1",
+   "jp": "悪いが{1A}長老さまのいいつけでな\\n{1A}許可のない者は\\n{1A}\\n{1E}ひみつのぬけ道を\\n{1A}おしえるわけには{1A}いかないのだ\\n{1A}とくに{1A}よその者はな{1B}",
+   "jp_show": "悪いが 長老さまのいいつけでな\\n 許可のない者は\\n \\n{1E}ひみつのぬけ道を\\n おしえるわけには いかないのだ\\n とくに よその者はな",
+   "legacy_len": 102
+  },
+  {
+   "unit_id": "u_5aad5acfb839",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=60",
+   "jp": "木のボーガン（きのぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·15··10·ポイントあがる",
+   "jp_show": "木のボーガン（きのぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[15][10]ポイントあがる",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_957d3e0e94d5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=43",
+   "jp": "鋼鉄の盾（はがねのたて）\\n装備すると{1A}防御力が\\n·13··15·ポイントあがる",
+   "jp_show": "鋼鉄の盾（はがねのたて）\\n装備すると 防御力が\\n[13][15]ポイントあがる",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_60b3a9f6342b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "ほんとか{1A}うそか知らねえけどな\\n{1A}ベナマスの盾てのが{1A}あってな\\n{1A}毒には{1A}めっぽう強いらしいぜ{1B}",
+   "jp_show": "ほんとか うそか知らねえけどな\\n ベナマスの盾てのが あってな\\n 毒には めっぽう強いらしいぜ",
+   "legacy_len": 82
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# composer_jp_rows_gate.py: rows that legitimately draw non-ASCII codes and must NOT be translated.
+# One row: ud <TAB> reason. Anything not here counts against the ratchet in build/gate_baselines.json.
+# A row belongs here only when it is NOT text - a numbered slot list, an icon/pin, a digit+glyph pair -
+# and only after it has been seen on screen (the user's screenshot) or proved from the JP bytes.
+0x893F9	" EX:" is already English on the disc; only the stock colon tile is JP, and that tile is unrepainted, so the row draws correctly. Nothing to translate.
+0x8962E	three spaces plus the $06 icon cell - no word, a layout cell between rows.
+0x8932F	suffix cell after the two name rows (FC b0 36 / FC b5 36 = hero / companion name); glyph $04 is ゴ, meaning unknown, not repainted so it still draws JP art - check on screen

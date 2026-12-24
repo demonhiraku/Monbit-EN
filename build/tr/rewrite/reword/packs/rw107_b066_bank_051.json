@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw107_b066_bank_051",
+ "source_batch": "b066_bank_051",
+ "scene": "bank_051",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; つるのロープ = Vine Rope; トビー = Toby; モッコロ = Mokkoro; トルポノ = Torpono; モンビット族 = Monbit",
+ "fingerprint": "78026e79865c7da9",
+ "rows": [
+  {
+   "unit_id": "u_a72d76afc341",
+   "class": "dialogue",
+   "jp": "西の洞くつへ入るには\\n{1A}ロープでも使わにゃ\\n{1A}あの谷は{1A}渡れんだろうよ\\n{1E}たしか{1A}モッコロの村長さんが\\n{1A}つるのロープとかいう物を\\n{1A}持ってたはずだよ",
+   "jp_show": "西の洞くつへ入るには\\n ロープでも使わにゃ\\n あの谷は 渡れんだろうよ\\n{1E}たしか モッコロの村長さんが\\n つるのロープとかいう物を\\n 持ってたはずだよ",
+   "old_en": "To get into the cave to the west,\\nyou can't cross that valley\\nwithout a rope or something.\\n{1E}I'm sure the Mokkoro village chief\\nhad something called a Vine Rope.",
+   "constraints": "max_slot=85;lines<=6",
+   "fit": {
+    "src": "85",
+    "enc_bytes": "100",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=85;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_e9a4e6e50bd7",
+   "class": "dialogue",
+   "jp": "この村はの{1A}昔からお湯が豊かでの\\n{1A}·17·つも温泉が{1A}ありますのじゃ\\n{1A}長生きの秘訣は{1A}やはり温泉じゃよ",
+   "jp_show": "この村はの 昔からお湯が豊かでの\\n [17]つも温泉が ありますのじゃ\\n 長生きの秘訣は やはり温泉じゃよ",
+   "old_en": "This village has had plenty of hot water\\nfor ages, and there are always [17] hot springs here.\\nThe secret to long life is hot springs, I tell you.",
+   "constraints": "max_slot=62;lines<=3",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "94",
+    "overflow_bytes": "32",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f6a3674dbd4e",
+   "class": "dialogue",
+   "jp": "トルポノの町が\\n{1A}すくわれたんですって{1B}\\n{1A}うわさだと{1A}旅の少年が\\n{1E}邪悪の者を{1A}倒したそうよ\\n{1A}すごいわよね\\n{1A}あなたも{1A}ガンバリなさい",
+   "jp_show": "トルポノの町が\\n すくわれたんですって \\n うわさだと 旅の少年が\\n{1E}邪悪の者を 倒したそうよ\\n すごいわよね\\n あなたも ガンバリなさい",
+   "old_en": "I hear the town of Torpono was saved.\\nThe rumor is a traveling boy\\n{1E}defeated the evil one.\\nIsn't that amazing?\\nYou should do your best too.",
+   "constraints": "max_slot=77;lines<=6",
+   "fit": {
+    "src": "77",
+    "enc_bytes": "94",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=77;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_666c1aa2b9d3",
+   "class": "record",
+   "jp": "東にある{1A}トルポノの町が\\n{1A}炎にかこまれて{1A}ひどいことに…{1B}",
+   "jp_show": "東にある トルポノの町が\\n 炎にかこまれて ひどいことに…",
+   "old_en": "The town of Torpono to the east is\\nsurrounded by flames and in a bad way...",
+   "constraints": "max_slot=34",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "46",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34"
+   }
+  },
+  {
+   "unit_id": "u_d483432ad62a",
+   "class": "dialogue",
+   "jp": "邪王レッダてのは\\n{1A}しまいにゃ{1A}カリアランドの人々を\\n{1A}火あぶりにでも{1A}する気かのう…",
+   "jp_show": "邪王レッダてのは\\n しまいにゃ カリアランドの人々を\\n 火あぶりにでも する気かのう…",
+   "old_en": "Does that Evil King Redda mean to\\nburn the people of Karialand at the\\nstake in the end...",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "54",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_02d49399dc9d",
+   "class": "dialogue",
+   "jp": "邪帝ギールには{1A}まだたくさんの\\n{1A}邪悪なる部下の者達がおるそうです\\n{1A}気をつけて{1A}旅をしてくだされ{1B}\\n{1E}それはそうと{1A}お疲れでしょう\\n{1A}温泉にでも{1A}入ってってくだされ{1B}\\n{1A}門番には{1A}言ってありますので",
+   "jp_show": "邪帝ギールには まだたくさんの\\n 邪悪なる部下の者達がおるそうです\\n 気をつけて 旅をしてくだされ \\n{1E}それはそうと お疲れでしょう\\n 温泉にでも 入ってってくだされ \\n 門番には 言ってありますので",
+   "old_en": "I hear the Evil Emperor Gheel still has\\nmany evil subordinates.\\nPlease travel with care.\\n{1E}By the way, you must be tired.\\nPlease go soak in the hot spring.\\nI've told the gatekeeper.",
+   "constraints": "max_slot=117;lines<=1",
+   "fit": {
+    "src": "117",
+    "enc_bytes": "119",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=117;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_39eea0855116",
+   "class": "dialogue",
+   "jp": "この村の女の子は{1A}みんな美人よ{1B}\\n{1A}だって{1A}毎日温泉に入ってるから\\n{1A}お肌スベスベ{1A}まっ白{1B}{1A}うふふ",
+   "jp_show": "この村の女の子は みんな美人よ \\n だって 毎日温泉に入ってるから\\n お肌スベスベ まっ白 うふふ",
+   "old_en": "All the girls here are beauties.\\nThey bathe in the hot spring every day,\\nso their skin is smooth and white. Tee-hee.",
+   "constraints": "max_slot=62;lines<=3",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "77",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=62;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_030eb328626d",
+   "class": "dialogue",
+   "jp": "この村にゃ\\n{1A}いい温泉があるって聞いたんでな\\n{1A}旅して{1A}ここまで来たんじゃ",
+   "jp_show": "この村にゃ\\n いい温泉があるって聞いたんでな\\n 旅して ここまで来たんじゃ",
+   "old_en": "I heard this village has\\na good hot spring, so I\\ntraveled all the way here.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "48",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  }
+ ]
+}

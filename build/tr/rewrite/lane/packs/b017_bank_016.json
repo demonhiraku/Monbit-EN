@@ -1,0 +1,225 @@
+{
+ "batch_id": "b017_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_5b08945b348b",
+   "jp": "げんそうのみみかざり"
+  },
+  {
+   "unit_id": "u_db46e229ec73",
+   "jp": "みわくのみみかざり"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_f3826d688284",
+   "jp": "ブフッ ブホッホホウ \\n レッダ強い 強い \\n ギール様 よろこぶ"
+  },
+  {
+   "unit_id": "u_1b34c661e772",
+   "jp": "ブヒッ ブヒヒヒヒ\\n ばさけねえ\\n 俺様の かちだぜ"
+  }
+ ],
+ "names": "アルゴール = Algoll; 邪王バーブ = Baab; バーマ = Bama; ブラキール = Brakeel; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; ゴーザミック = Gozamic; オオツノシシ = Great Boar; ギャダ = Gyada; マグーダ = Maguda; クインアント = Quinant; 邪王レッダ = Redda; 影の戦士 = Shadow; 怪しい男 = ShadyGuy; シーバ = Sheeba; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_93fbcd797c02",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=18",
+   "jp": "ひかりのみみかざり",
+   "jp_show": "ひかりのみみかざり",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_86e939e8f2ca",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=16",
+   "jp": "おうごんのよろい",
+   "jp_show": "おうごんのよろい",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_87fa92fa117b",
+   "class": "ui-string",
+   "role": "ui-string",
+   "constraints": "max_slot=16",
+   "jp": "はなのくびかざり",
+   "jp_show": "はなのくびかざり",
+   "legacy_len": 15
+  },
+  {
+   "unit_id": "u_c764c23bc89d",
+   "class": "markerless-script",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "ぉシプジせセ男はスパイ{1A}だった",
+   "jp_show": "ぉシプジせセ男はスパイ だった",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_5b66795e5507",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=11",
+   "jp": "男はスパイ{1A}だった{1B}",
+   "jp_show": "男はスパイ だった",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_3ceb3a840033",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "クインアントは\\n戦いの{1A}かまえをとった",
+   "jp_show": "クインアントは\\n戦いの かまえをとった",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_78dc41b29d8b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "ギャダは\\n戦いの{1A}かまえをとった",
+   "jp_show": "ギャダは\\n戦いの かまえをとった",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_4601d7610bb1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "邪王エローは\\n戦いの{1A}かまえをとった{1B}\\n{1A}\\nと{1A}同時に\\n邪悪の能力\\n闇分身を{1A}使った",
+   "jp_show": "邪王エローは\\n戦いの かまえをとった \\n \\nと 同時に\\n邪悪の能力\\n闇分身を 使った",
+   "legacy_len": 91
+  },
+  {
+   "unit_id": "u_6bdbf7bf616d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "影の戦士は\\n戦いの{1A}かまえをとった",
+   "jp_show": "影の戦士は\\n戦いの かまえをとった",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_8ec0400545a9",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=50",
+   "jp": "バーマは\\n戦いの{1A}かまえをとった{1B}\\n{1A}\\nバーマは\\n身がまえるやいなや\\n攻撃を{1A}しかけてきた",
+   "jp_show": "バーマは\\n戦いの かまえをとった \\n \\nバーマは\\n身がまえるやいなや\\n攻撃を しかけてきた",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_3dfc10a8f73e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "マグーダは\\n戦いの{1A}かまえをとった",
+   "jp_show": "マグーダは\\n戦いの かまえをとった",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_5f24572dfb1f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "邪王レッダは\\n戦いの{1A}かまえをとった",
+   "jp_show": "邪王レッダは\\n戦いの かまえをとった",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_affd67342d9d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "オオツノシシは\\n戦いの{1A}かまえをとった",
+   "jp_show": "オオツノシシは\\n戦いの かまえをとった",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_0998409f763d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "ブラキールは\\n戦いの{1A}かまえをとった",
+   "jp_show": "ブラキールは\\n戦いの かまえをとった",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_1a136d43f007",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "邪王バーブは\\n戦いの{1A}かまえをとった",
+   "jp_show": "邪王バーブは\\n戦いの かまえをとった",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_5d2f546f1342",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "怪しい男は\\n戦いの{1A}かまえをとった",
+   "jp_show": "怪しい男は\\n戦いの かまえをとった",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_e324754ee996",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "アルゴールは\\n戦いの{1A}かまえをとった",
+   "jp_show": "アルゴールは\\n戦いの かまえをとった",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_a81eaea47976",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=38",
+   "jp": "ゴーザミックは\\n戦いの{1A}かまえをとった{1B}\\nゴーザミックの先制攻撃",
+   "jp_show": "ゴーザミックは\\n戦いの かまえをとった \\nゴーザミックの先制攻撃",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_bb76aacc73bd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "シーバは\\n戦いの{1A}かまえをとった",
+   "jp_show": "シーバは\\n戦いの かまえをとった",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_f89daf09b0fe",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "邪王ブールは\\n戦いの{1A}かまえをとった",
+   "jp_show": "邪王ブールは\\n戦いの かまえをとった",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_55e824b946fc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=1",
+   "jp": "クククッ{1A}しょせんは\\n{1A}モンビットなど\\n{1A}その程度のものよ{1B}",
+   "jp_show": "クククッ しょせんは\\n モンビットなど\\n その程度のものよ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_9a5ccf76b2db",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=1",
+   "jp": "グオッホッホッ{1B}\\n{1A}たあいも無い……\\n{1A}グオッホッホッホッ{1B}",
+   "jp_show": "グオッホッホッ \\n たあいも無い……\\n グオッホッホッホッ",
+   "legacy_len": 35
+  }
+ ]
+}

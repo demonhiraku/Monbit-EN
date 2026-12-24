@@ -1,0 +1,12 @@
+{
+ "batch_id": "rw011_b007_bank_016",
+ "fingerprint": "1eda5cc89f40ce0e",
+ "units": {
+  "u_7c9a7f6705ff": {
+   "old": "<@[10]> MP cost @[11]\\nMagic that reliably lets you flee battle\\nBut some enemies seem immune",
+   "new": "@[10] Costs MP @[11]\\nMagic that always lets you flee battle,\\nbut some foes resist it, I hear.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

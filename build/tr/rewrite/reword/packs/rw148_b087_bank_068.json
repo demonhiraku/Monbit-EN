@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw148_b087_bank_068",
+ "source_batch": "b087_bank_068",
+ "scene": "bank_068",
+ "names": "邪帝ギール = Gheel; 影の戦士 = Shadow; アゼス = Azes; ノール = Noor; 大神官 = Great Priest",
+ "fingerprint": "dac942196f0352cc",
+ "rows": [
+  {
+   "unit_id": "u_58eeea2a143a",
+   "class": "dialogue",
+   "jp": "顔を洗って{1A}出直して来い{1B}\\n{1A}わしはここで{1A}まっててやるわ\\n{1A}…たく{1A}話にもならん\\nそれ{1A}情けじゃっ\\n{1A}\\n{1A}",
+   "jp_show": "顔を洗って 出直して来い \\n わしはここで まっててやるわ\\n …たく 話にもならん\\nそれ 情けじゃっ\\n \\n",
+   "old_en": "Go wash your face and come back.\\nI'll wait right here for you.\\n...Hmph, you're not worth my time.\\nThere, that's my mercy!\\n",
+   "constraints": "max_slot=62;lines<=1",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "79",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_06682fec54b8",
+   "class": "dialogue",
+   "jp": "おろか者めっ{1B}\\n{1A}まだまだじゃ{1B}\\n{1A}\\n{1E}顔を洗って{1A}出直して来い{1B}\\n{1A}わしはここで{1A}まっててやるわ\\n{1A}…たく{1A}話にもならん\\nそれ{1A}情けじゃっ\\n{1A}\\n{1A}",
+   "jp_show": "おろか者めっ \\n まだまだじゃ \\n \\n{1E}顔を洗って 出直して来い \\n わしはここで まっててやるわ\\n …たく 話にもならん\\nそれ 情けじゃっ\\n \\n",
+   "old_en": "You fool!\\nNot yet, not nearly!\\n\\n{1E}Go wash your face and come back.\\nI'll wait right here for you.\\n...Hmph, you're not worth my time.\\nThere, that's my mercy!\\n",
+   "constraints": "max_slot=83;lines<=1",
+   "fit": {
+    "src": "83",
+    "enc_bytes": "102",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=83;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e56bc69d8301",
+   "class": "dialogue",
+   "jp": "お{1A}おみごと{1B}\\n{1A}よくぞ{1A}そこまで強くなられた{1B}\\n{1A}ならば{1A}今こそうちあけましょう",
+   "jp_show": "お おみごと \\n よくぞ そこまで強くなられた \\n ならば 今こそうちあけましょう",
+   "old_en": "O-oh, splendid!\\nHow strong you've grown!\\nThen now I shall reveal everything.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "53",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_df3738d7512a",
+   "class": "dialogue",
+   "jp": "これ迄の無礼を{1A}お許しくだされ\\n{1A}実は私めは{1A}お父上の大神官さまに\\n{1A}お仕えしていた{1A}アゼスという者",
+   "jp_show": "これ迄の無礼を お許しくだされ\\n 実は私めは お父上の大神官さまに\\n お仕えしていた アゼスという者",
+   "old_en": "Please forgive my rudeness until now.\\nThe truth is, I am Azes, who once\\nserved your father, the Great Priest.",
+   "constraints": "max_slot=63;lines<=3",
+   "fit": {
+    "src": "63",
+    "enc_bytes": "72",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=63;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a5ce494301ee",
+   "class": "dialogue",
+   "jp": "ノールの村の長老どのに\\n{1A}幼いあなたさまを{1A}お願いしたのは\\n{1A}私{1A}アゼスにてございます",
+   "jp_show": "ノールの村の長老どのに\\n 幼いあなたさまを お願いしたのは\\n 私 アゼスにてございます",
+   "old_en": "It was I, Azes, who asked\\nthe elder of Noor village\\nto take care of you when you were small.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "61",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5c74c7f0bea4",
+   "class": "dialogue",
+   "jp": "お父上の命により{1A}姿をかくし\\n{1A}陰となりて{1A}あなたさまを見守り\\n{1A}お力を{1A}ためしてまいりました",
+   "jp_show": "お父上の命により 姿をかくし\\n 陰となりて あなたさまを見守り\\n お力を ためしてまいりました",
+   "old_en": "By your father's command, I hid myself,\\nwatched over you from the shadows,\\nand tested your strength.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "66",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6fd847861ac2",
+   "class": "dialogue",
+   "jp": "それが{1A}よくぞ{1A}よくぞここまで\\n{1A}腕をあげられました{1B}{1A}が…しかし\\n{1A}邪帝ギールの力は{1A}あまりに強大",
+   "jp_show": "それが よくぞ よくぞここまで\\n 腕をあげられました が…しかし\\n 邪帝ギールの力は あまりに強大",
+   "old_en": "And how splendidly you've\\ncome this far and grown strong. But... however,\\nthe power of Evil Emperor Gheel is far too great.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "83",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7c52b3547dfb",
+   "class": "dialogue",
+   "jp": "そのオーラが{1A}影の力を集め\\n{1A}輝きを増した時{1A}いつでも\\n{1A}影の戦士を{1A}呼びだせます{1B}",
+   "jp_show": "そのオーラが 影の力を集め\\n 輝きを増した時 いつでも\\n 影の戦士を 呼びだせます",
+   "old_en": "When that aura gathers the power of shadow\\nand its radiance grows, you can\\nsummon Shadow at any time.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "69",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  }
+ ]
+}

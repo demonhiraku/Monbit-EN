@@ -1,0 +1,160 @@
+{
+ "batch_id": "r120_b120_bank_097",
+ "names": "ファイヤードラゴン = Fire Dragon; プテラード = Pterad; ブン = Bun; アルマ = Alma; ムスク = Musk; コンダ族 = Konda; タルブ族 = Talb",
+ "rows": [
+  {
+   "unit_id": "u_bab73e1d5432",
+   "class": "dialogue",
+   "jp": "おれは{1A}武器屋をさがしてるのだが\\n{1A}どうも{1A}この村には{1A}ないようだ\\n{1A}\\n{1E}アルマの村には{1A}あるそうだが\\n{1A}おれは{1A}海は苦手でな…\\n{1A}はてさて{1A}どうしたものか",
+   "jp_show": "おれは 武器屋をさがしてるのだが\\n どうも この村には ないようだ\\n \\n{1E}アルマの村には あるそうだが\\n おれは 海は苦手でな…\\n はてさて どうしたものか",
+   "en": "I'm after a weapon shop, but this village seems to have none.\\n \\n{1E}They say Alma Village has one, but I'm poor at sea...\\n Hmm, what to do?"
+  },
+  {
+   "unit_id": "u_ba187de39245",
+   "class": "dialogue",
+   "jp": "昔から{1A}アルマの村の東の島には\\n{1A}プテラードという怪鳥の\\n{1A}巣があるという話よ{1B}",
+   "jp_show": "昔から アルマの村の東の島には\\n プテラードという怪鳥の\\n 巣があるという話よ",
+   "en": "They say since long ago, a strange bird called Pterad has its nest on the island east of Alma Village."
+  },
+  {
+   "unit_id": "u_f6eaa8fd38ce",
+   "class": "dialogue",
+   "jp": "オッス{1B}{1A}もう·11·回{1A}オッス{1B}{1B}\\n{1A}元気いいでしょ{1A}ぼく\\n{1A}ここは{1A}ムスクの村だよ{1B}",
+   "jp_show": "オッス もう[11]回 オッス \\n 元気いいでしょ ぼく\\n ここは ムスクの村だよ",
+   "en": "Yo! [11] times, yo! \\n I'm full of pep, huh? \\n This is Musk Village!"
+  },
+  {
+   "unit_id": "u_f05a0bec92ef",
+   "class": "dialogue",
+   "jp": "あたしたちは{1A}コンダ族っていうの\\n{1A}お花のぼうしが{1A}かわいいでしょ{1B}\\n{1A}タルブ族は{1A}私たちの仲間よ",
+   "jp_show": "あたしたちは コンダ族っていうの\\n お花のぼうしが かわいいでしょ \\n タルブ族は 私たちの仲間よ",
+   "en": "We're called the Konda tribe. \\n Our flower hats are cute, aren't they? \\n The Talb tribe are our friends."
+  },
+  {
+   "unit_id": "u_32dc0d5730d9",
+   "class": "dialogue",
+   "jp": "村のはかせの{1A}ブンさんはね\\n{1A}薬の研究は{1A}もうこりごりだとか\\n{1A}言ってたよ",
+   "jp_show": "村のはかせの ブンさんはね\\n 薬の研究は もうこりごりだとか\\n 言ってたよ",
+   "en": "The village scholar Bun says he's sick of medicine research now."
+  },
+  {
+   "unit_id": "u_e7032c0d5731",
+   "class": "dialogue",
+   "jp": "この村にはね{1A}ブンさんていう\\n{1A}はかせがいるんだよ\\n{1A}なんとかって薬を{1A}研究してるよ",
+   "jp_show": "この村にはね ブンさんていう\\n はかせがいるんだよ\\n なんとかって薬を 研究してるよ",
+   "en": "A scholar named Bun lives here. \\n He studies some kind of medicine."
+  },
+  {
+   "unit_id": "u_28468d82c08c",
+   "class": "dialogue",
+   "jp": "ひえーっ{1B}{1A}なんてこっちゃ\\n{1A}こんな目に会うとは\\n{1A}こっちが{1A}びっくりじゃい{1B}",
+   "jp_show": "ひえーっ なんてこっちゃ\\n こんな目に会うとは\\n こっちが びっくりじゃい",
+   "en": "Yikes! What a mess! \\n To think I'd meet with this! \\n I'm the one who's shocked!"
+  },
+  {
+   "unit_id": "u_b967458c4e3b",
+   "class": "dialogue",
+   "jp": "うっほん{1B}{1A}ああ{1A}あんたかい\\n{1A}わしゃ{1A}もうこりこりじゃよ\\n{1A}進化の薬なんか{1A}もうやめじゃ{1B}",
+   "jp_show": "うっほん ああ あんたかい\\n わしゃ もうこりこりじゃよ\\n 進化の薬なんか もうやめじゃ",
+   "en": "Ahem! Oh, it's you. \\n I've had my fill. \\n No more evolution medicine for me."
+  },
+  {
+   "unit_id": "u_fd6bdc415c7d",
+   "class": "dialogue",
+   "jp": "うおっほん{1B}\\n{1A}わしは{1A}こうみえても\\n{1A}はかせじゃ{1A}ブンはかせじゃよ{1B}\\n{1E}ちょいと{1A}いい薬をつくったんじゃ\\n{1A}ないしょじゃが{1A}おしえたろかい{1B}\\n{1A}実はの…\\n{1E}いきなり{1A}ドラゴンを成長させる\\n{1A}進化のくすりというものじゃ\\n{1A}どじゃ{1A}すっごいじゃろ？\\n{1E}じゃがのう{1A}ためしてみたいが\\n{1A}ドラゴンは{1A}絶滅したらしいしのう\\n{1A}せっかくの薬がの…残念じゃわい{1B}",
+   "jp_show": "うおっほん \\n わしは こうみえても\\n はかせじゃ ブンはかせじゃよ \\n{1E}ちょいと いい薬をつくったんじゃ\\n ないしょじゃが おしえたろかい \\n 実はの…\\n{1E}いきなり ドラゴンを成長させる\\n 進化のくすりというものじゃ\\n どじゃ すっごいじゃろ？\\n{1E}じゃがのう ためしてみたいが\\n ドラゴンは 絶滅したらしいしのう\\n せっかくの薬がの…残念じゃわい",
+   "en": "Ahem! \\n Even if I don't look it, I'm a scholar. Dr. Bun, that's me! \\n{1E}I've made a rather fine medicine, I have. \\n It's a secret, but shall I tell you? \\n Actually...\\n{1E}It's a thing called evolution medicine that makes a dragon grow all at once. \\n Well? Isn't that amazing?\\n{1E}But you see, I'd like to try it out, yet dragons seem to have gone extinct. \\n All that work on the medicine... what a shame."
+  },
+  {
+   "unit_id": "u_cc10d4859efb",
+   "class": "dialogue",
+   "jp": "やるのう{1A}おぬし\\n{1A}わしゃ{1A}ブンはかせじゃが\\n{1A}おぬしの連れとるドラゴンな\\n{1E}りっぱなもんじゃのう{1B}\\n{1A}これなら薬なんか…\\n{1A}いや{1A}こっちのことじゃ",
+   "jp_show": "やるのう おぬし\\n わしゃ ブンはかせじゃが\\n おぬしの連れとるドラゴンな\\n{1E}りっぱなもんじゃのう \\n これなら薬なんか…\\n いや こっちのことじゃ",
+   "en": "Well done, you. \\n I'm Dr. Bun, and your dragon \\n{1E}is a fine one indeed. \\n With this, medicine is... \\n No, never mind that."
+  },
+  {
+   "unit_id": "u_5015f27a62d5",
+   "class": "dialogue",
+   "jp": "うおっほん{1B}\\n{1A}わしが{1A}ブンはかせじゃよ{1B}\\n{1A}おほ？{1A}もしやドラゴンを…？\\n{1E}なんと{1B}{1A}ドラゴンは生きてたか{1B}\\n{1A}こいつは{1A}グッドタイミングじゃ{1B}\\n{1A}わしのつくった薬なんじゃが…\\n{1E}ドラゴンに{1A}ためさしてくれんか？\\n{1A}ないしょじゃが{1A}進化の薬というて\\n{1A}ドラゴンを成長させる薬なんじゃ",
+   "jp_show": "うおっほん \\n わしが ブンはかせじゃよ \\n おほ？ もしやドラゴンを…？\\n{1E}なんと ドラゴンは生きてたか \\n こいつは グッドタイミングじゃ \\n わしのつくった薬なんじゃが…\\n{1E}ドラゴンに ためさしてくれんか？\\n ないしょじゃが 進化の薬というて\\n ドラゴンを成長させる薬なんじゃ",
+   "en": "Ahem! \\n I'm Dr. Bun, that's me. \\n Oh? Could it be a dragon...?\\n{1E}What! So dragons are still alive! \\n This is good timing. \\n It's a medicine I made, but...\\n{1E}Would you let me try it on your dragon? \\n It's a secret, but it's called evolution medicine, a medicine that makes a dragon grow."
+  },
+  {
+   "unit_id": "u_439bf05f5295",
+   "class": "dialogue",
+   "jp": "どうじゃ{1A}びっくりしたろ？\\n{1A}な{1A}ええじゃろ？{1A}のましても…\\n{1A}",
+   "jp_show": "どうじゃ びっくりしたろ？\\n な ええじゃろ？ のましても…\\n",
+   "en": "How about that? Surprised, aren't you? \\n Right? It's good, isn't it? If you drink it..."
+  },
+  {
+   "unit_id": "u_7c4766f9686e",
+   "class": "dialogue",
+   "jp": "おほほ{1B}{1A}そうかい{1A}そうかい{1B}\\n{1A}それでは{1A}さっそく{1A}この薬を\\n{1A}ドラゴンに{1A}与えてみようぞ{1B}",
+   "jp_show": "おほほ そうかい そうかい \\n それでは さっそく この薬を\\n ドラゴンに 与えてみようぞ",
+   "en": "Oh ho ho, is that so, is that so. \\n Then let's waste no time and try giving this medicine to the dragon."
+  },
+  {
+   "unit_id": "u_eee5b276e2c1",
+   "class": "dialogue",
+   "jp": "よく{1A}見てるんじゃよ{1B}\\n{1A}きっと{1A}びっくりすることじゃろ\\n{1A}\\nブンはかせは\\n＠Ｄに\\n薬を{1A}のませた{1B}",
+   "jp_show": "よく 見てるんじゃよ \\n きっと びっくりすることじゃろ\\n \\nブンはかせは\\n@Dに\\n薬を のませた",
+   "en": "Watch closely now. \\n I'm sure you'll be surprised.\\n \\nDr. Bun made\\n@D\\ndrink it."
+  },
+  {
+   "unit_id": "u_d0b0e9992a61",
+   "class": "markerless-plain",
+   "jp": "なんと{1A}＠Ｄは\\nファイヤードラゴンに{1A}成長した{1B}\\n＠Ｄは{1A}火を吹いた",
+   "jp_show": "なんと @Dは\\nファイヤードラゴンに 成長した \\n@Dは 火を吹いた",
+   "en": "What! @D grew into a Fire Dragon! \\n@D breathed fire!"
+  },
+  {
+   "unit_id": "u_5b263e6deb9b",
+   "class": "dialogue",
+   "jp": "うわっちちちち{1B}{1A}あちゃーっ{1B}\\n{1A}おー{1A}びっくりした{1B}\\n{1A}ひー{1A}あちちち{1B}{1A}まいったのー",
+   "jp_show": "うわっちちちち あちゃーっ \\n おー びっくりした \\n ひー あちちち まいったのー",
+   "en": "Owww, hot hot hot hot! Ouch! \\n Oh, that startled me! \\n Eek, hot hot hot, I'm done for!"
+  },
+  {
+   "unit_id": "u_9b8afc178f37",
+   "class": "record",
+   "jp": "薬の効果がきれた",
+   "jp_show": "薬の効果がきれた",
+   "en": "Drug wore off."
+  },
+  {
+   "unit_id": "u_ba8b1e45032f",
+   "class": "dialogue",
+   "jp": "ちぇっ{1A}なんじゃい\\n{1A}せっかく{1A}ドラゴンを{1A}もっと強く\\n{1A}させてあげられたのにの…たく{1B}",
+   "jp_show": "ちぇっ なんじゃい\\n せっかく ドラゴンを もっと強く\\n させてあげられたのにの…たく",
+   "en": "Tch, what a shame. \\n And I could have made the dragon even stronger for you... what a waste."
+  },
+  {
+   "unit_id": "u_8fc9c78c8299",
+   "class": "dialogue",
+   "jp": "モオー{1A}モモーオ{1B}",
+   "jp_show": "モオー モモーオ",
+   "en": "Mooo, momooo"
+  },
+  {
+   "unit_id": "u_e95a33587743",
+   "class": "dialogue",
+   "jp": "ンモーン{1B}",
+   "jp_show": "ンモーン",
+   "en": "Nmooon"
+  },
+  {
+   "unit_id": "u_677c346cd8f5",
+   "class": "dialogue",
+   "jp": "海の冒険は{1A}注意しなせえよ{1B}\\n{1A}昔から{1A}おぼれちまったり\\n{1A}島から{1A}帰れなくなったり",
+   "jp_show": "海の冒険は 注意しなせえよ \\n 昔から おぼれちまったり\\n 島から 帰れなくなったり",
+   "en": "Be careful on your sea adventures, you hear. \\n Since long ago, people have gone and drowned, \\n or been unable to get back from the islands."
+  },
+  {
+   "unit_id": "u_4772d1238e31",
+   "class": "dialogue",
+   "jp": "えれえ目に{1A}会った者が\\n{1A}あとを断たねえんだからね{1B}\\n{1A}道具屋さんに{1A}よってくことだ{1B}",
+   "jp_show": "えれえ目に 会った者が\\n あとを断たねえんだからね \\n 道具屋さんに よってくことだ",
+   "en": "The ones who've met with terrible trouble never come back, you know. \\n You'd best stop by the item shop."
+  }
+ ]
+}

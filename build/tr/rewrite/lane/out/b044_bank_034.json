@@ -1,0 +1,47 @@
+{
+ "batch_id": "b044_bank_034",
+ "ok": true,
+ "units": {
+  "u_9f5f9db38fea": {
+   "faithful": "@[10], is that right? \\n Is that all right with you?\\n",
+   "final": "@[10], right? \\n Is that okay?\\n"
+  },
+  "u_29288ec2edf3": {
+   "faithful": "When you take it out, we charge [11][10] gold as a storage fee.\\n Is that all right?\\n",
+   "final": "Taking it out costs [11][10] gold in storage fees.\\n Is that okay?\\n"
+  },
+  "u_13a15665fa53": {
+   "faithful": "Sorry, but the storehouse is full,\\n so we can't store it. \\n Please come again.",
+   "final": "Sorry, the storehouse is full,\\n so we can't store it. \\n Please come again."
+  },
+  "u_c4e0332af78f": {
+   "faithful": "Uh, customer,\\n sorry, but that's a bit...\\n Please come again.",
+   "final": "Uh, sorry, customer,\\n that's a bit...\\n Please come again."
+  },
+  "u_b952374b5fc2": {
+   "faithful": "Which one\\n shall we return to you?",
+   "final": "Which one\\n shall we return?"
+  },
+  "u_25e80dd2849d": {
+   "faithful": "Who will\\n carry this?",
+   "final": "Who will\\n carry this?"
+  },
+  "u_5767a919835f": {
+   "faithful": "@[11]'s belongings are\\n full, it seems.",
+   "final": "@[11]'s pack is\\n full, it seems."
+  },
+  "u_5a4602a5a349": {
+   "faithful": "Then, here you are. We have received\\n @[12] gold as the storage fee.",
+   "final": "Here you are. We received\\n @[12] gold as the storage fee."
+  },
+  "u_8af7e70737a3": {
+   "faithful": "Customer, it seems you\\n don't have enough money.",
+   "final": "Customer, you don't\\n seem to have enough money."
+  },
+  "u_4bd6001e2986": {
+   "faithful": "Storage shops sure are handy.",
+   "final": "Storage shops sure are handy."
+  }
+ },
+ "bad": {}
+}

@@ -1,0 +1,146 @@
+1	Effective weapon against both distant and nearby enemies.	OK
+2	When @[10](@[12]) is equipped, defense power rises by @[11] points.	OK
+3	When @[10](@[12]) is equipped, agility rises by @[11] points.	OK
+4	When @[10](@[12]) is equipped, agility rises by ? points.	OK
+5	If used as an item during combat, it exerts the magic @[10] effect.	OK
+6	If used during combat,	OK
+7	Sturdy cloak.	OK
+8	Warrior's cloak.	OK
+9	Kyura cloak	OK
+10	Hayabusa cloak	OK
+11	Kegawa cloak	MISSING	high	The Japanese name 'Kegawa' (likely referring to a specific type of fur, e.g., beaver or otter) is translated as the generic 'Fur'. The specific type of fur is lost.	Beaver Cloak
+12	Travel hat	OK
+13	River helm	WRONG	high	The Japanese 'Kawa' means 'river'. The English 'Leather Helm' implies the material is leather, whereas the Japanese specifies the source (river). This is likely a mistranslation of 'River Helm' (perhaps made of river reeds or simply named after the river).	River Helm
+14	Iron helm	OK
+15	Raiga mask	OK
+16	Strange mask	OK
+17	Hasha's Iron Mask	MISSING	high	The Japanese includes the possessive 'Hasha's' (はしゃの), indicating ownership. The English version drops this possessive, making it sound like a generic item name rather than a specific item belonging to Hasha.	Hasha's Iron Mask
+18	Iron Mask	OK
+19	Wisdom Helm	OK
+20	Courage Helm	OK
+21	Great Priest Helm	OK
+22	White Ribbon	OK
+23	Star Hairpin	OK
+24	Moon Veil	OK
+25	Crown of the Water	WRONG	high	The English says "Crystal Crown". The Japanese specifies "Water" (すいしょう), while "Crystal" is a different material.	Water Crown
+26	Crown of the Light	OK
+27	Traveler's Clothes	OK
+28	Sturdy Clothes	OK
+29	Leather Armor	OK
+30	Bronze Armor	OK
+31	Iron Armor	OK
+32	Armor of the Darkness	OK
+33	Armor of iron/steel	OK
+34	Armor of the strong man	OK
+35	Armor of the hero	OK
+36	Armor of the great priest	OK
+37	Dress of wings	OK
+38	Robe of silk/cloth	OK
+39	Robe of mist/fog	OK
+40	Robe of magic/spells	OK
+41	Robe of Light	OK
+42	Shield of River	OK
+43	Shield of How	OK
+44	Shield of Iron	OK
+45	Shield of Megalo	OK
+46	Shield of Laughter	OK
+47	Shield of Steel	OK
+48	Gyaa! Gyaa! Pterad has swooped down! Gyaa! What's this, gya? You are my prey, gya! I won't allow you to pass sideways, gyaa!	WRONG	high	The English says "You can steal it" (permission), while the Japanese says "You can't pass sideways" (prohibition). The meaning is opposite.	Gyaa, gyaa! Pterad swooped down! Gyaa! What's this, gya? You're my prey, gya! I won't let you pass, gyaa!
+49	Shield of the Thunder	OK
+50	Shield of the Righteousness	OK
+51	Shield of the Hero	OK
+52	Shield of the Venomous Snake	MISSING	high	The Japanese specifies 'Venomous Snake' (ベナマス), while the English only says 'Venom'.	Snake Venom Shield
+53	Shield of the Radiance	OK
+54	Shield of the Great Priest	OK
+55	Shield of the Star	OK
+56	Shield of the Moon	WRONG	high	The Japanese says 'Moon' (みかづき), but the English says 'Crescent'.	Moon Shield
+57	Full Moon Shield	OK
+58	Shield of Light	OK
+59	Knife for Travel	OK
+60	Explore	OK
+61	Wood Bow	OK
+62	Iron Bow	OK
+63	Wood Boomerang	OK
+64	Steel Boomerang	OK
+65	Stone axe	OK
+66	Iron axe	OK
+67	Steel axe	OK
+68	Iron boomerang	OK
+69	Bronze sword	OK
+70	Iron sword	OK
+71	Steel sword	OK
+72	Hero's sword	OK
+73	Sword of the Megalo	OK
+74	Sword of the Jewel	OK
+75	Sword of the Demon	OK
+76	Sword of the Dragon	WRONG	high	The Japanese 'ryuusei' means 'Dragon Star' or 'Dragon Constellation'. The English 'Shooting Star Sword' translates 'sei' as 'star' but misses the 'dragon' part entirely, changing the meaning from a dragon-themed weapon to a meteor-themed one.	Dragon Star Sword
+77	Sword of the Illusion	OK
+78	Sword of the Holy Flame	OK
+79	Sword of the Sun	OK
+80	Shield of the Moonlight	OK
+81	Great Priest's sword	OK
+82	Crystal knife	OK
+83	Star knife	OK
+84	Boomerang	OK
+85	Hayabusa boomerang	OK
+86	Chakram	OK
+87	Wind chakram	OK
+88	River whip	OK
+89	Whip of thorns	OK
+90	Whip of the dragon's breath	OK
+91	Staff of summoning	OK
+92	Staff of recovery	OK
+93	Staff of love	OK
+94	Staff of illusion	OK
+95	Staff of light	OK
+96	Hammer	OK
+97	Great Hammer	OK
+98	Powerful Hammer	OK
+99	Orb of the Phoenix	OK
+100	Moss of the Great Spirit	OK
+101	Mantle of the Heat Haze	OK
+102	Mantle that Breaks Evil	OK
+103	Mantle of the Great Priest	OK
+104	Earrings of the Princess	OK
+105	Earring of General's Ear	WRONG	high	The Japanese literally says 'General's Ear Earring' (げんそうのみみかざり). The English 'Phantom Earring' changes the meaning entirely. 'Genso' usually means 'phantom' or 'illusion', but here it modifies 'ear' (mimi), implying it is an earring for a general or related to a general's ear, not a phantom earring.	General's Earring
+106	Earring of Bewilderment/Confusion	WRONG	high	The Japanese 'miwaku' means 'bewilderment', 'confusion', or 'perplexity'. The English 'Bewitching Earring' implies magic/charm. While related, the core meaning of causing confusion is lost in favor of a magical connotation.	Bewildering Earring
+107	Earring of Light	OK
+108	Armor of Royal Gold	OK
+109	Necklace of Flowers	OK
+110	As I thought, Evil King Ero is a dark monster. Fearing light, he seems to have hidden somewhere with the whole Koma Fortress... To defeat Ero, strong light is needed... Yes, @M! Past one mountain to the north is a lotus pond, and Dewgrass grows there. With Dewgrass, even any Evil King won't stand a chance! Prepare the Dewgrass. By then, let us divine the location of the Koma Fortress!	WRONG	high	1. Direction: The Japanese says 'north' (Kita), the English says 'south'. 2. Speaker Action: The Japanese says 'let us divine' (implying the priest and the player together), the English says 'I'll divine' (only the priest). 3. Tone: The Japanese is more formal and collective ('sou ja!', 'yomenai zo').	As I thought, Evil King Ero is a dark monster. Fearing light, he seems to have hidden somewhere with the whole Koma Fortress... To defeat Ero, strong light is needed... Yes, @M! Past one mountain to the north is a lotus pond, and Dewgrass grows there. With Dewgrass, even any Evil King won't stand a chance! Prepare the Dewgrass. By then, let us divine the location of the Koma Fortress!
+111	Hey, @M! There is something I want to ask you to listen to! Actually, I... no, I am a person of the Monbit tribe, just like you. I am named @Q, the princess of the Monbit tribe. I apologize for keeping quiet. I was saved by your father, the Great Priest, and raised by a nurse, hiding in Sealand. But I heard rumors that someone saved Yourland and Karialand, so I wondered if it might be you.	WRONG	high	1. Request: The Japanese says 'listen to something I want to ask' (kikite hoshii koto), the English says 'tell you' (tell you something). 2. Relationship: The Japanese says 'your father' (otousama), the English says 'your brother'. 3. Reasoning: The Japanese says 'I wondered if it might be you' (moshiya to omotta no desu), the English says 'I wondered if it was you' (slightly different nuance, but acceptable).	Hey, @M! There's something I want to ask you. Actually, I... no, I am a Monbit, just like you. My name is @Q, princess of the Monbit. I'm sorry for hiding it. I was saved by your father, the Great Priest, and raised by a nurse, hiding in Sealand. But I heard a rumor that someone saved Yourland and Karialand, so I wondered if it might be you.
+112	That man was a spy.	OK
+113	The man was a spy!	OK
+114	Quinant took a battle stance.	OK
+115	Gyada took a battle stance.	OK
+116	Evil King Ero took a battle stance! At the same time, he used the evil ability Dark Clone.	OK
+117	Shadow took a battle stance.	OK
+118	Bama took a battle stance! As soon as Bama braced himself, he launched an attack.	OK
+119	Maguda took a battle stance.	OK
+120	Great Boar took a battle stance.	OK
+121	Brakeel took a battle stance.	OK
+122	ShadyGuy took a battle stance.	OK
+123	Algoll took a battle stance.	OK
+124	Gozamic took a battle stance! Gozamic's preemptive attack.	OK
+125	Heh heh heh... A Monbit is only that much!	OK
+126	Guoh hoh hoh! How dull... Guoh hoh hoh hoh!	MISSING	low	The English omits the second laugh 'Guoh hoh hoh hoh!' at the end.	Guoh hoh hoh! How dull... Guoh hoh hoh hoh!
+127	Bufu, buho! Redda is strong! Strong! Gheel is pleased!	MISSING	high	The English omits 'Gheel is pleased!' (ギール様 よろこぶ!).	Bufu, buho! Redda is strong! Strong! Gheel is pleased!
+128	Buhi, buhihihihi! You can't beat me! It's my victory!	OK
+129	To challenge us is for fools! Hehe... Hehehehe... Fufufufufufufu...	OK
+130	Defeated the Spy.	OK
+131	Defeated Quinant.	OK
+132	Gugu, guoooh! This shouldn't be... L-Lord Gheel... Forgive... me... [I have] Defeated Evil King Ero!	MISSING	high	The English omits the final sentence 'Defeated Evil King Ero.' It also drops the implied subject 'I' before the victory statement, though this is minor.	Gugu, guoooh! Th-this can't be... L-Lord Gheel... Forgive... me... Defeated Evil King Ero!
+133	Bufaaah! Y-you... strong... Th-this... buko! [I have] Defeated Evil King Redda!	MISSING	high	The English omits the final sentence 'Defeated Evil King Redda.'	Bufaaah! Y-you... strong... Th-this... buko! Defeated Evil King Redda!
+134	Buhii! Buhi... I-I've... lost... [I have] Defeated Great Boar!	MISSING	high	The English omits the final sentence 'Defeated Great Boar.'	Buhii! Buhi... I-I've... lost... Defeated Great Boar!
+135	Gu-guh! To think you had such power... [I have] Defeated Algoll!	MISSING	high	The English omits the final sentence 'Defeated Algoll.'	Gu-guh! To think you had such power... Defeated Algoll!
+136	Defeated Gozamic.	OK
+137	G-gwah! This light... Gwaaah!	OK
+138	Nngh! The shadow clone...	OK
+139	Customer, you do not have enough money!	WRONG	high	The Japanese says the player does NOT have enough money (negative), while the English says they DO have enough money (positive). This is a complete reversal of meaning.	Customer, you do not have enough money!
+140	Bakun took a battle stance! Bakun strikes first!	OK
+141	Ape took a battle stance! Ape strikes first!	OK
+142	Spider took a battle stance.	OK
+143	Evil King Bing took a battle stance!	OK
+144	Onada took a battle stance.	OK
+145	The Evil Black Dragon took a battle stance.	OK
+146	Pterad took a battle stance.	OK

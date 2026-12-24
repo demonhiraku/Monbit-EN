@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw217_b127_bank_102",
+ "source_batch": "b127_bank_102",
+ "scene": "bank_102",
+ "names": "アメリランド = Amerirand; カリアランド = Karialand; 邪王ブール = Buul; 邪帝ギール = Gheel; セリナ = Selina; トレーク = Trek; ゼルス = Zelus; クマラ族 = Kumara",
+ "fingerprint": "9cdaa0b6b9d8ff1e",
+ "rows": [
+  {
+   "unit_id": "u_a845c3978c5e",
+   "class": "dialogue",
+   "jp": "伝説によるとね{1A}海のどこかに\\n{1A}とっても住み良い{1A}美しい島が\\n{1A}あるんですって{1B}\\n{1E}その島へ渡った者達は{1A}楽しくて\\n{1A}帰ることも{1A}忘れてしまうそうよ\\n{1A}私も{1A}海を渡れたらなあ…",
+   "jp_show": "伝説によるとね 海のどこかに\\n とっても住み良い 美しい島が\\n あるんですって \\n{1E}その島へ渡った者達は 楽しくて\\n 帰ることも 忘れてしまうそうよ\\n 私も 海を渡れたらなあ…",
+   "old_en": "According to legend, somewhere in the sea\\nthere's a beautiful island that's very pleasant to live on.\\n{1E}They say those who cross to that island have such fun\\nthat they forget to go home.\\nI wish I could cross the sea too...",
+   "constraints": "max_slot=106;lines<=1",
+   "fit": {
+    "src": "106",
+    "enc_bytes": "142",
+    "overflow_bytes": "36",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=106;jp_lines=1"
+   }
+  }
+ ]
+}

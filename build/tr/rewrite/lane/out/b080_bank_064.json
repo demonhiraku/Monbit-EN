@@ -1,0 +1,95 @@
+{
+ "batch_id": "b080_bank_064",
+ "ok": true,
+ "units": {
+  "u_02ad55898535": {
+   "faithful": "This here's the mine entrance, y'know.\\n If you like, you'd best go on in.",
+   "final": "This here's the mine entrance.\\n Go on in if you like."
+  },
+  "u_4788988d392d": {
+   "faithful": "What's this, are you folks travelers?\\n How about it, to remember your visit to the village,\\n why not take a look at the mine?\\n{1E}This here's the mine entrance, y'know.\\n If you like, you'd best go on in.\\n",
+   "final": "What's this, are you folks travelers?\\n How about a look at the mine to\\n remember your visit to the village?\\n{1E}This here's the mine entrance.\\n Go on in if you like.\\n"
+  },
+  "u_dd47fa62fdc3": {
+   "faithful": "In the great desert surrounded by the northern mountains,\\n there grows something called the Tree of Life.\\n \\n{1E}They say that when someone lost in the desert\\n prays before the Tree of Life,\\n they get their strength back.",
+   "final": "In the great desert ringed by the northern mountains\\n grows the Tree of Life.\\n \\n{1E}They say anyone lost in the desert\\n who prays before the Tree of Life\\n gets their strength back."
+  },
+  "u_5d9604356b8a": {
+   "faithful": "If you ride the hanging basket at the foot of the eastern mountains\\n and go over the mountain range,\\n{1E}there's the town of Bimaal, and\\n they say there's a long-eared woman there.\\n Could it be...\\n{1E}I wonder if she's one of the Monbit people?\\n",
+   "final": "Ride the hanging basket at the foot of the eastern\\n mountains over the range, and\\n{1E}you'll find the town of Bimaal.\\n They say a long-eared woman lives there.\\n Could it be...\\n{1E}maybe she's one of the Monbit?\\n"
+  },
+  "u_cccd35eb807e": {
+   "faithful": "The lake's beautiful water\\n flows into this village too.\\n It's so clear and pleasant water.",
+   "final": "The lake's lovely water\\n flows into this village too.\\n It's so clear and refreshing."
+  },
+  "u_bcc82b763b64": {
+   "faithful": "In the past, you know, really clean water\\n used to flow from the lake. But now it's\\n awful, isn't it? Even the fish can't live in it.",
+   "final": "The lake used to send us really clean water.\\n Now it's awful, isn't it? Even the fish can't live in it."
+  },
+  "u_b5f0a459f005": {
+   "faithful": "Oh my, it really is wonderful.\\n The water has become clean again, just like before.\\n God, please watch over us always.",
+   "final": "Oh my, how wonderful.\\n The water is clean again, just like before.\\n God, please watch over us always."
+  },
+  "u_ded8a9c1182c": {
+   "faithful": "The water got dirty because\\n something happened to the Stone Idol, the guardian deity of Sealand.\\n I'm sure of it.\\n{1E}After all, since long ago,\\n the guardian deity of Sealand\\n has been the god of water.",
+   "final": "The water got dirty because something\\n happened to the Stone Idol, Sealand's guardian deity.\\n I'm sure of it.\\n{1E}After all, since long ago,\\n Sealand's guardian deity\\n has been the god of water."
+  },
+  "u_ea057c95099b": {
+   "faithful": "What's this, you\\n stuck rabbit-like ears on?\\n Is there some costume contest or something?",
+   "final": "What's this, you\\n stuck rabbit ears on?\\n Is there a costume contest or something?"
+  },
+  "u_a4020ef6a012": {
+   "faithful": "Welcome to Penon, the village of the Konda.\\n This village has a mine, you know.\\n The mine's gatekeeper is to the north of the village.",
+   "final": "Welcome to Penon, village of the Konda.\\n This village has a mine, you know.\\n The gatekeeper is north of the village."
+  },
+  "u_464bd2719bdd": {
+   "faithful": "So you've come to see the mine.\\n Then why don't you\\n go have a talk with the gatekeeper fellow?",
+   "final": "So you've come to see the mine.\\n Then why not go have a talk\\n with the gatekeeper fellow?"
+  },
+  "u_56ff44067a80": {
+   "faithful": "The gatekeeper fellow said he had\\n a little errand to run,\\n and he's gone off somewhere.",
+   "final": "The gatekeeper said he had\\n an errand to run,\\n and he's gone off somewhere."
+  },
+  "u_1f3e64144665": {
+   "faithful": "Ro[11]a[10]z[17]?[18]",
+   "final": "Ro[11]a[10]z[17]?[18]"
+  },
+  "u_fffd01fef822": {
+   "faithful": "Well now, that's a happy thing.\\n The water's clean again, and the children\\n are glad they can play in the water again.",
+   "final": "Well now, that's a happy thing.\\n The water's clean again, and the kids\\n are glad they can play in it again."
+  },
+  "u_926e292eb75b": {
+   "faithful": "Do you know about the tower of Evil King Baab\\n on the island in the lake?\\n Surely no one would try to go there, but\\n{1E}even if they thought of it,\\n you can't swim in this filthy water,\\n so they probably couldn't cross to the island anyway.",
+   "final": "Did you know there's a tower of Evil King Baab\\n on the island in the lake?\\n Surely nobody would try to go there, but\\n{1E}even if someone did,\\n you can't swim in this filthy water,\\n so they couldn't reach the island anyway."
+  },
+  "u_bd42e87aa9ad": {
+   "faithful": "They say the big town has been rebuilt.\\n How wonderful.\\n I'd like to go see it too.",
+   "final": "They say the big town has been rebuilt.\\n How wonderful.\\n I'd like to go see it too."
+  },
+  "u_f329ef751ea8": {
+   "faithful": "Beyond the eastern mountain range,\\n they say there are two towns.\\n I just hope nothing bad happens.",
+   "final": "Beyond the eastern mountain range,\\n they say there are two towns.\\n I hope nothing bad happens."
+  },
+  "u_df4e843fac25": {
+   "faithful": "The shrine of the Stone Idol, the guardian deity\\n who protects this country,\\n is beyond the eastern mountain range.",
+   "final": "The shrine of the Stone Idol, guardian deity\\n who protects this country,\\n lies beyond the eastern mountain range."
+  },
+  "u_d012b820f82f": {
+   "faithful": "Iron Helmet\\nWhen equipped, defense rises\\nby [11][12] points.",
+   "final": "Iron Helmet\\nWhen equipped, defense rises\\nby [11][12] points."
+  },
+  "u_bf5f92489283": {
+   "faithful": "If a little pebble like this is fine,\\n I'll give you one as a souvenir anytime.\\n Come again, y'hear.",
+   "final": "If a little pebble like this is fine,\\n I'll give you one as a souvenir anytime.\\n Come again, y'hear."
+  },
+  "u_4c7b3964979b": {
+   "faithful": "Hey, a rare guest, huh?\\n You sure came a long way to a hole like this.\\n We dig @[11] here.",
+   "final": "Hey, a rare guest, huh?\\n You sure came a long way to a hole like this.\\n We dig @[11] here."
+  },
+  "u_b76d0e0f0bcc": {
+   "faithful": "Well, since you came all this way,\\n want to take one @[11] with you?",
+   "final": "Well, since you came all this way,\\n want to take one @[11] with you?"
+  }
+ },
+ "bad": {}
+}

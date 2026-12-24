@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw018_b010_bank_016",
+ "source_batch": "b010_bank_016",
+ "scene": "bank_016",
+ "names": "ゴーザミック = Gozamic; ドーラの実 = Dora Fruit (short: DoraFruit); ガラス = Glass; ロールック = Rolook; モンビット族 = Monbit",
+ "fingerprint": "5718c8f83c068c80",
+ "rows": [
+  {
+   "unit_id": "u_25ae67fc5e86",
+   "class": "markerless-plain",
+   "jp": "＠·10·（てんしのや）\\n遠い敵に使うと{1A}矢の当った魔物が\\n混乱する",
+   "jp_show": "@[10]（てんしのや）\\n遠い敵に使うと 矢の当った魔物が\\n混乱する",
+   "old_en": "@[10] (Angel Arrow)\\nUsed on a distant enemy, the monster\\nstruck by the arrow becomes confused.",
+   "constraints": "max_slot=44",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "63",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44"
+   }
+  },
+  {
+   "unit_id": "u_6ce2ca7aaea5",
+   "class": "markerless-plain",
+   "jp": "＠·10·（がらす）\\n宝石に見せかけた\\nガラスの細工品",
+   "jp_show": "@[10]（がらす）\\n宝石に見せかけた\\nガラスの細工品",
+   "old_en": "@[10] (Glass)\\nA glass trinket made to look like a gem.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "37",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_3bd244a0cd18",
+   "class": "markerless-plain",
+   "jp": "＠·10·（こわれたやかん）\\n穴のあいた{1A}つぶれたヤカン",
+   "jp_show": "@[10]（こわれたやかん）\\n穴のあいた つぶれたヤカン",
+   "old_en": "@[10] (Broken Kettle)\\nA dented kettle with a hole in it.",
+   "constraints": "max_slot=29",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "42",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29"
+   }
+  },
+  {
+   "unit_id": "u_fff8fbabcc53",
+   "class": "markerless-plain",
+   "jp": "＠·10·（あたりけん）\\nレース場で{1A}宝箱選びのできる券",
+   "jp_show": "@[10]（あたりけん）\\nレース場で 宝箱選びのできる券",
+   "old_en": "@[10] (Winning Ticket)\\nA ticket that lets you pick a treasure chest\\nat the racetrack.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "58",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_25b3f8519d9c",
+   "class": "markerless-plain",
+   "jp": "＠·10·（とらわれのつぼ）\\nロールックの町の人々が{1A}呪いで\\n封じ込められてるという{1A}邪悪のツボ",
+   "jp_show": "@[10]（とらわれのつぼ）\\nロールックの町の人々が 呪いで\\n封じ込められてるという 邪悪のツボ",
+   "old_en": "@[10] (Pot of Captivity)\\nAn evil pot said to hold the people of Rolook\\ntown sealed inside by a curse.",
+   "constraints": "max_slot=56",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "73",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56"
+   }
+  },
+  {
+   "unit_id": "u_f173a9288116",
+   "class": "markerless-plain",
+   "jp": "＠·10·（むしめがね）\\n凸レンズで作った{1A}拡大鏡\\n小さな物を{1A}大きくして見る道具",
+   "jp_show": "@[10]（むしめがね）\\n凸レンズで作った 拡大鏡\\n小さな物を 大きくして見る道具",
+   "old_en": "@[10] (Magnifying Glass)\\nA magnifier with a convex lens; a tool\\nfor seeing small things enlarged.",
+   "constraints": "max_slot=52",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "69",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52"
+   }
+  },
+  {
+   "unit_id": "u_79aeb8025ce6",
+   "class": "markerless-plain",
+   "jp": "＠·10·（はじゃのやじり）\\n邪悪の者が張った{1A}結界を\\n打ち破る力を秘めた{1A}聖なる矢じり",
+   "jp_show": "@[10]（はじゃのやじり）\\n邪悪の者が張った 結界を\\n打ち破る力を秘めた 聖なる矢じり",
+   "old_en": "@[10] (Arrowhead of Evil Bane)\\nA holy arrowhead with the power to break\\nthe barrier raised by the evil one.",
+   "constraints": "max_slot=56",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "70",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56"
+   }
+  },
+  {
+   "unit_id": "u_3282afc61f4c",
+   "class": "markerless-plain",
+   "jp": "＠·10·（やわらかこ）\\nトゲをぬくために用いる\\n効果ばつ群の{1A}なんこう",
+   "jp_show": "@[10]（やわらかこ）\\nトゲをぬくために用いる\\n効果ばつ群の なんこう",
+   "old_en": "@[10] (Soft Powder)\\nAn ointment with an antidote effect, used\\nto pull out thorns.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "58",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  }
+ ]
+}

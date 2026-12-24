@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw029_b020_bank_016",
+ "source_batch": "b020_bank_016",
+ "scene": "bank_016",
+ "names": "雪男 = Ape; バクーダ = Bakuda; 邪王ビング = Bing; デムンガ = Demunga; アイスバク = Icebak; クグツーバ = Kugutuba; メガデムンガ = Mega Demunga; プテラード = Pterad; シーラミック = Sheeramic; クモ魔道 = Spider; モンビット族 = Monbit",
+ "fingerprint": "0c6976f26268f67d",
+ "rows": [
+  {
+   "unit_id": "u_e1f67ac5b17c",
+   "class": "dialogue",
+   "jp": "そこを{1A}まげて\\n{1A}あてを{1A}許してください{1B}",
+   "jp_show": "そこを まげて\\n あてを 許してください",
+   "old_en": "Please make an exception\\nand forgive me.",
+   "constraints": "max_slot=22;lines<=2",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "27",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_f9a6cb7b1069",
+   "class": "record",
+   "jp": "おまえたち{1B}\\n{1A}とうとう{1A}あたしを\\n{1A}怒らせて{1A}しまったねぇ",
+   "jp_show": "おまえたち \\n とうとう あたしを\\n 怒らせて しまったねぇ",
+   "old_en": "You lot...\\nYou've finally gone and\\nmade me angry, haven't you?",
+   "constraints": "max_slot=31",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "42",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31"
+   }
+  },
+  {
+   "unit_id": "u_ec318deb4aae",
+   "class": "dialogue",
+   "jp": "ヒーッシシシシッ{1B}\\n{1A}あたしの目を\\n{1A}よく{1A}ごらんよ……",
+   "jp_show": "ヒーッシシシシッ \\n あたしの目を\\n よく ごらんよ……",
+   "old_en": "Hee-hee-hee-hee!\\nTake a good look\\nat my eyes...",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "33",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c0ebe476037d",
+   "class": "markerless-plain",
+   "jp": "邪王ビングは{1A}瞳から\\n赤く強い光を{1A}放った{1B}\\n{1A}",
+   "jp_show": "邪王ビングは 瞳から\\n赤く強い光を 放った \\n",
+   "old_en": "Evil King Bing shot a strong red light from his eyes.",
+   "constraints": "max_slot=31",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "35",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31"
+   }
+  },
+  {
+   "unit_id": "u_939a8cafe3a4",
+   "class": "dialogue",
+   "jp": "あんたたちも\\n{1A}いーかげん{1A}しつこいね{1B}\\n{1A}\\n{1E}とうとう{1A}あっしを\\n{1A}怒らせちまいやしたね{1B}\\n{1A}\\n{1E}こうなりゃ{1A}あっしも\\n{1A}まじですぜ{1B}\\n{1A}",
+   "jp_show": "あんたたちも\\n いーかげん しつこいね \\n \\n{1E}とうとう あっしを\\n 怒らせちまいやしたね \\n \\n{1E}こうなりゃ あっしも\\n まじですぜ \\n",
+   "old_en": "You lot are\\nawfully persistent, aren't you.\\n\\n{1E}You've finally gone and\\nmade me mad, haven't you.\\n\\n{1E}Now that it's come to this,\\nI'm serious too.\\n",
+   "constraints": "max_slot=71;lines<=1",
+   "fit": {
+    "src": "71",
+    "enc_bytes": "92",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "6",
+    "pages": "3",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=71;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8c5ae94148ac",
+   "class": "dialogue",
+   "jp": "これ以上{1A}戦ったら\\n{1A}オレ{1A}死んじまうギャ{1B}\\n{1A}許してください{1B}",
+   "jp_show": "これ以上 戦ったら\\n オレ 死んじまうギャ \\n 許してください",
+   "old_en": "If we fight any more,\\nI'm gonna die, gya!\\nPlease forgive me!",
+   "constraints": "max_slot=37;lines<=1",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "42",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ad810f8047ca",
+   "class": "dialogue",
+   "jp": "ちょ{1A}ちょっと\\n{1A}タンマだギャッ{1B}\\n{1A}悪かったギャ\\n{1E}海が{1A}汚れてたもんで\\n{1A}えさが{1A}とれなくて\\n{1A}困ってたんギャ\\n{1E}おまえの{1A}仲間とは\\n{1A}知らなかったんだギャ\\n{1A}もう{1A}しないギャ\\n{1E}人さらいは{1A}しないギャ\\n{1A}な{1A}許してくれるギャ？\\n{1A}",
+   "jp_show": "ちょ ちょっと\\n タンマだギャッ \\n 悪かったギャ\\n{1E}海が 汚れてたもんで\\n えさが とれなくて\\n 困ってたんギャ\\n{1E}おまえの 仲間とは\\n 知らなかったんだギャ\\n もう しないギャ\\n{1E}人さらいは しないギャ\\n な 許してくれるギャ？\\n",
+   "old_en": "W-wait a sec!\\nTime out, gya!\\nMy bad, gya!\\n{1E}The sea got polluted,\\nso I couldn't catch any food,\\nand I was in trouble, gya.\\n{1E}I didn't know they were\\nyour friends, gya.\\nI won't do it again, gya.\\n{1E}I won't kidnap people anymore, gya.\\nSo, will you forgive me, gya?\\n",
+   "constraints": "max_slot=127;lines<=1",
+   "fit": {
+    "src": "127",
+    "enc_bytes": "190",
+    "overflow_bytes": "63",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "13",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=127;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_06223bf7b33d",
+   "class": "dialogue",
+   "jp": "そこを{1A}なんとか\\n{1A}許してくれるギャ？",
+   "jp_show": "そこを なんとか\\n 許してくれるギャ？",
+   "old_en": "Come on, somehow\\nforgive me, gya?",
+   "constraints": "max_slot=20;lines<=2",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "23",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20;jp_lines=2"
+   }
+  }
+ ]
+}

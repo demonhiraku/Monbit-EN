@@ -1,0 +1,48 @@
+{
+ "batch_id": "r154_b154_bank_112",
+ "names": "アメリランド = Amerirand; 石像 = Stone Idol (short: Idol); ロールック = Rolook; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_818100f4a20e",
+   "class": "dialogue",
+   "jp": "いやいや{1A}他言はいたしませぬ\\n{1A}ただ…\\n{1A}\\n{1E}うれしくて\\n{1A}涙が{1A}出てまいりますのじゃ…\\n{1A}\\n{1E}モンビット族の方が\\n{1A}この世に{1A}生きておられたとは{1B}\\n{1A}ううう…{1A}うう…\\n{1E}どうか{1A}どうか\\n{1A}この上は{1A}{1A}そのお力で\\n{1A}再び{1A}世に平和を{1B}\\n{1E}どうか\\n{1A}昔のように\\n{1A}私らを{1A}お守りください{1B}",
+   "jp_show": "いやいや 他言はいたしませぬ\\n ただ…\\n \\n{1E}うれしくて\\n 涙が 出てまいりますのじゃ…\\n \\n{1E}モンビット族の方が\\n この世に 生きておられたとは \\n ううう… うう…\\n{1E}どうか どうか\\n この上は そのお力で\\n 再び 世に平和を \\n{1E}どうか\\n 昔のように\\n 私らを お守りください",
+   "en": "No, no, I won't tell anyone.\\n But...\\n \\n{1E}I'm so happy\\n I'm in tears...\\n \\n{1E}To think a Monbit\\n still lived in this world...\\n Uuu... uuu...\\n{1E}Please, please,\\n now use that power of yours\\n to bring peace back to the world.\\n{1E}Please,\\n as in the old days,\\n watch over us."
+  },
+  {
+   "unit_id": "u_ffa120302f03",
+   "class": "dialogue",
+   "jp": "アメリランドが\\n{1A}雪と氷に{1A}閉ざされたのは\\n{1A}守り神の石像様が…\\n{1E}石像様が\\n{1A}邪悪の者の手に\\n{1A}落ちてしまったためなのじゃ{1B}\\n{1E}石像様を{1A}奪い返し\\n{1A}ほこらに{1A}お納めせんことにゃ\\n{1A}氷の溶けることは{1A}ないじゃろう\\n{1E}じゃが\\n{1A}石像様は{1A}どこに\\n{1A}隠されたものか？",
+   "jp_show": "アメリランドが\\n 雪と氷に 閉ざされたのは\\n 守り神の石像様が…\\n{1E}石像様が\\n 邪悪の者の手に\\n 落ちてしまったためなのじゃ \\n{1E}石像様を 奪い返し\\n ほこらに お納めせんことにゃ\\n 氷の溶けることは ないじゃろう\\n{1E}じゃが\\n 石像様は どこに\\n 隠されたものか？",
+   "en": "Amerirand\\n was sealed in snow and ice\\n because the guardian Stone Idol...\\n{1E}because the Stone Idol\\n fell into the evil one's hands.\\n{1E}Until we take it back\\n and return it to the shrine,\\n the ice won't melt.\\n{1E}But\\n where is the Stone Idol\\n hidden?"
+  },
+  {
+   "unit_id": "u_b48e9012094f",
+   "class": "dialogue",
+   "jp": "ほこらの{1A}守り神の石像様\\n{1A}いつまでも{1A}私らを\\n{1A}守って{1A}くだせーよ{1B}",
+   "jp_show": "ほこらの 守り神の石像様\\n いつまでも 私らを\\n 守って くだせーよ",
+   "en": "Guardian Stone Idol of the shrine,\\n please watch over us\\n forever and ever."
+  },
+  {
+   "unit_id": "u_5ccb7de4fc24",
+   "class": "dialogue",
+   "jp": "ずーっと{1A}ずーっと\\n{1A}南西の方角に\\n{1A}石像のほこらが{1A}あるんだが…\\n{1E}この大陸のようすじゃ\\n{1A}きっと{1A}何かあったに\\n{1A}ちがいねーぞ{1B}",
+   "jp_show": "ずーっと ずーっと\\n 南西の方角に\\n 石像のほこらが あるんだが…\\n{1E}この大陸のようすじゃ\\n きっと 何かあったに\\n ちがいねーぞ",
+   "en": "Far, far\\n to the southwest,\\n there's a shrine of the Stone Idol...\\n{1E}But the way this continent looks,\\n something must surely\\n have happened."
+  },
+  {
+   "unit_id": "u_28e121f11004",
+   "class": "dialogue",
+   "jp": "ロールックの町が\\n{1A}復興したってな{1B}\\n{1A}やはり{1A}石像様は{1A}ありがてえ{1B}",
+   "jp_show": "ロールックの町が\\n 復興したってな \\n やはり 石像様は ありがてえ",
+   "en": "I hear the town of Rolook\\n has been rebuilt.\\n Truly, the Stone Idol is a blessing."
+  },
+  {
+   "unit_id": "u_c51eb730ffaf",
+   "class": "dialogue",
+   "jp": "ロールックの町は\\n{1A}とっても{1A}にぎやかで\\n{1A}いい町だったのに…{1A}ううう…\\n{1E}あんな目に{1A}会うとは\\n{1A}邪悪の軍団め\\n{1A}ひどいことを{1A}しやがる\\n{1E}石像さえ{1A}ほこらに戻せば\\n{1A}神のお力で\\n{1A}町も{1A}救われように…\\n{1E}くそっ{1B}\\n{1A}おれたちには{1A}何も…\\n{1A}何もする{1A}力もねえんだっ{1B}{1B}",
+   "jp_show": "ロールックの町は\\n とっても にぎやかで\\n いい町だったのに… ううう…\\n{1E}あんな目に 会うとは\\n 邪悪の軍団め\\n ひどいことを しやがる\\n{1E}石像さえ ほこらに戻せば\\n 神のお力で\\n 町も 救われように…\\n{1E}くそっ \\n おれたちには 何も…\\n 何もする 力もねえんだっ",
+   "en": "The town of Rolook\\n was so lively\\n and such a good town... uuu...\\n{1E}To think it would come to that.\\n Those evil forces,\\n what a terrible thing they did.\\n{1E}If only the Stone Idol were back in the shrine,\\n the gods' power\\n would save the town too...\\n{1E}Damn it!\\n We... we have no power\\n to do anything!"
+  }
+ ]
+}

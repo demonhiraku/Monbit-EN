@@ -1,0 +1,20 @@
+{
+ "batch_id": "r263_b263_bank_198",
+ "names": "エーデン = Eden",
+ "rows": [
+  {
+   "unit_id": "u_f3c59569caaa",
+   "class": "record",
+   "jp": "{1A}{1A}{1A}{1A}〜{1A}真珠の城{1A}〜",
+   "jp_show": "〜 真珠の城 〜",
+   "en": "~ Pearl Castle ~"
+  },
+  {
+   "unit_id": "u_46a2612d6a1f",
+   "class": "record",
+   "jp": "{1A}{1A}{1A}{1A}〜{1A}エーデンの町{1A}〜",
+   "jp_show": "〜 エーデンの町 〜",
+   "en": "~ Town of Eden ~"
+  }
+ ]
+}

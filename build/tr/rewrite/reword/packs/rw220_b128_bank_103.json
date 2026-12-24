@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw220_b128_bank_103",
+ "source_batch": "b128_bank_103",
+ "scene": "bank_103",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪王ブール = Buul; シーラミック = Sheeramic; アイスボンバ = Ice Bomber (short: IceBomb); ダオカン = Daokan; マランゼ = Maranze; トレーク = Trek; モンビット族 = Monbit; トスク族 = Tosk",
+ "fingerprint": "f8821debb279e7f0",
+ "rows": [
+  {
+   "unit_id": "u_7474be5a4006",
+   "class": "dialogue",
+   "jp": "あたしゃ昔{1A}爺さんに聞いたっけよ\\n{1A}なんでもよ{1A}ちょいとした氷山なら\\n{1A}アイスボンバで{1A}ドカンじゃとよ\\n{1E}そんでも{1A}アイスボンバつうのは\\n{1A}今となっては{1A}そう無いんじゃと\\n{1A}邪悪の者なら{1A}持っとるやもなあ…",
+   "jp_show": "あたしゃ昔 爺さんに聞いたっけよ\\n なんでもよ ちょいとした氷山なら\\n アイスボンバで ドカンじゃとよ\\n{1E}そんでも アイスボンバつうのは\\n 今となっては そう無いんじゃと\\n 邪悪の者なら 持っとるやもなあ…",
+   "old_en": "I heard it from my grandpa long ago.\\n He said any little iceberg\\n goes boom with Ice Bomber.\\n{1E}But he said Ice Bomber\\n is scarce these days.\\n The evil one might have one, though...",
+   "constraints": "max_slot=115;lines<=6",
+   "fit": {
+    "src": "115",
+    "enc_bytes": "118",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=115;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_54ade452da4d",
+   "class": "dialogue",
+   "jp": "ねえ{1A}ねえ{1B}{1A}行ったことなあい？\\n{1A}どっかに{1A}花の咲くとてもきれいな\\n{1A}島が{1A}あるっていうんだけどなあ",
+   "jp_show": "ねえ ねえ 行ったことなあい？\\n どっかに 花の咲くとてもきれいな\\n 島が あるっていうんだけどなあ",
+   "old_en": "Hey, hey, have you ever been there?\\n They say there's a very pretty island\\n somewhere with flowers blooming.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "70",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9dac226ce894",
+   "class": "record",
+   "jp": "う{1A}うれしいねえ\\n{1A}昔のように{1A}大陸が緑の大地に…{1B}\\n{1A}ああ{1A}長生きして{1A}よかったよう",
+   "jp_show": "う うれしいねえ\\n 昔のように 大陸が緑の大地に… \\n ああ 長生きして よかったよう",
+   "old_en": "I'm so happy.\\n The continent is a green land again, like long ago... \\n Ah, I'm glad I lived so long.",
+   "constraints": "max_slot=52",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "65",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52"
+   }
+  }
+ ]
+}

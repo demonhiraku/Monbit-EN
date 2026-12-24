@@ -1,0 +1,151 @@
+1	To think you have defeated Evil King Baab...! How strong you must be! We are happy people!	OK
+2	I have heard that Evil King Baab rose to power using poison as his weapon. Please be careful of that poison!	OK
+3	It is here! Now, take care.	OK
+4	I'm sorry, but by the elder's orders, I cannot tell anyone the secret passage without permission, especially outsiders!	OK
+5	When you equip the Wood Bowgun, attack power increases by [15] points against far enemies and by [10] points against near enemies.	MISSING	high	The English says 'both far and near foes' with a single range of '[15][10] points', implying a combined or ambiguous value. The Japanese clearly distinguishes two separate values: [15] for far and [10] for near.	Wood Bowgun Equipped: Attack power increases by [15] against far foes and by [10] against near foes.
+6	I don't know if it's true or not, but there is something called the Venamas Shield, and it seems to be very strong against poison!	OK
+7	Oh, you returned safely! Always keep a loving heart. Believe in each other, help each other, and continue your journey!	OK
+8	Oh my! You are a Monbit! And the Princess is with you too! This old woman was worried. I feared you were taken by Gheel's men... So that's the Great Priest... You look just like him. Thank goodness... boo hoo... Princess @Q spoke to me. Granny, I'm going on a journey! If @M-sama is with you, he will surely defeat Evil Emperor Gheel. I am also a Monbit princess. With @M-sama, I am sure we can restore peace. Then I will go inside to prepare for the journey. Please wait for me there!	OK
+9	I will not say anything else! Like a heart of love, encourage each other, help each other, and travel together!	OK
+10	An old woman came and spoke to them!	OK
+11	@M-sama, of course, the Princess-sama is also a Monbit person who possesses various powers.	OK
+12	But from this old woman's perspective, she is still just a child. Please, @M-sama...	OK
+13	It is that power! Because one is a fine Great Priest...	OK
+14	A dragon also becomes a very strong, reliable friend. Don't forget love. If there is a loving heart, you can trust each other, courage will overflow, and power can be exerted! And a heart of love is what will destroy an evil heart! Please, please, Gheel...	OK
+15	Sorry! I got lost in getting ready, but now I'm all set!	MISSING	high	The Japanese says 'I got lost' (てまどっちゃって) regarding the preparation process, while the English says 'Getting ready took too long'. 'Got lost' implies confusion or difficulty, whereas 'took too long' implies slowness. This is a slight difference in the reason for the delay.	Sorry! I got lost while getting ready, but now I'm all set!
+16	Hee hee. By the way... I am Princess Marble! Now, let's continue the journey!	OK
+17	The castle where Evil Emperor Gheel resides is still very far away, but will you crumble!	WRONG	high	The Japanese is a rhetorical question challenging the listener's resolve ('will you crumble?'). The English translates this as a statement of determination ('I won't give up!'), changing the speaker from the listener to the speaker and the meaning from a challenge to a declaration.	The castle where Evil Emperor Gheel is still very far away. But will you crumble!
+18	Let's join forces and defeat Evil Emperor Gheel, who is tormenting everyone!	OK
+19	Princess @Q joined the party as a travel companion. Just at that moment...	OK
+20	Hello, hello, welcome to Alma Village. We are of the Rosil people.	OK
+21	What has become of Pterad? He hasn't been seen around lately. I feel a little relieved!	OK
+22	What? Your friend was abducted by Pterad? Th-that's... I'm sorry to hear it...	OK
+23	We can't do anything. But there is a rumor that Pterad lives on an island nearby!	OK
+24	If you walk around leisurely, it's dangerous! Do you not know? Lately, a monster called Pterad keeps coming to this village looking for food. That's why everyone stays inside mostly. You be careful too!	OK
+25	Good, we returned to the beautiful sea! For sure, the folks in Tomus's village will be hauling nets like in the old days!	OK
+26	If the sea is this dirty, the folks in Tomus's village must be in trouble. That place is a fisherman's village, after all...	MISSING	high	The Japanese says the villagers are 'in trouble' (困ってる), while the English says they 'must be worried'. 'In trouble' implies a more active problem than just worry.	If the sea is this dirty, the folks in Tomus's village must be in trouble. It's a fishing village after all...
+27	My husband was a warrior... but by the evil ones under Gheel... Oh... how awful... If I were a man, I would surely take revenge... Oh, it's so frustrating!	WRONG	high	The Japanese says 'take revenge' (かたきをうつ), while the English says 'average him' (a typo for 'avenge him'?). Also, the Japanese ends with frustration ('frustrating'), while the English stops at the revenge line.	My husband was a warrior... but the evil ones under Gheel... Oh... how awful... If only I were a man, I'd surely take revenge... Oh, it's so frustrating!
+28	How about it? Are my earrings cute? I collect them as a hobby. Oh yes, do you know? About earrings that convey one's heart... I hear the Monbit once wore them. Did they truly exist?	MISSING	high	The Japanese says 'convey one's heart' (自分の心を伝える), while the English says 'show emotion'. The meaning is slightly different.	Well? Are my earrings cute? I collect them as a hobby. Oh yes, do you know? About earrings that convey one's heart... I hear the Monbit once wore them. Did they truly exist?
+29	In the seas and islands, all sorts of monsters have been living there since ancient times. So, when you cross the sea...	OK
+30	Everyone asked the Monbit, and crossed to the islands and continents with dragons protecting them, they say!	OK
+31	But even dragons sometimes can't protect them, and then everyone dies, they say. The sea is scary!	OK
+32	The folks who lived here before moved to Porossa town. They said they'd open a shop, a dishwashing one or so. I wonder if they're doing well?	OK
+33	If you go south from the village and cross the sea, there is said to be a Musk village!	OK
+34	They say there is a scholar named Bun there! I wonder what exactly he is researching.	OK
+35	They say Musk's village is right east of Tomus's village! But there is a tall mountain in between.	OK
+36	To go to Musk's village, you must cross the sea, they say!	OK
+37	They say there are various islands in the sea. Are they all islands with monsters? No... surely there may also be a beautiful island where a lovely princess lives... I believe that!	OK
+38	Iron Bow: An effective ranged weapon against distant enemies. Attack power increases by [13][16] points.	OK
+39	Wood Bowgun: An effective ranged weapon against distant enemies. Attack power increases by [15][10] points.	OK
+40	Please sell or discard one of them, then come back again!	OK
+41	Gather your strength firmly, adjust your equipment properly, and then think about it! There are evil monsters lurking around! The monsters in this area are cute ones, after all, because few of them possess strange powers.	MISSING	high	The English says 'Cunning monsters are out there' (implying danger elsewhere), while the Japanese says 'There are evil monsters lurking around' (general warning) and explicitly states 'The ones here are cute' (referring to the current area). The English misses the specific reassurance that monsters in the immediate vicinity are 'cute' and the reason given ('few have strange powers').	Gather your strength and fix your gear, then think! Evil monsters are lurking! But the ones here are cute, since few have strange powers.
+42	What a surprise, I found the stairs.	OK
+43	There is a story saying that this cell's key is placed somewhere in the tower. Maybe it's on the roof...	OK
+44	Perhaps...	OK
+45	Anyway, get me out quickly! And let's defeat Gozamic together, shall we?	OK
+46	The key has opened.	OK
+47	That's what I'd like to say, but... Mufufufu! You've been fooled! I am Gozamic! You foolish person! Take this!	OK
+48	Uhyahya! You are strong! I am the old woman from Maranze village. Everyone calls me the hero's grandmother.	OK
+49	Gozamic uses dirty hands (tricks). Even I was deceived and captured. Since I defeated him, it's cleared up.	OK
+50	The Holy Fire Lamp is said to protect from blizzards. It's an important treasure, but...	OK
+51	If you want it, take it. Since you saved this old woman, it belongs to you.	OK
+52	Uhyahya! But there is just one thing I want to ask. I want you to make me your companion.	OK
+53	Could you take me to my granddaughter who is in Tara village? Even though I am a hero, I am still an old woman.	OK
+54	Traveling isn't possible like in the past. That's okay, right? Come on, let's go to Tara village!	OK
+55	Wh-what! You shady guy! This is Lord Gozamic's tower!	OK
+56	My friend is fine if they are safe... You too, travel carefully. At sea, you never know what will happen!	WRONG	high	The Japanese says 'Ore no tomodachi wa buji nara ii ga...' (My friend is fine if they are safe...), which is a conditional hope. The English says 'I hope my friend is safe...'. The Japanese ends with 'Umi de wa nani ga okiru ka wakaran yo!' (At sea, you don't know what will happen!). The English says 'You always know what happens at sea.' This is a complete opposite meaning. The Japanese says you *don't* know what happens; the English says you *always* know.	I hope my friend is safe... You be careful too. At sea, you never know what will happen!
+57	Yo! It's me, Onada, at your service! Hehe, thanks for last time...	OK
+58	The story is that there are many terrible evil monsters inside the castle.	OK
+59	How about it? Since I helped you last time, shall I help you too?	OK
+60	No, no, it's mutual! Having more of us makes it all the more reassuring!	OK
+61	What's this, you aren't such a coward after all! Come back when you want to adventure. I'll always be glad to help out!	OK
+62	Oh no, I'm lost in a strange place. I heard there is a tunnel under this castle that crosses the mountains and goes south, but... That small room deep below seems odd, but how do I reach it? No way could anyone come around from above...	OK
+63	The ice on the wall is melting and becoming thin!	OK
+64	If it is a fire-breathing dragon, it seems we can make a hole!	OK
+65	@M's party won the battle! They obtained @[11]G.	OK
+66	Oh! The Holy Fire Lamp... What, are they saying I defeated the legendary Gozamic?!?	MISSING	high	The English stops after the first sentence. It misses the player's shocked reaction to the rumor that they defeated Gozamic.	Oh! The Holy Fire Lamp... What, are they saying I defeated the legendary Gozamic?!?
+67	Huh? An unseen one! Are you a monster of Gozamic, the monster in the west tower of Maranze Village?! If not... show me proof! Bring the Holy Fire Lamp! Otherwise, you cannot enter Tara Village!	OK
+68	I heard there is a hidden village connected to the Monbit tribe on the west side of Sealand.	WRONG	high	The English says 'east side' while the Japanese says 'west side' (西側). This is a direct contradiction.	I heard there is a hidden Monbit village on the west side of Sealand.
+69	Unforgivable! I will never hand the Stone Idol over to people like you! I will live safely and never leave this place! Know this! The power of this Kugutuba!	WRONG	high	The English says 'you won't leave here alive' (threat of death). The Japanese says 'I will live safely and never leave this place' (threat of staying put). The Japanese speaker is threatening to stay and fight, not necessarily kill the player immediately, though the tone is aggressive. The English changes the threat from 'I won't leave' to 'you won't leave'.	Unforgivable! I'll never hand the Stone Idol to you! I'll live safely and never leave this place! Know the power of this Kugutuba!
+70	Agility increased to @[11]! Wisdom increased to @[12]!	OK
+71	We will also be careful so that monsters do not trick us!	WRONG	high	The English says 'so monsters do trick us' (implying they will be tricked). The Japanese says 'so monsters do not trick us' (prevention). The English has a double negative or awkward phrasing that flips the meaning to the opposite of the Japanese.	We'll be careful too, so monsters won't trick us!
+72	I, Jinta the blacksmith, will never forget your kindness as long as I live!	OK
+73	Ugh, ugh... Would you not take a liking to this one either?	OK
+74	I'm sorry. Because Jinta is unskilled, I cannot make anything better. I thought of taking something as a thank-you gift... It is truly shameful. From now on, all Jinta can do is pray for your safe journey. I, Jinta the smith, will never forget your kindness for my whole life!	OK
+75	Then, I'm sorry, but please wait right there for just a moment!	OK
+76	Please come back later. I'll forge the sword with my finest skill. Now then, I want to get started at once. Excuse me.	OK
+77	Well then, I will now devote myself to training. So I take my leave.	OK
+78	Grwaaoh! Grrr, grr!	OK
+79	Sorry for the cramped place. This is my workshop. From now on I'll work hard!	OK
+80	Th-this is my lifesaver! Thank you for what you did then. You saved my life. This is a life I was saved with! I, Jinta, will strive to be the world's greatest blacksmith. You too, please do your best and fulfill your journey's purpose!	OK
+81	Please do it again later. Let us forge the sword with the ultimate technique!	MISSING	high	The English says 'I will forge' (future action by the speaker). The Japanese says 'Let us forge' (a suggestion to do it together) and specifies 'ultimate technique' (最高の技) which is omitted in English.	Please come back later. Let us forge the sword with the ultimate technique!
+82	Thank you very much! I, Jinta the blacksmith, will never forget your kindness for the rest of my life!	OK
+83	@[10] used Psi! Then, strangely, letters rose from the stone tablet! O you who come, this land is sacred ground where we Monbit revere and worship the royal house. Those with wicked hearts are not permitted to enter. If one enters, we will possess strength and expel them.	MISSING	high	The English says 'No wicked-hearted may enter' (passive prohibition). The Japanese explicitly states 'If one enters, we will... expel them' (active threat of expulsion by the guardians).	@[10] used Psi! Then, strangely, letters rose from the stone tablet! O you who come, this land is sacred ground where we Monbit revere and worship the royal house. Those with wicked hearts are not permitted to enter. If one enters, we will expel them by force.
+84	@[10] used Psi! Then, strangely, letters rose from the stone tablet! As the Great Priest of Monbit, one must raise and guide the dragon and become the guardian of the royal house. So-called Dragon Nuts......... The tablet is broken. No more can be read!	MISSING	high	The English says 'The Monbit Great Priest must...' (referring to a role). The Japanese says 'As the Great Priest... one must...' (addressing the player/heir directly). The English omits 'become the guardian of' (王家の守りとなすべし), only saying 'guard the royal house' which is slightly less precise but acceptable. The main issue is the shift from a general rule to a direct command to the player.	@[10] used Psi! Then, strangely, letters rose from the stone tablet! As the Great Priest of Monbit, you must raise and guide the dragon and become the guardian of the royal house. So-called Dragon Nuts......... The tablet is broken. No more can be read!
+85	@[10] used Psi! Then, strangely, letters rose from the stone tablet! O heir to Monbit blood, O one with a righteous heart and power, use your power at the altar. At that time, the entrance to the sacred ground will open its door itself to invite you in.	OK
+86	To defeat the evil one, do not forget the heart of love and the dragon's power. Gigi.	OK
+87	Gigi. Sheeba will continue protecting the royal house from now on! Praying for peace in the world...	OK
+88	Show! Praying for peace in the world...	WRONG	high	The English says 'Show Praying for peace on earth...'. The Japanese says 'Show! Praying for peace in the world...' (ショウ! セカイノ ヘイワヲイノリツツ…). The English misses the exclamation mark after 'Show' and changes 'world' to 'earth'. More importantly, the Japanese 'Show!' (ショウ!) seems to be a name or a command (perhaps 'Show!' as in 'Reveal!' or a name like 'Show'), while the English treats it as part of the sentence structure incorrectly or drops the emphasis. Given the context of previous lines, 'Show' might be a name (unlikely given previous names) or a command. However, looking at the pattern, 'Show' (ショウ) is likely a name or a specific term. Wait, looking at Row 87, it ends with 'Praying...'. Row 88 starts with 'Show!'. It seems 'Show' is a name or a command. The English 'Show Praying...' makes it look like a command to pray, whereas the Japanese has 'Show!' as a separate line. Actually, 'Show' (ショウ) is likely a name (e.g., 'Show' the priest?) or a typo for 'Shou' (a name). But without a name list, we assume it's text. The English combines them: 'Show Praying...'. The Japanese separates them: 'Show! Praying...'. This changes the meaning from a name/command followed by a prayer to a command to pray. However, given the previous lines, 'Show' is likely a name (e.g., 'Show' the priest) or a specific term. Let's assume 'Show' is a name or a specific term. The English 'Show Praying...' is grammatically awkward and likely wrong. The Japanese 'Show! Praying...' implies 'Show!' is a separate entity or command. If 'Show' is a name, the English should be 'Show: Praying...'. If 'Show' is a command, the English is 'Show! Praying...'. The English 'Show Praying...' is ambiguous. Let's assume 'Show' is a name (e.g., 'Show' the priest) based on the pattern of names. Then the English is missing the separation. Or, 'Show' is a command (Reveal!). Then the English is correct but awkward. Given the context of 'Gigi' and 'Sheeba', 'Show' is likely a name. The English 'Show Praying...' implies 'Show' is doing the praying. The Japanese 'Show! Praying...' implies 'Show!' is a separate line. This is a significant difference in structure and potentially meaning.	Show! Praying for peace in the world...
+89	Gigi. With this power of Sheeba...	OK
+90	To defeat the evil one, you must not forget the heart of love and the power of the dragon. Gigi. Gigi. Sheeba will go on protecting the royal house. Praying for peace in the world...	OK
+91	Gii-gi. Sheeba will go on protecting the king's royal house. Until peace comes to the world...	OK
+92	Gigi. Who are you? Gigigi. This is where the sacred king sleeps. Gigi. Gii-gigi. I am Sheeba, who will defeat you, Gigi, and protect the royal house.	OK
+93	Gigi. I am Sheeba, one raised by the king to guard the royal house.	MISSING	high	The English omits the phrase 'raised by the king' (オウヨリ ツカサワレタ), changing the origin of her authority from a direct charge to a general appointment.	Gigi. I am Sheeba, raised by the king to guard the royal house.
+94	I have guarded it for a long time. Gigi. Since the king entrusted it to me, please take it. Gigi.	MISSING	high	The English says 'The king gave it to me' (past action) while the Japanese implies a continuing state or reason 'Since the king entrusted it' (アズカリシタカラ). The nuance of 'since/therefore' is lost.	I've guarded it for a long time. Gigi. Since the king entrusted it to me, please take it. Gigi.
+95	Gigi. Master, Lord Monbit, you must not lose to those of the evil heart! Gigi. Sheeba will go on guarding the royal house! Praying for world peace...	OK
+96	@M's wounds have healed.	WRONG	high	The English uses 'mended' while the Japanese uses '治った' (naatta), which specifically means 'healed' or 'cured'. 'Mended' usually applies to objects or relationships, whereas 'healed' is the correct term for wounds.	@M's wounds have healed.
+97	@M blew air back into (his) lungs / @M breathed again.	OK
+98	@Q's wound healed.	OK
+99	@Q breathed again.	OK
+100	@D's wound healed.	OK
+101	@D breathed again.	OK
+102	@[10] threw a Napple Bomb!	OK
+103	I will not do bad things anymore. Actually, I am a timid Ape.	OK
+104	I'm terribly sorry. As an apology, I will give you the cloak I stole in Elpa village. Ah, no... um... sorry. I will never steal again. Yes, I swear it right here. Actually, the evil ones are bullying me too. When I heard Monbit had come, my courage grew a hundredfold. Please, teach those evil ones a lesson!	WRONG	high	The Japanese says 'I'll always steal again' (もうこんりんざい盗みはいたしません - I will never steal again). The English says 'I'll always steal again', which is the opposite meaning. The Japanese is a promise to stop; the English is a promise to continue.	I'm terribly sorry. As an apology, take the cloak I stole in Elpa village. Ah, no... um... sorry. I'll never steal again. Yes, I swear it, just like this. Actually, the evil ones are bullying me too. When I heard Monbit had come, my courage grew a hundredfold. Please, teach those evil ones a lesson.
+105	I won't do bad things anymore. Really, I am a timid Ape. I live quietly under the eternal snow. Please come play with me!	MISSING	high	The English omits the location ('under the eternal snow') and the invitation ('Please come play with me!').	I won't do bad things anymore. Really, I'm a timid Ape. I live quietly under the eternal snow. Please come play with me!
+106	[@11]'s MP recovered by [@12] points!	OK
+107	Yo! How was it? Is there medicine?	WRONG	high	The English adds 'Did you find the medicine?' which changes the meaning from asking if medicine exists to asking if the player found it. The Japanese asks 'Is there medicine?' (existence).	Yo! How was it? Is there medicine?
+108	Eh? So that's the case... I don't have it. Ugh, it hurts... It feels like it hurts even more now. Ow, ow ow ow... Please, I beg you. I think that town surely has it. Medicine to soften my body and pull out the thorn! Ow, ow ow... I'll surely prove myself useful. So please get me that medicine. Ow, ow ow... Well then, bye. I'll be waiting!	OK
+109	It's me, me! Look, it's Rock! While traveling, I ate lots of moss and mud, so I grew this big. Now I've become a rock man as you see! Thanks to that, lately even walking is hard! Ha ha ha... Ah, it hurts... Laughing makes it crack. Actually, something got stuck in my foot.	MISSING	high	The English omits the backstory about eating moss and mud, the reason for his size, and the specific detail that 'laughing makes it crack/throb'. It also misses the self-introduction context ('It's me, me').	It's me, me! Look, it's Rock! I ate lots of moss and mud while traveling, so I grew this big. Now I'm a rock man! Lately, even walking is hard! Ha ha ha... Ah, it hurts... Laughing makes it crack. Actually, something got stuck in my foot.
+110	This thing won't come out. It hurts so much I've gotten weak.	OK
+111	If you go to that town, there might be medicine to pull this out.	OK
+112	In this body, I'd scare the townsfolk, after all.	OK
+113	You, sorry but if you go to town, could you find medicine for me?	OK
+114	A medicine to pull a thorn out of my hard body! Ah, hot hot hot...	OK
+115	Talking like this hurts quite a bit. If you get the medicine, come here again. I'll wait. You're my only hope. Please! Bye... ow, ow ow ow...	OK
+116	I am Rock the Stone Man, but I've grown so now I'm Rock the Rock Man! Miss, looking closely, you look like a Monbit I know... Are you a comrade? I'm gentle, despite my looks. Hahaha... ah, it hurts... ohh, it hurts... Laughing makes it throb. Actually, something got stuck in my foot.	OK
+117	If you go to that town, there should be medicine to pull this out too.	OK
+118	In this body, I'd scare the townspeople...	OK
+119	Miss, sorry but if you go to town, could you find medicine for me?	OK
+120	Talking like this hurts me a lot, so I'll go rest over there. If you get the medicine, come back here again. I'll come out for you! You're my only hope, miss! Please! Bye... ow, ow ow ow...	OK
+121	So how was it? Ee! Was there one! Thank goodness! Hurry, hurry, hurry! Pull the thorn out for me! Use the medicine on me!	OK
+122	Now, with this, you can escape to Ausland.	OK
+123	But Ausland has Evil Emperor Gheel's castle. If possible, I'd rather you not go... You have twice the wisdom and courage of others. With that power, do your best! Thanks to me, I had the best trip ever and it was fun! Uuu... uuu... Oops, I can't. Tears are coming out of my eyes. Hehehe... Bye! So long! I'm praying you're safe. Sometimes remember me, remember Rock. Well... I'll go ahead first! So long! Tears!	OK
+124	I gave humans nightmares and made them not see dreams! The townspeople were locked in the Trapped Jar by this Great Icebak! If you want to save them, you must defeat this Great Icebak! Bafufufufu... Be careful, I am Icebak, not Bakun! This is not a dream! It is not a dream, but I will show you a nightmare worse than any nightmare!	OK
+125	[Name] and others woke up! [Name] and others seem to have been dreaming.	OK
+126	Bafu, bafuu! You didn't flinch at my nightmare curse, huh? I gave humans nightmares and made them not see dreams! The townspeople were locked in the Trapped Jar by this Great Bakun! If you want to save them, you must defeat me... oops, this Great Icebak! Bafufufufu... Be careful, this is not a dream! It is not a dream, but I will show you a nightmare worse than any nightmare!	OK
+127	We will surely be able to defeat Evil Emperor Gheel!	OK
+128	Oh no, you came well. I see, so to revive the power of the Great Priest's Sword... The Stone Idol of Karialand is the Green Guardian. The bounty of Mother Earth will lend its power to that sword. Now then, please. Stand before the Stone Idol and raise the Great Priest's Sword to the heavens!	OK
+129	The Stone Idols are the guardian deities of each country, granting nature's blessings to the people living there! So that our precious Stone Idols are never stolen again, I will guard them with all my determination!	OK
+130	Thank you very much! On behalf of the people, I offer my gratitude. But anyway, you are... I see! You are from the Monbit tribe, right? And the one brought along is a Dragon?! Amazing! I must inform everyone... Ah, no, sorry... that's right. It cannot be known by the evil ones. No wonder your courage is double that of others. Now, go outside and take a look! Your courage and strength have now revived the green earth!	OK
+131	Please! Hurry up now! Put the Stone Idol on that pedestal... Green will surely return to the land!	OK
+132	Oh, what a terrible thing... what should we do? The Stone Idol of Karialand's guardian was stolen by a fearsome lava monster... Because of that, the trees withered, lava gushed from the ground, and the continent became a desolate land!	OK
+133	@[11]'s eyes dimmed!	OK
+134	W-w-wow! Amazing! People actually came all the way out here! This is the smallest village in the world!	OK
+135	I see! So you folks met Kikuji, did you? How good... that you made it here safely...	OK
+136	In any case, Kikuji has a keen eye! After all, it was you folks who defeated Sheeramic!	OK
+137	There is not a way that does not exist to stop the whirlpool of the island, but the person who should be able to do that...	OK
+138	Well, you defeated that evil one, Sheeramic... You must be hiding amazing power!	OK
+139	Well, you came all the way to this island... We are from the people of the big island next door. But the evil one came... and drove us out. Moreover, he made a whirlpool around the island so that no one could enter!	OK
+140	Muo, muooon! Oh, you came. Are you not well?	OK
+141	My child and I are fine! Even on an island like this, rumors flow around.	OK
+142	You are becoming even more robust and continuing to fight the evil one.	OK
+143	Muo, muooon! That action filled with love and courage should be able to make the world peaceful.	OK
+144	Should be able to make the world peaceful.	OK
+145	But do not look down on Gheel lightly! You must strengthen your power as much as possible before challenging him to battle.	OK
+146	Come now, what are you dawdling for? Return to the village. We will push the island all the way to the mainland for you!	OK
+147	Did you think I eat people? That is just the villagers' rumor. Muo, Muooon! I know you, didn't I save your child?	MISSING	high	The Japanese asks 'Did you think I eat people?' (私が人を喰うとでも思ったのかい). The English asks 'Did you think I eat people?'. The Japanese clarifies 'That is just the villagers' rumor' (それは人々のうわささ). The English says 'That's just people's rumor'. The Japanese ends with 'I know you, you saved my child, didn't I?' (私はおまえを知ってるよ 私の子を助けてくれただろ). The English says 'I know you, you know.' It completely drops the reason for knowing the player (saving the child) in the final clause, though the previous sentence in the Japanese ('I saved your child') is present. Wait, looking closer: The Japanese has two sentences at the end. 1. 'I know you.' 2. 'Didn't I save your child?' The English says 'I know you, you know.' It misses the specific reason 'I saved your child' in the final punchline, although the first sentence of the English ('Did you think I eat people?') matches the first sentence of the Japanese. Actually, the Japanese says 'I know you' then 'Didn't I save your child?'. The English says 'I know you, you know.' It misses the 'saved your child' part entirely in the final sentence. However, the first sentence of the Japanese is 'Did you think I eat people?' and the English is 'Did you think I eat people?'. The second sentence of the Japanese is 'That is just the villagers' rumor.' The English is 'That's just people's rumor.' The third part of the Japanese is 'I know you.' The fourth part is 'Didn't I save your child?'. The English combines 'I know you' and adds 'you know'. It misses the 'saved your child' fact which is the actual reason for the alliance. This is a MISSING fact/reason.	Did you think I eat people? That's just people's rumor. Muo, muooon! I know you. Didn't I save your child?
+148	Muo, Muoooon! What? It is the repayment for saving my child.	OK
+149	We have the strength to push even a village island all the way to the continent. Leave it to us. Go back to the village. Come on, hurry. Go back and stay put.	OK
+150	Hey, isn't this town lovely? I think it's the most beautiful town in the world. You should like it too!	OK
+151	Whee, hic, hehehe. This town is heaven. The booze is good and the sisters are pretty!	OK

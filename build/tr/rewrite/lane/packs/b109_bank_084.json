@@ -1,0 +1,90 @@
+{
+ "batch_id": "b109_bank_084",
+ "scene": "bank_084",
+ "prev": [],
+ "next": [],
+ "names": "シーラミック = Sheeramic; ナップル弾 = Napple Bomb (short: Napple); キクージ = Kikuji",
+ "rows": [
+  {
+   "unit_id": "u_cc446adca753",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "わ{1B}{1A}わ{1B}{1A}わ{1B}{1A}すごい{1B}\\n{1A}こんな所まで{1A}人が来るなんて{1B}\\n{1A}ここは{1A}世界一小さな村だよ{1B}",
+   "jp_show": "わ わ わ すごい \\n こんな所まで 人が来るなんて \\n ここは 世界一小さな村だよ",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_fec876648253",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "そうですか{1B}{1A}あんた方\\n{1A}キクージさんに{1A}お会いなさったか\\n{1A}よかったなあ{1A}無事でいらして…",
+   "jp_show": "そうですか あんた方\\n キクージさんに お会いなさったか\\n よかったなあ 無事でいらして…",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_c5564eea454f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "なんにしても{1A}キクージさんは\\n{1A}目の効く方だ{1B}{1A}あんた方が\\n{1A}シーラミックを{1A}倒したんだから{1B}",
+   "jp_show": "なんにしても キクージさんは\\n 目の効く方だ あんた方が\\n シーラミックを 倒したんだから",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_68db6ab93f2a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "島の渦を{1A}止める方法は\\n{1A}無いわけじゃ{1A}ないのだがねえ\\n{1A}ただ{1A}それをできるはずのお人が",
+   "jp_show": "島の渦を 止める方法は\\n 無いわけじゃ ないのだがねえ\\n ただ それをできるはずのお人が",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_18eeeb8f39f8",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=43",
+   "jp": "が\\n{1A}化け物に{1A}連れさられちまってな\\n{1A}どこにいるのか…無事ならいいが…",
+   "jp_show": "が\\n 化け物に 連れさられちまってな\\n どこにいるのか…無事ならいいが…",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_6ef2a6b3c519",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "まあ{1A}あなたが{1A}あの邪悪の者\\n{1A}シーラミックを{1A}倒したとは…{1B}\\n{1A}すごい力を{1A}秘めているのですね{1B}",
+   "jp_show": "まあ あなたが あの邪悪の者\\n シーラミックを 倒したとは… \\n すごい力を 秘めているのですね",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_565b8145283d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=121;lines<=1",
+   "jp": "まあ{1A}あなた{1A}よくこんな島まで…\\n{1A}私達は{1A}となりの大きな島の者です\\n{1A}でも{1A}邪悪の者がやって来て…\\n{1E}追い出されて{1A}しまったんですの\\n{1A}しかも{1A}島のまわりに渦をおこして\\n{1A}誰も入れないように{1A}したのです{1B}",
+   "jp_show": "まあ あなた よくこんな島まで…\\n 私達は となりの大きな島の者です\\n でも 邪悪の者がやって来て…\\n{1E}追い出されて しまったんですの\\n しかも 島のまわりに渦をおこして\\n 誰も入れないように したのです",
+   "legacy_len": 168
+  },
+  {
+   "unit_id": "u_22c8f1ccd730",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=12",
+   "jp": "ロゲ{1A}ギ·16·とダロゾ·16·ぬダ",
+   "jp_show": "ロゲ ギ[16]とダロゾ[16]ぬダ",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_1034e4a2cc05",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=44",
+   "jp": "ナップル弾（なっぷるだん）\\n敵に投げつけると{1A}破裂して\\nダメージを与える",
+   "jp_show": "ナップル弾（なっぷるだん）\\n敵に投げつけると 破裂して\\nダメージを与える",
+   "legacy_len": 52
+  }
+ ]
+}

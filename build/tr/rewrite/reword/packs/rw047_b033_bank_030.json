@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw047_b033_bank_030",
+ "source_batch": "b033_bank_030",
+ "scene": "bank_030",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; 父の手紙 = Father's Letter (short: Dad Note); トコス = Tokos; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "a0922873bb4f28fc",
+ "rows": [
+  {
+   "unit_id": "u_860951600203",
+   "class": "dialogue",
+   "jp": "んモーッ{1B}",
+   "jp_show": "んモーッ",
+   "old_en": "Mmmph!",
+   "constraints": "max_slot=5;lines<=1",
+   "fit": {
+    "src": "5",
+    "enc_bytes": "6",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "46",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=5;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d935b8962c58",
+   "class": "dialogue",
+   "jp": "お兄ちゃんは{1A}＠Ｍさんね\\n{1A}ドラゴンと{1A}お友達なんでしょ？\\n{1A}すごいなー{1B}",
+   "jp_show": "お兄ちゃんは @Mさんね\\n ドラゴンと お友達なんでしょ？\\n すごいなー",
+   "old_en": "You're @M, big brother!\\n You're friends with the dragon, right?\\n That's amazing!",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "54",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5e77e4d2c3bc",
+   "class": "dialogue",
+   "jp": "村のお外には{1A}化け物がいるから\\n{1A}長老様の{1A}お許しが無いと\\n{1A}出られないのよ{1A}お兄ちゃん{1B}",
+   "jp_show": "村のお外には 化け物がいるから\\n 長老様の お許しが無いと\\n 出られないのよ お兄ちゃん",
+   "old_en": "There are monsters outside the village,\\n so we can't leave without the elder's\\n permission, big brother.",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "68",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c36cef2523c6",
+   "class": "dialogue",
+   "jp": "あーん{1B}{1A}あーん{1B}{1A}あーん{1B}\\n{1A}まっくらになっちゃって{1A}恐いよー\\n{1A}あーん{1B}{1A}ちびっちゃったのよー",
+   "jp_show": "あーん あーん あーん \\n まっくらになっちゃって 恐いよー\\n あーん ちびっちゃったのよー",
+   "old_en": "Waaah, waaah, waaah!\\n It's gone all dark and I'm scared!\\n Waaah, I wet myself!",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "58",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7488d75e47f0",
+   "class": "dialogue",
+   "jp": "おっ{1A}あなたですな\\n{1A}トコスの村を{1A}救ったというのは\\n{1A}いやー{1A}やりますな{1B}",
+   "jp_show": "おっ あなたですな\\n トコスの村を 救ったというのは\\n いやー やりますな",
+   "old_en": "Oh, so you're the one\\n who saved Tokos village!\\n Well, you sure know how to do it!",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "54",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_10a8c93fc378",
+   "class": "dialogue",
+   "jp": "東に行くと{1A}トコスの村だよ\\n{1A}でも{1A}あの村は{1A}流砂で\\n{1A}ひどいことになっているらしいぞ{1B}",
+   "jp_show": "東に行くと トコスの村だよ\\n でも あの村は 流砂で\\n ひどいことになっているらしいぞ",
+   "old_en": "Go east and you'll reach Tokos village.\\n But I hear that village has been\\n ruined by quicksand.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "58",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_529840030cef",
+   "class": "markerless-plain",
+   "jp": "突然{1A}光あふれる世界が\\n闇の世界へ…",
+   "jp_show": "突然 光あふれる世界が\\n闇の世界へ…",
+   "old_en": "Suddenly, a world overflowing with light\\nbecomes a world of darkness...",
+   "constraints": "max_slot=27",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "48",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27"
+   }
+  },
+  {
+   "unit_id": "u_b264f87f2e84",
+   "class": "dialogue",
+   "jp": "おいらの友達の{1A}＠Ｍは\\n{1A}モンビット族の大神官なんだぜ{1B}\\n{1A}ギールを倒しに{1A}出かけたんだ",
+   "jp_show": "おいらの友達の @Mは\\n モンビット族の大神官なんだぜ \\n ギールを倒しに 出かけたんだ",
+   "old_en": "My friend @M is the Great Priest\\n of the Monbit tribe, you know.\\n He set out to defeat Gheel.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "62",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "batch_id": "b126_bank_101",
+ "ok": true,
+ "units": {
+  "u_721ba61e380f": {
+   "faithful": "Star Knife\\nWhen equipped, attack power rises by [14][11] points.",
+   "final": "Star Knife\\nEquipping raises attack power by [14][11] points."
+  },
+  "u_ba55defb3847": {
+   "faithful": "Boomerang\\nWhen equipped, attack power rises by [14][14] points against both distant and close enemies.",
+   "final": "Boomerang\\nEquipping raises attack power by [14][14] points against both far and near enemies."
+  },
+  "u_9933dae2d0d4": {
+   "faithful": "Wood Bowgun\\nA projectile weapon effective against distant enemies.\\nAttack power rises by [15][10] points.",
+   "final": "Wood Bowgun\\nA projectile weapon good against far enemies.\\nAttack power rises by [15][10] points."
+  }
+ },
+ "bad": {}
+}

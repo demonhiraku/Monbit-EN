@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw034_b022_bank_016",
+ "fingerprint": "75a9ba3f490d88e8",
+ "units": {
+  "u_d3f332030eb0": {
+   "old": "My power is great and...\\nun... undefeated evil power.\\nAnd yet...\\n{1E}U... ggggh...\\nGuaaaah...\\n\\nDefeated the Evil Emperor Gheel.",
+   "new": "My power is great and...\\nun... undefeated evil power.\\nYet...\\n{1E}U... ggggh...\\nGuaaaah...\\n\\nDefeated Evil Emperor Gheel.",
+   "round": 1
+  },
+  "u_e12b0d66d017": {
+   "old": "Nuaaah!\\nIm... impossible!\\nFor Gheel to be...",
+   "new": "Nuaaah!\\nNo... no way!\\nGheel, of all...",
+   "round": 2
+  },
+  "u_9c6e9d23cdfc": {
+   "old": "Uwooooh!\\nThis is the power of Comet Gheel!\\nI have reached the pinnacle of strength!\\n{1E}Those who defy me,\\nI'll grind to dust!",
+   "new": "Uwooooh!\\nThis is Comet Gheel's power!\\nI've mastered all might!\\n{1E}Those who defy me,\\nI'll grind to dust!",
+   "round": 2
+  },
+  "u_ebf46a1ea686": {
+   "old": "Fufufufufu...\\nYou've fought well\\nto get this far, but...\\n{1E}In the end, that's all.\\nKnow that before my power\\nthere is no enemy.",
+   "new": "Fufufufufu...\\nYou fought well\\nto come this far, but...\\n{1E}That's all you get.\\nKnow no enemy stands\\nbefore my power.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,146 @@
+{
+ "batch_id": "r098_b098_bank_072",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; 鉄の弓 = Iron Bow (short: IronBW); 木のボーガン = Wood Bowgun (short: Wood Xbow); ブン = Bun; ムスク = Musk; ポロッサ = Porossa; トムス = Tomus; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_7595990e4075",
+   "class": "dialogue",
+   "jp": "よかったあ{1A}美しい海に戻って{1B}\\n{1A}きっと{1A}トムスの村の連中も\\n{1A}昔のように{1A}網を引いてるだろう{1B}",
+   "jp_show": "よかったあ 美しい海に戻って \\n きっと トムスの村の連中も\\n 昔のように 網を引いてるだろう",
+   "en": "Thank goodness, the sea is beautiful again.\\nThe folks in Tomus's village must be\\nhauling nets like in the old days."
+  },
+  {
+   "unit_id": "u_d43cc2d09d9b",
+   "class": "dialogue",
+   "jp": "海がこんなに{1A}汚れていては\\n{1A}トムスの村の連中{1A}困ってるだろう\\n{1A}あそこは{1A}漁師の村だからなあ…",
+   "jp_show": "海がこんなに 汚れていては\\n トムスの村の連中 困ってるだろう\\n あそこは 漁師の村だからなあ…",
+   "en": "The sea's so dirty that Tomus's village\\nmust be worried.\\nIt's a fishing village after all..."
+  },
+  {
+   "unit_id": "u_d5cbf317143c",
+   "class": "dialogue",
+   "jp": "私の夫は{1A}戦士でした…でも\\n{1A}ギールの部下の{1A}邪悪な者たちに…\\n{1A}ああ…なんてひどい…\\n{1E}私が{1A}男であれば\\n{1A}きっと{1A}かたきをうつのに…\\n{1A}ああ{1A}とっても{1A}くやしいわ{1B}",
+   "jp_show": "私の夫は 戦士でした…でも\\n ギールの部下の 邪悪な者たちに…\\n ああ…なんてひどい…\\n{1E}私が 男であれば\\n きっと かたきをうつのに…\\n ああ とっても くやしいわ",
+   "en": "My husband was a warrior... but the\\nevil ones under Gheel... Oh... how awful...\\n{1E}If only I were a man, I'd surely\\navenge him... Oh, it's so frustrating."
+  },
+  {
+   "unit_id": "u_f3b347d813e4",
+   "class": "dialogue",
+   "jp": "どう？{1A}私の耳飾り{1A}かわいい？\\n{1A}耳飾りを集めるの{1A}しゅみなのよ\\n{1A}そうそう{1A}あなたご存じ？\\n{1E}自分の心を伝える{1A}耳飾りのこと…\\n{1A}昔{1A}モンビット族がしていたらしいの\\n{1A}ほんとに{1A}あったのかしらねえ？",
+   "jp_show": "どう？ 私の耳飾り かわいい？\\n 耳飾りを集めるの しゅみなのよ\\n そうそう あなたご存じ？\\n{1E}自分の心を伝える 耳飾りのこと…\\n 昔 モンビット族がしていたらしいの\\n ほんとに あったのかしらねえ？",
+   "en": "Well? Are my earrings cute?\\nI collect them as a hobby.\\nOh yes, do you know?\\n{1E}Of earrings that show emotion...\\nI hear the Monbit once wore them.\\nDid they truly exist?"
+  },
+  {
+   "unit_id": "u_64f62cf50aca",
+   "class": "dialogue",
+   "jp": "海や島にはね{1A}昔っから\\n{1A}いろんな怪物が{1A}住みついてんだと\\n{1A}だからね{1A}海を渡る時はね",
+   "jp_show": "海や島にはね 昔っから\\n いろんな怪物が 住みついてんだと\\n だからね 海を渡る時はね",
+   "en": "The seas and islands have had all\\nsorts of monsters living there for ages.\\nSo when you cross the sea,"
+  },
+  {
+   "unit_id": "u_6a8a1f49ee0d",
+   "class": "dialogue",
+   "jp": "みんな{1A}モンビットさんに頼んで\\n{1A}ドラゴンに{1A}守ってもらいながら\\n{1A}島や大陸へ{1A}渡ったそうだよ{1B}",
+   "jp_show": "みんな モンビットさんに頼んで\\n ドラゴンに 守ってもらいながら\\n 島や大陸へ 渡ったそうだよ",
+   "en": "Everyone asked the Monbit, and crossed\\nto the islands and continents\\nwith dragons protecting them, they say."
+  },
+  {
+   "unit_id": "u_7eb38952389b",
+   "class": "dialogue",
+   "jp": "でもね{1A}時には{1A}ドラゴンでも\\n{1A}守りきれなくてね{1A}そうなると\\n{1A}みーんな全滅したんだってさ\\n{1E}海って{1A}こわいんだねえ{1B}",
+   "jp_show": "でもね 時には ドラゴンでも\\n 守りきれなくてね そうなると\\n みーんな全滅したんだってさ\\n{1E}海って こわいんだねえ",
+   "en": "But even dragons sometimes can't\\nprotect them, and then all die,\\nthey say.\\n{1E}The sea is scary."
+  },
+  {
+   "unit_id": "u_d48035d8a055",
+   "class": "dialogue",
+   "jp": "前に{1A}この家に住んでた人はね\\n{1A}ポロッサの町へ\\n{1A}ひっこしていったわ\\n{1E}なんでも{1A}商売を始めるとかで\\n{1A}洗い物屋をやるとか{1A}言ってたけど\\n{1A}元気で{1A}やってるのかしらねえ？",
+   "jp_show": "前に この家に住んでた人はね\\n ポロッサの町へ\\n ひっこしていったわ\\n{1E}なんでも 商売を始めるとかで\\n 洗い物屋をやるとか 言ってたけど\\n 元気で やってるのかしらねえ？",
+   "en": "The folks who lived here before\\nmoved to Porossa town.\\n{1E}They said they'd open a shop,\\na dishwashing one or so.\\nI wonder if they're doing well?"
+  },
+  {
+   "unit_id": "u_bed75e9504eb",
+   "class": "dialogue",
+   "jp": "村から{1A}南の方へ\\n{1A}海を渡って{1A}行くとね\\n{1A}ムスクの村が{1A}あるそうさ{1B}",
+   "jp_show": "村から 南の方へ\\n 海を渡って 行くとね\\n ムスクの村が あるそうさ",
+   "en": "If you go south from the village\\nand cross the sea,\\nthere's a village called Musk, they say."
+  },
+  {
+   "unit_id": "u_c0f57de5ae1a",
+   "class": "dialogue",
+   "jp": "その村には{1A}ブンさんていう\\n{1A}はかせが{1A}いるんだってさ{1B}\\n{1A}いったい{1A}何を研究してんだろうね",
+   "jp_show": "その村には ブンさんていう\\n はかせが いるんだってさ \\n いったい 何を研究してんだろうね",
+   "en": "A scholar named Bun lives there,\\nthey say. I wonder what\\nhe's researching.\\n"
+  },
+  {
+   "unit_id": "u_0327efbf7ff4",
+   "class": "dialogue",
+   "jp": "トムスの村の{1A}すぐ東に\\n{1A}ムスクの村が{1A}あるんですって{1B}\\n{1A}でも{1A}間に高い山があってね",
+   "jp_show": "トムスの村の すぐ東に\\n ムスクの村が あるんですって \\n でも 間に高い山があってね",
+   "en": "Just east of Tomus's village,\\nthere's a village called Musk, they say.\\nBut there's a tall mountain in between."
+  },
+  {
+   "unit_id": "u_d14e1eab1c7a",
+   "class": "dialogue",
+   "jp": "ムスクの村へ{1A}行くには\\n{1A}海を渡って行かないと\\n{1A}ならないそうなよ{1B}",
+   "jp_show": "ムスクの村へ 行くには\\n 海を渡って行かないと\\n ならないそうなよ",
+   "en": "To get to the village of Musk,\\nyou have to cross the sea,\\nthey say."
+  },
+  {
+   "unit_id": "u_8c73bf19dd0c",
+   "class": "dialogue",
+   "jp": "海には{1A}いろいろな島があるそうよ\\n{1A}怪物のいる{1A}島ばっかりなのかしら\\n{1A}いいえ…\\n{1E}きっと{1A}きれいなお姫さまの住む\\n{1A}美しい島だって{1A}あるかも…\\n{1A}あたし{1A}そう信じてるのよ{1B}",
+   "jp_show": "海には いろいろな島があるそうよ\\n 怪物のいる 島ばっかりなのかしら\\n いいえ…\\n{1E}きっと きれいなお姫さまの住む\\n 美しい島だって あるかも…\\n あたし そう信じてるのよ",
+   "en": "They say the sea has various islands.\\nAre they all monster islands?\\nNo...\\n{1E}Surely a lovely island where a princess\\nlives may exist...\\nI believe so."
+  },
+  {
+   "unit_id": "u_b4064d76637b",
+   "class": "markerless-plain",
+   "jp": "鉄の弓（てつのゆみ）\\n遠い敵に対して有効な{1A}飛び道具\\n攻撃力が{1A}·13··16·ポイントあがる",
+   "jp_show": "鉄の弓（てつのゆみ）\\n遠い敵に対して有効な 飛び道具\\n攻撃力が [13][16]ポイントあがる",
+   "en": "Iron Bow\\nRanged weapon for far foes.\\nAttack power +[13][16]."
+  },
+  {
+   "unit_id": "u_d205083490aa",
+   "class": "markerless-plain",
+   "jp": "木のボーガン（ぼーがん）\\n遠い敵に対して有効な{1A}飛び道具\\n攻撃力が{1A}·15··10·ポイントあがる",
+   "jp_show": "木のボーガン（ぼーがん）\\n遠い敵に対して有効な 飛び道具\\n攻撃力が [15][10]ポイントあがる",
+   "en": "Wood Bowgun\\nRanged weapon for far foes.\\nAttack power +[15][10]."
+  },
+  {
+   "unit_id": "u_8c3f64d9c5d3",
+   "class": "dialogue",
+   "jp": "どれかを売るか\\n{1A}捨ててから\\n{1A}また来てくださいね{1B}",
+   "jp_show": "どれかを売るか\\n 捨ててから\\n また来てくださいね",
+   "en": "Sell or discard one,\\nthen come back again."
+  },
+  {
+   "unit_id": "u_f50d0b8ae471",
+   "class": "dialogue",
+   "jp": "あんた{1A}もしも海を渡ってまで\\n{1A}旅をする気で{1A}いなさるんなら\\n{1A}悪いこたあ{1A}言わねえよ{1B}",
+   "jp_show": "あんた もしも海を渡ってまで\\n 旅をする気で いなさるんなら\\n 悪いこたあ 言わねえよ",
+   "en": "If you're really set on traveling\\nacross the sea, take my advice."
+  },
+  {
+   "unit_id": "u_e6ff3643bb1b",
+   "class": "dialogue",
+   "jp": "しっかり力を{1A}たくわえて\\n{1A}きっちり装備を{1A}ととのえて\\n{1A}それから考えなさいよ{1B}\\n{1E}悪がしこい{1A}化け物がいるからね{1B}\\n{1A}この辺の化け物は{1A}かわいいもんさ\\n{1A}妙な力を持つ奴は{1A}少ないからな",
+   "jp_show": "しっかり力を たくわえて\\n きっちり装備を ととのえて\\n それから考えなさいよ \\n{1E}悪がしこい 化け物がいるからね \\n この辺の化け物は かわいいもんさ\\n 妙な力を持つ奴は 少ないからな",
+   "en": "Build up your strength and ready your\\nequipment, then think about it.\\n{1E}Cunning monsters are out there.\\nThe ones here are tame.\\nFew have strange powers."
+  },
+  {
+   "unit_id": "u_07584fc93b73",
+   "class": "markerless-plain",
+   "jp": "なんと\\n階段を\\nみつけた",
+   "jp_show": "なんと\\n階段を\\nみつけた",
+   "en": "Wow!\\nFound\\nstairs."
+  },
+  {
+   "unit_id": "u_b6d852dc9b28",
+   "class": "record",
+   "jp": "＠·12·は\\n＠·11·を\\n手に入れた{1B}",
+   "jp_show": "@[12]は\\n@[11]を\\n手に入れた",
+   "en": "@[12]\\ngot\\n@[11]."
+  }
+ ]
+}

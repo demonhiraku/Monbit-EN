@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw051_b034_bank_030",
+ "fingerprint": "bbe527394de2783f",
+ "units": {
+  "u_734d5cbf9dff": {
+   "old": "Sorry, but you don't have enough\\n money to cast the Charm.\\n Will you come again?",
+   "new": "Sorry, but you lack the money\\n to cast the Charm.\\n Will you come again?",
+   "round": 1
+  },
+  "u_748ee31c4463": {
+   "old": "Then I'll cast the Charm of Revival\\n on @[10].",
+   "new": "Then I'll cast Revival's Charm\\n on @[10].",
+   "round": 1
+  },
+  "u_24a0d82cedff": {
+   "old": "The Charm of Saving has\\n certainly been cast.",
+   "new": "I've surely cast the\\n Charm of Saving.",
+   "round": 2
+  },
+  "u_9845293429fd": {
+   "old": "Hmm, the Charm of Saving\\n doesn't seem to work.",
+   "new": "Hmm, the Saving Charm\\n is no use.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw228_b132_bank_105",
+ "source_batch": "b132_bank_105",
+ "scene": "bank_105",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; カリアランド = Karialand; 邪王ブール = Buul; 邪帝ギール = Gheel; シーラミック = Sheeramic; フープの玉 = Hoop Gem; ムラサキ真珠 = Purple Pearl (short: PurPearl); ダオカン = Daokan; カプル = Kaple; ロールック = Rolook; タリア = Talia; トレーク = Trek; ポコ族 = Poko",
+ "fingerprint": "efc96ee16ff56a27",
+ "rows": [
+  {
+   "unit_id": "u_7875a7cd53fe",
+   "class": "dialogue",
+   "jp": "邪帝ギールは{1A}海や島にまで\\n{1A}邪悪の軍団を{1A}送ってるらしいぞ\\n{1A}シーラミックとかが頭らしいな{1B}",
+   "jp_show": "邪帝ギールは 海や島にまで\\n 邪悪の軍団を 送ってるらしいぞ\\n シーラミックとかが頭らしいな",
+   "old_en": "Evil Emperor Gheel seems to be sending\\nhis army of evil to seas and islands too.\\nSheeramic and the like seem to lead them.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "77",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b52706348fcf",
+   "class": "dialogue",
+   "jp": "遠くの海のどこかの{1A}ある島には\\n{1A}とても言葉には{1A}つくせない\\n{1A}すてきな島が{1A}あるんですってね\\n{1E}その島へ近づくと\\n{1A}どこからともなく{1A}とても美しい\\n{1A}歌声が{1A}聞こえてくるといいますわ",
+   "jp_show": "遠くの海のどこかの ある島には\\n とても言葉には つくせない\\n すてきな島が あるんですってね\\n{1E}その島へ近づくと\\n どこからともなく とても美しい\\n 歌声が 聞こえてくるといいますわ",
+   "old_en": "On some island somewhere in the distant sea,\\nthere's a wonderful island that words\\ncan't even describe, they say.\\n{1E}When you approach that island,\\nfrom somewhere or other, a very beautiful\\nsinging voice can be heard, they say.",
+   "constraints": "max_slot=104;lines<=6",
+   "fit": {
+    "src": "104",
+    "enc_bytes": "147",
+    "overflow_bytes": "43",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=104;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_ee632476f013",
+   "class": "dialogue",
+   "jp": "外は{1A}氷の世界で{1A}めちゃ寒いけど\\n{1A}ぼくらの穴ぽこの家の中は\\n{1A}とっても{1A}暖いんだよん",
+   "jp_show": "外は 氷の世界で めちゃ寒いけど\\n ぼくらの穴ぽこの家の中は\\n とっても 暖いんだよん",
+   "old_en": "Outside is a world of ice and it's super cold,\\nbut inside our hole-in-the-ground house\\nit's very warm!",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "70",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_36035fa2cdc1",
+   "class": "dialogue",
+   "jp": "どうしたわけか{1A}暖くなりましての\\n{1A}氷も溶けちまいましたんじゃ\\n{1A}おかげで{1A}風邪もなおりましたわい",
+   "jp_show": "どうしたわけか 暖くなりましての\\n 氷も溶けちまいましたんじゃ\\n おかげで 風邪もなおりましたわい",
+   "old_en": "Somehow or other it got warm,\\nand the ice melted away too.\\nThanks to that, my cold got better too.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "64",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4e0c439a12cb",
+   "class": "dialogue",
+   "jp": "おいら{1A}以前に{1A}海の島でな\\n{1A}フープの玉も持たずに{1A}旅に出てよ\\n{1A}家に帰えれねえっていう兵士をな\\n{1E}助けてやったことがあるでよ\\n{1A}兵士のくせに{1A}泣きべそかいててな\\n{1A}タリアの村の者だとか{1A}言ってたぜ",
+   "jp_show": "おいら 以前に 海の島でな\\n フープの玉も持たずに 旅に出てよ\\n 家に帰えれねえっていう兵士をな\\n{1E}助けてやったことがあるでよ\\n 兵士のくせに 泣きべそかいててな\\n タリアの村の者だとか 言ってたぜ",
+   "old_en": "I once helped a soldier on a sea island\\nwho set out on a journey without the Hoop Gem\\nand couldn't get back home.\\n{1E}He was a soldier, yet he was crying like a baby,\\nand he said he was from Talia village.",
+   "constraints": "max_slot=118;lines<=6",
+   "fit": {
+    "src": "118",
+    "enc_bytes": "129",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=118;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_43ffb5766485",
+   "class": "dialogue",
+   "jp": "東にある大陸は{1A}オースランドじゃ\\n{1A}南へ下ると{1A}大きな湾があってな\\n{1A}そこの島ではな……オッホン{1B}",
+   "jp_show": "東にある大陸は オースランドじゃ\\n 南へ下ると 大きな湾があってな\\n そこの島ではな……オッホン",
+   "old_en": "The continent to the east is Ausland.\\nGo south and there's a big bay,\\nand on the island there... ahem.",
+   "constraints": "max_slot=59;lines<=3",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "63",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59;jp_lines=3"
+   }
+  }
+ ]
+}

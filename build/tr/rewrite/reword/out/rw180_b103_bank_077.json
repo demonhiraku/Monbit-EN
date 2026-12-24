@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw180_b103_bank_077",
+ "fingerprint": "e804f0219f52991e",
+ "units": {
+  "u_12d4e0e39e42": {
+   "old": "Th-this is\\n my lifesaver!\\n \\n{1E}Thank you\\n for what you did then.\\n \\n{1E}My life was saved thanks to you.\\n \\n \\n{1E}I, Jinta,\\n will do my best to become\\n the world's greatest blacksmith.\\n{1E}You too,\\n please do your best\\n and fulfill your journey's purpose.",
+   "new": "Th-this is\\n my lifesaver!\\n \\n{1E}Thank you\\n for what you did then.\\n \\n{1E}You saved my life.\\n \\n \\n{1E}I, Jinta,\\n will strive to be\\n the world's greatest blacksmith.\\n{1E}You too,\\n please do your best\\n and fulfill your journey's purpose.",
+   "round": 1
+  },
+  "u_bece7101e5bf": {
+   "old": "Please come back later.\\n I will forge the sword\\n with my finest skill.",
+   "new": "Please come back later.\\n I will forge the sword\\n with my best skill.",
+   "round": 1
+  },
+  "u_c9319e9a58ac": {
+   "old": "Thank you very much.\\n \\n \\n{1E}I, Jinta the blacksmith,\\n will never forget your kindness\\n as long as I live.",
+   "new": "Thank you.\\n \\n \\n{1E}I, Jinta the smith,\\n will never forget your kindness\\n all my life.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

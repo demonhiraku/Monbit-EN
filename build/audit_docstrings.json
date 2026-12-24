@@ -1,0 +1,50 @@
+{
+  "checked": 132,
+  "problems": [
+    {
+      "file": "build/ask_one.py",
+      "kind": "MISLEADING",
+      "line_no": 1,
+      "current": "Ask ONE lane for the review: python build/ask_one.py gemini|nous|local",
+      "suggested": "Query one model lane with the brief in build/model_reviews/_brief.md and save its review.",
+      "evidence": "Line 2: BRIEF = open(f'{OUT}/_brief.md', encoding='utf-8').read() — reads _brief.md at module level; docstring doesn't mention this required file",
+      "unsure": false
+    },
+    {
+      "file": "build/markerless_enumerate.py",
+      "kind": "STALE",
+      "line_no": 1,
+      "current": "Enumerate MARKER-LESS text (no `0x1E`) from a live `.ggs` — the class the corpus cannot see.",
+      "suggested": "Enumerate MARKER-LESS text from a live `.ggs` or the pristine disc image (--scan-image).",
+      "evidence": "Lines 74-77: '--scan-image enumerates the whole class straight off the pristine track, no emulator needed' and 'The 1B 00 terminator collapses the old byte-shape scan... down to 805 distinct bodies / 9,826 occurrences' — docstring claims disc cannot be scanned but --scan-image mode does exactly that",
+      "unsure": false
+    },
+    {
+      "file": "build/boxscan.py",
+      "kind": "WRONG",
+      "line_no": 1,
+      "current": "Scan screenshots for a Japanese-style message box: a long horizontal border run.",
+      "suggested": "Scan screenshots for a Japanese-style message box by detecting long horizontal ink runs at the border row.",
+      "evidence": "Lines 28-33: scan() calls read_png(path)[:3] but read_png returns 4 values (w, h, ch, rows); function returns (w, h) without doing any box scanning; main() reimplements the scan logic instead of using scan()",
+      "unsure": false
+    },
+    {
+      "file": "build/build_probe_wram_le.py",
+      "kind": "WRONG",
+      "line_no": 1,
+      "current": "Probe: WRAM-LE-pointer scan on battle_attack_drawn_jp.ggs vs q129_verdicts heads.",
+      "suggested": "Load a GGS state, extract WRAM/CDRAM, find marker-less bodies in the pristine image, search for them in CDRAM, and report loaded copies with pointer offsets.",
+      "evidence": "Line 1 only has shebang + one-line docstring; code (lines 7-50) loads GGS state, extracts WRAM/CDRAM via ggs_state.fields, builds marker-less bodies from pristine image via markerless_enumerate.image_bodies, searches each body in CDRAM, dedupes by (base,len), and prints loaded ranges — docstring describes only a tiny fraction of the actual multi-step analysis",
+      "unsure": false
+    },
+    {
+      "file": "build/jp_left_scan.py",
+      "kind": "MISLEADING",
+      "line_no": 1,
+      "current": "Scan the BUILT PC Engine CD Track 2 image for leftover Japanese (Shift-JIS) text.",
+      "suggested": "Scan the built Track 2 image for leftover Japanese using consecutive SJIS pair runs as the signal.",
+      "evidence": "Lines 10-13: 'Background: this track is a hybrid-encoding script bank (see build/decode.py): hiragana/katakana are single bytes, kanji are Shift-JIS 2-byte pairs.' but code (lines 25-35) implements its own is_lead/is_trail/is_jp functions without importing build/decode.py; also uses t2_en_dte.bin not t2_en_dte_rec.bin",
+      "unsure": false
+    }
+  ]
+}

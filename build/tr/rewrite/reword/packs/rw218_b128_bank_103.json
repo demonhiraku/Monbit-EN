@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw218_b128_bank_103",
+ "source_batch": "b128_bank_103",
+ "scene": "bank_103",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪王ブール = Buul; シーラミック = Sheeramic; アイスボンバ = Ice Bomber (short: IceBomb); ダオカン = Daokan; マランゼ = Maranze; トレーク = Trek; モンビット族 = Monbit; トスク族 = Tosk",
+ "fingerprint": "7ab2955688c923b4",
+ "rows": [
+  {
+   "unit_id": "u_f52ee2984834",
+   "class": "markerless-plain",
+   "jp": "ぉロケはチ{1A}？ぁ",
+   "jp_show": "ぉロケはチ ？ぁ",
+   "old_en": "Location: Chi? Ah.",
+   "constraints": "max_slot=8",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "15",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "123",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8"
+   }
+  },
+  {
+   "unit_id": "u_4263dfeb2bde",
+   "class": "dialogue",
+   "jp": "やっほー{1B}{1A}ごらんよ{1B}\\n{1A}この前までは{1A}氷の大陸だったけど\\n{1A}うそみたいに{1A}暖かくなったぜ{1B}",
+   "jp_show": "やっほー ごらんよ \\n この前までは 氷の大陸だったけど\\n うそみたいに 暖かくなったぜ",
+   "old_en": "Hey there, look! \\n This was the ice continent before, but\\n now it's warm like a lie!",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "54",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_dadc5e0e1c8d",
+   "class": "dialogue",
+   "jp": "うーっ{1A}ブルブルブル\\n{1A}寒いねえ{1A}よく来たねえ{1A}ここは\\n{1A}トレークの村って{1A}いうんだよ",
+   "jp_show": "うーっ ブルブルブル\\n 寒いねえ よく来たねえ ここは\\n トレークの村って いうんだよ",
+   "old_en": "Brrr... shiver shiver shiver\\n It's cold, huh? Welcome, welcome. This place\\n is called Trek Village.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "64",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_57d0dc0fca1a",
+   "class": "dialogue",
+   "jp": "こんにちは{1B}{1A}ここはトレークの村\\n{1A}私たちは{1A}トスク族っていうのよ\\n{1A}大きな岩のおうちに{1A}住んでるのよ",
+   "jp_show": "こんにちは ここはトレークの村\\n 私たちは トスク族っていうのよ\\n 大きな岩のおうちに 住んでるのよ",
+   "old_en": "Hello. This is Trek Village.\\n We're called the Tosk tribe.\\n We live in houses made of big rocks.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "62",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e7d38f6bc0a1",
+   "class": "dialogue",
+   "jp": "クション{1B}{1A}ごめんなさい\\n{1A}私たち{1A}トスク族っていうのよ\\n{1A}大きな岩のおうちに{1A}住んでるのよ",
+   "jp_show": "クション ごめんなさい\\n 私たち トスク族っていうのよ\\n 大きな岩のおうちに 住んでるのよ",
+   "old_en": "Shoo! Sorry about that.\\n We're called the Tosk tribe.\\n We live in houses made of big rocks.",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "59",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bb470dcc29d3",
+   "class": "dialogue",
+   "jp": "前に{1A}ダオカンさんが\\n{1A}氷山を砕こうと{1A}苦労してたのが\\n{1A}ウソみたいに{1A}氷が溶けちまったよ",
+   "jp_show": "前に ダオカンさんが\\n 氷山を砕こうと 苦労してたのが\\n ウソみたいに 氷が溶けちまったよ",
+   "old_en": "Daokan used to struggle\\n to smash the iceberg, but now\\n the ice has melted like it was a lie.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "60",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_07b738fa93fe",
+   "class": "dialogue",
+   "jp": "そこの家に住む{1A}ダオカンさんはな\\n{1A}氷山を砕いて{1A}内陸への道を\\n{1A}開こうと努力してる{1A}えらい人だよ",
+   "jp_show": "そこの家に住む ダオカンさんはな\\n 氷山を砕いて 内陸への道を\\n 開こうと努力してる えらい人だよ",
+   "old_en": "Daokan, who lives in that house,\\n is a great man working hard to smash the iceberg\\n and open the way inland.",
+   "constraints": "max_slot=61;lines<=3",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "65",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c632181d2aab",
+   "class": "dialogue",
+   "jp": "えいっ{1B}{1A}やあ{1B}{1A}とおっ{1B}\\n{1A}やいやい{1A}のんきに旅などせんで\\n{1A}剣のけいこでも{1A}した方がいいぞ{1B}",
+   "jp_show": "えいっ やあ とおっ \\n やいやい のんきに旅などせんで\\n 剣のけいこでも した方がいいぞ",
+   "old_en": "Ei! Yah! Toh! \\n Hey, hey, don't go on a carefree trip.\\n You'd better practice your sword!",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "65",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  }
+ ]
+}

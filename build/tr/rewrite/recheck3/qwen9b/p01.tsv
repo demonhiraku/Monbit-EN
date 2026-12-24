@@ -1,0 +1,146 @@
+1	Zo[10]	OK
+2	Waka-chan	OK
+3	Uri-chan	OK
+4	Oka-chan	OK
+5	Naga-chan	OK
+6	San-chan	OK
+7	Yon-chan	OK
+8	Gon-chan	OK
+9	To flee.	OK
+10	Toby.	OK
+11	Tomohon.	OK
+12	The hero's old woman.	OK
+13	Bite.	OK
+14	Attack power.	OK
+15	Defense power.	OK
+16	Natural speed / Swiftness.	OK
+17	Seal Ring	OK
+18	Yua's seal	OK
+19	Karia's seal	OK
+20	Shia's seal	OK
+21	Ameri's seal	OK
+22	Aus's seal	OK
+23	Message	OK
+24	World Map	OK
+25	Great, customer! Congratulations! Then, in exchange for the race ticket, we will give you a winning ticket!	MISSING	high	The English omits the specific action of giving a 'Winning Ticket' in exchange for the 'Race Ticket'. It only says 'Congratulations'.	You did it, sir! Congratulations! Here is your Winning Ticket in exchange for the Race Ticket!
+26	Now, I have one request: please open it quickly for me. Hehehe, I'm so happy...	MISSING	low	The English misses the speaker's emotional reaction ('Hehehe, I'm so happy') and the specific request to 'open it' (implied context of the ticket).	Now, one favor, please. Quickly open it for me. Hehehe, I'm so happy...
+27	This is our Tosk village, and it is called Dale. On the peninsula to the southeast, there is the village of Tara, which is larger than this one. It is said that the grandson of the hero's grandmother from Maranze village lives there.	MISSING	high	The English misses the specific detail about the person living in Tara: 'the grandson of the hero's grandmother from Maranze village'.	This is our Tosk village, called Dale. To the southeast on the peninsula is the larger village of Tara. It is said the grandson of the hero's grandmother from Maranze lives there.
+28	Ah, I am Daokan... Indeed, I worked hard to smash the iceberg and make a path. But the iceberg is very thick, and my hands get numb with cold. Lately I've given up. Just east of the village, deep in the bay, there's an iceberg I smashed and made a little thinner... but oh dear. I simply can't do any more than this. Unless I used Ice Bomber, that is... but I doubt such a thing can be found.	WRONG	high	The English says 'Just west' while the Japanese says 'east' (東). This is a directional error.	Ah, I'm Daokan... Indeed, I worked hard to smash the iceberg and make a path. But the iceberg is very thick, and my hands get numb with cold. Lately I've given up. Just east of the village, deep in the bay, there's an iceberg I smashed and made a little thinner... but oh dear. I simply can't do any more than this. Unless I used Ice Bomber, that is... but I doubt such a thing can be found.
+29	Roam a nightmare world that never wakes up!	WRONG	high	The English says 'you'll always wake from', implying the nightmare ends. The Japanese says '覚めることのない' (that never wakes/awakens), implying the nightmare is eternal.	Roam a nightmare world that never wakes up!
+30	Koma Fortress rampages about; monsters live in the south cave. What will become of this country?	WRONG	high	The English says 'north cave' while the Japanese says 'south cave' (南の洞くつ). This is a directional error.	Koma Fortress rampages about; monsters live in the south cave. What will become of this country?
+31	They say the town of Torpono was saved! Rumor has it a traveling boy defeated the evil one. Isn't that amazing? You too, do your best!	MISSING	low	The English omits the final sentence: 'You too, do your best!' (あなたも ガンバリなさい).	They say the town of Torpono was saved! Rumor has it a traveling boy defeated the evil one. Isn't that amazing? You too, do your best!
+32	Phew... when it's this cold, *cough* it's hard on an old body like mine. Not long ago, it wasn't like this... Cough, cough. If you go south along the coast, there's a village called Trek. Before, you could get there from inland, though.	WRONG	high	The English says 'go north' while the Japanese says 'south' (南へ). This is a directional error.	Phew... when it's this cold, *cough* it's hard on an old body like mine. Not long ago, it wasn't like this... Cough, cough. If you go south along the coast, there's a village called Trek. Before, you could get there from inland, though.
+33	[@10] has become strong/powerful.	WRONG	high	The Japanese says the character has gained strength or power ('chikaratsukita'), while the English says they have fallen. This is an opposite meaning.	[@10] has grown strong.
+34	[@M] used Thought Wave.	OK
+35	[@Q] used Thought Wave.	OK
+36	However... [I] could feel nothing.	OK
+37	Cannot ride here.	OK
+38	[@D] descended.	OK
+39	Now, cannot fly.	OK
+40	Cannot land here.	OK
+41	@[10] could not hand over @[11] to @[12]	OK
+42	@[10] handed over @[11] to @[12]	OK
+43	@[12] took @[11] out of @[10]'s tool bag	OK
+44	@[10] put @[11] into @[12]'s tool bag	OK
+45	@[12] put @[11] into the tool bag	OK
+46	@[12]'s tool bag is full, so one cannot hold any more tools	OK
+47	Could not discard @[11]	OK
+48	Now, one cannot equip it	OK
+49	What a surprise, @[11] had a curse placed on it.	OK
+50	It cannot be seen now.	OK
+51	The tool bag is full. Shall I throw away something?	OK
+52	May I throw away @[11]?	WRONG	high	The Japanese is a question asking for permission ('May I...?'), whereas the English is a direct command/question to the player ('Throw away...?'). The agency is reversed.	Throw away @[11]?
+53	@[11] was put in @[10]'s tool bag.	WRONG	high	The Japanese describes a completed action ('was put'), while the English is an imperative command ('Put'). The Japanese sounds like a confirmation of what just happened; the English sounds like an instruction for what to do next.	Put @[11] in @[10]'s item bag.
+54	This is the Music Room. Shall we change the data?	OK
+55	It will change to Music @[10].	OK
+56	EFFECT NO. @[11]	OK
+57	Music number @[11]	OK
+58	@M is sealed by magic	OK
+59	There is no one to revive [them]	OK
+60	MP is not enough	OK
+61	@[10] used @[11]'s magic	OK
+62	However... it had no meaning / was useless	OK
+63	@[10] was revived	OK
+64	That cannot be used here	OK
+65	@[10] read @[11].	OK
+66	@[10] used @[11].	OK
+67	Lord @M! Please save me! I am held captive on the island located to the east of Alma village... Hurry!	OK
+68	Hee hee! Lord @M, you don't need to do that. I am right here beside you!	OK
+69	@D's condition improved and he stopped crying.	OK
+70	Is dividing the fruit like this okay?	OK
+71	@D learned Melzod's magic.	OK
+72	@D learned Simabu's magic.	OK
+73	Please swing @[11] around.	WRONG	high	The Japanese says 'swing around' (furiwakete), implying a physical action like swinging a weapon or tool. The English says 'divide', which changes the meaning entirely from an action to a separation.	Please swing @[11] around.
+74	@[12] has revived.	OK
+75	An Ice Tent appeared!	OK
+76	What a surprise! @[10] hit their head, and due to the shock, they forgot how to use it.	WRONG	high	The Japanese starts with 'Nanto!' (What a surprise!/Amazing!), whereas the English says 'Oh no!', which implies a negative outcome or mistake. The Japanese is neutral/exclamatory; the English is negative.	What a surprise! @[10] hit their head and from the shock forgot how to use it.
+77	It cannot be used now!	OK
+78	It cannot be seen here.	OK
+79	You have not obtained the Monbit Ring.	OK
+80	@M used the Monbit seal.	OK
+81	However, nothing happened.	OK
+82	Now, by the power of Aus's seal, @D evolved into a Sky Dragon! @D grew wings! @D was able to fly in the sky carrying @M and @Q! @D's wounds healed! Power surged through @D's body!	OK
+83	Learned @[11] magic.	OK
+84	Aura, shall I summon the Shadow Warrior?	OK
+85	Aura, the Shadow Warrior has been summoned!	OK
+86	There is not enough Aura to call it out.	OK
+87	<@[10]> MP cost @[11]. Magic that restores [13][10] HP for [11] people.	OK
+88	<@[10]> MP cost @[11]. Magic that restores [19][10] HP for [11] people.	OK
+89	Consume MP @[11]. A magic that fully restores the HP of [11] people.	OK
+90	Consume MP @[11]. A magic of @[12] Aurora that deals about [16][15] points of damage to enemies in a single row.	OK
+91	Consume MP @[11]. A magic of @[12] Aurora that deals about [19][10] points of damage to enemies in a single row.	OK
+92	Consume MP @[11]. A magic of @[12] Aurora that deals about [11][17][10] points of damage to enemies in a single row.	OK
+93	Consume MP @[11]. A magic that lowers the defense of enemies in a single row to half.	OK
+94	Consume MP @[11]. A magic that allows the entire party to escape outside in an instant from inside a tower or the depths of a cave.	OK
+95	Consume MP @[11]. A magic that restores [11][18][10] points of HP to [11] people.	OK
+96	Consume MP @[11]. A magic that restores [12][10][10] points of HP to all party members.	OK
+97	Spell that fully restores the HP of all party members, consuming MP @[11].	OK
+98	Spell that revives fallen party members by restoring half their HP, consuming MP @[11].	OK
+99	Spell that revives fallen party members by fully restoring their HP, consuming MP @[11].	OK
+100	Spell that erases the effects of magic and abilities cast on enemies, consuming MP @[11].	OK
+101	Spell that removes poison from a poisoned body and cures it, consuming MP @[11].	OK
+102	Spell that steals an enemy's HP and allows you to restore your own HP by that amount, consuming MP @[11].	OK
+103	Spell that shares up to half of your own MP with a party member, consuming MP @[11].	OK
+104	Spell that steals an enemy's MP and allows you to restore your own MP by that amount, consuming MP @[11].	OK
+105	Spell that seals away all the magical power possessed by enemies who use magic.	OK
+106	Sure-kill magic that can definitely defeat [11] enemies, but it seems there are enemies it doesn't work on.	OK
+107	Spell that raises the defense power of all allies by [12] times during the battle.	OK
+108	Spell that causes an @[12] atmospheric blast dealing about [11][11][10] points of damage to all enemies.	OK
+109	Spell that causes an @[12] atmospheric blast dealing about [11][16][10] points of damage to all enemies.	OK
+110	Spell that blinds enemies, causing them to make mistakes in their attacks.	OK
+111	Spell that deals about [13][10][10] points of @[12] fireball damage to [11] enemies.	OK
+112	Spell that deals about [13][16][10] points of @[12] fireball damage to [11] enemies.	OK
+113	Consume MP @[11]; cast @[12] fireball magic on @[11] enemies, dealing about [14][10][10] points of damage.	OK
+114	Consume MP @[11]; cast @[12] fire magic on all enemies, dealing about [11][10][10] points of damage.	OK
+115	Consume MP @[11]; cast @[12] fire magic on all enemies, dealing about [11][13][15] points of damage.	OK
+116	Consume MP @[11]; cast @[12] fire magic on all enemies, dealing about [11][18][10] points of damage.	OK
+117	Consume MP @[11]; cast @[12] ultrasound magic on distant enemies, dealing about [18][10] points of damage.	OK
+118	Consume MP @[11]; a magic that puts enemies to sleep, and while the effect lasts, seals all their actions.	OK
+119	Consume MP @[11]; a magic that causes confusion among enemies, triggering them to fight each other.	OK
+120	Consume MP @[11]; a magic that causes cracks in the earth, sealing nearby enemies deep underground.	OK
+121	Name: @[10]. MP cost: @[11]. A magic of falling lightning to all enemies, dealing about @[12] points of @[13][15].	OK
+122	Name: @[10]. MP cost: @[11]. A magic of falling lightning to all enemies, dealing about @[12] points of @[13][16][15].	OK
+123	Name: @[10]. MP cost: @[11]. A magic of falling lightning to all enemies, dealing about @[12] points of @[13][10][10].	OK
+124	Name: @[10]. MP cost: @[11]. A magic of a tornado to all enemies, dealing about @[12] points of @[12][10][10].	OK
+125	Name: @[10]. MP cost: @[11]. A magic of ultimate great calamity to all enemies, dealing about @[12] points of @[15][10][10].	OK
+126	Name: @[10]. MP cost: @[11]. A magic of ultrasound to distant enemies, dealing about @[12] points of @[16][10].	OK
+127	Deals damage.	OK
+128	Dewgrass (@[10]: light dewgrass). A sacred grass that releases all its stored sunlight at once.	MISSING	high	The Japanese says '@[10](light dewgrass)', while the English says 'Dewgrass'. The Japanese includes the name 'light dewgrass' in parentheses, which the English omits. The Japanese says 'releases all its stored sunlight at once', while the English says 'releases all its stored sunlight at once'. The difference is the omission of the specific name 'light dewgrass' in the English.	Dewgrass (@[10]: light dewgrass). A sacred grass that releases all its stored sunlight at once.
+129	A strange glowing moss that is said to be able to evolve living things.	OK
+130	A strange dice that deals damage to enemies equal to the number of dice rolls showing the [12] side.	WRONG	high	The English says 'product of [12] dice rolls', implying multiplication of multiple rolls. The Japanese says 'number of dice rolls showing the [12] side' (count of successes), which is a different mechanic.	Magic Dice Mysterious dice. Damage equals the number of dice rolls showing [12].
+131	A letter left by the father, who is the Great Priest of the Monbit tribe, to his son.	OK
+132	A handy herb that can eliminate all poison from within the body.	OK
+133	A rare animal that women like to keep as a pet because it is cute.	OK
+134	A medicinal moss that restores [12][15] HP when used on a wounded body.	OK
+135	A medicinal moss that restores [17][10] HP when used on a wounded body.	OK
+136	Pollen that will surely wake anyone, no matter how deeply they are sleeping.	OK
+137	Mud Golem: A magic doll made of red clay that takes a magic attack in place of your own body.	OK
+138	Revival Sand: Magic sand that allows you to revive a comrade who has died unfortunately in a perfect body.	OK
+139	Wood Golem: A magic doll made of hard wood that takes an attack in place of your own body.	OK
+140	Burst Shroom: When thrown at the evil army, it bursts and deals damage.	OK
+141	Strong against ice-type attack magic.	OK
+142	[14] MP recovers a little.	OK
+143	[14] Fire comes out.	OK
+144	[14] HP recovers.	OK
+145	Everyone's HP will be restored.	OK
+146	When equipped, attack power will rise by @[11] points.	OK

@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw206_b121_bank_097",
+ "source_batch": "b121_bank_097",
+ "scene": "bank_097",
+ "names": "フープの玉 = Hoop Gem; ムラサキ真珠 = Purple Pearl (short: PurPearl); 白いリボン = White Ribbon (short: Ribbon); 翼のドレス = Winged Dress (short: Wing); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "0554397874d2ea75",
+ "rows": [
+  {
+   "unit_id": "u_008b715e2dd9",
+   "class": "dialogue",
+   "jp": "わしの息子も{1A}孫もな\\n{1A}邪悪の者らに{1A}戦いを挑んだんじゃ\\n{1A}敗れたとはいえ{1A}わしの誇りじゃ",
+   "jp_show": "わしの息子も 孫もな\\n 邪悪の者らに 戦いを挑んだんじゃ\\n 敗れたとはいえ わしの誇りじゃ",
+   "old_en": "My son and grandson both took on the evil ones.\\nThey were defeated, but I am proud of them.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "60",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3ddcba29b87a",
+   "class": "dialogue",
+   "jp": "海にある島々には{1A}昔から\\n{1A}狂暴な怪物が{1A}住んでいるとか\\n{1A}旅をするなら{1A}注意しなさいな",
+   "jp_show": "海にある島々には 昔から\\n 狂暴な怪物が 住んでいるとか\\n 旅をするなら 注意しなさいな",
+   "old_en": "They say ferocious monsters have lived on the sea's islands since long ago.\\nIf you travel, do be careful.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "69",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b24b29675948",
+   "class": "dialogue",
+   "jp": "旅の方なら{1A}聞いたことあるかしら\\n{1A}どこかに{1A}とても美しい町のある\\n{1A}島があるという{1A}お話を{1B}",
+   "jp_show": "旅の方なら 聞いたことあるかしら\\n どこかに とても美しい町のある\\n 島があるという お話を",
+   "old_en": "As a traveler, have you heard the tale of an island somewhere with a very beautiful town?",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "55",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6cfc9febb16f",
+   "class": "dialogue",
+   "jp": "その町の人々は{1A}とても親切で\\n{1A}みな{1A}帰ることを忘れ\\n{1A}住みついてしまうそうよ{1B}",
+   "jp_show": "その町の人々は とても親切で\\n みな 帰ることを忘れ\\n 住みついてしまうそうよ",
+   "old_en": "The people there are so kind, they all forget to go home and settle down, they say.",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "53",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_cd143224259a",
+   "class": "record",
+   "jp": "お客さま{1A}海へ出られるのでしたら\\n{1A}いろいろ{1A}買って用意しなさいな\\n{1A}海は広くて{1A}たいへんですよ{1B}",
+   "jp_show": "お客さま 海へ出られるのでしたら\\n いろいろ 買って用意しなさいな\\n 海は広くて たいへんですよ",
+   "old_en": "Dear guest, if you are heading out to sea, buy all sorts of things and prepare.\\nThe sea is vast and hard going.",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "70",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  },
+  {
+   "unit_id": "u_77fb60d48677",
+   "class": "dialogue",
+   "jp": "なんなら\\n{1A}フープの玉だけでも\\n{1A}お持ちになりなさいな{1B}",
+   "jp_show": "なんなら\\n フープの玉だけでも\\n お持ちになりなさいな",
+   "old_en": "If you like, at least take the Hoop Gem with you.",
+   "constraints": "max_slot=30;lines<=1",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "32",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=30;jp_lines=1"
+   }
+  }
+ ]
+}

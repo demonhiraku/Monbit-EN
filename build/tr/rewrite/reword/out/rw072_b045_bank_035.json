@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw072_b045_bank_035",
+ "fingerprint": "6c6acf08494d9ff1",
+ "units": {
+  "u_ccf1503f22dc": {
+   "old": "They say there's a lotus pond in the northern forest.\\n I'd love to go play there too.",
+   "new": "A lotus pond is in the northern forest, I hear.\\n I'd love to go play there too.",
+   "round": 1
+  },
+  "u_bf71004f29d8": {
+   "old": "That old fishing grandpa is in a great mood today,\\n maybe because the light is back.",
+   "new": "That fishing grandpa is in a great mood today,\\n maybe since the light is back.",
+   "round": 1
+  },
+  "u_cddf321d1273": {
+   "old": "Go straight north through the undersea tunnel,\\n and you'll reach Karialand.",
+   "new": "Head straight north through the undersea tunnel\\n to reach Karialand.",
+   "round": 1
+  },
+  "u_9195fdd8cc30": {
+   "old": "A traveler asked me too, but for Evolution Moss,\\n maybe the old man who knows everything knows.",
+   "new": "A traveler asked me too, but for Evolution Moss,\\n maybe the wise old man knows.",
+   "round": 1
+  },
+  "u_d16a4ddd3847": {
+   "old": "How about it? Pretty grand, huh?\\n [13] floors up and [11] floors down!",
+   "new": "Pretty grand, isn't it?\\n [13] floors up and [11] down!",
+   "round": 1
+  },
+  "u_932d5fa4fedd": {
+   "old": "I hear the spinning-top fortress that Evil King Ero controls\\n is rampaging all over the place.",
+   "new": "I hear Evil King Ero's\\nKoma Fortress is\\nrampaging everywhere.",
+   "round": "fix"
+  },
+  "u_bc84d4839bf1": {
+   "old": "I came from Doyle village.\\n Doyle village has been rebuilt like this town,\\n and more people live there now.",
+   "new": "I'm from Doyle village.\\n Like this town, it was rebuilt,\\n and now has more people.",
+   "round": 2
+  },
+  "u_de64e281fbbe": {
+   "old": "Being able to bathe in the hot spring without worry\\n is a fine thing, isn't it~",
+   "new": "Nice to soak in the spring\\n carefree, isn't it~",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw278_b161_bank_118",
+ "fingerprint": "02343acc45b2daff",
+ "units": {
+  "u_7ba1838e0ec2": {
+   "old": "@[10] received @[11]\\nand put it in @[12]'s item bag.",
+   "new": "@[10] received @[11]\\nand placed it in @[12]'s bag.",
+   "round": 1
+  },
+  "u_634b556621ef": {
+   "old": "I hear Reims Village is west of the shrine.\\n{1E}They say the men all went off to fight, so only women are left. How sad.",
+   "new": "I hear Reims Village is west of the shrine.\\n{1E}They say the men went off to fight, leaving only women. How sad.",
+   "round": 1
+  },
+  "u_4ab80d2fef07": {
+   "old": "Reims Village must be relieved. The rumor is Evil King Bing has been defeated.",
+   "new": "Reims Village must be relieved. Rumor says Evil King Bing was defeated.",
+   "round": 1
+  },
+  "u_063ccfd869b9": {
+   "old": "I hear Gheel has a subordinate named Evil King Bing, but probably...\\n{1E}Isn't Bing the one in the castle near Reims Village?\\n{1E}They say the Evil King is secretly holding Aus's seal.",
+   "new": "I hear Gheel has a subordinate, Evil King Bing, but probably...\\n{1E}Isn't Bing the one in the castle by Reims Village?\\n{1E}They say the Evil King is hiding Aus's seal.",
+   "round": 1
+  },
+  "u_47edb0503fd7": {
+   "old": "How do you like it? This town song composed by Hanakashi. It praises @M.",
+   "new": "How do you like it? A town song by Hanakashi, praising @M.",
+   "round": 1
+  },
+  "u_90adb597f03b": {
+   "old": "Oh dear! And you could have gotten the cute little Pupu...\\n{1E}It can't be helped. I won't give it to anyone else, so come back later.",
+   "new": "Oh dear! You could have had cute Pupu...\\n{1E}Can't be helped. I won't give it to anyone else, so come back later.",
+   "round": 2
+  },
+  "u_647d4ab9cc67": {
+   "old": "Pupu, pupe.\\nPuuun.",
+   "new": "Pupu pe\\nPuun",
+   "round": 2
+  },
+  "u_d70f66929acd": {
+   "old": "I hear Gasta Village has lots and lots of pigs, for some reason.",
+   "new": "I hear Gasta Village\\nis pig-packed,\\noddly.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

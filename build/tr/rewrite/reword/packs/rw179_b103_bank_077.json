@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw179_b103_bank_077",
+ "source_batch": "b103_bank_077",
+ "scene": "bank_077",
+ "names": "ジンタ = Jinta",
+ "fingerprint": "93a9dcf7aa4f9375",
+ "rows": [
+  {
+   "unit_id": "u_6002aa2d307e",
+   "class": "dialogue",
+   "jp": "この{1A}かじやのジンタ\\n{1A}一生{1A}あなたさまの\\n{1A}ご恩は{1A}忘れません{1B}",
+   "jp_show": "この かじやのジンタ\\n 一生 あなたさまの\\n ご恩は 忘れません",
+   "old_en": "I, Jinta the blacksmith,\\n will never forget your kindness\\n as long as I live.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "50",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fbf86e35e000",
+   "class": "dialogue",
+   "jp": "うっ{1B}{1A}ううう…\\n{1A}こ{1A}これも\\n{1A}気に入っては{1A}いただけませんか",
+   "jp_show": "うっ ううう…\\n こ これも\\n 気に入っては いただけませんか",
+   "old_en": "Ugh, ugh...\\n W-would you not\\n take a liking to this one either?",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "39",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e992c0c7d7d9",
+   "class": "dialogue",
+   "jp": "申しわけありません\\n{1A}このジンタ{1A}未熟者ゆえ\\n{1A}これ以上の物は{1A}作れませぬ\\n{1E}何か{1A}お礼をと\\n{1A}思いましたのに…\\n{1A}誠に{1A}恥かしいことです\\n{1E}この上は{1A}ジンタにできますことは\\n{1A}あなたさまの\\n{1A}旅のご無事を{1A}祈るだけです\\n{1E}この{1A}かじやのジンタ\\n{1A}一生{1A}あなたさまの\\n{1A}ご恩は{1A}忘れません{1B}",
+   "jp_show": "申しわけありません\\n このジンタ 未熟者ゆえ\\n これ以上の物は 作れませぬ\\n{1E}何か お礼をと\\n 思いましたのに…\\n 誠に 恥かしいことです\\n{1E}この上は ジンタにできますことは\\n あなたさまの\\n 旅のご無事を 祈るだけです\\n{1E}この かじやのジンタ\\n 一生 あなたさまの\\n ご恩は 忘れません",
+   "old_en": "I am sorry.\\n Jinta is still unskilled,\\n so I cannot make anything better.\\n{1E}I wanted to give you\\n something as thanks...\\n It is truly shameful.\\n{1E}Now all Jinta can do\\n is pray for your\\n safe journey.\\n{1E}I, Jinta the blacksmith,\\n will never forget your kindness\\n as long as I live.",
+   "constraints": "max_slot=168;lines<=1",
+   "fit": {
+    "src": "168",
+    "enc_bytes": "177",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=168;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_99e7a8ab6278",
+   "class": "dialogue",
+   "jp": "では{1A}すいませんが\\n{1A}ちょいと{1A}そのまま\\n{1A}お待ちください{1B}",
+   "jp_show": "では すいませんが\\n ちょいと そのまま\\n お待ちください",
+   "old_en": "Then, I'm sorry, but\\n please wait right there\\n for just a moment.",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "39",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f53aeb6bb493",
+   "class": "dialogue",
+   "jp": "また{1A}後できて下さい\\n{1A}最高の技をもって\\n{1A}剣を鍛えておきましょう{1B}\\n{1E}では{1A}さっそく\\n{1A}とりかかりたいと{1A}思います\\n{1A}失礼します",
+   "jp_show": "また 後できて下さい\\n 最高の技をもって\\n 剣を鍛えておきましょう \\n{1E}では さっそく\\n とりかかりたいと 思います\\n 失礼します",
+   "old_en": "Please come back later.\\n I will forge the sword\\n with my finest skill.\\n{1E}Now then, I would like\\n to get started at once.\\n Excuse me.",
+   "constraints": "max_slot=75;lines<=1",
+   "fit": {
+    "src": "75",
+    "enc_bytes": "81",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=75;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_412cc4fcd85e",
+   "class": "dialogue",
+   "jp": "それでは{1A}さっそく\\n{1A}修行に{1A}はげみたいと思います\\n{1A}これにて{1A}失礼いたします",
+   "jp_show": "それでは さっそく\\n 修行に はげみたいと思います\\n これにて 失礼いたします",
+   "old_en": "Well then, I will now\\n devote myself to my training.\\n With that, I take my leave.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "51",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_356beed6899e",
+   "class": "dialogue",
+   "jp": "グワーオ{1B}\\n{1A}ガルルッ{1A}ガルルル\\n{1A}",
+   "jp_show": "グワーオ \\n ガルルッ ガルルル\\n",
+   "old_en": "Grwaaoh!\\n Grrr, grrrr!",
+   "constraints": "max_slot=18;lines<=3",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "20",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "85",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_52442d02d6b7",
+   "class": "dialogue",
+   "jp": "むさくるしい所で{1A}すみません\\n{1A}ここが{1A}私の仕事場です\\n{1A}これから{1A}一所懸命やりますぞ{1B}",
+   "jp_show": "むさくるしい所で すみません\\n ここが 私の仕事場です\\n これから 一所懸命やりますぞ",
+   "old_en": "Sorry for the cramped place.\\n This is my workshop.\\n From now on I'll work my hardest!",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "56",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  }
+ ]
+}

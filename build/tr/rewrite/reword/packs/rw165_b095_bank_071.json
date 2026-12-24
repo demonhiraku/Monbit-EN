@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw165_b095_bank_071",
+ "source_batch": "b095_bank_071",
+ "scene": "bank_071",
+ "names": "邪王バーブ = Baab; ブラキール = Brakeel; 石像 = Stone Idol (short: Idol); セイドン = Seidon",
+ "fingerprint": "db9b54b6e3922287",
+ "rows": [
+  {
+   "unit_id": "u_2192701697ef",
+   "class": "dialogue",
+   "jp": "えらいすんまへん\\n{1A}泥でできた品物は\\n{1A}こわれてまうんで{1A}あらえまへん",
+   "jp_show": "えらいすんまへん\\n 泥でできた品物は\\n こわれてまうんで あらえまへん",
+   "old_en": "I'm terribly sorry.\\n Items made of mud\\n would break, so we can't wash them.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "51",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fc464bae38fc",
+   "class": "dialogue",
+   "jp": "お客はん\\n{1A}なんぼわてでも\\n{1A}液体は{1A}洗えまへん",
+   "jp_show": "お客はん\\n なんぼわてでも\\n 液体は 洗えまへん",
+   "old_en": "Customer,\\n no matter how much you pay,\\n we can't wash liquids.",
+   "constraints": "max_slot=28;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "40",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1f7854e608d8",
+   "class": "dialogue",
+   "jp": "えらいすんまへん\\n{1A}粉やこけは{1A}道具がないんで\\n{1A}洗えまへんのや",
+   "jp_show": "えらいすんまへん\\n 粉やこけは 道具がないんで\\n 洗えまへんのや",
+   "old_en": "I'm terribly sorry.\\n We don't have the tools for powder or moss,\\n so we can't wash them.",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "58",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_65059065c4c5",
+   "class": "dialogue",
+   "jp": "おおきに{1B}{1A}ところで\\n{1A}他に{1A}洗うもんは{1A}ありまっか？\\n{1A}",
+   "jp_show": "おおきに ところで\\n 他に 洗うもんは ありまっか？\\n",
+   "old_en": "Thank you kindly. By the way,\\n is there anything else to wash?",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "40",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a1b1fb932c03",
+   "class": "dialogue",
+   "jp": "お客はん{1A}えらい待たせて\\n{1A}すんまへんでしたな{1B}\\n{1A}えらい{1A}汚れとりましたでえ\\n{1E}ほな{1A}ピーカピカになった\\n{1A}＠·11·を{1A}返すよって\\n{1A}·11··10·ゴールドいただきまひょか{1B}\\n＠·10·は{1A}きれいになった\\n＠·11·を{1A}受け取り\\n·11··10·ゴールドを{1A}支払った{1B}",
+   "jp_show": "お客はん えらい待たせて\\n すんまへんでしたな \\n えらい 汚れとりましたでえ\\n{1E}ほな ピーカピカになった\\n @[11]を 返すよって\\n [11][10]ゴールドいただきまひょか \\n@[10]は きれいになった\\n@[11]を 受け取り\\n[11][10]ゴールドを 支払った",
+   "old_en": "Customer, I'm terribly sorry\\n to have kept you waiting.\\n It was awfully dirty.\\n{1E}Well then, here's your @[11],\\n now sparkling clean.\\n That'll be [11][10] gold.\\n@[10] received the clean\\n@[11]\\nand paid [11][10] gold.",
+   "constraints": "max_slot=127;lines<=1",
+   "fit": {
+    "src": "127",
+    "enc_bytes": "133",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "12",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=127;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9cae630462d9",
+   "class": "dialogue",
+   "jp": "うちの{1A}お父ちゃん\\n{1A}新商売とかいうて{1A}はじめたけど\\n{1A}水が汚れてちゃ{1A}しょうもないわ{1B}",
+   "jp_show": "うちの お父ちゃん\\n 新商売とかいうて はじめたけど\\n 水が汚れてちゃ しょうもないわ",
+   "old_en": "My dad started what he calls\\n a new business, but with the water\\n polluted, it's no use at all.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "58",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  }
+ ]
+}

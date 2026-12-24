@@ -1,0 +1,108 @@
+{
+ "batch_id": "b171_bank_121",
+ "scene": "bank_121",
+ "prev": [
+  {
+   "unit_id": "u_ad31d25a601d",
+   "jp": "私たち 結婚するんです \\n 何もかも 旅の方のおかげ\\n ありがとう ございます"
+  },
+  {
+   "unit_id": "u_7536b5f26a40",
+   "jp": "私の大事な あの人\\n 結婚の約束を していたのに…\\n 戦いに行くなんて \\n{1E}帰ってきて\\n きっと帰ってきて \\n 私は 信じて待ちます"
+  }
+ ],
+ "next": [],
+ "names": "邪王ビング = Bing; 竜のウロコ = Dragon Scale (short: Scale); 勇者の鎧 = Hero's Armor (short: HeroML); タルク = Tark; 邪王 = Evil King",
+ "rows": [
+  {
+   "unit_id": "u_568681ed8987",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=1",
+   "jp": "あたし{1A}お父さんに\\n{1A}うーんと{1A}甘えちゃうんだ{1B}\\n{1A}えへへ",
+   "jp_show": "あたし お父さんに\\n うーんと 甘えちゃうんだ \\n えへへ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_f0129a46b8f0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=70;lines<=1",
+   "jp": "·15·人の邪王の中に\\n{1A}ビングっていう\\n{1A}魔女のいること{1A}知ってる？\\n{1E}そのビングを\\n{1A}やっつけに行ったのよ{1B}\\n{1A}お父さんたち",
+   "jp_show": "[15]人の邪王の中に\\n ビングっていう\\n 魔女のいること 知ってる？\\n{1E}そのビングを\\n やっつけに行ったのよ \\n お父さんたち",
+   "legacy_len": 104
+  },
+  {
+   "unit_id": "u_d0c17371e85c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "ほこらの南の\\n{1A}湖の島に行くと\\n{1A}タルクの村ってのがあるぜ",
+   "jp_show": "ほこらの南の\\n 湖の島に行くと\\n タルクの村ってのがあるぜ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_a4e38e4879f1",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=12",
+   "jp": "紹介します{1B}\\n{1A}\\n{1A}",
+   "jp_show": "紹介します \\n \\n",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_d0d43ea61695",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "ぼくの{1A}フィアンセです{1B}\\n{1A}おかげで{1A}約束通り結婚できます\\n{1A}ほんとーに{1A}ありがとう{1B}",
+   "jp_show": "ぼくの フィアンセです \\n おかげで 約束通り結婚できます\\n ほんとーに ありがとう",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_241616f86ea5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "お店の主人たちも帰り\\n{1A}以前のように\\n{1A}店を{1A}やるようになりましたわ",
+   "jp_show": "お店の主人たちも帰り\\n 以前のように\\n 店を やるようになりましたわ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_de3fe74b7353",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "お店の主人も{1A}戦いに出てしまい\\n{1A}防具屋も道具屋も\\n{1A}今は{1A}店をやってないのです",
+   "jp_show": "お店の主人も 戦いに出てしまい\\n 防具屋も道具屋も\\n 今は 店をやってないのです",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_2f4060f868d9",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=34",
+   "jp": "んげつのたて）\\n装備すると{1A}防御力が\\n·16··10·ポイントあがる",
+   "jp_show": "んげつのたて）\\n装備すると 防御力が\\n[16][10]ポイントあがる",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_0af5c088db51",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=45",
+   "jp": "勇者の鎧（ゆうしゃのよろい）\\n装備すると{1A}防御力が\\n·18··13·ポイントあがる",
+   "jp_show": "勇者の鎧（ゆうしゃのよろい）\\n装備すると 防御力が\\n[18][13]ポイントあがる",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_9a65c1d1ec9b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=53",
+   "jp": "竜のウロコ（りゅうのうろこ）\\n戦闘中使うと{1A}すこしの間だけ\\n防御力が{1A}·12·倍にあがる",
+   "jp_show": "竜のウロコ（りゅうのうろこ）\\n戦闘中使うと すこしの間だけ\\n防御力が [12]倍にあがる",
+   "legacy_len": 59
+  }
+ ]
+}

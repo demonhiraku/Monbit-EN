@@ -1,0 +1,62 @@
+{
+ "batch_id": "r109_b109_bank_084",
+ "names": "シーラミック = Sheeramic; ナップル弾 = Napple Bomb (short: Napple); キクージ = Kikuji",
+ "rows": [
+  {
+   "unit_id": "u_cc446adca753",
+   "class": "dialogue",
+   "jp": "わ{1B}{1A}わ{1B}{1A}わ{1B}{1A}すごい{1B}\\n{1A}こんな所まで{1A}人が来るなんて{1B}\\n{1A}ここは{1A}世界一小さな村だよ{1B}",
+   "jp_show": "わ わ わ すごい \\n こんな所まで 人が来るなんて \\n ここは 世界一小さな村だよ",
+   "en": "W-w-wow, amazing! \\n People actually came all the way out here! \\n This is the smallest village in the world!"
+  },
+  {
+   "unit_id": "u_fec876648253",
+   "class": "dialogue",
+   "jp": "そうですか{1B}{1A}あんた方\\n{1A}キクージさんに{1A}お会いなさったか\\n{1A}よかったなあ{1A}無事でいらして…",
+   "jp_show": "そうですか あんた方\\n キクージさんに お会いなさったか\\n よかったなあ 無事でいらして…",
+   "en": "I see. So you folks \\n met Kikuji, did you? \\n How good... that you made it here safely..."
+  },
+  {
+   "unit_id": "u_c5564eea454f",
+   "class": "dialogue",
+   "jp": "なんにしても{1A}キクージさんは\\n{1A}目の効く方だ{1B}{1A}あんた方が\\n{1A}シーラミックを{1A}倒したんだから{1B}",
+   "jp_show": "なんにしても キクージさんは\\n 目の効く方だ あんた方が\\n シーラミックを 倒したんだから",
+   "en": "In any case, Kikuji has a good eye. \\n After all, it was you folks \\n who defeated Sheeramic."
+  },
+  {
+   "unit_id": "u_68db6ab93f2a",
+   "class": "dialogue",
+   "jp": "島の渦を{1A}止める方法は\\n{1A}無いわけじゃ{1A}ないのだがねえ\\n{1A}ただ{1A}それをできるはずのお人が",
+   "jp_show": "島の渦を 止める方法は\\n 無いわけじゃ ないのだがねえ\\n ただ それをできるはずのお人が",
+   "en": "It's not that there's no way \\n to stop the island's whirlpool, \\n but the one who should be able to do it"
+  },
+  {
+   "unit_id": "u_18eeeb8f39f8",
+   "class": "record",
+   "jp": "が\\n{1A}化け物に{1A}連れさられちまってな\\n{1A}どこにいるのか…無事ならいいが…",
+   "jp_show": "が\\n 化け物に 連れさられちまってな\\n どこにいるのか…無事ならいいが…",
+   "en": "was \\n carried off by a monster. \\n Where is he...? I hope he's safe..."
+  },
+  {
+   "unit_id": "u_6ef2a6b3c519",
+   "class": "dialogue",
+   "jp": "まあ{1A}あなたが{1A}あの邪悪の者\\n{1A}シーラミックを{1A}倒したとは…{1B}\\n{1A}すごい力を{1A}秘めているのですね{1B}",
+   "jp_show": "まあ あなたが あの邪悪の者\\n シーラミックを 倒したとは… \\n すごい力を 秘めているのですね",
+   "en": "My, you defeated \\n that evil one, Sheeramic... \\n You must have amazing power within."
+  },
+  {
+   "unit_id": "u_565b8145283d",
+   "class": "dialogue",
+   "jp": "まあ{1A}あなた{1A}よくこんな島まで…\\n{1A}私達は{1A}となりの大きな島の者です\\n{1A}でも{1A}邪悪の者がやって来て…\\n{1E}追い出されて{1A}しまったんですの\\n{1A}しかも{1A}島のまわりに渦をおこして\\n{1A}誰も入れないように{1A}したのです{1B}",
+   "jp_show": "まあ あなた よくこんな島まで…\\n 私達は となりの大きな島の者です\\n でも 邪悪の者がやって来て…\\n{1E}追い出されて しまったんですの\\n しかも 島のまわりに渦をおこして\\n 誰も入れないように したのです",
+   "en": "My, you came all the way here...\\n we're from the big island next door.\\n But the evil one came...\\n{1E}and drove us out.\\n It even raised a whirlpool around the island\\n so no one could get in."
+  },
+  {
+   "unit_id": "u_1034e4a2cc05",
+   "class": "markerless-plain",
+   "jp": "ナップル弾（なっぷるだん）\\n敵に投げつけると{1A}破裂して\\nダメージを与える",
+   "jp_show": "ナップル弾（なっぷるだん）\\n敵に投げつけると 破裂して\\nダメージを与える",
+   "en": "Napple Bomb\\nWhen thrown at an enemy, it bursts\\nand deals damage."
+  }
+ ]
+}

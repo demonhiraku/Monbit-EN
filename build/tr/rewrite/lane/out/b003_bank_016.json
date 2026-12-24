@@ -1,0 +1,95 @@
+{
+ "batch_id": "b003_bank_016",
+ "ok": true,
+ "units": {
+  "u_9dbc69c0d46e": {
+   "faithful": "Masura's effect has worn off.",
+   "final": "Masura's effect wore off."
+  },
+  "u_ce01b8b4470d": {
+   "faithful": "Amazingly, @M took a blow to the head, and from the shock has forgotten that magic.",
+   "final": "Amazingly, @M hit his head, and the shock made him forget that magic."
+  },
+  "u_3ea28296cd97": {
+   "faithful": "You cannot use that here.",
+   "final": "You can't use that here."
+  },
+  "u_1cb58e3e8a38": {
+   "faithful": "@[10] read @[11].",
+   "final": "@[10] read @[11]."
+  },
+  "u_84e3205a2726": {
+   "faithful": "@[10] used @[11].",
+   "final": "@[10] used @[11]."
+  },
+  "u_450428e52a60": {
+   "faithful": "@M gently held the Princess's Earring to an ear... and then",
+   "final": "@M gently held the Princess's Earring to an ear... and then"
+  },
+  "u_f7620bf7fb60": {
+   "faithful": "In @M's heart, the Princess's voice could be heard.",
+   "final": "In @M's heart, the Princess's voice could be heard."
+  },
+  "u_e9fb18dc2a39": {
+   "faithful": "@M, please help me. I am held captive on the island east of Alma village... Hurry.",
+   "final": "@M, please help me.\\nI'm held captive on the island\\neast of Alma village... Hurry."
+  },
+  "u_2afac91aeb0d": {
+   "faithful": "@M, even if I become a spirit, I will always be by your side.",
+   "final": "@M,\\neven if I become a spirit,\\nI will always be by your side."
+  },
+  "u_dc699f9f310a": {
+   "faithful": "Hee hee, @M, you need not do such a thing; I am right here beside you like this.",
+   "final": "Hee hee, @M,\\nyou don't need to do that.\\nI'm right here beside you."
+  },
+  "u_50e22c5bc3b1": {
+   "faithful": "My son @M,\\nI entrust to you the hope for peace\\nand give you the last dragon egg.\\nOnly the Great Priest can raise a dragon,\\nguide it as a friend, and command its power.\\nBut the [15] seals needed for the dragon's\\nevolution were stolen by Evil Emperor Gheel\\nand the [15] Evil Kings.\\nThe [15] seals symbolize the [15] continents,\\nand with them the Evil Kings surely\\nreign over the [15] continents.\\n@M, first defeat the [15] Evil Kings\\nand take back the [15] seals.\\nThen follow the instructions the seals show,\\nevolve the dragon, and with its power\\nchallenge Evil Emperor Gheel.\\nI am counting on you, @M.\\nWith the dragon, defeat Evil Emperor Gheel\\nand restore peace to the world.",
+   "final": "My son @M,\\nI entrust you with the hope for peace\\nand give you the last dragon egg.\\nOnly the Great Priest can raise a dragon,\\nguide it as a friend, and wield its power.\\nBut the [15] seals needed for the dragon's\\nevolution were stolen by Evil Emperor Gheel\\nand the [15] Evil Kings.\\nThe [15] seals stand for the [15] continents,\\nand with them the Evil Kings surely\\nrule the [15] continents.\\n@M, first defeat the [15] Evil Kings\\nand take back the [15] seals.\\nThen follow the seals' instructions,\\nevolve the dragon, and with its power\\nchallenge Evil Emperor Gheel.\\nI am counting on you, @M.\\nWith the dragon, defeat Evil Emperor Gheel\\nand restore peace to the world."
+  },
+  "u_e3cda8eaeb1f": {
+   "faithful": "@D's mood improved and stopped crying.",
+   "final": "@D cheered up and stopped crying."
+  },
+  "u_8f7d125ec3cc": {
+   "faithful": "@[12]'s HP recovered by @[13].",
+   "final": "@[12]'s HP recovered by @[13]."
+  },
+  "u_c94935202278": {
+   "faithful": "The poison vanished from @[12]'s body.",
+   "final": "The poison left @[12]'s body."
+  },
+  "u_31d41a512c1d": {
+   "faithful": "@D can still only drink Milk.",
+   "final": "@D can still only drink Milk."
+  },
+  "u_1c4535f6901c": {
+   "faithful": "Is this how you want the fruit divided?",
+   "final": "Divide the fruit like this?"
+  },
+  "u_59417b13dc78": {
+   "faithful": "@D learned Melzod's magic.",
+   "final": "@D learned\\nMelzod's\\nmagic."
+  },
+  "u_04fa46515a1f": {
+   "faithful": "@D learned Simabu's magic.",
+   "final": "@D learned\\nSimabu's\\nmagic."
+  },
+  "u_f5ac3b83dd1f": {
+   "faithful": "Please divide @[11].",
+   "final": "Please divide @[11]."
+  },
+  "u_f053011089a1": {
+   "faithful": "A hidden door exists.\\nKeep the order: rain... star... sun,\\nand place the heavy one upon it.\\n{1E}Then the door shall open.\\nO God, save me... Taury.",
+   "final": "A hidden door lies here.\\nKeep the order: rain... star... sun,\\nand set the heavy one upon it.\\n{1E}Then the door shall open.\\nO God, save me... Taury."
+  },
+  "u_74677a13b44b": {
+   "faithful": "@[12]'s MP recovered by @[13].",
+   "final": "@[12]'s MP recovered by @[13]."
+  },
+  "u_3421c1389bbe": {
+   "faithful": "@[12] was revived.",
+   "final": "@[12] was revived."
+  }
+ },
+ "bad": {}
+}

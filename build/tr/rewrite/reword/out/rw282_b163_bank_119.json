@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw282_b163_bank_119",
+ "fingerprint": "961ed5c74d595ff3",
+ "units": {
+  "u_da0c19f8eabd": {
+   "old": "Then, as a down payment,\\n I'll take [14][10][10][10][10] gold.\\n And I'll hold on to @[11].",
+   "new": "So, a down payment of\\n [14][10][10][10][10] gold, please.\\n And I'll hold @[11].",
+   "round": 1
+  },
+  "u_9ed0acd4965f": {
+   "old": "Ah, customer!\\n You've come at just the right time.\\n",
+   "new": "Ah, customer!\\n You're just in time.\\n",
+   "round": 2
+  },
+  "u_44ead7600d0d": {
+   "old": "I went to the trouble of making it,\\n but this is a problem... I'll keep it,\\n so just come again.",
+   "new": "I worked so hard on it,\\n but now what... I'll hold it,\\n so come back again.",
+   "round": 2
+  },
+  "u_3ff0cb70db14": {
+   "old": "@[10] and the others\\nhave their hands full,\\nso they can't take it.",
+   "new": "@[10] and the rest\\nare full,\\nso they can't take it.",
+   "round": 2
+  },
+  "u_04e3bd44b9c4": {
+   "old": "I'll need some time\\n to make it, but\\n well... to put it in perspective,\\n{1E}if you could fly through the sky,\\n it would take about as long\\n as going around the world... I'd say.\\n{1E}Well then, come again\\n when it's ready, okay?",
+   "new": "It'll take some time to make,\\n but well... to put it in perspective,\\n{1E}if you could fly through the sky,\\n it'd take about as long\\n as circling the world... I'd say.\\n{1E}So come again\\n when it's ready, okay?",
+   "round": 2
+  },
+  "u_277af7d7caa3": {
+   "old": "A masterpiece made with all my heart, the first in a long while.\\n It'll surely serve you well.\\n Thank you very much... indeed.",
+   "new": "A long-awaited heartfelt gem.\\n It'll surely help.\\n Thank you so much... indeed.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

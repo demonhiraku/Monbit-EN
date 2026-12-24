@@ -1,0 +1,150 @@
+1	Unfortunately, @[10] and the others slipped and fell.	OK
+2	@[10] and the others fainted.	OK
+3	Oh! The earthquake shock caused the island to drift away.	OK
+4	Hey, hey, are you okay? It's me, do you remember me? It's @Q! Please, wake up now. The village... Tara's village is in danger. Please wake up! @M woke up hearing Princess @Q's voice.	OK
+5	Welcome! This is Tara village.	OK
+6	Oh, thank goodness! I don't know how, but we made it to land. For a while there, I thought we were done for.	MISSING	low	The Japanese is more colloquial ('やー よかったあ!') which is translated as 'Oh, thank goodness!' The English adds 'For a while there, I thought we were done for' which is not present in the Japanese.	Oh, thank goodness! I don't know how, but we made it to land.
+7	What a mess! What on earth happened? The village... it got swept out to sea! What do we do now?!	MISSING	low	The Japanese is more emphatic ('えれえこったよお!') which is translated as 'What a mess!'. The English adds 'What do we do now?!' which is not present in the Japanese.	What a mess! What on earth happened? The village... it got swept out to sea!
+8	Our village once lay far north. Then it was swept away... Still, home is what you make it. This is quite a nice, easy place to live.	MISSING	low	The Japanese uses a more proverbial tone ('でも 住めば都よね!') which is translated as 'Still, home is what you make it.' The English adds 'This is quite a nice, easy place to live' which is not present in the Japanese.	Our village once lay far north. Then it was swept away... Still, home is what you make it.
+9	Oh no, where is this place? I can see a strange castle too... I'm scared.	OK
+10	What on earth is happening? This village is cursed! Wh-what should we do...	OK
+11	Honestly, I've had it. So cold, so cold. It's like we're cursed.	OK
+12	Hey there. You're the ones who told Seidon and saved the village, aren't you?	OK
+13	Thanks so much back then. Glad you came back to the village.	OK
+14	Wow, so rad! Seidon saved the village. He's a good guy despite his looks!	OK
+15	Damn it! This must be Evil Emperor Gheel's doing. What a dirty trick! What did we ever do?! So frustrating... if only I had power...	OK
+16	Hey. What's up? Looking around?	OK
+17	Oh, you mean the house of the hero's granddaughter? If so, the house beside the well is the one.	OK
+18	Hmm... Where did he go... You know him, right? That guy Onada. Where he vanished to, I don't see him at all now. I hope he isn't up to some mischief somewhere... He was a sly one, that guy. If you meet Onada, you'd better take care.	OK
+19	Oh no! The guy who set that village adrift got away! You folks... no way... Sorry. For doubting you.	OK
+20	What a rotten guy we had here! He rigged it so the village washed away, the bastard! We finally got him and threw him in the chief's house jail!	OK
+21	Hey, let me ask you something. Didn't you see a strange guy around? I see... Seems some odd guy has been prowling around.	OK
+22	Evil King Buul and the ice castle are gone too. So the village is at peace.	OK
+23	Terrible! The village was washed away and hit Seidon's island! The iceberg crumbled, and the island got joined on! What now? If Seidon comes in the village, we'll all be eaten! Is no one brave enough to beat Seidon? Ah, you! Y-you seem strong, huh? Please save us!	OK
+24	Amerirand has been restored to its beautiful former self.	OK
+25	For Amerirand to be sealed in ice like this... This is surely proof that something has happened to the guardian Stone Idol.	OK
+26	Reims village, near Evil King Bing's castle, must be in trouble. After all, the men went to the castle and always came back...	WRONG	high	The Japanese implies the men *never* came back, while the English says they 'always came back'. This is a significant change in meaning.	Reims village, near Evil King Bing's castle, must be in trouble. After all, the men went to the castle and never came back...
+27	That the day the world becomes peaceful is near. I hope I'm right.	OK
+28	See, just as I said, Seidon helped us! Hey, are you going to that ice castle over there? If so... Be careful, okay? I feel like there's some kind of trap.	OK
+29	As I thought, my hunch was right.	OK
+30	What's going to become of us? But...	MISSING	low	The Japanese is incomplete, ending abruptly with 'But...'. The English is also incomplete but feels more natural.	What's going to become of us? But...
+31	My hunches often come true. Lately... I feel something bad will happen in the village...	OK
+32	They say Evil Emperor Gheel gave the [15] Monbit seals to [15] Evil Kings...	OK
+33	Then Evil King Buul must have Ameri's seal, I suppose.	OK
+34	Oh, how awful... Has the evil one's army finally come into the village?	OK
+35	Oh, what a thing this is! Will the world be conquered by Gheel just like this...?	OK
+36	Just who are you people? What sort of people are you, that Seidon would help you...?	OK
+37	Just as I feared, it has come to this... If my grandma had not been here, I could always have borne the fear.	WRONG	high	The Japanese implies the speaker *couldn't* bear the fear without grandma, while the English suggests they *could* have borne it.	Just as I feared, it has come to this... If my grandma hadn't been here, I wouldn't have been able to bear the fear.
+38	Well, in Maranze Village...	OK
+39	Grandma, how nice you came. I'm so glad.	OK
+40	Thank you for saving my grandma and bringing her here. By the way, strange things have been going on here lately... There are too many earthquakes, and I'm so uneasy. Everyone still lives in fear of Evil Emperor Gheel. What on earth could happen on top of all that? I'm so worried.	OK
+41	Well, well, how good of you to visit. As you can see, I live happily with my granddaughter. Be careful of the Evil Army as you travel!	MISSING	high	The Japanese includes a warning about the Evil Army and a blessing for the player's journey, which the English omits.	Well, well, how good of you to visit. As you can see, I live happily with my granddaughter. Be careful of the Evil Army as you travel!
+42	Hmm. You folks... could you be...? No, I won't ask. I'll just pray for your safe journey.	MISSING	low	The English omits the hesitation and the suggestion that the player might be someone specific, making it less engaging.	Hmm. You folks... could you be...? No, I won't ask. I'll just pray for your safe journey.
+43	Oh, you folks, so you made it through safely? Well, well... You've got a bump on your head. Are you all right? Do be careful... hee hee hee.	OK
+44	Thank you for seeing me all the way to my granddaughter's house. I will never forget this kindness.	OK
+45	Hee hee hee. I'm saved. Thank you. I got to see the granddaughter I wanted to see, and I am so very happy.	OK
+46	Still, travel is tiring. So, would you rub my shoulders for me?	OK
+47	Hee hee hee, I'm only joking. You really are a good person.	OK
+48	Until the day I die, I will never forget you folks.	OK
+49	Hee hee hee! Just kidding. Still, you're not as gentle as I thought, are you? In any case, until the day I die, I will never forget you folks.	OK
+50	I wonder if that Seidon and his child, who saved the village, are doing well.	OK
+51	a gentle animal, eh?	OK
+52	Eek! That island the village hit... Isn't that Seidon's island?! Oh, we're all going to be eaten by Seidon!	OK
+53	Far east of this village at sea lies Seidon's island. They say a monster named Seidon has lived there since long ago. I hear it grabs people and eats them... How awful!	OK
+54	I'm so happy! The ice melted and it's warm now, so I can play outside too!	OK
+55	The village crashed into Seidon's island! Everyone will be eaten by Seidon! Waaah!	OK
+56	Oh, how awful! There are earthquakes sometimes.	OK
+57	Uhoho! I'm the village chief. It's you! So nostalgic. Are you well? Thanks to you, the village has had no trouble since, and all are well.	OK
+58	Uhoho! I'm the village chief. Thanks to your coming, the village was saved. Thank you very much. That aside, the trouble is that Onada has escaped. He was a shady man, after all. If something else happens to the village, that would be trouble... That would really hurt my position as village chief... My head aches, uhoho!	OK
+59	I'm the village chief. We caught the shady man and locked him in the underground cell. It seems that man set the village adrift, but he won't talk. Uhoho! But the problem is getting the village back to its original land. Just how should we do that? My head aches!	OK
+60	I'll hand you a Dora Fruit, so open the door for me?	OK
+61	Please, I beg you. Take off the bolt, please!	OK
+62	Oh, thanks so much! I'm happy enough to cry. Heh heh, I owe you.	OK
+63	Really, I knew from the start you were a good one!	OK
+64	Now, one favor, please. Quickly open it for me. Heh heh, I'm so happy...	OK
+65	Oh! You came to the right place! I'm called Onada.	OK
+66	I've gotten weak. I didn't do anything bad, you know.	OK
+67	Really, I'm in a fix. I keep saying it's a mistake...	OK
+68	Please, one thing. Help me, please? Come on, come on!	OK
+69	Well, I'm not saying it's free, you know. I'll give you a thank-you gift.	OK
+70	Oh yes, do you know the Dora Fruit? Let's give it to you.	OK
+71	Please, I'm begging you! Come on, I'm begging you!	OK
+72	Heheheh, you saved me! Oops, my bad. The thank-you gift was Dora Fruit, right? Sorry, forgive me. I got it wrong. Truth is, what I have is @[11]. Please forgive me, eh? Here, take @[11].	MISSING	low	The Japanese explicitly states the speaker made a mistake about the thank-you gift being Dora Fruit, while the English implies it but doesn't state it as clearly.	Heheheh, you saved me! Oops, my bad. The thank-you gift was supposed to be Dora Fruit, right? Sorry, forgive me. I got it wrong. Truth is, what I have is @[11]. Please forgive me, eh? Here, take @[11].
+73	I don't know what happened, but you seem troubled. Let's revive your companions too.	OK
+74	When in trouble, we help each other. Please keep traveling without losing heart.	OK
+75	When in trouble, we help each other, you see. Now then, please continue your journey in good spirits.	OK
+76	In trouble, we aid each other. Rest easy—I'll give a free Revival Charm, just once.	OK
+77	Oh, oh, we meet again, I see. What a remarkable thing. To think you're still continuing your journey. As for me, I was even afraid to go outside, so I gave up traveling, I did.	OK
+78	What's visible outside the village is... isn't that Evil King Buul's ice castle? Wh-what a thing. Just when I thought we were saved...	OK
+79	Oh, how awful. Evil King Buul must be behind this.	OK
+80	Village men caught a shady one, I hear...	OK
+81	Meeting that man might reveal something... Buul, Buul! I'm too scared to want to meet him.	OK
+82	Evil Emperor Gheel seems to have sent Evil King Buul to Amerirand. Evil King Buul is said to have the power to raise a tremendous blizzard. With ordinary equipment, you wouldn't stand a chance, I'd say. But... If you had the Holy Fire Lamp, there might be a way to ward it off... In any case, the army of evil are terrifying fellows.	OK
+83	A magic ring to escape up.	OK
+84	Well, well. The snow's melted, and at last the village folk are perking up again.	OK
+85	Well, I'll be! You folks really made it across the icebergs, huh?	OK
+86	Welcome to Maranze Village. You must be tired. We even have a hot spring inn here.	OK
+87	My, my, you folks made it all the way to Maranze Village. You must have been so cold.	OK
+88	Our Nos homes are huts of earth. Heh heh, cute, huh?	OK
+89	I hear the hero's grandma's grandson is in Tara Village, past the northeast forest on a peninsula!	OK
+90	Whoa, you crossed the sea? Amazing, you've got guts. This village has a hero too.	OK
+91	I believe the village hero's grandma lives in good health in Tara Village.	OK
+92	Oh, the village hero... I'm so glad you're safe. Thank you very much.	OK
+93	The hero who lives in the village went to the tower to the west to take back the Holy Fire Lamp. But... I wonder what happened to him. He just won't come back. I'm so worried about him.	OK
+94	Ah, there's nothing but snow around here. Nothing especially rare to speak of... Ah, that's right... If you go past the forest to the east, there was a Monbit ruin, you know. But ordinary folk can't get in.	OK
+95	With snow and ice gone, it feels kinda lonely. I want shaved ice now.	OK
+96	I'm bored now. I just play indoors... But it's cold outside, so hmm.	OK
+97	I hear the hero's grandma lives in Tara Village with her granddaughter!	OK
+98	I wonder if the hero is okay... Can he beat the monster in the western tower?	OK
+99	Way up north, there's a hut for travelers. A little south of it is Tara Village.	OK
+100	Our village hero always tells us all kinds of stories and plays with us.	OK
+101	This is my pet, Pupu. Hugging Pupu when I sleep is so warm and comfy.	OK
+102	Pupu peun	OK
+103	How awful! The village treasure, the Holy Fire Lamp, was stolen by the evil one! The Holy Fire Lamp protects all the village folk during terrible blizzards...	OK
+104	I've been there once too. It's past the east forest.	OK
+105	That ruin, I can't enter, but I felt a sense of mystery!	OK
+106	It's thanks to you all that this town has been rebuilt like this! I will never again let the evil ones lay waste to our town!	WRONG	high	The Japanese has a stronger, more emphatic tone with the repeated 	It's thanks to you all that this town has been rebuilt like this! I will never again let the evil ones lay waste to our town!
+107	Huh? That's strange... There should be more people living in town...	OK
+108	A racetrack was built near town, so he's just playing all day!	WRONG	high	The Japanese implies the person is *only* playing, while the English says 	A racetrack was built near town, so he's only playing all day!
+109	How strange... The shops are empty. I wonder what happened to everyone else?	OK
+110	The town is lively again, and I'm so glad!	WRONG	high	The Japanese emphasizes the return of vitality with 	The town is lively again, and I'm so glad!
+111	I dreamed that the monster that was troubling me in my dreams was defeated!	WRONG	high	The Japanese implies the monster was *continuously* troubling the dreamer, while the English says 	I dreamed that the monster that was troubling me in my dreams was defeated!
+112	It was a dream I wanted you to see too. Mmm... it's a sleep that feels so good.	WRONG	high	The Japanese uses a more poetic and emphatic tone with 	It was a dream I wanted you to see too. Mmm... it's a sleep that feels so good.
+113	@M is the star of final hope. Do not yield to the evil one. Do not give up, continue your journey!	WRONG	high	The Japanese includes an imperative to 'continue your journey' which is missing in the English. The English incorrectly translates '旅をお続けくだされ' (continue your journey) as 'always give up'.	@M is the star of final hope. Do not yield to the evil one. Keep going and continue your journey!
+114	Oh, listen. Lately I've been having nightmares and can't sleep at all. I'm so scared, so scared... Look, my eyes are bright red, huh?	OK
+115	The mayor's house is right over there, you know.	OK
+116	Whoa! To think we were inside the ice... What an ice-cold gag, huh? Heh heh heh... That house over there is the mayor's house, you know.	OK
+117	What a rough time. No way I'd ever want to get stuffed in a jar again.	OK
+118	I'm doing a charm, so I'm sure to be a brave person!	OK
+119	You're so strong, big sister! And so pretty, too... Hey, kiss me on the cheek! Princess @Q kissed the boy on the cheek. Yay! Yay! Yay! Hooray! Hooray! Big sister kissed me! I'm never gonna wash this cheek for the rest of my life, because... it's a charm so I can be a brave person!	OK
+120	Big brother, you're the brave one who saved us, right?	OK
+121	You're so strong, big brother! Hey, please, shake my hand, okay? @M shook hands with the boy. Yay! Yay! Yay! Hooray! Hooray! I shook hands with big brother! I'll never wash this hand for the rest of my life, because... it's a charm so I can be a brave person!	OK
+122	From now on, we must guard our town ourselves. Right? You think so too?	OK
+123	Those evil ones, damn them! If they come in here again, I'll slice them to pieces! Leave the town's defense to me, the warrior Arbe!	OK
+124	Ugh... Mm mm...	OK
+125	They say he's a giant you must look up at. Some have even seen his huge footprints. I'm getting scared.	OK
+126	I don't even want to see that jar anymore. I don't want to recall being shut up in there.	OK
+127	My child went to see the acrobat troupe again. What a troublesome child.	OK
+128	An eerie cave has always been at the southern cape. It's a perfect cave for the evil one to lurk in. Oh, so scary, so scary.	OK
+129	Honestly, my old grandpa, I tell you. No sooner is he home than he's off to the racetrack again. Honestly, grumble grumble grumble...	OK
+130	Good grief. To think even an old man like me would be shut in the ice. The Evil Emperor Gheel truly has no blood or tears in him. Even so, where on earth has my old grandpa gone...	OK
+131	I hear you can now reach the village that the iceberg had cut off.	OK
+132	Is it safe for [11] people to be where the evil one wanders about?	OK
+133	He never shows his face in town, but I hope he's well.	OK
+134	Y-you... surely you're not bringing a dragon?	OK
+135	I'm astonished. I thought no dragons remained in this world. And to think you've raised one this far... Why, you're one of the Monbit, aren't you? How wonderful, how wonderful. To see a Monbit and a dragon again. Ah... it was worth living this long after all.	OK
+136	I've lived to this age, but never seen a dragon. That said, there can't be any nowadays, so it's a regret I'll carry.	OK
+137	I had a very strange dream. A legendary Monbit appeared. And then, the monster in the flower garden that's always in my dreams... was beaten for me. He was so cool. Now I can sleep soundly, free of nightmares. Oh...? You... you were in my dream... No way. But you look so alike.	OK
+138	I just can't believe it. But you know... I always have odd dreams. A monster is in the flower garden, saying it'll eat me up. I get scared and snap awake. So now I have insomnia.	OK
+139	Try going to the east. There's an underground passage that leads to Ausland.	OK
+140	Tch. I blew all my cash at the track... No more for me.	OK
+141	Thorn Whip. Equipping it raises attack power by [16][17] points.	OK
+142	Chakram. When equipped, attack power rises by [16][12] points vs. far and near foes.	OK
+143	The medicine shop here is going to be closed for a while, I hear.	OK
+144	This shop's Soft Powder is a medicine that really works. I smeared a bit on, my skin went all soft, and the thorns came right off. Just in case, keep one on you too.	OK
+145	Strange... The medicine shop owner isn't around. I heard this shop's Soft Powder is good for thorns, so I came to buy it.	OK
+146	I've decided to close the medicine shop for a while. I've worked for a very long time, and I've sold out of the wonder drug Soft Powder too... Taking it easy for a while won't bring me any bad luck.	OK
+147	I'd gone up the hill behind town to gather medicinal herbs, so the shop was left empty.	OK
+148	Good timing, you came right. Soft Powder sells well, and only one is left.	OK
+149	It's a precious item... All right, I'll sell it to you for [11][10][10][10][10][10][10] gold.	OK
+150	The wonder drug for pulling out thorns, Soft Powder. Will you take some along for your journey?	OK

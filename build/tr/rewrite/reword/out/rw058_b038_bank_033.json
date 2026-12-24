@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw058_b038_bank_033",
+ "fingerprint": "b73e639549382905",
+ "units": {
+  "u_636c57f8a797": {
+   "old": "The town of Eden is northeast of the village,\\nbut the quicksand\\nhas cut off all travel.",
+   "new": "Eden's town is northeast of the village,\\nbut quicksand has cut off all travel.",
+   "round": 1
+  },
+  "u_83722929d08e": {
+   "old": "Are you a friend of the hero who saved our village?\\nAfter all, your ears are long.",
+   "new": "Are you with the hero who saved our village?\\nAfter all, your ears are long.",
+   "round": 1
+  },
+  "u_478dabf1fafd": {
+   "old": "Ah, thank goodness, the quicksand is gone.\\nI wondered what would become of us.",
+   "new": "Phew, the quicksand's gone.\\nI worried how it'd end.",
+   "round": 2
+  },
+  "u_1f4814f94a04": {
+   "old": "The light goes out, the quicksand comes,\\nand the cows got a fright\\nand stopped giving Milk.",
+   "new": "Light dies, quicksand rises,\\nand the cows got scared\\nand quit giving Milk.",
+   "round": 2
+  },
+  "u_deded88cddc3": {
+   "old": "You're the hero who stopped the quicksand, right?\\nYes, of course I remember you.",
+   "new": "You're the hero who halted the quicksand?\\nYes, I remember you.",
+   "round": 2
+  },
+  "u_32f248cc8273": {
+   "old": "I hear the town of Eden is lively.\\nAnd they say there's a storage shop too.",
+   "new": "Eden's town is lively, I hear,\\nand it has a storage shop too.",
+   "round": 3
+  },
+  "u_f97a803368f2": {
+   "old": "D-damn... an evil monster got me.\\nI was one step from the village, but I can't move",
+   "new": "D-damn! An evil monster got me.\\nAlmost at the village, I can't move.",
+   "round": 2
+  },
+  "u_4885a4f33132": {
+   "old": "This is Tokos village.",
+   "new": "It's Tokos hamlet",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

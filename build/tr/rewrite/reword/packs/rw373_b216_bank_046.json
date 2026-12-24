@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw373_b216_bank_046",
+ "source_batch": "b216_bank_046",
+ "scene": "bank_046",
+ "names": "邪王エロー = Ero",
+ "fingerprint": "3d3f515a2df9ab76",
+ "rows": [
+  {
+   "unit_id": "u_66210af76f0f",
+   "class": "dialogue",
+   "jp": "お{1B}{1A}なんだ{1A}おまえは？\\n{1A}どこから入った{1B}\\n{1A}",
+   "jp_show": "お なんだ おまえは？\\n どこから入った \\n",
+   "old_en": "Oh, what are you?\\nWhere did you come in from?",
+   "constraints": "max_slot=25;lines<=3",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "28",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f04e7d8fdaa8",
+   "class": "dialogue",
+   "jp": "ここは{1A}エロー様の部屋へ通じる\\n{1A}暗闇の間だぜ…おや？{1A}よく見たら\\n{1A}なんだおまえ{1B}{1A}怪しい奴だな{1B}",
+   "jp_show": "ここは エロー様の部屋へ通じる\\n 暗闇の間だぜ…おや？ よく見たら\\n なんだおまえ 怪しい奴だな",
+   "old_en": "This is the Dark Room leading to Lord Ero's chamber... Oh? Looking closer, you're a suspicious one.",
+   "constraints": "max_slot=61;lines<=3",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "65",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=3"
+   }
+  }
+ ]
+}

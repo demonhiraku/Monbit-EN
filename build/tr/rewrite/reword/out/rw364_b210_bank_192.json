@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw364_b210_bank_192",
+ "fingerprint": "fd037a615825863e",
+ "units": {
+  "u_e25b6fbe73d8": {
+   "old": "How about it?\\nWill you buy a ticket too, sir?",
+   "new": "Well?\\nBuy a ticket too, sir?",
+   "round": 1
+  },
+  "u_502daa198ab3": {
+   "old": "I see.\\nIf you feel like playing,\\ncome again.",
+   "new": "I see.\\nIf you want to play,\\ncome again.",
+   "round": 1
+  },
+  "u_97e5decf01b8": {
+   "old": "Sir, your belongings are so full\\nyou can't even hold a ticket.\\n{1E}Sell something or throw something away,\\nthen come again.",
+   "new": "Sir, your belongings are so full\\nyou can't even hold a ticket.\\n{1E}Sell or throw something away,\\nthen come again.",
+   "round": 1
+  },
+  "u_854cdfa4bbf4": {
+   "old": "Amazing!\\nThe race ticket you bought won!",
+   "new": "Amazing!\\nYour race ticket won!",
+   "round": 1
+  },
+  "u_fcd6ebddf26e": {
+   "old": "Come, come!\\nThe race is starting!\\nI hope you win.",
+   "new": "Here it comes!\\nThe race begins!\\nHope you win.",
+   "round": 2
+  },
+  "u_b23f595a7a4e": {
+   "old": "A ticket for the @[10] course, then.\\nThat will be [11][10][10] gold.",
+   "new": "@[10]A course ticket, then.\\nThat comes to [11][10][10] gold.",
+   "round": 2
+  },
+  "u_1cc56e29c88a": {
+   "old": "Which course's ticket will you buy?",
+   "new": "Which course ticket?",
+   "round": 2
+  },
+  "u_1be9e4c4355f": {
+   "old": "Guess [11] or better and I'll give you a winning ticket\\nyou can trade for a lovely item.\\n{1E}Come one, come all! The race is at its peak!\\nA ticket is [11] for [11][10][10] gold!",
+   "new": "Guess [11] or more for a Winning Ticket\\nyou can swap for a lovely item.\\n{1E}Step right up! The race peaks now!\\nTickets [11] for [11][10][10] gold!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

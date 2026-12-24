@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw021_b011_bank_016",
+ "source_batch": "b011_bank_016",
+ "scene": "bank_016",
+ "names": "モンビット族 = Monbit",
+ "fingerprint": "def10ad30d220350",
+ "rows": [
+  {
+   "unit_id": "u_26b44098dbf9",
+   "class": "ui-string",
+   "jp": "攻撃魔法をかわしやすい",
+   "jp_show": "攻撃魔法をかわしやすい",
+   "old_en": "Dodges attack magic easily",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "19",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  },
+  {
+   "unit_id": "u_793909b4b821",
+   "class": "ui-string",
+   "jp": "火炎攻撃に強い",
+   "jp_show": "火炎攻撃に強い",
+   "old_en": "Strong vs. fire attacks",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "15",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_7e25a3cd1818",
+   "class": "markerless-plain",
+   "jp": "＠·14·雷がでる",
+   "jp_show": "@[14]雷がでる",
+   "old_en": "@[14]Casts lightning",
+   "constraints": "max_slot=8",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "15",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "130",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8"
+   }
+  },
+  {
+   "unit_id": "u_629f2c61f0be",
+   "class": "ui-string",
+   "jp": "毒を受けにくくなる",
+   "jp_show": "毒を受けにくくなる",
+   "old_en": "Harder to be poisoned",
+   "constraints": "max_slot=11",
+   "fit": {
+    "src": "11",
+    "enc_bytes": "13",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=11"
+   }
+  },
+  {
+   "unit_id": "u_d980fff88a80",
+   "class": "ui-string",
+   "jp": "電光石火の一撃がでやすいが\\n攻撃もかわされやすい",
+   "jp_show": "電光石火の一撃がでやすいが\\n攻撃もかわされやすい",
+   "old_en": "Lightning-fast strikes come easily,\\nbut attacks are easily dodged too",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "48",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  },
+  {
+   "unit_id": "u_d7cc118f7f9a",
+   "class": "ui-string",
+   "jp": "高い値段で売れる",
+   "jp_show": "高い値段で売れる",
+   "old_en": "Sells for a high price",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "15",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "143",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_e920e66b68d5",
+   "class": "ui-string",
+   "jp": "電光石火の一撃がでやすい",
+   "jp_show": "電光石火の一撃がでやすい",
+   "old_en": "Lightning-fast strikes come easily",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "24",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_8cdf39aee8a9",
+   "class": "ui-string",
+   "jp": "連続攻撃がでやすい",
+   "jp_show": "連続攻撃がでやすい",
+   "old_en": "Consecutive attacks come easily",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "23",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  }
+ ]
+}

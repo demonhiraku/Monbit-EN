@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw278_b161_bank_118",
+ "source_batch": "b161_bank_118",
+ "scene": "bank_118",
+ "names": "邪王ビング = Bing; 邪帝ギール = Gheel; 竜のキバ = Dragon Fang (short: DrgnFang); 聖なる原石 = Holy Ore; ププ = Pupu; ハナカシ = Hanakashi; ガスタ = Gasta; ランス = Reims; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "02343acc45b2daff",
+ "rows": [
+  {
+   "unit_id": "u_90adb597f03b",
+   "class": "dialogue",
+   "jp": "あらまっ{1A}せっかく\\n{1A}かわいい{1A}ププちゃんが\\n{1A}手に入るざますのに…\\n{1E}しょうがないざます\\n{1A}他の人には{1A}あげないざますから\\n{1A}また{1A}後で来るといいざます",
+   "jp_show": "あらまっ せっかく\\n かわいい ププちゃんが\\n 手に入るざますのに…\\n{1E}しょうがないざます\\n 他の人には あげないざますから\\n また 後で来るといいざます",
+   "old_en": "Oh dear! And you could have gotten the cute little Pupu...\\n{1E}It can't be helped. I won't give it to anyone else, so come back later.",
+   "constraints": "max_slot=84;lines<=6",
+   "fit": {
+    "src": "84",
+    "enc_bytes": "90",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=84;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_7ba1838e0ec2",
+   "class": "record",
+   "jp": "＠·10·が\\n＠·11·を受け取って\\n＠·12·の道具袋に入れた{1B}",
+   "jp_show": "@[10]が\\n@[11]を受け取って\\n@[12]の道具袋に入れた",
+   "old_en": "@[10] received @[11]\\nand put it in @[12]'s item bag.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "34",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_647d4ab9cc67",
+   "class": "dialogue",
+   "jp": "ププ{1A}プペ\\n{1A}プウーン{1B}",
+   "jp_show": "ププ プペ\\n プウーン",
+   "old_en": "Pupu, pupe.\\nPuuun.",
+   "constraints": "max_slot=12;lines<=2",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "15",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "123",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_d70f66929acd",
+   "class": "dialogue",
+   "jp": "ガスタの村には{1A}なぜか\\n{1A}ブタが{1A}いっぱい\\n{1A}いるんですってさ",
+   "jp_show": "ガスタの村には なぜか\\n ブタが いっぱい\\n いるんですってさ",
+   "old_en": "I hear Gasta Village has lots and lots of pigs, for some reason.",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "44",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_634b556621ef",
+   "class": "dialogue",
+   "jp": "ほこらの西の方に\\n{1A}ランスの村が{1A}あるそうよ\\n{1A}\\n{1E}男の人たちは{1A}戦いに出て\\n{1A}女の人ばかり{1A}なんですって\\n{1A}かわいそうねぅ",
+   "jp_show": "ほこらの西の方に\\n ランスの村が あるそうよ\\n \\n{1E}男の人たちは 戦いに出て\\n 女の人ばかり なんですって\\n かわいそうねぅ",
+   "old_en": "I hear Reims Village is west of the shrine.\\n{1E}They say the men all went off to fight, so only women are left. How sad.",
+   "constraints": "max_slot=71;lines<=6",
+   "fit": {
+    "src": "71",
+    "enc_bytes": "76",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=71;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_4ab80d2fef07",
+   "class": "dialogue",
+   "jp": "ランスの村も{1A}ひと安心だろうな\\n{1A}うわさじゃ{1A}邪王ビングが\\n{1A}倒されたということだしな",
+   "jp_show": "ランスの村も ひと安心だろうな\\n うわさじゃ 邪王ビングが\\n 倒されたということだしな",
+   "old_en": "Reims Village must be relieved. The rumor is Evil King Bing has been defeated.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "52",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_063ccfd869b9",
+   "class": "dialogue",
+   "jp": "ギールには{1A}邪王ビングという\\n{1A}部下が{1A}いるそうだが\\n{1A}たぶん…\\n{1E}ランスの村のそばの\\n{1A}城に住むのが{1A}ビングじゃないか？\\n{1A}\\n{1E}なんでも\\n{1A}邪王は{1A}オースの印を\\n{1A}隠し持ってるそうじゃないか{1B}",
+   "jp_show": "ギールには 邪王ビングという\\n 部下が いるそうだが\\n たぶん…\\n{1E}ランスの村のそばの\\n 城に住むのが ビングじゃないか？\\n \\n{1E}なんでも\\n 邪王は オースの印を\\n 隠し持ってるそうじゃないか",
+   "old_en": "I hear Gheel has a subordinate named Evil King Bing, but probably...\\n{1E}Isn't Bing the one in the castle near Reims Village?\\n{1E}They say the Evil King is secretly holding Aus's seal.",
+   "constraints": "max_slot=110;lines<=9",
+   "fit": {
+    "src": "110",
+    "enc_bytes": "122",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=110;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_47edb0503fd7",
+   "class": "dialogue",
+   "jp": "いかがですか？\\n{1A}このハナカシが{1A}作曲した町の曲\\n{1A}＠Ｍ様を{1A}讃えた曲です{1B}",
+   "jp_show": "いかがですか？\\n このハナカシが 作曲した町の曲\\n @M様を 讃えた曲です",
+   "old_en": "How do you like it? This town song composed by Hanakashi. It praises @M.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "50",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  }
+ ]
+}

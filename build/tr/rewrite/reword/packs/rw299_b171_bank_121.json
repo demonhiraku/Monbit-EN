@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw299_b171_bank_121",
+ "source_batch": "b171_bank_121",
+ "scene": "bank_121",
+ "names": "邪王ビング = Bing; 竜のウロコ = Dragon Scale (short: Scale); 勇者の鎧 = Hero's Armor (short: HeroML); タルク = Tark; 邪王 = Evil King",
+ "fingerprint": "ec5733d2b35e1644",
+ "rows": [
+  {
+   "unit_id": "u_f0129a46b8f0",
+   "class": "dialogue",
+   "jp": "·15·人の邪王の中に\\n{1A}ビングっていう\\n{1A}魔女のいること{1A}知ってる？\\n{1E}そのビングを\\n{1A}やっつけに行ったのよ{1B}\\n{1A}お父さんたち",
+   "jp_show": "[15]人の邪王の中に\\n ビングっていう\\n 魔女のいること 知ってる？\\n{1E}そのビングを\\n やっつけに行ったのよ \\n お父さんたち",
+   "old_en": "Do you know that among the [15] Evil Kings there's a witch named Bing?\\n{1E}My dad and the others went to defeat her.",
+   "constraints": "max_slot=70;lines<=1",
+   "fit": {
+    "src": "70",
+    "enc_bytes": "72",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=70;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d0c17371e85c",
+   "class": "dialogue",
+   "jp": "ほこらの南の\\n{1A}湖の島に行くと\\n{1A}タルクの村ってのがあるぜ",
+   "jp_show": "ほこらの南の\\n 湖の島に行くと\\n タルクの村ってのがあるぜ",
+   "old_en": "Go to the island in the lake south of the shrine and you'll find Tark Village.",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "49",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a4e38e4879f1",
+   "class": "record",
+   "jp": "紹介します{1B}\\n{1A}\\n{1A}",
+   "jp_show": "紹介します \\n \\n",
+   "old_en": "Let me introduce you.\\n\\n",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "15",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_d0d43ea61695",
+   "class": "dialogue",
+   "jp": "ぼくの{1A}フィアンセです{1B}\\n{1A}おかげで{1A}約束通り結婚できます\\n{1A}ほんとーに{1A}ありがとう{1B}",
+   "jp_show": "ぼくの フィアンセです \\n おかげで 約束通り結婚できます\\n ほんとーに ありがとう",
+   "old_en": "This is my fiancee. Thanks to you, we can marry as promised. Thank you so much.",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "51",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_241616f86ea5",
+   "class": "dialogue",
+   "jp": "お店の主人たちも帰り\\n{1A}以前のように\\n{1A}店を{1A}やるようになりましたわ",
+   "jp_show": "お店の主人たちも帰り\\n 以前のように\\n 店を やるようになりましたわ",
+   "old_en": "The shopkeepers have returned and are running their shops like before.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "46",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2f4060f868d9",
+   "class": "markerless-plain",
+   "jp": "んげつのたて）\\n装備すると{1A}防御力が\\n·16··10·ポイントあがる",
+   "jp_show": "んげつのたて）\\n装備すると 防御力が\\n[16][10]ポイントあがる",
+   "old_en": "Shield of the Moon\\nWhen equipped, defense rises by [16][10] points.",
+   "constraints": "max_slot=34",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "43",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34"
+   }
+  },
+  {
+   "unit_id": "u_9a65c1d1ec9b",
+   "class": "markerless-plain",
+   "jp": "竜のウロコ（りゅうのうろこ）\\n戦闘中使うと{1A}すこしの間だけ\\n防御力が{1A}·12·倍にあがる",
+   "jp_show": "竜のウロコ（りゅうのうろこ）\\n戦闘中使うと すこしの間だけ\\n防御力が [12]倍にあがる",
+   "old_en": "Dragon Scale\\nUsed in battle, defense rises to [12] times its value for a short time.",
+   "constraints": "max_slot=53",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "55",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53"
+   }
+  }
+ ]
+}

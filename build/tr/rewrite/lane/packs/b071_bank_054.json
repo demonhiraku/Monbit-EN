@@ -1,0 +1,225 @@
+{
+ "batch_id": "b071_bank_054",
+ "scene": "bank_054",
+ "prev": [
+  {
+   "unit_id": "u_1f334aeda54d",
+   "jp": "ブヒ ブヒヒッ\\n 何度 橋をかけたって\\n 俺様が ぶっこわしてやるぜ"
+  },
+  {
+   "unit_id": "u_fcd853b546b9",
+   "jp": "ブヒヒッ なんだ？ そりゃ…\\n とかげだか カエルだか\\n 変なもん 連れてやがるな"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_3feb4ee86d78",
+   "jp": "ま まあ 夢のようですわ \\n @Mさん よく会いに…\\n ナーナ うれしいっ チュッ \\n@Mは\\n少し 元気が出たような気がした \\n"
+  },
+  {
+   "unit_id": "u_28f276f20e5a",
+   "jp": "ナーナは いつも いつまでも\\n @Mさんの 無事を祈ってます\\n また会えたら うれしいな"
+  }
+ ],
+ "names": "邪帝ギール = Gheel; ドーラの実 = Dora Fruit (short: DoraFruit); ナーナ = Naana; トモホン = Tomohon; ヤンプ = Yamp; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_71fd41ad1478",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "ブキーッ{1B}{1A}なんだ{1A}そいつは…\\n{1A}なまいきに{1A}ツノを生やしてよ{1B}\\n{1A}おーしっ{1A}俺様と勝負しろいっ{1B}",
+   "jp_show": "ブキーッ なんだ そいつは…\\n なまいきに ツノを生やしてよ \\n おーしっ 俺様と勝負しろいっ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_35086d0d6fe3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=215;lines<=1",
+   "jp": "せっ者{1A}トモホンと申す者\\n{1A}先の戦いで{1A}ギールに敗れましてな\\n{1A}いわば落武者ですわい{1A}ハハハ\\n{1E}え{1B}？{1A}おぬし·11·人で毒の島へ…\\n{1A}それは大変なことで{1A}ありますぞ{1B}\\n{1A}途中{1A}どんな化物に出会うやら\\n{1E}しかし{1A}ドラゴンのためとあれば\\n{1A}門を開けねば{1A}なりませんな\\n{1A}うーむ…\\n{1E}どれ{1A}せっ者お手伝いいたそう{1B}\\n{1A}なーに{1A}困った時はおたがいさま\\n{1A}では{1A}まいりますか…ハハハハ",
+   "jp_show": "せっ者 トモホンと申す者\\n 先の戦いで ギールに敗れましてな\\n いわば落武者ですわい ハハハ\\n{1E}え ？ おぬし[11]人で毒の島へ…\\n それは大変なことで ありますぞ \\n 途中 どんな化物に出会うやら\\n{1E}しかし ドラゴンのためとあれば\\n 門を開けねば なりませんな\\n うーむ…\\n{1E}どれ せっ者お手伝いいたそう \\n なーに 困った時はおたがいさま\\n では まいりますか…ハハハハ",
+   "legacy_len": 355
+  },
+  {
+   "unit_id": "u_fbe65ff2b1b4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=24",
+   "jp": "トモホンが\\n＠Ｍの\\n仲間に{1A}加わった",
+   "jp_show": "トモホンが\\n@Mの\\n仲間に 加わった",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_7b2fb9578042",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "門の外は{1A}邪悪な者がうろついてる\\n{1A}悪いが{1A}村を守るため\\n{1A}門を開けることは{1A}できんのだ{1B}",
+   "jp_show": "門の外は 邪悪な者がうろついてる\\n 悪いが 村を守るため\\n 門を開けることは できんのだ",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_12090666dc7b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=94;lines<=1",
+   "jp": "頼むぜ{1A}モンビットさん{1B}\\n{1A}ドラゴンに{1A}ドーラの実を\\n{1A}いっぱい{1A}食べさせてね{1B}\\n{1E}そして{1A}もっともっと\\n{1A}大きくて{1A}強いドラゴンに育てて\\n{1A}悪いギール達を{1A}やっつけてね{1B}",
+   "jp_show": "頼むぜ モンビットさん \\n ドラゴンに ドーラの実を\\n いっぱい 食べさせてね \\n{1E}そして もっともっと\\n 大きくて 強いドラゴンに育てて\\n 悪いギール達を やっつけてね",
+   "legacy_len": 124
+  },
+  {
+   "unit_id": "u_8f0cbb2cbfb5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "えーっ{1B}{1A}かわいそうに\\n{1A}ドラゴンは{1A}やっぱ病気だったの？\\n{1A}早く{1A}治してあげてね",
+   "jp_show": "えーっ かわいそうに\\n ドラゴンは やっぱ病気だったの？\\n 早く 治してあげてね",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_4d0a943c48b2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=17;lines<=3",
+   "jp": "あれ{1A}あれ{1B}{1A}ドラゴン連れてる{1B}",
+   "jp_show": "あれ あれ ドラゴン連れてる",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_31648cd1a6f6",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=25",
+   "jp": "す{1A}すっげーなー{1B}\\n{1A}けどさ{1A}なんだか変だよ…",
+   "jp_show": "す すっげーなー \\n けどさ なんだか変だよ…",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_b9ac7f632efe",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "ほら{1A}ほら{1A}ドラゴンたら\\n{1A}ちょっと{1A}元気が無いみたいだよ\\n{1A}病気じゃないのかい？",
+   "jp_show": "ほら ほら ドラゴンたら\\n ちょっと 元気が無いみたいだよ\\n 病気じゃないのかい？",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_28e4378b8bed",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "ぼくらの村の村長さんは\\n{1A}とっても物知りなんだよ\\n{1A}ぼくも{1A}もっと勉強しなきゃ",
+   "jp_show": "ぼくらの村の村長さんは\\n とっても物知りなんだよ\\n ぼくも もっと勉強しなきゃ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_dc9b1e6efcc8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "おっと{1B}{1A}こいつあ{1A}病気だぜ{1B}\\n{1A}こんな所にいちゃ{1A}いけないや\\n{1A}村長さんの家に{1A}つれて行こう{1B}",
+   "jp_show": "おっと こいつあ 病気だぜ \\n こんな所にいちゃ いけないや\\n 村長さんの家に つれて行こう",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_d9784548d501",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "旅をするのも{1A}楽じゃないよな\\n{1A}まして{1A}世界がこんなありさまじゃ\\n{1A}何が起きることやら……",
+   "jp_show": "旅をするのも 楽じゃないよな\\n まして 世界がこんなありさまじゃ\\n 何が起きることやら……",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_b57b42d47cf3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "やあ{1B}{1A}旅をしてるのかね？\\n{1A}勇気があるんだなあ\\n{1A}どうだね{1A}外のようすは…",
+   "jp_show": "やあ 旅をしてるのかね？\\n 勇気があるんだなあ\\n どうだね 外のようすは…",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_a6ac3a0c1aae",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "村の北{1A}毒の沼の島より\\n{1A}さらに川沿いを{1A}東へ行けば\\n{1A}ヤンプの村が{1A}ありますわ{1B}",
+   "jp_show": "村の北 毒の沼の島より\\n さらに川沿いを 東へ行けば\\n ヤンプの村が ありますわ",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_075b12711f3d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=93;lines<=6",
+   "jp": "えへへ…{1A}ここだけの話だけど\\n{1A}谷向こうにいる{1A}ナーナちゃんて\\n{1A}とても{1A}かわいいんだ\\n{1E}あれ…？{1A}で{1A}でも{1A}君も\\n{1A}すっごく{1A}かわいいんだね\\n{1A}まいったな{1A}ドキドキドキ…",
+   "jp_show": "えへへ… ここだけの話だけど\\n 谷向こうにいる ナーナちゃんて\\n とても かわいいんだ\\n{1E}あれ…？ で でも 君も\\n すっごく かわいいんだね\\n まいったな ドキドキドキ…",
+   "legacy_len": 109
+  },
+  {
+   "unit_id": "u_e7d01ab18291",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "ゲゲッ…{1A}ナーナちゃんが\\n{1A}君のことを{1A}王子さまだって{1B}？\\n{1A}んなバカなー{1A}ぐっすん{1B}",
+   "jp_show": "ゲゲッ… ナーナちゃんが\\n 君のことを 王子さまだって ？\\n んなバカなー ぐっすん",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_0271aed26f6f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=132;lines<=1",
+   "jp": "えへへ…{1A}ここだけの話だけど\\n{1A}谷向こうにいる{1A}ナーナちゃんて\\n{1A}とても{1A}かわいいんだ\\n{1E}だからって{1A}会いに行くのは\\n{1A}やめといた方が{1A}いーぜ{1B}\\n{1A}\\n{1E}おいらみたいに{1A}カッコよくたって\\n{1A}ふられちゃうんだからね\\n{1A}君じゃ{1A}ぜーんぜん無理だよっ{1B}",
+   "jp_show": "えへへ… ここだけの話だけど\\n 谷向こうにいる ナーナちゃんて\\n とても かわいいんだ\\n{1E}だからって 会いに行くのは\\n やめといた方が いーぜ \\n \\n{1E}おいらみたいに カッコよくたって\\n ふられちゃうんだからね\\n 君じゃ ぜーんぜん無理だよっ",
+   "legacy_len": 171
+  },
+  {
+   "unit_id": "u_19f66ce4aa54",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "この世界を征服しようとしてる\\n{1A}邪帝ギールって{1A}どんな奴だろ？\\n{1A}きっと{1A}ママよりも恐いんだろうな",
+   "jp_show": "この世界を征服しようとしてる\\n 邪帝ギールって どんな奴だろ？\\n きっと ママよりも恐いんだろうな",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_5ed2365d3af1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "うちの子ったら{1A}いくら言っても\\n{1A}ギールごっこなんて{1A}するんですの\\n{1A}今も{1A}叱ったばかりですのよ{1B}",
+   "jp_show": "うちの子ったら いくら言っても\\n ギールごっこなんて するんですの\\n 今も 叱ったばかりですのよ",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_dc9343203449",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "えがったー{1B}{1A}ふんとによ\\n{1A}橋が{1A}かかったで\\n{1A}村の行き来が{1A}できるでよー{1B}",
+   "jp_show": "えがったー ふんとによ\\n 橋が かかったで\\n 村の行き来が できるでよー",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_783f91bcdf1d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=84;lines<=1",
+   "jp": "困っちまったよ\\n{1A}火山の噴火の時によお\\n{1A}おっきな地割れが{1A}できてよ\\n{1E}おかげで{1A}うちらの村は\\n{1A}南北まっぷたつよ{1B}\\n{1A}どーすんべな{1A}まったくよお",
+   "jp_show": "困っちまったよ\\n 火山の噴火の時によお\\n おっきな地割れが できてよ\\n{1E}おかげで うちらの村は\\n 南北まっぷたつよ \\n どーすんべな まったくよお",
+   "legacy_len": 130
+  },
+  {
+   "unit_id": "u_bc3f954e798e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "私の名は{1A}ナーナです\\n{1A}ああ{1A}夢の王子さまにそっくりの\\n{1A}＠Ｍさまが{1A}忘れられないわ…",
+   "jp_show": "私の名は ナーナです\\n ああ 夢の王子さまにそっくりの\\n @Mさまが 忘れられないわ…",
+   "legacy_len": 66
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+1	Because you cleaned the sea, the child was able to return. It seems things have become troublesome. To wash away the village... it must be the work of an evil one. Will you use that power to defeat Evil King Buul and take back Ameri's seal? Then, my child and I will help you and the villagers!	OK
+2	Yo! You guys came to this town lured by the song, right?	OK
+3	It's annoying! We got made into Satrimes's bait!	OK
+4	Satrimes has strange powers. The Truth Orb should be useful!	OK
+5	Hee hee! You guys, sorry, you cannot go home. It's troublesome if the truth is spoken. Become spirits and live happily on this island. There are many friends here. Hee hee!	WRONG	high	The Japanese says '帰ることはできないよ' (cannot go home), while the English says 'you can go home' (can go home). This is a direct contradiction in meaning (can vs cannot). The Japanese says '本当の事を話されては困るのさ' (troublesome if the truth is told), English says 'It's trouble if the truth is told' (same). The rest matches.	Hee hee! Sorry, you can't go home. It's trouble if the truth is told. Become spirits and live happily on this island. There are many friends here. Hee hee!
+6	The people of this town all came across the sea, but they became unwilling to go back!	OK
+7	This town is the best! Everyone is very kind, and everything is cheap!	OK
+8	Crystal Knife (Crystal Knife). When equipped, attack power rises by [12][15] points.	OK
+9	Equipping the Boomerang increases attack power by [12][12] points against both distant and nearby enemies.	OK
+10	Equipping the Steel Axe increases attack power by [14][15] points.	OK
+11	A magic gem that allows instant travel to any village or town you have visited; it can be used forever!	OK
+12	Equipping the Moon Veil increases defense power by [12][10] points.	OK
+13	Equipping the Winged Dress increases defense power by [13][17] points.	OK
+14	Equipping the Iron Mask increases defense power by [12][10] points.	OK
+15	Equipping the Star Shield increases defense power by [13][12] points.	OK
+16	[@10] can now use magic!	OK
+17	What a brave person you are. I am okay now.	OK
+18	I'm sorry to have worried you. I made you take a detour for my sake... I am so happy!	OK
+19	Come on, let's go. Aim for the Evil Emperor Gheel's castle!	OK
+20	Oh? My earring... only one side! Princess @Q came to speak. @M-sama, perhaps... do you not know of the earring?	MISSING	high	The Japanese says 'only one side' (implying one is missing), whereas the English says 'only one' (ambiguous, could mean she has one or is looking for one). The Japanese explicitly states the earring is incomplete. The Japanese asks 'do you not know' (negative question expecting 'yes'), while the English asks 'do you know' (neutral question).	Oh? My earring... only one side! Princess @Q spoke to you. @M-sama, perhaps... do you know of the earring?
+21	Give the earring to Princess @Q?	OK
+22	Eh! You kept it for me? Thank you, @M-sama! It was important equipment to me! Princess @Q received the earring!	OK
+23	However, Monbit realized he did not have the earring!	OK
+24	@[10] caused a blizzard!	OK
+25	Thank you for saving the princess! Please visit us anytime!	OK
+26	Uuuu, it's so pitiful, the princess... We can't do anything about it.	OK
+27	Great Vigor Moss. When used on a wounded body, it restores [17][10] points of stamina. It is a medicinal moss.	OK
+28	Napple Bomb. When thrown, it bursts and deals damage.	OK
+29	I have deeply apologized! If it is you, you will also be able to destroy this evil world!	OK
+30	The King says he will give the castle's treasure to those who save the princess.	OK
+31	It is said that this castle holds a great treasure that will save all who fall in battle.	OK
+32	Oh! Oh! You...	OK
+33	Do you have [14] Purple Pearls? How wonderful!	OK
+34	Oh, my dear princess was turned into a cat by the curse of the evil one from the sea. I wonder if anyone has the courage to cross the sea, seek the pearls, and travel the world... When [14] are gathered, the princess can be human again. Oh, princess, how pitiful... I beg you, if you get [14] pearls, won't you give them to me? In return, I'll give you the castle's treasure.	OK
+35	Oh, I thank you! With this, my dear princess can be human again.	OK
+36	Meow! Meow!	OK
+37	Because I returned to human thanks to you, I will not forget the grateful heart!	OK
+38	I, somehow, find myself drawn to you very much.	OK
+39	Even if you search the whole world for someone as brave as you, surely there is none.	OK
+40	I will never forget my gratitude to you!	OK
+41	Ah! You... me...	MISSING	high	The Japanese is an exclamation of surprise followed by an incomplete sentence (likely 'You saved me!' or 'You found me!'). The English interprets this as a stutter ('you... me...') which loses the specific action implied by the context of a rescue.	Ah! You... saved me!
+42	I am very happy to have been helped by a wonderful person like you who has courage!	OK
+43	Please take care and continue your journey.	OK
+44	I am praying for your safe journey.	OK
+45	The chest contained @[11] gold.	OK
+46	The chest contained @[11].	OK
+47	I will surely become a fine evil soldier that Lord Gheel will like!	OK
+48	We fight for Lord Gheel! I will not let you go back!	OK
+49	I am a proud evil soldier! I am Lord Gheel's loyal subordinate!	OK
+50	@S blew @[11].	OK
+51	@[10] fell into sleep!	OK
+52	@[10] sang Ena's song!	OK
+53	@[10] used Thought Wave! On the stone tablet, letters left by Baschi were written. @[10] read the stone tablet.	OK
+54	@M used @[10].	OK
+55	What! @D grew into a Fire Dragon! @D breathed fire!	OK
+56	Moooo, moo-moooo!	UNCLEAR	high	The English 'Mooo, momooo' is a poor phonetic representation of the Japanese onomatopoeia. The Japanese 'モオー モモーオ' implies a long, drawn-out, perhaps slightly stuttering or wavering roar (Mo-o-o, Mo-mo-o-o), whereas the English version sounds like a simple cow moo or a typo. It loses the specific 'dragon roar' nuance of the original sound effect.	Moooo, moo-moooo!
+57	Nmoon!	OK
+58	My father said that the finest armor in the world belongs to the Great Priest of Monbit. They say the Monbit hid it so that it would not be given to those with evil hearts, but is it really true?	OK
+59	When the White Ribbon is equipped, defense increases by [11][15] points.	OK
+60	When the Winged Dress is equipped, defense increases by [14][12] points.	OK
+61	Well, well, dear guest, you have come across the sea? You must be tired. Please take a bath and restore your energy for tomorrow!	OK
+62	I am traveling looking for a rare Purple Pearl, but I have no idea where it is...	OK
+63	Ah, is that so? What a shame! Please come by again sometime. We are open anytime!	OK
+64	Yes, welcome, traveler! However, what is this, guest? I too have traveled pulling a cart, and there are kind people in this world. My cart got stuck in a rut and I was in trouble, but you helped me with just one word... Ah, that saved me. Oh, you... could you be... Ah, sorry! You look alike. The place with long ears... Anyway, guest, the bath fee for the undersea hot spring for your party is [11][10][10] gold. Will you go in?	OK
+65	What a pity. Please come again, customer. We are open anytime!	OK
+66	Well, it was worth the trip from far away. For this hot spring, [11][10][10] gold is cheap, right, sir?	OK
+67	As expected! My eyes were correct. You will surely save the world someday.	OK
+68	Above all, your courage, your wisdom, and... your heart of love will destroy evil! From now on, please cherish your heart that loves companions, your heart that loves people, and your heart that loves the world, and continue your journey!	OK
+69	Oh, my, my! You helped me before. Did the Sea Horn come in handy?	OK
+70	Oh, it is you! ...Then, please take this by all means!	OK
+71	Oh, my, my! Thank you very much! I was finally able to become free!	OK
+72	I am Kikuji. I was shut in here by that Banger's curse.	OK
+73	I thought so, but... what a pity! It seems you have no female companions! If there is no female power, giving you this important thing would only make it a burden! I will never forget that you helped me. Let us meet again!	OK
+74	I see... It can't be helped. But... if my eyes don't deceive me, you are the saviors. Someday, surely, this Sea Horn will be of use to you. Come get it anytime!	OK
+75	Could it be that you are the @M I've heard about, who left Noor village? Oh, I knew it! Thank you for saving us when the world fell into darkness!	OK
+76	If my friend is safe, that's good... You too, travel carefully. At sea, you never know what will happen!	OK
+77	Last time I went to sea, I forgot my Hoop Gem. I couldn't get home and had a terrible experience!	OK
+78	This is Yourland. The village's name is Talia, a Trop village!	OK
+79	Yes, a person called @M defeated Ero, they say. I bet they were cool!	OK
+80	My grandpa used to say Ulba village is nearby.	OK
+81	Eh, weird one! Your ears are long, and besides, isn't the person behind you warm? You're wearing such a stuffed animal!	MISSING	high	The English omits the complaint about the character being cold ("isn't the one in back hot?") and the specific detail that the character is wearing a stuffed animal ("ぬいぐるみ").	Eh, weird! Your ears are long, and besides, isn't the person behind you warm? You're wearing such a stuffed animal!
+82	Wow! Your ears are long. You look like the Monbit people my mother has heard of.	OK
+83	I saw the evil one take [11] men to the row of [13] houses on the north coast of Sealand.	OK
+84	Poor thing... I hope someone brave can help him. What happened to that man...	OK
+85	When you equip the Moon Veil, defense rises by [12][16] points.	OK
+86	When you equip the Star Knife, attack power rises by [14][11] points.	OK
+87	When you equip the Boomerang, attack power rises by [14][14] points against both far and near enemies.	OK
+88	Ugh, cold, cold! What is with this coldness?! H- H- HACHOO!	OK
+89	Good, isn't it? It seems you can now travel through Amerirand by land!	OK
+90	What a joy! Just like before, Amerirand has truly become warm again.	OK
+91	As I thought... no, I understand. We must not let the evil ones know openly.	OK
+92	My grandpa fought the evil army long ago... Please avenge him for me too!	OK
+93	There are stories that there is a tunnel between Amerirand and Ausland to the south!	OK
+94	If you go north along the coast, there is a place called Selina's village. Far south is Kaple's village.	WRONG	high	The Japanese says 'Go north along the coast to find Selina's village. Far south is Kaple's village.' The English says 'Go south along the coast to find Selina's village. Far south is Kaple's village.' This is a critical error. The Japanese says '北の方' (north), the English says 'south'.	Go north along the coast to find Selina's village. Far south is Kaple's village.
+95	When equipped, the Crystal Knife raises attack power by [13][10] points.	OK
+96	The snowman I made melted away... sniffle!	OK
+97	Did you see the snowman that I made at the entrance?	OK
+98	Achoo! Whew... Did I catch a cold? A-a-a-a-choo! Good grief, what a mess. Why is it so cold? There wasn't any mountain of ice here before.	OK
+99	When the Power Hammer is equipped, attack power rises by [15][16] points.	OK
+100	When the Star Hairpin is equipped, defense rises by [12][10] points.	OK
+101	When the Star Shield is equipped, defense rises by [13][17] points.	OK
+102	When the Steel Armor is equipped, defense rises by [16][10] points.	OK
+103	What a nice day, isn't it? We've come all the way to Kaple's village. Welcome to our Poko village!	OK
+104	It seems someone beat Evil King Buul. What a brave person that was!	OK
+105	Yay! Yay! I'm happy, happy, happy. It's good that it got warm.	OK
+106	Cough, cough, ahem. Excuse me. I caught a cold. Before, it was never this cold, but what on earth has happened...	OK
+107	The continent to the east is Ausland. Going south leads to a big bay, and on that island...	WRONG	high	The Japanese says 'Go south' (南へ下ると). The English says 'Go north'. This is a direct contradiction in direction.	The east continent is Ausland. Go south to a big bay, and on its island...
+108	What a surprise! There is a rare Purple Pearl there! Maybe, I think. Cough.	MISSING	high	The Japanese expresses surprise ('Nanto') and states the existence of the Pearl as a possibility ('might be there, I think'). The English says 'They say... might be there, they do', adding a hearsay element ('They say') not present in the Japanese, which presents it as the speaker's own thought/observation.	What a surprise! There might be a rare Purple Pearl there! I think so. Cough.
+109	From now on, I will listen properly to what my mother and the others say!	OK
+110	Thank you for saving the children! You can rest assured that they can play outside now.	OK
+111	To think a monster lives so near the village... What a terrible thing!	OK
+112	A traveler in the village said something strange. Could it be related to this incident?	OK
+113	Please! I am worried about the children. Could you investigate their whereabouts? Please, I entrust this to you!	OK
+114	The village children will surely not forget, even when they grow up, that you saved them!	OK
+115	These are all the missing children... Oh, good, good. Hurry home quickly!	OK
+116	A monster called Algoll... That was it, wasn't it? How can I repay you... Yes! Please take this. It is the treasure passed down in the village, Revival Sand. And... That dreadful @[11], I will take responsibility and keep it for you.	OK
+117	@[10] handed over @[11].	OK
+118	@[12] handed over @[11].	OK
+119	If a companion ever dies, please use that Revival Sand! Thank you very much!	OK
+120	I am the village elder. Did the villagers tell you about the incident?	OK
+121	Or is it something else? Are you saying you have some power to do something about it? Huh? You're thinking of others! In these times, if you're traveling, go back! Go away!	OK
+122	Thank you for helping us kids who were about to be used as tools by the evil one!	OK
+123	Thank you for helping us!	OK
+124	Where did everyone go...? It's so boring.	OK
+125	Yay, yay! I'm so glad! Everyone was able to come back!	OK
+126	I wonder what happened? Imuka and Toi and everyone are all gone.	OK
+127	Whaaat? My child vanished? Ugh... thud.	OK
+128	I disappeared and made Grandpa worry. I have to be more careful from now on.	OK
+129	Thank you! Our child has returned safely. Truly, thank you!	OK
+130	We are the Poppo race. Our homes are inside the trees!	OK
+131	If you go around to the east of Ausland, there is Utal's village. They live in a pumpkin house.	WRONG	high	The English says 'west', but the Japanese says 'east' (東).	Go around to the east of Ausland and you'll find Utal's village. They live in a pumpkin house.
+132	Hello! You came to look through the telescope, didn't you? The fee is [11][10] gold! Right now, you can see the floating continent floating in the vast sky! Just put the fee in the slot. Want to try looking?	OK
+133	[@10] put [11][10] gold into the telescope's fee slot.	OK
+134	Is that so? That is a pity. Please come again.	OK
+135	Haven't you heard of it somewhere? That there is a Utopia island... I believe that is true...	MISSING	high	The English drops the speaker's opinion ('I believe that is true' / 見とる) and the rhetorical question structure ('Haven't you heard...?'). It just states the rumor exists.	Haven't you heard? There's supposedly a Utopia island somewhere. I believe that's true...
+136	I know! The evil star, the demon star Gheel, comes once every [13][10][10] years.	OK
+137	Phew! I'm in trouble being out here in this cold. I'm the lookout, but if the evil army comes...	MISSING	high	The Japanese explicitly states the character is the 'lookout' (見張り番). The English omits this role entirely. The Japanese ends with 'if the evil army comes...' implying a consequence or action follows, while the English ends with 'then...' which is a fragment, but the missing role of the speaker is the main loss.	Phew! I'm in trouble being out here in this cold. I'm the lookout, but if the evil army comes...
+138	Oh my! Oh my, oh my, oh my! What you are holding is...	OK
+139	[@10] received the Mist Robe!	OK
+140	This is our Tosk village, and it is called Dale.	OK
+141	Super Vigor Moss. When used on a wounded body, it restores [11][16][10] points of stamina. A medicinal moss.	OK
+142	Ice Tent. A magic tent that can be pitched anywhere on snowy plains. Resting in it restores HP and MP.	OK
+143	Ugh... shiver, shiver... It's so cold...	OK
+144	Eek! Eek!	OK
+145	Hey, just ask me, didn't you see a strange fellow? Oh really... it seems like a strange fellow is wandering around.	MISSING	high	The Japanese includes a specific question asking if the player saw a strange person ('didn't you see a strange guy?'). The English version cuts this entire question off, leaving only the speaker's reaction ('I see...').	Hey, let me ask you something. Didn't you see a strange guy around? Oh really... it seems like a strange fellow is wandering around.
+146	It's freezing, you! I can't believe Seidon helped me.	WRONG	high	The Japanese starts with 'ずこいねえ' (Zukoi nee), which is an exclamation of cold ('It's freezing!' or 'So cold!'). The English translates this as 'Amazing, you!', which changes the meaning entirely from a physical sensation to a compliment.	It's freezing, you! I can't believe Seidon helped me.

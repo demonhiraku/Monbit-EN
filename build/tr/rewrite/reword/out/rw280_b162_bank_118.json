@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw280_b162_bank_118",
+ "fingerprint": "0fffc4fb94ce9f9c",
+ "units": {
+  "u_1e08a9c3d23c": {
+   "old": "Wha-wha-what?! Ohhh! Could you be...?\\n{1E}The famous brave traveler who saved the continent and rebuilt the towns?\\nOh, forgive me!\\n{1E}No way... it's really true! The Great Priest of the Monbit is here like this!\\n{1E}Mmm, mmmmm! I'm moved! This emotion has stirred up my creative urge!\\n{1E}I can do it! I can make a town tune! Next time you come to town, music will be playing in the town!\\n{1E}Great Priest of the Monbit! I will compose a town tune praising @M's courage, strength, and love!",
+   "new": "Wha-wha-what?! Ohhh! Are you...?\\n{1E}The famous brave traveler who saved the continent and rebuilt the towns? Forgive me!\\n{1E}No way... it's true! The Great Priest of the Monbit is here like this!\\n{1E}Mmm, mmmmm! I'm moved! This feeling has stirred my creative urge!\\n{1E}I can do it! I can make a town tune! Next time you visit, music will play in the town!\\n{1E}Great Priest of the Monbit! I'll compose a town tune praising @M's courage, strength, and love!",
+   "round": 1
+  },
+  "u_cb2a2246085a": {
+   "old": "Meteor Whip\\nWhen equipped, attack power rises by [18][15] points and allows consecutive attacks",
+   "new": "Meteor Whip\\nEquipping it raises attack power by [18][15] points and allows repeated attacks",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

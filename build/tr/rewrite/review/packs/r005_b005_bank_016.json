@@ -1,0 +1,160 @@
+{
+ "batch_id": "r005_b005_bank_016",
+ "names": "ファイヤードラゴン = Fire Dragon; シードラゴン = Sea Dragon; スカイドラゴン = Sky Dragon; 影の戦士 = Shadow; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_be7e33cb9bbb",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nアメリの印は{1A}大自然の温もりで\\nオレンジ色の{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nアメリの印は 大自然の温もりで\\nオレンジ色の 輝きにみちた",
+   "en": "Ameri's seal, set in the ring of Monbit seals,\\nglows orange with great nature's warmth."
+  },
+  {
+   "unit_id": "u_80ee67600e4f",
+   "class": "markerless-plain",
+   "jp": "アメリの印から\\nオレンジ色の光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "アメリの印から\\nオレンジ色の光が ほとばしり\\n@Dを 輝きに包んだ",
+   "en": "Orange light bursts from Ameri's seal,\\nand @D glows bright."
+  },
+  {
+   "unit_id": "u_d49254abfead",
+   "class": "markerless-plain",
+   "jp": "今{1A}アメリの印の力で\\n＠Ｄは{1A}ファイヤードラゴンに\\n進化した{1B}\\n＠Ｄは{1A}火炎をはくことが\\nできるようになった{1B}\\n＠Ｄの{1A}傷がいえた{1B}\\n＠Ｄの体に{1A}力がみなぎった",
+   "jp_show": "今 アメリの印の力で\\n@Dは ファイヤードラゴンに\\n進化した \\n@Dは 火炎をはくことが\\nできるようになった \\n@Dの 傷がいえた \\n@Dの体に 力がみなぎった",
+   "en": "By Ameri's seal's power,\\n@D evolved into a Fire Dragon.\\n@D can now breathe flames.\\n@D's wounds healed.\\nPower surges through @D's body."
+  },
+  {
+   "unit_id": "u_09643cdb0b3c",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nオースの印は{1A}人々を育む愛の力\\nムラサキの{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nオースの印は 人々を育む愛の力\\nムラサキの 輝きにみちた",
+   "en": "Aus's seal, set in the Monbit seal ring,\\nglows purple with love that nurtures people."
+  },
+  {
+   "unit_id": "u_8422925aa072",
+   "class": "markerless-plain",
+   "jp": "オースの印から\\nムラサキの光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "オースの印から\\nムラサキの光が ほとばしり\\n@Dを 輝きに包んだ",
+   "en": "Purple light bursts from Aus's seal,\\nand @D glows."
+  },
+  {
+   "unit_id": "u_4fe1fbb8344c",
+   "class": "markerless-plain",
+   "jp": "今{1A}オースの印の力で\\n＠Ｄは{1A}スカイドラゴンに\\n進化した{1B}\\n＠Ｄは{1A}翼がはえた{1B}\\n＠Ｍと＠Ｑを乗せて\\n空を飛べるようになった{1B}\\n＠Ｄの{1A}傷がいえた{1B}\\n＠Ｄの体に{1A}力がみなぎった",
+   "jp_show": "今 オースの印の力で\\n@Dは スカイドラゴンに\\n進化した \\n@Dは 翼がはえた \\n@Mと@Qを乗せて\\n空を飛べるようになった \\n@Dの 傷がいえた \\n@Dの体に 力がみなぎった",
+   "en": "By Aus's seal's power,\\n@D became a Sky Dragon.\\n@D grew wings.\\nWith @M and @Q aboard,\\nit can now fly.\\n@D's wounds healed.\\nPower fills @D's body."
+  },
+  {
+   "unit_id": "u_3c60b24e7746",
+   "class": "markerless-plain",
+   "jp": "＠·11·の魔法を{1A}おぼえた",
+   "jp_show": "@[11]の魔法を おぼえた",
+   "en": "Learned @[11] magic."
+  },
+  {
+   "unit_id": "u_9428397f0bde",
+   "class": "markerless-plain",
+   "jp": "オーラ\\n影の戦士を{1A}呼びますか？\\n{1A}",
+   "jp_show": "オーラ\\n影の戦士を 呼びますか？\\n",
+   "en": "Aura\\nSummon Shadow?\\n"
+  },
+  {
+   "unit_id": "u_0a3fed191f9b",
+   "class": "markerless-plain",
+   "jp": "オーラ\\n影の戦士を呼び出した{1B}\\n{1A}",
+   "jp_show": "オーラ\\n影の戦士を呼び出した \\n",
+   "en": "Aura\\nA shadow appeared!"
+  },
+  {
+   "unit_id": "u_c8304d79a890",
+   "class": "markerless-plain",
+   "jp": "呼び出すには\\nオーラが{1A}足りない",
+   "jp_show": "呼び出すには\\nオーラが 足りない",
+   "en": "Not enough Aura to summon."
+  },
+  {
+   "unit_id": "u_c7be4621c882",
+   "class": "fullscan-candidate",
+   "jp": "＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·グループに{1A}·12··10·ポイント前後の\\n＠·12·電撃の魔法",
+   "jp_show": "@[10]〉 消費ＭＰ @[11]\\n敵[11]グループに [12][10]ポイント前後の\\n@[12]電撃の魔法",
+   "en": "@[10]> MP @[11]\\nHits [11] group for about [12][10].\\n@[12] Lightning"
+  },
+  {
+   "unit_id": "u_434d9a55d254",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·グループに{1A}·17··10·ポイント前後の\\n＠·12·電撃の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]グループに [17][10]ポイント前後の\\n@[12]電撃の魔法",
+   "en": "<@[10]> MP @[11]\\nHits [11] group for about [17][10].\\n@[12] Lightning"
+  },
+  {
+   "unit_id": "u_f4c27956af58",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·グループに·11··12··10·ポイント前後の\\n＠·12·電撃の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]グループに[11][12][10]ポイント前後の\\n@[12]電撃の魔法",
+   "en": "<@[10]> MP @[11]\\nHits [11] group for about [11][12][10].\\n@[12] Lightning"
+  },
+  {
+   "unit_id": "u_90e28ff004f7",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n·11·人のＨＰを{1A}·13··10·ポイント\\n回復する魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n[11]人のＨＰを [13][10]ポイント\\n回復する魔法",
+   "en": "<@[10]> MP @[11]\\nHeals [11] person's HP by [13][10]."
+  },
+  {
+   "unit_id": "u_18ff21bf19d7",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n·11·人のＨＰを{1A}·19··10·ポイント\\n回復する魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n[11]人のＨＰを [19][10]ポイント\\n回復する魔法",
+   "en": "<@[10]> MP @[11]\\nHeals [11] person's HP by [19][10]."
+  },
+  {
+   "unit_id": "u_4ecbb0e1b7e3",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n·11·人のＨＰを{1A}全回復する魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n[11]人のＨＰを 全回復する魔法",
+   "en": "<@[10]> MP @[11]\\nFully heals [11] person's HP."
+  },
+  {
+   "unit_id": "u_8b5c3dc499f4",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n行ったことのある{1A}村や町なら\\n一瞬にして帰れる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n行ったことのある 村や町なら\\n一瞬にして帰れる魔法",
+   "en": "<@[10]> MP @[11]\\nReturns you at once to any\\ntown you've visited."
+  },
+  {
+   "unit_id": "u_becd1b4f079a",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n横一列の敵に{1A}·16··15·ポイント前後の\\n＠·12·オーロラの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n横一列の敵に [16][15]ポイント前後の\\n@[12]オーロラの魔法",
+   "en": "<@[10]> MP @[11]\\nHits a row for about [16][15].\\n@[12] Aurora"
+  },
+  {
+   "unit_id": "u_57ae043a3def",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n横一列の敵に{1A}·19··10·ポイント前後の\\n＠·12·オーロラの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n横一列の敵に [19][10]ポイント前後の\\n@[12]オーロラの魔法",
+   "en": "<@[10]> MP @[11]\\nHits a row for about [19][10].\\n@[12] Aurora"
+  },
+  {
+   "unit_id": "u_d08227685e0e",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n横一列の敵に{1A}·11··17··10·ポイント前後の\\n＠·12·オーロラの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n横一列の敵に [11][17][10]ポイント前後の\\n@[12]オーロラの魔法",
+   "en": "<@[10]> MP @[11]\\nHits a row for about [11][17][10].\\n@[12] Aurora"
+  },
+  {
+   "unit_id": "u_2afb37fe75dd",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近い敵·11·匹に{1A}·11··12··10·ポイント前後\\n遠くの敵全員に{1A}·16··10·ポイント前後の\\n＠·12·貫光の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近い敵[11]匹に [11][12][10]ポイント前後\\n遠くの敵全員に [16][10]ポイント前後の\\n@[12]貫光の魔法",
+   "en": "<@[10]> MP @[11]\\nHits [11] near foe for about [11][12][10],\\nall far foes for about [16][10].\\n@[12] Piercing Light"
+  },
+  {
+   "unit_id": "u_dc06c3d9d322",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n近い敵·11·匹に{1A}·11··19··10·ポイント前後\\n遠くの敵全員に{1A}·19··15·ポイント前後の\\n＠·12·貫光の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n近い敵[11]匹に [11][19][10]ポイント前後\\n遠くの敵全員に [19][15]ポイント前後の\\n@[12]貫光の魔法",
+   "en": "<@[10]> MP @[11]\\nHits [11] near foe for about [11][19][10],\\nall far foes for about [19][15].\\n@[12] Piercing Light"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "batch_id": "r181_b181_bank_130",
+ "names": "邪帝ギール = Gheel; 王家の証 = Royal Seal (short: RoySeal)",
+ "rows": [
+  {
+   "unit_id": "u_1ea90a106293",
+   "class": "dialogue",
+   "jp": "世界に君臨し{1A}支配するのは\\n{1A}唯一{1A}この私\\n{1A}邪帝ギールなのだ{1B}{1A}ふふふ…",
+   "jp_show": "世界に君臨し 支配するのは\\n 唯一 この私\\n 邪帝ギールなのだ ふふふ…",
+   "en": "The one who reigns over and rules the world is none other than me, Evil Emperor Gheel. Heh heh heh..."
+  },
+  {
+   "unit_id": "u_1bc8ce45ee1c",
+   "class": "dialogue",
+   "jp": "おまえたち{1A}残念だったな\\n{1A}戦うこともできず{1A}そこで\\n{1A}朽ち果ててしまおうとは…",
+   "jp_show": "おまえたち 残念だったな\\n 戦うこともできず そこで\\n 朽ち果ててしまおうとは…",
+   "en": "Too bad for you all. To think you'd rot away right there without even being able to fight..."
+  },
+  {
+   "unit_id": "u_1fd28d3d7b7b",
+   "class": "dialogue",
+   "jp": "なあに{1A}心配することはない\\n{1A}楽に{1A}眠らせてやろう\\n{1A}永遠にな…{1A}はは…はははははは…",
+   "jp_show": "なあに 心配することはない\\n 楽に 眠らせてやろう\\n 永遠にな… はは…はははははは…",
+   "en": "Don't worry. I'll let you sleep easy. Forever... ha ha... ha ha ha ha ha ha..."
+  },
+  {
+   "unit_id": "u_79531418faf1",
+   "class": "dialogue",
+   "jp": "あっ{1B}{1A}こっこりゃひどい{1B}\\n{1A}みんな{1A}毒ガスに…\\n{1A}",
+   "jp_show": "あっ こっこりゃひどい \\n みんな 毒ガスに…\\n",
+   "en": "Ah, oh no, this is terrible! Everyone's been hit by poison gas..."
+  },
+  {
+   "unit_id": "u_158ed97d270c",
+   "class": "dialogue",
+   "jp": "＠·10·さん{1B}{1A}＠·10·さん{1B}\\n{1A}しっかりしてください{1B}\\n{1A}",
+   "jp_show": "@[10]さん @[10]さん \\n しっかりしてください \\n",
+   "en": "@[10], @[10], please stay with me!"
+  },
+  {
+   "unit_id": "u_d77a0906820b",
+   "class": "dialogue",
+   "jp": "お？{1A}まだ{1A}息がある…\\n{1A}おーい{1A}みんな来てくれー{1B}\\n{1A}\\n{1E}みんなで{1A}＠·10·さんたちを\\n{1A}浮遊仙人様の所へ\\n{1A}お運びするんだっ{1B}\\n{1E}よーし…\\n{1A}せーのっ{1B}\\n{1A}\\n{1E}ワッセ{1A}ワッセ\\n{1A}ワッセ{1A}ワッセ{1A}ワッセ…\\n{1A}",
+   "jp_show": "お？ まだ 息がある…\\n おーい みんな来てくれー \\n \\n{1E}みんなで @[10]さんたちを\\n 浮遊仙人様の所へ\\n お運びするんだっ \\n{1E}よーし…\\n せーのっ \\n \\n{1E}ワッセ ワッセ\\n ワッセ ワッセ ワッセ…\\n",
+   "en": "Oh? Still breathing... Hey all, come!\\n{1E}Let's get @[10] and others to the Floating Sage!\\n{1E}Okay... one, two!\\n{1E}Heave-ho, heave-ho, heave-ho, heave-ho, heave-ho..."
+  }
+ ]
+}

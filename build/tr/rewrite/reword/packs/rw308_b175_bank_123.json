@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw308_b175_bank_123",
+ "source_batch": "b175_bank_123",
+ "scene": "bank_123",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; 進化のコケ = Evolution Moss (short: EvoMoss); ププ = Pupu; バスチ = Baschi; エナ = Ena; トレモ = Tremo; ウルバ = Ulba; モンビット族 = Monbit",
+ "fingerprint": "37c73ba297d371f3",
+ "rows": [
+  {
+   "unit_id": "u_fa5f970b4037",
+   "class": "dialogue",
+   "jp": "昔はね{1A}浮遊大陸の平和の鐘が\\n{1A}世界中に{1A}鳴りひびいてね\\n{1A}平和であることを{1A}告げてたんだ\\n{1E}今度はいつ{1A}鐘が鳴るんだろう？\\n{1A}もう永久に{1A}鳴らないのかなあ…\\n{1A}平和な日は{1A}来ないのかなぁ…\\n{1E}ぼくたち{1A}大人になっても\\n{1A}ずっと{1A}邪帝ギールに怯えて\\n{1A}暮しつづけるのかなぁ…",
+   "jp_show": "昔はね 浮遊大陸の平和の鐘が\\n 世界中に 鳴りひびいてね\\n 平和であることを 告げてたんだ\\n{1E}今度はいつ 鐘が鳴るんだろう？\\n もう永久に 鳴らないのかなあ…\\n 平和な日は 来ないのかなぁ…\\n{1E}ぼくたち 大人になっても\\n ずっと 邪帝ギールに怯えて\\n 暮しつづけるのかなぁ…",
+   "old_en": "Long ago, the bell of peace on the floating continent rang out across the whole world, announcing that there was peace. \\n{1E}When will the bell ring next, I wonder? \\n Will it never ring again...? \\n Will peaceful days never come...? \\n{1E}Even when we grow up, will we keep living in fear of Evil Emperor Gheel forever...?",
+   "constraints": "max_slot=172;lines<=9",
+   "fit": {
+    "src": "172",
+    "enc_bytes": "197",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "14",
+    "pages": "4",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=172;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_ce89d020cace",
+   "class": "dialogue",
+   "jp": "ありがとう{1B}\\n{1A}ププって{1A}とてもかわいいわ\\n{1A}たいせつに{1A}育てます",
+   "jp_show": "ありがとう \\n ププって とてもかわいいわ\\n たいせつに 育てます",
+   "old_en": "Thank you. \\n Pupu is so cute. \\n I'll raise it with care.",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "35",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_dcb0656b8541",
+   "class": "dialogue",
+   "jp": "それに{1A}今では\\n{1A}人前でも{1A}歌が歌えます\\n{1A}肩の荷が{1A}おりたようです{1B}",
+   "jp_show": "それに 今では\\n 人前でも 歌が歌えます\\n 肩の荷が おりたようです",
+   "old_en": "And now I can even sing in front of people. \\n It feels like a weight has been lifted from my shoulders.",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "66",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  }
+ ]
+}

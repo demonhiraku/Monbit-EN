@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw161_b093_bank_071",
+ "fingerprint": "2b23e3f956c3b839",
+ "units": {
+  "u_0f5750425454": {
+   "old": "They say Alma's village is on the shore,\\nstraight east from the shrine.",
+   "new": "Leave the shrine and go far east;\\nAlma's village is on the shore.",
+   "round": 2
+  },
+  "u_d3aab481639e": {
+   "old": "Heh heh heh. Well, well, while I'm still alive,\\nthe Evil King keeps falling one after another\\nand the country keeps reviving.\\n{1E}My, my, this old granny will live even longer.\\nI can't die until I see that Gheel get done in.",
+   "new": "Heh heh! While I live, Evil King after\\nEvil King falls and the land revives!\\n{1E}My, you! This old granny will live longer-\\nI can't die till I see Gheel brought down!",
+   "round": 2
+  },
+  "u_c96fb44824c3": {
+   "old": "Not in Alma's village, but they say there's\\nan undersea hot spring there.\\nEven this old granny wants to go once.",
+   "new": "Alma's village has a hot undersea spring, I hear.\\nThis granny wants to go once.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

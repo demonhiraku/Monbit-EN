@@ -1,0 +1,31 @@
+{
+ "batch_id": "b106_bank_080",
+ "ok": true,
+ "units": {
+  "u_b38dc276faeb": {
+   "faithful": "So, how was it?\\n \\n \\n{1E}Whoa, you found one?\\n Th-thanks, you saved me!\\n \\n{1E}Come on, hurry, hurry, hurry!\\n Pull the thorn out for me!\\n Use the medicine on me!",
+   "final": "So, how'd it go?\\n \\n \\n{1E}Whoa, you found one?\\n Th-thanks, you saved me!\\n \\n{1E}Come on, hurry, hurry, hurry!\\n Pull the thorn out for me!\\n Use the medicine on me!"
+  },
+  "u_05313a74eb0c": {
+   "faithful": "@S\\nsmeared Soft Powder on Rock's foot.\\nThen the rock on that spot\\nsoftened,\\nand the thorn plopped right out.",
+   "final": "@S\\nsmeared Soft Powder on Rock's foot.\\nThen the rock there\\nsoftened,\\nand the thorn plopped right out."
+  },
+  "u_fc6f221b8e03": {
+   "faithful": "What?! The thorn was\\na rusted spear?!\\n \\n{1E}Phew, that feels great!\\nThanks, you saved me.\\n \\n{1E}All right, then\\nit's my turn to be useful!\\n \\n{1E}You folks want to go\\nto Ausland, right?\\n \\n{1E}Then I'll move the big boulder\\nblocking this tunnel for you!\\n \\n{1E}I bet the evil one\\nput it there to get in the way.",
+   "final": "What?! The thorn was\\na rusted spear?!\\n \\n{1E}Phew, that feels great!\\nThanks, you saved me.\\n \\n{1E}All right, then\\nit's my turn to be useful!\\n \\n{1E}You folks want to go\\nto Ausland, right?\\n \\n{1E}Then I'll move the big boulder\\nblocking this tunnel for you!\\n \\n{1E}I bet the evil one\\nput it there to get in the way."
+  },
+  "u_3d17dbdb5ee9": {
+   "faithful": "There, now you can\\npass through to Ausland",
+   "final": "There, now you can\\npass through to Ausland"
+  },
+  "u_67c81ac5f2fc": {
+   "faithful": "from here.\\n",
+   "final": "from here.\\n"
+  },
+  "u_0d407696d8cf": {
+   "faithful": "But you know, they say Ausland has\\nEvil Emperor Gheel's castle.\\nIf you can help it, I'd rather you didn't go...\\n{1E}You've got twice the wisdom\\nand courage of anyone else.\\nUse that strength and do your best!\\n{1E}Thanks to you, I got to have\\nthe best trip ever.\\nIt was so much fun, boo hoo...\\n{1E}Sniff... Whoa, oops, my bad.\\nWater's coming out of my eyes.\\nHeh heh... See ya.\\n{1E}So long!\\nI'll be praying for your safety.\\n \\n{1E}Now and then, remember me,\\nremember Rock.\\n{1E}Well then... I'll go on ahead!\\nSo long!",
+   "final": "But you know, they say Ausland has\\nEvil Emperor Gheel's castle.\\nIf you can help it, I'd rather you didn't go...\\n{1E}You've got twice the wisdom\\nand courage of anyone else.\\nUse that strength and do your best!\\n{1E}Thanks to you, I got to have\\nthe best trip ever.\\nIt was so much fun, boo hoo...\\n{1E}Sniff... Whoa, oops, my bad.\\nWater's coming out of my eyes.\\nHeh heh... See ya.\\n{1E}So long!\\nI'll be praying for your safety.\\n \\n{1E}Now and then, remember me,\\nremember Rock.\\n{1E}Well then... I'll go on ahead!\\nSo long!"
+  }
+ },
+ "bad": {}
+}

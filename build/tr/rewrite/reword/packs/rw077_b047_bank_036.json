@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw077_b047_bank_036",
+ "source_batch": "b047_bank_036",
+ "scene": "bank_036",
+ "names": "邪帝ギール = Gheel; ギャダ = Gyada; ダンダの輪 = Danda Ring (short: Danda); ハス舟の種 = Lotus Seed (short: LotusSd); 石像 = Stone Idol (short: Idol); ドイル = Doyle; エーデン = Eden; カバチ = Kabachi; モンビット族 = Monbit",
+ "fingerprint": "88800b1e72afbfd8",
+ "rows": [
+  {
+   "unit_id": "u_569be3b1ee58",
+   "class": "dialogue",
+   "jp": "聞いたこと{1A}あるかい？\\n{1A}東のエーデンの町より{1A}もっと東\\n{1A}岩山の石男が{1A}旅に出たってな",
+   "jp_show": "聞いたこと あるかい？\\n 東のエーデンの町より もっと東\\n 岩山の石男が 旅に出たってな",
+   "old_en": "Have you heard?\\n The Stone Man of the rocky mountain, far east of Eden Town, has gone on a journey.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "67",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d287b6023872",
+   "class": "dialogue",
+   "jp": "聞いたこと{1A}あるかい？\\n{1A}東のエーデンの町より{1A}もっと東\\n{1A}岩山に石男ってのがいるそうだな",
+   "jp_show": "聞いたこと あるかい？\\n 東のエーデンの町より もっと東\\n 岩山に石男ってのがいるそうだな",
+   "old_en": "Have you heard?\\n I hear there's a Stone Man on the rocky mountain, far east of Eden Town.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "60",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3a83178d6b44",
+   "class": "dialogue",
+   "jp": "村の占い師さんは\\n{1A}光を使って\\n{1A}占いをするそうだぜ",
+   "jp_show": "村の占い師さんは\\n 光を使って\\n 占いをするそうだぜ",
+   "old_en": "The village fortune-teller\\n uses light\\n to tell fortunes, I hear.",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "43",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4a5d3042cf63",
+   "class": "dialogue",
+   "jp": "海がすっかり{1A}汚れちまった{1B}\\n{1A}これも{1A}きっとギールのせいさ{1B}\\n{1A}おまけに光まで…なんてことだ",
+   "jp_show": "海がすっかり 汚れちまった \\n これも きっとギールのせいさ \\n おまけに光まで…なんてことだ",
+   "old_en": "The sea has gotten completely filthy.\\n This must be Gheel's doing too.\\n And now even the light... what a mess.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "72",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_603acc3a4321",
+   "class": "dialogue",
+   "jp": "南の山の向うにね\\n{1A}光にあたると{1A}キラキラ輝く\\n{1A}岩場が{1A}ある",
+   "jp_show": "南の山の向うにね\\n 光にあたると キラキラ輝く\\n 岩場が ある",
+   "old_en": "Beyond the mountain to the south,\\n there's a rocky spot that sparkles in the light.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "55",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e94e322c4fc2",
+   "class": "dialogue",
+   "jp": "ぼく{1A}見たんだ\\n{1A}石像をもった化け物が\\n{1A}東の洞くつへ行くのを",
+   "jp_show": "ぼく 見たんだ\\n 石像をもった化け物が\\n 東の洞くつへ行くのを",
+   "old_en": "I saw it!\\n A monster carrying the Stone Idol\\n heading for the cave to the east.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "49",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_39528b0a71ab",
+   "class": "dialogue",
+   "jp": "ねっ{1B}ねっ{1B}ねっ{1B}\\n{1A}私って{1A}きれいでしょっ{1B}",
+   "jp_show": "ねっ ねっ ねっ \\n 私って きれいでしょっ",
+   "old_en": "Right? Right? Right?\\n I'm pretty, aren't I?",
+   "constraints": "max_slot=24;lines<=2",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "33",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=24;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_6ded55d44216",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}あなたって\\n{1A}かわいげのない子\\n{1A}彼女なんて{1A}できないからね{1B}",
+   "jp_show": "まあ あなたって\\n かわいげのない子\\n 彼女なんて できないからね",
+   "old_en": "My, what an\\n unappealing child you are.\\n You'll never get a girlfriend, you know.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "56",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  }
+ ]
+}

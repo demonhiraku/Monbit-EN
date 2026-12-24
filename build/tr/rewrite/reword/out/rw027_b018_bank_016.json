@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw027_b018_bank_016",
+ "fingerprint": "c49d7affb3128156",
+ "units": {
+  "u_39ef0747294c": {
+   "old": "Defeated Evil King Baab.",
+   "new": "Beat Evil King Baab.",
+   "round": 1
+  },
+  "u_f521e519f28b": {
+   "old": "Gu-guh! \\n To think you had such power... \\n ...such power... \\nDefeated Algoll.",
+   "new": "Gu-guh! \\n To think you had such power... \\nDefeated Algoll.",
+   "round": 1
+  },
+  "u_ebb54a6a1e89": {
+   "old": "The villagers rushed over \\nto help. \\nVillager A's attack",
+   "new": "Villagers ran over \\nto help. \\nVillager A's attack",
+   "round": 1
+  },
+  "u_fb0e218ea74d": {
+   "old": "Gii-gigi, huh? \\n It seems I \\n made a mistake? \\n{1E}You are our \\n Monbit masters, \\n aren't you? Gigigi, sorry!",
+   "new": "Gii-gigi, huh? \\n Did I \\n get it wrong? \\n{1E}You're our \\n Monbit masters, \\n right? Gigigi, sorry!",
+   "round": 2
+  },
+  "u_926f8a8599b6": {
+   "old": "Th-these guys... \\n I must not let my guard down... \\n L-Lord Baab... \\nDefeated Brakeel.",
+   "new": "Th-these guys...\\n I can't relax...\\n L-Lord Baab...\\nBrakeel's down.",
+   "round": 3
+  },
+  "u_1f89de48b56a": {
+   "old": "Th-this is absurd... \\n I am the Evil King among Evil Kings... \\n And yet... \\n{1E}Lord Evil Emperor Gheel... \\n Buul is... \\n full of regret... \\n{1E}Gu-guh! \\n Guhaaah! \\n \\nDefeated Evil King Buul.",
+   "new": "Th-this is absurd... \\n I'm the Evil King of all Evil Kings... \\n Yet... \\n{1E}Lord Evil Emperor Gheel... \\n Buul is... \\n so sorry... \\n{1E}Gu-guh! \\n Guhaaah! \\n \\nDefeated Evil King Buul.",
+   "round": 3
+  },
+  "u_c6c12018bf1c": {
+   "old": "The Spy was caught off guard \\nand took a deep wound. \\nVillager B's attack",
+   "new": "Spy was off guard\\nand badly hurt\\nby Villager B's blow",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw040_b026_bank_019",
+ "fingerprint": "2226a9a77e189c81",
+ "units": {
+  "u_c14caf3280b7": {
+   "old": "@[11]'s dizziness came back.",
+   "new": "@[11]'s dizziness is back.",
+   "round": 1
+  },
+  "u_710a2220df10": {
+   "old": "@[10] is\\nwatching closely",
+   "new": "@[10]\\nwatches closely",
+   "round": 1
+  },
+  "u_75c0cc14ea1d": {
+   "old": "@[10]'s vacuum slash",
+   "new": "@[10]'s vacuum cut",
+   "round": 1
+  },
+  "u_2ed5fab7ebd7": {
+   "old": "@[10]'s\\nscratch attack",
+   "new": "@[10]'s\\nclaw attack",
+   "round": 1
+  },
+  "u_43d95faaabd5": {
+   "old": "@[10]\\nspat paralyzing venom",
+   "new": "@[10]\\nspat numb toxin",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

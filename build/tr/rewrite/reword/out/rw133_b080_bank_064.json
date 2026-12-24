@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw133_b080_bank_064",
+ "fingerprint": "b796ae71a73f50c6",
+ "units": {
+  "u_4788988d392d": {
+   "old": "What's this, are you folks travelers?\\n How about a look at the mine to\\n remember your visit to the village?\\n{1E}This here's the mine entrance.\\n Go on in if you like.\\n",
+   "new": "So, are you folks travelers?\\n How about seeing the mine to\\n mark your visit to the village?\\n{1E}This is the mine entrance.\\n Go on in if you like.\\n",
+   "round": 1
+  },
+  "u_ea057c95099b": {
+   "old": "What's this, you\\n stuck rabbit ears on?\\n Is there a costume contest or something?",
+   "new": "What's this, rabbit ears\\n stuck on? Is there\\n some costume contest?\\n",
+   "round": 2
+  },
+  "u_bcc82b763b64": {
+   "old": "The lake used to send us really clean water.\\n Now it's awful, isn't it? Even the fish can't live in it.",
+   "new": "The lake once gave us very clean water.\\n Now it's awful, isn't it? Fish can't live in it.\\n",
+   "round": 2
+  },
+  "u_cccd35eb807e": {
+   "old": "The lake's lovely water\\n flows into this village too.\\n It's so clear and refreshing.",
+   "new": "The lake's pure water\\n comes to our village too.\\n It's clear and so pleasant.",
+   "round": 2
+  },
+  "u_5d9604356b8a": {
+   "old": "Ride the hanging basket at the foot of the eastern\\n mountains over the range, and\\n{1E}you'll find the town of Bimaal.\\n They say a long-eared woman lives there.\\n Could it be...\\n{1E}maybe she's one of the Monbit?\\n",
+   "new": "Ride the hanging basket at the eastern\\n mountains' foot across the range,\\n{1E}to Bimaal town.\\n A long-eared woman lives there, they say.\\n Could it be...\\n{1E}she's a Monbit?\\n",
+   "round": 2
+  },
+  "u_dd47fa62fdc3": {
+   "old": "In the great desert ringed by the northern mountains\\n grows the Tree of Life.\\n \\n{1E}They say anyone lost in the desert\\n who prays before the Tree of Life\\n gets their strength back.",
+   "new": "The Tree of Life grows in the great desert\\nringed by northern mountains.\\n{1E}They say the lost who pray before it\\nregain their strength.",
+   "round": 2
+  },
+  "u_b5f0a459f005": {
+   "old": "Oh my, how wonderful.\\n The water is clean again, just like before.\\n God, please watch over us always.",
+   "new": "Oh my, wonderful!\\nWater's clean again, as before.\\nGod, please watch over us always.",
+   "round": 2
+  },
+  "u_ded8a9c1182c": {
+   "old": "The water got dirty because something\\n happened to the Stone Idol, Sealand's guardian deity.\\n I'm sure of it.\\n{1E}After all, since long ago,\\n Sealand's guardian deity\\n has been the god of water.",
+   "new": "Something happened to Sealand's guardian Idol,\\n so the water's dirty, I'm sure.\\n{1E}After all, Sealand's guardian\\n was always the water god.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

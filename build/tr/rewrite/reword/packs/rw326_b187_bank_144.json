@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw326_b187_bank_144",
+ "source_batch": "b187_bank_144",
+ "scene": "bank_144",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; ブラキール = Brakeel; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "7921d0c885be38cb",
+ "rows": [
+  {
+   "unit_id": "u_1b3c5a2de195",
+   "class": "dialogue",
+   "jp": "ぐふふふっ{1A}待っていたぞ{1B}\\n{1A}おまえが{1A}大神官の血を引く者か？\\n{1A}なんとまだ{1A}ガキではないか{1B}",
+   "jp_show": "ぐふふふっ 待っていたぞ \\n おまえが 大神官の血を引く者か？\\n なんとまだ ガキではないか",
+   "old_en": "Gufufufu... I've been waiting.\\nSo you're the one with the Great Priest's blood?\\nWhy, you're still just a brat!",
+   "constraints": "max_slot=54;lines<=1",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "74",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5f96ed15b63f",
+   "class": "dialogue",
+   "jp": "おまえなどに{1A}やられるとは\\n{1A}ブラキールめ{1A}なさけない奴よ…\\n{1A}ましてや{1A}エローやレッダめもな",
+   "jp_show": "おまえなどに やられるとは\\n ブラキールめ なさけない奴よ…\\n ましてや エローやレッダめもな",
+   "old_en": "Defeated by the likes of you...\\nBrakeel, what a pitiful fool...\\nAnd Ero and Redda too.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "57",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6ffa68c11163",
+   "class": "dialogue",
+   "jp": "ぐふふっ{1A}おまえは\\n{1A}シーアランドの{1A}守り神の石像と\\n{1A}シーアの印が{1A}ほしいのだろうが",
+   "jp_show": "ぐふふっ おまえは\\n シーアランドの 守り神の石像と\\n シーアの印が ほしいのだろうが",
+   "old_en": "Gufufu... You want Sealand's guardian Stone Idol\\nand Shia's seal, don't you?",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "51",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0b3a6c79f63c",
+   "class": "dialogue",
+   "jp": "このバーブが{1A}持っておるよ\\n{1A}ふたつともな…{1A}だがな\\n{1A}おまえが{1A}手にすることはできぬ",
+   "jp_show": "このバーブが 持っておるよ\\n ふたつともな… だがな\\n おまえが 手にすることはできぬ",
+   "old_en": "This Baab holds both of them...\\nBut you will never get your hands on them.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "50",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2680532b4c3f",
+   "class": "dialogue",
+   "jp": "ぐふふっ{1A}なぜなら{1A}おまえは\\n{1A}ここで{1A}倒れるからよ\\n{1A}このバーブさまの手によってな{1B}",
+   "jp_show": "ぐふふっ なぜなら おまえは\\n ここで 倒れるからよ\\n このバーブさまの手によってな",
+   "old_en": "Gufufu... Because you'll fall right here,\\nby the hand of Baab himself!",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "47",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_95c677c6dd6d",
+   "class": "dialogue",
+   "jp": "私だ{1A}邪帝ギールだ{1B}\\n{1A}また会えて{1A}うれしいよ\\n{1A}ええ{1A}大神官のこせがれよ",
+   "jp_show": "私だ 邪帝ギールだ \\n また会えて うれしいよ\\n ええ 大神官のこせがれよ",
+   "old_en": "It is I, Evil Emperor Gheel.\\nGood to see you again.\\nYes, you whelp of the Great Priest.",
+   "constraints": "max_slot=44;lines<=1",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "58",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "147",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_79bc214a6d7f",
+   "class": "dialogue",
+   "jp": "だいぶ{1A}力をつけたようだな\\n{1A}ふふふ{1A}安心したわ\\n{1A}でくのぼうでなくてな",
+   "jp_show": "だいぶ 力をつけたようだな\\n ふふふ 安心したわ\\n でくのぼうでなくてな",
+   "old_en": "You've grown quite a bit stronger.\\nFufufu, I'm relieved.\\nSo you're not a good-for-nothing after all.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "67",
+    "overflow_bytes": "28",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_343a34e26aaf",
+   "class": "dialogue",
+   "jp": "私は{1A}楽しみに待っているよ\\n{1A}だがな{1A}我が城まで来れるかな？\\n{1A}海をこえねば{1A}ならんのだぞ…",
+   "jp_show": "私は 楽しみに待っているよ\\n だがな 我が城まで来れるかな？\\n 海をこえねば ならんのだぞ…",
+   "old_en": "I'm looking forward to it.\\nBut can you even reach my castle?\\nYou'll have to cross the sea...",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "63",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  }
+ ]
+}

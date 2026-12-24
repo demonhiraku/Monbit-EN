@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw136_b081_bank_064",
+ "source_batch": "b081_bank_064",
+ "scene": "bank_064",
+ "names": "(none)",
+ "fingerprint": "8dba288839288dd7",
+ "rows": [
+  {
+   "unit_id": "u_9ec5036ca495",
+   "class": "dialogue",
+   "jp": "気が向いたら\\n{1A}いつでも{1A}来るといいや{1B}\\n{1A}まってるよ",
+   "jp_show": "気が向いたら\\n いつでも 来るといいや \\n まってるよ",
+   "old_en": "Come by anytime you feel like it.\\nI'll be waiting.",
+   "constraints": "max_slot=30;lines<=1",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "33",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=30;jp_lines=1"
+   }
+  }
+ ]
+}

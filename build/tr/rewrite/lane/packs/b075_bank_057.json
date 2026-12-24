@@ -1,0 +1,126 @@
+{
+ "batch_id": "b075_bank_057",
+ "scene": "bank_057",
+ "prev": [],
+ "next": [],
+ "names": "バーマ = Bama; 石像 = Stone Idol (short: Idol); タウリー = Taury; モッコロ = Mokkoro; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_a87db12fe7eb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "ややや？{1A}こぞおう{1A}スハー\\n{1A}よくも{1A}スハー\\n{1A}入って{1A}スハー{1A}来れたなー{1B}",
+   "jp_show": "ややや？ こぞおう スハー\\n よくも スハー\\n 入って スハー 来れたなー",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_221a88765146",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=101;lines<=1",
+   "jp": "お前も{1A}スハー{1A}このバーマ様が\\n{1A}動けぬように{1A}スハー\\n{1A}したろうかい{1A}スハー{1A}それとも\\n{1E}そこの奴みたいに{1A}スハー{1A}石像に\\n{1A}しちまおかい{1A}スハー{1A}スハー\\n{1A}そおれ{1B}{1A}スハー{1A}こうだっ{1B}{1B}",
+   "jp_show": "お前も スハー このバーマ様が\\n 動けぬように スハー\\n したろうかい スハー それとも\\n{1E}そこの奴みたいに スハー 石像に\\n しちまおかい スハー スハー\\n そおれ スハー こうだっ",
+   "legacy_len": 136
+  },
+  {
+   "unit_id": "u_a538a4512959",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "いやぁ{1A}ひどい目に会いました{1B}\\n{1A}バーマの呪いで\\n{1A}石像に{1A}されていたんですよ",
+   "jp_show": "いやぁ ひどい目に会いました \\n バーマの呪いで\\n 石像に されていたんですよ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_57215ba4169c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "私は{1A}モッコロの村の村長で\\n{1A}タウリーという者です\\n{1A}おかげで{1A}助かりました{1B}",
+   "jp_show": "私は モッコロの村の村長で\\n タウリーという者です\\n おかげで 助かりました",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_5a7786b650a0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "あの…{1A}ところであなたは…\\n{1A}もしかしましたら\\n{1A}モンビット族の{1A}お方では…？",
+   "jp_show": "あの… ところであなたは…\\n もしかしましたら\\n モンビット族の お方では…？",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_67d728971a1a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "なんと{1A}やはり{1B}\\n{1A}これは{1A}うれしいことです{1B}\\n{1A}神に{1A}感謝いたさねば…",
+   "jp_show": "なんと やはり \\n これは うれしいことです \\n 神に 感謝いたさねば…",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_f5a97b02a6dc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "実は{1A}モッコロの村人を救うのに\\n{1A}モンビット族の薬が{1A}欲しいのです\\n{1A}それが{1A}遺跡にあるとか…",
+   "jp_show": "実は モッコロの村人を救うのに\\n モンビット族の薬が 欲しいのです\\n それが 遺跡にあるとか…",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_07b4eb672fcf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "しかし{1A}モンビットの遺跡へは\\n{1A}モンビット族の方しか{1A}入れません\\n{1A}そこで{1A}お願いいたします",
+   "jp_show": "しかし モンビットの遺跡へは\\n モンビット族の方しか 入れません\\n そこで お願いいたします",
+   "legacy_len": 84
+  },
+  {
+   "unit_id": "u_5397388a5ab0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "遺跡を{1A}調べてはもらえませんか\\n{1A}そして{1A}薬がありましたら\\n{1A}どうかそれを{1A}いただけませんか",
+   "jp_show": "遺跡を 調べてはもらえませんか\\n そして 薬がありましたら\\n どうかそれを いただけませんか",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_fa94ef0f226d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "お願いです\\n{1A}どうか{1A}モッコロの村人たちを\\n{1A}お助けください{1B}",
+   "jp_show": "お願いです\\n どうか モッコロの村人たちを\\n お助けください",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_c7d1da51cab7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "遺跡を守る{1A}番人には\\n{1A}この事を{1A}伝えておきましょう\\n{1A}",
+   "jp_show": "遺跡を守る 番人には\\n この事を 伝えておきましょう\\n",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_10d06a0fbe07",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "私は{1A}モッコロの村へ戻り\\n{1A}薬が見つかることを{1A}神に祈り\\n{1A}あなたを{1A}お待ちしております{1B}",
+   "jp_show": "私は モッコロの村へ戻り\\n 薬が見つかることを 神に祈り\\n あなたを お待ちしております",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_e924d63cab44",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=14",
+   "jp": "＠·11·に\\n＠·12·のダメージ{1B}",
+   "jp_show": "@[11]に\\n@[12]のダメージ",
+   "legacy_len": 24
+  }
+ ]
+}

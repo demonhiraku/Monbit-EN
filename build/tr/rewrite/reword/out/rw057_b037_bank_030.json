@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw057_b037_bank_030",
+ "fingerprint": "26c92676cc674095",
+ "units": {
+  "u_5f7bf81e8ab4": {
+   "old": "Along the way, the evil army, servants of the Evil Emperor Gheel, will surely try to block your path.\\n{1E}But listen well to people, and with courage and wisdom you are sure to reach Gheel.",
+   "new": "On the road, the evil army, servants of Evil Emperor Gheel, will surely try to block you.\\n{1E}But listen well to people, and with courage and wisdom you will surely reach Gheel.",
+   "round": 1
+  },
+  "u_e01db58dcf8c": {
+   "old": "First, please hear what the elder has to say.",
+   "new": "First, please listen to the elder.",
+   "round": 1
+  },
+  "u_71d514e551c9": {
+   "old": "I think you should hear what the elder has to say.",
+   "new": "I think you'd better hear the elder out.",
+   "round": 1
+  },
+  "u_3ba41b2255a5": {
+   "old": "The whole village gathered this. It's not much, but please use it for your journey.",
+   "new": "The whole village pooled this. It's not much, but please use it on your trip.",
+   "round": 2
+  },
+  "u_a4a8f3c31d30": {
+   "old": "Just as there was a spy in the village, the army of evil is skilled at striking at the gaps in people's hearts.\\n{1E}You're still young, so please be very careful as you travel.",
+   "new": "A spy was in the village, and the army of evil is skilled at striking people's weak spots.\\n{1E}You're still young, so please be very careful as you travel.",
+   "round": 2
+  },
+  "u_c3bb8be6642f": {
+   "old": "@M and the others won the battle.\\nThey gained @[11]G.",
+   "new": "@M's group won the fight.\\nThey got @[11]G.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

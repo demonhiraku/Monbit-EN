@@ -1,0 +1,27 @@
+{
+ "batch_id": "b248_bank_140",
+ "scene": "bank_140",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_abaf02b0b4b8",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=7",
+   "jp": "え·14·ヨけゎべ{1A}",
+   "jp_show": "え[14]ヨけゎべ",
+   "legacy_len": 15
+  },
+  {
+   "unit_id": "u_7eec665995b5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=8",
+   "jp": "炎を{1A}ふいた{1B}",
+   "jp_show": "炎を ふいた",
+   "legacy_len": 17
+  }
+ ]
+}

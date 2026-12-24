@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw305_b174_bank_122",
+ "fingerprint": "92e2f5a8e854f593",
+ "units": {
+  "u_2e5f45d006c9": {
+   "old": "Have you been to the town of Banir?\\n I hear it's been splendidly rebuilt.\\n \\n{1E}I hear there's a craftsman in town\\n who makes sacred weapons.",
+   "new": "Have you visited Banir?\\n I hear it was grandly rebuilt.\\n \\n{1E}I hear a craftsman there\\n makes sacred weapons.",
+   "round": 1
+  },
+  "u_1b304289c4b9": {
+   "old": "Wind Chakram\\nWhen equipped, attack power rises by [11][11][10] points\\nagainst both distant and close enemies.",
+   "new": "Wind Chakram\\nEquipped, it raises attack power by [11][11][10] points\\nfor both far and near enemies.",
+   "round": 1
+  },
+  "u_0eaff696f586": {
+   "old": "Steel Bowgun\\nWhen equipped, attack power rises by [18][15] points\\nagainst both distant and close enemies.",
+   "new": "Steel Bowgun\\nEquipped, it raises attack power by [18][15] points\\nfor both far and near enemies.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

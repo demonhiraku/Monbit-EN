@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw321_b183_bank_141",
+ "source_batch": "b183_bank_141",
+ "scene": "bank_141",
+ "names": "邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 王家の証 = Royal Seal (short: RoySeal); ストーク = Stoke; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "10d6b2a6904c3266",
+ "rows": [
+  {
+   "unit_id": "u_0e746fa3e46c",
+   "class": "dialogue",
+   "jp": "その時にこそ{1A}地下への入口を\\n{1A}ご案内いたしましょう{1B}\\n{1A}",
+   "jp_show": "その時にこそ 地下への入口を\\n ご案内いたしましょう \\n",
+   "old_en": "Then I shall guide you\\n to the entrance to the underground.\\n",
+   "constraints": "max_slot=36;lines<=1",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "37",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_241fe852800a",
+   "class": "markerless-plain",
+   "jp": "＠Ｍの{1A}傷がいえた{1B}\\n＠Ｍの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Mの 傷がいえた \\n@Mの体に\\n力が みなぎった",
+   "old_en": "@M's wounds have healed.\\nPower surged through\\n@M's body.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "40",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_390c9733a859",
+   "class": "markerless-plain",
+   "jp": "王女＠Ｑの{1A}傷がいえた{1B}\\n王女＠Ｑの体に\\n力が{1A}みなぎった",
+   "jp_show": "王女@Qの 傷がいえた \\n王女@Qの体に\\n力が みなぎった",
+   "old_en": "Princess @Q's wounds have healed.\\nPower surged through\\nPrincess @Q's body.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "54",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_7b8e955e27db",
+   "class": "markerless-plain",
+   "jp": "＠Ｄの{1A}傷がいえた{1B}\\n＠Ｄの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Dの 傷がいえた \\n@Dの体に\\n力が みなぎった",
+   "old_en": "@D's wounds have healed.\\nPower surged through\\n@D's body.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "40",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_dac0c881b49a",
+   "class": "dialogue",
+   "jp": "おお{1A}あなたは…{1B}\\n{1A}大神官＠Ｍ様ですな\\n{1A}お父様に{1A}生き写しじゃ{1B}\\n{1E}なんと{1A}王女＠Ｑ様も\\n{1A}ごいっしょとは…{1B}{1A}それに\\n{1A}ドラゴンを{1A}ここまで育てられて\\n{1E}よかった{1A}本当に{1A}よかった{1B}\\n{1A}辛抱してきた{1A}かいがありました\\n{1A}ご苦労なさったでしょう…\\n{1E}神よ{1A}平和の神たる\\n{1A}モンビットの神よ\\n{1A}この方々に{1A}祝福をー{1B}{1B}",
+   "jp_show": "おお あなたは… \\n 大神官@M様ですな\\n お父様に 生き写しじゃ \\n{1E}なんと 王女@Q様も\\n ごいっしょとは… それに\\n ドラゴンを ここまで育てられて\\n{1E}よかった 本当に よかった \\n 辛抱してきた かいがありました\\n ご苦労なさったでしょう…\\n{1E}神よ 平和の神たる\\n モンビットの神よ\\n この方々に 祝福をー",
+   "old_en": "Oh, you are...\\n the Great Priest @M, I see.\\n You are the very image of your father.\\n{1E}And Princess @Q\\n is with you too... and you have\\n raised the dragon this far.\\n{1E}Good, truly good.\\n All that patience has paid off.\\n It must have been hard for you...\\n{1E}O God, God of the Monbit,\\n God of peace,\\n bless these people-",
+   "constraints": "max_slot=194;lines<=1",
+   "fit": {
+    "src": "194",
+    "enc_bytes": "207",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "17",
+    "pages": "7",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=194;jp_lines=1"
+   }
+  }
+ ]
+}

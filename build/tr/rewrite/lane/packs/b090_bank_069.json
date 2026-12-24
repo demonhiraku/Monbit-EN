@@ -1,0 +1,198 @@
+{
+ "batch_id": "b090_bank_069",
+ "scene": "bank_069",
+ "prev": [
+  {
+   "unit_id": "u_d26a5d00e0f0",
+   "jp": "ビマールの町にゃ 踊りのうまい\\n かわええ 女の子がいるってな\\n 一度 見に行ってみてえもんだな"
+  },
+  {
+   "unit_id": "u_4eec8034f26c",
+   "jp": "邪帝ギールの邪悪の軍団が\\n うようよいるというのに\\n 旅をするなんて 勇気があるのねえ"
+  }
+ ],
+ "next": [],
+ "names": "邪帝ギール = Gheel; ビマール = Bimaal; ポロッサ = Porossa",
+ "rows": [
+  {
+   "unit_id": "u_f5fbb827a822",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=113;lines<=6",
+   "jp": "耳の長い女の子？{1A}私は知らないわ\\n{1A}あ{1A}でもね{1A}村に旅の人が来てたわ\\n{1A}まだ{1A}村にいると思うけど…\\n{1E}その人なら{1A}旅さきで\\n{1A}何か聞いているかもしれないわよ\\n{1A}さがして{1A}聞いてみるといいわ{1B}",
+   "jp_show": "耳の長い女の子？ 私は知らないわ\\n あ でもね 村に旅の人が来てたわ\\n まだ 村にいると思うけど…\\n{1E}その人なら 旅さきで\\n 何か聞いているかもしれないわよ\\n さがして 聞いてみるといいわ",
+   "legacy_len": 104
+  },
+  {
+   "unit_id": "u_055c29248715",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "ポロッサの町には\\n{1A}洗い物屋さんが{1A}あるんですって{1B}\\n{1A}",
+   "jp_show": "ポロッサの町には\\n 洗い物屋さんが あるんですって \\n",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_ef0830c84656",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=1",
+   "jp": "汚れた物も{1A}よおく洗って\\n{1A}ピッカピカにしてくれるそうよっ{1B}",
+   "jp_show": "汚れた物も よおく洗って\\n ピッカピカにしてくれるそうよっ",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_4fe4813bf79e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "となりの家は{1A}村長さんの家よ\\n{1A}村長さんはね{1A}おばあちゃんなの\\n{1A}よく肩がこるって{1A}話してるわ",
+   "jp_show": "となりの家は 村長さんの家よ\\n 村長さんはね おばあちゃんなの\\n よく肩がこるって 話してるわ",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_a3d78c3d8077",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "はあ？{1A}ああ{1A}あちしかい\\n{1A}あちしは{1A}こん村の村長じゃがよ\\n{1A}村長のおばばじゃよ{1A}ふえっふえっ",
+   "jp_show": "はあ？ ああ あちしかい\\n あちしは こん村の村長じゃがよ\\n 村長のおばばじゃよ ふえっふえっ",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_cbade35b2c20",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "はあ？{1A}おお{1A}あんたあ{1B}\\n{1A}肩もんでもろうたこと{1A}忘れんよ\\n{1A}待っとったんじゃあ{1A}礼せんとな",
+   "jp_show": "はあ？ おお あんたあ \\n 肩もんでもろうたこと 忘れんよ\\n 待っとったんじゃあ 礼せんとな",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_1a29eaadf97e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=83;lines<=1",
+   "jp": "このつぼな{1A}あみにかかったんじゃ\\n{1A}汚れとるけど{1A}ええ形しとるでな\\n{1A}あんたに{1A}やろうと思ったんよ\\n{1E}このつぼ{1A}持てるようじゃったら\\n{1A}持っててくりょ{1B}\\n{1A}",
+   "jp_show": "このつぼな あみにかかったんじゃ\\n 汚れとるけど ええ形しとるでな\\n あんたに やろうと思ったんよ\\n{1E}このつぼ 持てるようじゃったら\\n 持っててくりょ \\n",
+   "legacy_len": 132
+  },
+  {
+   "unit_id": "u_86526bf95058",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "汚れとるつぼじゃけど\\n{1A}売りゃあ{1A}ちっとは金になろうよ\\n{1A}ほんとに{1A}ありがとうよ{1B}",
+   "jp_show": "汚れとるつぼじゃけど\\n 売りゃあ ちっとは金になろうよ\\n ほんとに ありがとうよ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_9cad4e779a01",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "はあ？{1A}おや{1A}あんたかい{1B}\\n{1A}汚れたつぼは{1A}売れたかいのお？\\n{1A}親切は{1A}一生忘れんからの{1B}",
+   "jp_show": "はあ？ おや あんたかい \\n 汚れたつぼは 売れたかいのお？\\n 親切は 一生忘れんからの",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_3522bc78de73",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "はあ？{1A}あんただれじゃい\\n{1A}としをとると{1A}どうも\\n{1A}ものわすれが{1A}ひどくていかんのう",
+   "jp_show": "はあ？ あんただれじゃい\\n としをとると どうも\\n ものわすれが ひどくていかんのう",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_5e4293ebcf13",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "ああ{1A}そうかい{1A}そうかい\\n{1A}あんたあ{1A}ええ子に見えるが\\n{1A}けっこう{1A}つめ",
+   "jp_show": "ああ そうかい そうかい\\n あんたあ ええ子に見えるが\\n けっこう つめ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_bd003e49f6d2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "はあ？{1A}おや{1A}あんたかい\\n{1A}肩もんでもろうて{1A}うれしかったよ\\n{1A}忘れんで{1A}必ず礼はするでの{1B}",
+   "jp_show": "はあ？ おや あんたかい\\n 肩もんでもろうて うれしかったよ\\n 忘れんで 必ず礼はするでの",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_5813545a8cd6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=148",
+   "jp": "しかし{1A}＠·10·は\\n持ち物がいっぱいで\\n＠·11·をとる事ができない\\n",
+   "jp_show": "しかし @[10]は\\n持ち物がいっぱいで\\n@[11]をとる事ができない\\n",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_6485b9b77b1c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "ありゃ{1A}そうかい\\n{1A}また{1A}持ってかえれるときにでも\\n{1A}つぼを{1A}取りに来てくりょ{1B}",
+   "jp_show": "ありゃ そうかい\\n また 持ってかえれるときにでも\\n つぼを 取りに来てくりょ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_579a8a75b90f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=1",
+   "jp": "はあ？{1A}ああ{1A}ええ天気じゃの{1B}\\n{1A}えー？{1A}ああ{1A}なんじゃ{1A}あちし？\\n{1A}あちしは{1A}村長のおばばじゃがよ",
+   "jp_show": "はあ？ ああ ええ天気じゃの \\n えー？ ああ なんじゃ あちし？\\n あちしは 村長のおばばじゃがよ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_8e41d0be97e1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "あんたあ{1A}ええとこ来よったの\\n{1A}どじゃ{1A}肩もんでってくれんかの？\\n{1A}",
+   "jp_show": "あんたあ ええとこ来よったの\\n どじゃ 肩もんでってくれんかの？\\n",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_1611d8f9b502",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=3",
+   "jp": "ほい{1A}そりゃたすかるわの\\n{1A}んじゃ{1A}もんでくりょ{1B}\\n{1A}",
+   "jp_show": "ほい そりゃたすかるわの\\n んじゃ もんでくりょ \\n",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_8af0eff3cb92",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=97;lines<=1",
+   "jp": "あーきもちええ{1B}\\n{1A}あんたあ{1A}じょうずじゃがねえ\\n{1A}なんぞ{1A}礼をしたいもんじゃが…\\n{1E}あいにく{1A}村長とはいうものの\\n{1A}このおばば{1A}やれるもん持っとらん\\n{1A}忘れんで{1A}またよってくりょ{1B}",
+   "jp_show": "あーきもちええ \\n あんたあ じょうずじゃがねえ\\n なんぞ 礼をしたいもんじゃが…\\n{1E}あいにく 村長とはいうものの\\n このおばば やれるもん持っとらん\\n 忘れんで またよってくりょ",
+   "legacy_len": 147
+  },
+  {
+   "unit_id": "u_ab9b5cc9e885",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "いいわねえ{1A}旅ができるなんて…\\n{1A}私たちも{1A}自由に旅のできる\\n{1A}平和な世界に{1A}なってほしいなあ{1B}",
+   "jp_show": "いいわねえ 旅ができるなんて…\\n 私たちも 自由に旅のできる\\n 平和な世界に なってほしいなあ",
+   "legacy_len": 87
+  },
+  {
+   "unit_id": "u_2db1cfa079df",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=1",
+   "jp": "こんにちは{1A}あなたも旅の人ね\\n{1A}こないだも{1A}旅の人が来たのよ\\n{1A}今日は{1A}村の外を散歩してるわ{1B}",
+   "jp_show": "こんにちは あなたも旅の人ね\\n こないだも 旅の人が来たのよ\\n 今日は 村の外を散歩してるわ",
+   "legacy_len": 81
+  }
+ ]
+}

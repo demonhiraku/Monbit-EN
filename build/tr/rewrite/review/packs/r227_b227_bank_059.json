@@ -1,0 +1,48 @@
+{
+ "batch_id": "r227_b227_bank_059",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_a545d814aa2c",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1B}\\n上の溶岩を{1A}固めますか？",
+   "jp_show": "@M様 \\n上の溶岩を 固めますか？",
+   "en": "@M, harden the lava above?"
+  },
+  {
+   "unit_id": "u_2cc5f80cebca",
+   "class": "ui-string",
+   "jp": "そうですか\\nお役に立てませんで…",
+   "jp_show": "そうですか\\nお役に立てませんで…",
+   "en": "Oh.\\nSorry I was no help..."
+  },
+  {
+   "unit_id": "u_0f38b4bc9403",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1B}\\n下の溶岩を{1A}固めますか？",
+   "jp_show": "@M様 \\n下の溶岩を 固めますか？",
+   "en": "@M, harden the lava below?"
+  },
+  {
+   "unit_id": "u_1019e3e85e24",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1B}\\n右の溶岩を{1A}固めますか？",
+   "jp_show": "@M様 \\n右の溶岩を 固めますか？",
+   "en": "@M, harden the lava on the right?"
+  },
+  {
+   "unit_id": "u_9ba3bc50a211",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1B}\\n左の溶岩を{1A}固めますか？",
+   "jp_show": "@M様 \\n左の溶岩を 固めますか？",
+   "en": "@M, harden the lava on the left?"
+  },
+  {
+   "unit_id": "u_0decdffc635b",
+   "class": "record",
+   "jp": "＠·10·は\\n＠·11·を{1A}使った{1B}",
+   "jp_show": "@[10]は\\n@[11]を 使った",
+   "en": "@[10] used @[11]"
+  }
+ ]
+}

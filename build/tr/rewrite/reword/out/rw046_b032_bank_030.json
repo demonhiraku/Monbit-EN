@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw046_b032_bank_030",
+ "fingerprint": "446543e928e175b4",
+ "units": {
+  "u_732c662cc0d4": {
+   "old": "Welcome home... Oh my,\\nyou're not the Great Priest.\\n \\n{1E}Your ears are long,\\n and you looked so alike,\\n so I made a mistake.",
+   "new": "Welcome home... Oh my,\\nyou're not the Great Priest.\\n \\n{1E}Your ears are long,\\nand you looked so alike,\\nso I erred.",
+   "round": 1
+  },
+  "u_019d1205bca2": {
+   "old": "Kyaa! What's going on?\\n It's gone pitch black!\\n Help! I'm scared, I'm scared!",
+   "new": "Kyaa! What's going on?\\nIt's gone so dark!\\nHelp! I'm scared, I'm scared!",
+   "round": 1
+  },
+  "u_bfabb35cd376": {
+   "old": "Ohh, your ears are long.\\n You're like the Monbit,\\n the ones who got wiped out.",
+   "new": "Ohh, your ears are long.\\nYou're like the Monbit,\\nwho got wiped out.",
+   "round": 1
+  },
+  "u_fdc6ce6ee6a6": {
+   "old": "If you're going traveling,\\n stop by the general store.\\n They've got all sorts of items.",
+   "new": "When traveling,\\n visit the general store.\\n It has all kinds of items.",
+   "round": 2
+  },
+  "u_d7c68f9a4eb4": {
+   "old": "Right now, the world is about to be\\n destroyed by the Evil Emperor Gheel\\n and his army of evil.",
+   "new": "Evil Emperor Gheel and his evil\\narmy are about to destroy\\nthe world.",
+   "round": 2
+  },
+  "u_4b0a0e0cf7ce": {
+   "old": "Welcome home.\\n Great Priest of the Monbit,\\n Lord @M.\\n{1E}Please defeat the Evil Emperor Gheel\\n with your power, Lord @M.\\n",
+   "new": "Welcome home.\\nMonbit Great Priest,\\nLord @M.\\n{1E}Surely your power will beat\\nEvil Emperor Gheel, Lord @M.\\n",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

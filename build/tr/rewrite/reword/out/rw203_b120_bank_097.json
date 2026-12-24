@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw203_b120_bank_097",
+ "fingerprint": "e4052dea48ced183",
+ "units": {
+  "u_b967458c4e3b": {
+   "old": "Ahem! Oh, it's you. \\n I've had quite enough. \\n I'm done with evolution medicine and the like.",
+   "new": "Ahem! Oh, it's you. \\n I've had my fill. \\n No more evolution medicine for me.",
+   "round": 1
+  },
+  "u_bab73e1d5432": {
+   "old": "I'm looking for a weapon shop, but this village doesn't seem to have one.\\n \\n{1E}They say Alma Village has one, but I'm no good with the sea...\\n Hmm, what should I do?",
+   "new": "I'm after a weapon shop, but this village seems to have none.\\n \\n{1E}They say Alma Village has one, but I'm poor at sea...\\n Hmm, what to do?",
+   "round": 2
+  },
+  "u_32dc0d5730d9": {
+   "old": "The village scholar, Bun, said he's had quite enough of medicine research.",
+   "new": "The village scholar Bun says he's sick of medicine research now.",
+   "round": 2
+  },
+  "u_f6eaa8fd38ce": {
+   "old": "Yo! That's [11] times now, yo! \\n I'm full of energy, aren't I? \\n This is Musk Village!",
+   "new": "Yo! [11] times, yo! \\n I'm full of pep, huh? \\n This is Musk Village!",
+   "round": 2
+  },
+  "u_f05a0bec92ef": {
+   "old": "We're called the Konda tribe. \\n Our flower hats are cute, aren't they? \\n The Talb tribe are our friends.",
+   "new": "We're the Konda tribe. \\n Cute flower hats, right? \\n The Talb tribe are our friends.",
+   "round": 2
+  },
+  "u_e7032c0d5731": {
+   "old": "There's a scholar named Bun in this village. \\n He's researching some kind of medicine.",
+   "new": "A scholar named Bun lives here. \\n He studies some kind of medicine.",
+   "round": 2
+  },
+  "u_28468d82c08c": {
+   "old": "Yikes! What a mess! \\n To think I'd meet with this! \\n I'm the one who's shocked!",
+   "new": "Yikes! What a mess! \\n To face this! \\n I'm the one shocked!",
+   "round": 2
+  },
+  "u_ba187de39245": {
+   "old": "They say since long ago, a strange bird called Pterad has its nest on the island east of Alma Village.",
+   "new": "Long ago, Pterad, a weird bird,\\nnested on an isle\\neast of Alma Village.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

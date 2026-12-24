@@ -1,0 +1,41 @@
+{
+ "batch_id": "r058_b058_bank_045",
+ "names": "邪王エロー = Ero; ギャダ = Gyada; 石像 = Stone Idol (short: Idol)",
+ "rows": [
+  {
+   "unit_id": "u_b2f0f1d095fa",
+   "class": "markerless-plain",
+   "jp": "宝箱には＠·11·ゴールドが\\n入っていた",
+   "jp_show": "宝箱には@[11]ゴールドが\\n入っていた",
+   "en": "The chest held @[11] gold."
+  },
+  {
+   "unit_id": "u_a844b9b53df5",
+   "class": "record",
+   "jp": "宝箱には＠·11·が\\n入っていた{1B}",
+   "jp_show": "宝箱には@[11]が\\n入っていた",
+   "en": "The chest held @[11]."
+  },
+  {
+   "unit_id": "u_15421c5d2045",
+   "class": "dialogue",
+   "jp": "おーっ{1A}こぞぉーっ{1B}\\n{1A}石像を{1A}取り返しに{1A}来たかぁ{1B}\\n{1A}",
+   "jp_show": "おーっ こぞぉーっ \\n 石像を 取り返しに 来たかぁ \\n",
+   "en": "Ohh, you foooools! \\n Here to take back the Stone Idol?"
+  },
+  {
+   "unit_id": "u_9781e3cd433a",
+   "class": "dialogue",
+   "jp": "俺が{1A}邪王エロー様の{1A}片腕\\n{1A}ギャダと知って{1A}のこのこ来たか\\n{1A}ばか者め{1B}{1A}倒してくれるわ{1B}",
+   "jp_show": "俺が 邪王エロー様の 片腕\\n ギャダと知って のこのこ来たか\\n ばか者め 倒してくれるわ",
+   "en": "You came waltzing in knowing I'm Gyada, right arm of Lord Ero, the Evil King? Fools! I'll destroy you!"
+  },
+  {
+   "unit_id": "u_b0a85b35f8c7",
+   "class": "record",
+   "jp": "＠·10·は\\n＠·11·を\\n手に入れた{1B}",
+   "jp_show": "@[10]は\\n@[11]を\\n手に入れた",
+   "en": "@[10] got @[11]."
+  }
+ ]
+}

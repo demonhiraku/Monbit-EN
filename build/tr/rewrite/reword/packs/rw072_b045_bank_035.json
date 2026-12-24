@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw072_b045_bank_035",
+ "source_batch": "b045_bank_035",
+ "scene": "bank_035",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; 邪王エロー = Ero; ギャダ = Gyada; 光のつゆ草 = Dewgrass; 進化のコケ = Evolution Moss (short: EvoMoss); フープの輪 = Hoop Ring; ハス舟の種 = Lotus Seed (short: LotusSd); 石像 = Stone Idol (short: Idol); ドイル = Doyle; エーデン = Eden; カバチ = Kabachi; マール = Marl; ランダ = Randa; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "6c6acf08494d9ff1",
+ "rows": [
+  {
+   "unit_id": "u_ccf1503f22dc",
+   "class": "dialogue",
+   "jp": "北の方の森の中に\\n{1A}ハスの池があるんですってね{1B}\\n{1A}あたしも{1A}遊びに行ってみたいなー",
+   "jp_show": "北の方の森の中に\\n ハスの池があるんですってね \\n あたしも 遊びに行ってみたいなー",
+   "old_en": "They say there's a lotus pond in the northern forest.\\n I'd love to go play there too.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "53",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bf71004f29d8",
+   "class": "dialogue",
+   "jp": "釣り好きの{1A}おじいちゃんたら\\n{1A}光が戻ったせいか\\n{1A}今日は{1A}とっても気げんいいの{1B}",
+   "jp_show": "釣り好きの おじいちゃんたら\\n 光が戻ったせいか\\n 今日は とっても気げんいいの",
+   "old_en": "That old fishing grandpa is in a great mood today,\\n maybe because the light is back.",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "52",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_cddf321d1273",
+   "class": "dialogue",
+   "jp": "ずうっと{1A}北にある\\n{1A}海底トンネルを{1A}通って行くと\\n{1A}カリアランドへ{1A}行けるのさ",
+   "jp_show": "ずうっと 北にある\\n 海底トンネルを 通って行くと\\n カリアランドへ 行けるのさ",
+   "old_en": "Go straight north through the undersea tunnel,\\n and you'll reach Karialand.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "50",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9195fdd8cc30",
+   "class": "dialogue",
+   "jp": "旅の男にも{1A}聞かれたけど\\n{1A}進化のコケのことなら{1A}物知りの\\n{1A}じいさんが{1A}知ってるかもな",
+   "jp_show": "旅の男にも 聞かれたけど\\n 進化のコケのことなら 物知りの\\n じいさんが 知ってるかもな",
+   "old_en": "A traveler asked me too, but for Evolution Moss,\\n maybe the old man who knows everything knows.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "62",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bc84d4839bf1",
+   "class": "dialogue",
+   "jp": "私は{1A}ドイルの村から来ました\\n{1A}ドイルの村も{1A}この町のように\\n{1A}復興して{1A}人も増えましたよ{1B}",
+   "jp_show": "私は ドイルの村から来ました\\n ドイルの村も この町のように\\n 復興して 人も増えましたよ",
+   "old_en": "I came from Doyle village.\\n Doyle village has been rebuilt like this town,\\n and more people live there now.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "66",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d16a4ddd3847",
+   "class": "dialogue",
+   "jp": "どうだい{1A}立派になったろう\\n{1A}地上·13·階{1A}地下·11·階なんだぜ{1B}",
+   "jp_show": "どうだい 立派になったろう\\n 地上[13]階 地下[11]階なんだぜ",
+   "old_en": "How about it? Pretty grand, huh?\\n [13] floors up and [11] floors down!",
+   "constraints": "max_slot=37;lines<=1",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "47",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_de64e281fbbe",
+   "class": "record",
+   "jp": "安心して{1A}温泉に入れるって\\n{1A}いいもん{1A}ですな〜",
+   "jp_show": "安心して 温泉に入れるって\\n いいもん ですな〜",
+   "old_en": "Being able to bathe in the hot spring without worry\\n is a fine thing, isn't it~",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "49",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_932d5fa4fedd",
+   "class": "dialogue",
+   "jp": "なんでも{1A}邪王エローのあやつる\\n{1A}コマの要塞が{1A}あちこちを\\n{1A}荒しまわってるそうだね",
+   "jp_show": "なんでも 邪王エローのあやつる\\n コマの要塞が あちこちを\\n 荒しまわってるそうだね",
+   "old_en": "I hear the spinning-top fortress that Evil King Ero controls\\n is rampaging all over the place.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "59",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "batch_id": "b011_bank_016",
+ "ok": true,
+ "units": {
+  "u_04359a4a95ca": {
+   "faithful": "@[10] (Spirit Water)\\nWater inhabited by a spirit, said to extinguish the flames of an evil curse",
+   "final": "@[10] (Spirit Water)\\nWater that houses a spirit and quenches the flames of an evil curse"
+  },
+  "u_a44f5fc44baf": {
+   "faithful": "@[10] (Dented Pot)\\nAn old pot that is no longer of any use",
+   "final": "@[10] (Dented Pot)\\nAn old pot that's no longer any use"
+  },
+  "u_081927f768c1": {
+   "faithful": "@[10] (@[12])\\nIf you carry it, monsters luckily come to you, so you gain EXP in battle",
+   "final": "@[10] (@[12])\\nCarrying it luckily draws monsters to you, so you gain EXP in battle"
+  },
+  "u_e74c46922a82": {
+   "faithful": "@[10] (@[12])\\nMoss medicine that restores [11][16][10] HP when used on a wounded body",
+   "final": "@[10] (@[12])\\nMoss medicine that restores [11][16][10] HP when used on a wounded body"
+  },
+  "u_d0f361e2156a": {
+   "faithful": "Strong against formic acid attacks",
+   "final": "Strong vs. formic acid"
+  },
+  "u_f7631918851c": {
+   "faithful": "Strong against ice-type attack magic",
+   "final": "Strong vs. ice attack magic"
+  },
+  "u_27e510f1d315": {
+   "faithful": "When equipped and you use magic,\\nyour MP may recover a little",
+   "final": "When equipped and you cast magic,\\nyour MP may recover a little"
+  },
+  "u_7732f84176c4": {
+   "faithful": "When equipped and you take an attack,\\nyour HP may recover a little",
+   "final": "When equipped and you take a hit,\\nyour HP may recover a little"
+  },
+  "u_25a6eb5e0509": {
+   "faithful": "@[14]MP recovers a little",
+   "final": "@[14]MP recovers a little"
+  },
+  "u_02f95dc54603": {
+   "faithful": "Strong against fire, lightning, and ice attack magic",
+   "final": "Strong vs. fire, lightning, and ice magic"
+  },
+  "u_26b44098dbf9": {
+   "faithful": "Easy to dodge attack magic",
+   "final": "Dodges attack magic easily"
+  },
+  "u_793909b4b821": {
+   "faithful": "Strong against fire attacks",
+   "final": "Strong vs. fire attacks"
+  },
+  "u_7e25a3cd1818": {
+   "faithful": "@[14]Lightning comes out",
+   "final": "@[14]Casts lightning"
+  },
+  "u_629f2c61f0be": {
+   "faithful": "Harder to be poisoned",
+   "final": "Harder to be poisoned"
+  },
+  "u_d980fff88a80": {
+   "faithful": "A lightning-fast strike comes out easily, but attacks are also easily dodged",
+   "final": "Lightning-fast strikes come easily,\\nbut attacks are easily dodged too"
+  },
+  "u_bfe4a9aea5a0": {
+   "faithful": "@[14]Fire comes out",
+   "final": "@[14]Casts fire"
+  },
+  "u_d7cc118f7f9a": {
+   "faithful": "Sells for a high price",
+   "final": "Sells for a high price"
+  },
+  "u_e920e66b68d5": {
+   "faithful": "A lightning-fast strike comes out easily",
+   "final": "Lightning-fast strikes come easily"
+  },
+  "u_8cdf39aee8a9": {
+   "faithful": "Consecutive attacks come out easily",
+   "final": "Consecutive attacks come easily"
+  },
+  "u_340c58145e2b": {
+   "faithful": "@[14]Flame comes out",
+   "final": "@[14]Casts flame"
+  },
+  "u_8e53a112285e": {
+   "faithful": "@[14]Fire, lightning, and ice shots come out",
+   "final": "@[14]Casts fire, lightning, and ice shots"
+  },
+  "u_4dd6ecc6e940": {
+   "faithful": "@[14]HP recovers",
+   "final": "@[14]HP recovers"
+  }
+ },
+ "bad": {}
+}

@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw149_b088_bank_068",
+ "source_batch": "b088_bank_068",
+ "scene": "bank_068",
+ "names": "邪帝ギール = Gheel; 影の戦士 = Shadow; デタスカ = Detaska (short: Detask); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "602f33c4f22581ad",
+ "rows": [
+  {
+   "unit_id": "u_3324fd92a925",
+   "class": "dialogue",
+   "jp": "この先{1A}お伴できればよいのですが\\n{1A}これ迄の力が{1A}せいいっぱい…\\n{1A}足手まといとなるだけでしょう",
+   "jp_show": "この先 お伴できればよいのですが\\n これ迄の力が せいいっぱい…\\n 足手まといとなるだけでしょう",
+   "old_en": "I wish I could go with you from here,\\n but my strength is spent...\\n I'd only slow you down.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "59",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1a8202e8a6d6",
+   "class": "dialogue",
+   "jp": "邪帝ギールを{1A}打ち倒せるのは\\n{1A}大神官のもつ勇気と知恵{1A}そして\\n{1A}ドラゴンの力です",
+   "jp_show": "邪帝ギールを 打ち倒せるのは\\n 大神官のもつ勇気と知恵 そして\\n ドラゴンの力です",
+   "old_en": "Only the Great Priest's courage and wisdom,\\n and the dragon's power,\\n can strike down Evil Emperor Gheel.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "69",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f56824d7560f",
+   "class": "dialogue",
+   "jp": "デタスカ{1B}",
+   "jp_show": "デタスカ",
+   "old_en": "Detaska",
+   "constraints": "max_slot=5;lines<=1",
+   "fit": {
+    "src": "5",
+    "enc_bytes": "6",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "58",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=5;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_dc03170f1c88",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n平和こそ{1A}世の民の{1A}よろこびなり\\n平和を守ることこそ\\n我ら{1A}モンビットの{1A}つとめなり{1B}\\n平和を{1A}おびやかす者あらば\\n我らが{1A}神より{1A}さずかりし\\n偉大なる友{1A}ドラゴンの力を借りよ\\n大神官の能力と{1A}ドラゴンの力\\nそして{1A}人々の平和を望む祈りあらば\\n邪悪なるものを{1A}打ち滅ぼさん{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n平和こそ 世の民の よろこびなり\\n平和を守ることこそ\\n我ら モンビットの つとめなり \\n平和を おびやかす者あらば\\n我らが 神より さずかりし\\n偉大なる友 ドラゴンの力を借りよ\\n大神官の能力と ドラゴンの力\\nそして 人々の平和を望む祈りあらば\\n邪悪なるものを 打ち滅ぼさん",
+   "old_en": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nletters rose on the stone tablet.\\n \\nPeace is the joy of the world's people.\\nTo guard peace\\nis the duty of us Monbit.\\nIf any threaten peace,\\nborrow the power of our great friend\\nfrom God: the dragon.\\nWith the Great Priest's power, the dragon's might,\\nand the people's prayers for peace,\\nthe evil one shall be struck down.",
+   "constraints": "max_slot=223",
+   "fit": {
+    "src": "223",
+    "enc_bytes": "237",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "17",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=223"
+   }
+  },
+  {
+   "unit_id": "u_0c4c6fc14aa9",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nドラゴン{1A}·13·種の印にて光を受ける時\\n水竜となりて{1A}大海を渡らん{1B}\\n我らも{1A}大海を行くこと{1A}易し{1B}\\n邪悪の芽は{1A}海洋にもあるを知るべし\\nモンビットの民は{1A}海洋をも始め\\n安全をはかることも{1A}つとめなり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nドラゴン [13]種の印にて光を受ける時\\n水竜となりて 大海を渡らん \\n我らも 大海を行くこと 易し \\n邪悪の芽は 海洋にもあるを知るべし\\nモンビットの民は 海洋をも始め\\n安全をはかることも つとめなり",
+   "old_en": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nletters rose on the stone tablet.\\n \\nWhen the dragon takes light at the seal of [13] kinds,\\nit becomes a water dragon and crosses the great sea.\\nFor us, crossing the great sea is easy.\\nKnow that evil's seeds lie in the ocean too.\\nThe Monbit also begin with the ocean,\\nand ensuring safety is their duty too.",
+   "constraints": "max_slot=178",
+   "fit": {
+    "src": "178",
+    "enc_bytes": "222",
+    "overflow_bytes": "44",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "16",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=178"
+   }
+  },
+  {
+   "unit_id": "u_27fbe33319e3",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nモンビットの神は{1A}邪悪を封ずるため\\n·15·つの神器を{1A}この世に与え給う\\n選ばれし大神官ならば{1A}探せよう…\\n世界に封印されし{1A}·15·つの神器を{1B}\\nそれを備えし時こそ{1A}真の大神官なり\\n神なる力をもちて{1A}邪悪を滅ぼせん",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nモンビットの神は 邪悪を封ずるため\\n[15]つの神器を この世に与え給う\\n選ばれし大神官ならば 探せよう…\\n世界に封印されし [15]つの神器を \\nそれを備えし時こそ 真の大神官なり\\n神なる力をもちて 邪悪を滅ぼせん",
+   "old_en": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nletters rose on the stone tablet.\\n \\nTo seal evil, the Monbit's god\\nbestowed [15] sacred treasures on this world.\\nThe chosen Great Priest can find them...\\nThe [15] sacred treasures sealed in the world.\\nOnly with them are you the true Great Priest.\\nWith divine power, destroy evil.",
+   "constraints": "max_slot=187",
+   "fit": {
+    "src": "187",
+    "enc_bytes": "199",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "16",
+    "pages": "5",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=187"
+   }
+  }
+ ]
+}

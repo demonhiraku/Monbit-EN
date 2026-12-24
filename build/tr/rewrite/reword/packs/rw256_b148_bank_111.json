@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw256_b148_bank_111",
+ "source_batch": "b148_bank_111",
+ "scene": "bank_111",
+ "names": "オースランド = Ausland; 雪男 = Ape; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); トゲのムチ = Thorn Whip (short: ThornWhip); ジンタ = Jinta; モンビット族 = Monbit",
+ "fingerprint": "72a83bb61c3382ba",
+ "rows": [
+  {
+   "unit_id": "u_5e5dbb6cc479",
+   "class": "dialogue",
+   "jp": "もぉー\\n{1A}ももぉー{1B}\\n{1A}",
+   "jp_show": "もぉー\\n ももぉー \\n",
+   "old_en": "Hmmph...\\nHmm hmmph...",
+   "constraints": "max_slot=12;lines<=1",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "18",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "131",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e1f0eb344b56",
+   "class": "dialogue",
+   "jp": "なんでも\\n{1A}見上げるような\\n{1A}超大男だそうよ{1B}\\n{1E}巨大な足跡を{1A}見たって人も\\n{1A}いるぐらいよ\\n{1A}あたし{1A}恐くなっちゃうわ",
+   "jp_show": "なんでも\\n 見上げるような\\n 超大男だそうよ \\n{1E}巨大な足跡を 見たって人も\\n いるぐらいよ\\n あたし 恐くなっちゃうわ",
+   "old_en": "They say he's a giant you have to look up at.\\n{1E}Some folks have even seen his huge footprints.\\nI'm getting scared.",
+   "constraints": "max_slot=72;lines<=1",
+   "fit": {
+    "src": "72",
+    "enc_bytes": "77",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=72;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e1fb07aff989",
+   "class": "dialogue",
+   "jp": "おいら{1A}もう\\n{1A}ツボを{1A}見るのもやだよ\\n{1A}\\n{1E}あんな中に\\n{1A}とじ込められてたなんて\\n{1A}思い出したくも{1A}ないや{1B}",
+   "jp_show": "おいら もう\\n ツボを 見るのもやだよ\\n \\n{1E}あんな中に\\n とじ込められてたなんて\\n 思い出したくも ないや",
+   "old_en": "I don't even want to look at that jar anymore.\\n{1E}I don't want to remember being shut up in there.",
+   "constraints": "max_slot=60;lines<=6",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "64",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_93c13f9f8ced",
+   "class": "dialogue",
+   "jp": "うちの子ったら\\n{1A}また{1A}曲芸団を見に{1A}行ったわ\\n{1A}困った子ねえ",
+   "jp_show": "うちの子ったら\\n また 曲芸団を見に 行ったわ\\n 困った子ねえ",
+   "old_en": "My child went to see the acrobat troupe again.\\nWhat a troublesome child.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "47",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fc6ddd92f533",
+   "class": "dialogue",
+   "jp": "ずっと{1A}南方の岬には\\n{1A}昔から{1A}ぶきみな洞くつがあるのよ\\n{1A}\\n{1E}邪悪の者が{1A}潜むには\\n{1A}おあつらえ向きの{1A}洞くつだわ\\n{1A}おお恐い{1A}恐い{1B}",
+   "jp_show": "ずっと 南方の岬には\\n 昔から ぶきみな洞くつがあるのよ\\n \\n{1E}邪悪の者が 潜むには\\n おあつらえ向きの 洞くつだわ\\n おお恐い 恐い",
+   "old_en": "There's always been an eerie cave at the southern cape.\\n{1E}It's a perfect cave for the evil one to lurk in.\\nOh, so scary, so scary.",
+   "constraints": "max_slot=81;lines<=6",
+   "fit": {
+    "src": "81",
+    "enc_bytes": "83",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=81;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_880248e795d7",
+   "class": "dialogue",
+   "jp": "まーったく\\n{1A}うちの{1A}じいさまときたらよ\\n{1A}\\n{1E}帰ったと思うたら\\n{1A}もう{1A}レース場へ行きおってからに\\n{1A}まったく{1A}ブツブツブツ…",
+   "jp_show": "まーったく\\n うちの じいさまときたらよ\\n \\n{1E}帰ったと思うたら\\n もう レース場へ行きおってからに\\n まったく ブツブツブツ…",
+   "old_en": "Honestly, my old grandpa, I tell you.\\n{1E}No sooner is he home than he's off to the racetrack again.\\nHonestly, grumble grumble grumble...",
+   "constraints": "max_slot=69;lines<=6",
+   "fit": {
+    "src": "69",
+    "enc_bytes": "94",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=69;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_6b0cdf530f78",
+   "class": "dialogue",
+   "jp": "やれやれ\\n{1A}こんな{1A}年寄りまでも\\n{1A}氷に{1A}とじ込めるとは\\n{1E}邪帝ギールは\\n{1A}ほんとに\\n{1A}血も涙も{1A}ない奴じゃわい\\n{1E}それにしても\\n{1A}うちの{1A}じいさまは\\n{1A}どこ{1A}行っちまったのやら…",
+   "jp_show": "やれやれ\\n こんな 年寄りまでも\\n 氷に とじ込めるとは\\n{1E}邪帝ギールは\\n ほんとに\\n 血も涙も ない奴じゃわい\\n{1E}それにしても\\n うちの じいさまは\\n どこ 行っちまったのやら…",
+   "old_en": "Good grief.\\nTo think even an old man like me would be shut in the ice.\\n{1E}The Evil Emperor Gheel truly has no blood or tears in him.\\n{1E}Even so, where on earth has my old grandpa gone...",
+   "constraints": "max_slot=101;lines<=9",
+   "fit": {
+    "src": "101",
+    "enc_bytes": "119",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=101;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_f13244dcb996",
+   "class": "dialogue",
+   "jp": "氷山のために\\n{1A}行き来の{1A}できなかった村にも\\n{1A}行けるように{1A}なったそうね",
+   "jp_show": "氷山のために\\n 行き来の できなかった村にも\\n 行けるように なったそうね",
+   "old_en": "I hear you can now reach the village\\nthat was cut off by the iceberg.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "44",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  }
+ ]
+}

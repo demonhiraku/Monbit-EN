@@ -1,0 +1,151 @@
+1	Hahaha, sorry for teasing you. It's [11][10][10] gold, but will you wear it?	OK
+2	Yes, kid, I'll put it on for you! Whoosh! It suits a hunk! You look quite adult!	OK
+3	Heh heh, really? When you get the mood again, come by!	OK
+4	I am Amy, a bunny girl! Someday, surely, I will become the number one dancer in the world! That is my dream!	MISSING	high	The Japanese explicitly states 'That is my dream' (夢なのよ) at the end, which is missing in the English version.	I'm Amy, a bunny girl! My dream is to become the world's number one dancer someday!
+5	Well! @M-kun, are you well? Just now, I was practicing dance! I want to become the number one dancer!	OK
+6	Well! @M-kun, are you well? If it's a girl with long ears, I did see her in Tomus's village for sure!	MISSING	high	The Japanese says 'If it's a girl with long ears' (耳の長い女の子だったら), making it conditional. The English states it as a direct question 'The girl with the long ears?'. The Japanese also includes 'for sure' (たしかに) which is missing in the English.	Well! @M, how are you? If it's a girl with long ears, I did see her in Tomus's village for sure!
+7	Well, you noticed. That's good! Wearing a fake mustache and drinking alcohol? That's not bad! I was surprised/scared!	WRONG	high	The Japanese says 'That's not bad' (だめじゃないの), meaning it is acceptable or okay. The English says 'That's bad!', which is the opposite meaning. The Japanese also implies the speaker was surprised/scared about the situation, which is translated but the core meaning of the mustache/booze line is flipped.	Well, you noticed. Good! Wearing a fake mustache and drinking booze? That's not bad! I was surprised.
+8	I am Amy, a bunny girl! This is my home, so relax. Why did you do such a thing?	MISSING	high	The Japanese asks 'Why did you do such a thing?' (なんで あんなことしたの?) at the end, which is completely missing in the English version.	I'm Amy, a bunny girl! This is my home, so relax. Why did you do such a thing?
+9	Yes... I was wondering if there was a companion with long ears like yours.	OK
+10	Sorry. These ears are just decorations. Ah, but wait a moment...	OK
+11	Yes, that's right... When I went to Tomus's village in the east, I saw a girl with long ears!	OK
+12	You mustn't do such a thing again. Everyone was worried, so be careful when you travel.	OK
+13	I am practicing dance, so I think I will be at home. Please come visit anytime!	MISSING	low	The Japanese says 'I think I will be at home' (implying probability or current state based on activity). The English says 'I'll be at home' (definite future). The Japanese includes an invitation 'Please come visit anytime' which is dropped in the English. This is a minor omission of a polite invitation.	I'm practicing dance, so I'll probably be at home. Feel free to visit anytime!
+14	Magic ring that allows instant movement.	OK
+15	When equipped, the Iron Sword increases attack power by [14][13] points.	OK
+16	When equipped, the Iron Armor increases defense power by [14][15] points.	OK
+17	Wash your face and come back! I'll wait right here for you... It's not even worth talking about.	OK
+18	Oh, @M! You are becoming more like the Great Priest every day. If only your father were still alive... boo hoo.	OK
+19	Ah, no, I apologize. Azes will stay in this land forever and continue to pray for your battle fortune!	OK
+20	@M! Azes is here in this land, continuing to pray for the battle fortune of you, the Great Priest!	OK
+21	Heh heh, I've been waiting! I thought you wouldn't forget me! You came this far with such a timid stance? Have you improved a bit? Ho... Your dragon companion seems to have grown a little too. Even so, you... Are you still spouting nonsense about defeating Evil Emperor Gheel? What kind of Great Priest loses to me? I'll test you once more! If you can't beat me, cover your ears and disappear somewhere! If you don't have stamina, it's not worth talking. I'll fill it up for you!	OK
+22	Hmm... It seems you've become a little more capable. Then I myself shall be your opponent.	OK
+23	Before you set out, this is my heartfelt feelings (gift) to you.	OK
+24	You fool! You can't even beat Shadow, so what kind of Great Priest are you!	OK
+25	Wash your face and come back! I will wait here for you... [it's] not worth talking about, that is mercy!	OK
+26	Fool! Not yet! Wash your face and come back! I will wait here for you... [it's] not worth talking about, that is mercy!	OK
+27	Ugh, wait! That's enough! @M! [The] @M stopped the attack!	MISSING	high	The Japanese explicitly states '@M は 攻撃を やめた!' (@M stopped the attack!). The English only says '@M!' and omits the fact that the attack has stopped. This is a missing instruction/status update.	Ugh, wait! That's enough! @M! @M has stopped the attack!
+28	Oh, splendid! You have become so strong! Therefore, let us fight now.	WRONG	high	The Japanese says '今こそうちあけましょう' (Let us fight now / Now let us engage). The English says 'Now I'll reveal all.' This changes the meaning from a mutual fight to a monologue/reveal. This is a wrong meaning.	Oh, splendid! You've grown so strong! Now let us fight!
+29	Forgive my rudeness so far. In fact, I am Azes, who served your father, the Great Priest.	OK
+30	I, Azes, asked the elder of Noor village to take care of you when you were young.	OK
+31	By your father's command, I hid, watched you in the shadows, and cultivated your power.	OK
+32	That is splendid, you have raised your arms [strength] to this extent! But... however, the power of Evil Emperor Gheel is far too great.	OK
+33	When that aura gathers the power of shadow and increases its brilliance, you can summon the Shadow Warrior at any time!	OK
+34	From here on, if I could accompany you that would be good, but my strength is at its limit... I would only become a hindrance.	OK
+35	Only the Great Priest's courage and wisdom, and the dragon's power, can defeat Evil Emperor Gheel.	OK
+36	Detaska!	NAME	high	The English text 'Detask' is missing the final 'a' found in the Japanese name 'タスカ' (Taska).	Taska!
+37	@[10] used Psi! Then, strangely, letters floated up on the stone tablet! Peace is truly the joy of the world's people. To protect peace is our Monbit duty! If anyone threatens peace, borrow the power of our great friend from the gods, the Dragon! With the Great Priest's ability, the Dragon's power, and prayers wishing for the people's peace, we will strike down the evil!	MISSING	high	The Japanese ends with 'we will strike down the evil' (打ち滅ぼさん), implying the speaker (Monbit) will do it. The English says 'the evil one shall be struck down', which is passive and omits the active agent 'we'.	With the Great Priest's power, the Dragon's might, and the people's prayers for peace, we will strike down the evil!
+38	@[10] used Psi! Then, strangely, letters floated up on the stone tablet! When the seal of the [13] kind lights the Dragon, it becomes a Water Dragon and crosses the great sea! We too can cross the sea easily! We know evil's seeds exist in the sea too. The people of Monbit, having begun with the sea, must also take measures for safety.	OK
+39	@[10] used Psi! Then, strangely, letters floated up on the stone tablet! Monbit's god gave the world [15] holy treasures to seal away evil. If you are the chosen Great Priest, go find them... The [15] sacred treasures sealed in the world! Only when you possess them are you the true Great Priest. Holding divine power, you will banish evil.	OK
+40	Our Tomus village is a fisherman's village! The beautiful sea is our treasure! We must protect this beautiful sea!	OK
+41	You must already know! That Evil King Baab was defeated... then... the guardian Stone Idol... If the Stone Idol is placed safely in the shrine, the water and sea will become clean... God! Give us a miracle! Give us a miracle!	OK
+42	You must have heard on your travels, right? That this sea has become completely polluted and turned into a 'sea of death'... We are a fishing village. We are in such trouble... It seems to be Evil King Baab's doing... We have no power to do anything about Baab, and we cannot even take back the guardian Stone Idol... not us...	OK
+43	We get up early in the morning and all pull in the nets together. The morning sea feels so nice!	OK
+44	For the first time in a long while, all of us pulled in the nets together! A clean sea feels so nice!	OK
+45	Yes, now I recall, back then an old, dirty pot snagged in the net. But its shape was so rare, the village chief took it home!	OK
+46	In the old days, all the villagers used to pull in the nets together. And sometimes... Perhaps carried in by the tide, unusual things got caught with the fish. But in this sea of death, we can't even pull in the nets. Will the sea ever be clean again...	OK
+47	On the peninsula just west of here are ruins. I hear someone there prays for peace for the sake of the people.	OK
+48	I can't help thinking that maybe the Monbit and the dragons are still alive!	WRONG	high	The Japanese says 'I can help thinking' (思ってしまいますわ), which is a common phrase meaning 'I can't help thinking' or 'I find myself thinking'. The English says 'I can help thinking', which is grammatically incorrect (should be 'can't') and changes the meaning slightly to 'I am able to help myself think', which is nonsensical. This is a clear error.	I can't help thinking that maybe the Monbit and the dragons are still alive!
+49	Because the Evil King has fallen like a miracle in Yourland, Karialand, and Sealand too! Surely the day will come when the evil army is destroyed. I want the world to become peaceful soon!	OK
+50	Are you looking for the girl with long ears? Well, you know, the Monbit of old had long ears... I hear the Monbit have perished and are gone now... Oh, you have long ears too.	OK
+51	Wow! Are you traveling? Then, have you ever ridden a hanging basket? That's nice. I want to cross the mountains and go to the west country too.	OK
+52	Hey! Are you traveling too? I am also on a journey. I came from the east!	OK
+53	Hmm, the story of the girl with long ears? I see... I haven't heard of her... That's right!	OK
+54	I'll search for her with you too! Actually, I was thinking that traveling alone is a bit lonely.	OK
+55	Hey! Is that okay? Heh heh, it's decided!	OK
+56	The boy traveler joined @M and @D's party.	OK
+57	Um... n-n-north... north... There is a shrine in the northwest direction. From there, you enter the town of Porossa.	OK
+58	In the town of Bimaal, there is a cute girl who is good at dancing, they say. I'd like to go see her once.	OK
+59	Even though the Evil Emperor Gheel's evil army is swarming everywhere, you are traveling? You have courage, don't you?	OK
+60	A girl with long ears? I don't know her. Oh, but a traveler came to the village. I think they are still here... That person might be asking about something at the beginning of their trip. Go look for them and ask!	OK
+61	They say there is a laundry shop in the town of Porossa!	OK
+62	They say it washes even dirty things really well and makes them sparkle!	OK
+63	The house next door is the village chief's house. The village chief is an old woman. She often talks about her shoulders being stiff.	OK
+64	Huh? Ah, that's me. I am the village chief. The village chief's granny, heh heh.	WRONG	high	WRONG	Huh? Ah, that's me. I'm the village chief. The village chief's granny, heh heh.
+65	Huh? Oh, you! I won't forget the shoulder rub you asked for. I was waiting, so I must give you a gift.	WRONG	high	The Japanese says 'I won't forget' (negative) while the English says 'I recall' (positive). The Japanese implies a promise to give a gift because the speaker was waiting; the English states 'I must thank you' which changes the action from giving a gift to expressing gratitude.	Huh? Oh, you! I won't forget the shoulder rub you asked for. I was waiting, so here is a gift for you.
+66	This pot got caught in my net. It's dirty, but it's in good shape. I thought I'd give it to you. If you can carry it, please take it!	OK
+67	It's a dirty pot, but if you sell it, it will fetch a little money. Thank you so much!	OK
+68	Huh? Oh, it's you! Did the dirty pot sell? I'll never forget your kindness for the rest of my life!	OK
+69	Huh? Who are you? Since I'm getting old, my memory is really bad, you know.	OK
+70	Oh, I see, I see. You seem like a good child, but you're quite cold-hearted.	OK
+71	Huh? Oh, it's you! I was happy you rubbed my shoulders. I won't forget. I'll surely give you thanks!	OK
+72	However, @[10]'s bag is full, so @[11] cannot be taken.	OK
+73	Huh? Ah, nice weather, isn't it? Eh? Oh, what is it, me? I am the chief's old granny.	OK
+74	You came to a good place. How about rubbing my shoulders for me?	OK
+75	Oh, that would help a lot. Then go on and rub them!	OK
+76	Ah, that feels good! You are skilled, aren't you? I'd like to give you something in thanks... Sadly, though I am called the chief, this old granny has nothing to give. Don't forget me. Come by again!	OK
+77	How nice, to be able to travel... I hope the world becomes a peaceful place where we can travel freely too!	OK
+78	Hello. You are a traveler too, aren't you? A traveler came the other day as well. Today they are out walking outside the village!	OK
+79	Hey, @M. There is something I want to tell you. Actually, I... no, I am a Monbit, just like you. My name is @Q, princess of the Monbit. I'm sorry for hiding it. Your father, the Great Priest, saved me. My nurse raised me and hid me in Sealand. But I heard a rumor that someone had saved Yourland and Karialand, and I wondered if it was you.	OK
+80	If that person really has the courage the rumors tell of, they should help me!	OK
+81	Thinking that, I ignored my nurse's protests and set out myself, so I could meet you a day sooner.	OK
+82	I was shocked to learn it was a Monbit and the Great Priest's son, too. But... if	OK
+83	If your courage and strength aren't as rumored, my power couldn't help you beat Gheel at all. So I came here hiding who I am. But you're truly brave. Evil Emperor Gheel is the Monbit's enemy... no, the enemy of all the world's people. Please let me lend my strength... no, please let me travel with you. With royal magic, I can help you and the dragon. Will you go to Alma Village where I lived? I want to greet my nurse. Alma Village is far east of the shrine. I must ready my things too... Come, let's go.	OK
+84	I hear the Temple of Peace hides itself in the desert. When the Great Priest's Sword's power returns, the temple will surely show itself before you.	OK
+85	Welcome, you have come. Oh? That sword is the Great Priest's Sword. Aha... I see.	OK
+86	The Stone Idol of Sealand is the guardian of water. It will bestow the power of the pure water spirit upon your sword. You have cleansed the water's filth. Surely the Stone Idol will answer your request.	OK
+87	Each land has a Stone Idol of God, and they guard our world. If one were taken again, I couldn't face @M. We'll all keep guarding them.	OK
+88	Oh, that is indeed the Stone Idol! Thank you so much. Now then, please place the Stone Idol on the pedestal.	OK
+89	The Stone Idol of Sealand is the guardian of water. The fouled water will be made pure, and the Sea of Death will shine blue. Now, go outside and see! By the courage and strength of @M, this world is now reborn!	OK
+90	Thank you for saving the townspeople. However, the water is still fouled. Unless you defeat the Evil King Baab, recover the Stone Idol, and enshrine it on this pedestal, the Sea of Death will not be cleansed. Please, with the wisdom of the Great Priest and the power of the dragon that you hold, obtain the Stone Idol.	OK
+91	Oh, your aura is just like Azes's, as I was told: the aura of one who bears Shadow.	OK
+92	I see... Azes... As the Monbit's Great Priest, you can make use of that ability too.	OK
+93	Unfortunately, because the water guardian's Stone Idol was stolen by Evil King Baab, the water fouled and became a sea of death. Moreover, the people of Porossa are suffering terribly from an evil one named Brakeel. You cannot hope to face Evil King Baab without defeating Brakeel. Please lend us your strength. With the power of the Shadow Warrior, you can surely break his magic. And please save the town's people. If you can, we ask that you take back the guardian's Stone Idol from Evil King Baab. If the Stone Idol is set on the pedestal here, surely the sea will be clean again. To enter Porossa, please pass through here. Please, I beg you.	OK
+94	Oh, you have the power of the Shadow Warrior. But if you go on ahead, you should bring companions... Look for them in a nearby village. A terrible monster lies ahead, after all.	OK
+95	With companions found, seeking Azes is the best way to beat the evil one. Try searching where the Monbit tribe has ties...	OK
+96	Oh-oh, you are a Monbit. You came all this way, and things are as you see them. Evil King Baab carried off the Stone Idol, the water guardian, so the sea fouled into a sea of death. And Porossa, by the evil one's strange power... everyone, poor things... Only the power of Azes, who once served the Great Priest, can break that evil one's magic. Find Azes somehow and borrow his power. Otherwise, you cannot defeat the evil one. Also, find companions. A dragon alone is likely not enough.	OK
+97	Sealand's Stone Idol is the guardian of water. Filthy water will become clear, and the Sea of Death will shine blue! Come out and see! By @[10]'s courage and strength, this world that is now awakening!	OK
+98	That's right! We kids will work hard to create a more livable, beautiful, and peaceful world.	OK
+99	We can't lose to Evil Emperor Gheel like that! Travelers, give it your all too!	OK
+100	What a bother. The water is polluted, the sea is the Sea of Death. Can I live until I grow up in a world like this?	OK
+101	Waaah! Waaah! Everyone, everyone has been turned into shadows! Brakeel turned them into shadows!	OK
+102	Have you visited the cleaning shop? They say dirty items become 'rekii' (history/old things) and become distinguishable as new-looking ones.	OK
+103	No, no, no, no, no! I hear fishing has started again in Tomus's village!	OK
+104	No, no, no, no, no! I had a terrible time! Brakeel has done me in!	MISSING	high	The Japanese says 'I had a terrible time' (hidoi me ni awacchimatta - experienced a rough time). The English says 'What a rough time you had' (addressing the player). The Japanese is the speaker complaining about their own experience ('I'), while the English addresses the player ('you'). This is a shift in perspective, though in RPG dialogue this often implies the NPC is recounting the player's experience to them. However, strictly speaking, the Japanese says 'I', the English says 'you'.	No, no, no, no, no! I had a terrible time! Brakeel has done me in!
+105	The elder lives in the house to the left in the north of the town!	OK
+106	They say the Great Priest's loving actions greatly affect the dragon's growth!	OK
+107	But the dragons and the Monbit are gone now. What kind of people were they? Right?	OK
+108	When Brakeel turned me into a shadow, it was awful. Now I can laugh about it.	OK
+109	No more being turned into a shadow for me. It was awful, people stepping on me.	OK
+110	That shadow over there, even though everyone's curse is lifted, it won't go back to normal... Just kidding, that's a lie! It's just where I peed!	OK
+111	Hi. I'm traveling too. This far in, I got shadowed. Oh boy, what a fix. By the way, you heard too, right? The Monbit and dragons resist Gheel, I hear. In fact, they say Yourland and Karialand both regain peace. It's kind of exciting, huh? Will I meet a Monbit en route? Hmm, exciting.	OK
+112	I was surprised. A person like a rock asked me the way to Alma's village. They said they want to go to the undersea hot spring. It was a little scary, but they seemed like a kind person.	MISSING	high	The Japanese says 'A person like a rock asked me the way to Alma's village' (岩みたいな人がアルマの村への道を聞かれちゃった). The English says 'A person like a rock asked me the way to Alma's village. They said they want to go to the undersea hot spring.' The English adds 'They said they want to go to the undersea hot spring' which is NOT in the Japanese. The Japanese only says the person asked for the way to Alma's village. The reason for going to Alma's village (undersea hot spring) is NOT mentioned in the Japanese.	I was surprised. A person like a rock asked me the way to Alma's village. It was a little scary, but they seemed like a kind person.
+113	Ah, that was scary! I can't believe I was turned into a shadow!	WRONG	high	The Japanese says 'shinjiranai' (I can't believe / I don't believe), while the English says 'I can believe'. This is a direct contradiction in meaning.	Ah, that was scary! I can't believe I was turned into a shadow!
+114	What a thing... Dragons, when they grow up, carry their master and cross the sea, that's what they say.	OK
+115	In Alma's village, there seems to be something called an undersea hot spring. Even this old granny wants to go there once.	WRONG	high	The Japanese says 'Alma no mura ni ya yo' (In Alma's village, there is...), implying the hot spring is located in Alma's village. The English says 'Not in Alma's village, but they say there's an undersea hot spring there', implying the hot spring is NOT in Alma's village. This is a complete reversal of location.	They say there's an undersea hot spring in Alma's village. Even this old granny wants to go there once.
+116	Alma's village is said to be on the shore, having gone out from the shrine and traveling far east!	OK
+117	Heh heh heh. Well, well, while I'm still alive, the Evil King falls one after another and the country revives. This old granny will live even longer. I can't die until I see that Gheel gets done in!	OK
+118	If everyone lifts the curse... Did Lord Azes come? Y-yes, he must have! When I was young, Lord Azes was every girl's dream! Lord Azes... I wanted to see him once.	OK
+119	How dreadful, how dreadful... The only thing that can break Brakeel's curse is Lord Azes's power, as I heard long ago.	OK
+120	Wow! Thank goodness! The sea is clean again, and Seidon's child went back to the sea, healthy and safe!	OK
+121	Surely Seidon's parents are worrying somewhere in the sea. It would be good if we could meet!	OK
+122	That's a relief, Seidon's child in the pond is safe too! But... I wonder if the water will become clean. If it becomes clean, Seidon's child could return to the sea!	OK
+123	Everyone is too scared to go outside. What a bother... Ah, that reminds me... There's Seidon's child in the pond! Seidon is an animal that lives in the sea. Its child, because the sea got polluted, swam up the river and fled to town. But the river got polluted too, so we all made a pond for it and put it there. That child of Seidon... I wonder if Brakeel did anything to it? I'm worried...	OK
+124	Amazing! You defeated the Evil King? Is it the Monbit Great Priest I've heard of? Or are you even stronger than that!	WRONG	high	The Japanese says 'Amazing!' (すげえ!) which is translated as 'Wow'. The Japanese says 'You defeated the Evil King?' (邪王をやっつけたの?) which is translated as 'You beat the Evil King?'. The Japanese says 'Is it the Monbit Great Priest I've heard of?' (話に聞く モンビットの大神官か) which is translated as 'You're stronger than the Monbit Great Priest I heard of, eh?'. The Japanese implies the person might be the Great Priest or stronger, while the English directly states 'You're stronger than...'. The meaning is slightly different.	Amazing! You defeated the Evil King? Is it the Monbit Great Priest I've heard of? Or are you even stronger than that!
+125	But you know... the one controlling the Evil King and his minions, Evil Emperor Gheel, is no joke. They say he's incredibly strong!	OK
+126	As expected of the one the old man at the shrine let into town. Thank you. You really saved everyone. But... Evil King Baab is said to be strong. They say he has a terrible poison. I wonder if you'll be all right?	OK
+127	So you've made it to Porossa town. Did the old man at the shrine let you in? That means, maybe...	OK
+128	Doesn't that mean you're the one with the power to defeat Brakeel? Hurry and save the townspeople!	OK
+129	We will not forget you. I think everyone is suffering in the lands across the sea. It will be a very difficult journey, but for the sake of the people, please use the power of Monbit. Your courage and strength, and above all, love, will be what makes the dragon grow even more!	OK
+130	Oh, you did it! Truly worthy of @M, the Great Priest of Monbit. Thank you very much! If you place the Stone Idol in the shrine, the rivers and the sea will surely become clean!	OK
+131	If the Stone Idol is placed in the shrine, surely the rivers and seas of the world will become clean!	OK
+132	Welcome, welcome! I heard from the old man at the shrine. You are the one who defeated Brakeel!	OK
+133	Thanks to you, everyone's curses have been lifted and we are living in good health. Thank you so much! Shamelessly, I have a request from everyone... no, from all the people of the world. Can you defeat Evil King Baab? He is holding the Stone Idol. Without it, the water will remain polluted... In the Sea of Death, crossing and continuing your journey will be difficult for you as well. In fact, I have secretly created a hidden path to Baab's tower island in the lake. Please tell the man behind the pond where Seidon's child is, as I told you. Evil King Baab is now poisonous and a very terrifying foe. Please prepare your equipment well and go!	MISSING	high	The English omits the specific instruction to 'tell the man behind the pond where Seidon's child is' in the middle of the paragraph, burying it in a long run-on sentence. The Japanese clearly separates the instruction about the hidden path and the specific message to deliver. The English also simplifies 'tower island' to just 'island' (though 'tower' is implied by context, the Japanese is explicit). The Japanese explicitly states the water will remain polluted without the idol, whereas English says 'stays polluted' (same meaning). The Japanese adds 'very terrifying foe' at the end, English says 'terrifying' (same).	Thanks to you, all curses are gone and we are healthy. Thank you! Shamelessly, I have a request from all the world's people: Can you defeat Evil King Baab? He holds the Stone Idol; without it, the water stays polluted. In the Sea of Death, crossing and continuing your journey will be hard. I secretly made a hidden path to Baab's tower island in the lake. Please tell the man behind the pond where Seidon's child is, as I told you. Baab is now poisonous and very terrifying. Please gear up well and go!
+134	Tell the man behind the pond that I told you.	OK
+135	Welcome! We are a washing shop! Although I said that... I'm in trouble. It's a new business I just started, but with dirty water, we can't wash anything. Won't the water ever get clean?	OK
+136	Welcome! We are a washing shop! We wash anything until it shines!	OK
+137	Yes, please! What shall I wash for you?	OK
+138	I see. If you have another need, come back!	OK
+139	By the way, customer, is there anything else to wash?	OK
+140	I see. Come use us again! Thank you kindly!	OK
+141	I'm terribly sorry, but that item is paper, so we can't wash it.	OK
+142	I'm terribly sorry. Items made of mud would break, so we can't wash them.	OK
+143	Customer, no matter how much you pay, we can't wash liquids.	OK
+144	I'm terribly sorry. We don't have the tools for powder or moss, so we can't wash them.	OK
+145	I'm sorry, customer. You must not touch cursed items.	WRONG	high	The English says 'I do want to touch', which is the opposite of the Japanese 'must not touch' (sawari tou nai).	Sorry, customer. You must not touch cursed items.
+146	Thank you kindly. By the way, is there anything else to wash?	OK
+147	Customer, I'm so sorry to have kept you waiting. It was awfully dirty. Well then, here's your @[11], now sparkling clean. That'll be [11][10] gold. @[10] received the clean @[11] and paid [11][10] gold.	OK
+148	My dad started what he calls a new business, but with the water polluted, it's no use at all.	OK
+149	My dad started up what he calls a new business, but I wonder if it'll even make any money?	OK
+150	Thank goodness! The baby Seidon in the pond can go back to the sea now that the water's clean.	OK
+151	Poor baby Seidon in the pond. It must be longing to see its mother soon. But with the river and the sea both polluted...	OK

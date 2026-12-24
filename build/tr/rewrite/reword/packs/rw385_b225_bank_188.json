@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw385_b225_bank_188",
+ "source_batch": "b225_bank_188",
+ "scene": "bank_188",
+ "names": "(none)",
+ "fingerprint": "66121e0df559a17c",
+ "rows": [
+  {
+   "unit_id": "u_133bf1e6d3f6",
+   "class": "record",
+   "jp": "＠·10·の\\nバリアがきえた{1B}",
+   "jp_show": "@[10]の\\nバリアがきえた",
+   "old_en": "@[10]'s\\nbarrier is gone.",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "14",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  }
+ ]
+}

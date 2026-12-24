@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw207_b122_bank_098",
+ "fingerprint": "a39d3f070a6f31df",
+ "units": {
+  "u_eaed9c9e1d88": {
+   "old": "Thank you very much. \\n Did that ease your weariness? \\n Please do come again.",
+   "new": "Thank you very much. \\n Has your weariness eased? \\n Please do come again.",
+   "round": 1
+  },
+  "u_f5ba3536a282": {
+   "old": "Welcome to our famous undersea hot spring! \\n",
+   "new": "Come to our famous undersea spa! \\n",
+   "round": 2
+  },
+  "u_af67151dc21c": {
+   "old": "But, traveler, I'm so sorry... \\n As you know, the sea has become polluted.",
+   "new": "Sorry, traveler... \\n As you know, the sea is dirty.",
+   "round": 2
+  },
+  "u_08dff44ab00e": {
+   "old": "The undersea hot spring is closed. \\n Besides, my husband is out... \\n Please come again sometime.",
+   "new": "The undersea hot spring is closed.\\n My husband's away too...\\n Please visit us again.",
+   "round": 2
+  },
+  "u_19896f3a4b40": {
+   "old": "Yes, welcome, traveler! \\n Oh? Why, you're... \\n No, no, thank you for the other day. \\n{1E}Look, it's me! The cart... \\n You pushed it up for me and saved me. \\n I'm glad you came by. \\n{1E}The warmth of people on the road \\n is something I can never forget. \\n Please let me repay you. \\n{1E}Here's what we'll do: the undersea hot spring is free. \\n If you'll go in, \\n nothing could make me happier. \\n{1E}Use it as often as you like. \\n Now, go on, go on. \\n Take your time and enjoy your soak.",
+   "new": "Yes, welcome, traveler! \\n Oh? Why, you're... \\n No, no, thanks for the other day. \\n{1E}Look, it's me! The cart... \\n You pushed it up and saved me. \\n Glad you came by. \\n{1E}The warmth of folk on the road \\n I won't forget. \\n Please let me repay you. \\n{1E}Here's the plan: the undersea hot spring is free. \\n If you'll go in, \\n nothing could make me happier. \\n{1E}Use it whenever you like. \\n Now, go on, go on. \\n Take your time and soak.",
+   "round": 2
+  },
+  "u_047339ba5fb2": {
+   "old": "For you, the undersea hot spring is free. \\n I won't forget your kindness on the road. \\n Now, please go on in.",
+   "new": "Undersea hot spring's free to you \\n I'll recall your travel kindness \\n Please go in",
+   "round": 2
+  },
+  "u_d50816e29460": {
+   "old": "Welcome to our famous undersea hot spring! \\n Soak at your leisure while gazing at the beautiful sea. \\n Even the fish dance in our grand bathhouse! \\n{1E}Traveler, your journey's weariness will vanish! \\n The bathing fee is [11][10][10] gold. \\n Please pay the man inside.",
+   "new": "Welcome to our famed seabed hot spring!\\nRelax, view the fair sea.\\nFish dance in our big bath!\\n{1E}Guest, trip fatigue fades too!\\nEntry is [11][10][10] gold\\nPlease pay the man within.",
+   "round": 2
+  },
+  "u_9cfe1859a7a0": {
+   "old": "Yes, welcome! \\n Ah, oh my, it's you! \\n I can't forget your kindness with the cart. \\n{1E}Now, don't be shy. \\n The undersea hot spring is free for you. \\n Come, come, please go on in.",
+   "new": "Yes, welcome!\\nAh, it's you!\\nI can't forget your cart's kindness.\\n{1E}Don't be shy now.\\nThe undersea hot spring's free.\\nCome, come, please enter.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

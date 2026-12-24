@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw016_b009_bank_016",
+ "source_batch": "b009_bank_016",
+ "scene": "bank_016",
+ "names": "バーマ = Bama; ハンマー = Hammer; 魔法の玉 = Magic Orb (short: MagicOrb); モンビット族 = Monbit",
+ "fingerprint": "62e9a74329196e1b",
+ "rows": [
+  {
+   "unit_id": "u_4481d03e328a",
+   "class": "markerless-plain",
+   "jp": "＠·10·（かいしんのつの）\\n女性の愛の心で海の渦を静めるという\\n聖なる彫刻がほどこされた道具",
+   "jp_show": "@[10]（かいしんのつの）\\n女性の愛の心で海の渦を静めるという\\n聖なる彫刻がほどこされた道具",
+   "old_en": "@[10] (Sea God's Horn)\\nA tool with a sacred carving, said to calm the sea's whirlpool with a woman's loving heart.",
+   "constraints": "max_slot=59",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "76",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59"
+   }
+  },
+  {
+   "unit_id": "u_1873feecb7b5",
+   "class": "markerless-plain",
+   "jp": "＠·10·（あいすぼんば）\\n大きな氷山でも{1A}たちどころに\\n砕いてしまうという{1A}魔法のハンマー",
+   "jp_show": "@[10]（あいすぼんば）\\n大きな氷山でも たちどころに\\n砕いてしまうという 魔法のハンマー",
+   "old_en": "@[10] (Ice Bomber)\\nA magic Hammer said to shatter even a huge iceberg on the spot.",
+   "constraints": "max_slot=52",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "57",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52"
+   }
+  },
+  {
+   "unit_id": "u_f917c5c3f2b3",
+   "class": "markerless-plain",
+   "jp": "＠·10·（きんのつぼ）\\n純金製の{1A}高価なツボ",
+   "jp_show": "@[10]（きんのつぼ）\\n純金製の 高価なツボ",
+   "old_en": "@[10] (Gold Pot)\\nA precious pot made of pure gold.",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "37",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  },
+  {
+   "unit_id": "u_48c668c7d16c",
+   "class": "markerless-plain",
+   "jp": "＠·10·（さらまんのふえ）\\n笛の音を聞いた{1A}子供たちを\\nあやつる{1A}ことができる魔笛",
+   "jp_show": "@[10]（さらまんのふえ）\\n笛の音を聞いた 子供たちを\\nあやつる ことができる魔笛",
+   "old_en": "@[10] (Salaman Flute)\\nA magic flute that can control any child who hears its sound.",
+   "constraints": "max_slot=49",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "55",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49"
+   }
+  },
+  {
+   "unit_id": "u_3839088a9b78",
+   "class": "markerless-plain",
+   "jp": "＠·10·（しんじつのたま）\\nいつわりの姿を{1A}あばき\\n本当の姿を写しだす{1A}ふしぎの玉",
+   "jp_show": "@[10]（しんじつのたま）\\nいつわりの姿を あばき\\n本当の姿を写しだす ふしぎの玉",
+   "old_en": "@[10] (Truth Orb)\\nA mysterious orb that exposes false forms and reveals the true one.",
+   "constraints": "max_slot=48",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "56",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48"
+   }
+  }
+ ]
+}

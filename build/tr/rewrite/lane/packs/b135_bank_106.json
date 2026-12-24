@@ -1,0 +1,90 @@
+{
+ "batch_id": "b135_bank_106",
+ "scene": "bank_106",
+ "prev": [
+  {
+   "unit_id": "u_ca0db63b746b",
+   "jp": "心配だわ うちの子ときたら\\n 止めるのもきかずに\\n また 外へ遊びに出てしまって…"
+  },
+  {
+   "unit_id": "u_cbc8b8923a4d",
+   "jp": "あたし いなくなっちゃって\\n おじいちゃん 心配させちゃった\\n 今度から 気をつけなくちゃ"
+  }
+ ],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_b558f93ae6ef",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "ぼくたち{1A}もう変な笛の音に\\n{1A}だまされたりしないもーん{1B}\\n{1A}ほら{1A}耳せんしてるんだよ{1B}",
+   "jp_show": "ぼくたち もう変な笛の音に\\n だまされたりしないもーん \\n ほら 耳せんしてるんだよ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_c7c963dd810d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "ありがとう{1B}\\n{1A}うちの子は{1A}無事帰ってきました\\n{1A}ほんとうに{1A}ありがとう{1B}",
+   "jp_show": "ありがとう \\n うちの子は 無事帰ってきました\\n ほんとうに ありがとう",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_27b6f2535721",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "困った{1B}{1A}あーどうしよう…\\n{1A}うちの子が{1A}いなくなってしまった\\n{1A}いったい{1A}どこへ消えたのやら…",
+   "jp_show": "困った あーどうしよう…\\n うちの子が いなくなってしまった\\n いったい どこへ消えたのやら…",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_a32668d4875b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "悪いやつを{1A}やっつけてくれて\\n{1A}どうも{1A}ありがとう{1B}\\n{1A}もう{1A}だいじょうぶだよね{1B}",
+   "jp_show": "悪いやつを やっつけてくれて\\n どうも ありがとう \\n もう だいじょうぶだよね",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_fa121fa6f535",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "ひえーっ{1B}{1A}化け物の奴は\\n{1A}子供の心を奪って\\n{1A}邪悪の者にするつもりだったのか{1B}",
+   "jp_show": "ひえーっ 化け物の奴は\\n 子供の心を奪って\\n 邪悪の者にするつもりだったのか",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_e266d6aa1753",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "この村の{1A}南の山の方へ行ったか？\\n{1A}あそこにある{1A}岩の近くでな\\n{1A}子供の声が{1A}聞こえたのさ",
+   "jp_show": "この村の 南の山の方へ行ったか？\\n あそこにある 岩の近くでな\\n 子供の声が 聞こえたのさ",
+   "legacy_len": 88
+  },
+  {
+   "unit_id": "u_d9b60738cdcb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "あたりに{1A}人影は無いのにだぜ{1B}\\n{1A}なんだか怖くなってさ\\n{1A}調",
+   "jp_show": "あたりに 人影は無いのにだぜ \\n なんだか怖くなってさ\\n 調",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_356842adb4c3",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=16",
+   "jp": "べもせずに{1A}逃げてきちまったよ",
+   "jp_show": "べもせずに 逃げてきちまったよ",
+   "legacy_len": 23
+  }
+ ]
+}

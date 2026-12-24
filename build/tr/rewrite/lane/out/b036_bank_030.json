@@ -1,0 +1,95 @@
+{
+ "batch_id": "b036_bank_030",
+ "ok": true,
+ "units": {
+  "u_0e4222ddfd3d": {
+   "faithful": "Will you sell me anything else?\\n",
+   "final": "Anything else you'd sell me?\\n"
+  },
+  "u_e5ba3565b63b": {
+   "faithful": "What would you like to see?\\n \\n",
+   "final": "What'll it be?\\n \\n"
+  },
+  "u_2ae57e37bdac": {
+   "faithful": "Vigor Moss\\nA medicinal moss that restores\\n[12][15] HP when used on a wounded body.",
+   "final": "Vigor Moss\\nA healing moss that restores\\n[12][15] HP when used on a wounded body."
+  },
+  "u_8524840b217f": {
+   "faithful": "Trip Knife\\nWhen equipped, raises attack power\\nby [17] points.",
+   "final": "Trip Knife\\nWhen equipped, raises attack power\\nby [17] points."
+  },
+  "u_2f27a5851731": {
+   "faithful": "Traveler's Clothes\\nWhen equipped, raises defense power\\nby [16] points.",
+   "final": "Traveler's Clothes\\nWhen equipped, raises defense power\\nby [16] points."
+  },
+  "u_b1577dfd927b": {
+   "faithful": "Would you like to look at the others too?\\n",
+   "final": "Want to see the others too?\\n"
+  },
+  "u_bd1d4e4eb803": {
+   "faithful": "Oh! To think that besides the Great Priest @M, there was another of the Monbit people...",
+   "final": "Oh! Besides the Great Priest @M, there was another of the Monbit people..."
+  },
+  "u_6179f17ad192": {
+   "faithful": "I beg of you. Please, with the power of the Monbit people, save the world.",
+   "final": "I beg you. With the power of the Monbit people, please save the world."
+  },
+  "u_084a9edb3615": {
+   "faithful": "Great Priest @M of the Monbit\\nThe people of the whole world now\\nhave no one to cling to but you.\\n{1E}Strike down the [15] Evil Kings\\nand be sure to stop the ambitions\\nof Evil Emperor Gheel.",
+   "final": "Great Priest @M of the Monbit\\nAll the people of the world now\\nhave no one to rely on but you.\\n{1E}Strike down the [15] Evil Kings\\nand be sure to stop the ambitions\\nof Evil Emperor Gheel."
+  },
+  "u_3129228d19c1": {
+   "faithful": "@M obtained @[10] gold.",
+   "final": "@M obtained @[10] gold."
+  },
+  "u_f6f0b02367e5": {
+   "faithful": "The enemy of the Monbit people, no, the enemy of all the people of the world, Evil Emperor Gheel. Be sure to defeat him.",
+   "final": "The enemy of the Monbit people, no, of all the world's people: Evil Emperor Gheel. Be sure to defeat him."
+  },
+  "u_abdc5d7b13af": {
+   "faithful": "Oh, I've been waiting for you! Just now, I heard a terrible story from the traveler here.",
+   "final": "Oh, I've been waiting for you! I just heard a terrible story from this traveler here."
+  },
+  "u_ba3ccdf65863": {
+   "faithful": "As you know, the world's peace was stolen by Evil Emperor Gheel and the [15] Evil Kings, and the people",
+   "final": "As you know, Evil Emperor Gheel and the [15] Evil Kings stole the world's peace, and the people"
+  },
+  "u_a4380eb98184": {
+   "faithful": "are trembling with unease and fear.",
+   "final": "are trembling with unease and fear."
+  },
+  "u_e0a7c2e8adde": {
+   "faithful": "One of those [15] Evil Kings, Ero, has finally appeared here in Yourland, accompanied by a legion of evil.",
+   "final": "One of those [15] Evil Kings, Ero, has finally appeared here in Yourland with a legion of evil."
+  },
+  "u_f71f84edb85a": {
+   "faithful": "At this rate, the world will be conquered and turned into an evil demon realm. So, actually...",
+   "final": "At this rate, the world will be conquered and turned into an evil demon realm. So, the truth is..."
+  },
+  "u_70f9e9ecd6c4": {
+   "faithful": "There is something I must confide in you. It was long ago, when you were still a tiny child who could not even open your eyes...",
+   "final": "There's something I must confide in you. It was long ago, when you were still a tiny child who could not even open your eyes..."
+  },
+  "u_5762976fa930": {
+   "faithful": "The Great Priest of the Monbit people, defeated in battle against Evil Emperor Gheel, was wounded, and at the moment he breathed his last,",
+   "final": "The Great Priest of the Monbit people, defeated in battle against Evil Emperor Gheel, was wounded, and as he breathed his last,"
+  },
+  "u_0a950d7809ae": {
+   "faithful": "he called for his attendant Azes and entrusted to him his wish for peace, which he could not protect.",
+   "final": "he called for his attendant Azes and entrusted him with his wish for peace, which he could not protect."
+  },
+  "u_deb59b6728d3": {
+   "faithful": "Azes escaped from the legion of evil and, far from the reach of Evil Emperor Gheel's eyes, made his way to this village.",
+   "final": "Azes escaped the legion of evil and, far from Evil Emperor Gheel's reach, made his way to this village."
+  },
+  "u_f21ca67ca74f": {
+   "faithful": "He entrusted to me one small child and the proof of the Great Priest, the Monbit seal, and told me this:",
+   "final": "He entrusted to me one small child and the proof of the Great Priest, the Monbit seal, and told me this:"
+  },
+  "u_b699a7bcbc9d": {
+   "faithful": "This child is of the Great Priest's blood, the last of the Monbit people, the one who carries on the hope for peace.",
+   "final": "This child is of the Great Priest's blood, the last of the Monbit people, the one who carries on the hope for peace."
+  }
+ },
+ "bad": {}
+}

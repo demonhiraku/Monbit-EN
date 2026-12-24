@@ -1,0 +1,153 @@
+{
+ "batch_id": "r179_b179_bank_130",
+ "names": "邪帝ギール = Gheel; フープ = Hoop; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_f0f6f6ce7588",
+   "class": "record",
+   "jp": "＠·10·さん{1B}\\n{1A}＠·10·さん{1B}\\n{1A}",
+   "jp_show": "@[10]さん \\n @[10]さん \\n",
+   "en": "@[10]! \\n @[10]! \\n"
+  },
+  {
+   "unit_id": "u_b30cc46b44f4",
+   "class": "dialogue",
+   "jp": "大丈夫ですか？\\n{1A}早く{1A}気がついてください{1B}\\n{1A}たいへんなことが…\\n{1E}＠·10·さん{1B}\\n{1A}あー{1A}よかった\\n{1A}気がつきましたね",
+   "jp_show": "大丈夫ですか？\\n 早く 気がついてください \\n たいへんなことが…\\n{1E}@[10]さん \\n あー よかった\\n 気がつきましたね",
+   "en": "Are you all right?\\n Please wake up!\\n Something awful has...\\n{1E}@[10]\\n Ah, thank goodness.\\n You're awake."
+  },
+  {
+   "unit_id": "u_db9e48bdc58d",
+   "class": "dialogue",
+   "jp": "浮遊大陸の地下を{1A}移動されるなら\\n{1A}この浮遊車を{1A}お使いください{1B}\\n{1A}あ…{1A}あの…\\n{1E}どうか{1A}邪帝ギールを…\\n{1A}頑張ってください{1B}\\n{1A}お願い{1A}いたします{1B}",
+   "jp_show": "浮遊大陸の地下を 移動されるなら\\n この浮遊車を お使いください \\n あ… あの…\\n{1E}どうか 邪帝ギールを…\\n 頑張ってください \\n お願い いたします",
+   "en": "If you're going under the floating continent,\\n please use this Hovercar.\\n Ah... um...\\n{1E}Please... do your best\\n against Evil Emperor Gheel.\\n I beg you."
+  },
+  {
+   "unit_id": "u_5609baffee99",
+   "class": "dialogue",
+   "jp": "ここは{1A}浮遊車の乗り場です\\n{1A}あなた方でした",
+   "jp_show": "ここは 浮遊車の乗り場です\\n あなた方でした",
+   "en": "This is the Hovercar stop.\\n Oh, it's you."
+  },
+  {
+   "unit_id": "u_233cc753a29b",
+   "class": "record",
+   "jp": "ら\\n{1A}ご自由に{1A}乗ってください{1B}",
+   "jp_show": "ら\\n ご自由に 乗ってください",
+   "en": "...\\n Please ride as you like."
+  },
+  {
+   "unit_id": "u_07e70c7dd924",
+   "class": "dialogue",
+   "jp": "モンビット族の方でしたか{1B}\\n{1A}ここは{1A}地下の乗り物\\n{1A}浮遊車の乗り場です\\n{1E}あなた方でしたら\\n{1A}ご自由に{1A}乗ってください{1B}\\n{1A}\\n{1E}あ…そうそう\\n{1A}地上には{1A}私どもの\\n{1A}仲間が{1A}いるのですが…\\n{1E}みんな{1A}ギールの呪いで\\n{1A}小さくされて{1A}しまいました\\n{1A}\\n{1E}もし{1A}地上へ出られるなら\\n{1A}虫メガネを{1A}持っていかれると\\n{1A}よろしいかと{1A}思います\\n{1E}虫メガネは{1A}この地下の\\n{1A}どこかに{1A}置いてあったと\\n{1A}思うのですが…\\n{1E}さあ{1A}どうぞ\\n{1A}台の中心に{1A}お乗りに\\n{1A}なってください",
+   "jp_show": "モンビット族の方でしたか \\n ここは 地下の乗り物\\n 浮遊車の乗り場です\\n{1E}あなた方でしたら\\n ご自由に 乗ってください \\n \\n{1E}あ…そうそう\\n 地上には 私どもの\\n 仲間が いるのですが…\\n{1E}みんな ギールの呪いで\\n 小さくされて しまいました\\n \\n{1E}もし 地上へ出られるなら\\n 虫メガネを 持っていかれると\\n よろしいかと 思います\\n{1E}虫メガネは この地下の\\n どこかに 置いてあったと\\n 思うのですが…\\n{1E}さあ どうぞ\\n 台の中心に お乗りに\\n なってください",
+   "en": "So you're Monbit.\\n This is the underground vehicle,\\n the Hovercar platform.\\n{1E}If it's you, then\\n ride as you please.\\n \\n{1E}Ah... that's right.\\n Our comrades are on the surface, but...\\n{1E}Gheel's curse made\\n everyone small.\\n \\n{1E}If you can reach the surface,\\n I think you should take\\n a magnifying glass.\\n{1E}I think the magnifying glass\\n was left somewhere\\n down here...\\n{1E}Now, go ahead.\\n Step onto the center\\n of the platform."
+  },
+  {
+   "unit_id": "u_79924fe56e1f",
+   "class": "dialogue",
+   "jp": "む{1B}{1A}なに者だっ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "む なに者だっ \\n \\n",
+   "en": "Mm, who goes there?\\n \\n"
+  },
+  {
+   "unit_id": "u_620d96a69785",
+   "class": "dialogue",
+   "jp": "見たところ{1A}邪帝ギールの\\n{1A}手の者では{1A}ないようだが…\\n{1A}\\n{1E}ここは{1A}地下を{1A}行き来する\\n{1A}浮遊車の乗り場だ{1B}\\n{1A}見知らぬ者は{1A}乗せられん{1B}",
+   "jp_show": "見たところ 邪帝ギールの\\n 手の者では ないようだが…\\n \\n{1E}ここは 地下を 行き来する\\n 浮遊車の乗り場だ \\n 見知らぬ者は 乗せられん",
+   "en": "You don't look like one of\\n Evil Emperor Gheel's men...\\n \\n{1E}This is the Hovercar stop\\n for going underground.\\n Strangers can't ride here."
+  },
+  {
+   "unit_id": "u_371439204484",
+   "class": "dialogue",
+   "jp": "すいません…\\n{1A}私の力が{1A}およばず…\\n{1A}\\n{1E}邪イン石を{1A}奪われてしまって\\n{1A}申しわけありません\\n{1A}ウウッ{1A}ショボン…",
+   "jp_show": "すいません…\\n 私の力が およばず…\\n \\n{1E}邪イン石を 奪われてしまって\\n 申しわけありません\\n ウウッ ショボン…",
+   "en": "I'm sorry...\\n My power wasn't enough...\\n \\n{1E}The Evil In Stone was taken.\\n I'm so sorry.\\n Ugh... I'm so ashamed..."
+  },
+  {
+   "unit_id": "u_343d199d4e55",
+   "class": "dialogue",
+   "jp": "地下には{1A}復活の泉がございます\\n{1A}浮遊車で{1A}行かれるといいでしょう\\n{1A}それと{1A}戦いの無事を祈って…\\n{1E}フレー{1A}フレーッ{1B}{1A}＠Ｍ{1B}\\n{1A}フレー{1A}フレーッ{1B}{1A}＠Ｑ{1B}\\n{1A}フレー{1A}フレーッ{1B}{1A}＠Ｄ{1B}",
+   "jp_show": "地下には 復活の泉がございます\\n 浮遊車で 行かれるといいでしょう\\n それと 戦いの無事を祈って…\\n{1E}フレー フレーッ @M \\n フレー フレーッ @Q \\n フレー フレーッ @D",
+   "en": "Below is the Spring of Revival.\\nBest to go by Hovercar.\\nAnd I pray you're safe in battle...\\n{1E}Hooray, hooray, @M!\\nHooray, hooray, @Q!\\nHooray, hooray, @D!"
+  },
+  {
+   "unit_id": "u_9fe9a79154aa",
+   "class": "dialogue",
+   "jp": "モンビット族の方とは知らず\\n{1A}失礼しました\\n{1A}どうぞ{1A}お通りください{1B}",
+   "jp_show": "モンビット族の方とは知らず\\n 失礼しました\\n どうぞ お通りください",
+   "en": "I didn't know you were of the Monbit tribe.\\n Forgive my rudeness.\\n Please go on through."
+  },
+  {
+   "unit_id": "u_0d4ae31238b9",
+   "class": "dialogue",
+   "jp": "あっ{1B}{1A}おまえたち\\n{1A}どこから来たっ{1B}{1B}\\n{1A}邪帝ギールの{1A}手の者か{1B}？",
+   "jp_show": "あっ おまえたち\\n どこから来たっ \\n 邪帝ギールの 手の者か ？",
+   "en": "Ah, you lot!\\n Where did you come from?\\n Are you with Evil Emperor Gheel?"
+  },
+  {
+   "unit_id": "u_d79b96d42a0c",
+   "class": "dialogue",
+   "jp": "いや…{1A}ちがうようだな\\n{1A}澄んだ目を{1A}している\\n{1A}それに{1A}妙に長い耳だが…\\n{1E}え…{1A}モ{1A}モンビット族っ{1B}？\\n{1A}失礼しました\\n{1A}どうぞ{1A}お通りください{1B}",
+   "jp_show": "いや… ちがうようだな\\n 澄んだ目を している\\n それに 妙に長い耳だが…\\n{1E}え… モ モンビット族っ ？\\n 失礼しました\\n どうぞ お通りください",
+   "en": "No... you seem different.\\n Your eyes look clear.\\n And oddly long ears, but...\\n{1E}Eh... M-Monbit?!\\n Pardon me.\\n Please go through."
+  },
+  {
+   "unit_id": "u_c1f4c822affe",
+   "class": "dialogue",
+   "jp": "おお…{1A}おおーっ{1B}\\n{1A}ついに{1A}ドラゴンは\\n{1A}聖竜にまで…{1B}{1B}\\n{1E}聖竜のことは{1A}今だかつて\\n{1A}伝説に聞くのみ\\n{1A}その力は{1A}天地もゆるがすとか…\\n{1E}なれば{1A}邪帝ギールを倒し\\n{1A}再び{1A}平和な世界を築くことも\\n{1A}夢では{1A}ありませんのう",
+   "jp_show": "おお… おおーっ \\n ついに ドラゴンは\\n 聖竜にまで… \\n{1E}聖竜のことは 今だかつて\\n 伝説に聞くのみ\\n その力は 天地もゆるがすとか…\\n{1E}なれば 邪帝ギールを倒し\\n 再び 平和な世界を築くことも\\n 夢では ありませんのう",
+   "en": "Oh... ohh!\\n At last, the dragon has become\\n a Holy Dragon...\\n{1E}Until now, the Holy Dragon\\n was only heard of in legend.\\n Its power is said to shake heaven and earth...\\n{1E}If so, then defeating Evil Emperor Gheel\\n and building a peaceful world again\\n is no longer a dream."
+  },
+  {
+   "unit_id": "u_801bb29cca7c",
+   "class": "dialogue",
+   "jp": "邪帝ギールを倒せば{1A}わしの従者の\\n{1A}呪いもとけ{1A}世界の平和も\\n{1A}取り戻せますのじゃが…\\n{1E}この後{1A}下界より来られる時は\\n{1A}フープを使って{1A}おいでくだされ\\n{1A}たやすく{1A}ここに戻れますでな",
+   "jp_show": "邪帝ギールを倒せば わしの従者の\\n 呪いもとけ 世界の平和も\\n 取り戻せますのじゃが…\\n{1E}この後 下界より来られる時は\\n フープを使って おいでくだされ\\n たやすく ここに戻れますでな",
+   "en": "If you defeat Evil Emperor Gheel, the curse on my attendants\\n will be lifted and peace restored\\n to the world, but...\\n{1E}From now on, when you come from the lower world,\\n please come using Hoop.\\n You can return here easily, you see."
+  },
+  {
+   "unit_id": "u_79fcf8f4961e",
+   "class": "dialogue",
+   "jp": "あ…{1A}そうですじゃ\\n{1A}この後{1A}下界より来られる時は\\n{1A}フープを{1A}お使いくだされ\\n{1E}この{1A}浮遊仙人めの{1A}部屋へ\\n{1A}たちどころに{1A}来れましょうでな\\n{1A}",
+   "jp_show": "あ… そうですじゃ\\n この後 下界より来られる時は\\n フープを お使いくだされ\\n{1E}この 浮遊仙人めの 部屋へ\\n たちどころに 来れましょうでな\\n",
+   "en": "Ah... yes.\\n From now on, when you come from below,\\n please use Hoop.\\n{1E}You can reach this Floating Sage's room\\n in no time at all, you see."
+  },
+  {
+   "unit_id": "u_db341213b3f3",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}その耳は…モンビット族{1B}\\n{1A}よくぞ{1A}浮遊大陸まで\\n{1A}いらしてくださいましたのう",
+   "jp_show": "おお その耳は…モンビット族 \\n よくぞ 浮遊大陸まで\\n いらしてくださいましたのう",
+   "en": "Oh, those ears... the Monbit tribe.\\n How good of you to come\\n all the way to the floating continent."
+  },
+  {
+   "unit_id": "u_c97f74a39214",
+   "class": "dialogue",
+   "jp": "わしは{1A}浮遊城に住まい\\n{1A}下界の人々に{1A}平和の時を告げる\\n{1A}平和の鐘を{1A}司ってきた者です",
+   "jp_show": "わしは 浮遊城に住まい\\n 下界の人々に 平和の時を告げる\\n 平和の鐘を 司ってきた者です",
+   "en": "I live in the floating castle\\n and tend the Bell of Peace,\\n announcing peace to the lower world."
+  },
+  {
+   "unit_id": "u_9a26fbc2134d",
+   "class": "dialogue",
+   "jp": "じゃが{1A}浮遊城は\\n{1A}邪帝ギールに{1A}攻められましての\\n{1A}地下へと{1A}逃げて来ましたのじゃ",
+   "jp_show": "じゃが 浮遊城は\\n 邪帝ギールに 攻められましての\\n 地下へと 逃げて来ましたのじゃ",
+   "en": "But Evil Emperor Gheel\\n attacked the floating castle,\\n and I fled underground."
+  },
+  {
+   "unit_id": "u_793ec094ced7",
+   "class": "dialogue",
+   "jp": "ギールは{1A}ひどい奴じゃ\\n{1A}わしの従者たちを{1A}その呪いで\\n{1A}小さな姿に変えて…{1A}うううっ…",
+   "jp_show": "ギールは ひどい奴じゃ\\n わしの従者たちを その呪いで\\n 小さな姿に変えて… うううっ…",
+   "en": "Gheel is a terrible fellow.\\n With his curse, he turned my attendants\\n into small forms... uuu..."
+  },
+  {
+   "unit_id": "u_463bbcb05f92",
+   "class": "dialogue",
+   "jp": "ギールの狙いは{1A}ここにある\\n{1A}妖星ギールのかけら\\n{1A}邪悪の源を秘めし{1A}イン石なのじゃ",
+   "jp_show": "ギールの狙いは ここにある\\n 妖星ギールのかけら\\n 邪悪の源を秘めし イン石なのじゃ",
+   "en": "Gheel's aim is the fragment of the Demon Star Gheel\\n that lies here,\\n the In Stone that hides the source of evil."
+  }
+ ]
+}

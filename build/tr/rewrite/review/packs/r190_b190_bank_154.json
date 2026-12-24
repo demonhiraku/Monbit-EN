@@ -1,0 +1,104 @@
+{
+ "batch_id": "r190_b190_bank_154",
+ "names": "オンアダ = Onada; 石像 = Stone Idol (short: Idol)",
+ "rows": [
+  {
+   "unit_id": "u_5998a2dc3c25",
+   "class": "markerless-plain",
+   "jp": "なんと{1B}\\n扉は{1A}ロックされている{1B}\\n出ることが{1A}できない",
+   "jp_show": "なんと \\n扉は ロックされている \\n出ることが できない",
+   "en": "What?! \\nThe door is locked. \\nWe can't get out."
+  },
+  {
+   "unit_id": "u_995c982edfae",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nなんと{1B}\\n石像には{1A}スイッチがあった{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nなんと \\n石像には スイッチがあった \\n",
+   "en": "@[10] used Psi. \\n \\nWhat?! \\nThe Stone Idol had a switch. \\n"
+  },
+  {
+   "unit_id": "u_d2b9ff620f3f",
+   "class": "markerless-plain",
+   "jp": "スイッチを{1A}押しますか？\\n{1A}\\n{1A}",
+   "jp_show": "スイッチを 押しますか？\\n \\n",
+   "en": "Press the switch? \\n \\n"
+  },
+  {
+   "unit_id": "u_f6a03144740a",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n石像の\\nスイッチを{1A}押した",
+   "jp_show": "@[10]は\\n石像の\\nスイッチを 押した",
+   "en": "@[10] pressed \\nStone Idol's \\nswitch."
+  },
+  {
+   "unit_id": "u_8e3c145018bf",
+   "class": "markerless-plain",
+   "jp": "すると…\\n階段が{1A}現れた",
+   "jp_show": "すると…\\n階段が 現れた",
+   "en": "Then... \\nStairs appeared."
+  },
+  {
+   "unit_id": "u_70a07af9ea47",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n石像の\\nスイッチを{1A}押すのをやめた",
+   "jp_show": "@[10]は\\n石像の\\nスイッチを 押すのをやめた",
+   "en": "@[10] stopped\\npressing\\nIdol's switch."
+  },
+  {
+   "unit_id": "u_9c467e07c45c",
+   "class": "record",
+   "jp": "＠·10·は\\n動きはじめた{1B}",
+   "jp_show": "@[10]は\\n動きはじめた",
+   "en": "@[10]\\nis moving."
+  },
+  {
+   "unit_id": "u_8011021de679",
+   "class": "dialogue",
+   "jp": "お{1A}おい{1B}\\n{1A}あっしだよ{1A}オンアダだよ{1B}\\n{1A}",
+   "jp_show": "お おい \\n あっしだよ オンアダだよ \\n",
+   "en": "H-hey! \\nIt's me, Onada!"
+  },
+  {
+   "unit_id": "u_3f736fd8a416",
+   "class": "dialogue",
+   "jp": "足を{1A}すべらしちまってよ\\n{1A}落っこっちまうよ\\n{1A}\\n{1E}な{1A}頼むよ\\n{1A}手を{1A}かしてくれよ\\n{1A}助けてくれよ{1B}{1A}な{1B}{1A}な{1B}\\n{1E}は{1A}早く{1A}早く\\n{1A}助けてくれ…手{1A}手が…\\n{1A}",
+   "jp_show": "足を すべらしちまってよ\\n 落っこっちまうよ\\n \\n{1E}な 頼むよ\\n 手を かしてくれよ\\n 助けてくれよ な な \\n{1E}は 早く 早く\\n 助けてくれ…手 手が…\\n",
+   "en": "I slipped and fell!\\nI'm gonna fall!\\n \\n{1E}P-please!\\nGive me a hand!\\nHelp me, come on!\\n{1E}Hurry, hurry!\\nHelp me... my hand... my hand...\\n"
+  },
+  {
+   "unit_id": "u_d1b81343dd95",
+   "class": "markerless-plain",
+   "jp": "オンアダを{1A}助けますか？\\n{1A}\\n{1A}",
+   "jp_show": "オンアダを 助けますか？\\n \\n",
+   "en": "Help Onada? \\n \\n"
+  },
+  {
+   "unit_id": "u_983f683395af",
+   "class": "dialogue",
+   "jp": "あ{1A}ありがてえ{1B}\\n{1A}手{1A}手を…\\n{1A}あ…ああ…ああああっ",
+   "jp_show": "あ ありがてえ \\n 手 手を…\\n あ…ああ…ああああっ",
+   "en": "Th-thank you! \\nMy hand... my hand...\\nAh... aah... aaaaaah!"
+  },
+  {
+   "unit_id": "u_c44b1a98d8b7",
+   "class": "dialogue",
+   "jp": "あーれーっ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "あーれーっ \\n \\n",
+   "en": "Aaaah! \\n \\n"
+  },
+  {
+   "unit_id": "u_4899381258a1",
+   "class": "dialogue",
+   "jp": "そ{1A}そんな\\n{1A}せっしょうな…{1A}あ{1A}あああっ\\n{1A}手{1A}手が…\\n{1E}ひゃあー{1B}\\n{1A}\\n{1A}\\n{1E}おぼえてろー{1B}{1B}\\n{1A}\\n{1A}",
+   "jp_show": "そ そんな\\n せっしょうな… あ あああっ\\n 手 手が…\\n{1E}ひゃあー \\n \\n \\n{1E}おぼえてろー \\n \\n",
+   "en": "N-no!\\nHow cruel... A-aaah!\\nMy hand... my hand...\\n{1E}Hyaaah! \\n \\n \\n{1E}You'll pay for this! \\n \\n"
+  },
+  {
+   "unit_id": "u_0fd8ba8fc0e6",
+   "class": "markerless-plain",
+   "jp": "オンアダは{1A}力つき\\n落ちてしまった\\n{1A}",
+   "jp_show": "オンアダは 力つき\\n落ちてしまった\\n",
+   "en": "Onada grew weak \\nand fell down."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw084_b051_bank_038",
+ "fingerprint": "40a8db68648d4bfc",
+ "units": {
+  "u_2017199eaed1": {
+   "old": "@M drank the Milk.\\n Felt a little better.",
+   "new": "@M drank the Milk.\\n Felt a bit better.",
+   "round": 1
+  },
+  "u_4a5a844f68fa": {
+   "old": "@Q drank the Milk.\\n Felt a little better.",
+   "new": "@Q drank the Milk.\\n Felt a bit better.",
+   "round": 1
+  },
+  "u_03224a77c3a6": {
+   "old": "Amazingly, the cow\\n let us drink its Milk.",
+   "new": "The cow amazingly\\n gave us Milk.",
+   "round": 2
+  },
+  "u_024582c5150e": {
+   "old": "Moo, moo-mooo!",
+   "new": "Moo moo, mooo!",
+   "round": 2
+  },
+  "u_ffa4e31b7696": {
+   "old": "This was Doyle village...\\n Evil King Ero did this\\n terrible thing to it.",
+   "new": "Doyle Village was here...\\nEvil King Ero caused\\nthis awful thing.",
+   "round": 2
+  },
+  "u_9a7a8f14a883": {
+   "old": "This is Doyle village.\\n Encouraged by the light,\\n we rebuilt it like this.",
+   "new": "This is Doyle Village.\\n The light gave us hope,\\n so we rebuilt it.",
+   "round": 2
+  },
+  "u_d68c5005d412": {
+   "old": "Evil King Ero is weak to light.\\n So he stole it.\\n If we had Dewgrass of Light...\\n{1E}Oops, sorry. Just thinking out loud.\\n Dewgrass of Light? I don't know much,\\n but I hear it grows by Lotus Pond.",
+   "new": "Evil King Ero is weak to light,\\nso he took it.\\nIf there's Dewgrass...\\n{1E}Oops, sorry, just thinking aloud.\\nDewgrass? I don't know much,\\nbut I hear it's by Lotus Pond.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_c899849d1088": {
+   "old": "This is Doyle village.",
+   "draft": "This is Doyle Village.",
+   "why": "still 3 B over slot (encoded 15 > slot 12)",
+   "round": 2
+  }
+ }
+}

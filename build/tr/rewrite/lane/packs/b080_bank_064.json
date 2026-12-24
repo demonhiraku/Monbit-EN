@@ -1,0 +1,212 @@
+{
+ "batch_id": "b080_bank_064",
+ "scene": "bank_064",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_9ec5036ca495",
+   "jp": "気が向いたら\\n いつでも 来るといいや \\n まってるよ"
+  }
+ ],
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 鉄の兜 = Iron Helmet (short: IronHL); 石像 = Stone Idol (short: Idol); ビマール = Bimaal; ペノン = Penon; コンダ族 = Konda; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_02ad55898535",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=2",
+   "jp": "ここは{1A}鉱山の入り口さね\\n{1A}よかったら{1A}入ってみるといいや{1B}",
+   "jp_show": "ここは 鉱山の入り口さね\\n よかったら 入ってみるといいや",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_4788988d392d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=93;lines<=1",
+   "jp": "なんだい{1A}あんた方{1A}旅の人かね\\n{1A}どうだい{1A}村に来た記念に\\n{1A}鉱山でも{1A}見物していくかね\\n{1E}ここは{1A}鉱山の入口さね\\n{1A}よかったら{1A}入ってみるといいや{1B}\\n{1A}",
+   "jp_show": "なんだい あんた方 旅の人かね\\n どうだい 村に来た記念に\\n 鉱山でも 見物していくかね\\n{1E}ここは 鉱山の入口さね\\n よかったら 入ってみるといいや \\n",
+   "legacy_len": 161
+  },
+  {
+   "unit_id": "u_dd47fa62fdc3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=89;lines<=1",
+   "jp": "北の山にかこまれた{1A}大砂漠には\\n{1A}生命の木というのが{1A}はえてて\\n{1A}\\n{1E}砂漠に迷った人が\\n{1A}生命の木の前で{1A}祈ると\\n{1A}元気が出るんだってさ{1B}",
+   "jp_show": "北の山にかこまれた 大砂漠には\\n 生命の木というのが はえてて\\n \\n{1E}砂漠に迷った人が\\n 生命の木の前で 祈ると\\n 元気が出るんだってさ",
+   "legacy_len": 135
+  },
+  {
+   "unit_id": "u_5d9604356b8a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=112;lines<=1",
+   "jp": "東の山のふもとの\\n{1A}つりかごに乗って\\n{1A}山脈をこえて行くとね\\n{1E}ビマールの町があってね\\n{1A}そこには{1A}耳の長い女の人が\\n{1A}いるんだってさ{1B}{1A}もしかして…\\n{1E}モンビット族の人じゃ\\n{1A}ないのかなぁ？\\n{1A}",
+   "jp_show": "東の山のふもとの\\n つりかごに乗って\\n 山脈をこえて行くとね\\n{1E}ビマールの町があってね\\n そこには 耳の長い女の人が\\n いるんだってさ もしかして…\\n{1E}モンビット族の人じゃ\\n ないのかなぁ？\\n",
+   "legacy_len": 192
+  },
+  {
+   "unit_id": "u_cccd35eb807e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "湖のきれいな{1A}水は\\n{1A}この村にも{1A}流れてくるのよ\\n{1A}とても澄んでて{1A}きもちいい水{1B}",
+   "jp_show": "湖のきれいな 水は\\n この村にも 流れてくるのよ\\n とても澄んでて きもちいい水",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_bcc82b763b64",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=1",
+   "jp": "以前はね{1A}とってもきれいな水が\\n{1A}湖から流れてきてたのよ{1A}それが\\n{1A}ひどいもんよね{1A}魚もすまないわ{1B}",
+   "jp_show": "以前はね とってもきれいな水が\\n 湖から流れてきてたのよ それが\\n ひどいもんよね 魚もすまないわ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_b5f0a459f005",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "まあ{1B}{1A}ほんとによかったわ{1B}\\n{1A}水が元のように{1A}きれいになって{1B}\\n{1A}神様{1A}いつまでもお守りください{1B}",
+   "jp_show": "まあ ほんとによかったわ \\n 水が元のように きれいになって \\n 神様 いつまでもお守りください",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_ded8a9c1182c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=90;lines<=1",
+   "jp": "水が汚れたのは\\n{1A}シーアランドの守り神の石像に\\n{1A}何かあったせいだわ{1A}きっと{1B}\\n{1E}だって{1A}昔から\\n{1A}シーアランドの守り神様は\\n{1A}水の神様だっていうもの{1B}",
+   "jp_show": "水が汚れたのは\\n シーアランドの守り神の石像に\\n 何かあったせいだわ きっと \\n{1E}だって 昔から\\n シーアランドの守り神様は\\n 水の神様だっていうもの",
+   "legacy_len": 151
+  },
+  {
+   "unit_id": "u_ea057c95099b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "なんだい{1A}あんた\\n{1A}ウサギみてえな{1A}耳くっつけてよ\\n{1A}仮そう大会でも{1A}あるんかよ？",
+   "jp_show": "なんだい あんた\\n ウサギみてえな 耳くっつけてよ\\n 仮そう大会でも あるんかよ？",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_a4020ef6a012",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=62;lines<=3",
+   "jp": "コンダ族の{1A}ペノンの村へようこそ\\n{1A}この村には{1A}鉱山があるんですのよ\\n{1A}村の北に{1A}鉱山の門番がいますわ",
+   "jp_show": "コンダ族の ペノンの村へようこそ\\n この村には 鉱山があるんですのよ\\n 村の北に 鉱山の門番がいますわ",
+   "legacy_len": 83
+  },
+  {
+   "unit_id": "u_464bd2719bdd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "鉱山を見に来たのね{1B}\\n{1A}それじゃ{1A}門番のおじちゃんに\\n{1A}お話ししてみると{1A}いいんじゃない",
+   "jp_show": "鉱山を見に来たのね \\n それじゃ 門番のおじちゃんに\\n お話ししてみると いいんじゃない",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_56ff44067a80",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "門番のおじちゃんはね\\n{1A}ちょっと用事があるって言って\\n{1A}どっか{1A}行っちゃってるわよ{1B}",
+   "jp_show": "門番のおじちゃんはね\\n ちょっと用事があるって言って\\n どっか 行っちゃってるわよ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_1f3e64144665",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=26",
+   "jp": "ロ滴すぁヮ·11·ゑをなも·10·ザねねくぱザズ{1A}ぉ·17·ぉ？·18·べ",
+   "jp_show": "ロ滴すぁヮ[11]ゑをなも[10]ザねねくぱザズ ぉ[17]ぉ？[18]べ",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_fffd01fef822",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "やれ{1A}うれしいこったよ{1B}\\n{1A}水がきれいになって{1A}子供たちも\\n{1A}水遊びができるって{1A}よろこんでら",
+   "jp_show": "やれ うれしいこったよ \\n 水がきれいになって 子供たちも\\n 水遊びができるって よろこんでら",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_926e292eb75b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=108;lines<=1",
+   "jp": "知ってるかい{1A}湖の島によ\\n{1A}邪王バーブの搭が{1A}あるってのをよ\\n{1A}まさか{1A}行こうなんて奴は無いが\\n{1E}そう思ったにしてもよ\\n{1A}この汚れた水ん中は{1A}泳げねえし\\n{1A}まず{1A}島へは渡れんだろうよ{1B}",
+   "jp_show": "知ってるかい 湖の島によ\\n 邪王バーブの搭が あるってのをよ\\n まさか 行こうなんて奴は無いが\\n{1E}そう思ったにしてもよ\\n この汚れた水ん中は 泳げねえし\\n まず 島へは渡れんだろうよ",
+   "legacy_len": 160
+  },
+  {
+   "unit_id": "u_bd42e87aa9ad",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "大きな町が{1A}復興したんですって{1B}\\n{1A}よかったわねえ\\n{1A}あたしも{1A}行ってみたいなあ",
+   "jp_show": "大きな町が 復興したんですって \\n よかったわねえ\\n あたしも 行ってみたいなあ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_f329ef751ea8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "東の山脈のむこうには\\n{1A}ふたつも{1A}町があるそうなのよ\\n{1A}なにごともなければ{1A}いいんだけど",
+   "jp_show": "東の山脈のむこうには\\n ふたつも 町があるそうなのよ\\n なにごともなければ いいんだけど",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_df4e843fac25",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "この国を{1A}守ってくださる\\n{1A}守り神の{1A}石像のほこらはの\\n{1A}東の山脈のむこうに{1A}あるんじゃっ",
+   "jp_show": "この国を 守ってくださる\\n 守り神の 石像のほこらはの\\n 東の山脈のむこうに あるんじゃっ",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_d012b820f82f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "鉄の兜（てつのかぶと）\\n装備すると{1A}防御力が\\n·11··12·ポイントあがる",
+   "jp_show": "鉄の兜（てつのかぶと）\\n装備すると 防御力が\\n[11][12]ポイントあがる",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_bf5f92489283",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "こんな石ころで{1A}よかったら\\n{1A}いつでも{1A}みやげにやるからな\\n{1A}また来るといいや{1B}",
+   "jp_show": "こんな石ころで よかったら\\n いつでも みやげにやるからな\\n また来るといいや",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_4c7b3964979b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "よお{1A}めずらしくお客さんかい\\n{1A}こんな穴ぐらに{1A}よく来たな\\n{1A}ここじゃ{1A}＠·11·を掘ってんだ",
+   "jp_show": "よお めずらしくお客さんかい\\n こんな穴ぐらに よく来たな\\n ここじゃ @[11]を掘ってんだ",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_b76d0e0f0bcc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "まあ{1A}せっかく来たんだ\\n{1A}＠·11·を{1A}ひとつ持ってくかい？\\n{1A}",
+   "jp_show": "まあ せっかく来たんだ\\n @[11]を ひとつ持ってくかい？\\n",
+   "legacy_len": 32
+  }
+ ]
+}

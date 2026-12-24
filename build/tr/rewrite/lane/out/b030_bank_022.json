@@ -1,0 +1,35 @@
+{
+ "batch_id": "b030_bank_022",
+ "ok": true,
+ "units": {
+  "u_d2af1811dbd8": {
+   "faithful": "@M used Psi.",
+   "final": "@M used Psi."
+  },
+  "u_3b8f0896da31": {
+   "faithful": "Zzz... Pff... Zzz... snrk...\\nGwooor... gwooor...\\nStrangely enough,\\nthis rock seems to be\\nsleeping and snoring.",
+   "final": "Zzz... pff... zzz... snrk...\\nGwooor... gwooor...\\nStrangely, this rock\\nseems to be asleep\\nand snoring."
+  },
+  "u_261fe13a57c2": {
+   "faithful": "@M used @[11].",
+   "final": "@M used @[11]."
+  },
+  "u_0ff761f4a5d5": {
+   "faithful": "got it\\n\\n",
+   "final": "Got it.\\n\\n"
+  },
+  "u_f264957d3aa5": {
+   "faithful": "Yaaawn... ahh...\\nI sure slept well...\\nOh? You must be...\\n{1E}Yep, that's right.\\nIt's me, Rock.\\nHeh heh, I'm having a fun trip!\\n{1E}All that travelin' made me hungry, so\\nI ate tasty moss and mud, and\\nI got a bit bigger than before.\\n{1E}Well then, I've had a good rest, so\\nI'll head on ahead and see what's there.\\nSee ya, take care!",
+   "final": "Yaaawn... ahh...\\nI sure slept well...\\nOh? You must be...\\n{1E}Yep, that's right.\\nIt's me, Rock.\\nHeh heh, I'm having a fun trip!\\n{1E}All that travelin' made me hungry, so\\nI ate tasty moss and mud, and\\nI got a bit bigger than before.\\n{1E}Well then, I've had a good rest, so\\nI'll head on ahead and see what's there.\\nSee ya, take care!"
+  },
+  "u_c840632a5fb4": {
+   "faithful": "@[10] is bracing.",
+   "final": "@[10] is bracing."
+  },
+  "u_7b51edcb0762": {
+   "faithful": "@[10]'s confusion has cleared.",
+   "final": "@[10]'s confusion cleared."
+  }
+ },
+ "bad": {}
+}

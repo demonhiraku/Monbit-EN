@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw252_b145_bank_110",
+ "fingerprint": "a33dc54672b3733f",
+ "units": {
+  "u_542df19c7bc7": {
+   "old": "The hero of our village\\nalways tells us all sorts of stories\\nand plays with us.",
+   "new": "Our village hero\\nalways tells us all kinds of stories\\nand plays with us.",
+   "round": 1
+  },
+  "u_82fab3cf6bd6": {
+   "old": "This is my pet, Pupu.\\nWhen I sleep hugging Pupu,\\nit's so warm and comfy.",
+   "new": "This is my pet, Pupu.\\nHugging Pupu when I sleep\\nis so warm and comfy.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

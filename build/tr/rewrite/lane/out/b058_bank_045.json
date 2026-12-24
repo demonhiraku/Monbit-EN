@@ -1,0 +1,27 @@
+{
+ "batch_id": "b058_bank_045",
+ "ok": true,
+ "units": {
+  "u_b2f0f1d095fa": {
+   "faithful": "The treasure chest contained @[11] gold.",
+   "final": "The chest held @[11] gold."
+  },
+  "u_a844b9b53df5": {
+   "faithful": "The treasure chest contained @[11].",
+   "final": "The chest held @[11]."
+  },
+  "u_15421c5d2045": {
+   "faithful": "Ohh, you foooools! \\n You've come to take back the Stone Idol, have you?",
+   "final": "Ohh, you foooools! \\n Come to take back the Stone Idol, huh?"
+  },
+  "u_9781e3cd433a": {
+   "faithful": "So you've come waltzing in knowing I'm Gyada, the right arm of Lord Ero, the Evil King? Fools! I'll destroy you!",
+   "final": "You came waltzing in knowing I'm Gyada, right arm of Lord Ero, the Evil King? Fools! I'll destroy you!"
+  },
+  "u_b0a85b35f8c7": {
+   "faithful": "@[10] obtained @[11].",
+   "final": "@[10] got @[11]."
+  }
+ },
+ "bad": {}
+}

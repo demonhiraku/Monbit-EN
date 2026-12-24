@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw387_b227_bank_059",
+ "source_batch": "b227_bank_059",
+ "scene": "bank_059",
+ "names": "(none)",
+ "fingerprint": "9600e313760470b8",
+ "rows": [
+  {
+   "unit_id": "u_2cc5f80cebca",
+   "class": "ui-string",
+   "jp": "そうですか\\nお役に立てませんで…",
+   "jp_show": "そうですか\\nお役に立てませんで…",
+   "old_en": "I see...\\nSorry I couldn't help...",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "23",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  }
+ ]
+}

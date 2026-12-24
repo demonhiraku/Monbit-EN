@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw285_b165_bank_119",
+ "source_batch": "b165_bank_119",
+ "scene": "bank_119",
+ "names": "オースランド = Ausland; 邪帝ギール = Gheel; クモ魔道 = Spider; オーロラの鏡 = Aurora Mirror (short: Aurora); ププ = Pupu; 精霊の水 = Spirit Water (short: SpritWtr); 石像 = Stone Idol (short: Idol); バニール = Banir; ベラン = Beran; ガスタ = Gasta; リントン = Linton; ナスト族 = Nast",
+ "fingerprint": "2592ee871ede5786",
+ "rows": [
+  {
+   "unit_id": "u_d832f47bfeef",
+   "class": "dialogue",
+   "jp": "邪帝ギール様の炎を\\n{1A}汚す者が\\n{1A}入りこんでいるわよーっ{1B}{1B}\\n{1E}帰れ{1B}{1A}帰れ{1B}\\n{1A}村から{1A}出て行け{1B}{1B}\\n{1A}",
+   "jp_show": "邪帝ギール様の炎を\\n 汚す者が\\n 入りこんでいるわよーっ \\n{1E}帰れ 帰れ \\n 村から 出て行け \\n",
+   "old_en": "Someone who defiles Evil Emperor Gheel's flame\\n has gotten in here!\\n{1E}Go away, go away!\\n Get out of the village!\\n",
+   "constraints": "max_slot=65;lines<=1",
+   "fit": {
+    "src": "65",
+    "enc_bytes": "73",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=65;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3c78df45c0e4",
+   "class": "dialogue",
+   "jp": "こんにちは{1B}\\n{1A}ベランの村へ{1A}ようこそ\\n{1A}ここは{1A}ナスト族の村よ",
+   "jp_show": "こんにちは \\n ベランの村へ ようこそ\\n ここは ナスト族の村よ",
+   "old_en": "Hello. \\n Welcome to Beran Village.\\n This is the Nast village.\\n",
+   "constraints": "max_slot=35;lines<=1",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "36",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1857cd1ccbe5",
+   "class": "dialogue",
+   "jp": "わしら\\n{1A}邪帝ギールを\\n{1A}うやまっていたなんて…\\n{1E}うー\\n{1A}ブルブルブルッ\\n{1A}とっとんでもねー{1B}{1B}",
+   "jp_show": "わしら\\n 邪帝ギールを\\n うやまっていたなんて…\\n{1E}うー\\n ブルブルブルッ\\n とっとんでもねー",
+   "old_en": "We\\n used to revere\\n Evil Emperor Gheel...\\n{1E}Ugh,\\n shiver, shiver, shiver!\\n What a fool I was!\\n",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "56",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_525ca0a1793a",
+   "class": "dialogue",
+   "jp": "ぼく\\n{1A}邪帝ギールなんて{1A}大キライだっ{1B}\\n{1A}ねっ{1B}{1A}ほんとだよ",
+   "jp_show": "ぼく\\n 邪帝ギールなんて 大キライだっ \\n ねっ ほんとだよ",
+   "old_en": "I\\n hate Evil Emperor Gheel so much! \\n Right? It's true!\\n",
+   "constraints": "max_slot=34;lines<=1",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "37",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "119",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8fa2ad0f91a2",
+   "class": "dialogue",
+   "jp": "石像様のお力が\\n{1A}大陸を{1A}また元のように…\\n{1A}ううう{1A}ありがたい…うううっ",
+   "jp_show": "石像様のお力が\\n 大陸を また元のように…\\n ううう ありがたい…うううっ",
+   "old_en": "The Stone Idol's power\\n will make the continent as it once was...\\n Ohh, thank goodness... ohhh.\\n",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "62",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_12266c233768",
+   "class": "dialogue",
+   "jp": "おいらたちを{1A}だましたのは\\n{1A}すぐそこの{1A}洞くつに巣くってる\\n{1A}クモ魔道の{1A}しわざなんだよ\\n{1E}クモ魔道は\\n{1A}守り神の石像を\\n{1A}奪っちまったんだ\\n{1E}石像を{1A}取り返して\\n{1A}邪悪の呪いを{1A}払いさらないと\\n{1A}この大陸は{1A}荒廃したままだ",
+   "jp_show": "おいらたちを だましたのは\\n すぐそこの 洞くつに巣くってる\\n クモ魔道の しわざなんだよ\\n{1E}クモ魔道は\\n 守り神の石像を\\n 奪っちまったんだ\\n{1E}石像を 取り返して\\n 邪悪の呪いを 払いさらないと\\n この大陸は 荒廃したままだ",
+   "old_en": "The one who deceived us\\n is the Spider, lurking in the cave\\n just over there.\\n{1E}The Spider\\n stole the guardian Stone Idol.\\n{1E}Unless we take back the Stone Idol\\n and cleanse the curse of evil,\\n this continent will stay in ruin.\\n",
+   "constraints": "max_slot=136;lines<=9",
+   "fit": {
+    "src": "136",
+    "enc_bytes": "146",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=136;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_aa77407c63ce",
+   "class": "dialogue",
+   "jp": "バニールの町が\\n{1A}地中から{1A}姿を現したそうよ{1B}\\n{1A}また{1A}大陸も活気づくわねー",
+   "jp_show": "バニールの町が\\n 地中から 姿を現したそうよ \\n また 大陸も活気づくわねー",
+   "old_en": "I hear the town of Banir\\n has risen up from underground. \\n The continent will come alive again too.\\n",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "63",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d876f8801e8a",
+   "class": "dialogue",
+   "jp": "町には{1A}ププっていう\\n{1A}動物が{1A}いるんでしょ{1B}？\\n{1A}かわいんだろうな、",
+   "jp_show": "町には ププっていう\\n 動物が いるんでしょ ？\\n かわいんだろうな、",
+   "old_en": "There's an animal called Pupu\\n in town, right?\\n I bet it's cute.\\n",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "40",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  }
+ ]
+}

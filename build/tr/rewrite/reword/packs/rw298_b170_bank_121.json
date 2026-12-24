@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw298_b170_bank_121",
+ "source_batch": "b170_bank_121",
+ "scene": "bank_121",
+ "names": "邪王ビング = Bing; 石像 = Stone Idol (short: Idol); バニール = Banir; ランス = Reims; 邪王 = Evil King",
+ "fingerprint": "d6551b3179c110d2",
+ "rows": [
+  {
+   "unit_id": "u_71026305c845",
+   "class": "dialogue",
+   "jp": "うちの人も{1A}他の村人と共に\\n{1A}あの{1A}いまわしい城へ…\\n{1A}残された子供が{1A}ふびんで…ううう",
+   "jp_show": "うちの人も 他の村人と共に\\n あの いまわしい城へ…\\n 残された子供が ふびんで…ううう",
+   "old_en": "My husband went with the other villagers\\n to that dreadful castle...\\n The child left behind is so pitiful... uuu.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "71",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0b28b296b4bc",
+   "class": "dialogue",
+   "jp": "あなたのおかげで\\n{1A}我らは{1A}目が覚めました\\n{1A}この後は…",
+   "jp_show": "あなたのおかげで\\n 我らは 目が覚めました\\n この後は…",
+   "old_en": "Thanks to you,\\n we have opened our eyes.\\n From now on...",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "34",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a7912e9a23e6",
+   "class": "record",
+   "jp": "心を強くもち\\n{1A}決して{1A}邪悪に見入られぬよう\\n{1A}力を合せて{1A}村を守ってみせます{1B}",
+   "jp_show": "心を強くもち\\n 決して 邪悪に見入られぬよう\\n 力を合せて 村を守ってみせます",
+   "old_en": "We will keep our hearts strong\\n and never let evil enchant us again;\\n together we will protect the village.",
+   "constraints": "max_slot=51",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "69",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51"
+   }
+  },
+  {
+   "unit_id": "u_7e97e38deabb",
+   "class": "dialogue",
+   "jp": "悪いな…\\n{1A}つい{1A}子供に見栄はっちまってね\\n{1A}あなたには{1A}感謝してますぜ",
+   "jp_show": "悪いな…\\n つい 子供に見栄はっちまってね\\n あなたには 感謝してますぜ",
+   "old_en": "Sorry about that...\\n I just had to show off in front of my kid.\\n I'm grateful to you, truly.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "59",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_827d207f9493",
+   "class": "dialogue",
+   "jp": "うれしいなっ{1B}{1A}うれしいなっ{1B}\\n{1A}おとうたんが\\n{1A}帰ってきて{1A}うれしいなっ{1B}",
+   "jp_show": "うれしいなっ うれしいなっ \\n おとうたんが\\n 帰ってきて うれしいなっ",
+   "old_en": "I'm so happy, so happy!\\n Daddy\\n came home, I'm so happy!",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "40",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ad31d25a601d",
+   "class": "dialogue",
+   "jp": "私たち{1A}結婚するんです{1B}\\n{1A}何もかも{1A}旅の方のおかげ\\n{1A}ありがとう{1A}ございます",
+   "jp_show": "私たち 結婚するんです \\n 何もかも 旅の方のおかげ\\n ありがとう ございます",
+   "old_en": "We're getting married.\\n It's all thanks to you, traveler.\\n Thank you so much.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "47",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7536b5f26a40",
+   "class": "dialogue",
+   "jp": "私の大事な{1A}あの人\\n{1A}結婚の約束を{1A}していたのに…\\n{1A}戦いに行くなんて{1B}\\n{1E}帰ってきて\\n{1A}きっと帰ってきて{1B}\\n{1A}私は{1A}信じて待ちます",
+   "jp_show": "私の大事な あの人\\n 結婚の約束を していたのに…\\n 戦いに行くなんて \\n{1E}帰ってきて\\n きっと帰ってきて \\n 私は 信じて待ちます",
+   "old_en": "My dear beloved\\n had promised to marry me...\\n and then he went off to fight.\\n{1E}Come back,\\n you'll surely come back.\\n I will believe and wait.",
+   "constraints": "max_slot=82;lines<=1",
+   "fit": {
+    "src": "82",
+    "enc_bytes": "88",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=82;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "batch_id": "b210_bank_192",
+ "ok": true,
+ "units": {
+  "u_1be9e4c4355f": {
+   "faithful": "Guess [11] or better and I'll give you a winning ticket\\nyou can trade for a lovely item.\\n{1E}Come one, come all! The race is at its peak!\\nA ticket is [11] for [11][10][10] gold!",
+   "final": "Guess [11] or better and I'll give you a winning ticket\\nyou can trade for a lovely item.\\n{1E}Come one, come all! The race is at its peak!\\nA ticket is [11] for [11][10][10] gold!"
+  },
+  "u_e25b6fbe73d8": {
+   "faithful": "How about it?\\nWill you buy a ticket too, sir?",
+   "final": "How about it?\\nWill you buy a ticket too, sir?"
+  },
+  "u_502daa198ab3": {
+   "faithful": "I see.\\nIf you feel like playing,\\ncome again.",
+   "final": "I see.\\nIf you feel like playing,\\ncome again."
+  },
+  "u_93379d00646a": {
+   "faithful": "No, no, sir.\\nA ticket is [11][10][10] gold.\\nCome back when you have the money.",
+   "final": "No, no, sir.\\nA ticket is [11][10][10] gold.\\nCome back when you have the money."
+  },
+  "u_97e5decf01b8": {
+   "faithful": "Sir, it seems your belongings are so full\\nyou can't even hold a ticket.\\n{1E}Sell something or throw something away,\\nthen come again.",
+   "final": "Sir, your belongings are so full\\nyou can't even hold a ticket.\\n{1E}Sell something or throw something away,\\nthen come again."
+  },
+  "u_1cc56e29c88a": {
+   "faithful": "Which course's ticket will you buy?",
+   "final": "Which course's ticket will you buy?"
+  },
+  "u_b23f595a7a4e": {
+   "faithful": "A ticket for the @[10] course, then.\\nThat will be [11][10][10] gold.",
+   "final": "A ticket for the @[10] course, then.\\nThat will be [11][10][10] gold."
+  },
+  "u_fcd6ebddf26e": {
+   "faithful": "Come, come!\\nThe race is starting!\\nI hope you win.",
+   "final": "Come, come!\\nThe race is starting!\\nI hope you win."
+  },
+  "u_2d0dd64b25ca": {
+   "faithful": "Race Results Announcement",
+   "final": "Race Results"
+  },
+  "u_854cdfa4bbf4": {
+   "faithful": "Amazing!\\nThe race ticket you bought won!",
+   "final": "Amazing!\\nThe race ticket you bought won!"
+  },
+  "u_6364add46599": {
+   "faithful": "You did it, sir!\\nCongratulations!\\n{1E}Now, in exchange for your race ticket,\\nI'll give you a Winning Ticket.",
+   "final": "You did it, sir!\\nCongratulations!\\n{1E}Now, in exchange for your race ticket,\\nI'll give you a Winning Ticket."
+  },
+  "u_43fb97c63890": {
+   "faithful": "If you have a Winning Ticket,\\nyou can choose items at the exchange shop\\nanytime.",
+   "final": "With a Winning Ticket,\\nyou can choose items at the exchange shop\\nanytime."
+  },
+  "u_5908ae06b21d": {
+   "faithful": "The race ticket you bought\\nmissed.",
+   "final": "The race ticket you bought\\nmissed."
+  },
+  "u_3f838ee2e971": {
+   "faithful": "Too bad, sir.\\nI'll take the losing race ticket off your hands.\\n{1E}If you feel like playing again,\\nplease do come back.",
+   "final": "Too bad, sir.\\nI'll take the losing race ticket off your hands.\\n{1E}If you feel like playing again,\\nplease do come back."
+  },
+  "u_fb7875f12afb": {
+   "faithful": "@[11]th place\\n@[10]",
+   "final": "@[11]th place\\n@[10]"
+  },
+  "u_22f93bdd3255": {
+   "faithful": "Oh, God...\\nPlease let me win this time...\\nSomehow, somehow, just once...\\n{1E}If I go home empty-handed like this,\\nMa will give me an earful!",
+   "final": "Oh, God...\\nPlease let me win this time...\\nSomehow, somehow, just once...\\n{1E}If I go home empty-handed like this,\\nMa will give me an earful!"
+  },
+  "u_b46f621bde74": {
+   "faithful": "Oh, you big spender!\\nThe kindest in the world!\\nThis kindness is deeper than the sea, I tell ya.",
+   "final": "Oh, you big spender!\\nThe kindest in the world!\\nThis kindness is deeper than the sea, I tell ya."
+  },
+  "u_c2fd8073b90e": {
+   "faithful": "Lying is the start of thievery, I tell ya.\\nSaying yes when you don't have the money,\\nwhat a smooth talker you are.",
+   "final": "Lying is the start of thievery, I tell ya.\\nSaying yes with no money,\\nwhat a smooth talker you are."
+  },
+  "u_eada1b0246a3": {
+   "faithful": "Stingy, stingy, so stingy, I tell ya.\\nI wish you had at least enough love\\nto help someone in trouble.",
+   "final": "Stingy, stingy, so stingy, I tell ya.\\nI wish you had at least enough love\\nto help someone in trouble."
+  },
+  "u_b0a2cd6dcdb9": {
+   "faithful": "Today is my lucky day, I tell ya.\\nI'll play [11] more times\\nand buy some clothes, I tell ya.",
+   "final": "Today is my lucky day, I tell ya.\\nI'll play [11] more times\\nand buy some clothes, I tell ya."
+  },
+  "u_37e3f6236382": {
+   "faithful": "Psi, psi, psi!\\nThanks to you, it's a big win, I tell ya!",
+   "final": "Psi, psi, psi!\\nThanks to you, it's a big win, I tell ya!"
+  },
+  "u_a8ffa0665dd6": {
+   "faithful": "As promised, I'll pay back the debt, I tell ya.\\nDouble it...\\nHere, [12][10][10] gold.",
+   "final": "As promised, I'll pay back the debt, I tell ya.\\nDouble it...\\nHere, [12][10][10] gold."
+  }
+ },
+ "bad": {}
+}

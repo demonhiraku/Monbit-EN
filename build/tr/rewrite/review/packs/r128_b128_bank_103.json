@@ -1,0 +1,153 @@
+{
+ "batch_id": "r128_b128_bank_103",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪王ブール = Buul; シーラミック = Sheeramic; アイスボンバ = Ice Bomber (short: IceBomb); ダオカン = Daokan; マランゼ = Maranze; トレーク = Trek; モンビット族 = Monbit; トスク族 = Tosk",
+ "rows": [
+  {
+   "unit_id": "u_4263dfeb2bde",
+   "class": "dialogue",
+   "jp": "やっほー{1B}{1A}ごらんよ{1B}\\n{1A}この前までは{1A}氷の大陸だったけど\\n{1A}うそみたいに{1A}暖かくなったぜ{1B}",
+   "jp_show": "やっほー ごらんよ \\n この前までは 氷の大陸だったけど\\n うそみたいに 暖かくなったぜ",
+   "en": "Hey, look!\\nThis was the ice continent before,\\nbut now it's warm like a lie!"
+  },
+  {
+   "unit_id": "u_dadc5e0e1c8d",
+   "class": "dialogue",
+   "jp": "うーっ{1A}ブルブルブル\\n{1A}寒いねえ{1A}よく来たねえ{1A}ここは\\n{1A}トレークの村って{1A}いうんだよ",
+   "jp_show": "うーっ ブルブルブル\\n 寒いねえ よく来たねえ ここは\\n トレークの村って いうんだよ",
+   "en": "Brrr... shiver shiver shiver\\n It's cold, huh? Welcome, welcome. This place\\n is called Trek Village."
+  },
+  {
+   "unit_id": "u_57d0dc0fca1a",
+   "class": "dialogue",
+   "jp": "こんにちは{1B}{1A}ここはトレークの村\\n{1A}私たちは{1A}トスク族っていうのよ\\n{1A}大きな岩のおうちに{1A}住んでるのよ",
+   "jp_show": "こんにちは ここはトレークの村\\n 私たちは トスク族っていうのよ\\n 大きな岩のおうちに 住んでるのよ",
+   "en": "Hello. This is Trek Village.\\n We're called the Tosk tribe.\\n We live in big rock houses."
+  },
+  {
+   "unit_id": "u_e7d38f6bc0a1",
+   "class": "dialogue",
+   "jp": "クション{1B}{1A}ごめんなさい\\n{1A}私たち{1A}トスク族っていうのよ\\n{1A}大きな岩のおうちに{1A}住んでるのよ",
+   "jp_show": "クション ごめんなさい\\n 私たち トスク族っていうのよ\\n 大きな岩のおうちに 住んでるのよ",
+   "en": "Achoo! Sorry about that.\\n We're called the Tosk tribe.\\n We live in big rock houses."
+  },
+  {
+   "unit_id": "u_bb470dcc29d3",
+   "class": "dialogue",
+   "jp": "前に{1A}ダオカンさんが\\n{1A}氷山を砕こうと{1A}苦労してたのが\\n{1A}ウソみたいに{1A}氷が溶けちまったよ",
+   "jp_show": "前に ダオカンさんが\\n 氷山を砕こうと 苦労してたのが\\n ウソみたいに 氷が溶けちまったよ",
+   "en": "Daokan used to struggle\\n to smash the iceberg, but now\\n the ice has melted like it was a lie."
+  },
+  {
+   "unit_id": "u_07b738fa93fe",
+   "class": "dialogue",
+   "jp": "そこの家に住む{1A}ダオカンさんはな\\n{1A}氷山を砕いて{1A}内陸への道を\\n{1A}開こうと努力してる{1A}えらい人だよ",
+   "jp_show": "そこの家に住む ダオカンさんはな\\n 氷山を砕いて 内陸への道を\\n 開こうと努力してる えらい人だよ",
+   "en": "Daokan lives in that house, a great man\\n striving to break the iceberg\\n and open the way inland."
+  },
+  {
+   "unit_id": "u_c632181d2aab",
+   "class": "dialogue",
+   "jp": "えいっ{1B}{1A}やあ{1B}{1A}とおっ{1B}\\n{1A}やいやい{1A}のんきに旅などせんで\\n{1A}剣のけいこでも{1A}した方がいいぞ{1B}",
+   "jp_show": "えいっ やあ とおっ \\n やいやい のんきに旅などせんで\\n 剣のけいこでも した方がいいぞ",
+   "en": "Ei! Yah! Toh! \\n Hey, hey, don't go on a carefree trip.\\n You'd better practice your sword!"
+  },
+  {
+   "unit_id": "u_a4e7533eb5e3",
+   "class": "dialogue",
+   "jp": "おれも{1A}剣のけいこを始めるんだ\\n{1A}おれたちでも{1A}頑張りゃ\\n{1A}邪悪の者に{1A}勝てるかもしれんぜ\\n{1E}うわさじゃ{1A}邪王ブールを\\n{1A}倒した者が{1A}いるそうだしな\\n{1A}なんだか{1A}希望が出てきたよな{1B}",
+   "jp_show": "おれも 剣のけいこを始めるんだ\\n おれたちでも 頑張りゃ\\n 邪悪の者に 勝てるかもしれんぜ\\n{1E}うわさじゃ 邪王ブールを\\n 倒した者が いるそうだしな\\n なんだか 希望が出てきたよな",
+   "en": "I'll start sword practice too.\\n Even we might beat the evil one\\n if we try hard!\\n{1E}Rumor says someone beat\\n Evil King Buul, you know.\\n I'm starting to feel hope!"
+  },
+  {
+   "unit_id": "u_356601b03f19",
+   "class": "dialogue",
+   "jp": "なにが{1A}今さら剣のけいこだよな\\n{1A}おれらの力で{1A}何ができるってのさ\\n{1A}邪悪の軍団に{1A}勝てるわけねえさ{1B}",
+   "jp_show": "なにが 今さら剣のけいこだよな\\n おれらの力で 何ができるってのさ\\n 邪悪の軍団に 勝てるわけねえさ",
+   "en": "What's the point of practicing the sword now?\\n What can we do with our strength?\\n There's no way we can beat the evil army."
+  },
+  {
+   "unit_id": "u_ab26ea11de69",
+   "class": "dialogue",
+   "jp": "よかったわあ{1B}\\n{1A}氷山が{1A}なくなったので\\n{1A}マランゼの村へも{1A}行けますわ{1B}",
+   "jp_show": "よかったわあ \\n 氷山が なくなったので\\n マランゼの村へも 行けますわ",
+   "en": "Oh, wonderful! \\n Now that the iceberg is gone,\\n we can go to Maranze Village too."
+  },
+  {
+   "unit_id": "u_569519719556",
+   "class": "dialogue",
+   "jp": "湾より{1A}内陸へ入るとすぐに\\n{1A}マランゼの村が{1A}あるのですが\\n{1A}氷山のために{1A}行けませんの",
+   "jp_show": "湾より 内陸へ入るとすぐに\\n マランゼの村が あるのですが\\n 氷山のために 行けませんの",
+   "en": "Just inland from the bay\\n is Maranze Village, but\\n the iceberg blocks the way."
+  },
+  {
+   "unit_id": "u_ce2e93328eb9",
+   "class": "dialogue",
+   "jp": "やあ{1A}あんたまた来たかい\\n{1A}すっかり{1A}氷山が溶けちまって\\n{1A}前に苦労したのが{1A}ウソみてえだね",
+   "jp_show": "やあ あんたまた来たかい\\n すっかり 氷山が溶けちまって\\n 前に苦労したのが ウソみてえだね",
+   "en": "Hey, you came again, huh?\\n The iceberg has melted completely,\\n and all our old struggles seem like a lie."
+  },
+  {
+   "unit_id": "u_a4093806aff0",
+   "class": "dialogue",
+   "jp": "ええ{1B}？{1A}あんたが氷山を…{1B}\\n{1A}いやあ{1A}たいしたもんだ\\n{1A}内陸への道が{1A}やっと開かれたか{1B}",
+   "jp_show": "ええ ？ あんたが氷山を… \\n いやあ たいしたもんだ\\n 内陸への道が やっと開かれたか",
+   "en": "Huh? You... the iceberg... \\n Wow, that's great.\\n The inland path is open at last?"
+  },
+  {
+   "unit_id": "u_3623b456c9df",
+   "class": "dialogue",
+   "jp": "ああ{1A}ダオカンは{1A}わしだが…\\n{1A}確かに{1A}氷山を砕いてな\\n{1A}道をつくろうと{1A}頑張ったよ\\n{1E}でもな{1A}氷山はとても厚くてな\\n{1A}手はこごえちまうしさ\\n{1A}ここんとこ{1A}あきらめちまったよ\\n{1E}村のすぐ東{1A}湾の奥にさ\\n{1A}わしが砕いて{1A}少しうすくなった\\n{1A}氷山があるんだがな…いやはや\\n{1E}もう{1A}これ以上は{1A}とても無理だよ\\n{1A}アイスボンバでも使えば{1A}別だが…\\n{1A}そんな物は{1A}手に入らんだろうしな",
+   "jp_show": "ああ ダオカンは わしだが…\\n 確かに 氷山を砕いてな\\n 道をつくろうと 頑張ったよ\\n{1E}でもな 氷山はとても厚くてな\\n 手はこごえちまうしさ\\n ここんとこ あきらめちまったよ\\n{1E}村のすぐ東 湾の奥にさ\\n わしが砕いて 少しうすくなった\\n 氷山があるんだがな…いやはや\\n{1E}もう これ以上は とても無理だよ\\n アイスボンバでも使えば 別だが…\\n そんな物は 手に入らんだろうしな",
+   "en": "Ah, I'm Daokan...\\n Indeed, I worked hard to smash the iceberg\\n and make a path.\\n{1E}But the iceberg is very thick, and\\n my hands get numb with cold.\\n Lately I've given up.\\n{1E}Just east of the village, deep in the bay,\\n there's an iceberg I smashed and made\\n a little thinner... but oh dear.\\n{1E}I simply can't do any more than this.\\n Unless I used Ice Bomber, that is...\\n but I doubt such a thing can be found."
+  },
+  {
+   "unit_id": "u_9a3473817f53",
+   "class": "dialogue",
+   "jp": "もしかと思うておったがの…\\n{1A}おまえ様の勇気ある行動やその姿は\\n{1A}ひょっとして{1A}モンビットさま…",
+   "jp_show": "もしかと思うておったがの…\\n おまえ様の勇気ある行動やその姿は\\n ひょっとして モンビットさま…",
+   "en": "I had a feeling, but...\\n Your brave deeds and your look...\\n could you be great Monbit..."
+  },
+  {
+   "unit_id": "u_c3618ef88518",
+   "class": "dialogue",
+   "jp": "やはり{1B}{1B}{1A}いや{1A}判ってますじゃ\\n{1A}おおっぴらにして{1A}邪悪のもんらに\\n{1A}知れては{1A}なりませんからの",
+   "jp_show": "やはり いや 判ってますじゃ\\n おおっぴらにして 邪悪のもんらに\\n 知れては なりませんからの",
+   "en": "As I thought... no, I understand.\\n We must not let the evil ones\\n find out openly."
+  },
+  {
+   "unit_id": "u_4f5f166cc978",
+   "class": "dialogue",
+   "jp": "あたしの{1A}爺様も{1A}その昔にゃあ\\n{1A}邪悪の軍団と戦ったんじゃきに…\\n{1A}どうか{1A}爺様の分も仇を頼みます{1B}",
+   "jp_show": "あたしの 爺様も その昔にゃあ\\n 邪悪の軍団と戦ったんじゃきに…\\n どうか 爺様の分も仇を頼みます",
+   "en": "My grandpa, long ago,\\n fought the evil army...\\n Please avenge him for me too."
+  },
+  {
+   "unit_id": "u_7474be5a4006",
+   "class": "dialogue",
+   "jp": "あたしゃ昔{1A}爺さんに聞いたっけよ\\n{1A}なんでもよ{1A}ちょいとした氷山なら\\n{1A}アイスボンバで{1A}ドカンじゃとよ\\n{1E}そんでも{1A}アイスボンバつうのは\\n{1A}今となっては{1A}そう無いんじゃと\\n{1A}邪悪の者なら{1A}持っとるやもなあ…",
+   "jp_show": "あたしゃ昔 爺さんに聞いたっけよ\\n なんでもよ ちょいとした氷山なら\\n アイスボンバで ドカンじゃとよ\\n{1E}そんでも アイスボンバつうのは\\n 今となっては そう無いんじゃと\\n 邪悪の者なら 持っとるやもなあ…",
+   "en": "My grandpa told me long ago:\\n any little iceberg goes boom\\n with Ice Bomber.\\n{1E}But he said Ice Bomber is\\n scarce now. The evil one\\n might have one, though..."
+  },
+  {
+   "unit_id": "u_54ade452da4d",
+   "class": "dialogue",
+   "jp": "ねえ{1A}ねえ{1B}{1A}行ったことなあい？\\n{1A}どっかに{1A}花の咲くとてもきれいな\\n{1A}島が{1A}あるっていうんだけどなあ",
+   "jp_show": "ねえ ねえ 行ったことなあい？\\n どっかに 花の咲くとてもきれいな\\n 島が あるっていうんだけどなあ",
+   "en": "Hey, hey, have you ever been there?\\n They say there's a very pretty island\\n somewhere with flowers blooming."
+  },
+  {
+   "unit_id": "u_7d7a3cdf6198",
+   "class": "dialogue",
+   "jp": "アメリランドと{1A}南の方にある\\n{1A}オースランドの間には\\n{1A}トンネルがあるとかって{1A}話よ{1B}",
+   "jp_show": "アメリランドと 南の方にある\\n オースランドの間には\\n トンネルがあるとかって 話よ",
+   "en": "They say there's a tunnel between\\n Amerirand and Ausland\\n to the south."
+  },
+  {
+   "unit_id": "u_9dac226ce894",
+   "class": "record",
+   "jp": "う{1A}うれしいねえ\\n{1A}昔のように{1A}大陸が緑の大地に…{1B}\\n{1A}ああ{1A}長生きして{1A}よかったよう",
+   "jp_show": "う うれしいねえ\\n 昔のように 大陸が緑の大地に… \\n ああ 長生きして よかったよう",
+   "en": "Oh joy!\\nThe continent is green land as before...\\nAh, I'm glad I lived long."
+  }
+ ]
+}

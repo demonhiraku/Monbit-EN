@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw138_b082_bank_065",
+ "source_batch": "b082_bank_065",
+ "scene": "bank_065",
+ "names": "磁力の石 = Magnet Stone (short: Magnet); 金具 = Metal Bolt (short: Bolt); トモホン = Tomohon; ビマール = Bimaal",
+ "fingerprint": "258d8563c5a4123c",
+ "rows": [
+  {
+   "unit_id": "u_58e6c2f8efd3",
+   "class": "dialogue",
+   "jp": "うーん{1A}そうですか…だめですか{1B}\\n{1A}わしも男だ{1A}あきらめましょう{1B}\\n{1A}はい{1A}あきらめましたわい",
+   "jp_show": "うーん そうですか…だめですか \\n わしも男だ あきらめましょう \\n はい あきらめましたわい",
+   "old_en": "Hmm, is that so...no deal, huh?\\nI'm a man too. I'll give up.\\nYes, I've given up.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "53",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "141",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8d0df4e89bae",
+   "class": "dialogue",
+   "jp": "いや{1A}そうですか{1B}\\n{1A}これは{1A}ありがとうございます{1B}\\n{1A}では{1A}·15··10··10·ゴールドどうぞ{1B}\\n＠Ｍは{1A}·15··10··10·ゴールド受け取り\\n＠·10·を\\n男に{1A}手渡した{1B}",
+   "jp_show": "いや そうですか \\n これは ありがとうございます \\n では [15][10][10]ゴールドどうぞ \\n@Mは [15][10][10]ゴールド受け取り\\n@[10]を\\n男に 手渡した",
+   "old_en": "Oh, is that so?\\nWhy, thank you very much.\\nHere, [15][10][10] gold for you.\\n@M received [15][10][10] gold\\nand handed the @[10]\\nto the man.",
+   "constraints": "max_slot=79;lines<=1",
+   "fit": {
+    "src": "79",
+    "enc_bytes": "84",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=79;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_524479636ce5",
+   "class": "dialogue",
+   "jp": "では{1A}お客さん{1A}つりかごにどうぞ\\n{1A}山こえ谷こえ{1A}東の小屋へ運びます\\n{1A}お代は今回タダだ{1B}{1A}お礼だよ{1B}",
+   "jp_show": "では お客さん つりかごにどうぞ\\n 山こえ谷こえ 東の小屋へ運びます\\n お代は今回タダだ お礼だよ",
+   "old_en": "Now then, traveler, please board the gondola.\\nOver mountains and valleys, I'll carry you to the eastern hut.\\nThe fare is free this time. It's my thanks.",
+   "constraints": "max_slot=62;lines<=1",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "95",
+    "overflow_bytes": "33",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a038d76f2d16",
+   "class": "dialogue",
+   "jp": "はい{1A}よく来ましたですね{1B}\\n{1A}ここは{1A}東のつりかごの小屋だよ\\n{1A}ビマールの町なら{1A}この先ですよ",
+   "jp_show": "はい よく来ましたですね \\n ここは 東のつりかごの小屋だよ\\n ビマールの町なら この先ですよ",
+   "old_en": "Yes, welcome, you've come a long way.\\nThis is the eastern gondola hut.\\nBimaal town is just ahead.",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "64",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d4e98a60331b",
+   "class": "dialogue",
+   "jp": "はい{1A}お客さん{1A}よく来ましたね{1B}\\n{1A}かごは·11··10·ゴールド{1B}{1A}のるかね？",
+   "jp_show": "はい お客さん よく来ましたね \\n かごは[11][10]ゴールド のるかね？",
+   "old_en": "Yes, welcome, traveler.\\nThe gondola is [11][10] gold. Will you ride?",
+   "constraints": "max_slot=36;lines<=1",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "40",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "154",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f96f5f2e10b4",
+   "class": "dialogue",
+   "jp": "はいよ{1B}{1A}つりかごへどうぞっ{1B}\\n{1A}お代の·11··10·ゴールドいただいたよ{1B}\\n{1A}それじゃ{1A}動くから気をつけて…",
+   "jp_show": "はいよ つりかごへどうぞっ \\n お代の[11][10]ゴールドいただいたよ \\n それじゃ 動くから気をつけて…",
+   "old_en": "Right then, please board the gondola.\\nI've received the [11][10] gold fare.\\nNow, it's moving, so be careful...",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "69",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7cd6c7c62e12",
+   "class": "dialogue",
+   "jp": "ありゃ{1A}困ったね{1A}お客さん\\n{1A}·11··10·ゴールド持って\\n{1A}また{1A}来ておくれよ{1B}",
+   "jp_show": "ありゃ 困ったね お客さん\\n [11][10]ゴールド持って\\n また 来ておくれよ",
+   "old_en": "Oh dear, that's a problem, traveler.\\nCome back again when you have\\n[11][10] gold.",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "49",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "123",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_03f082c43098",
+   "class": "dialogue",
+   "jp": "そうかい{1A}やめとくかね\\n{1A}また乗ってみようと{1A}思ったら\\n{1A}ぜひ{1A}来てくださいね{1B}",
+   "jp_show": "そうかい やめとくかね\\n また乗ってみようと 思ったら\\n ぜひ 来てくださいね",
+   "old_en": "I see, you'll pass, then?\\nIf you ever feel like riding again,\\nplease do come by.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "55",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  }
+ ]
+}

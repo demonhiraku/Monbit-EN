@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw001_b001_bank_016",
+ "fingerprint": "e7c7cec463ef749e",
+ "units": {
+  "u_1200a4b82729": {
+   "old": "The holy dragon @D\\nbeat its great wings.",
+   "new": "Holy dragon @D\\nbeat its huge wings.",
+   "round": 1
+  },
+  "u_1d0ba1fdb80a": {
+   "old": "@[10]\\ndid something pointless.",
+   "new": "@[10]\\ndid something useless.",
+   "round": 1
+  },
+  "u_297917e0033c": {
+   "old": "Threw away @[11]\\nfrom @[10]'s item bag.",
+   "new": "Tossed @[11] from\\n@[10]'s item bag.",
+   "round": 1
+  },
+  "u_a7c500917ea0": {
+   "old": "Can't use it now.",
+   "new": "Unusable now.",
+   "round": 2
+  },
+  "u_f2a4d138d222": {
+   "old": "@D got on and soared up.",
+   "new": "@D rode and soared.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

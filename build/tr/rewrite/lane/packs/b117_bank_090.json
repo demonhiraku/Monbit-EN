@@ -1,0 +1,27 @@
+{
+ "batch_id": "b117_bank_090",
+ "scene": "bank_090",
+ "prev": [
+  {
+   "unit_id": "u_57608f3e0040",
+   "jp": "あなたのような 勇気のある\\n すてきな方に 助けていただいて\\n とても うれしく思いますわ"
+  },
+  {
+   "unit_id": "u_8bdb7e7a6f1a",
+   "jp": "どうか くれぐれも気をつけて\\n 旅をされて くださいね\\n"
+  }
+ ],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_13ae0f8bcdc2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=23;lines<=3",
+   "jp": "旅の{1A}ご無事を\\n{1A}祈っておりますわ\\n{1A}",
+   "jp_show": "旅の ご無事を\\n 祈っておりますわ\\n",
+   "legacy_len": 30
+  }
+ ]
+}

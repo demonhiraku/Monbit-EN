@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw127_b076_bank_058",
+ "source_batch": "b076_bank_058",
+ "scene": "bank_058",
+ "names": "カリアランド = Karialand; マグーダ = Maguda; 邪王レッダ = Redda; 石像 = Stone Idol (short: Idol); トビー = Toby; カバロ = Kabaro",
+ "fingerprint": "2493ebdf4ddfa171",
+ "rows": [
+  {
+   "unit_id": "u_5b67ec9bfc1f",
+   "class": "dialogue",
+   "jp": "グオッ{1B}{1A}誰だあ{1A}おまえは？\\n{1A}おれの奪った{1A}石像を取りに来たか\\n{1A}グオッホッホ{1B}{1A}ちょうどいい…",
+   "jp_show": "グオッ 誰だあ おまえは？\\n おれの奪った 石像を取りに来たか\\n グオッホッホ ちょうどいい…",
+   "old_en": "Guoh! Who are you? Come to take back the Stone Idol I stole? Guohohoho, perfect timing...",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "67",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5e95e582bd30",
+   "class": "dialogue",
+   "jp": "ここにいる男といっしょに\\n{1A}溶岩の池に{1A}たたき落してやるぜ{1B}\\n{1A}グオッホッホッ{1B}",
+   "jp_show": "ここにいる男といっしょに\\n 溶岩の池に たたき落してやるぜ \\n グオッホッホッ",
+   "old_en": "I'll knock you into the lava pool along with the man here! Guohohoho!",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "47",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1e2a480fdd72",
+   "class": "dialogue",
+   "jp": "はっ{1A}はっ{1A}はぁ…{1A}ふうーっ\\n{1A}ど{1A}どうも{1A}どうも…\\n{1A}",
+   "jp_show": "はっ はっ はぁ… ふうーっ\\n ど どうも どうも…\\n",
+   "old_en": "Hah, hah, haa... phew... Th-thank you, thank you...",
+   "constraints": "max_slot=30;lines<=3",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "33",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_550f40e9d44a",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}もう少しで{1A}溶岩の池の中へ\\n{1A}落されるところでした{1B}",
+   "jp_show": "ありがとう ございました \\n もう少しで 溶岩の池の中へ\\n 落されるところでした",
+   "old_en": "Thank you very much. A moment longer and I would have been dropped into the lava pool.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "55",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_26918c906672",
+   "class": "dialogue",
+   "jp": "私{1A}カバロの村の者で\\n{1A}れん金術師の{1A}トビーといいます\\n{1A}",
+   "jp_show": "私 カバロの村の者で\\n れん金術師の トビーといいます\\n",
+   "old_en": "I'm from Kabaro village. My name is Toby, an alchemist.",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "38",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a7bae7d07ef7",
+   "class": "dialogue",
+   "jp": "奴らは{1A}自分たちの\\n{1A}住みよい大陸にしようと\\n{1A}緑の大地を{1A}奪ったのです{1B}",
+   "jp_show": "奴らは 自分たちの\\n 住みよい大陸にしようと\\n 緑の大地を 奪ったのです",
+   "old_en": "They stole the green land to make a continent they could live in comfortably.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "49",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_08c6059de34c",
+   "class": "dialogue",
+   "jp": "私は{1A}流れ出す溶岩だけでも\\n{1A}くい止めようと{1A}溶岩を固める\\n{1A}薬を{1A}作ろうとしたのですが…",
+   "jp_show": "私は 流れ出す溶岩だけでも\\n くい止めようと 溶岩を固める\\n 薬を 作ろうとしたのですが…",
+   "old_en": "I tried to make a medicine to harden the lava, hoping to at least stop the lava that flows out, but...",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "61",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ff049a5d288d",
+   "class": "dialogue",
+   "jp": "邪王レッダの部下\\n{1A}マグーダに{1A}捕えられて…\\n{1A}ほんとに{1A}助かりました{1B}",
+   "jp_show": "邪王レッダの部下\\n マグーダに 捕えられて…\\n ほんとに 助かりました",
+   "old_en": "I was captured by Maguda, one of Evil King Redda's underlings... I'm truly saved.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "57",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw289_b166_bank_119",
+ "source_batch": "b166_bank_119",
+ "scene": "bank_119",
+ "names": "邪帝ギール = Gheel; オーロラの鏡 = Aurora Mirror (short: Aurora); 隼ブーメラン = Falcon Boomerang (short: Falcon); 精霊の水 = Spirit Water (short: SpritWtr); トゲのムチ = Thorn Whip (short: ThornWhip); バニール = Banir; ベラン = Beran; リントン = Linton",
+ "fingerprint": "a1d233872c7e4016",
+ "rows": [
+  {
+   "unit_id": "u_ea340303da66",
+   "class": "markerless-plain",
+   "jp": "隼ブーメラン（はやぶさぶーめらん）\\n装備すると{1A}遠・近の敵それぞれに\\n対して{1A}攻撃力が·14··10·ポイントあがる",
+   "jp_show": "隼ブーメラン（はやぶさぶーめらん）\\n装備すると 遠・近の敵それぞれに\\n対して 攻撃力が[14][10]ポイントあがる",
+   "old_en": "Falcon Boomerang\\nWhen equipped, attack power rises by [14][10] points\\nagainst both far and near enemies.",
+   "constraints": "max_slot=65",
+   "fit": {
+    "src": "65",
+    "enc_bytes": "66",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=65"
+   }
+  },
+  {
+   "unit_id": "u_ec2705114ce3",
+   "class": "markerless-plain",
+   "jp": "トゲのムチ（とげのむち）\\n装備すると{1A}攻撃力が\\n·16··10·ポイントあがる",
+   "jp_show": "トゲのムチ（とげのむち）\\n装備すると 攻撃力が\\n[16][10]ポイントあがる",
+   "old_en": "Thorn Whip\\nWhen equipped, attack power rises by\\n[16][10] points.",
+   "constraints": "max_slot=40",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "41",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40"
+   }
+  }
+ ]
+}

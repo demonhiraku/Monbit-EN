@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw364_b210_bank_192",
+ "source_batch": "b210_bank_192",
+ "scene": "bank_192",
+ "names": "当たり券 = Winning Ticket (short: WinTix)",
+ "fingerprint": "fd037a615825863e",
+ "rows": [
+  {
+   "unit_id": "u_1be9e4c4355f",
+   "class": "dialogue",
+   "jp": "·11·等を{1A}当てれば\\n{1A}すてきな品物と{1A}交換できる\\n{1A}当たり券を{1A}さしあげますよ{1B}\\n{1E}さあ{1A}さあ\\n{1A}レースも{1A}今や最高潮だ{1B}\\n{1A}券·11·枚{1A}·11··10··10·ゴールドだよ{1B}",
+   "jp_show": "[11]等を 当てれば\\n すてきな品物と 交換できる\\n 当たり券を さしあげますよ \\n{1E}さあ さあ\\n レースも 今や最高潮だ \\n 券[11]枚 [11][10][10]ゴールドだよ",
+   "old_en": "Guess [11] or better and I'll give you a winning ticket\\nyou can trade for a lovely item.\\n{1E}Come one, come all! The race is at its peak!\\nA ticket is [11] for [11][10][10] gold!",
+   "constraints": "max_slot=90;lines<=1",
+   "fit": {
+    "src": "90",
+    "enc_bytes": "105",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=90;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e25b6fbe73d8",
+   "class": "dialogue",
+   "jp": "どうだね\\n{1A}お客さんも{1A}券を買うかね？\\n{1A}",
+   "jp_show": "どうだね\\n お客さんも 券を買うかね？\\n",
+   "old_en": "How about it?\\nWill you buy a ticket too, sir?",
+   "constraints": "max_slot=24;lines<=3",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "31",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "119",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=24;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_502daa198ab3",
+   "class": "dialogue",
+   "jp": "そうかね\\n{1A}遊びたくなったら\\n{1A}また{1A}来なさいな{1B}",
+   "jp_show": "そうかね\\n 遊びたくなったら\\n また 来なさいな",
+   "old_en": "I see.\\nIf you feel like playing,\\ncome again.",
+   "constraints": "max_slot=27;lines<=3",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "30",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=27;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_97e5decf01b8",
+   "class": "dialogue",
+   "jp": "お客さん{1A}券も持てないほど\\n{1A}持ち物が{1A}いっぱいのようだね\\n{1A}\\n{1E}何かを{1A}売ってくるか\\n{1A}捨てるか{1A}してから\\n{1A}また{1A}来なさいな{1B}",
+   "jp_show": "お客さん 券も持てないほど\\n 持ち物が いっぱいのようだね\\n \\n{1E}何かを 売ってくるか\\n 捨てるか してから\\n また 来なさいな",
+   "old_en": "Sir, your belongings are so full\\nyou can't even hold a ticket.\\n{1E}Sell something or throw something away,\\nthen come again.",
+   "constraints": "max_slot=74;lines<=1",
+   "fit": {
+    "src": "74",
+    "enc_bytes": "78",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=74;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1cc56e29c88a",
+   "class": "dialogue",
+   "jp": "どのコースの券を買うかね？",
+   "jp_show": "どのコースの券を買うかね？",
+   "old_en": "Which course's ticket will you buy?",
+   "constraints": "max_slot=15;lines<=1",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "22",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=15;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b23f595a7a4e",
+   "class": "dialogue",
+   "jp": "＠·10·コ−スの券だね{1B}\\n{1A}では{1A}·11··10··10·ゴールド\\n{1A}いただきますよ{1B}",
+   "jp_show": "@[10]コ−スの券だね \\n では [11][10][10]ゴールド\\n いただきますよ",
+   "old_en": "A ticket for the @[10] course, then.\\nThat will be [11][10][10] gold.",
+   "constraints": "max_slot=35;lines<=1",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "36",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=35;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fcd6ebddf26e",
+   "class": "dialogue",
+   "jp": "さあ{1A}さあ\\n{1A}レースが{1A}始まるよ{1B}\\n{1A}当たると{1A}いいね{1B}",
+   "jp_show": "さあ さあ\\n レースが 始まるよ \\n 当たると いいね",
+   "old_en": "Come, come!\\nThe race is starting!\\nI hope you win.",
+   "constraints": "max_slot=30;lines<=1",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "33",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=30;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_854cdfa4bbf4",
+   "class": "markerless-plain",
+   "jp": "なんと{1B}\\n買った{1A}レース券が当たった",
+   "jp_show": "なんと \\n買った レース券が当たった",
+   "old_en": "Amazing!\\nThe race ticket you bought won!",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "28",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  }
+ ]
+}

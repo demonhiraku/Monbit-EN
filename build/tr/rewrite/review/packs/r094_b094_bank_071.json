@@ -1,0 +1,125 @@
+{
+ "batch_id": "r094_b094_bank_071",
+ "names": "邪王バーブ = Baab; ブラキール = Brakeel; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); アゼス = Azes; セイドン = Seidon; アルマ = Alma; ポロッサ = Porossa; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_ece81f62f1ff",
+   "class": "dialogue",
+   "jp": "皆が{1A}呪いをとかれるとは…\\n{1A}アゼスさまが{1A}来たんじゃろか？\\n{1A}そ{1A}そうにちがいないわえ{1B}\\n{1E}あたしが{1A}まだ若いころにゃ\\n{1A}アゼスさまは{1A}娘たちのあこがれ{1B}\\n{1A}アゼスさま…ひと目みたかったのう",
+   "jp_show": "皆が 呪いをとかれるとは…\\n アゼスさまが 来たんじゃろか？\\n そ そうにちがいないわえ \\n{1E}あたしが まだ若いころにゃ\\n アゼスさまは 娘たちのあこがれ \\n アゼスさま…ひと目みたかったのう",
+   "en": "All curses are lifted...\\n Did Lord Azes come?\\n Y-yes, he must've!\\n{1E}When I was young,\\n Lord Azes was every girl's dream.\\n Lord Azes... I wanted to see him once."
+  },
+  {
+   "unit_id": "u_64ea354266ec",
+   "class": "dialogue",
+   "jp": "おそろしや{1A}おそろしや…\\n{1A}ブラキールの呪いを{1A}破れるのは\\n{1A}昔聞いた{1A}アゼスさまの力だけじゃ",
+   "jp_show": "おそろしや おそろしや…\\n ブラキールの呪いを 破れるのは\\n 昔聞いた アゼスさまの力だけじゃ",
+   "en": "How dreadful, how dreadful...\\n The only thing that can break Brakeel's curse\\n is Lord Azes's power, as I heard long ago."
+  },
+  {
+   "unit_id": "u_bd08ac3c32f8",
+   "class": "dialogue",
+   "jp": "わあっ{1B}{1A}よかったあ{1B}\\n{1A}海もきれいになって{1A}セイドンの子\\n{1A}元気に{1A}海へ帰っていったわ{1B}",
+   "jp_show": "わあっ よかったあ \\n 海もきれいになって セイドンの子\\n 元気に 海へ帰っていったわ",
+   "en": "Oh, thank goodness!\\n The sea is clean again, and Seidon's child\\n went back to the sea, safe and sound."
+  },
+  {
+   "unit_id": "u_474460d7b8da",
+   "class": "dialogue",
+   "jp": "きっと{1A}セイドンの親も\\n{1A}海のどこかで{1A}心配してるでしょう\\n{1A}会えると{1A}いいわねー{1B}",
+   "jp_show": "きっと セイドンの親も\\n 海のどこかで 心配してるでしょう\\n 会えると いいわねー",
+   "en": "Surely Seidon's parent is\\n worrying somewhere at sea.\\n I hope they can meet."
+  },
+  {
+   "unit_id": "u_2472cf5a86e9",
+   "class": "dialogue",
+   "jp": "よかったなあ{1A}お池にいる\\n{1A}セイドンの子も{1A}ぶじで{1B}\\n{1A}でもお…\\n{1E}水は{1A}きれいには{1A}ならないのかな\\n{1A}きれいになれば{1A}セイドンの子も\\n{1A}海へ{1A}帰って行けるのになあ{1B}",
+   "jp_show": "よかったなあ お池にいる\\n セイドンの子も ぶじで \\n でもお…\\n{1E}水は きれいには ならないのかな\\n きれいになれば セイドンの子も\\n 海へ 帰って行けるのになあ",
+   "en": "Good, Seidon's child in the pond\\n is safe too.\\n But...\\n{1E}I wonder if the water will get clean.\\n Then Seidon's child\\n could return to the sea."
+  },
+  {
+   "unit_id": "u_6edef4a03948",
+   "class": "dialogue",
+   "jp": "こわくて{1A}皆{1A}外へ出られないのよ\\n{1A}困ったなー{1A}あっそういえば…\\n{1A}お池に{1A}セイドンの子がいたわ{1B}\\n{1E}セイドンは海に住む{1A}動物なのよ\\n{1A}その子どもが{1A}海が汚れたので\\n{1A}川をのぼり{1A}町へ逃げてきたのよ\\n{1E}でも{1A}川も汚れてしまったので\\n{1A}みんなで池を{1A}つくってあげて\\n{1A}そこに{1A}入れてあげたのよ\\n{1E}あの{1A}セイドンの子\\n{1A}ブラキールに{1A}なにも\\n{1A}されなかったかしら？{1A}心配だわ…",
+   "jp_show": "こわくて 皆 外へ出られないのよ\\n 困ったなー あっそういえば…\\n お池に セイドンの子がいたわ \\n{1E}セイドンは海に住む 動物なのよ\\n その子どもが 海が汚れたので\\n 川をのぼり 町へ逃げてきたのよ\\n{1E}でも 川も汚れてしまったので\\n みんなで池を つくってあげて\\n そこに 入れてあげたのよ\\n{1E}あの セイドンの子\\n ブラキールに なにも\\n されなかったかしら？ 心配だわ…",
+   "en": "Everyone is too scared to go outside.\\n What a mess... Ah, that reminds me...\\n There's a child of Seidon in the pond.\\n{1E}Seidon is an animal that lives in the sea.\\n Its child, because the sea got polluted,\\n swam up the river and fled to town.\\n{1E}But the river got polluted too, so\\n we all made a pond for it\\n and put it in there.\\n{1E}That child of Seidon...\\n I wonder if Brakeel did\\n anything to it? I'm worried..."
+  },
+  {
+   "unit_id": "u_b649cbbe22ad",
+   "class": "dialogue",
+   "jp": "すげえ{1B}{1A}邪王をやっつけたの？\\n{1A}話に聞く{1A}モンビットの大神官か\\n{1A}それより強いんじゃないのかい{1B}",
+   "jp_show": "すげえ 邪王をやっつけたの？\\n 話に聞く モンビットの大神官か\\n それより強いんじゃないのかい",
+   "en": "Wow, you beat the Evil King?\\n You're stronger than the Monbit\\n Great Priest I heard of, eh?"
+  },
+  {
+   "unit_id": "u_317bdbfe0481",
+   "class": "dialogue",
+   "jp": "でもね…邪王たちをあやつってる\\n{1A}邪帝ギールって{1A}はんぱじゃないよ\\n{1A}もんのすごく{1A}強いんだってさ{1B}{1B}",
+   "jp_show": "でもね…邪王たちをあやつってる\\n 邪帝ギールって はんぱじゃないよ\\n もんのすごく 強いんだってさ",
+   "en": "But you know... the one controlling the Evil King and his lot,\\n Evil Emperor Gheel, is no joke.\\n They say he's incredibly strong."
+  },
+  {
+   "unit_id": "u_e04e3e556abd",
+   "class": "dialogue",
+   "jp": "さすが{1A}ほこらのじいちゃんが\\n{1A}町へ入れた人だ{1B}{1A}ありがとう\\n{1A}よく{1A}みんなを助けてくれたね{1B}\\n{1E}でもお…邪王バーブは強いらしいよ\\n{1A}ものすごい毒を{1A}持ってるそうだよ\\n{1A}だいじょうぶかなあ？",
+   "jp_show": "さすが ほこらのじいちゃんが\\n 町へ入れた人だ ありがとう\\n よく みんなを助けてくれたね \\n{1E}でもお…邪王バーブは強いらしいよ\\n ものすごい毒を 持ってるそうだよ\\n だいじょうぶかなあ？",
+   "en": "As expected of the one the old man at the shrine\\n let into town. Thank you.\\n You really saved everyone.\\n{1E}But... Evil King Baab is said to be strong.\\n They say he has a terrible poison.\\n I wonder if you'll be all right?"
+  },
+  {
+   "unit_id": "u_d04c270cc901",
+   "class": "dialogue",
+   "jp": "よく{1A}このポロッサの町に{1A}来たね\\n{1A}ほこらのじいちゃんが{1A}入れたの？\\n{1A}てことは{1A}もしかして…",
+   "jp_show": "よく このポロッサの町に 来たね\\n ほこらのじいちゃんが 入れたの？\\n てことは もしかして…",
+   "en": "So you've made it to Porossa town.\\n Did the old man at the shrine let you in?\\n That means, maybe..."
+  },
+  {
+   "unit_id": "u_ed5bbcf11b09",
+   "class": "dialogue",
+   "jp": "ブラキールを倒す力を\\n{1A}持ってる人ってことじゃない{1B}？\\n{1A}早く{1A}町の人を助けてあげてっ{1B}",
+   "jp_show": "ブラキールを倒す力を\\n 持ってる人ってことじゃない ？\\n 早く 町の人を助けてあげてっ",
+   "en": "Doesn't that mean you're the one\\n with the power to defeat Brakeel?\\n Hurry and save the townspeople!"
+  },
+  {
+   "unit_id": "u_13c7502045c6",
+   "class": "dialogue",
+   "jp": "でも{1A}気をつけてね{1B}\\n{1A}ブラキールのいる{1A}黒い森は\\n{1A}迷路になっているそうだから{1B}",
+   "jp_show": "でも 気をつけてね \\n ブラキールのいる 黒い森は\\n 迷路になっているそうだから",
+   "en": "But be careful.\\n The Black Forest where Brakeel is\\n is said to be a maze."
+  },
+  {
+   "unit_id": "u_371fc6dc6420",
+   "class": "dialogue",
+   "jp": "なんと言っていいか…\\n{1A}お礼のことばも{1A}ありませんじゃ{1B}\\n{1A}人びとは{1A}救われました",
+   "jp_show": "なんと言っていいか…\\n お礼のことばも ありませんじゃ \\n 人びとは 救われました",
+   "en": "What can I say...\\n I have no words of thanks.\\n The people have been saved."
+  },
+  {
+   "unit_id": "u_b5cc528d8a2d",
+   "class": "dialogue",
+   "jp": "あなた方のことは{1A}忘れませんじゃ\\n{1A}海の向こうの国ぐにでも\\n{1A}みな{1A}苦しんでると思います\\n{1E}たいへんな旅でしょうが\\n{1A}人びとのために{1A}モンビットの力を\\n{1A}おかしくだされ\\n{1E}あなたのもつ{1A}勇気と力{1A}そして\\n{1A}なによりも{1A}愛こそが{1A}ドラゴンを\\n{1A}より成長させることでしょう{1B}",
+   "jp_show": "あなた方のことは 忘れませんじゃ\\n 海の向こうの国ぐにでも\\n みな 苦しんでると思います\\n{1E}たいへんな旅でしょうが\\n 人びとのために モンビットの力を\\n おかしくだされ\\n{1E}あなたのもつ 勇気と力 そして\\n なによりも 愛こそが ドラゴンを\\n より成長させることでしょう",
+   "en": "We won't forget you.\\n I think the lands across the sea\\n are suffering too.\\n{1E}It's a hard trip, but for the\\n people's sake, lend them\\n the Monbit's power.\\n{1E}Your courage and strength, and\\n above all love, will make\\n the dragon grow more."
+  },
+  {
+   "unit_id": "u_f9601a5102c6",
+   "class": "dialogue",
+   "jp": "おお{1A}やりましたな{1B}\\n{1A}さすが{1A}＠Ｍどのは\\n{1A}モンビットの大神官どのですじゃ\\n{1E}ありがとう{1A}ございました{1B}\\n{1A}これで{1A}石像をほこらに安置すれば\\n{1A}必ず{1A}川も海もきれいになります{1B}",
+   "jp_show": "おお やりましたな \\n さすが @Mどのは\\n モンビットの大神官どのですじゃ\\n{1E}ありがとう ございました \\n これで 石像をほこらに安置すれば\\n 必ず 川も海もきれいになります",
+   "en": "Oh, you did it!\\n Worthy of @M,\\n the Monbit Great Priest.\\n{1E}Thank you.\\n Place the Stone Idol in the shrine,\\n and the rivers and sea will surely be clean."
+  },
+  {
+   "unit_id": "u_c459b580e8bd",
+   "class": "dialogue",
+   "jp": "石像を{1A}ほこらに安置すれば\\n{1A}きっと{1A}世界の川も海も\\n{1A}きれいに{1A}なりましょう{1B}{1B}",
+   "jp_show": "石像を ほこらに安置すれば\\n きっと 世界の川も海も\\n きれいに なりましょう",
+   "en": "If we place the Stone Idol in the shrine,\\n surely the rivers and seas of the world\\n will become clean."
+  },
+  {
+   "unit_id": "u_727b32033159",
+   "class": "dialogue",
+   "jp": "これは{1A}よく来てくだしゃった{1B}\\n{1A}ほこらの老人より{1A}聞きました\\n{1A}よくぞ{1A}ブラキールを{1B}",
+   "jp_show": "これは よく来てくだしゃった \\n ほこらの老人より 聞きました\\n よくぞ ブラキールを",
+   "en": "Oh, welcome, welcome.\\n I heard from the old man at the shrine.\\n So you're the one who defeated Brakeel."
+  }
+ ]
+}

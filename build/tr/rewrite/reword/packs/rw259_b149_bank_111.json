@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw259_b149_bank_111",
+ "source_batch": "b149_bank_111",
+ "scene": "bank_111",
+ "names": "オースランド = Ausland; チャクラム = Chakram; きぬのローブ = Silk Robe; やわらか粉 = Soft Powder (short: SoftPwd); トゲのムチ = Thorn Whip (short: ThornWhip); 捕われのツボ = Trapped Jar (short: Trapped); ロールック = Rolook",
+ "fingerprint": "3e6b7b8000660647",
+ "rows": [
+  {
+   "unit_id": "u_fbad25dd7f5c",
+   "class": "markerless-plain",
+   "jp": "トゲのムチ（とげのむち）\\n装備すると{1A}攻撃力が\\n·16··17·ポイントあがる",
+   "jp_show": "トゲのムチ（とげのむち）\\n装備すると 攻撃力が\\n[16][17]ポイントあがる",
+   "old_en": "Thorn Whip\\nWhen equipped, attack power\\nrises by [16][17] points",
+   "constraints": "max_slot=40",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "41",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40"
+   }
+  },
+  {
+   "unit_id": "u_3b0bde1383ec",
+   "class": "record",
+   "jp": "チャクラム（ちゃくらむ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·16··12·ポイントあがる",
+   "jp_show": "チャクラム（ちゃくらむ）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[16][12]ポイントあがる",
+   "old_en": "Chakram\\nWhen equipped, attack power rises\\nby [16][12] points against both far and near enemies",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "61",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  },
+  {
+   "unit_id": "u_13c446ef62fc",
+   "class": "dialogue",
+   "jp": "ここの薬屋は\\n{1A}しばらく{1A}お休み\\n{1A}するんだとさ",
+   "jp_show": "ここの薬屋は\\n しばらく お休み\\n するんだとさ",
+   "old_en": "The medicine shop here\\n is going to be closed\\n for a while, I hear",
+   "constraints": "max_slot=27;lines<=3",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "38",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1b01868fe933",
+   "class": "dialogue",
+   "jp": "この店の{1A}やわらか粉は\\n{1A}さすがに\\n{1A}よく効く{1A}薬だぜ\\n{1E}こいつを{1A}ちょいとぬったら\\n{1A}皮ふが{1A}ふにゃっとなってな\\n{1A}とげが{1A}ポロリと取れたよ\\n{1E}万一のために\\n{1A}あんたも{1A}ひとつ\\n{1A}持っとくと{1A}いいぜ",
+   "jp_show": "この店の やわらか粉は\\n さすがに\\n よく効く 薬だぜ\\n{1E}こいつを ちょいとぬったら\\n 皮ふが ふにゃっとなってな\\n とげが ポロリと取れたよ\\n{1E}万一のために\\n あんたも ひとつ\\n 持っとくと いいぜ",
+   "old_en": "This shop's Soft Powder is\\n a medicine that really works\\n{1E}When I smeared a little on,\\n my skin went all soft,\\n and the thorns came right off\\n{1E}Just in case,\\n you should keep\\n one on you too",
+   "constraints": "max_slot=109;lines<=9",
+   "fit": {
+    "src": "109",
+    "enc_bytes": "121",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=109;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_143686ea5df4",
+   "class": "dialogue",
+   "jp": "おっかしいなあー\\n{1A}薬屋のだんなの\\n{1A}姿が{1A}見えねんだよ\\n{1E}この店の{1A}やわらか粉は\\n{1A}とげぬきに{1A}よく効くってんで\\n{1A}買いに{1A}来たんだけどなあ",
+   "jp_show": "おっかしいなあー\\n 薬屋のだんなの\\n 姿が 見えねんだよ\\n{1E}この店の やわらか粉は\\n とげぬきに よく効くってんで\\n 買いに 来たんだけどなあ",
+   "old_en": "How strange...\\n I can't see the medicine shop's\\n owner anywhere\\n{1E}I heard this shop's Soft Powder\\n works great for pulling out thorns,\\n so I came to buy some",
+   "constraints": "max_slot=80;lines<=6",
+   "fit": {
+    "src": "80",
+    "enc_bytes": "98",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=80;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_b25edd7c0e82",
+   "class": "dialogue",
+   "jp": "わしゃ{1A}しばらく\\n{1A}薬屋は{1A}休むことにしたよ\\n{1A}\\n{1E}ずい分{1A}長い間{1A}働いてきたし\\n{1A}妙薬{1A}やわらか粉も\\n{1A}売りつくしたしな…\\n{1E}しばらく\\n{1A}のんびりしても\\n{1A}バチは{1A}あたらんだろうよ",
+   "jp_show": "わしゃ しばらく\\n 薬屋は 休むことにしたよ\\n \\n{1E}ずい分 長い間 働いてきたし\\n 妙薬 やわらか粉も\\n 売りつくしたしな…\\n{1E}しばらく\\n のんびりしても\\n バチは あたらんだろうよ",
+   "old_en": "I've decided to close\\n the medicine shop for a while\\n{1E}I've worked for a very long time,\\n and I've sold out of the wonder drug\\n Soft Powder too...\\n{1E}Taking it easy\\n for a while\\n won't bring me any bad luck",
+   "constraints": "max_slot=103;lines<=9",
+   "fit": {
+    "src": "103",
+    "enc_bytes": "132",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=103;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_55729495e2c3",
+   "class": "dialogue",
+   "jp": "ちょいと{1A}裏山へ\\n{1A}薬草を{1A}取りに行ってたもんで\\n{1A}店を{1A}るすにしてたんだ",
+   "jp_show": "ちょいと 裏山へ\\n 薬草を 取りに行ってたもんで\\n 店を るすにしてたんだ",
+   "old_en": "I'd gone up the hill behind town\\n to gather medicinal herbs,\\n so the shop was left empty",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "57",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0681647d4cb8",
+   "class": "dialogue",
+   "jp": "そいつは{1A}いいところにきたよ\\n{1A}やわらか粉は{1A}人気商品でな\\n{1A}あと{1A}ひとつしか無いんだわ",
+   "jp_show": "そいつは いいところにきたよ\\n やわらか粉は 人気商品でな\\n あと ひとつしか無いんだわ",
+   "old_en": "You've come at a good time\\n Soft Powder is a popular item,\\n and there's only one left",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "55",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  }
+ ]
+}

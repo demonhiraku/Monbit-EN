@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw293_b168_bank_120",
+ "source_batch": "b168_bank_120",
+ "scene": "bank_120",
+ "names": "カノジ = Kanoji; バニール = Banir; ベラン = Beran",
+ "fingerprint": "24acad9850720c2c",
+ "rows": [
+  {
+   "unit_id": "u_8e553333bb5d",
+   "class": "dialogue",
+   "jp": "どうだい{1B}？\\n{1A}使ってみてやろうか？\\n{1A}",
+   "jp_show": "どうだい ？\\n 使ってみてやろうか？\\n",
+   "old_en": "How about it?\\n Want to give it a try?",
+   "constraints": "max_slot=21;lines<=1",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "22",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_aeafb6fed6e2",
+   "class": "dialogue",
+   "jp": "えへへっ\\n{1A}元気になったら\\n{1A}お小使い{1A}ちょうだい{1B}{1A}それ{1B}\\n男の子は{1A}＠·10·たちに\\n薬を{1A}ふりかけた{1B}\\nパラパラ{1A}パラ{1A}パラパラ",
+   "jp_show": "えへへっ\\n 元気になったら\\n お小使い ちょうだい それ \\n男の子は @[10]たちに\\n薬を ふりかけた \\nパラパラ パラ パラパラ",
+   "old_en": "Ehehe!\\n When you're better,\\n gimme some pocket money, okay?\\nThe boys sprinkled medicine on @[10] and the others.\\nSprinkle, sprinkle, sprinkle, sprinkle.",
+   "constraints": "max_slot=72;lines<=1",
+   "fit": {
+    "src": "72",
+    "enc_bytes": "111",
+    "overflow_bytes": "39",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "11",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=72;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0919d0661fcd",
+   "class": "markerless-plain",
+   "jp": "なんと…\\n＠·10·たちは\\nブタに{1A}なってしまった{1B}\\n",
+   "jp_show": "なんと…\\n@[10]たちは\\nブタに なってしまった \\n",
+   "old_en": "Oh no...\\n@[10] and the others\\nhave turned into pigs.",
+   "constraints": "max_slot=75",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "33",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "138",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  },
+  {
+   "unit_id": "u_31040e88bad0",
+   "class": "dialogue",
+   "jp": "ものすごい薬なのに…\\n{1A}あとで{1A}絶対にこうかいするぜ\\n{1A}",
+   "jp_show": "ものすごい薬なのに…\\n あとで 絶対にこうかいするぜ\\n",
+   "old_en": "Even though it's amazing medicine...\\n I'm definitely gonna regret this later.",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "48",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1e5124be6dc7",
+   "class": "markerless-plain",
+   "jp": "ブヒィ{1A}ブー",
+   "jp_show": "ブヒィ ブー",
+   "old_en": "Oink oink!",
+   "constraints": "max_slot=6",
+   "fit": {
+    "src": "6",
+    "enc_bytes": "7",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "67",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=6"
+   }
+  },
+  {
+   "unit_id": "u_159b6c33b497",
+   "class": "markerless-plain",
+   "jp": "フッ{1A}フッ{1A}フゴ",
+   "jp_show": "フッ フッ フゴ",
+   "old_en": "Hff hff hngo.",
+   "constraints": "max_slot=8",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "11",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "85",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8"
+   }
+  },
+  {
+   "unit_id": "u_17a766155d5b",
+   "class": "markerless-plain",
+   "jp": "ブヒ{1A}ブヒッ",
+   "jp_show": "ブヒ ブヒッ",
+   "old_en": "Oink oink!",
+   "constraints": "max_slot=6",
+   "fit": {
+    "src": "6",
+    "enc_bytes": "7",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "64",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=6"
+   }
+  },
+  {
+   "unit_id": "u_8359c637e27f",
+   "class": "markerless-plain",
+   "jp": "ブブブブ{1A}ブッ",
+   "jp_show": "ブブブブ ブッ",
+   "old_en": "Grunt grunt grunt grunt!",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "21",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  }
+ ]
+}

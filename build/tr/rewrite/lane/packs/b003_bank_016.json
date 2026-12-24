@@ -1,0 +1,225 @@
+{
+ "batch_id": "b003_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_25cd801ee0bd",
+   "jp": "@[12]の毒が消えた"
+  },
+  {
+   "unit_id": "u_01884905d29c",
+   "jp": "@[12]のＭＰが@[13]回復した"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_4cab8b6f17e7",
+   "jp": "氷のテントがあらわれた"
+  },
+  {
+   "unit_id": "u_dba86e12ba18",
+   "jp": "なんと @[10]は\\n頭を打った ショックで\\nその使い方を 忘れてしまっている"
+  }
+ ],
+ "names": "邪帝ギール = Gheel; ドラゴンの卵 = Dragon Egg (short: DragonEgg); 氷のテント = Ice Tent; ミルク = Milk; 王女の耳飾り = Princess's Earring (short: Earring); タウリー = Taury; アルマ = Alma; マスーラ = Masura; メルズード = Melzod; サイマブウ = Simabu; 邪王 = Evil King; 大神官 = Great Priest",
+ "rows": [
+  {
+   "unit_id": "u_9dbc69c0d46e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "マスーラの効果が切れた",
+   "jp_show": "マスーラの効果が切れた",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_ce01b8b4470d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=44",
+   "jp": "なんと{1B}{1A}＠Ｍは\\n頭を打った{1A}ショックで\\nその魔法を{1A}忘れてしまっている",
+   "jp_show": "なんと @Mは\\n頭を打った ショックで\\nその魔法を 忘れてしまっている",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_3ea28296cd97",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "それを{1A}ここで使うことはできない",
+   "jp_show": "それを ここで使うことはできない",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_1cb58e3e8a38",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=14",
+   "jp": "＠·10·は\\n＠·11·を読んだ",
+   "jp_show": "@[10]は\\n@[11]を読んだ",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_84e3205a2726",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=14",
+   "jp": "＠·10·は\\n＠·11·を使った",
+   "jp_show": "@[10]は\\n@[11]を使った",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_450428e52a60",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "＠Ｍは\\n王女の耳飾りを\\nそっと{1A}耳に{1A}当ててみた…すると",
+   "jp_show": "@Mは\\n王女の耳飾りを\\nそっと 耳に 当ててみた…すると",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_f7620bf7fb60",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=91",
+   "jp": "＠Ｍの{1A}心の中に\\n王女の声が{1A}聞こえてきた{1B}\\n{1A}\\n",
+   "jp_show": "@Mの 心の中に\\n王女の声が 聞こえてきた \\n \\n",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_e9fb18dc2a39",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "＠Ｍさま{1B}{1A}助けてください{1B}\\n{1A}私は{1A}アルマの村の東にある島\\n{1A}そこに{1A}とらわれています…早く{1B}",
+   "jp_show": "@Mさま 助けてください \\n 私は アルマの村の東にある島\\n そこに とらわれています…早く",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_2afac91aeb0d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "＠Ｍさま{1B}\\n{1A}私は{1A}たましいとなろうとも\\n{1A}いつも{1A}あなたのそばにいますわ{1B}",
+   "jp_show": "@Mさま \\n 私は たましいとなろうとも\\n いつも あなたのそばにいますわ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_dc699f9f310a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "くすっ{1B}{1A}＠Ｍさま\\n{1A}そんなこと{1A}なさらなくても\\n{1A}私は{1A}こうして{1A}そばにいますわ{1B}",
+   "jp_show": "くすっ @Mさま\\n そんなこと なさらなくても\\n 私は こうして そばにいますわ",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_50e22c5bc3b1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=351",
+   "jp": "我がむすこ{1A}＠Ｍよ\\nそなたに{1A}平和への望みを託し\\n最後のドラゴンの卵を渡そう\\n大神官だけが{1A}ドラゴンを育て\\n友として導き{1A}その力を\\nあやつることができるのだ\\nだが{1A}ドラゴンの進化に必要な\\n·15·つの印は{1A}邪帝ギールと\\n·15·人の邪王に{1A}奪われてしまった\\n·15·つの印は{1A}·15·つの大陸を象徴し\\n邪王はそれをもって{1A}·15·つの大陸に\\n君臨していよう\\n＠Ｍよ{1A}まず·15·人の邪王を倒し\\n·15·つの印をとり戻すのだ{1B}\\n{1A}\\nそして{1A}印に示された指示に従い\\nドラゴンを進化させ{1A}その力にて\\n邪帝ギールに挑むことだ{1B}\\n頼んだぞ{1A}＠Ｍよ{1B}\\nドラゴンと共に{1A}邪帝ギールを倒し\\n世界に平和をとり戻すのだ{1B}{1B}",
+   "jp_show": "我がむすこ @Mよ\\nそなたに 平和への望みを託し\\n最後のドラゴンの卵を渡そう\\n大神官だけが ドラゴンを育て\\n友として導き その力を\\nあやつることができるのだ\\nだが ドラゴンの進化に必要な\\n[15]つの印は 邪帝ギールと\\n[15]人の邪王に 奪われてしまった\\n[15]つの印は [15]つの大陸を象徴し\\n邪王はそれをもって [15]つの大陸に\\n君臨していよう\\n@Mよ まず[15]人の邪王を倒し\\n[15]つの印をとり戻すのだ \\n \\nそして 印に示された指示に従い\\nドラゴンを進化させ その力にて\\n邪帝ギールに挑むことだ \\n頼んだぞ @Mよ \\nドラゴンと共に 邪帝ギールを倒し\\n世界に平和をとり戻すのだ",
+   "legacy_len": 595
+  },
+  {
+   "unit_id": "u_e3cda8eaeb1f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=24",
+   "jp": "＠Ｄは\\nきげんが良くなって{1A}泣きやんだ",
+   "jp_show": "@Dは\\nきげんが良くなって 泣きやんだ",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_8f7d125ec3cc",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠·12·のＨＰが{1A}＠·13·回復した",
+   "jp_show": "@[12]のＨＰが @[13]回復した",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_c94935202278",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠·12·の体から{1A}毒が消えた",
+   "jp_show": "@[12]の体から 毒が消えた",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_31d41a512c1d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "＠Ｄは{1A}まだ\\nミルクしか{1A}飲めない",
+   "jp_show": "@Dは まだ\\nミルクしか 飲めない",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_1c4535f6901c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "実のふり分けは\\nこれで{1A}いいですか？\\n{1A}",
+   "jp_show": "実のふり分けは\\nこれで いいですか？\\n",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_59417b13dc78",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=23",
+   "jp": "＠Ｄは\\nメルズードの\\n魔法をおぼえた",
+   "jp_show": "@Dは\\nメルズードの\\n魔法をおぼえた",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_04fa46515a1f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=23",
+   "jp": "＠Ｄは\\nサイマブウの\\n魔法をおぼえた",
+   "jp_show": "@Dは\\nサイマブウの\\n魔法をおぼえた",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_f5ac3b83dd1f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·11·をふり分けて\\nください",
+   "jp_show": "@[11]をふり分けて\\nください",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_f053011089a1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=89;lines<=1",
+   "jp": "隠されし{1A}扉あり\\n{1A}雨…星…太陽の順序を守りて\\n{1A}重きもの{1A}のせるべし\\n{1E}されば{1A}扉は開かれん{1B}\\n{1A}おお{1A}神よ\\n{1A}我を救いたまえ……タウリー",
+   "jp_show": "隠されし 扉あり\\n 雨…星…太陽の順序を守りて\\n 重きもの のせるべし\\n{1E}されば 扉は開かれん \\n おお 神よ\\n 我を救いたまえ……タウリー",
+   "legacy_len": 146
+  },
+  {
+   "unit_id": "u_74677a13b44b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "＠·12·のＭＰが{1A}＠·13·回復した",
+   "jp_show": "@[12]のＭＰが @[13]回復した",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_3421c1389bbe",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=12",
+   "jp": "＠·12·は{1A}復活した",
+   "jp_show": "@[12]は 復活した",
+   "legacy_len": 13
+  }
+ ]
+}

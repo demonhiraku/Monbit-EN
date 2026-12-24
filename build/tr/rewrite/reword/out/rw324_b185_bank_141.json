@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw324_b185_bank_141",
+ "fingerprint": "fe4d572e9c2bbaa1",
+ "units": {
+  "u_1b24919c6237": {
+   "old": "I believed we would surely\\nmeet someday, so I have\\nbeen waiting here like this.",
+   "new": "I believed we'd surely meet\\nsomeday, so I've waited here.",
+   "round": 1
+  },
+  "u_0b8eeb349532": {
+   "old": "Looking into @[10]'s eyes,\\nI can tell well how many\\nhardships you overcame to come.",
+   "new": "In @[10]'s eyes I can see\\nhow many hardships you\\novercame to come here.",
+   "round": 1
+  },
+  "u_e4ecff2ddd19": {
+   "old": "There is something I\\nvery much want to give\\nto @[10].",
+   "new": "There's something I\\nmust give to @[10].",
+   "round": 2
+  },
+  "u_2fa55d59e7d5": {
+   "old": "I can't believe the Monbit\\nwill just die out like this.",
+   "new": "I can't believe the Monbit\\nwould die out this way.",
+   "round": 2
+  },
+  "u_ccc2cfdb3ed3": {
+   "old": "@[10] used Psi.\\n \\nThen, strangely, letters rose\\nfrom the stone tablet.\\n \\nLife dwells once more in the\\nGreat Priest's Sword.\\nWhen its power is revived,\\ntake the Great Priest's Sword,\\nsearch the eastern desert,\\nand raise the sword.\\nTo the seeker, God's oracle\\nwill be heard.\\nThat is the Monbit's god of peace.\\nWhen you obey God's oracle,\\nthe holy temple will appear\\nupon the earth.",
+   "new": "@[10] used Psi.\\nThen, oddly, letters rose\\nfrom the stone tablet.\\nLife returns to the\\nGreat Priest's Sword.\\nWhen its power returns,\\ntake up the PriestSW,\\nsearch the eastern desert,\\nand raise it.\\nThe seeker will hear God's\\noracle.\\nThat is the Monbit god of peace.\\nObey God's oracle, and the\\nholy temple will appear\\non earth.",
+   "round": 2
+  },
+  "u_ede1df5a01b8": {
+   "old": "@[10] used Psi.\\n \\nThen, strangely, letters rose\\nfrom the stone tablet.\\n \\nThe Great Priest's Sword is the\\nsacred, mightiest sword the\\nMonbit received from God.\\nIts power is so great that it\\nwas sealed away.\\nTo regain that power, raise\\nthe sword before the Stone Idols\\nof the five continents' guardian gods.\\nBy the spirits of nature, the\\nsword will be revived.",
+   "new": "@[10] used Psi.\\n \\nOddly, letters then rose from\\nthe stone tablet.\\n \\nThe Great Priest's Sword is the\\nsacred, mightiest sword God gave\\nMonbit.\\nIts power, so great, was\\nsealed away.\\nTo regain it, raise the sword\\nbefore the Stone Idols of\\nfive continents' guardian gods.\\nNature's spirits will revive\\nthe sword.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

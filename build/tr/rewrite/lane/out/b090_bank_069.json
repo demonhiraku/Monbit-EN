@@ -1,0 +1,87 @@
+{
+ "batch_id": "b090_bank_069",
+ "ok": true,
+ "units": {
+  "u_f5fbb827a822": {
+   "faithful": "A girl with long ears? I don't know her.\\n Oh, but wait, a traveler came to the village.\\n I think they're still in the village...\\n{1E}That person might have heard something\\n on their travels.\\n You should go find them and ask.",
+   "final": "A long-eared girl? I don't know her.\\n Oh, but a traveler came to the village.\\n I think they're still here...\\n{1E}They might have heard something\\n on their travels.\\n Go find them and ask."
+  },
+  "u_055c29248715": {
+   "faithful": "I hear there's a laundry shop\\n in the town of Porossa.",
+   "final": "I hear there's a laundry shop\\n in the town of Porossa."
+  },
+  "u_ef0830c84656": {
+   "faithful": "They say it washes even dirty things\\n really well and makes them sparkling clean.",
+   "final": "They say it washes even dirty things\\n really well and makes them sparkle."
+  },
+  "u_4fe4813bf79e": {
+   "faithful": "The house next door is the village chief's house.\\n The village chief is an old woman.\\n She often says her shoulders are stiff.",
+   "final": "The house next door is the village chief's.\\n The chief is an old woman.\\n She often says her shoulders are stiff."
+  },
+  "u_a3d78c3d8077": {
+   "faithful": "Huh? Ah, yes, that's me.\\n I'm this village's chief.\\n The chief's old granny, heh heh.",
+   "final": "Huh? Ah, yes, that's me.\\n I'm this village's chief.\\n The chief's old granny, heh heh."
+  },
+  "u_cbade35b2c20": {
+   "faithful": "Huh? Oh, it's you.\\n I won't forget you rubbed my shoulders.\\n I've been waiting. I must thank you.",
+   "final": "Huh? Oh, it's you.\\n I won't forget you rubbed my shoulders.\\n I've been waiting. I must thank you."
+  },
+  "u_1a29eaadf97e": {
+   "faithful": "This pot got caught in my net.\\n It's dirty, but it's a fine shape.\\n I meant to give it to you.\\n{1E}If you can carry this pot,\\n please take it with you.",
+   "final": "This pot got caught in my net.\\n It's dirty, but it's a fine shape.\\n I meant to give it to you.\\n{1E}If you can carry this pot,\\n please take it with you."
+  },
+  "u_86526bf95058": {
+   "faithful": "It's a dirty pot, but\\n if you sell it, it'll fetch a little money.\\n Thank you so much.",
+   "final": "It's a dirty pot, but\\n if you sell it, it'll fetch a little money.\\n Thank you so much."
+  },
+  "u_9cad4e779a01": {
+   "faithful": "Huh? Oh, it's you.\\n Did you sell the dirty pot?\\n I'll never forget your kindness as long as I live.",
+   "final": "Huh? Oh, it's you.\\n Did you sell the dirty pot?\\n I'll never forget your kindness as long as I live."
+  },
+  "u_3522bc78de73": {
+   "faithful": "Huh? Who are you?\\n When you get old, your memory\\n gets terribly bad, you know.",
+   "final": "Huh? Who are you?\\n When you get old, your memory\\n gets terribly bad, you know."
+  },
+  "u_5e4293ebcf13": {
+   "faithful": "Oh, I see, I see.\\n You look like a good child,\\n but you're quite cold-hearted.",
+   "final": "Oh, I see, I see.\\n You look like a good child,\\n but you're quite cold-hearted."
+  },
+  "u_bd003e49f6d2": {
+   "faithful": "Huh? Oh, it's you.\\n I was glad you rubbed my shoulders.\\n I won't forget. I'll surely thank you.",
+   "final": "Huh? Oh, it's you.\\n I was glad you rubbed my shoulders.\\n I won't forget. I'll surely thank you."
+  },
+  "u_5813545a8cd6": {
+   "faithful": "However, @[10]'s\\n belongings are full,\\n so @[11] cannot be taken.",
+   "final": "However, @[10]'s\\n belongings are full,\\n so @[11] cannot be taken."
+  },
+  "u_6485b9b77b1c": {
+   "faithful": "Oh, I see.\\n Come get the pot again\\n when you can carry it back.",
+   "final": "Oh, I see.\\n Come get the pot again\\n when you can carry it back."
+  },
+  "u_579a8a75b90f": {
+   "faithful": "Huh? Ah, nice weather, isn't it.\\n Eh? Oh, what is it, me?\\n I'm the chief's old granny.",
+   "final": "Huh? Ah, nice weather, isn't it.\\n Eh? Oh, what is it, me?\\n I'm the chief's old granny."
+  },
+  "u_8e41d0be97e1": {
+   "faithful": "You've come to a good place.\\n How about rubbing my shoulders for me?",
+   "final": "You've come to a good place.\\n How about rubbing my shoulders for me?"
+  },
+  "u_1611d8f9b502": {
+   "faithful": "Oh, that would help a lot.\\n Then go on and rub them.",
+   "final": "Oh, that would help a lot.\\n Then go on and rub them."
+  },
+  "u_8af0eff3cb92": {
+   "faithful": "Ah, that feels good.\\n You're quite skilled, aren't you.\\n I'd like to give you something in thanks...\\n{1E}Sadly, though I'm called the chief,\\n this old granny has nothing to give.\\n Don't forget me. Come by again.",
+   "final": "Ah, that feels good.\\n You're quite skilled, aren't you.\\n I'd like to give you something in thanks...\\n{1E}Sadly, though I'm called the chief,\\n this old granny has nothing to give.\\n Don't forget me. Come by again."
+  },
+  "u_ab9b5cc9e885": {
+   "faithful": "How nice, being able to travel...\\n I hope the world becomes peaceful\\n so we can travel freely too.",
+   "final": "How nice, being able to travel...\\n I hope the world becomes peaceful\\n so we can travel freely too."
+  },
+  "u_2db1cfa079df": {
+   "faithful": "Hello. You're a traveler too, aren't you.\\n A traveler came the other day as well.\\n Today they're out walking outside the village.",
+   "final": "Hello. You're a traveler too, aren't you.\\n A traveler came the other day as well.\\n Today they're out walking outside the village."
+  }
+ },
+ "bad": {}
+}

@@ -1,0 +1,147 @@
+1	Banger took a fighting stance!	OK
+2	Sheeramic took a fighting stance.	OK
+3	Satrimes took a fighting stance.	OK
+4	Icebak took a fighting stance.	OK
+5	You... you despicable guy, I will show you my true power!	OK
+6	From now on, think of it as the real match!	OK
+7	Kupi! Kupipipi Wait! Wait for me—! Ah, you are... not a person of the Monbit tribe? Ho, in that case, you are not an opponent I can win against... I am sorry for what I did. Please forgive me!	OK
+8	Such a request... Please forgive me.	WRONG	high	Our English changes 'request' to 'cruel'.	Such a request... Please forgive me!
+9	Sheeramic is suffering a deep wound!	OK
+10	Why, where do you all have such power! What on earth... the heart that tries to save people, the heart that loves comrades, this heart... such power... You, you! I am the Knight of the Demon Sea, Sheeramic!	MISSING	high	Our English omits 'the heart' (心が) as the subject of the final clause, making it sound like the 'heart' itself has power rather than the heart *having* such power. It also omits the specific title 'Knight of the Demon Sea' and the name 'Sheeramic' from the final line.	Wh-why... Where did you get such power? What is... A heart that saves people, a heart that loves comrades... this heart has such power... Curse you, curse you! I am Sheeramic, Knight of the Demon Sea!
+11	@M forgave Pterad.	OK
+12	Defeated Ape.	OK
+13	Spider! Spiderrr! This... like this... Spider... stupid... I defeated the Spider!	OK
+14	Kyaaa! …………… Ugh uuuu O…you guys, like this……! Ku-ku…en…vy…! Defeated Evil King Bing!	MISSING	high	Our English removes the word 'envy' (くやしい) and the specific mention of 'Defeated Evil King Bing' (邪王ビングを 倒した!).	Gyaaah! ............ Ugh... uuuugh! Y-you lot... like this...! Envy...! Defeated Evil King Bing!
+15	How disgusting... Lord Onada also, with this... defeated Onada!	WRONG	high	Our English changes 'How disgusting' to 'D-damn you'. It also changes 'with this' to 'N-now'. The reference translation 'defeated Onada' is slightly ambiguous, but the Japanese 'オンアダを 倒した' clearly means 'defeated Onada'.	Disgusting... Lord Onada too... With this... Onada is defeated!
+16	Defeated BlkDrg	OK
+17	Defeated Pterad.	OK
+18	Defeated Banger.	OK
+19	Defeated Sheeramic.	OK
+20	Defeated Satrimes.	OK
+21	At that time, the voices of the souls could be heard in @M's head!	WRONG	high	Our English changes 'in @M's head' to 'reached @M's ears'.	Then the voices of the souls echoed in @M's head!
+22	Thank you! Thanks to you, we can go to the true heaven!	OK
+23	Bafufufufu... It was a pity, wasn't it! Bafufufufufu... You should wander the world of nightmares that never wakes up!	WRONG	high	Our English says 'where you always wake up', but the Japanese says '覚めることのない' (that never wakes up/never ends). The reference translation is correct; our English conveys the opposite meaning.	Bahahahaha... Too bad for you. Bahahahaha... Roam forever in a nightmare that never ends!
+24	Evil King Buul! The revenge was taken by Kugutuba!	OK
+25	Kupiii! Did you realize my true strength!	OK
+26	Bafufufufu... That was unfortunate, wasn't it! Bafufufufufu...	OK
+27	Satrimes's truth was exposed!	OK
+28	Tahiguzotahiguzotahiguzobemozearozopegu Evil Emperor Gheel took a battle stance.	OK
+29	Icebak took a battle stance! Icebak's preemptive attack	OK
+30	Gwaa! Nuu... Against you all, this Gheel... must transform... Umumu, it cannot be helped! Behold! My form! Know it well, my hidden power!	OK
+31	Uoooooh! This is the power of the Demon Star Gheel. I have reached the ultimate peak! Those who oppose me, I shall crush them into dust!	MISSING	high	Our English uses 'Comet' instead of 'Demon Star'. The final sentence ('Those who oppose me, I shall crush them into dust!') is completely missing.	Uwooooh! This is the power of Demon Star Gheel! I have reached the pinnacle of strength! I shall crush all who oppose me!
+32	Mugh... No, my power... The evil power received from the Demon Star Gheel... Muuuu... Guh... It can't be helped, you all escaped with your lives! Let the play end here. Fuhahahaha...	WRONG	high	Our English uses 'Comet' instead of 'Demon Star'. 'No help for it' is a slightly different phrasing for 'It can't be helped'. 'Spared your lives' vs 'escaped with your lives'.	Mm... no. My power... The evil power I got from Demon Star Gheel... Mmmh... Guh... It can't be helped. You lot escaped with your lives! Let the game end here. Fuhahahaha...
+33	Fuhahahaha... Foolish, Monbit race! Whether you bring a dragon, before me, in the end, it is equal to nothing. Know that there is no one in this world who can obstruct me! Fuhaha... Fuhahahaha!	OK
+34	@[10] used a thought wave.	OK
+35	However, @[10] has a full inventory and cannot take @[11].	OK
+36	@[10] obtained @[11].	OK
+37	@[10] used nenha! From the tree of life that grew in the desert, [he/she] felt a gentle wave. The power to live welled up!	WRONG	high	Our English changes 'felt a gentle wave' to 'A gentle wave came'. The Japanese indicates @[10] was the one feeling the wave, whereas our English makes the wave the subject of the action.	@[10] used Psi. [He/She] felt a gentle wave from the Tree of Life in the desert. The power to live welled up!
+38	Have you ever heard the story that there is a very wonderful town on some island in the sea? I somehow cannot believe it. At this time when the whole world is suffering terribly for the sake of Gheel, I cannot think that such a dreamlike place exists. I told my friend too. But my friend departed. And it has been like that ever since. Hey you, you are traveling, right? In that case, I will give you this Truth Orb. It is a treasure passed down through my family for generations. It is an orb that dispels illusions and reveals the truth. If there were a town of rumors, it would surely reveal its true identity. Now, take the Truth Orb with you!	WRONG	high	The reference says 'I somehow cannot believe it' (オレは どうも信用できない), but our English says 'I can trust it.' The reference says the friend 'departed' (旅立ってしまった), but our English says 'went traveling' (旅をしてしまった). The reference says 'And it has been like that ever since' (そして それっきりなんだよ), but our English says 'and that's all I heard.'	Heard of a wondrous town on an island somewhere at sea? I can't believe it. With the world suffering from Gheel now, I doubt a dreamlike place like that exists. I told my friend, but they're gone now. You're traveling, right? So take this Truth Orb. It's an heirloom passed down in my family for generations. It dispels illusions and reveals truth. If the rumored town exists, it must expose its identity. Now take the Truth Orb.
+39	That cannot be used here.	OK
+40	@[10]'s attack	OK
+41	@[10]'s consecutive attack	OK
+42	The evil one's preemptive attack	OK
+43	@[11] quickly dodged.	OK
+44	@[10] fled.	OK
+45	@[10] used @[11].	OK
+46	@[10] used @[11]'s magic.	OK
+47	It had no effect on @[11].	OK
+48	The effect that was falling on @[11] disappeared.	OK
+49	@M was defeated in the battle.	OK
+50	Defeated @[11]	OK
+51	@M won the battle! Obtained @[11]G	OK
+52	Accumulated @[12] points of experience.	OK
+53	@[11]'s level became @[12]	OK
+54	HP became @[11]! MP became @[12]!	OK
+55	Attack power became @[11]! Defense power became @[12]	OK
+56	Learned @[11]'s magic.	OK
+57	Sucked away the HP of @[11].	OK
+58	Sucked away @[11]'s MP.	OK
+59	@[10] became able to attack.	OK
+60	@[11] was blocked from attacking.	OK
+61	@[10] became able to use magic.	OK
+62	@[11] was sealed from magic.	WRONG	high	The reference says @[11] was sealed *from* magic (prevented from using it), while our English says @[11]'s magic was sealed (the magic itself was locked away). The Japanese '魔法を ふうじられた' is slightly ambiguous but usually implies the former (the person was sealed/restricted from using magic).	@[11] was sealed from magic.
+63	@[10] became able to move.	OK
+64	@[11] was deprived of movement.	OK
+65	@[10]'s @[11] rose.	OK
+66	@[10]'s @[11] fell.	OK
+67	@[10]'s @[11] returned	OK
+68	@[11]'s eyes were dazzled.	WRONG	high	The reference uses 'dazzled' (implying brightness or being overwhelmed by light/glory), while our English uses 'went dark' (implying loss of consciousness, blindness, or literal darkness).	@[11]'s eyes dazzled
+69	@[10] is in a state of physical distress.	WRONG	high	The reference specifies 'physical distress,' while our English uses 'bracing.' The Japanese '身がまえている' (mi ga maete iru) specifically describes a physical reaction of recoiling, flinching, or cringing due to pain or fear, which 'bracing' (preparing for impact) does not fully capture.	@[10] is flinching
+70	@[10] can do nothing.	OK
+71	@[10] called the companions.	OK
+72	@[10] spat out formic acid.	MISSING	low	Our English replaces 'formic acid' with 'acid'.	@[10] spat formic acid
+73	@[10] self-destructed.	OK
+74	@[11] was poisoned.	OK
+75	@[10] spat out poison.	OK
+76	@[10] threw mud.	OK
+77	@[10] cast fire.	OK
+78	@[10] spat out paralyzing poison.	WRONG	high	Our English uses 'numbing' instead of 'paralyzing'.	@[10] spat paralyzing poison
+79	@[10] coiled around.	OK
+80	@[10] was covered over.	WRONG	high	The reference uses 'covered over' (suggesting a layer or shroud), while our English uses 'pinned down' (suggesting physical weight or immobilization).	@[10] was covered
+81	@[10] threw a fire ball.	OK
+82	@[10] body-slammed.	WRONG	high	Our English uses 'rammed in' (implying moving into a space) while the Japanese '体当たり' (karadatari) specifically refers to a body slam or tackling action. The reference 'body-slammed' is more accurate to the Japanese.	@[10] body-slammed
+83	@[10] fired a crossbow.	WRONG	high	Our English uses 'bogan' instead of 'crossbow'.	@[10] fired a crossbow
+84	@[10] threw a bomb.	OK
+85	@[10] threw ice.	OK
+86	@[10]'s confusion was cured.	OK
+87	@[11]'s head was confused.	OK
+88	@[10] caused a blizzard.	OK
+89	@[10] split.	OK
+90	@[11] entered into fusion.	OK
+91	@[10]'s @[12]-stage attack	OK
+92	@[10] fell into sleep.	OK
+93	The Wood Doll received an attack of evil.	OK
+94	@[11] was cursed.	OK
+95	@[10] is having their attack sealed.	OK
+96	@[10] is being sealed from magic.	OK
+97	@[10] is being sealed from action.	OK
+98	@[11] appeared	OK
+99	However, the comrades did not come.	WRONG	high	Our English replaces 'the comrades' with 'no one'.	But the comrades didn't come.
+100	@[10] moved to @[11]	OK
+101	@[11]'s attack	OK
+102	@[10]'s @[11] attack	OK
+103	@D shouted loudly.	OK
+104	@D licked @[11]	OK
+105	@D protected @[11].	OK
+106	@[11]'s poison has disappeared.	OK
+107	@[11] blocked @[10]'s attack.	OK
+108	@[10] blocked @[11]'s magic.	OK
+109	@[11] reflected @[10]'s attack.	OK
+110	@[10] reflected @[11]'s magic.	OK
+111	@[10] is confused.	OK
+112	@[11] was sent to the other side of the sky.	OK
+113	@M was sent to the other side of the sky.	OK
+114	It cannot be helped. Let us wait for someone else, even a traveler, to pass. I am very sorry...	OK
+115	Tohohoh, I'm in a bit of a predicament! The wagon's wheel got stuck in a rut and it won't move anymore. I'm sorry, but could you give me a little bit of your strength?	OK
+116	That guy is helpful! Then, could you please push him up a little bit from behind?	WRONG	low	Our English uses 'it' instead of 'him' (そいつ).	Could you push him up from behind a little?
+117	Eh! Ah, no... hahaha, kech, you are quite cold. I will wait for other people to pass!	WRONG	high	Our English changes 'you are quite cold' (referring to the person's behavior/attitude) to 'it's pretty cold' (referring to the temperature). It also removes the final sentence 'I will wait for other people to pass!'	Eh? Ah, no... haha. You're pretty cold. I'll wait for others to pass!
+118	The cart moved!	OK
+119	Uhyaa, it moved! Thanks to you, I was saved! Thank you very much! I am one who lives in Alma's village. If you ever have the chance to come to the village, please do come visit! I am sorry, but I must hurry ahead... I was really saved. Please definitely come to the village!	OK
+120	HP became @[11]! MP became @[12]	OK
+121	@[10]'s confusion has been cured!	OK
+122	@[10] used a thought wave!	OK
+123	@[10] read the letters of the signpost!	OK
+124	@[10] struck the Ice Bomber into the iceberg! Then...	OK
+125	The iceberg shattered! The road leading to the inland was opened.	OK
+126	What a find, [11]!	OK
+127	@[10] put @[11] into @[12]'s tool bag.	OK
+128	@[12] obtained @[11].	OK
+129	By my father's command, I have hidden my form, become a shadow, and have been watching over you while testing my strength.	WRONG	high	Our English changes 'father' to 'brother'. It changes 'testing my strength' to 'tested your strength' (changing who is being tested). It changes 'watching over you' to 'watched you in shadow'.	By my father's command, I hid in the shadows to watch over you and test my strength.
+130	@[10] reflected @[11]'s magic!	OK
+131	@M used a psychic wave.	OK
+132	@M used @[11]	OK
+133	Got it!	OK
+134	@[10] is in a state of fear!	OK
+135	However @Q is dead.	OK
+136	@S used a thought wave! @S read the characters on the signpost!	OK
+137	Avalanche warning! Do not shout! —Elpa's Village, Village Chief—	NAME	low	Our English changes 'Village Chief' to 'Village Mayor'.	Beware of avalanches! Do not shout! —Elpa Village, Village Chief—
+138	@M received @[11] points of damage.	OK
+139	@Q received @[11] points of damage.	OK
+140	@D received @[11] points of damage.	OK
+141	Yahoo! Yahooi!	OK
+142	It's me! Onada-dei!	OK
+143	What a find, [11].	WRONG	high	Our English changes the sentence from an exclamation about the discovery of @[11] into a direct statement telling the player they found it. The reference treats @[11] as a person being addressed (vocative), whereas the Japanese treats @[11] as the object found.	Look, you found @[11]!
+144	Welcome to Torpono's town! To the east, there is Riska's village, which is famous for Burst Shrooms.	WRONG	high	Our English says 'west' while the Japanese says 'east' (東). Our English uses 'Torpono Town' and 'Riska Village' instead of 'Torpono's town' and 'Riska's village'.	Welcome to Torpono Town. To the east is Riska Village, famous for Burst Shrooms.
+145	@M won the battle! Obtained @[11]G!	OK
+146	What a find, @[11].	WRONG	high	The reference treats @[11] as the object found (the 'find'), whereas our English implies that 'it' (an unspecified subject) found @[11]. The reference is an exclamation of discovery; our English is a statement of action.	What a find, @[11]!
+147	@[10] obtained @[11]!	OK

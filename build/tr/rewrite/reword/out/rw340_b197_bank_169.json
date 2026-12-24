@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw340_b197_bank_169",
+ "fingerprint": "754b5ee5d20a31f7",
+ "units": {
+  "u_13130a062342": {
+   "old": "Wh... my!\\n That is the Aurora Mirror, isn't it.\\n \\n{1E}I do not\\n like the radiance of that mirror.\\n Now, please throw it away...",
+   "new": "Wh... my!\\n That's the Aurora Mirror, isn't it.\\n \\n{1E}I don't\\n like that mirror's glow.\\n Now, please throw it away...",
+   "round": 1
+  },
+  "u_952f6675b2c6": {
+   "old": "That's right. To think I, Evil King Bing,\\n would defy Lord Gheel...\\n You are fools.",
+   "new": "That's right. Trying to defy\\nme, Evil King Bing, and\\nLord Gheel... You fools.",
+   "round": "polish"
+  },
+  "u_1fcf7b2f8b8a": {
+   "old": "In an instant, the Aurora Mirror gave off its radiance\\nand blocked\\nBing's red light.\\n",
+   "new": "The Aurora Mirror shone at once\\nand stopped Bing's red light.\\n",
+   "round": 2
+  },
+  "u_477ca2b7a078": {
+   "old": "If you thought I'd go easy on you\\n because I'm a woman,\\n you're greatly mistaken. Ho ho ho ho ho...",
+   "new": "Think I'd go easy on you\\n since I'm a woman?\\n You're wrong. Ho ho ho ho ho...",
+   "round": 2
+  },
+  "u_f961df688426": {
+   "old": "I'll ask once more.\\n Throw away the Aurora Mirror\\n and work as my subordinate.",
+   "new": "I ask again.\\n Throw away the Aurora Mirror\\n and work as my subordinate.",
+   "round": 2
+  },
+  "u_65bc81e9fc15": {
+   "old": "The men of Reims village are clever.\\n Unlike you,\\n they didn't go and lose their lives.",
+   "new": "Reims village's men are wise.\\n Unlike you,\\n they didn't lose their lives.",
+   "round": 2
+  },
+  "u_01d30da4a696": {
+   "old": "In an instant, the Aurora Mirror shone white\\nand blocked\\nBing's red light.\\n",
+   "new": "The Aurora Mirror shone white\\nblocking\\nBing's red light.\\n",
+   "round": 2
+  },
+  "u_20a6dcb5b6cd": {
+   "old": "Bing shot red light from those eyes\\nand pierced the eyes of @[10] and the others.",
+   "new": "Bing's eyes shot red light\\nat @[10]'s and their eyes.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

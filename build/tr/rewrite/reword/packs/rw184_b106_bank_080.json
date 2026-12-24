@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw184_b106_bank_080",
+ "source_batch": "b106_bank_080",
+ "scene": "bank_080",
+ "names": "オースランド = Ausland; 邪帝ギール = Gheel; やわらか粉 = Soft Powder (short: SoftPwd); 石男のロック = Rock",
+ "fingerprint": "37635e2903899068",
+ "rows": [
+  {
+   "unit_id": "u_b38dc276faeb",
+   "class": "dialogue",
+   "jp": "で{1A}どうだったい？\\n{1A}\\n{1A}\\n{1E}えーっ{1B}{1B}{1A}あったのか{1B}{1B}\\n{1A}た{1A}助かった{1B}{1B}\\n{1A}\\n{1E}さ{1A}早く早く早く\\n{1A}とげを{1A}ぬいてくれよぉー{1B}\\n{1A}薬を{1A}使ってくれよぉー{1B}",
+   "jp_show": "で どうだったい？\\n \\n \\n{1E}えーっ あったのか \\n た 助かった \\n \\n{1E}さ 早く早く早く\\n とげを ぬいてくれよぉー \\n 薬を 使ってくれよぉー",
+   "old_en": "So, how'd it go?\\n \\n \\n{1E}Whoa, you found one?\\n Th-thanks, you saved me!\\n \\n{1E}Come on, hurry, hurry, hurry!\\n Pull the thorn out for me!\\n Use the medicine on me!",
+   "constraints": "max_slot=85;lines<=1",
+   "fit": {
+    "src": "85",
+    "enc_bytes": "97",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=85;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3d17dbdb5ee9",
+   "class": "dialogue",
+   "jp": "さあ{1A}これで\\n{1A}オースランドへ{1A}ぬけ",
+   "jp_show": "さあ これで\\n オースランドへ ぬけ",
+   "old_en": "There, now you can\\npass through to Ausland",
+   "constraints": "max_slot=18;lines<=3",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "25",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0d407696d8cf",
+   "class": "dialogue",
+   "jp": "でもよ{1A}オースランドには\\n{1A}邪帝ギールの{1A}居城があるとか\\n{1A}できれば{1A}行ってほしかねえが…\\n{1E}おまえさんは\\n{1A}知恵も勇気も{1A}人一倍だ\\n{1A}その力で{1A}がんばってくれよ{1B}\\n{1E}おいら{1A}おかげで\\n{1A}最高の旅ができて\\n{1A}楽しかったぜ{1B}{1B}{1A}ううう…\\n{1E}うう…{1A}おっと{1A}いけねえや\\n{1A}目から{1A}水が出てきちまったい\\n{1A}へへへ…じゃあな{1B}\\n{1E}あばよ{1B}\\n{1A}無事を{1A}祈ってるぜ{1B}\\n{1A}\\n{1E}たまには{1A}おらを\\n{1A}岩男のロックを\\n{1A}思い出してくれよ{1B}\\n{1E}じゃあ…{1A}先に行くぜっ{1B}\\n{1A}あばよ{1B}{1B}\\n{1A}",
+   "jp_show": "でもよ オースランドには\\n 邪帝ギールの 居城があるとか\\n できれば 行ってほしかねえが…\\n{1E}おまえさんは\\n 知恵も勇気も 人一倍だ\\n その力で がんばってくれよ \\n{1E}おいら おかげで\\n 最高の旅ができて\\n 楽しかったぜ ううう…\\n{1E}うう… おっと いけねえや\\n 目から 水が出てきちまったい\\n へへへ…じゃあな \\n{1E}あばよ \\n 無事を 祈ってるぜ \\n \\n{1E}たまには おらを\\n 岩男のロックを\\n 思い出してくれよ \\n{1E}じゃあ… 先に行くぜっ \\n あばよ \\n",
+   "old_en": "But you know, they say Ausland has\\nEvil Emperor Gheel's castle.\\nIf you can help it, I'd rather you didn't go...\\n{1E}You've got twice the wisdom\\nand courage of anyone else.\\nUse that strength and do your best!\\n{1E}Thanks to you, I got to have\\nthe best trip ever.\\nIt was so much fun, boo hoo...\\n{1E}Sniff... Whoa, oops, my bad.\\nWater's coming out of my eyes.\\nHeh heh... See ya.\\n{1E}So long!\\nI'll be praying for your safety.\\n \\n{1E}Now and then, remember me,\\nremember Rock.\\n{1E}Well then... I'll go on ahead!\\nSo long!",
+   "constraints": "max_slot=266;lines<=1",
+   "fit": {
+    "src": "266",
+    "enc_bytes": "333",
+    "overflow_bytes": "67",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "23",
+    "pages": "11",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=266;jp_lines=1"
+   }
+  }
+ ]
+}

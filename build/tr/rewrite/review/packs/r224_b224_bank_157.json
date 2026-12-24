@@ -1,0 +1,132 @@
+{
+ "batch_id": "r224_b224_bank_157",
+ "names": "邪王バーブ = Baab; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; オンアダ = Onada; 邪王レッダ = Redda; セイドン = Seidon; 邪王 = Evil King",
+ "rows": [
+  {
+   "unit_id": "u_db7fd29f56fc",
+   "class": "record",
+   "jp": "＠·10·は{1A}攻撃が\\nできるようになった{1B}",
+   "jp_show": "@[10]は 攻撃が\\nできるようになった",
+   "en": "@[10] can\\nattack now."
+  },
+  {
+   "unit_id": "u_71690fd38a5a",
+   "class": "dialogue",
+   "jp": "へへへ{1A}どーも{1A}ブールさま\\n{1A}ごきげんうるわしゅう\\n{1A}オンアダで{1A}ございます",
+   "jp_show": "へへへ どーも ブールさま\\n ごきげんうるわしゅう\\n オンアダで ございます",
+   "en": "Heh heh heh, thank you kindly.\\nIt's Onada, at your service,\\nin fine spirits as ever, Lord Buul."
+  },
+  {
+   "unit_id": "u_5b2bfe361743",
+   "class": "dialogue",
+   "jp": "オンアダか{1A}あいかわらず\\n{1A}調子のよい{1A}ツラをしとるの\\n{1A}フフフフ{1A}ところで…",
+   "jp_show": "オンアダか あいかわらず\\n 調子のよい ツラをしとるの\\n フフフフ ところで…",
+   "en": "Onada, is it? Still wearing that\\nsame smug face, I see.\\nHeh heh heh heh. By the way..."
+  },
+  {
+   "unit_id": "u_8abf0dcfdde9",
+   "class": "dialogue",
+   "jp": "オンアダよ{1A}あやつらを\\n{1A}セイドンの{1A}えじきには\\n{1A}できんようだったな",
+   "jp_show": "オンアダよ あやつらを\\n セイドンの えじきには\\n できんようだったな",
+   "en": "Onada, it seems you couldn't\\nmake those fellows into\\nprey for Seidon."
+  },
+  {
+   "unit_id": "u_ec604b8902be",
+   "class": "dialogue",
+   "jp": "フフフ{1A}まあ{1A}よいわ\\n{1A}我が{1A}氷の城へ入ったからには\\n{1A}あやつらの{1A}運命は決ったも同然",
+   "jp_show": "フフフ まあ よいわ\\n 我が 氷の城へ入ったからには\\n あやつらの 運命は決ったも同然",
+   "en": "Heh heh heh, well, never mind.\\nNow that they've entered my castle of ice,\\ntheir fate is as good as decided."
+  },
+  {
+   "unit_id": "u_a8d576e4de9b",
+   "class": "dialogue",
+   "jp": "氷に固めて\\n{1A}海へでも{1A}放り込んでやるわ\\n{1A}フフフフフ",
+   "jp_show": "氷に固めて\\n 海へでも 放り込んでやるわ\\n フフフフフ",
+   "en": "I'll freeze them solid in ice\\nand toss them into the sea.\\nHeh heh heh heh heh."
+  },
+  {
+   "unit_id": "u_544126c89782",
+   "class": "dialogue",
+   "jp": "オンアダよ\\n{1A}あとは{1A}この邪王ブールに\\n{1A}まかせてもらおう",
+   "jp_show": "オンアダよ\\n あとは この邪王ブールに\\n まかせてもらおう",
+   "en": "Onada, leave the rest\\nto me, Evil King Buul."
+  },
+  {
+   "unit_id": "u_28220ca6dfb3",
+   "class": "dialogue",
+   "jp": "それ{1B}\\n{1A}これは{1A}ほうびよ\\n{1A}取っておけ{1B}",
+   "jp_show": "それ \\n これは ほうびよ\\n 取っておけ",
+   "en": "Here, this is your reward.\\nTake it."
+  },
+  {
+   "unit_id": "u_85bc8b4bd33c",
+   "class": "dialogue",
+   "jp": "えっへへへ{1B}\\n{1A}こりゃどうも{1A}邪王ブールさま\\n{1A}ところで{1A}せんえつながら…",
+   "jp_show": "えっへへへ \\n こりゃどうも 邪王ブールさま\\n ところで せんえつながら…",
+   "en": "Heh heh heh, thank you kindly,\\nEvil King Buul. By the way,\\nif I may be so bold..."
+  },
+  {
+   "unit_id": "u_688d52c4ab0e",
+   "class": "dialogue",
+   "jp": "あやつら{1A}なかなかどうして\\n{1A}ゆだんは{1A}できませんぜ\\n{1A}",
+   "jp_show": "あやつら なかなかどうして\\n ゆだんは できませんぜ\\n",
+   "en": "Those fellows are quite something.\\nWe can't let our guard down."
+  },
+  {
+   "unit_id": "u_2494e84f9dd6",
+   "class": "dialogue",
+   "jp": "なにしろ{1A}エローさまやレッダさま\\n{1A}それに{1A}バーブさままで…\\n{1A}",
+   "jp_show": "なにしろ エローさまやレッダさま\\n それに バーブさままで…\\n",
+   "en": "After all, Lord Ero and Lord Redda,\\nand even Lord Baab..."
+  },
+  {
+   "unit_id": "u_39ff4b8878db",
+   "class": "dialogue",
+   "jp": "フフフ…{1A}オンアダよ\\n{1A}私は{1A}あの者たちが邪王とは\\n{1A}とても{1A}恥かしいぞ",
+   "jp_show": "フフフ… オンアダよ\\n 私は あの者たちが邪王とは\\n とても 恥かしいぞ",
+   "en": "Heh heh heh... Onada, it's utterly\\nshameful that those fellows\\nare called Evil Kings."
+  },
+  {
+   "unit_id": "u_530acf271738",
+   "class": "dialogue",
+   "jp": "私こそは\\n{1A}邪帝ギールさまの{1A}信頼厚き\\n{1A}邪王の中の邪王よ{1B}",
+   "jp_show": "私こそは\\n 邪帝ギールさまの 信頼厚き\\n 邪王の中の邪王よ",
+   "en": "I am the one deeply trusted\\nby Evil Emperor Gheel,\\nthe Evil King among Evil Kings."
+  },
+  {
+   "unit_id": "u_c5d7dd8109e0",
+   "class": "dialogue",
+   "jp": "フフフ{1A}まあ{1A}見ておるがよい\\n{1A}部下も{1A}待ちぶせさせておるのでな\\n{1A}あやつらの旅も{1A}これまでよ",
+   "jp_show": "フフフ まあ 見ておるがよい\\n 部下も 待ちぶせさせておるのでな\\n あやつらの旅も これまでよ",
+   "en": "Heh heh heh, well, just watch.\\nI have my men lying in wait too.\\nTheir journey ends here."
+  },
+  {
+   "unit_id": "u_1a5b8f692da7",
+   "class": "dialogue",
+   "jp": "ブールさま{1A}頼みましたぜ\\n{1A}邪帝ギールさまも{1A}楽しみにして\\n{1A}いらっしゃいますからね",
+   "jp_show": "ブールさま 頼みましたぜ\\n 邪帝ギールさまも 楽しみにして\\n いらっしゃいますからね",
+   "en": "Lord Buul, I'm counting on you.\\nEvil Emperor Gheel is looking\\nforward to it as well."
+  },
+  {
+   "unit_id": "u_32c733baf351",
+   "class": "dialogue",
+   "jp": "では{1A}ブールさま\\n{1A}あっしは{1A}これにて…\\n{1A}",
+   "jp_show": "では ブールさま\\n あっしは これにて…\\n",
+   "en": "Well then, Lord Buul,\\nI shall take my leave..."
+  },
+  {
+   "unit_id": "u_b26959afc2f2",
+   "class": "dialogue",
+   "jp": "オンアダよ\\n{1A}城の床は{1A}すべりやすいのでな\\n{1A}気をつけろよ{1A}フフフ…",
+   "jp_show": "オンアダよ\\n 城の床は すべりやすいのでな\\n 気をつけろよ フフフ…",
+   "en": "Onada, the castle floor is slippery,\\nso watch your step. Heh heh heh..."
+  },
+  {
+   "unit_id": "u_57307a8230a5",
+   "class": "dialogue",
+   "jp": "へへへっ{1A}ブールさま\\n{1A}まさか{1A}すべって落ちたりは\\n{1A}しませんや…{1A}では{1A}よろしく{1B}",
+   "jp_show": "へへへっ ブールさま\\n まさか すべって落ちたりは\\n しませんや… では よろしく",
+   "en": "Heh heh heh, Lord Buul, surely\\nyou won't slip and fall...\\nWell then, I leave it to you."
+  }
+ ]
+}

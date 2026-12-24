@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw146_b086_bank_067",
+ "fingerprint": "eae251582bfaa06f",
+ "units": {
+  "u_33159cff33b1": {
+   "old": "Yes, yes, that's right...\\nWhen I went east to Tomus's village,\\nI saw a girl with long ears.",
+   "new": "Yes, that's right...\\nWhen I went east to Tomus's village,\\nI saw a girl with long ears.",
+   "round": 1
+  },
+  "u_380a9bdeeada": {
+   "old": "Don't ever do that again.\\nEveryone was worried about you.\\nBe careful on your journey.",
+   "new": "Never do that again.\\nWe all worried about you.\\nBe careful on your journey.",
+   "round": 1
+  },
+  "u_9ed839c38783": {
+   "old": "A magic ring that moves you instantly",
+   "new": "A magic ring for instant travel",
+   "round": 1
+  },
+  "u_a956706cba77": {
+   "old": "Iron Sword\\nWhen equipped, attack power\\nrises by [14][13] points.",
+   "new": "Iron Sword\\nEquipped, attack power\\nrises by [14][13] points.",
+   "round": 1
+  },
+  "u_f57a923a8479": {
+   "old": "Iron Armor\\nWhen equipped, defense power\\nrises by [14][15] points.",
+   "new": "Iron Armor\\nEquipped, defense power\\nrises by [14][15] points.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw291_b167_bank_120",
+ "fingerprint": "d8c2be51fea7f1e0",
+ "units": {
+  "u_e6755e8249f7": {
+   "old": "I'm so happy!\\n I can go outside!",
+   "new": "So glad!\\n I can go out now!",
+   "round": 1
+  },
+  "u_8f154d491927": {
+   "old": "They say Banir Town\\n has come to be called\\n @M's Town. \\n{1E}A town named after someone...\\n He must be an amazing person. \\n \\n{1E}Maybe he'll even\\n save the world. \\n I wonder what kind of person @M is.",
+   "new": "They say Banir Town\\n is now called\\n @M's Town. \\n{1E}A town named after someone...\\n He must be amazing. \\n \\n{1E}Maybe he'll even\\n save the world. \\n I wonder what @M is like.",
+   "round": 1
+  },
+  "u_14892124e1f6": {
+   "old": "You can't believe that the pigs here\\n were the evil ones, can you?",
+   "new": "Hard to believe the pigs here\\n were the evil ones, isn't it?",
+   "round": 1
+  },
+  "u_301f968a41e0": {
+   "old": "I'm sorry about before. \\n I'll be a good kid, so... \\n \\n{1E}Someone useful to others... yes,\\n I'll become a great person\\n like that Monbit Great Priest. \\n{1E}So forgive me, okay? Okay? \\n \\n",
+   "new": "Sorry about before. \\n I'll be a good kid, so... \\n \\n{1E}Someone who helps others... yes,\\n I'll be a great person\\n like that Monbit Great Priest. \\n{1E}So forgive me, okay? Okay? \\n \\n",
+   "round": 2
+  },
+  "u_e32f662c56b3": {
+   "old": "It seems the world is\\n visibly getting better. \\n \\n{1E}Evil Emperor Gheel must surely\\n be in a panic too, I'd say.\\n Even so...\\n{1E}Just who is it\\n that is protecting us? \\n \\n{1E}Only that Monbit person\\n or the power of a dragon could do this...\\n I can't believe it.",
+   "new": "The world is clearly\\ngetting better, it seems.\\n{1E}Evil Emperor Gheel must surely\\nbe panicking too, I'd say.\\nEven so...\\n{1E}Who, then, is\\nprotecting us?\\n{1E}Only that Monbit person\\nor a dragon's power could do this...\\nI can't believe it.",
+   "round": 2
+  },
+  "u_51959dedd3b8": {
+   "old": "Waah! S...sorry!\\n It seems I gave the wrong medicine...\\n Wh-what do I do? I'm flustered...",
+   "new": "Waah! S...sorry!\\n I gave the wrong drug...\\n What now? I'm panicked...",
+   "round": 2
+  },
+  "u_5fd7597d5d34": {
+   "old": "Hey, want me to show you something good\\n for your travel stories? \\n",
+   "new": "Yo, wanna see something nice\\n for your trip tales?",
+   "round": 2
+  },
+  "u_9f350b367281": {
+   "old": "The evil monsters that ravaged the village\\n were all turned into pigs by everyone.\\n Amazing, huh? Ahem!",
+   "new": "Village-ruining evil\\nmonsters all became pigs!\\nGreat, huh? Ahem!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

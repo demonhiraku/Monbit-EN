@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw020_b011_bank_016",
+ "source_batch": "b011_bank_016",
+ "scene": "bank_016",
+ "names": "モンビット族 = Monbit",
+ "fingerprint": "e0e40d0f0fe3ec05",
+ "rows": [
+  {
+   "unit_id": "u_04359a4a95ca",
+   "class": "markerless-plain",
+   "jp": "＠·10·（せいれいのみず）\\n邪悪なる{1A}呪いの炎を消すという\\n精霊の宿った水",
+   "jp_show": "@[10]（せいれいのみず）\\n邪悪なる 呪いの炎を消すという\\n精霊の宿った水",
+   "old_en": "@[10] (Spirit Water)\\nWater that houses a spirit and quenches the flames of an evil curse",
+   "constraints": "max_slot=47",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "57",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47"
+   }
+  },
+  {
+   "unit_id": "u_a44f5fc44baf",
+   "class": "markerless-plain",
+   "jp": "＠·10·（つぶれたなべ）\\n使い物にならなくなった{1A}古いナベ",
+   "jp_show": "@[10]（つぶれたなべ）\\n使い物にならなくなった 古いナベ",
+   "old_en": "@[10] (Dented Pot)\\nAn old pot that's no longer any use",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "37",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_081927f768c1",
+   "class": "markerless-script",
+   "jp": "＠·10·（＠·12·）\\n持っていると{1A}幸運なことに{1A}魔物が\\n寄ってくるので{1A}戦いで経験値が入る",
+   "jp_show": "@[10]（@[12]）\\n持っていると 幸運なことに 魔物が\\n寄ってくるので 戦いで経験値が入る",
+   "old_en": "@[10] (@[12])\\nCarrying it luckily draws monsters to you, so you gain EXP in battle",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "58",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  },
+  {
+   "unit_id": "u_e74c46922a82",
+   "class": "markerless-plain",
+   "jp": "＠·10·（＠·12·）\\n傷ついた体に使うと{1A}体力を\\n·11··16··10·ポイント回復する{1A}薬のコケ",
+   "jp_show": "@[10]（@[12]）\\n傷ついた体に使うと 体力を\\n[11][16][10]ポイント回復する 薬のコケ",
+   "old_en": "@[10] (@[12])\\nMoss medicine that restores [11][16][10] HP when used on a wounded body",
+   "constraints": "max_slot=49",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "50",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49"
+   }
+  },
+  {
+   "unit_id": "u_d0f361e2156a",
+   "class": "ui-string",
+   "jp": "蟻酸攻撃に強い",
+   "jp_show": "蟻酸攻撃に強い",
+   "old_en": "Strong vs. formic acid",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "14",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_27e510f1d315",
+   "class": "ui-string",
+   "jp": "装備して魔法を使うと\\nＭＰが少し回復することがある",
+   "jp_show": "装備して魔法を使うと\\nＭＰが少し回復することがある",
+   "old_en": "When equipped and you cast magic,\\nyour MP may recover a little",
+   "constraints": "max_slot=35",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "41",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35"
+   }
+  },
+  {
+   "unit_id": "u_7732f84176c4",
+   "class": "ui-string",
+   "jp": "装備して攻撃を受けると\\nＨＰが少し回復することがある",
+   "jp_show": "装備して攻撃を受けると\\nＨＰが少し回復することがある",
+   "old_en": "When equipped and you take a hit,\\nyour HP may recover a little",
+   "constraints": "max_slot=36",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "41",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36"
+   }
+  },
+  {
+   "unit_id": "u_02f95dc54603",
+   "class": "ui-string",
+   "jp": "火炎・雷・氷の攻撃魔法に強い",
+   "jp_show": "火炎・雷・氷の攻撃魔法に強い",
+   "old_en": "Strong vs. fire, lightning, and ice magic",
+   "constraints": "max_slot=25",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "26",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  }
+ ]
+}

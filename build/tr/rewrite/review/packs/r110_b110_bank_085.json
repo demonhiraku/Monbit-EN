@@ -1,0 +1,90 @@
+{
+ "batch_id": "r110_b110_bank_085",
+ "names": "邪王ブール = Buul; 邪帝ギール = Gheel",
+ "rows": [
+  {
+   "unit_id": "u_a7411807d9e6",
+   "class": "dialogue",
+   "jp": "ムオ{1A}ムオーン{1B}\\n{1A}おお{1A}よく来たな\\n{1A}元気そうではないか{1B}",
+   "jp_show": "ムオ ムオーン \\n おお よく来たな\\n 元気そうではないか",
+   "en": "Muo, muooon! \\n So you came.\\n You seem well, huh?"
+  },
+  {
+   "unit_id": "u_2c3f7ee23010",
+   "class": "dialogue",
+   "jp": "私も{1A}子供も{1A}元気でいるぞ{1B}\\n{1A}このような島でも\\n{1A}うわさは{1A}流れてくるものだ",
+   "jp_show": "私も 子供も 元気でいるぞ \\n このような島でも\\n うわさは 流れてくるものだ",
+   "en": "My child and I are fine. \\n Even on an island like this,\\n rumors reach us."
+  },
+  {
+   "unit_id": "u_aaf63ae24d51",
+   "class": "dialogue",
+   "jp": "ますます{1A}たくましくなって\\n{1A}邪悪の者と\\n{1A}戦い続けているようだな",
+   "jp_show": "ますます たくましくなって\\n 邪悪の者と\\n 戦い続けているようだな",
+   "en": "You grow ever stronger\\n and still seem to fight\\n the evil one."
+  },
+  {
+   "unit_id": "u_39a821820bcf",
+   "class": "dialogue",
+   "jp": "ムオ{1A}ムオーン{1B}\\n{1A}その愛と{1A}勇気のある行動が\\n{1A}世界を{1A}平和にできるはずだ",
+   "jp_show": "ムオ ムオーン \\n その愛と 勇気のある行動が\\n 世界を 平和にできるはずだ",
+   "en": "Muo, muooon! \\n Your loving courage\\n should bring peace."
+  },
+  {
+   "unit_id": "u_6342f438ff33",
+   "class": "markerless-plain",
+   "jp": "平和にできるはずだ\\n",
+   "jp_show": "平和にできるはずだ\\n",
+   "en": "should make peace."
+  },
+  {
+   "unit_id": "u_be99520e83a3",
+   "class": "dialogue",
+   "jp": "だが{1A}ギールを甘くみてはいかん{1B}\\n{1A}できるだけ{1A}力をつけてから\\n{1A}戦いを{1A}挑むことだぞ",
+   "jp_show": "だが ギールを甘くみてはいかん \\n できるだけ 力をつけてから\\n 戦いを 挑むことだぞ",
+   "en": "But don't take Gheel lightly. \\n Get strong first, then\\n go fight."
+  },
+  {
+   "unit_id": "u_45c18bd6f1c7",
+   "class": "dialogue",
+   "jp": "さあ{1A}何を{1A}ぐずぐずしているのだ\\n{1A}村へ{1A}戻っていなさい\\n{1A}島を{1A}陸まで{1A}押してあげよう{1B}",
+   "jp_show": "さあ 何を ぐずぐずしているのだ\\n 村へ 戻っていなさい\\n 島を 陸まで 押してあげよう",
+   "en": "Come now, what are you dawdling for?\\n Go back to the village.\\n We'll push the island to the mainland for you."
+  },
+  {
+   "unit_id": "u_4fba5ec4d114",
+   "class": "dialogue",
+   "jp": "ムオーン{1B}\\n{1A}おどろかんでも{1A}いいのだよ\\n{1A}",
+   "jp_show": "ムオーン \\n おどろかんでも いいのだよ\\n",
+   "en": "Muoon. \\n No need to be surprised.\\n"
+  },
+  {
+   "unit_id": "u_83ca906a5ae7",
+   "class": "dialogue",
+   "jp": "私が{1A}人を喰うとでも\\n{1A}思ったのかい？\\n{1A}それは{1A}人々のうわささ\\n{1E}\\nムオ{1A}ムオーン{1B}\\n{1A}私は{1A}おまえを{1A}知ってるよ\\n{1A}私の子を{1A}助けてくれただろ？",
+   "jp_show": "私が 人を喰うとでも\\n 思ったのかい？\\n それは 人々のうわささ\\n{1E}\\nムオ ムオーン \\n 私は おまえを 知ってるよ\\n 私の子を 助けてくれただろ？",
+   "en": "Did you think I eat people?\\n That's just people's rumor.\\n{1E}\\nMuo, muooon! \\n I know you, you know.\\n You saved my child, didn't you?"
+  },
+  {
+   "unit_id": "u_e0c57d4df2ec",
+   "class": "dialogue",
+   "jp": "おまえが{1A}海をきれいに\\n{1A}してくれた{1A}おかげで\\n{1A}子供が{1A}帰って来れたんだよ\\n{1E}困ったことに{1A}なったようだな\\n{1A}村を{1A}流してしまうとは…\\n{1A}邪悪の者の{1A}仕業だろうさ\\n{1E}おまえは{1A}その力をもって\\n{1A}邪王ブールを倒し\\n{1A}アメリの印を{1A}取り返すのか？\\n{1E}ならば{1A}私と子供で\\n{1A}おまえと{1A}村の人々を\\n{1A}助けて{1A}やろうじゃないか",
+   "jp_show": "おまえが 海をきれいに\\n してくれた おかげで\\n 子供が 帰って来れたんだよ\\n{1E}困ったことに なったようだな\\n 村を 流してしまうとは…\\n 邪悪の者の 仕業だろうさ\\n{1E}おまえは その力をもって\\n 邪王ブールを倒し\\n アメリの印を 取り返すのか？\\n{1E}ならば 私と子供で\\n おまえと 村の人々を\\n 助けて やろうじゃないか",
+   "en": "Thanks to you cleaning up the sea,\\n my child could come home.\\n{1E}Things have gotten bad.\\n Washing the village away...\\n That must be the evil one's work.\\n{1E}Will you use that power\\n to defeat Evil King Buul\\n and take back Ameri's seal?\\n{1E}Then my child and I\\n will help you and the village folk!"
+  },
+  {
+   "unit_id": "u_50d2c53a4c86",
+   "class": "dialogue",
+   "jp": "ムオ{1A}ムオオーン{1B}\\n{1A}なあに{1A}子供を助けてもらった\\n{1A}そのお礼だよ",
+   "jp_show": "ムオ ムオオーン \\n なあに 子供を助けてもらった\\n そのお礼だよ",
+   "en": "Muo, muoooon! \\n What? It's thanks\\n for saving my child."
+  },
+  {
+   "unit_id": "u_98e7057bd78e",
+   "class": "dialogue",
+   "jp": "私らなら{1A}村の島くらい\\n{1A}大陸まで{1A}押してやる力はあるさ\\n{1A}まかしときなよ\\n{1E}村へ戻って{1A}いなさいな\\n{1A}さあ{1A}早く\\n{1A}村へ戻り{1A}じっとしてなさいな",
+   "jp_show": "私らなら 村の島くらい\\n 大陸まで 押してやる力はあるさ\\n まかしときなよ\\n{1E}村へ戻って いなさいな\\n さあ 早く\\n 村へ戻り じっとしてなさいな",
+   "en": "We can push a village island\\nright to the continent.\\nLeave it to us.\\n{1E}Go back to the village.\\nCome on, hurry.\\nGo back and stay put."
+  }
+ ]
+}

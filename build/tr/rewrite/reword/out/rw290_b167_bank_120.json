@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw290_b167_bank_120",
+ "fingerprint": "cb969f93aef8b191",
+ "units": {
+  "u_01760bb976d5": {
+   "old": "You're amazing! \\n You made it all the way to Gasta Village \\n safe and sound!",
+   "new": "Amazing! \\n You traveled to Gasta \\n Village safe and sound!",
+   "round": 2
+  },
+  "u_f0b4dacfee0e": {
+   "old": "The pigs around here\\n are the sorry remains of evil monsters.\\n Serves them right, I say.",
+   "new": "These pigs here\\n are what evil monsters became.\\n Serves them right, I say.",
+   "round": 2
+  },
+  "u_f04172c99176": {
+   "old": "Hey, hey!\\n Whose pig is this?\\n Don't run away!",
+   "new": "Hey, hey!\\n Whose pig is this?\\n Don't flee!",
+   "round": 2
+  },
+  "u_4c98c1f87499": {
+   "old": "It's too dangerous,\\n so we can't let the women and children outside.\\n What a scary thing this is.",
+   "new": "Too risky to let women or kids out.\\nWhat a fright!",
+   "round": 2
+  },
+  "u_8c8b9cae0856": {
+   "old": "You folks\\n seem to be from out of town,\\n but you mustn't let your guard down. \\n{1E}After all, these days\\n evil monsters are prowling\\n even inside the village...",
+   "new": "You folks\\n seem to come from elsewhere,\\n so don't drop your guard. \\n{1E}After all, these days\\n evil monsters prowl\\n even in the village...",
+   "round": 2
+  },
+  "u_4f4db0b36d4e": {
+   "old": "Monsters are coming out\\n even into the middle of the village.\\n Maybe this village is done for...",
+   "new": "Monsters come out\\ninto the village.\\nThis village too may fall...",
+   "round": 2
+  },
+  "u_19d4c4e1513b": {
+   "old": "Don't worry.\\n No monsters appear in this village. \\n \\n{1E}Though there are\\n plenty of pigs,\\n I must say... ha ha ha ha",
+   "new": "Don't worry; no monsters\\n come here.\\n \\n{1E}Though there are\\n many pigs,\\n I must say, ha ha ha ha",
+   "round": 2
+  },
+  "u_2e023936fc55": {
+   "old": "The pigs work hard, you know. \\n For carrying luggage,\\n they're just the thing. \\n{1E}After all, they used to be evil monsters.\\n Their strength is second to none.\\n Ha ha ha, ha ha ha ha...",
+   "new": "Pigs work hard!\\nThey're great at hauling loads.\\n{1E}They were once evil monsters.\\nTheir strength's perfect.\\nHa ha ha...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

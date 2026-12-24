@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw311_b178_bank_126",
+ "source_batch": "b178_bank_126",
+ "scene": "bank_126",
+ "names": "オースランド = Ausland; 邪帝ギール = Gheel; クモ魔道 = Spider; 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "91d786e999d71dd7",
+ "rows": [
+  {
+   "unit_id": "u_5c7882274213",
+   "class": "dialogue",
+   "jp": "やはり{1A}モンビット族の王家の\\n{1A}＠Ｑ様で{1A}ございますな{1B}\\n{1A}\\n{1E}モンビット族は{1A}最後まで\\n{1A}平和を守らんと{1A}戦ってくれました\\n{1A}なんとも{1A}言いようもないです…\\n{1E}この{1A}オースランドも\\n{1A}ギールのために{1A}すっかり\\n{1A}ご覧の{1A}ありさまですわい\\n{1E}しかも{1A}守り神の石像を奪われ\\n{1A}人心も{1A}乱れに乱れ\\n{1A}皆{1A}不安に{1A}おののいとります\\n{1E}石像様を奪ったのは\\n{1A}北の山脈の{1A}洞くつに巣くう\\n{1A}クモ魔道の{1A}仕わざですわい\\n{1E}なんとか{1A}石像様を…{1A}おっおお？\\n{1A}まっまさか{1A}そこに\\n{1A}お持ちに{1A}なっているのは…{1B}？\\n{1E}さすが{1A}＠Ｑ様じゃ\\n{1A}やさしきお姿からは{1A}想像できぬ\\n{1A}勇気を{1A}お持ちでらっしゃる{1B}\\n{1E}さあ{1A}そこへ…その台座へ\\n{1A}石像様を{1A}安置くだされ{1B}\\n{1A}お願いいたしまする",
+   "jp_show": "やはり モンビット族の王家の\\n @Q様で ございますな \\n \\n{1E}モンビット族は 最後まで\\n 平和を守らんと 戦ってくれました\\n なんとも 言いようもないです…\\n{1E}この オースランドも\\n ギールのために すっかり\\n ご覧の ありさまですわい\\n{1E}しかも 守り神の石像を奪われ\\n 人心も 乱れに乱れ\\n 皆 不安に おののいとります\\n{1E}石像様を奪ったのは\\n 北の山脈の 洞くつに巣くう\\n クモ魔道の 仕わざですわい\\n{1E}なんとか 石像様を… おっおお？\\n まっまさか そこに\\n お持ちに なっているのは… ？\\n{1E}さすが @Q様じゃ\\n やさしきお姿からは 想像できぬ\\n 勇気を お持ちでらっしゃる \\n{1E}さあ そこへ…その台座へ\\n 石像様を 安置くだされ \\n お願いいたしまする",
+   "old_en": "As I thought, you must be @Q of the Monbit royal family.\\n{1E}The Monbit fought to the very end to protect peace. I cannot find the words...\\n{1E}This Ausland, too, has been reduced to this state you see before you, all because of Gheel.\\n{1E}What's more, our guardian Stone Idol has been stolen, the people's hearts are in utter turmoil, and everyone trembles with fear.\\n{1E}It was the work of the Spider, who nest in the caves of the northern mountains, that stole the Stone Idol.\\n{1E}If only we could somehow... Oh? Oh my? Could it be that what you carry there is...?\\n{1E}As expected of @Q! You possess a courage that one would never imagine from your gentle appearance.\\n{1E}Now then, there... place the Stone Idol upon that pedestal. I beg of you.",
+   "constraints": "max_slot=396;lines<=1",
+   "fit": {
+    "src": "396",
+    "enc_bytes": "474",
+    "overflow_bytes": "78",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "30",
+    "pages": "8",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=396;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0cd35cd7f045",
+   "class": "dialogue",
+   "jp": "お父様の大神官どのは\\n{1A}勇猛果敢な{1A}お方でした\\n{1A}実に{1A}くやしゅうございますな、",
+   "jp_show": "お父様の大神官どのは\\n 勇猛果敢な お方でした\\n 実に くやしゅうございますな、",
+   "old_en": "Your father, the Great Priest, was a brave and resolute man.\\nIt truly is a bitter shame.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "55",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fb3b4a87671a",
+   "class": "dialogue",
+   "jp": "この{1A}オースランドも\\n{1A}ギールのために{1A}すっかり\\n{1A}ご覧の{1A}ありさまですわい",
+   "jp_show": "この オースランドも\\n ギールのために すっかり\\n ご覧の ありさまですわい",
+   "old_en": "This Ausland, too, has been reduced to this state you see before you, all because of Gheel.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "57",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_61d45c6769eb",
+   "class": "dialogue-strict",
+   "jp": "石像様を奪ったのは\\n{1A}北の山脈の{1A}洞くつに巣くう\\n{1A}クモ魔道の{1A}仕わざですわい\\n{1E}なんとか{1A}石像を奪い返し\\n{1A}地に平和を{1A}人の心に希望を\\n{1A}取り戻したいものですがのう…",
+   "jp_show": "石像様を奪ったのは\\n 北の山脈の 洞くつに巣くう\\n クモ魔道の 仕わざですわい\\n{1E}なんとか 石像を奪い返し\\n 地に平和を 人の心に希望を\\n 取り戻したいものですがのう…",
+   "old_en": "It was the work of the Spider, who nest in the caves of the northern mountains, that stole the Stone Idol.\\n{1E}If only we could somehow take back the Stone Idol, and restore peace to the land and hope to people's hearts...",
+   "constraints": "max_slot=111",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "138",
+    "overflow_bytes": "87",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "10",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51"
+   }
+  },
+  {
+   "unit_id": "u_4b1495092541",
+   "class": "dialogue",
+   "jp": "なんとか{1A}石像を奪い返し\\n{1A}地に平和を{1A}人の心に希望を\\n{1A}取り戻したいものですがのう…",
+   "jp_show": "なんとか 石像を奪い返し\\n 地に平和を 人の心に希望を\\n 取り戻したいものですがのう…",
+   "old_en": "If only we could somehow take back the Stone Idol, and restore peace to the land and hope to people's hearts...",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "69",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_14c12491c604",
+   "class": "dialogue",
+   "jp": "やはり{1A}モンビット族の王家の\\n{1A}＠Ｑ様で{1A}ございますな{1B}\\n{1A}\\n{1E}モンビット族は{1A}最後まで\\n{1A}平和を守らんと{1A}戦ってくれました\\n{1A}なんとも{1A}言いようもないです…\\n{1E}この{1A}オースランドも\\n{1A}ギールのために{1A}すっかり\\n{1A}ご覧の{1A}ありさまですわい\\n{1E}しかも{1A}守り神の石像様を奪われ\\n{1A}人心も{1A}乱れに乱れ\\n{1A}皆{1A}不安に{1A}おののいとります\\n{1E}石像様を奪ったのは\\n{1A}北の山脈の{1A}洞くつに巣くう\\n{1A}クモ魔道の{1A}仕わざですわい\\n{1E}なんとか{1A}石像を奪い返し\\n{1A}地に平和を{1A}人の心に希望を\\n{1A}取り戻したいものですがのう…",
+   "jp_show": "やはり モンビット族の王家の\\n @Q様で ございますな \\n \\n{1E}モンビット族は 最後まで\\n 平和を守らんと 戦ってくれました\\n なんとも 言いようもないです…\\n{1E}この オースランドも\\n ギールのために すっかり\\n ご覧の ありさまですわい\\n{1E}しかも 守り神の石像様を奪われ\\n 人心も 乱れに乱れ\\n 皆 不安に おののいとります\\n{1E}石像様を奪ったのは\\n 北の山脈の 洞くつに巣くう\\n クモ魔道の 仕わざですわい\\n{1E}なんとか 石像を奪い返し\\n 地に平和を 人の心に希望を\\n 取り戻したいものですがのう…",
+   "old_en": "As I thought, you must be @Q of the Monbit royal family.\\n{1E}The Monbit fought to the very end to protect peace. I cannot find the words...\\n{1E}This Ausland, too, has been reduced to this state you see before you, all because of Gheel.\\n{1E}What's more, our guardian Stone Idol has been stolen, the people's hearts are in utter turmoil, and everyone trembles with fear.\\n{1E}It was the work of the Spider, who nest in the caves of the northern mountains, that stole the Stone Idol.\\n{1E}If only we could somehow take back the Stone Idol, and restore peace to the land and hope to people's hearts...",
+   "constraints": "max_slot=304;lines<=1",
+   "fit": {
+    "src": "304",
+    "enc_bytes": "371",
+    "overflow_bytes": "67",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "25",
+    "pages": "6",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=304;jp_lines=1"
+   }
+  }
+ ]
+}

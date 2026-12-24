@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw045_b032_bank_030",
+ "fingerprint": "73ad63161bf4c7fd",
+ "units": {
+  "u_c42ea74dd163": {
+   "old": "Hey! Wait for me!",
+   "new": "Hey, wait up!",
+   "round": 1
+  },
+  "u_ba8b4b276cab": {
+   "old": "Oh, you're one of the Monbit!\\n The elder told me about you.\\n Please, go right ahead.",
+   "new": "Oh, you're a Monbit!\\n The elder told me about you.\\n Please, go right ahead.",
+   "round": 1
+  },
+  "u_bc31dff6315d": {
+   "old": "Many races live in many kinds of houses\\n all over the world.\\n Noor's village is the Tonte village.",
+   "new": "Many races live in many kinds of houses\\n worldwide.\\n Noor's village is the Tonte village.",
+   "round": 1
+  },
+  "u_5dd9eafd1bc6": {
+   "old": "You're going to the north shrine, right?\\n Come with me!",
+   "new": "North shrine, right?\\nCome along with me!",
+   "round": 2
+  },
+  "u_d93ea5e86a9a": {
+   "old": "Ohh, so that's\\nthe dragon's egg...\\n \\n{1E}We've been looking for it.\\n Lord Gheel's orders.\\n Sorry, but we'll take that egg.",
+   "new": "Ohh, so that's\\nthe dragon's egg...\\n \\n{1E}We've sought it.\\n Lord Gheel gave the order.\\n Sorry, but it's ours now.",
+   "round": 2
+  },
+  "u_e42d2c937ebc": {
+   "old": "Outside the village,\\n monsters are swarming everywhere.\\n Be careful on your travels.",
+   "new": "Outside the village,\\n monsters swarm everywhere.\\n Travel with care.",
+   "round": 2
+  },
+  "u_e9dd638d942f": {
+   "old": "Outside the village is very dangerous.\\n You can't go out without the elder's permission.",
+   "new": "It's very dangerous outside.\\n You need the elder's okay to go.",
+   "round": 2
+  },
+  "u_35cbebfbb62e": {
+   "old": "Right, I'll report this to the elder.\\n I'm heading back first.",
+   "new": "Right, I'll tell the elder.\\n I'm heading back first.",
+   "round": 3
+  }
+ },
+ "unfit": {}
+}

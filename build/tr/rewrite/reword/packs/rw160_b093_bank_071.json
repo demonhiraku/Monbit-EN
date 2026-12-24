@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw160_b093_bank_071",
+ "source_batch": "b093_bank_071",
+ "scene": "bank_071",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; ブラキール = Brakeel; 邪帝ギール = Gheel; アゼス = Azes; アルマ = Alma; トムス = Tomus; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "c048fbb48c21fa77",
+ "rows": [
+  {
+   "unit_id": "u_a2473ac8d3a8",
+   "class": "dialogue",
+   "jp": "大神官さまの{1A}愛情のある行動が\\n{1A}ドラゴンの成長に{1A}とっても\\n{1A}えいきょうするんですってね{1B}",
+   "jp_show": "大神官さまの 愛情のある行動が\\n ドラゴンの成長に とっても\\n えいきょうするんですってね",
+   "old_en": "They say the Great Priest's loving actions\\nhave a huge effect on the dragon's growth.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "56",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a02f14603887",
+   "class": "dialogue",
+   "jp": "でも{1A}ドラゴンもモンビットの人も\\n{1A}もう{1A}いなくなっちゃったのよねー\\n{1A}どんな人たちだったのかな？{1A}ね{1B}",
+   "jp_show": "でも ドラゴンもモンビットの人も\\n もう いなくなっちゃったのよねー\\n どんな人たちだったのかな？ ね",
+   "old_en": "But the dragons and the Monbit are all gone now.\\nI wonder what kind of people they were. Right?",
+   "constraints": "max_slot=54;lines<=1",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "59",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_770bcf0d2d10",
+   "class": "dialogue",
+   "jp": "前にな{1A}ブラキールつう奴に\\n{1A}影にされたときは{1A}まいったよ{1B}\\n{1A}今となりゃ{1A}笑って話せるけどな",
+   "jp_show": "前にな ブラキールつう奴に\\n 影にされたときは まいったよ \\n 今となりゃ 笑って話せるけどな",
+   "old_en": "When that fellow Brakeel turned me into a shadow,\\nit was awful. Now I can laugh about it.",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "55",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6c92e91b9112",
+   "class": "dialogue",
+   "jp": "おれ{1A}もう影にされちゃうのは\\n{1A}まっぴらだぜ{1B}{1A}さんざんだよ\\n{1A}人に{1A}ふまれたりしちゃってさ{1B}",
+   "jp_show": "おれ もう影にされちゃうのは\\n まっぴらだぜ さんざんだよ\\n 人に ふまれたりしちゃってさ",
+   "old_en": "I've had more than enough of being a shadow.\\nIt was awful, people stepping on me and all.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "56",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_50d8eba91f27",
+   "class": "dialogue",
+   "jp": "そこの影ったら\\n{1A}みんな{1A}呪いが{1A}とけたってのに\\n{1A}元に{1A}もどらないんだ…\\n{1E}なあんて{1A}うそプー{1B}\\n{1A}ぼくちんの{1A}おシッコのあとだよー",
+   "jp_show": "そこの影ったら\\n みんな 呪いが とけたってのに\\n 元に もどらないんだ…\\n{1E}なあんて うそプー \\n ぼくちんの おシッコのあとだよー",
+   "old_en": "That shadow over there, even though everyone's curse\\nis lifted, it won't go back to normal...\\n{1E}Just kidding, that's a lie!\\nIt's just where I peed!",
+   "constraints": "max_slot=71;lines<=1",
+   "fit": {
+    "src": "71",
+    "enc_bytes": "93",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=71;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_bdd2e5fc453e",
+   "class": "dialogue",
+   "jp": "こんにちは{1B}{1A}私も{1A}旅してんだ\\n{1A}ここまで来たら{1A}影にされてね\\n{1A}いやはや{1A}まいったよ{1B}\\n{1E}ところで{1A}あんたも耳にしたろ\\n{1A}どうやら{1A}モンビットとドラゴンが\\n{1A}ギールに{1A}抵抗してるらしいって\\n{1E}じっさい{1A}ユーアランドも\\n{1A}カリアランドも{1A}平和を\\n{1A}とり戻しつつあるらしいってよ{1B}\\n{1E}なんだか{1A}わくわくするよな\\n{1A}旅の間に{1A}会えるかなモンビットに\\n{1A}うーん{1A}わくわく{1B}",
+   "jp_show": "こんにちは 私も 旅してんだ\\n ここまで来たら 影にされてね\\n いやはや まいったよ \\n{1E}ところで あんたも耳にしたろ\\n どうやら モンビットとドラゴンが\\n ギールに 抵抗してるらしいって\\n{1E}じっさい ユーアランドも\\n カリアランドも 平和を\\n とり戻しつつあるらしいってよ \\n{1E}なんだか わくわくするよな\\n 旅の間に 会えるかなモンビットに\\n うーん わくわく",
+   "old_en": "Hello. I'm traveling too. When I got this far,\\nI was turned into a shadow. Oh boy, that was awful.\\n{1E}By the way, you've heard it too, right?\\nApparently the Monbit and dragons\\nare resisting Gheel.\\n{1E}In fact, they say Yourland and Karialand\\nare both regaining their peace.\\n{1E}Somehow it's exciting, isn't it?\\nI wonder if I'll meet a Monbit on my travels.\\nHmm, exciting.",
+   "constraints": "max_slot=196;lines<=1",
+   "fit": {
+    "src": "196",
+    "enc_bytes": "240",
+    "overflow_bytes": "44",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "18",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=196;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9f769e9c722e",
+   "class": "dialogue",
+   "jp": "びっくりしちゃった{1B}\\n{1A}岩みたいな人に{1A}アルマの村への\\n{1A}道を{1A}聞かれちゃったの\\n{1E}海底温泉に{1A}行きたいんですって\\n{1A}ちょっと{1A}こわかったけど\\n{1A}やさしそうな人だったわ",
+   "jp_show": "びっくりしちゃった \\n 岩みたいな人に アルマの村への\\n 道を 聞かれちゃったの\\n{1E}海底温泉に 行きたいんですって\\n ちょっと こわかったけど\\n やさしそうな人だったわ",
+   "old_en": "I was surprised.\\nA person like a rock asked me\\nthe way to Alma's village.\\n{1E}They said they want to go to the undersea hot spring.\\nIt was a little scary,\\nbut they seemed like a kind person.",
+   "constraints": "max_slot=95;lines<=6",
+   "fit": {
+    "src": "95",
+    "enc_bytes": "125",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=95;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_8be91f7343a1",
+   "class": "dialogue",
+   "jp": "なんだってなあ…{1A}ドラゴンてのは\\n{1A}育つと{1A}主人をのせて海も渡るとか\\n{1A}てえしたもんよな",
+   "jp_show": "なんだってなあ… ドラゴンてのは\\n 育つと 主人をのせて海も渡るとか\\n てえしたもんよな",
+   "old_en": "Is that so... They say a grown dragon\\ncarries its master across the sea.\\nThat's something else.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "59",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  }
+ ]
+}

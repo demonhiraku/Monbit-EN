@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw042_b028_bank_019",
+ "fingerprint": "b2388a5fefa2df68",
+ "units": {
+  "u_62bc2e51b4df": {
+   "old": "@[11] spat out false teeth.",
+   "new": "@[11] spat out dentures.",
+   "round": 1
+  },
+  "u_7a263078efce": {
+   "old": "@[11]'s paralysis wore off.",
+   "new": "@[11]'s paralysis ended.",
+   "round": 1
+  },
+  "u_e0064e31bea2": {
+   "old": "@[11]'s smothering hold broke.",
+   "new": "@[11]'s smothering is over.",
+   "round": 2
+  },
+  "u_7113aa3044fd": {
+   "old": "@[11] caught their breath.",
+   "new": "@[11] breathed\\nagain.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw223_b130_bank_104",
+ "source_batch": "b130_bank_104",
+ "scene": "bank_104",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; アイスボンバ = Ice Bomber (short: IceBomb); 強力ハンマー = Power Hammer (short: PwrHamr); 星の髪飾り = Star Hairpin (short: Star Pin); 星の盾 = Star Shield (short: StarSH); ダオカン = Daokan; セイドン = Seidon; カプル = Kaple; ロールック = Rolook; ターラ = Tara; トレーク = Trek; ゼルス = Zelus; ポコ族 = Poko",
+ "fingerprint": "57fb506c6258d17d",
+ "rows": [
+  {
+   "unit_id": "u_2cf1789e1edc",
+   "class": "dialogue",
+   "jp": "ヘックション{1B}{1B}\\n{1A}まいったなー{1A}暖かくなったてのに\\n{1A}カゼが{1A}なおんねえよ{1A}クション{1B}",
+   "jp_show": "ヘックション \\n まいったなー 暖かくなったてのに\\n カゼが なおんねえよ クション",
+   "old_en": "Achoo! \\n Man, even though it's warmer now,\\n my cold won't go away. Achoo!",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "46",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_68d2876d039b",
+   "class": "dialogue",
+   "jp": "ようこそ{1A}ゼルスの村へ{1B}\\n{1A}おいらたち{1A}カプルの住人と同じ\\n{1A}ポコ族だ{1B}{1A}穴ポコに住んでんだよ",
+   "jp_show": "ようこそ ゼルスの村へ \\n おいらたち カプルの住人と同じ\\n ポコ族だ 穴ポコに住んでんだよ",
+   "old_en": "Welcome to Zelus Village. \\n We're Poko, same as the folk of Kaple.\\n We live in holes in the ground.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "63",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0d74102541e2",
+   "class": "dialogue",
+   "jp": "どこのどなたかしらねえ？\\n{1A}邪王ブールを{1A}やっつけてくれた人\\n{1A}筋肉モリモリの{1A}戦士かしらね…",
+   "jp_show": "どこのどなたかしらねえ？\\n 邪王ブールを やっつけてくれた人\\n 筋肉モリモリの 戦士かしらね…",
+   "old_en": "Who might you be, I wonder? \\n Are you the muscle-bound warrior\\n who beat Evil King Buul?",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "57",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fbdab2a14ffb",
+   "class": "dialogue",
+   "jp": "うーブルブルブル{1A}寒いわねえ{1B}\\n{1A}この異変はきっと{1A}あいつよ…\\n{1A}あのギールの奴のせいだわよ{1B}",
+   "jp_show": "うーブルブルブル 寒いわねえ \\n この異変はきっと あいつよ…\\n あのギールの奴のせいだわよ",
+   "old_en": "Brrr, shiver shiver, it's so cold! \\n This strange turn of events is surely him...\\n It's all that Gheel's doing!",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "70",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_aff784751c02",
+   "class": "dialogue",
+   "jp": "なんか{1A}雪が溶けちまうと\\n{1A}また雪合戦とか{1A}やりたくなるなあ\\n{1A}でも{1A}寒いのは{1A}やだしな…ぶつぶつ",
+   "jp_show": "なんか 雪が溶けちまうと\\n また雪合戦とか やりたくなるなあ\\n でも 寒いのは やだしな…ぶつぶつ",
+   "old_en": "Once the snow melts,\\n I kinda want to have snowball fights again.\\n But I hate the cold... mumble mumble",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "68",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0c40fea759a5",
+   "class": "dialogue",
+   "jp": "もう{1A}雪の世界はあきたよお\\n{1A}雪合戦もスキーもスケートも\\n{1A}みーんな{1A}あきちまったもん{1B}",
+   "jp_show": "もう 雪の世界はあきたよお\\n 雪合戦もスキーもスケートも\\n みーんな あきちまったもん",
+   "old_en": "I'm so sick of the world of snow already.\\n Snowball fights, skiing, skating...\\n I'm sick of all of them!",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "70",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b672d5bce1aa",
+   "class": "dialogue",
+   "jp": "こないだまでの寒さでよ\\n{1A}うちの牛ときたら{1A}カゼひいて\\n{1A}すつかりハナたらしのままだよ",
+   "jp_show": "こないだまでの寒さでよ\\n うちの牛ときたら カゼひいて\\n すつかりハナたらしのままだよ",
+   "old_en": "Because of the cold until recently,\\n our cow caught a cold\\n and is still a total runny-nose mess.",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "66",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_44c6ce8bee6f",
+   "class": "dialogue",
+   "jp": "しょうがねえなぁ\\n{1A}この寒さで{1A}牛のヤツまで\\n{1A}カゼを{1A}ひいちまったらしいや{1B}",
+   "jp_show": "しょうがねえなぁ\\n この寒さで 牛のヤツまで\\n カゼを ひいちまったらしいや",
+   "old_en": "Can't be helped, huh.\\n With this cold, even the cow\\n seems to have caught a cold.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "52",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  }
+ ]
+}

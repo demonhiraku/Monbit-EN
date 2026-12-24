@@ -1,0 +1,31 @@
+{
+ "batch_id": "b227_bank_059",
+ "ok": true,
+ "units": {
+  "u_a545d814aa2c": {
+   "faithful": "@M, shall I harden the lava above?",
+   "final": "@M, harden the lava above?"
+  },
+  "u_2cc5f80cebca": {
+   "faithful": "I see...\\nI'm sorry I couldn't be of help...",
+   "final": "I see...\\nSorry I couldn't help..."
+  },
+  "u_0f38b4bc9403": {
+   "faithful": "@M, shall I harden the lava below?",
+   "final": "@M, harden the lava below?"
+  },
+  "u_1019e3e85e24": {
+   "faithful": "@M, shall I harden the lava on the right?",
+   "final": "@M, harden the lava on the right?"
+  },
+  "u_9ba3bc50a211": {
+   "faithful": "@M, shall I harden the lava on the left?",
+   "final": "@M, harden the lava on the left?"
+  },
+  "u_0decdffc635b": {
+   "faithful": "@[10] used\\n@[11]",
+   "final": "@[10] used\\n@[11]"
+  }
+ },
+ "bad": {}
+}

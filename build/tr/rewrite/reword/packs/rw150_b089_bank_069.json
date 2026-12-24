@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw150_b089_bank_069",
+ "source_batch": "b089_bank_069",
+ "scene": "bank_069",
+ "names": "カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; 邪王バーブ = Baab; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); ビマール = Bimaal; ポロッサ = Porossa; トムス = Tomus; 邪王 = Evil King; モンビット族 = Monbit; ロシル族 = Rosil",
+ "fingerprint": "6208c27ba9a76996",
+ "rows": [
+  {
+   "unit_id": "u_434389484f0f",
+   "class": "dialogue",
+   "jp": "うちら{1A}トムスの村は漁師の村だ\\n{1A}きれいな海は{1A}うちらの宝だで{1B}\\n{1A}このきれいな海を{1A}守らんとなあ{1B}",
+   "jp_show": "うちら トムスの村は漁師の村だ\\n きれいな海は うちらの宝だで \\n このきれいな海を 守らんとなあ",
+   "old_en": "Tomus Village is a fishing village.\\nThe clean sea is our treasure.\\nWe've got to protect this clean sea.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "65",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1620ae83159e",
+   "class": "dialogue",
+   "jp": "あんたも{1A}もう知っとろうが{1B}\\n{1A}あの{1A}邪王バーブがやられたってな\\n{1A}となると…{1A}守り神の石像が…\\n{1E}石像が{1A}ぶじほこらに安置されれば\\n{1A}水も海も{1A}きれいになるのだが…\\n{1A}神よ{1B}{1A}奇跡を{1B}{1A}我らに奇跡を{1B}",
+   "jp_show": "あんたも もう知っとろうが \\n あの 邪王バーブがやられたってな\\n となると… 守り神の石像が…\\n{1E}石像が ぶじほこらに安置されれば\\n 水も海も きれいになるのだが…\\n 神よ 奇跡を 我らに奇跡を",
+   "old_en": "You've heard by now, haven't you?\\nThat Evil King Baab was defeated.\\nThen... the guardian Stone Idol...\\n{1E}If the Stone Idol is safely enshrined,\\nthe water and the sea will be clean again...\\nGod, grant us a miracle, a miracle!",
+   "constraints": "max_slot=123;lines<=1",
+   "fit": {
+    "src": "123",
+    "enc_bytes": "150",
+    "overflow_bytes": "27",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=123;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7c7a5d9bb963",
+   "class": "dialogue",
+   "jp": "私たち{1A}朝早く起きて\\n{1A}みんなで{1A}あみを引くんですの\\n{1A}朝の海は{1A}とてもきもちいいのよー",
+   "jp_show": "私たち 朝早く起きて\\n みんなで あみを引くんですの\\n 朝の海は とてもきもちいいのよー",
+   "old_en": "We get up early in the morning\\nand all pull in the nets together.\\nThe morning sea feels so nice.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "63",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c5aee2a8cfd9",
+   "class": "dialogue",
+   "jp": "久しぶりに{1A}村人みんなで\\n{1A}あみを引いたんですのよ{1B}\\n{1A}きれいな海は{1A}きもちいいわー{1B}",
+   "jp_show": "久しぶりに 村人みんなで\\n あみを引いたんですのよ \\n きれいな海は きもちいいわー",
+   "old_en": "For the first time in ages, all of us\\npulled in the nets together.\\nA clean sea feels so nice.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "60",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b9c4abe5286b",
+   "class": "dialogue",
+   "jp": "そう{1A}そういえば{1A}その時\\n{1A}あみに{1A}古くて汚ないつぼが\\n{1A}ひっかかってしまったのよね\\n{1E}でも{1A}形がめずらしかったので\\n{1A}村長さんが{1A}持ってかえられたわ{1B}",
+   "jp_show": "そう そういえば その時\\n あみに 古くて汚ないつぼが\\n ひっかかってしまったのよね\\n{1E}でも 形がめずらしかったので\\n 村長さんが 持ってかえられたわ",
+   "old_en": "Yes, now that I think of it, back then\\nan old, dirty pot got caught in the net.\\n{1E}But its shape was so unusual,\\nthe village chief took it home.",
+   "constraints": "max_slot=83;lines<=1",
+   "fit": {
+    "src": "83",
+    "enc_bytes": "91",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=83;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8dc58415e0a4",
+   "class": "dialogue",
+   "jp": "昔は{1A}村人みんなで\\n{1A}あみを引いたものですの\\n{1A}そうしますとね{1A}時には…\\n{1E}潮に流されてきたのか\\n{1A}魚にまじって{1A}めずらしい物が\\n{1A}かかったりしたものですわ{1B}\\n{1E}でも{1A}この死の海では\\n{1A}あみを引くことも{1A}できません\\n{1A}海は{1A}きれいにならないのかしら…",
+   "jp_show": "昔は 村人みんなで\\n あみを引いたものですの\\n そうしますとね 時には…\\n{1E}潮に流されてきたのか\\n 魚にまじって めずらしい物が\\n かかったりしたものですわ \\n{1E}でも この死の海では\\n あみを引くことも できません\\n 海は きれいにならないのかしら…",
+   "old_en": "In the old days, all the villagers\\nused to pull in the nets together.\\nAnd sometimes...\\n{1E}Perhaps carried in by the tide,\\nunusual things got caught with the fish.\\n{1E}But in this sea of death,\\nwe can't even pull in the nets.\\nWill the sea ever be clean again...",
+   "constraints": "max_slot=140;lines<=1",
+   "fit": {
+    "src": "140",
+    "enc_bytes": "168",
+    "overflow_bytes": "28",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "12",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=140;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c9e11b9daee8",
+   "class": "dialogue",
+   "jp": "すぐ西の半島には{1A}遺跡があってな\\n{1A}なんでも{1A}人々のために\\n{1A}平和を祈ってる人が{1A}いるそうだな",
+   "jp_show": "すぐ西の半島には 遺跡があってな\\n なんでも 人々のために\\n 平和を祈ってる人が いるそうだな",
+   "old_en": "On the peninsula just west of here are ruins.\\nI hear someone there prays for peace\\nfor the sake of the people.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "70",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_09caade8bf57",
+   "class": "dialogue",
+   "jp": "だって{1A}ユーアランドも\\n{1A}カリアランドも{1A}シーアランドでも\\n{1A}奇跡のように{1A}邪王が倒れて{1B}\\n{1E}きっと{1A}いつか邪悪の軍団が\\n{1A}ほろぼされる日が{1A}くるわよ{1B}\\n{1A}早く平和な世界になってほしいわ{1B}",
+   "jp_show": "だって ユーアランドも\\n カリアランドも シーアランドでも\\n 奇跡のように 邪王が倒れて \\n{1E}きっと いつか邪悪の軍団が\\n ほろぼされる日が くるわよ \\n 早く平和な世界になってほしいわ",
+   "old_en": "After all, in Yourland, Karialand,\\nand Sealand too, the Evil King fell\\nas if by a miracle.\\n{1E}Surely one day the army of the evil one\\nwill be destroyed.\\nI want peace in the world soon.",
+   "constraints": "max_slot=109;lines<=1",
+   "fit": {
+    "src": "109",
+    "enc_bytes": "118",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=109;jp_lines=1"
+   }
+  }
+ ]
+}

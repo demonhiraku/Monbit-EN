@@ -1,0 +1,160 @@
+{
+ "batch_id": "r011_b011_bank_016",
+ "names": "モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_04359a4a95ca",
+   "class": "markerless-plain",
+   "jp": "＠·10·（せいれいのみず）\\n邪悪なる{1A}呪いの炎を消すという\\n精霊の宿った水",
+   "jp_show": "@[10]（せいれいのみず）\\n邪悪なる 呪いの炎を消すという\\n精霊の宿った水",
+   "en": "Spirit Water\\nWater with a spirit that quenches evil curse flames"
+  },
+  {
+   "unit_id": "u_a44f5fc44baf",
+   "class": "markerless-plain",
+   "jp": "＠·10·（つぶれたなべ）\\n使い物にならなくなった{1A}古いナベ",
+   "jp_show": "@[10]（つぶれたなべ）\\n使い物にならなくなった 古いナベ",
+   "en": "Crushed Pot\\nAn old pot that's now useless"
+  },
+  {
+   "unit_id": "u_081927f768c1",
+   "class": "markerless-script",
+   "jp": "＠·10·（＠·12·）\\n持っていると{1A}幸運なことに{1A}魔物が\\n寄ってくるので{1A}戦いで経験値が入る",
+   "jp_show": "@[10]（@[12]）\\n持っていると 幸運なことに 魔物が\\n寄ってくるので 戦いで経験値が入る",
+   "en": "@[12]\\nLuckily draws monsters to\\nyou, so you can gain EXP."
+  },
+  {
+   "unit_id": "u_e74c46922a82",
+   "class": "markerless-plain",
+   "jp": "＠·10·（＠·12·）\\n傷ついた体に使うと{1A}体力を\\n·11··16··10·ポイント回復する{1A}薬のコケ",
+   "jp_show": "@[10]（@[12]）\\n傷ついた体に使うと 体力を\\n[11][16][10]ポイント回復する 薬のコケ",
+   "en": "@[12]\\nMoss medicine that heals [11][16][10] HP on a wounded body"
+  },
+  {
+   "unit_id": "u_d0f361e2156a",
+   "class": "ui-string",
+   "jp": "蟻酸攻撃に強い",
+   "jp_show": "蟻酸攻撃に強い",
+   "en": "Resists ant acid"
+  },
+  {
+   "unit_id": "u_f7631918851c",
+   "class": "ui-string",
+   "jp": "氷系の攻撃魔法に強い",
+   "jp_show": "氷系の攻撃魔法に強い",
+   "en": "Strong vs. ice attack magic"
+  },
+  {
+   "unit_id": "u_27e510f1d315",
+   "class": "ui-string",
+   "jp": "装備して魔法を使うと\\nＭＰが少し回復することがある",
+   "jp_show": "装備して魔法を使うと\\nＭＰが少し回復することがある",
+   "en": "Equipped, casting magic may\\nrecover a little MP"
+  },
+  {
+   "unit_id": "u_7732f84176c4",
+   "class": "ui-string",
+   "jp": "装備して攻撃を受けると\\nＨＰが少し回復することがある",
+   "jp_show": "装備して攻撃を受けると\\nＨＰが少し回復することがある",
+   "en": "When equipped, taking a hit\\nmay restore a little HP"
+  },
+  {
+   "unit_id": "u_25a6eb5e0509",
+   "class": "markerless-plain",
+   "jp": "＠·14·ＭＰが少し回復する",
+   "jp_show": "@[14]ＭＰが少し回復する",
+   "en": "@[14]MP recovers a little"
+  },
+  {
+   "unit_id": "u_02f95dc54603",
+   "class": "ui-string",
+   "jp": "火炎・雷・氷の攻撃魔法に強い",
+   "jp_show": "火炎・雷・氷の攻撃魔法に強い",
+   "en": "Strong vs. fire, lightning and ice magic"
+  },
+  {
+   "unit_id": "u_26b44098dbf9",
+   "class": "ui-string",
+   "jp": "攻撃魔法をかわしやすい",
+   "jp_show": "攻撃魔法をかわしやすい",
+   "en": "Evades magic easily"
+  },
+  {
+   "unit_id": "u_793909b4b821",
+   "class": "ui-string",
+   "jp": "火炎攻撃に強い",
+   "jp_show": "火炎攻撃に強い",
+   "en": "Tough vs. fire"
+  },
+  {
+   "unit_id": "u_7e25a3cd1818",
+   "class": "markerless-plain",
+   "jp": "＠·14·雷がでる",
+   "jp_show": "@[14]雷がでる",
+   "en": "@[14]Thunder"
+  },
+  {
+   "unit_id": "u_629f2c61f0be",
+   "class": "ui-string",
+   "jp": "毒を受けにくくなる",
+   "jp_show": "毒を受けにくくなる",
+   "en": "Resists poison"
+  },
+  {
+   "unit_id": "u_d980fff88a80",
+   "class": "ui-string",
+   "jp": "電光石火の一撃がでやすいが\\n攻撃もかわされやすい",
+   "jp_show": "電光石火の一撃がでやすいが\\n攻撃もかわされやすい",
+   "en": "Fast hits land often,\\nbut yours get dodged too"
+  },
+  {
+   "unit_id": "u_bfe4a9aea5a0",
+   "class": "markerless-plain",
+   "jp": "＠·14·火炎が出る",
+   "jp_show": "@[14]火炎が出る",
+   "en": "@[14]Casts fire"
+  },
+  {
+   "unit_id": "u_d7cc118f7f9a",
+   "class": "ui-string",
+   "jp": "高い値段で売れる",
+   "jp_show": "高い値段で売れる",
+   "en": "Sells for much gold"
+  },
+  {
+   "unit_id": "u_e920e66b68d5",
+   "class": "ui-string",
+   "jp": "電光石火の一撃がでやすい",
+   "jp_show": "電光石火の一撃がでやすい",
+   "en": "Quick strikes come easily"
+  },
+  {
+   "unit_id": "u_8cdf39aee8a9",
+   "class": "ui-string",
+   "jp": "連続攻撃がでやすい",
+   "jp_show": "連続攻撃がでやすい",
+   "en": "Combos come easily"
+  },
+  {
+   "unit_id": "u_340c58145e2b",
+   "class": "markerless-plain",
+   "jp": "＠·14·火炎がでる",
+   "jp_show": "@[14]火炎がでる",
+   "en": "@[14]Emits fire"
+  },
+  {
+   "unit_id": "u_8e53a112285e",
+   "class": "markerless-plain",
+   "jp": "＠·14·火炎・雷・氷弾がでる",
+   "jp_show": "@[14]火炎・雷・氷弾がでる",
+   "en": "@[14]Casts fire, bolt, ice"
+  },
+  {
+   "unit_id": "u_4dd6ecc6e940",
+   "class": "markerless-plain",
+   "jp": "＠·14·ＨＰが回復する",
+   "jp_show": "@[14]ＨＰが回復する",
+   "en": "@[14]HP recovers"
+  }
+ ]
+}

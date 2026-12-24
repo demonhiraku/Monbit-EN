@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw208_b122_bank_098",
+ "source_batch": "b122_bank_098",
+ "scene": "bank_098",
+ "names": "(none)",
+ "fingerprint": "036803929bf14f56",
+ "rows": [
+  {
+   "unit_id": "u_766717e393d8",
+   "class": "dialogue",
+   "jp": "はい{1A}ありがとうございました\\n{1A}また{1A}海底温泉へどうぞ{1B}",
+   "jp_show": "はい ありがとうございました\\n また 海底温泉へどうぞ",
+   "old_en": "Yes, thank you very much. \\n Please come to the undersea hot spring again.",
+   "constraints": "max_slot=32;lines<=1",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "44",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ecab64da5dd5",
+   "class": "dialogue",
+   "jp": "お客さん{1A}あんまりゆっくりして\\n{1A}のぼせなさんなよ{1B}{1A}へへへ",
+   "jp_show": "お客さん あんまりゆっくりして\\n のぼせなさんなよ へへへ",
+   "old_en": "Traveler, don't soak too long \\n and get dizzy, heh heh heh.",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "40",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_64521f3fd841",
+   "class": "dialogue",
+   "jp": "はい{1A}いらっしゃい{1A}旅の人{1B}\\n{1A}しかし{1A}なんだね{1A}お客さん\\n{1A}あっしも荷車ひいて{1A}旅したけど\\n{1E}世の中{1A}つめたい人もいるもんだね\\n{1A}荷車が{1A}くぼみにはまってね\\n{1A}助けてもらおうと{1A}思ったらさ\\n{1E}なーに{1A}つんとして{1A}行っちまって\\n{1A}けっこう{1A}苦労しましたぜ…へへ\\n{1A}あんた…もしかして…\\n{1E}あ{1A}いや失敬{1B}{1A}にてたもんでね\\n{1A}つめたい人にね…耳の長いとこが…\\n{1A}ま{1A}人はあてになりませんやね{1B}\\n{1E}ところで{1A}·11··10··10·ゴールドだけど\\n{1A}海底温泉に{1A}入っていくかい？\\n{1A}",
+   "jp_show": "はい いらっしゃい 旅の人 \\n しかし なんだね お客さん\\n あっしも荷車ひいて 旅したけど\\n{1E}世の中 つめたい人もいるもんだね\\n 荷車が くぼみにはまってね\\n 助けてもらおうと 思ったらさ\\n{1E}なーに つんとして 行っちまって\\n けっこう 苦労しましたぜ…へへ\\n あんた…もしかして…\\n{1E}あ いや失敬 にてたもんでね\\n つめたい人にね…耳の長いとこが…\\n ま 人はあてになりませんやね \\n{1E}ところで [11][10][10]ゴールドだけど\\n 海底温泉に 入っていくかい？\\n",
+   "old_en": "Yes, welcome, traveler! \\n But say, traveler, \\n I've traveled pulling a cart myself, but \\n{1E}there sure are cold-hearted people in this world. \\n My cart got stuck in a rut, \\n and when I hoped for help, \\n{1E}they just turned up their noses and walked off. \\n It was quite a struggle... heh heh. \\n You... could it be... \\n{1E}Ah, no, excuse me. You just looked alike. \\n Like that cold-hearted one... with the long ears... \\n Well, you can't count on people. \\n{1E}By the way, it's [11][10][10] gold, \\n will you go into the undersea hot spring? \\n",
+   "constraints": "max_slot=261;lines<=1",
+   "fit": {
+    "src": "261",
+    "enc_bytes": "325",
+    "overflow_bytes": "64",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "25",
+    "pages": "8",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=261;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c75799b6a2d0",
+   "class": "dialogue",
+   "jp": "はいどうも{1B}{1A}·11··10··10·ゴールドね{1B}\\n{1A}ゆっくり{1A}あたたまってってよ{1B}",
+   "jp_show": "はいどうも [11][10][10]ゴールドね \\n ゆっくり あたたまってってよ",
+   "old_en": "Yes, thank you, [11][10][10] gold. \\n Take your time and warm up.",
+   "constraints": "max_slot=33;lines<=2",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "35",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_66cf80f73270",
+   "class": "dialogue",
+   "jp": "温泉入りたいのは{1A}わかるけどさ\\n{1A}お金を用意してから{1A}来てよね\\n{1A}·11··10··10·ゴールドだから{1B}{1A}ね{1B}",
+   "jp_show": "温泉入りたいのは わかるけどさ\\n お金を用意してから 来てよね\\n [11][10][10]ゴールドだから ね",
+   "old_en": "I know you want to get in the hot spring, \\n but come back once you've got the money. \\n It's [11][10][10] gold, okay?",
+   "constraints": "max_slot=54;lines<=1",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "70",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8a1309cfe112",
+   "class": "dialogue",
+   "jp": "お客さん{1A}あんまりゆっくりして\\n{1A}のぼせなさんなよ{1B}",
+   "jp_show": "お客さん あんまりゆっくりして\\n のぼせなさんなよ",
+   "old_en": "Traveler, don't soak too long \\n and get dizzy.",
+   "constraints": "max_slot=27;lines<=1",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "29",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f3d7b059e5dd",
+   "class": "dialogue",
+   "jp": "はい{1A}いらっしゃい{1A}旅の人{1B}\\n{1A}しかし{1A}なんだね{1A}お客さん\\n{1A}あっしも荷車ひいて{1A}旅したけど\\n{1E}世の中{1A}親切な人もいるもんだね\\n{1A}荷車が{1A}くぼみにはまって\\n{1A}困っていたんだけど\\n{1E}ひとつ返事で{1A}助けてくれて…\\n{1A}いやー{1A}助かったなー\\n{1A}\\n{1E}おや{1A}あんた…もしかして…\\n{1A}あ{1A}いや失敬{1B}{1A}にてたもんでね\\n{1A}耳の長いとこが…\\n{1E}ところで{1A}お客さん\\n{1A}海底温泉の入浴料は\\n{1A}ご一行様{1A}·11··10··10·ゴールドだよ\\n{1E}入っていくかい？\\n{1A}\\n{1A}",
+   "jp_show": "はい いらっしゃい 旅の人 \\n しかし なんだね お客さん\\n あっしも荷車ひいて 旅したけど\\n{1E}世の中 親切な人もいるもんだね\\n 荷車が くぼみにはまって\\n 困っていたんだけど\\n{1E}ひとつ返事で 助けてくれて…\\n いやー 助かったなー\\n \\n{1E}おや あんた…もしかして…\\n あ いや失敬 にてたもんでね\\n 耳の長いとこが…\\n{1E}ところで お客さん\\n 海底温泉の入浴料は\\n ご一行様 [11][10][10]ゴールドだよ\\n{1E}入っていくかい？\\n \\n",
+   "old_en": "Yes, welcome, traveler! \\n But say, traveler, \\n I've traveled pulling a cart myself, but \\n{1E}there sure are kind people in this world. \\n My cart got stuck in a rut \\n and I was in trouble, \\n{1E}and you helped me without a second thought... \\n Ah, that was a lifesaver. \\n \\n{1E}Oh, you... could it be... \\n Ah, no, excuse me. You just looked alike. \\n With the long ears... \\n{1E}By the way, traveler, \\n the undersea hot spring's bathing fee \\n for your whole party is [11][10][10] gold. \\n{1E}Will you go in? \\n",
+   "constraints": "max_slot=250;lines<=1",
+   "fit": {
+    "src": "250",
+    "enc_bytes": "295",
+    "overflow_bytes": "45",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "22",
+    "pages": "9",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=250;jp_lines=1"
+   }
+  }
+ ]
+}

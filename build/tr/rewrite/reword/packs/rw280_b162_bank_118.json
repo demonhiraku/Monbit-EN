@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw280_b162_bank_118",
+ "source_batch": "b162_bank_118",
+ "scene": "bank_118",
+ "names": "竜のキバ = Dragon Fang (short: DrgnFang); 満月の盾 = Full Moon Shield (short: FullMoon); 黄金の鎧 = Golden Armor (short: GoldML); 勇者の盾 = Hero's Shield (short: HeroSH); 鉄のボーガン = Iron Bowgun (short: Iron Xbow); 流星のムチ = Meteor Whip (short: M.Whip); 霧のローブ = Mist Robe; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "0fffc4fb94ce9f9c",
+ "rows": [
+  {
+   "unit_id": "u_1e08a9c3d23c",
+   "class": "dialogue",
+   "jp": "やややっ{1B}{1A}おおー{1B}\\n{1A}あなたは{1A}も{1A}もしや？\\n{1A}\\n{1E}大陸を救い{1A}町を復興させてくれた\\n{1A}うわさの{1A}勇気ある旅のお方では{1B}\\n{1A}これは{1A}失礼しました\\n{1E}まさか{1A}ほっ本当に\\n{1A}モンビットの大神官様が\\n{1A}こうして{1A}いらっしゃるとは{1B}\\n{1E}うむむ{1A}むむむむっ{1A}感動がっ\\n{1A}この感動が{1A}創作意欲を\\n{1A}わきたたせて{1A}くれましたっ{1B}\\n{1E}できます{1B}{1A}町の曲はできますぞ{1B}\\n{1A}今度{1A}町へいらした時には\\n{1A}町に{1A}音楽が{1A}流れてましょう{1B}\\n{1E}モンビットの大神官様\\n{1A}＠Ｍ様の{1A}勇気と力とその愛を\\n{1A}讃えた{1A}町の曲を作りますぞっ{1B}",
+   "jp_show": "やややっ おおー \\n あなたは も もしや？\\n \\n{1E}大陸を救い 町を復興させてくれた\\n うわさの 勇気ある旅のお方では \\n これは 失礼しました\\n{1E}まさか ほっ本当に\\n モンビットの大神官様が\\n こうして いらっしゃるとは \\n{1E}うむむ むむむむっ 感動がっ\\n この感動が 創作意欲を\\n わきたたせて くれましたっ \\n{1E}できます 町の曲はできますぞ \\n 今度 町へいらした時には\\n 町に 音楽が 流れてましょう \\n{1E}モンビットの大神官様\\n @M様の 勇気と力とその愛を\\n 讃えた 町の曲を作りますぞっ",
+   "old_en": "Wha-wha-what?! Ohhh! Could you be...?\\n{1E}The famous brave traveler who saved the continent and rebuilt the towns?\\nOh, forgive me!\\n{1E}No way... it's really true! The Great Priest of the Monbit is here like this!\\n{1E}Mmm, mmmmm! I'm moved! This emotion has stirred up my creative urge!\\n{1E}I can do it! I can make a town tune! Next time you come to town, music will be playing in the town!\\n{1E}Great Priest of the Monbit! I will compose a town tune praising @M's courage, strength, and love!",
+   "constraints": "max_slot=303;lines<=1",
+   "fit": {
+    "src": "303",
+    "enc_bytes": "324",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "20",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=303;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_cb2a2246085a",
+   "class": "markerless-plain",
+   "jp": "流星のムチ（りゅうせいのむち）\\n装備すると{1A}攻撃力が·18··15·ポイント\\nあがり{1A}連続攻撃ができる",
+   "jp_show": "流星のムチ（りゅうせいのむち）\\n装備すると 攻撃力が[18][15]ポイント\\nあがり 連続攻撃ができる",
+   "old_en": "Meteor Whip\\nWhen equipped, attack power rises by [18][15] points and allows consecutive attacks",
+   "constraints": "max_slot=59",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "66",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59"
+   }
+  }
+ ]
+}

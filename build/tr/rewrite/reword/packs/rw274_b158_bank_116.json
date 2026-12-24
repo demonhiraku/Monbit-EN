@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw274_b158_bank_116",
+ "source_batch": "b158_bank_116",
+ "scene": "bank_116",
+ "names": "隼ブーメラン = Falcon Boomerang (short: Falcon); 勇者の剣 = Hero's Sword (short: HeroSW)",
+ "fingerprint": "91ce32775148b745",
+ "rows": [
+  {
+   "unit_id": "u_b86d4097bd94",
+   "class": "dialogue",
+   "jp": "気に入りませんか？\\n{1A}また{1A}気が向いたら{1A}来てください\\n{1A}半額にさせて{1A}いただきますよ",
+   "jp_show": "気に入りませんか？\\n また 気が向いたら 来てください\\n 半額にさせて いただきますよ",
+   "old_en": "Not to your liking? Come back when you feel like it, and I'll let you have it for half price.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "59",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b25855f67d3f",
+   "class": "markerless-plain",
+   "jp": "隼ブーメラン（はやぶさぶーめらん）\\n装備すると{1A}遠・近の敵それぞれに\\n対して{1A}攻撃力が·17··15·ポイントあがる",
+   "jp_show": "隼ブーメラン（はやぶさぶーめらん）\\n装備すると 遠・近の敵それぞれに\\n対して 攻撃力が[17][15]ポイントあがる",
+   "old_en": "Falcon Boomerang\\nWhen equipped, attack power rises by [17][15] points against both distant and close enemies.",
+   "constraints": "max_slot=65",
+   "fit": {
+    "src": "65",
+    "enc_bytes": "71",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=65"
+   }
+  }
+ ]
+}

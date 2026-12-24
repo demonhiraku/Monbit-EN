@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw139_b083_bank_065",
+ "source_batch": "b083_bank_065",
+ "scene": "bank_065",
+ "names": "シーアランド = Sealand",
+ "fingerprint": "476d5df2f48e3679",
+ "rows": [
+  {
+   "unit_id": "u_3310cafdc4a0",
+   "class": "record",
+   "jp": "はい{1A}おつかれさーん{1B}\\n{1A}西の小屋に{1A}つきましたよ\\n{1A}気をつけて{1A}おりてくださいな",
+   "jp_show": "はい おつかれさーん \\n 西の小屋に つきましたよ\\n 気をつけて おりてくださいな",
+   "old_en": "Yes, good work! \\n We've reached the western hut.\\n Please get down carefully.",
+   "constraints": "max_slot=45",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "48",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45"
+   }
+  },
+  {
+   "unit_id": "u_d5acfb268465",
+   "class": "dialogue",
+   "jp": "はい{1A}それでは\\n{1A}つりかごの{1A}しゅっぱーつ{1B}{1B}",
+   "jp_show": "はい それでは\\n つりかごの しゅっぱーつ",
+   "old_en": "Right, here we go!\\n The hanging basket departs!",
+   "constraints": "max_slot=23;lines<=1",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "33",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c1b0ef13be37",
+   "class": "dialogue",
+   "jp": "では{1A}お客さん{1A}つりかごにどうぞ\\n{1A}お代は{1A}たったの·11··10·ゴールドだ\\n{1A}つりかごの{1A}しゅっぱーつ{1B}",
+   "jp_show": "では お客さん つりかごにどうぞ\\n お代は たったの[11][10]ゴールドだ\\n つりかごの しゅっぱーつ",
+   "old_en": "Step into the hanging basket, customer.\\n The fare is only [11][10] gold.\\n The hanging basket departs!",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "66",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6cc5b85d9044",
+   "class": "dialogue",
+   "jp": "お客さん{1B}{1A}困るねー\\n{1A}わしも{1A}商売なんだからね{1B}\\n{1A}お金を持って{1A}また来なさいな{1B}",
+   "jp_show": "お客さん 困るねー\\n わしも 商売なんだからね \\n お金を持って また来なさいな",
+   "old_en": "Customer, that's a problem...\\n I'm running a business here. \\n Come back when you have money.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "57",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2c2221d5449b",
+   "class": "dialogue",
+   "jp": "はい{1A}お客さん{1A}ついたよお\\n{1A}シーアランドの東側だよ{1B}\\n{1A}気をつけて{1A}おりてくださいよ",
+   "jp_show": "はい お客さん ついたよお\\n シーアランドの東側だよ \\n 気をつけて おりてくださいよ",
+   "old_en": "Yes, customer, we've arrived!\\n This is the east side of Sealand. \\n Please get down carefully.",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "59",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  }
+ ]
+}

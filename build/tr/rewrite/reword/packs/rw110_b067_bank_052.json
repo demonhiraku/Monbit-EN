@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw110_b067_bank_052",
+ "source_batch": "b067_bank_052",
+ "scene": "bank_052",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; バーマ = Bama; 邪帝ギール = Gheel; 邪王レッダ = Redda; フープの輪 = Hoop Ring; ミルク = Milk; アルジ = Arji; モッコロ = Mokkoro; コルボク族 = Kolbok; モンビット族 = Monbit",
+ "fingerprint": "41a0d95f109fde65",
+ "rows": [
+  {
+   "unit_id": "u_f79e053e880a",
+   "class": "dialogue",
+   "jp": "モッコロの村は\\n{1A}バーマという邪悪の者のために\\n{1A}ひどい目に{1A}あってるらしいぞ\\n{1E}バーマは{1A}村長さんを\\n{1A}自分のすむ洞くつへ\\n{1A}連れ去ってしまったらしいんだ\\n{1E}助けてやりたくても\\n{1A}とても{1A}わしらにはなぁ…\\n{1A}",
+   "jp_show": "モッコロの村は\\n バーマという邪悪の者のために\\n ひどい目に あってるらしいぞ\\n{1E}バーマは 村長さんを\\n 自分のすむ洞くつへ\\n 連れ去ってしまったらしいんだ\\n{1E}助けてやりたくても\\n とても わしらにはなぁ…\\n",
+   "old_en": "Mokkoro Village has suffered\\nterribly because of an evil one\\nnamed Bama.\\n{1E}Bama carried off the village\\nchief to the cave where he lives.\\n{1E}We'd love to help, but\\nit's beyond us...",
+   "constraints": "max_slot=119;lines<=9",
+   "fit": {
+    "src": "119",
+    "enc_bytes": "120",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=119;jp_lines=9"
+   }
+  }
+ ]
+}

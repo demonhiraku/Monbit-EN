@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw152_b089_bank_069",
+ "source_batch": "b089_bank_069",
+ "scene": "bank_069",
+ "names": "カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; 邪王バーブ = Baab; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); ビマール = Bimaal; ポロッサ = Porossa; トムス = Tomus; 邪王 = Evil King; モンビット族 = Monbit; ロシル族 = Rosil",
+ "fingerprint": "76208d919b7e366a",
+ "rows": [
+  {
+   "unit_id": "u_d26a5d00e0f0",
+   "class": "dialogue",
+   "jp": "ビマールの町にゃ{1A}踊りのうまい\\n{1A}かわええ{1A}女の子がいるってな\\n{1A}一度{1A}見に行ってみてえもんだな",
+   "jp_show": "ビマールの町にゃ 踊りのうまい\\n かわええ 女の子がいるってな\\n 一度 見に行ってみてえもんだな",
+   "old_en": "In Bimaal, they say there's a cute girl\\nwho's a great dancer.\\nI'd like to go see her once.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "58",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4eec8034f26c",
+   "class": "dialogue",
+   "jp": "邪帝ギールの邪悪の軍団が\\n{1A}うようよいるというのに\\n{1A}旅をするなんて{1A}勇気があるのねえ",
+   "jp_show": "邪帝ギールの邪悪の軍団が\\n うようよいるというのに\\n 旅をするなんて 勇気があるのねえ",
+   "old_en": "Evil Emperor Gheel's army of the evil one\\nis swarming everywhere,\\nand you're traveling? You're brave.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "67",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  }
+ ]
+}

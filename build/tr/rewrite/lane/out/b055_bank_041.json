@@ -1,0 +1,59 @@
+{
+ "batch_id": "b055_bank_041",
+ "ok": true,
+ "units": {
+  "u_24a7b24ea9b6": {
+   "faithful": "@D joined the party.\\n",
+   "final": "@D joined the party.\\n"
+  },
+  "u_de48d8f5e650": {
+   "faithful": "Oh, oh, ohhh! Y-you did it! At last, the legendary dragon...\\n{1E}Oh? Oh my? It's surprisingly small. But it is without a doubt a dragon. Please raise it big and strong.\\n{1E}The only ones who can defeat the Evil Emperor Gheel are the Monbit, who can befriend a dragon.",
+   "final": "Oh, oh, ohhh! Y-you did it! At last, the legendary dragon...\\n{1E}Oh? Oh my? It's surprisingly small. But it's a dragon, no doubt. Please raise it big and strong.\\n{1E}Only the Monbit, who can befriend a dragon, can defeat the Evil Emperor Gheel."
+  },
+  "u_a9742f815b92": {
+   "faithful": "The only ones who can defeat the Evil Emperor Gheel are the Monbit, who can befriend a dragon.",
+   "final": "Only the Monbit, who can befriend a dragon, can defeat the Evil Emperor Gheel."
+  },
+  "u_35e30cc047c6": {
+   "faithful": "Oh? Those ears of yours... What a miracle! So the Monbit still live in this world.\\n{1E}This very place is the altar where, since ancient times, the Great Priest of the Monbit has brought dragons to birth.\\n{1E}I am one who has been entrusted for generations with guarding these ruins. I know no details. You must have a power that ordinary people lack.\\n{1E}You must have the power of Psi. With that power, you should be able to read the stone tablet that we cannot read.\\n{1E}Please, I beg you. Bring the dragon to birth. And raise it strong.",
+   "final": "Oh? Those ears of yours... What a miracle! So the Monbit still live in this world.\\n{1E}This is the altar where, since ancient times, the Great Priest of the Monbit has brought dragons to birth.\\n{1E}I have guarded these ruins for generations. I know no details. You must have a power that ordinary people lack.\\n{1E}You must have the power of Psi. With it, you should be able to read the stone tablet we cannot read.\\n{1E}Please, I beg you. Bring the dragon to birth. And raise it strong."
+  },
+  "u_d55349d226c5": {
+   "faithful": "@M placed @[11] on the altar.",
+   "final": "@M placed @[11] on the altar."
+  },
+  "u_5936767adade": {
+   "faithful": "@M raised the ring of the Monbit seal high into the sky. The Yua's seal set in the ring of the Monbit seal gathered the light of heaven's blessing, and from the Yua's seal, filled with red radiance, red light gushed forth and wrapped @[11] in its glow.",
+   "final": "@M held the ring of the Monbit seal high to the heavens. The Yua's seal set in it gathered heaven's blessed light, and from the Yua's seal, blazing red, red light burst out and wrapped @[11] in its glow."
+  },
+  "u_448029292eb9": {
+   "faithful": "Pee.\\nPi, pee.\\n",
+   "final": "Pee.\\nPi, pee.\\n"
+  },
+  "u_1ee067326598": {
+   "faithful": "Now, by the power of Yua's seal,\\nthe last dragon was born.\\n",
+   "final": "Now, by the power of Yua's seal,\\nthe last dragon has been born.\\n"
+  },
+  "u_4ed86bc5f5cd": {
+   "faithful": "Please give a name to the Baby Dragon, who will become your precious traveling companion.",
+   "final": "Please give a name to the Baby Dragon, who will become your precious traveling companion."
+  },
+  "u_0d860608f27d": {
+   "faithful": "@[10] used Psi.\\n \\nThen, strangely enough, letters surfaced on the stone tablet.\\n \\nThis land is the altar where, since ancient times, the dragon, the great friend of us Monbit, has been brought to birth. Guiding the dragon as a friend is the work of the Great Priest of the Monbit, by the power of the Monbit seal.",
+   "final": "@[10] used Psi.\\n \\nThen, strangely enough, letters surfaced on the stone tablet.\\n \\nThis land is the altar where, since ancient times, the dragon, great friend of us Monbit, has been brought to birth. Guiding the dragon as a friend is the work of the Great Priest of the Monbit, by the power of the Monbit seal."
+  },
+  "u_df9d3b1f8d7f": {
+   "faithful": "@[10] used Psi.\\n \\nThen, strangely enough, letters surfaced on the stone tablet.\\n \\nPlace the dragon's egg on the altar.\\nRaise the ring of the holy Monbit seal high into the sky.\\nThe Yua's seal set in the ring gathers the great light of God's blessing\\nand will wrap the egg in its radiance.",
+   "final": "@[10] used Psi.\\n \\nThen, strangely, letters rose from the stone tablet.\\n \\nPlace the dragon's egg on the altar.\\nRaise the ring of the holy Monbit seal high into the sky.\\nThe Yua's seal set in the ring gathers the great light of God's blessing\\nand will wrap the egg in its glow."
+  },
+  "u_adc4abbd3a32": {
+   "faithful": "@[10] used Psi.\\n \\nThen, strangely enough, letters emerged on the stone tablet.\\n \\nFrom the egg bathed in light, before long, guided by Yua's seal, the great dragon shall be born. It is the duty of the Great Priest to raise the dragon that is born.\\n \\nWhen the dragon cries, it is when it wants food. If you give it Milk, it will stop crying. One who is the Great Priest must raise it with care.",
+   "final": "@[10] used Psi.\\n \\nThen, strangely, letters rose from the stone tablet.\\n \\nFrom the egg bathed in light, guided before long by Yua's seal, the great dragon shall be born. The Great Priest's duty is to raise the dragon that is born.\\n \\nWhen the dragon cries, it wants food. Give it Milk and it will stop crying. A Great Priest must raise it with care."
+  },
+  "u_2cc1cebdc1e2": {
+   "faithful": "@[10] used Psi.\\n \\nThe stone tablet is broken.\\n \\n",
+   "final": "@[10] used Psi.\\n \\nThe stone tablet is broken.\\n \\n"
+  }
+ },
+ "bad": {}
+}

@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw089_b054_bank_040",
+ "source_batch": "b054_bank_040",
+ "scene": "bank_040",
+ "names": "進化のコケ = Evolution Moss (short: EvoMoss)",
+ "fingerprint": "50a7e64cb0ed315b",
+ "rows": [
+  {
+   "unit_id": "u_543c85ee5461",
+   "class": "dialogue",
+   "jp": "よお{1B}{1A}おまえさんかい\\n{1A}そ{1A}そいつは{1A}進化のコケだね？\\n{1A}ありがたい{1B}早く使ってくれよ{1B}",
+   "jp_show": "よお おまえさんかい\\n そ そいつは 進化のコケだね？\\n ありがたい 早く使ってくれよ",
+   "old_en": "Hey, is that you? Th-that's Evolution Moss, right?\\nThanks a lot. Hurry and use it on me.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "59",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_94697e791cf7",
+   "class": "dialogue",
+   "jp": "よお{1B}{1A}おらぁ石男つうもんだ{1B}\\n{1A}石ころだからって{1A}バカにしちゃ\\n{1A}なんねえぞ{1B}",
+   "jp_show": "よお おらぁ石男つうもんだ \\n 石ころだからって バカにしちゃ\\n なんねえぞ",
+   "old_en": "Hey, I'm Stone Man.\\nDon't look down on me just 'cause I'm a rock.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "46",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0460be2c34cc",
+   "class": "dialogue",
+   "jp": "こう見えたってよぉ{1A}おらぁ\\n{1A}強いんだかんな{1B}{1A}それによぉ\\n{1A}とっても{1A}物知りなんだぜ{1B}\\n{1E}でもよ{1A}悲しいことによ\\n{1A}おらぁ{1A}石だから\\n{1A}歩くことが{1A}できねえんさ\\n{1E}そこで{1A}おまえさんによ\\n{1A}頼みてえんだ{1B}{1A}どこぞにな\\n{1A}進化のコケ{1A}つうのがあるそうだ\\n{1E}進化のコケを{1A}食うと{1A}おらも\\n{1A}歩けるように{1A}なれるってよ\\n{1A}旅の男に{1A}聞いたことがあるんだ\\n{1E}進化のコケ{1A}持ってきてくれたらよ\\n{1A}おまえさんの{1A}絶対に役に立つ物を\\n{1A}やっからよぉ{1B}{1A}頼むよ{1A}なっ{1B}",
+   "jp_show": "こう見えたってよぉ おらぁ\\n 強いんだかんな それによぉ\\n とっても 物知りなんだぜ \\n{1E}でもよ 悲しいことによ\\n おらぁ 石だから\\n 歩くことが できねえんさ\\n{1E}そこで おまえさんによ\\n 頼みてえんだ どこぞにな\\n 進化のコケ つうのがあるそうだ\\n{1E}進化のコケを 食うと おらも\\n 歩けるように なれるってよ\\n 旅の男に 聞いたことがあるんだ\\n{1E}進化のコケ 持ってきてくれたらよ\\n おまえさんの 絶対に役に立つ物を\\n やっからよぉ 頼むよ なっ",
+   "old_en": "I may look like this, but I'm strong, you know.\\nAnd I'm real knowledgeable, too.\\n{1E}But sadly, I'm a rock, so I can't walk.\\n{1E}So I've got a favor to ask. Somewhere out there,\\nthere's something called Evolution Moss, I hear.\\n{1E}A traveling man told me that if I eat Evolution Moss,\\nI'll be able to walk too.\\n{1E}Bring me Evolution Moss, and I'll give you something\\nthat's sure to be useful to you. Please, I'm begging you!",
+   "constraints": "max_slot=253;lines<=1",
+   "fit": {
+    "src": "253",
+    "enc_bytes": "275",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "20",
+    "pages": "7",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=253;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_56c4f62294ff",
+   "class": "dialogue",
+   "jp": "ありがとうよ{1A}ううっ{1A}おらぁ\\n{1A}ほんとに{1A}うれしいぜ{1B}\\n{1A}念願の{1A}旅をすることができる{1B}\\n{1E}おっと{1A}お礼をしねえとな{1B}\\n{1A}こいつは{1A}＠·11·{1A}つうんだ\\n{1A}北西にある池で使ってみるがいいや",
+   "jp_show": "ありがとうよ ううっ おらぁ\\n ほんとに うれしいぜ \\n 念願の 旅をすることができる \\n{1E}おっと お礼をしねえとな \\n こいつは @[11] つうんだ\\n 北西にある池で使ってみるがいいや",
+   "old_en": "Thank you. Ugh... I'm so happy.\\nI can finally go on the journey I've dreamed of.\\n{1E}Oops, I have to give you a thank-you gift.\\nThis is called @[11].\\nTry using it at the pond to the northwest.",
+   "constraints": "max_slot=100;lines<=1",
+   "fit": {
+    "src": "100",
+    "enc_bytes": "122",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "11",
+    "pages": "3",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=100;jp_lines=1"
+   }
+  }
+ ]
+}

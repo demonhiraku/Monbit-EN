@@ -1,0 +1,146 @@
+{"n": 1, "gloss": "A weapon effective against both far and near enemies.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 2, "gloss": "When you equip @[10](@[12]), defense power increases by @[11] points.", "difference": "Our English changes the structure from 'When you equip @[10](@[12])' to a label format '@[12] Equip'. It also removes the specific mention of '@[10]' as the object being equipped, though it is implied by the context of the item name.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 3, "gloss": "When equipped, speed increases by @[11] points.", "difference": "Our English changes 'speed' to 'Agility'.", "verdict": "WRONG", "sure": "high", "suggestion": "@[12] Equip: Speed +@[11]"}
+{"n": 4, "gloss": "@[10](@[12]) When equipped, agility increases by ? points.", "difference": "Our English removes the name @[10] and the parenthetical @[12] structure, changing it to a direct instruction. It also changes 'increases by' to a '+' symbol.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 5, "gloss": "During battle, if used with an item, magic @[10] effect is exerted.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 6, "gloss": "If used during battle", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 7, "gloss": "Strong man and", "difference": "The Japanese 'じょうぶなまんと' (joubu na man to) means 'Strong man and', whereas our English says 'Sturdy Cloak'. The Japanese refers to a person (man) and a physical attribute (strong/sturdy), while our English refers to an object (cloak).", "verdict": "WRONG", "sure": "high", "suggestion": "Strong man and"}
+{"n": 8, "gloss": "Warrior's mantle", "difference": "Our English uses 'Cloak' instead of 'Mantle'.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 9, "gloss": "Kuraman to", "difference": "The reference translates the name as 'Kuraman', while our English uses 'Kyura'. The reference includes the particle 'to' (indicating direction or target), which is omitted in our English.", "verdict": "NAME", "sure": "high", "suggestion": "Kyura Cloak"}
+{"n": 10, "gloss": "Hayabusa's mantle", "difference": "The reference uses 'mantle', while our English uses 'cloak'. The Japanese 'まんと' (mantle) is more specific than 'cloak', but they are functionally similar in a fantasy context.", "verdict": "OK", "sure": "low", "suggestion": ""}
+{"n": 11, "gloss": "The skin mantle", "difference": "The reference uses 'skin' (けがわ), while our English uses 'fur'. The reference uses 'mantle', while our English uses 'cloak'.", "verdict": "WRONG", "sure": "high", "suggestion": "Skin Mantle"}
+{"n": 12, "gloss": "Travel hat", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 13, "gloss": "River helmet", "difference": "The Japanese 'かわ' (kawa) means 'leather', but the reference 'River' is a mistranslation of 'kawa' (川). The Japanese 'かぶと' (kabuto) means 'helmet'. Our English correctly identifies the material (leather) but the reference is incorrect.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 14, "gloss": "iron helmet", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 15, "gloss": "The mask of the Rai.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 16, "gloss": "Strange mask", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 17, "gloss": "Hasha's iron face.", "difference": "Our English uses 'Mask' instead of 'Face'.", "verdict": "WRONG", "sure": "high", "suggestion": "Hasha's Iron Face"}
+{"n": 18, "gloss": "Iron face", "difference": "Our English uses 'Mask' instead of 'Face'.", "verdict": "WRONG", "sure": "high", "suggestion": "Iron Face"}
+{"n": 19, "gloss": "Wisdom helmet", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 20, "gloss": "Yuuki's helmet", "difference": "Our English changes the possessive 'Yuuki's' to a descriptive name 'Courage'.", "verdict": "WRONG", "sure": "high", "suggestion": "Yuuki's Helmet"}
+{"n": 21, "gloss": "The helmet of the Great God.", "difference": "The reference says 'Great God', while our English says 'Great Priest'. The Japanese 'だいしんかん' (Daishinkan) can refer to a Great Deity/God or a Great Priest depending on context, but 'Priest' is a specific role change.", "verdict": "WRONG", "sure": "high", "suggestion": "Great God Helm"}
+{"n": 22, "gloss": "white ribbon", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 23, "gloss": "Star god ornament", "difference": "The reference uses 'god' (kami) and 'ornament' (kazari), while our English uses 'Hairpin'. The Japanese 'kazari' is a general term for decoration/ornament.", "verdict": "WRONG", "sure": "high", "suggestion": "Star God Ornament"}
+{"n": 24, "gloss": "Moon Veil", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 25, "gloss": "The crown of crystal", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 26, "gloss": "The crown of light", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 27, "gloss": "traveler's clothes", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 28, "gloss": "sturdy clothes", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 29, "gloss": "leather armor", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 30, "gloss": "Armor of some kind", "difference": "The Japanese 'どうの' (dou no) means 'some kind of' or 'something like,' whereas our English specifies 'Bronze.' The reference translation is more accurate to the Japanese.", "verdict": "WRONG", "sure": "high", "suggestion": "Some kind of armor"}
+{"n": 31, "gloss": "iron armor", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 32, "gloss": "Armor of darkness", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 33, "gloss": "Steel armor", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 34, "gloss": "Armor of great strength", "difference": "Our English changes 'great strength' to 'Strongman'.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 35, "gloss": "Hero's armor", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 36, "gloss": "Armor of the Great God", "difference": "The reference translates 'だいしんかん' (Daishinkan) as 'Great God', but our English translates it as 'Great Priest'.", "verdict": "WRONG", "sure": "high", "suggestion": "Armor of the Great God"}
+{"n": 37, "gloss": "Tsubasa's dress", "difference": "Our English removes the possessive 'Tsubasa's'.", "verdict": "MISSING", "sure": "low", "suggestion": "Tsubasa's Dress"}
+{"n": 38, "gloss": "Silk robe", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 39, "gloss": "Mist robe", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 40, "gloss": "Magic robe", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 41, "gloss": "Robe of light", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 42, "gloss": "Shield", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 43, "gloss": "How to make", "difference": "The Japanese 'どうのたて' (Dō no tate) refers to a 'Bronze Shield' (or 'Shield of Bronze'), whereas the reference 'How to make' is a completely different action/instruction. Our English matches the Japanese meaning, but the reference is incorrect.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 44, "gloss": "iron shield", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 45, "gloss": "The wall of Megaro", "difference": "Our English changes 'wall' to 'Shield' and 'Megaro' to 'Megalo'.", "verdict": "WRONG", "sure": "high", "suggestion": "Megaro Wall"}
+{"n": 46, "gloss": "The wall of laughter", "difference": "Our English changes 'wall' to 'shield'.", "verdict": "WRONG", "sure": "high", "suggestion": "Wall of Laughter"}
+{"n": 47, "gloss": "Steel shield", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 48, "gloss": "Gya! Gya! Pterad has flown down! Gya! What are you! You are my food gya! I won't forgive your intrusion gya!", "difference": "Our English changes 'I won't forgive your intrusion' to 'You can steal it'. The Japanese 'よこどりは ゆるさん' means 'I won't forgive your intrusion/trespassing'.", "verdict": "WRONG", "sure": "high", "suggestion": "You can't trespass, gya!"}
+{"n": 49, "gloss": "The pillar of light", "difference": "The reference and Japanese describe a 'pillar of light' (らいめいのたて), but our English says 'Thunder Shield'. The element (light vs. thunder) and the object (pillar vs. shield) are completely different.", "verdict": "WRONG", "sure": "high", "suggestion": "Pillar of Light"}
+{"n": 50, "gloss": "Shield of justice", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 51, "gloss": "The hero's shield", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 52, "gloss": "Benamas's tower", "difference": "The reference and Japanese refer to a 'tower' (たて), while our English says 'Shield'.", "verdict": "WRONG", "sure": "high", "suggestion": "Benamas's Tower"}
+{"n": 53, "gloss": "The shining flag", "difference": "Our English changes 'flag' to 'Shield'.", "verdict": "WRONG", "sure": "high", "suggestion": "Radiant Flag"}
+{"n": 54, "gloss": "The shield of the Great God.", "difference": "The Japanese 'だいしんかん' (Daishinkan) refers to a 'Great God' or 'Great Deity,' whereas our English uses 'Great Priest.' The reference translation is more accurate to the Japanese text.", "verdict": "WRONG", "sure": "high", "suggestion": "Great God Shield"}
+{"n": 55, "gloss": "Starry sky", "difference": "Our English changes 'sky' to 'Shield'.", "verdict": "WRONG", "sure": "high", "suggestion": "Starry Sky"}
+{"n": 56, "gloss": "The banner of the crescent moon", "difference": "The reference and Japanese use 'banner' (たて), while our English uses 'Shield'.", "verdict": "WRONG", "sure": "high", "suggestion": "Crescent Moon Banner"}
+{"n": 57, "gloss": "Full moon shield", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 58, "gloss": "Shield of light", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 59, "gloss": "No travel", "difference": "The reference translates 'たびのないふ' as 'No travel', but the Japanese is 'たびのないふ' (Tabi no nai fu), which is a phonetic rendering of 'Travel Knife' (Tabi no Nai Fu). Our English correctly identifies the item name, whereas the reference is a literal mistranslation of the sounds.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 60, "gloss": "exploration", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 61, "gloss": "Wooden bow", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 62, "gloss": "Iron bow", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 63, "gloss": "Climbing wall", "difference": "The reference translates the term as 'Climbing wall', whereas our English translates it as 'Wood Boomerang'. The Japanese 'きのぼーがん' (Kinobogan) is likely a phonetic transcription of 'Climbing Wall' or a specific fantasy term, but 'Wood Boomerang' is a completely different object.", "verdict": "WRONG", "sure": "high", "suggestion": "Climbing wall"}
+{"n": 64, "gloss": "Steel Bowgun", "difference": "Our English says 'Boomerang' instead of 'Bowgun'.", "verdict": "WRONG", "sure": "high", "suggestion": "Steel Bowgun"}
+{"n": 65, "gloss": "Stone's", "difference": "Our English changes the noun from 'Stone's' (possessive) to 'Stone Axe' (a specific weapon). The Japanese 'いしおの' (ishi no) literally means 'Stone's' or 'of stone'.", "verdict": "WRONG", "sure": "high", "suggestion": "Stone's"}
+{"n": 66, "gloss": "iron hammer", "difference": "Our English says 'Axe' instead of 'Hammer'.", "verdict": "WRONG", "sure": "high", "suggestion": "Iron Hammer"}
+{"n": 67, "gloss": "Steel hammer", "difference": "Our English says 'Axe' instead of 'Hammer'.", "verdict": "WRONG", "sure": "high", "suggestion": "Steel Hammer"}
+{"n": 68, "gloss": "Iron bowgun", "difference": "Our English says 'Boomerang' instead of 'Bowgun'.", "verdict": "WRONG", "sure": "high", "suggestion": "Iron Bowgun"}
+{"n": 69, "gloss": "Dono-ken", "difference": "The reference is a phonetic transcription of the Japanese, while our English translates the meaning of the item.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 70, "gloss": "Iron sword", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 71, "gloss": "Steel sword", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 72, "gloss": "Hero's sword", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 73, "gloss": "Sword of Megaro", "difference": "Our English uses 'Megalo' instead of 'Megaro'.", "verdict": "NAME", "sure": "high", "suggestion": "Megaro Sword"}
+{"n": 74, "gloss": "Jewel sword", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 75, "gloss": "Legendary sword", "difference": "Our English uses 'Legend' as a noun/modifier, whereas the reference and Japanese imply 'Legendary' (an adjective).", "verdict": "OK", "sure": "low", "suggestion": ""}
+{"n": 76, "gloss": "Ryusei's Sword", "difference": "Our English changes the possessive 'Ryusei's' to a descriptive 'Shooting Star'.", "verdict": "WRONG", "sure": "high", "suggestion": "Ryusei's Sword"}
+{"n": 77, "gloss": "Illusory sword", "difference": "Our English uses 'Phantom' instead of 'Illusory'.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 78, "gloss": "Sword of the Holy Land", "difference": "The reference says 'Holy Land', but our English says 'Holy Flame'. The Japanese 'せいえん' (Seien) can mean 'Holy Land' (聖園) or 'Holy Flame' (聖炎).", "verdict": "WRONG", "sure": "high", "suggestion": "Sword of the Holy Land"}
+{"n": 79, "gloss": "Sword of the Sun", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 80, "gloss": "Moonlight shield", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 81, "gloss": "Sword of the Great God", "difference": "The reference translates 'だいしんかん' as 'Great God', but our English translates it as 'Great Priest'.", "verdict": "WRONG", "sure": "high", "suggestion": "Great God's Sword"}
+{"n": 82, "gloss": "A flower without a crystal.", "difference": "Our English changes the object from a 'flower' to a 'knife'. The Japanese 'ふ' (fu) is the start of 'flower' (はな/はな), but 'knife' would be 'はって/ナイフ'.", "verdict": "WRONG", "sure": "high", "suggestion": "Crystal-less Flower"}
+{"n": 83, "gloss": "Starless night", "difference": "Our English changes 'night' to 'Knife'.", "verdict": "WRONG", "sure": "high", "suggestion": "Starless Night"}
+{"n": 84, "gloss": "boomerang", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 85, "gloss": "Hayabusa Blue Mermaid", "difference": "Our English uses 'Boomerang' instead of 'Blue Mermaid'.", "verdict": "WRONG", "sure": "high", "suggestion": "Hayabusa Blue Mermaid"}
+{"n": 86, "gloss": "Chakuramu", "difference": "The spelling is different (Chakram vs. Chakuramu).", "verdict": "NAME", "sure": "low", "suggestion": "Chakuramu"}
+{"n": 87, "gloss": "Wind chakra.", "difference": "Our English uses 'Chakram' (a circular weapon) while the reference uses 'Chakra' (energy). The Japanese 'ちゃくらむ' (Chakuramu) is ambiguous but phonetically closer to 'Chakram'.", "verdict": "WRONG", "sure": "high", "suggestion": "Wind Chakra"}
+{"n": 88, "gloss": "leather whip", "difference": "Our English changes 'leather' to 'River'.", "verdict": "WRONG", "sure": "high", "suggestion": "Leather Whip"}
+{"n": 89, "gloss": "Spiked whip", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 90, "gloss": "Meteor whip", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 91, "gloss": "The wand of invitation", "difference": "The reference uses 'wand' while our English uses 'staff'. The reference uses 'invitation' while our English uses 'summon'.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 92, "gloss": "Staff of recovery", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 93, "gloss": "Love's staff", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 94, "gloss": "Staff of Genmu", "difference": "Our English changes the name from 'Genmu' to 'Illusion'.", "verdict": "WRONG", "sure": "high", "suggestion": "Staff of Genmu"}
+{"n": 95, "gloss": "Staff of light", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 96, "gloss": "Hammer", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 97, "gloss": "Oh, Hammer.", "difference": "Our English changes 'Oh' (an exclamation) to 'Great' (an adjective).", "verdict": "WRONG", "sure": "high", "suggestion": "Oh, Hammer"}
+{"n": 98, "gloss": "Cooperative Hammer", "difference": "Our English changes 'Cooperative' to 'Mighty'.", "verdict": "WRONG", "sure": "high", "suggestion": "Cooperative Hammer"}
+{"n": 99, "gloss": "Lucky ball", "difference": "The word 'Orb' is used instead of 'Ball'.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 100, "gloss": "Giant mushroom", "difference": "The reference says 'mushroom', but our English says 'Moss'. The Japanese 'きのこ' (kinoko) means mushroom.", "verdict": "WRONG", "sure": "high", "suggestion": "Giant Mushroom"}
+{"n": 101, "gloss": "The Mantle of the Shimmering Heat", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 102, "gloss": "Hajano manto", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 103, "gloss": "Great Spirit Man.", "difference": "Our English changes 'Man' to 'Priest Mantle'. The Japanese 'だいしんかんまん' (Daishinkanman) is a compound word where 'Daishinkan' refers to a Great Spirit/Great Priest and 'Man' refers to a person/man. Our English interprets 'Man' as 'Mantle' (a garment), which is a different noun.", "verdict": "WRONG", "sure": "high", "suggestion": "Great Spirit Man"}
+{"n": 104, "gloss": "The princess's ear decorations", "difference": "Our English changes 'ear decorations' to 'earring'.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 105, "gloss": "Fantasy ear decorations", "difference": "Our English uses 'Phantom' instead of 'Fantasy'. 'Earring' is singular, while the reference is plural.", "verdict": "WRONG", "sure": "high", "suggestion": "Fantasy Earring"}
+{"n": 106, "gloss": "Earrings of temptation", "difference": "Our English uses 'Bewitching' instead of 'Temptation'.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 107, "gloss": "Light's ear ornament", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 108, "gloss": "Armor of fire", "difference": "The reference says 'fire' (fire/flame), but our English says 'Golden'. The Japanese 'おうごん' (ougon) means 'gold'.", "verdict": "WRONG", "sure": "high", "suggestion": "Golden Armor"}
+{"n": 109, "gloss": "Flower necklace", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 110, "gloss": "As expected, Evil King Ero seems to have hidden somewhere along with the Koma Fortress, fearing the light of the dark monsters... To defeat Ero, intense light is necessary... That's right! Lord @M! There is a lotus pond in a place after crossing one of the northern mountains, and Dewgrass grows there! If we have even Dewgrass, even the Evil King will not have a chance! Please prepare the Dewgrass. By that time, let us occupy the location of the Koma Fortress!", "difference": "The reference says 'north' (北), but our English says 'south'. The reference says 'after crossing one of the northern mountains', while our English says 'Past one mountain'. The reference says 'let us occupy the location', while our English says 'I'll divine where the Koma Fortress lies'.", "verdict": "WRONG", "sure": "high", "suggestion": "Yes, @M. Past one mountain to the north is a lotus pond, and Dewgrass grows there. With Dewgrass, even the Evil King won't stand a chance. Prepare Dewgrass. By then I'll find where the Koma Fortress lies."}
+{"n": 111, "gloss": "Hey! @M, I have something I want you to listen to! Actually, I am... no, I am a member of the same Monbit tribe as you. I am called Princess @Q of the Monbit tribe. I am sorry for staying silent. I was saved by your father's Great Priest, was raised by a servant, and was hiding in Sealand. However, I heard a rumor that there is someone who saved Yourland and Karialand, and I thought perhaps it was you.", "difference": "The reference says 'your father's Great Priest', but our English says 'Your brother, the Great Priest'. The reference says 'raised by a servant', but our English says 'My nurse raised me'. The reference says 'I am sorry for staying silent', but our English says 'I'm sorry for hiding it'.", "verdict": "WRONG", "sure": "high", "suggestion": "Hey, @M. I have something to tell you. Actually, I... no, I'm a Monbit, just like you. I'm @Q, princess of the Monbit. Sorry for staying silent. I was saved by your father's Great Priest, raised by a servant, and hidden in Sealand. But I heard a rumor that someone saved Yourland and Karialand, and I wondered if it was you."}
+{"n": 112, "gloss": "The [10]..[19] man was a spy.", "difference": "The name/identifier [10]..[19] is missing.", "verdict": "MISSING", "sure": "low", "suggestion": "The [10]..[19] man was a spy."}
+{"n": 113, "gloss": "The man was a spy!", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 114, "gloss": "Quinant took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 115, "gloss": "Gyada took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 116, "gloss": "Evil King Ero took a battle stance! At the same time, he used the evil ability Dark Clone.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 117, "gloss": "The Shadow took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 118, "gloss": "Bama took a fighting stance! Bama attacked as soon as he was ready.", "difference": "Our English uses 'braced himself' instead of 'was ready'.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 119, "gloss": "Maguda took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 120, "gloss": "The Great Boar took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 121, "gloss": "Brakeel took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 122, "gloss": "ShadyGuy took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 123, "gloss": "Algoll took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 124, "gloss": "Gozamic took a battle stance! Gozamic's preemptive attack", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 125, "gloss": "Kukuku, after all, Monbit is only that level of thing!", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 126, "gloss": "Guohohohoh! It is nothing... Guohohohohoh!", "difference": "Our English changes 'nothing' to 'dull'.", "verdict": "WRONG", "sure": "high", "suggestion": "Guoh hoh hoh! It's nothing..."}
+{"n": 127, "gloss": "Pffft. Buhohohohou! Redda is strong! Strong! Lord Gheel is pleased!", "difference": "Our English leaves out 'Lord Gheel is pleased!' and the specific laugh 'Buhohohohou'.", "verdict": "MISSING", "sure": "high", "suggestion": "Bufu, buho! Redda's so strong! Lord Gheel is pleased!"}
+{"n": 128, "gloss": "Buhi. Buhihihihi. No way. It's my victory!", "difference": "Our English changes 'It's my victory' to 'I win' and 'No way' to 'You can't beat me'.", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 129, "gloss": "To challenge me in battle, you fools! Fufu... Fufufufufu... Fuhahahahahaha...", "difference": "Our English changes 'me' to 'us'.", "verdict": "WRONG", "sure": "high", "suggestion": "You dare challenge me, you fools!"}
+{"n": 130, "gloss": "Defeated the Spy.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 131, "gloss": "Defeated Quinant.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 132, "gloss": "Gu gu guo! This... this shouldn't be... G... Gheel-sama. I am... sorry... no! I defeated Evil King Ero!", "difference": "Our English changes 'I am... sorry' to 'Forgive... me'. The reference includes 'no!' before the final statement, which our English omits.", "verdict": "OK", "sure": "low", "suggestion": ""}
+{"n": 133, "gloss": "Buffa!! You are strong! This... Buko! I defeated Evil King Redda!", "difference": "Our English leaves out 'I defeated Evil King Redda!' and 'You are strong!' is changed to 'Y-you... strong...'.", "verdict": "MISSING", "sure": "high", "suggestion": "Bufaaah!! Y-you're strong! This... Buko! I defeated Evil King Redda!"}
+{"n": 134, "gloss": "Buhee! Buhi... I... lost... I defeated the Great Boar!", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 135, "gloss": "Gu guho! That you have such power... is... something... I defeated Algoll!", "difference": "The reference and Japanese include 'I defeated Algoll!', which is completely missing from our English. Our English also changes the sentence structure from a reaction to the existence of power into a 'To think' construction.", "verdict": "MISSING", "sure": "high", "suggestion": "Gu-guh! To think you have such power... I defeated Algoll!"}
+{"n": 136, "gloss": "Defeated Gozamic.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 137, "gloss": "Gu Guwa! This this light is... Guaa!", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 138, "gloss": "Nu nu—! The dark clone is...", "difference": "Our English changes 'dark' to 'shadow'.", "verdict": "OK", "sure": "low", "suggestion": ""}
+{"n": 139, "gloss": "Customer, you do not have enough money!", "difference": "The English says the opposite of the Japanese. The Japanese says 'you do not have enough money' (たりません), while our English says 'you do have enough money'.", "verdict": "WRONG", "sure": "high", "suggestion": "Customer, you don't have enough money!"}
+{"n": 140, "gloss": "Bakun took a battle stance! Bakun's preemptive attack", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 141, "gloss": "Ape took a fighting stance! Ape's preemptive attack", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 142, "gloss": "Spider took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 143, "gloss": "Evil King Bing took a battle stance!", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 144, "gloss": "Onada took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 145, "gloss": "BlkDrg took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}
+{"n": 146, "gloss": "Pterad took a fighting stance.", "difference": "none", "verdict": "OK", "sure": "high", "suggestion": ""}

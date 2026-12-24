@@ -1,0 +1,23 @@
+{
+ "batch_id": "b216_bank_046",
+ "ok": true,
+ "units": {
+  "u_66210af76f0f": {
+   "faithful": "Oh, what are you? Where did you come in from?",
+   "final": "Oh, what are you?\\nWhere did you come in from?"
+  },
+  "u_9f433550e3c7": {
+   "faithful": "@[10] used Psi.",
+   "final": "@[10] used Psi."
+  },
+  "u_f04e7d8fdaa8": {
+   "faithful": "This is the Dark Room that leads to Lord Ero's chamber... Oh? Now that I look closer, what are you, you suspicious fellow.",
+   "final": "This is the Dark Room leading to Lord Ero's chamber... Oh? Looking closer, you're a suspicious one."
+  },
+  "u_9f7cd1b9c6aa": {
+   "faithful": "@[10] spat poison.",
+   "final": "@[10] spat poison."
+  }
+ },
+ "bad": {}
+}

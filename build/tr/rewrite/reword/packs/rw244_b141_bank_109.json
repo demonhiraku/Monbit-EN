@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw244_b141_bank_109",
+ "source_batch": "b141_bank_109",
+ "scene": "bank_109",
+ "names": "オースランド = Ausland; 邪王ブール = Buul; 邪帝ギール = Gheel; セイドン = Seidon; マランゼ = Maranze; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "a4b61e2af90a2a24",
+ "rows": [
+  {
+   "unit_id": "u_7bb6d2c2186d",
+   "class": "dialogue",
+   "jp": "と{1A}すれば\\n{1A}邪王ブールは{1A}アメリの印を\\n{1A}持っているのでしょうな",
+   "jp_show": "と すれば\\n 邪王ブールは アメリの印を\\n 持っているのでしょうな",
+   "old_en": "Then the Evil King Buul\\n must hold Ameri's seal,\\n I suppose.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "39",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0776cc6c3f58",
+   "class": "dialogue",
+   "jp": "ああ{1A}なんて恐しい…\\n{1A}いよいよ{1A}邪悪の軍団が\\n{1A}村に{1A}乗り込んできたのかのう{1B}",
+   "jp_show": "ああ なんて恐しい…\\n いよいよ 邪悪の軍団が\\n 村に 乗り込んできたのかのう",
+   "old_en": "Oh, how terrible...\\n Has the army of the evil one\\n finally come into the village?",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "50",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1b88594c9247",
+   "class": "dialogue",
+   "jp": "ああ{1A}なんということじゃ\\n{1A}世界は{1A}このまま\\n{1A}ギールに{1A}征服されるのかのう…",
+   "jp_show": "ああ なんということじゃ\\n 世界は このまま\\n ギールに 征服されるのかのう…",
+   "old_en": "Oh, what a thing this is!\\n Will the world be conquered\\n by Gheel just like this...?",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "50",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c1a80d752672",
+   "class": "dialogue",
+   "jp": "いったい{1A}あなた方は\\n{1A}どういう方たちなのでしょう{1B}\\n{1A}セイドンが{1A}助けてくれるなんて…",
+   "jp_show": "いったい あなた方は\\n どういう方たちなのでしょう \\n セイドンが 助けてくれるなんて…",
+   "old_en": "Just who are you people?\\n What sort of people are you,\\n that Seidon would help you...?",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "53",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2b2793f23d5b",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}マランゼ村の…\\n{1A}\\n{1A}",
+   "jp_show": "まあ マランゼ村の…\\n \\n",
+   "old_en": "Oh my, from Maranze Village...",
+   "constraints": "max_slot=17;lines<=3",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "20",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "118",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1b8f508dfc8f",
+   "class": "dialogue",
+   "jp": "お婆ちゃん{1B}\\n{1A}よく{1A}来てくれたわねえ\\n{1A}うれしいわ{1B}",
+   "jp_show": "お婆ちゃん \\n よく 来てくれたわねえ\\n うれしいわ",
+   "old_en": "Grandma,\\n how good of you to come.\\n I'm so happy.",
+   "constraints": "max_slot=29;lines<=1",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "31",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_03083b0f6159",
+   "class": "dialogue",
+   "jp": "お婆ちゃんを\\n{1A}助けていただいた上\\n{1A}送っていただき{1A}すいません\\n{1E}ところで{1A}この村も\\n{1A}最近{1A}変なことが\\n{1A}あるんですの…\\n{1E}やけに{1A}地震が多くなって\\n{1A}とっても{1A}不安なんですのよ\\n{1A}\\n{1E}ただでさえ\\n{1A}邪帝ギールのために\\n{1A}皆{1A}おびえて{1A}くらしているのに\\n{1E}いったい\\n{1A}この上{1A}何があるというのか\\n{1A}とても{1A}心配ですのよ",
+   "jp_show": "お婆ちゃんを\\n 助けていただいた上\\n 送っていただき すいません\\n{1E}ところで この村も\\n 最近 変なことが\\n あるんですの…\\n{1E}やけに 地震が多くなって\\n とっても 不安なんですのよ\\n \\n{1E}ただでさえ\\n 邪帝ギールのために\\n 皆 おびえて くらしているのに\\n{1E}いったい\\n この上 何があるというのか\\n とても 心配ですのよ",
+   "old_en": "Thank you for rescuing\\n my grandma and bringing\\n her here.\\n{1E}By the way, strange things\\n have been happening in this\\n village lately...\\n{1E}There have been far too many\\n earthquakes, and I am so uneasy.\\n\\n{1E}Even as it is, everyone lives\\n in fear because of the Evil Emperor Gheel.\\n{1E}What on earth could happen\\n on top of all that?\\n I am so worried.",
+   "constraints": "max_slot=182;lines<=15",
+   "fit": {
+    "src": "182",
+    "enc_bytes": "211",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "16",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=182;jp_lines=15"
+   }
+  },
+  {
+   "unit_id": "u_7b5b412363db",
+   "class": "dialogue",
+   "jp": "おや{1A}あんた方\\n{1A}無事だったかい？\\n{1A}あれま…\\n{1E}頭に{1A}タンコブつくっちまって\\n{1A}大丈夫かいの？\\n{1A}気をつけなされや…うひゃひゃ{1B}",
+   "jp_show": "おや あんた方\\n 無事だったかい？\\n あれま…\\n{1E}頭に タンコブつくっちまって\\n 大丈夫かいの？\\n 気をつけなされや…うひゃひゃ",
+   "old_en": "Oh, you folks,\\n so you made it through safely?\\n Well, well...\\n{1E}You've got a bump on your head.\\n Are you all right?\\n Do be careful... hee hee hee.",
+   "constraints": "max_slot=75;lines<=6",
+   "fit": {
+    "src": "75",
+    "enc_bytes": "94",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=75;jp_lines=6"
+   }
+  }
+ ]
+}

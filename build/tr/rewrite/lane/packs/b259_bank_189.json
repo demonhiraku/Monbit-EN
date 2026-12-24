@@ -1,0 +1,18 @@
+{
+ "batch_id": "b259_bank_189",
+ "scene": "bank_189",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_1c76d0f0a463",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=31",
+   "jp": "攻撃力が＠·11·になった{1B}\\n防御力が＠·12·になった{1B}",
+   "jp_show": "攻撃力が@[11]になった \\n防御力が@[12]になった",
+   "legacy_len": 31
+  }
+ ]
+}

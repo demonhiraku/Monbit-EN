@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw188_b110_bank_085",
+ "source_batch": "b110_bank_085",
+ "scene": "bank_085",
+ "names": "邪王ブール = Buul; 邪帝ギール = Gheel",
+ "fingerprint": "9c134f2b06cba717",
+ "rows": [
+  {
+   "unit_id": "u_a7411807d9e6",
+   "class": "dialogue",
+   "jp": "ムオ{1A}ムオーン{1B}\\n{1A}おお{1A}よく来たな\\n{1A}元気そうではないか{1B}",
+   "jp_show": "ムオ ムオーン \\n おお よく来たな\\n 元気そうではないか",
+   "old_en": "Muo, muooon! \\n Oh, you've come at last.\\n You look well, don't you?",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "43",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "137",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2c3f7ee23010",
+   "class": "dialogue",
+   "jp": "私も{1A}子供も{1A}元気でいるぞ{1B}\\n{1A}このような島でも\\n{1A}うわさは{1A}流れてくるものだ",
+   "jp_show": "私も 子供も 元気でいるぞ \\n このような島でも\\n うわさは 流れてくるものだ",
+   "old_en": "My child and I are doing fine. \\n Even on an island like this,\\n rumors find their way here.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "58",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_aaf63ae24d51",
+   "class": "dialogue",
+   "jp": "ますます{1A}たくましくなって\\n{1A}邪悪の者と\\n{1A}戦い続けているようだな",
+   "jp_show": "ますます たくましくなって\\n 邪悪の者と\\n 戦い続けているようだな",
+   "old_en": "You've grown ever stronger,\\n and it seems you keep fighting\\n the evil one.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "48",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_39a821820bcf",
+   "class": "dialogue",
+   "jp": "ムオ{1A}ムオーン{1B}\\n{1A}その愛と{1A}勇気のある行動が\\n{1A}世界を{1A}平和にできるはずだ",
+   "jp_show": "ムオ ムオーン \\n その愛と 勇気のある行動が\\n 世界を 平和にできるはずだ",
+   "old_en": "Muo, muooon! \\n Your loving, courageous deeds\\n should bring peace to the world.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "51",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6342f438ff33",
+   "class": "markerless-plain",
+   "jp": "平和にできるはずだ\\n",
+   "jp_show": "平和にできるはずだ\\n",
+   "old_en": "should bring peace.",
+   "constraints": "max_slot=60",
+   "fit": {
+    "src": "11",
+    "enc_bytes": "12",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "131",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=11"
+   }
+  },
+  {
+   "unit_id": "u_be99520e83a3",
+   "class": "dialogue",
+   "jp": "だが{1A}ギールを甘くみてはいかん{1B}\\n{1A}できるだけ{1A}力をつけてから\\n{1A}戦いを{1A}挑むことだぞ",
+   "jp_show": "だが ギールを甘くみてはいかん \\n できるだけ 力をつけてから\\n 戦いを 挑むことだぞ",
+   "old_en": "But don't underestimate Gheel. \\n Build up your strength as much as you can\\n before you take on the fight.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "70",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_45c18bd6f1c7",
+   "class": "dialogue",
+   "jp": "さあ{1A}何を{1A}ぐずぐずしているのだ\\n{1A}村へ{1A}戻っていなさい\\n{1A}島を{1A}陸まで{1A}押してあげよう{1B}",
+   "jp_show": "さあ 何を ぐずぐずしているのだ\\n 村へ 戻っていなさい\\n 島を 陸まで 押してあげよう",
+   "old_en": "Come now, what are you dawdling for?\\n Go back to the village.\\n We'll push the island to the mainland for you.",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "70",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_50d2c53a4c86",
+   "class": "dialogue",
+   "jp": "ムオ{1A}ムオオーン{1B}\\n{1A}なあに{1A}子供を助けてもらった\\n{1A}そのお礼だよ",
+   "jp_show": "ムオ ムオオーン \\n なあに 子供を助けてもらった\\n そのお礼だよ",
+   "old_en": "Muo, muoooon! \\n What's this? It's my thanks\\n for saving my child.",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "41",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  }
+ ]
+}

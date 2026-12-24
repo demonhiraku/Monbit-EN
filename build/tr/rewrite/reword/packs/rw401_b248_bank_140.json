@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw401_b248_bank_140",
+ "source_batch": "b248_bank_140",
+ "scene": "bank_140",
+ "names": "(none)",
+ "fingerprint": "5a61dff962617632",
+ "rows": [
+  {
+   "unit_id": "u_7eec665995b5",
+   "class": "markerless-plain",
+   "jp": "炎を{1A}ふいた{1B}",
+   "jp_show": "炎を ふいた",
+   "old_en": "It breathed fire.",
+   "constraints": "max_slot=8",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "11",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "117",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8"
+   }
+  }
+ ]
+}

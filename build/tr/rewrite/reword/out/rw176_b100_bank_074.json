@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw176_b100_bank_074",
+ "fingerprint": "41d09c6eb26af71c",
+ "units": {
+  "u_37d25eae1837": {
+   "old": "They say inside the castle\\n there are tons of\\n terrible evil monsters!",
+   "new": "They say the castle\\n is full of\\n terrible evil monsters!",
+   "round": 1
+  },
+  "u_8e5319fd27bc": {
+   "old": "How about it?\\n To repay you for before,\\n shall I lend a hand too?",
+   "new": "How about it?\\n To repay you for before,\\n shall I help too?",
+   "round": 1
+  },
+  "u_270ee9f5775d": {
+   "old": "No, no, it's mutual!\\n The more of us there are,\\n the more reassuring it is!",
+   "new": "No, no, it's mutual!\\n More of us makes it\\n all the more reassuring!",
+   "round": 1
+  },
+  "u_2da6f2af4db7": {
+   "old": "What's this, you\\n aren't such a coward after all!\\n \\n{1E}Come again when you feel like adventuring.\\n I'll always be\\n glad to lend a hand!",
+   "new": "What's this, you\\n aren't such a coward after all!\\n \\n{1E}Come back when you want to adventure.\\n I'll always be\\n glad to help out!",
+   "round": 2
+  },
+  "u_0a509294581a": {
+   "old": "The ice on the wall is half-melted\\n and growing thin.",
+   "new": "Wall ice is half-melted,\\ngetting thin.",
+   "round": 2
+  },
+  "u_9198ade8fe6f": {
+   "old": "A fire-breathing dragon\\n could probably make a hole here.",
+   "new": "A fire-breathing dragon\\ncould likely make a hole.",
+   "round": 2
+  },
+  "u_49a165f0e054": {
+   "old": "Oh no,\\n I've wandered into a strange place.\\n \\n{1E}I heard there's a tunnel under this castle\\n that crosses the mountains\\n and leads south, but...\\n{1E}That small room deep\\n underground seems suspicious,\\n but how do I get there?\\n{1E}Surely there's no way\\n to come around\\n from above...",
+   "new": "Oh no,\\nI'm lost in a strange place.\\n{1E}I hear a tunnel under this castle\\ncrosses the mountains\\nand goes south, but...\\n{1E}That small room deep\\nbelow seems odd,\\nbut how do I reach it?\\n{1E}No way could anyone\\ncome around\\nfrom above...",
+   "round": 2
+  },
+  "u_cb32e9144761": {
+   "old": "Hey, it's me!\\n Onada, at your service!\\n Heh heh, thanks for before...",
+   "new": "Yo, it's me.\\nOnada, your man.\\nHeh, thanks for last time...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

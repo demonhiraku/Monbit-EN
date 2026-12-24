@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw358_b206_bank_184",
+ "fingerprint": "79f8e3a9d9db0f1f",
+ "units": {
+  "u_5e90f0daae2b": {
+   "old": "Indeed, I have finished\\nthe recording with my power.",
+   "new": "Yes, I have completed\\nthe recording with my power.",
+   "round": 1
+  },
+  "u_d8cd80c89b4f": {
+   "old": "Hmm... Even with my power as a god,\\nthe recording seems to have failed.\\nForgive me.",
+   "new": "Hmm... Even as a god, my power\\nfailed to record it.\\nForgive me.",
+   "round": 2
+  },
+  "u_0a2857580b57": {
+   "old": "I see. Then prepare yourself,\\nfill up your spirit and stamina,\\nand challenge Gheel.",
+   "new": "I see. Then ready yourself,\\nfill spirit and stamina,\\nand face Gheel.",
+   "round": 2
+  },
+  "u_998f618c8e3b": {
+   "old": "Now then, you two...\\n{1E}Before Gheel appears in the world again,\\nshatter his evil ambition with your power.\\n{1E}The dragon that became the sacred dragon\\nwill calm the great volcano\\nand descend into the crater.\\n{1E}Now go.\\nWith your power, destroy Evil Emperor Gheel.",
+   "new": "Now, you two...\\n{1E}Before Gheel returns to the world\\ncrush his evil ambition by your power.\\n{1E}The dragon, now a sacred dragon,\\nwill calm the great volcano\\nand descend into the crater.\\n{1E}Now go.\\nDestroy Evil Emperor Gheel by your power.",
+   "round": 2
+  },
+  "u_d9d9983a5ab1": {
+   "old": "Before Gheel appears in the world again,\\nshatter his evil ambition with your power.\\n{1E}The dragon that became the sacred dragon\\nwill calm the great volcano\\nand descend into the crater.\\n{1E}Now go.\\nWith your power, destroy Evil Emperor Gheel.",
+   "new": "Before Gheel returns to the world,\\ncrush his evil plan by your power.\\n{1E}The dragon, now a sacred dragon,\\nwill calm the great volcano\\nand drop into the crater.\\n{1E}Now go.\\nFell Evil Emperor Gheel by your power.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

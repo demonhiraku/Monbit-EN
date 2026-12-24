@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw052_b035_bank_030",
+ "source_batch": "b035_bank_030",
+ "scene": "bank_030",
+ "names": "(none)",
+ "fingerprint": "5bffdc591da3a23b",
+ "rows": [
+  {
+   "unit_id": "u_7bd4bee09e1c",
+   "class": "dialogue",
+   "jp": "＠·10·さんですな\\n{1A}では{1A}呪いときの{1A}まじないを…",
+   "jp_show": "@[10]さんですな\\n では 呪いときの まじないを…",
+   "old_en": "@[10], is it?\\nThen here is the curse-breaking charm...",
+   "constraints": "max_slot=27;lines<=2",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "33",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_57b183adcda1",
+   "class": "markerless-plain",
+   "jp": "＠·10·の{1A}呪いは{1A}とかれた",
+   "jp_show": "@[10]の 呪いは とかれた",
+   "old_en": "@[10]'s curse has been broken.",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "19",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  },
+  {
+   "unit_id": "u_84bd13f60dc8",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちはなんでも屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちはなんでも屋だよ\\n どんな用事かね？",
+   "old_en": "Welcome!\\nWe handle anything here.\\nWhat do you need?",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "34",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_adec5e220df3",
+   "class": "dialogue",
+   "jp": "＠·10·だね\\n{1A}どうもありがとう{1B}\\n{1A}",
+   "jp_show": "@[10]だね\\n どうもありがとう \\n",
+   "old_en": "@[10], right?\\nThank you very much.",
+   "constraints": "max_slot=18;lines<=3",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "22",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_34ba4d88b1fe",
+   "class": "dialogue",
+   "jp": "＠·10·かい？\\n{1A}残念だけどお金が\\n{1A}足りないようだね",
+   "jp_show": "@[10]かい？\\n 残念だけどお金が\\n 足りないようだね",
+   "old_en": "@[10], huh?\\nSorry, but you don't have enough money.",
+   "constraints": "max_slot=30;lines<=3",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "32",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_77cb86205ee1",
+   "class": "dialogue",
+   "jp": "ほかに\\n{1A}買うものがあるかい？\\n{1A}",
+   "jp_show": "ほかに\\n 買うものがあるかい？\\n",
+   "old_en": "Anything else you'd like to buy?",
+   "constraints": "max_slot=18;lines<=3",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "21",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=3"
+   }
+  }
+ ]
+}

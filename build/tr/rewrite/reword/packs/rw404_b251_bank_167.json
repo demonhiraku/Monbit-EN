@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw404_b251_bank_167",
+ "source_batch": "b251_bank_167",
+ "scene": "bank_167",
+ "names": "(none)",
+ "fingerprint": "172897559c87f985",
+ "rows": [
+  {
+   "unit_id": "u_3e3133769a2b",
+   "class": "markerless-plain",
+   "jp": "制作・総指揮{1A}{1A}{1A}{1A}工藤{1A}{1A}裕司",
+   "jp_show": "制作・総指揮 工藤 裕司",
+   "old_en": "Production and General Direction: Yuji Kudo",
+   "constraints": "max_slot=26",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "35",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26"
+   }
+  }
+ ]
+}

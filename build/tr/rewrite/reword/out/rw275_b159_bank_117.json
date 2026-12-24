@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw275_b159_bank_117",
+ "fingerprint": "3cd165506554273c",
+ "units": {
+  "u_480076735f27": {
+   "old": "Hey, I'm Kayabashi.\\n You came back again?\\n How's it look outside?",
+   "new": "Hi, I'm Kayabashi.\\n You came back again?\\n How's it look out there?",
+   "round": 1
+  },
+  "u_a8fd61b27343": {
+   "old": "So you'll take it after all?\\n Then here,\\n take the @[11].",
+   "new": "Taking it after all?\\n Then here,\\n take the @[11].",
+   "round": 2
+  },
+  "u_b42ff5fac0c3": {
+   "old": "I see... that's a shame.\\n If you go out again\\n and think of me, come back.",
+   "new": "I see... too bad.\\n If you go out again\\n and think of me, come back.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

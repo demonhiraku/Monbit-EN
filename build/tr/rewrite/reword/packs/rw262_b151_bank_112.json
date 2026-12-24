@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw262_b151_bank_112",
+ "source_batch": "b151_bank_112",
+ "scene": "bank_112",
+ "names": "オースランド = Ausland; オンアダ = Onada; フープの玉 = Hoop Gem; フープの輪 = Hoop Ring; 元気のコケ = Vigor Moss (short: Vigor); エルパ = Elpa; フープ = Hoop; ノス族 = Nos",
+ "fingerprint": "1933a4cb95e41167",
+ "rows": [
+  {
+   "unit_id": "u_82cfb86ac88d",
+   "class": "record",
+   "jp": "うれしい{1A}うう…",
+   "jp_show": "うれしい うう…",
+   "old_en": "I'm so happy... boo hoo...",
+   "constraints": "max_slot=9",
+   "fit": {
+    "src": "9",
+    "enc_bytes": "17",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=9"
+   }
+  },
+  {
+   "unit_id": "u_cd3d24ec208a",
+   "class": "record",
+   "jp": "ほーい{1B}<00?>",
+   "jp_show": "ほーい <00?>",
+   "old_en": "Yoo-hoo!",
+   "constraints": "max_slot=5",
+   "fit": {
+    "src": "4",
+    "enc_bytes": "6",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "61",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=4"
+   }
+  },
+  {
+   "unit_id": "u_f1e19e22066b",
+   "class": "dialogue",
+   "jp": "あいよーっ{1B}",
+   "jp_show": "あいよーっ",
+   "old_en": "Sure thing!",
+   "constraints": "max_slot=6;lines<=1",
+   "fit": {
+    "src": "6",
+    "enc_bytes": "7",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "77",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=6;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_de553594cbd2",
+   "class": "dialogue",
+   "jp": "そりゃ{1A}そりゃっ{1B}",
+   "jp_show": "そりゃ そりゃっ",
+   "old_en": "Oh my, oh my!",
+   "constraints": "max_slot=9;lines<=1",
+   "fit": {
+    "src": "9",
+    "enc_bytes": "10",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "83",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=9;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_83367a5f5ccf",
+   "class": "dialogue",
+   "jp": "あい{1A}あーい{1B}",
+   "jp_show": "あい あーい",
+   "old_en": "Yep, yep!",
+   "constraints": "max_slot=7;lines<=1",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "8",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "61",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4eade863695a",
+   "class": "dialogue",
+   "jp": "うりゃー{1B}",
+   "jp_show": "うりゃー",
+   "old_en": "Hiyah!",
+   "constraints": "max_slot=5;lines<=1",
+   "fit": {
+    "src": "5",
+    "enc_bytes": "6",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "46",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=5;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f67860139627",
+   "class": "fullscan-candidate",
+   "jp": "もぉー",
+   "jp_show": "もぉー",
+   "old_en": "Ohh!",
+   "constraints": "max_slot=4",
+   "fit": {
+    "src": "3",
+    "enc_bytes": "4",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "30",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=3"
+   }
+  },
+  {
+   "unit_id": "u_a3a7c1b69f84",
+   "class": "dialogue",
+   "jp": "ども{1A}どーもぉ{1B}",
+   "jp_show": "ども どーもぉ",
+   "old_en": "Thanks, thanks a lot!",
+   "constraints": "max_slot=8;lines<=1",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "15",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "143",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8;jp_lines=1"
+   }
+  }
+ ]
+}

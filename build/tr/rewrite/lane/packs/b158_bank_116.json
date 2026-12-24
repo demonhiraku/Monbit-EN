@@ -1,0 +1,45 @@
+{
+ "batch_id": "b158_bank_116",
+ "scene": "bank_116",
+ "prev": [
+  {
+   "unit_id": "u_0ae1670cb0a3",
+   "jp": "ますもので"
+  },
+  {
+   "unit_id": "u_ee7063a2f3fd",
+   "jp": "どうでしょう\\n また お金を持って 来られては？\\n 半額にさせて いただきますよ"
+  }
+ ],
+ "next": [],
+ "names": "隼ブーメラン = Falcon Boomerang (short: Falcon); 勇者の剣 = Hero's Sword (short: HeroSW)",
+ "rows": [
+  {
+   "unit_id": "u_b86d4097bd94",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "気に入りませんか？\\n{1A}また{1A}気が向いたら{1A}来てください\\n{1A}半額にさせて{1A}いただきますよ",
+   "jp_show": "気に入りませんか？\\n また 気が向いたら 来てください\\n 半額にさせて いただきますよ",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_f06b2f557d7b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=44",
+   "jp": "勇者の剣（ゆうしゃのけん）\\n装備すると{1A}攻撃力が\\n·18··13·ポイントあがる",
+   "jp_show": "勇者の剣（ゆうしゃのけん）\\n装備すると 攻撃力が\\n[18][13]ポイントあがる",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_b25855f67d3f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=65",
+   "jp": "隼ブーメラン（はやぶさぶーめらん）\\n装備すると{1A}遠・近の敵それぞれに\\n対して{1A}攻撃力が·17··15·ポイントあがる",
+   "jp_show": "隼ブーメラン（はやぶさぶーめらん）\\n装備すると 遠・近の敵それぞれに\\n対して 攻撃力が[17][15]ポイントあがる",
+   "legacy_len": 70
+  }
+ ]
+}

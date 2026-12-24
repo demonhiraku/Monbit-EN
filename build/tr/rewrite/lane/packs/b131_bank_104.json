@@ -1,0 +1,54 @@
+{
+ "batch_id": "b131_bank_104",
+ "scene": "bank_104",
+ "prev": [
+  {
+   "unit_id": "u_a330c46dbedf",
+   "jp": "ほかに\\n 買うものがあるかい？\\n"
+  },
+  {
+   "unit_id": "u_f91cb227c5bc",
+   "jp": "強力ハンマー（きょうりょくはんまー）\\n装備すると 攻撃力が\\n[15][16]ポイントあがる"
+  }
+ ],
+ "next": [],
+ "names": "強力ハンマー = Power Hammer (short: PwrHamr); ムラサキ真珠 = Purple Pearl (short: PurPearl); 星の髪飾り = Star Hairpin (short: Star Pin); 星の盾 = Star Shield (short: StarSH); 鋼鉄の鎧 = Steel Armor (short: SteelML)",
+ "rows": [
+  {
+   "unit_id": "u_643a27a7f60f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=46",
+   "jp": "星の髪飾り（ほしのかみかざり）\\n装備すると{1A}防御力が\\n·12··10·ポイントあがる",
+   "jp_show": "星の髪飾り（ほしのかみかざり）\\n装備すると 防御力が\\n[12][10]ポイントあがる",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_10e758daa500",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "星の盾（ほしのたて）\\n装備すると{1A}防御力が\\n·13··17·ポイントあがる",
+   "jp_show": "星の盾（ほしのたて）\\n装備すると 防御力が\\n[13][17]ポイントあがる",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_ca9e7070f003",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=44",
+   "jp": "鋼鉄の鎧（はがねのよろい）\\n装備すると{1A}防御力が\\n·16··10·ポイントあがる",
+   "jp_show": "鋼鉄の鎧（はがねのよろい）\\n装備すると 防御力が\\n[16][10]ポイントあがる",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_1cfe087f3558",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=62;lines<=3",
+   "jp": "この先少し沖に出て{1A}南へ行くとね\\n{1A}昔{1A}ムラサキ真珠のとれた島がね\\n{1A}あるって{1B}{1A}今でもとれるのかな？",
+   "jp_show": "この先少し沖に出て 南へ行くとね\\n 昔 ムラサキ真珠のとれた島がね\\n あるって 今でもとれるのかな？",
+   "legacy_len": 70
+  }
+ ]
+}

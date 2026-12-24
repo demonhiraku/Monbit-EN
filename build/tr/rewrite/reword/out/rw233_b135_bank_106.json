@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw233_b135_bank_106",
+ "fingerprint": "c1435c33b3973528",
+ "units": {
+  "u_27b6f2535721": {
+   "old": "Oh no, what do I do... \\n Our child has gone missing. \\n Where on earth did they disappear to...",
+   "new": "Oh no, what do I do... \\n My child has gone missing. \\n Where did they vanish to...",
+   "round": 1
+  },
+  "u_a32668d4875b": {
+   "old": "Thank you for defeating the bad guys. \\n It's all right now, isn't it?",
+   "new": "Thanks for beating the bad guys. \\n It's all right now, isn't it?",
+   "round": 1
+  },
+  "u_d9b60738cdcb": {
+   "old": "Even though nobody was around, \\n it got kind of scary, so \\n I",
+   "new": "Nobody was around, \\n yet it got kind of scary, so \\n I",
+   "round": 1
+  },
+  "u_b558f93ae6ef": {
+   "old": "We won't fall for that weird flute sound anymore! \\n See, we've got earplugs in!",
+   "new": "That odd flute can't fool us now! \\n See, we're wearing earplugs!",
+   "round": 2
+  },
+  "u_356842adb4c3": {
+   "old": "I ran off without even looking back.",
+   "new": "I ran off blindly.",
+   "round": 2
+  },
+  "u_fa121fa6f535": {
+   "old": "Yikes! So that monster \\n meant to steal the children's hearts \\n and turn them into the evil one?",
+   "new": "Yikes! Could the monster\\nsteal kids' hearts to\\nmake them the evil one?",
+   "round": 2
+  },
+  "u_e266d6aa1753": {
+   "old": "Did they go to the mountain south of this village? \\n Right by the rocks there, \\n I heard a child's voice.",
+   "new": "Did they go to the south mountain here?\\nBy those rocks,\\nI heard a child's voice.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

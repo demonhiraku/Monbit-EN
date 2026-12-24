@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw337_b195_bank_159",
+ "source_batch": "b195_bank_159",
+ "scene": "bank_159",
+ "names": "オンアダ = Onada",
+ "fingerprint": "e74ba25e909c3c02",
+ "rows": [
+  {
+   "unit_id": "u_80265ea74433",
+   "class": "dialogue",
+   "jp": "おう{1A}おう{1A}おう{1B}\\n{1A}まったく{1A}しつっこい奴らだぜ{1B}\\n{1A}よくも{1A}ここまで来たもんでい",
+   "jp_show": "おう おう おう \\n まったく しつっこい奴らだぜ \\n よくも ここまで来たもんでい",
+   "old_en": "Oh, oh, oh. \\n What a stubborn bunch you are. \\n You sure made it this far.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "46",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_96a8257bb0ef",
+   "class": "dialogue",
+   "jp": "みんな{1A}出てきて\\n{1A}こいつらを\\n{1A}たっぷり{1A}かわいがってやんな{1B}",
+   "jp_show": "みんな 出てきて\\n こいつらを\\n たっぷり かわいがってやんな",
+   "old_en": "Everybody, come on out \\n and give these guys \\n plenty of love.",
+   "constraints": "max_slot=33;lines<=1",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "40",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_86e14a3522fc",
+   "class": "dialogue",
+   "jp": "へっへっへっ\\n{1A}おまえら{1A}ほえづらかくなよ\\n{1A}後悔しても{1A}もう遅いぜっ{1B}",
+   "jp_show": "へっへっへっ\\n おまえら ほえづらかくなよ\\n 後悔しても もう遅いぜっ",
+   "old_en": "Heh heh heh. \\n Don't get cocky, you lot. \\n Regretting it is too late now.",
+   "constraints": "max_slot=39;lines<=1",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "52",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e1fb3f70e293",
+   "class": "dialogue",
+   "jp": "くそっ{1A}くそっ{1A}くそーおっ{1B}\\n{1A}なめたまねを{1A}しゃーがって{1B}\\n{1A}",
+   "jp_show": "くそっ くそっ くそーおっ \\n なめたまねを しゃーがって \\n",
+   "old_en": "Damn it, damn it, daaamn it! \\n You dare pull a trick like that on me!",
+   "constraints": "max_slot=32;lines<=1",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "43",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5d3a51d6ed35",
+   "class": "dialogue",
+   "jp": "へっへっへ{1B}\\n{1A}あっしが{1A}そう簡単に\\n{1A}やられるもんかい{1B}",
+   "jp_show": "へっへっへ \\n あっしが そう簡単に\\n やられるもんかい",
+   "old_en": "Heh heh heh. \\n You think I'd go down that easily?",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "33",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a837f0b42c1a",
+   "class": "dialogue",
+   "jp": "へっへっへ{1B}{1A}悪いねぇ\\n{1A}あっしの{1A}しつこさは\\n{1A}天下一品なんすよ…",
+   "jp_show": "へっへっへ 悪いねぇ\\n あっしの しつこさは\\n 天下一品なんすよ…",
+   "old_en": "Heh heh heh, sorry about that. \\n My stubbornness is \\n second to none, you know...",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "53",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "132",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3d1e917d02b9",
+   "class": "markerless-plain",
+   "jp": "なんと{1A}宝箱は\\nオンアダの{1A}仕掛けた\\n爆弾だった",
+   "jp_show": "なんと 宝箱は\\nオンアダの 仕掛けた\\n爆弾だった",
+   "old_en": "What a surprise! The treasure chest \\n was a bomb set by Onada.",
+   "constraints": "max_slot=31",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "39",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31"
+   }
+  }
+ ]
+}

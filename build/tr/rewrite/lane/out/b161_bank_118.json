@@ -1,0 +1,79 @@
+{
+ "batch_id": "b161_bank_118",
+ "ok": true,
+ "units": {
+  "u_90adb597f03b": {
+   "faithful": "Oh dear! And you could have gotten the cute little Pupu, too...\\n{1E}It can't be helped. I won't give it to anyone else, so you should come back later.",
+   "final": "Oh dear! And you could have gotten the cute little Pupu...\\n{1E}It can't be helped. I won't give it to anyone else, so come back later."
+  },
+  "u_5029f089234e": {
+   "faithful": "Since you seem like such a kind person, I'm glad I gave you the little Pupu.",
+   "final": "You seem so kind, so I'm glad I gave you the little Pupu."
+  },
+  "u_d21b2ad970d8": {
+   "faithful": "Oh my! You are so lucky! Pupu has given birth to a baby!",
+   "final": "Oh my! You're so lucky! Pupu has had a baby!"
+  },
+  "u_9ebfb2902985": {
+   "faithful": "I had decided that I would give Pupu's child to the first person to come to the house after it was born.\\n{1E}And wouldn't you know it, that's you! You're not just lucky, you're super lucky!\\n{1E}Now then, here are [11] of Pupu's cute, cute babies for you!",
+   "final": "I decided to give Pupu's baby to the first person to visit after it was born.\\n{1E}And that's you! You're not just lucky, you're super lucky!\\n{1E}Here you go, [11] of Pupu's cute little babies!"
+  },
+  "u_13ae01013836": {
+   "faithful": "My pride and joy is that I keep Pupu, a very cute and rare animal.\\n{1E}And that Pupu is about to have a baby, which is a very big deal for you.\\n{1E}I'm going to give Pupu's child to the first person to come to the house after it's born.",
+   "final": "My pride and joy is Pupu, a very cute and rare animal I keep.\\n{1E}And Pupu is about to have a baby, which is a very big deal for you.\\n{1E}I'll give Pupu's baby to the first person to visit after it's born."
+  },
+  "u_7ba1838e0ec2": {
+   "faithful": "@[10] received @[11]\\nand put it in @[12]'s item bag.",
+   "final": "@[10] received @[11]\\nand put it in @[12]'s item bag."
+  },
+  "u_647d4ab9cc67": {
+   "faithful": "Pupu, pupe.\\nPuuun.",
+   "final": "Pupu, pupe.\\nPuuun."
+  },
+  "u_d70f66929acd": {
+   "faithful": "I hear that for some reason, Gasta Village has lots and lots of pigs.",
+   "final": "I hear Gasta Village has lots and lots of pigs, for some reason."
+  },
+  "u_634b556621ef": {
+   "faithful": "I hear Reims Village is to the west of the shrine.\\n{1E}They say the men have all gone off to fight, so only women are left. How sad.",
+   "final": "I hear Reims Village is west of the shrine.\\n{1E}They say the men all went off to fight, so only women are left. How sad."
+  },
+  "u_4ab80d2fef07": {
+   "faithful": "Reims Village must be relieved too. The rumor is that Evil King Bing has been defeated.",
+   "final": "Reims Village must be relieved. The rumor is Evil King Bing has been defeated."
+  },
+  "u_063ccfd869b9": {
+   "faithful": "I hear Gheel has a subordinate named Evil King Bing, but probably...\\n{1E}Isn't Bing the one living in the castle near Reims Village?\\n{1E}They say the Evil King is secretly holding Aus's seal, or so I hear.",
+   "final": "I hear Gheel has a subordinate named Evil King Bing, but probably...\\n{1E}Isn't Bing the one in the castle near Reims Village?\\n{1E}They say the Evil King is secretly holding Aus's seal."
+  },
+  "u_47edb0503fd7": {
+   "faithful": "How do you like it? This town song composed by Hanakashi. It is a song praising @M.",
+   "final": "How do you like it? This town song composed by Hanakashi. It praises @M."
+  },
+  "u_034e8271ab6d": {
+   "faithful": "From now on, as long as this song plays, the people will rouse their courage and protect the town from evil.",
+   "final": "From now on, as long as this song plays, the people will rouse their courage and protect the town from evil."
+  },
+  "u_96175cb784e2": {
+   "faithful": "I am Hanakashi the composer, and I am busy right now.\\n{1E}After all, I must quickly compose a town song to encourage the people.\\n{1E}If you have time, bring me someone who will stimulate my creative urge.\\n{1E}For example... yes, the Great Priest, who is rumored to have saved the town!",
+   "final": "I am Hanakashi the composer, and I am busy right now.\\n{1E}After all, I must quickly compose a town song to encourage the people.\\n{1E}If you have time, bring me someone who will stir my creative urge.\\n{1E}For example... yes, the Great Priest, rumored to have saved the town!"
+  },
+  "u_137d335ccbe6": {
+   "faithful": "I can do it. I can make the town song. The next time you come to town, music will be playing in the town.\\n{1E}Great Priest of the Monbit, @M, I will compose a town song praising your courage, your strength, and your love!",
+   "final": "I can do it. I can make the town song. Next time you come to town, music will be playing.\\n{1E}Great Priest of the Monbit, @M, I will compose a town song praising your courage, strength, and love!"
+  },
+  "u_a3e76e2d1f9d": {
+   "faithful": "I am Hanakashi the composer, and I am busy right now.",
+   "final": "I am Hanakashi the composer, and I am busy right now."
+  },
+  "u_0ae5b0bb46fe": {
+   "faithful": "After all, I must quickly compose a town song to encourage the people.",
+   "final": "After all, I must quickly compose a town song to encourage the people."
+  },
+  "u_887785f581ba": {
+   "faithful": "Isn't there anyone who would stimulate my creative urge... Hm?",
+   "final": "Isn't there anyone who would stir my creative urge... Hm?"
+  }
+ },
+ "bad": {}
+}

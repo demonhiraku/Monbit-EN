@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw090_b055_bank_041",
+ "source_batch": "b055_bank_041",
+ "scene": "bank_041",
+ "names": "ベビードラゴン = Baby Dragon; 邪帝ギール = Gheel; ミルク = Milk; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "dbac400ccef7dda4",
+ "rows": [
+  {
+   "unit_id": "u_de48d8f5e650",
+   "class": "dialogue",
+   "jp": "おお{1A}おおおおっ{1B}\\n{1A}や{1A}やりましたな{1B}\\n{1A}ついに{1A}伝説のドラゴンが…\\n{1E}お{1A}おや？{1A}意外と小さいですな\\n{1A}しかし{1A}まちがいなく{1A}ドラゴン{1B}\\n{1A}大きく強く{1A}育ててください{1B}\\n{1E}邪帝ギールを{1A}倒せるのは\\n{1A}ドラゴンを友とできる\\n{1A}モンビット族だけですぞ{1B}",
+   "jp_show": "おお おおおおっ \\n や やりましたな \\n ついに 伝説のドラゴンが…\\n{1E}お おや？ 意外と小さいですな\\n しかし まちがいなく ドラゴン \\n 大きく強く 育ててください \\n{1E}邪帝ギールを 倒せるのは\\n ドラゴンを友とできる\\n モンビット族だけですぞ",
+   "old_en": "Oh, oh, ohhh! Y-you did it! At last, the legendary dragon...\\n{1E}Oh? Oh my? It's surprisingly small. But it's a dragon, no doubt. Please raise it big and strong.\\n{1E}Only the Monbit, who can befriend a dragon, can defeat the Evil Emperor Gheel.",
+   "constraints": "max_slot=140;lines<=1",
+   "fit": {
+    "src": "140",
+    "enc_bytes": "166",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "11",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=140;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a9742f815b92",
+   "class": "dialogue",
+   "jp": "邪帝ギールを{1A}倒せるのは\\n{1A}ドラゴンを友とできる\\n{1A}モンビット族だけですぞ{1B}",
+   "jp_show": "邪帝ギールを 倒せるのは\\n ドラゴンを友とできる\\n モンビット族だけですぞ",
+   "old_en": "Only the Monbit, who can befriend a dragon, can defeat the Evil Emperor Gheel.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "51",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_35e30cc047c6",
+   "class": "dialogue",
+   "jp": "おや？{1A}あなたのその耳は{1B}\\n{1A}奇跡じゃ{1B}{1A}モンビット族の方が\\n{1A}まだ{1A}この世界に{1A}いらしたとは\\n{1E}この場所こそ{1A}古代より\\n{1A}モンビットの大神官様が\\n{1A}ドラゴンを誕生させし{1A}祭壇です\\n{1E}私は代々{1A}遺跡の番人を任されし者\\n{1A}詳しいことは{1A}わかりませぬ\\n{1A}あなたには{1A}常人には無い能力が\\n{1E}念波の能力が{1A}あるはずです{1B}\\n{1A}その力で{1A}私どもには読めぬ\\n{1A}石板を読むことが{1A}できましょう\\n{1E}お願いです{1B}\\n{1A}ドラゴンを誕生させてください{1B}\\n{1A}そして{1A}強く育ててください{1B}",
+   "jp_show": "おや？ あなたのその耳は \\n 奇跡じゃ モンビット族の方が\\n まだ この世界に いらしたとは\\n{1E}この場所こそ 古代より\\n モンビットの大神官様が\\n ドラゴンを誕生させし 祭壇です\\n{1E}私は代々 遺跡の番人を任されし者\\n 詳しいことは わかりませぬ\\n あなたには 常人には無い能力が\\n{1E}念波の能力が あるはずです \\n その力で 私どもには読めぬ\\n 石板を読むことが できましょう\\n{1E}お願いです \\n ドラゴンを誕生させてください \\n そして 強く育ててください",
+   "old_en": "Oh? Those ears of yours... What a miracle! So the Monbit still live in this world.\\n{1E}This is the altar where, since ancient times, the Great Priest of the Monbit has brought dragons to birth.\\n{1E}I have guarded these ruins for generations. I know no details. You must have a power that ordinary people lack.\\n{1E}You must have the power of Psi. With it, you should be able to read the stone tablet we cannot read.\\n{1E}Please, I beg you. Bring the dragon to birth. And raise it strong.",
+   "constraints": "max_slot=278;lines<=1",
+   "fit": {
+    "src": "278",
+    "enc_bytes": "307",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "21",
+    "pages": "5",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=278;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d55349d226c5",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは{1A}祭だんに\\n＠·11·を{1A}置いた",
+   "jp_show": "@Mは 祭だんに\\n@[11]を 置いた",
+   "old_en": "@M placed @[11] on the altar.",
+   "constraints": "max_slot=21",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "22",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21"
+   }
+  },
+  {
+   "unit_id": "u_5936767adade",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\nモンビットの印の輪を\\n天高く{1A}かかげた{1B}\\nモンビットの印の輪に{1A}はめこまれた\\nユーアの印は{1A}天の恵たる光を集め\\n赤き{1A}輝きにみちた{1B}\\nユーアの印から\\n赤き光が{1A}ほとばしり\\n＠·11·を{1A}輝きに包んだ",
+   "jp_show": "@Mは\\nモンビットの印の輪を\\n天高く かかげた \\nモンビットの印の輪に はめこまれた\\nユーアの印は 天の恵たる光を集め\\n赤き 輝きにみちた \\nユーアの印から\\n赤き光が ほとばしり\\n@[11]を 輝きに包んだ",
+   "old_en": "@M held the ring of the Monbit seal high to the heavens. The Yua's seal set in it gathered heaven's blessed light, and from the Yua's seal, blazing red, red light burst out and wrapped @[11] in its glow.",
+   "constraints": "max_slot=122",
+   "fit": {
+    "src": "122",
+    "enc_bytes": "131",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=122"
+   }
+  },
+  {
+   "unit_id": "u_1ee067326598",
+   "class": "markerless-plain",
+   "jp": "今{1A}ユーアの印の力で\\n最後の{1A}ドラゴンが誕生した{1B}\\n{1A}",
+   "jp_show": "今 ユーアの印の力で\\n最後の ドラゴンが誕生した \\n",
+   "old_en": "Now, by the power of Yua's seal,\\nthe last dragon has been born.\\n",
+   "constraints": "max_slot=34",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "41",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34"
+   }
+  },
+  {
+   "unit_id": "u_4ed86bc5f5cd",
+   "class": "markerless-plain",
+   "jp": "大切な{1A}旅の仲間となる\\nベビードラゴンに\\n名前を{1A}つけてあげてください",
+   "jp_show": "大切な 旅の仲間となる\\nベビードラゴンに\\n名前を つけてあげてください",
+   "old_en": "Please give a name to the Baby Dragon, who will become your precious traveling companion.",
+   "constraints": "max_slot=42",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "58",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42"
+   }
+  },
+  {
+   "unit_id": "u_0d860608f27d",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nこの地こそ{1A}太古の時代より\\n我らモンビットの{1A}偉大なる友\\nドラゴンが誕生せし{1A}祭壇なり{1B}\\nドラゴンを友として{1A}導くは\\n我らモンビットの{1A}大神官の能力と\\nモンビットの印の力に{1A}よるものなり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nこの地こそ 太古の時代より\\n我らモンビットの 偉大なる友\\nドラゴンが誕生せし 祭壇なり \\nドラゴンを友として 導くは\\n我らモンビットの 大神官の能力と\\nモンビットの印の力に よるものなり",
+   "old_en": "@[10] used Psi.\\n \\nThen, strangely enough, letters surfaced on the stone tablet.\\n \\nThis land is the altar where, since ancient times, the dragon, great friend of us Monbit, has been brought to birth. Guiding the dragon as a friend is the work of the Great Priest of the Monbit, by the power of the Monbit seal.",
+   "constraints": "max_slot=168",
+   "fit": {
+    "src": "168",
+    "enc_bytes": "200",
+    "overflow_bytes": "32",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "13",
+    "pages": "3",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=168"
+   }
+  }
+ ]
+}

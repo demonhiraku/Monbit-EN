@@ -1,0 +1,51 @@
+{
+ "batch_id": "b100_bank_074",
+ "ok": true,
+ "units": {
+  "u_cb32e9144761": {
+   "faithful": "Hey, it's me!\\n It's Onada, at your service!\\n Heh heh, thanks for the other day...",
+   "final": "Hey, it's me!\\n Onada, at your service!\\n Heh heh, thanks for before..."
+  },
+  "u_b97096acf9fb": {
+   "faithful": "I figured you folks\\n might come here,\\n so I've been waiting for you!",
+   "final": "I figured you folks\\n might come here,\\n so I've been waiting!"
+  },
+  "u_4d366ff7ab00": {
+   "faithful": "Did you know? This castle is\\n the ice castle of Evil King Buul, who\\n turned the continent into a world of ice!",
+   "final": "Did you know? This is\\n Evil King Buul's ice castle, who\\n turned the continent to ice!"
+  },
+  "u_37d25eae1837": {
+   "faithful": "They say inside the castle\\n there are tons of\\n terrible evil monsters!",
+   "final": "They say inside the castle\\n there are tons of\\n terrible evil monsters!"
+  },
+  "u_8e5319fd27bc": {
+   "faithful": "How about it?\\n As thanks for the other day,\\n shall I lend a hand too?",
+   "final": "How about it?\\n To repay you for before,\\n shall I lend a hand too?"
+  },
+  "u_270ee9f5775d": {
+   "faithful": "No, no, it's mutual!\\n The more of us there are,\\n the more reassuring it is, even by one!",
+   "final": "No, no, it's mutual!\\n The more of us there are,\\n the more reassuring it is!"
+  },
+  "u_9077b610f8f5": {
+   "faithful": "Onada\\n joined the party.",
+   "final": "Onada\\n joined the party."
+  },
+  "u_2da6f2af4db7": {
+   "faithful": "What's this, you\\n aren't much of a coward after all!\\n \\n{1E}Come again when you feel like adventuring.\\n I'll always be\\n glad to lend a hand!",
+   "final": "What's this, you\\n aren't such a coward after all!\\n \\n{1E}Come again when you feel like adventuring.\\n I'll always be\\n glad to lend a hand!"
+  },
+  "u_49a165f0e054": {
+   "faithful": "Oh no,\\n I've wandered into a strange place.\\n \\n{1E}I heard there's a tunnel in this castle's\\n underground that crosses the mountains\\n and leads south, but...\\n{1E}I think that small room deep\\n in this underground is suspicious,\\n but how do I get there?\\n{1E}Surely there's no way\\n to come around\\n from above...",
+   "final": "Oh no,\\n I've wandered into a strange place.\\n \\n{1E}I heard there's a tunnel under this castle\\n that crosses the mountains\\n and leads south, but...\\n{1E}That small room deep\\n underground seems suspicious,\\n but how do I get there?\\n{1E}Surely there's no way\\n to come around\\n from above..."
+  },
+  "u_0a509294581a": {
+   "faithful": "The ice on the wall is half-melted\\n and growing thin.",
+   "final": "The ice on the wall is half-melted\\n and growing thin."
+  },
+  "u_9198ade8fe6f": {
+   "faithful": "A fire-breathing dragon\\n could probably make a hole here.",
+   "final": "A fire-breathing dragon\\n could probably make a hole here."
+  }
+ },
+ "bad": {}
+}

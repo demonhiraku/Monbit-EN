@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw194_b113_bank_087",
+ "source_batch": "b113_bank_087",
+ "scene": "bank_087",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; ムラサキ真珠 = Purple Pearl (short: PurPearl)",
+ "fingerprint": "c277d2442d8d6fe6",
+ "rows": [
+  {
+   "unit_id": "u_a7494bb35b52",
+   "class": "dialogue",
+   "jp": "世にも珍しい{1A}真珠だギャ{1B}\\n{1A}それがある島を{1A}知ってるギャでよ\\n{1A}この島の南の小島に{1A}あるギャ{1B}\\n{1E}それと{1A}オレの持ってる\\n{1A}世界地図を{1A}おまえさんの\\n{1A}モードに{1A}入れとくギャでよ\\n{1E}モードで{1A}地図を見れば\\n{1A}どこにいるのか{1A}すぐわかるで\\n{1A}旅が{1A}とても楽になるだギャ{1B}\\n{1E}オレもう{1A}悪させんギャ{1B}\\n{1A}約束するギャでな{1B}\\n{1A}じゃな{1B}{1A}元気でな{1B}{1A}ギャー{1B}",
+   "jp_show": "世にも珍しい 真珠だギャ \\n それがある島を 知ってるギャでよ\\n この島の南の小島に あるギャ \\n{1E}それと オレの持ってる\\n 世界地図を おまえさんの\\n モードに 入れとくギャでよ\\n{1E}モードで 地図を見れば\\n どこにいるのか すぐわかるで\\n 旅が とても楽になるだギャ \\n{1E}オレもう 悪させんギャ \\n 約束するギャでな \\n じゃな 元気でな ギャー",
+   "old_en": "It's a pearl rare in this world, gya.\\n I know the island where it is, gya.\\n It's on the small island south of this island, gya.\\n{1E}Also, the world map I have,\\n I'll put it in your\\n Mode, gya.\\n{1E}Look at the map in Mode,\\n and you'll know right away where you are.\\n Travel gets much easier, gya.\\n{1E}I won't be bad anymore, gya.\\n I promise, gya.\\n Well then, stay well, gyaa!",
+   "constraints": "max_slot=203;lines<=1",
+   "fit": {
+    "src": "203",
+    "enc_bytes": "244",
+    "overflow_bytes": "41",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=203;jp_lines=1"
+   }
+  }
+ ]
+}

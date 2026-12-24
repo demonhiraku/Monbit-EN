@@ -1,0 +1,95 @@
+{
+ "batch_id": "b149_bank_111",
+ "ok": true,
+ "units": {
+  "u_82f6df590fe6": {
+   "faithful": "The circus was so much fun!\\n Did you see it too?\\n",
+   "final": "The circus was so much fun!\\n Did you see it too?\\n"
+  },
+  "u_fbad25dd7f5c": {
+   "faithful": "Thorn Whip\\nWhen equipped, attack power\\nrises by [16][17] points",
+   "final": "Thorn Whip\\nWhen equipped, attack power\\nrises by [16][17] points"
+  },
+  "u_3b0bde1383ec": {
+   "faithful": "Chakram\\nWhen equipped, attack power rises\\nby [16][12] points against both far and near enemies",
+   "final": "Chakram\\nWhen equipped, attack power rises\\nby [16][12] points against both far and near enemies"
+  },
+  "u_e8737dbb4404": {
+   "faithful": "Silk Robe\\nWhen equipped, defense\\nrises by [15][15] points",
+   "final": "Silk Robe\\nWhen equipped, defense\\nrises by [15][15] points"
+  },
+  "u_13c446ef62fc": {
+   "faithful": "The medicine shop here\\n is going to be closed\\n for a while, I hear",
+   "final": "The medicine shop here\\n is going to be closed\\n for a while, I hear"
+  },
+  "u_1b01868fe933": {
+   "faithful": "This shop's Soft Powder is\\n as you'd expect,\\n a medicine that works well\\n{1E}When I smeared a little of it on,\\n my skin went all soft and squishy,\\n and the thorns came right off\\n{1E}Just in case,\\n you should keep\\n one on you too",
+   "final": "This shop's Soft Powder is\\n a medicine that really works\\n{1E}When I smeared a little on,\\n my skin went all soft,\\n and the thorns came right off\\n{1E}Just in case,\\n you should keep\\n one on you too"
+  },
+  "u_143686ea5df4": {
+   "faithful": "How strange...\\n I can't see the medicine shop's\\n owner anywhere\\n{1E}I heard this shop's Soft Powder\\n works great for pulling out thorns,\\n so I came to buy some",
+   "final": "How strange...\\n I can't see the medicine shop's\\n owner anywhere\\n{1E}I heard this shop's Soft Powder\\n works great for pulling out thorns,\\n so I came to buy some"
+  },
+  "u_b25edd7c0e82": {
+   "faithful": "I've decided to close\\n the medicine shop for a while\\n \\n{1E}I've worked for a very long time,\\n and I've sold out of the wonder drug\\n Soft Powder too...\\n{1E}Taking it easy\\n for a while\\n won't bring me any bad luck",
+   "final": "I've decided to close\\n the medicine shop for a while\\n{1E}I've worked for a very long time,\\n and I've sold out of the wonder drug\\n Soft Powder too...\\n{1E}Taking it easy\\n for a while\\n won't bring me any bad luck"
+  },
+  "u_55729495e2c3": {
+   "faithful": "I'd gone up the hill behind town\\n to gather medicinal herbs,\\n so the shop was left empty",
+   "final": "I'd gone up the hill behind town\\n to gather medicinal herbs,\\n so the shop was left empty"
+  },
+  "u_aae8bbaa0fd4": {
+   "faithful": "Did you come to buy\\n Soft Powder too?\\n",
+   "final": "Did you come to buy\\n Soft Powder too?\\n"
+  },
+  "u_0681647d4cb8": {
+   "faithful": "You've come at a good time\\n Soft Powder is a popular item,\\n and there's only one left",
+   "final": "You've come at a good time\\n Soft Powder is a popular item,\\n and there's only one left"
+  },
+  "u_333958cdc2cb": {
+   "faithful": "It's a precious item...\\n All right, I'll sell it to you\\n for [11][10][10][10][10][10][10] gold",
+   "final": "It's a precious item...\\n All right, I'll sell it to you\\n for [11][10][10][10][10][10][10] gold"
+  },
+  "u_0a64630c4da8": {
+   "faithful": "Just kidding \\n \\n \\n{1E}In thanks for all the sales so far,\\n I'll just give it to you \\n",
+   "final": "Just kidding\\n{1E}In thanks for all the sales so far,\\n I'll just give it to you\\n"
+  },
+  "u_10cb7d801d84": {
+   "faithful": "The wonder drug for pulling out thorns, Soft Powder\\n Will you take some along for your journey?\\n",
+   "final": "The wonder drug for pulling out thorns, Soft Powder\\n Will you take some along for your journey?\\n"
+  },
+  "u_bf14cc60a703": {
+   "faithful": "@[10]\\nreceived\\n@[11]",
+   "final": "@[10]\\nreceived\\n@[11]"
+  },
+  "u_3ea785a16dce": {
+   "faithful": "@[10]\\nreceived @[11]\\nand put it in @[12]'s item bag",
+   "final": "@[10]\\nreceived @[11]\\nand put it in @[12]'s item bag"
+  },
+  "u_f3a237bde70b": {
+   "faithful": "@[12]\\nreceived\\n@[11]",
+   "final": "@[12]\\nreceived\\n@[11]"
+  },
+  "u_09788abe3045": {
+   "faithful": "Oops, sorry, traveler\\n You can't carry any more than that, can you?\\n I'll hold it for you, so come again",
+   "final": "Oops, sorry, traveler\\n You can't carry any more than that, can you?\\n I'll hold it for you, so come again"
+  },
+  "u_db2f14fe1eac": {
+   "faithful": "Hey, hey, you don't want it?\\n I think you might need it on your journey...\\n I'll keep it for you, so come again",
+   "final": "Hey, hey, you don't want it?\\n I think you might need it on your journey...\\n I'll keep it for you, so come again"
+  },
+  "u_f5e63d456ee2": {
+   "faithful": "Well then, this is a good place to stop\\n I think I'll\\n close the shop for a bit",
+   "final": "Well then, this is a good place to stop\\n I think I'll\\n close the shop for a bit"
+  },
+  "u_c96a600943eb": {
+   "faithful": "It's thanks to you all\\n that this town\\n has been rebuilt like this\\n{1E}I will never again\\n let the evil ones\\n lay waste to our town",
+   "final": "It's thanks to you all\\n that this town\\n has been rebuilt like this\\n{1E}I will never again\\n let the evil ones\\n lay waste to our town"
+  },
+  "u_0bb3629ef296": {
+   "faithful": "I am\\n the mayor of\\n the town of Rolook\\n{1E}Though the ice seal has been broken,\\n many people have vanished\\n It's a strange thing\\n{1E}According to one person,\\n when someone vanished,\\n they heard a scream\\n{1E}Uwaaah! I'm being sucked\\n into a jar... so they said\\n \\n{1E}What in the world is this jar?\\n \\n Traveler...\\n{1E}If, along your journey,\\n you should learn anything\\n about the vanished townsfolk...\\n{1E}And if you find a jar that seems\\n to be the one, all the more so,\\n won't you bring it to me?\\n{1E}I would be so glad\\n if you could just\\n keep that in mind",
+   "final": "I am\\n the mayor of\\n the town of Rolook\\n{1E}Though the ice seal has been broken,\\n many people have vanished\\n It's a strange thing\\n{1E}According to one person,\\n when someone vanished,\\n they heard a scream\\n{1E}Uwaaah! I'm being sucked\\n into a jar... so they said\\n{1E}What in the world is this jar?\\n Traveler...\\n{1E}If, along your journey,\\n you should learn anything\\n about the vanished townsfolk...\\n{1E}And if you find a jar that seems\\n to be the one, all the more so,\\n won't you bring it to me?\\n{1E}I would be so glad\\n if you could just\\n keep that in mind"
+  }
+ },
+ "bad": {}
+}

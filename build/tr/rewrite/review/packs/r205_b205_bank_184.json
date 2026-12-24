@@ -1,0 +1,160 @@
+{
+ "batch_id": "r205_b205_bank_184",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; ドラズーガ = Drazga; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_32f452af60f4",
+   "class": "dialogue",
+   "jp": "よくぞ来た\\n{1A}気力も体力も{1A}充分のようじゃな\\n{1A}ならば{1A}ギールに挑むがよい{1B}",
+   "jp_show": "よくぞ来た\\n 気力も体力も 充分のようじゃな\\n ならば ギールに挑むがよい",
+   "en": "Welcome.\\n Your spirit and strength look ample.\\n Then go challenge Gheel."
+  },
+  {
+   "unit_id": "u_a6f05ce33461",
+   "class": "dialogue",
+   "jp": "邪帝ギールは\\n{1A}カリアランドの{1A}大火山にて\\n{1A}邪悪の力を",
+   "jp_show": "邪帝ギールは\\n カリアランドの 大火山にて\\n 邪悪の力を",
+   "en": "Evil Emperor Gheel, in Karialand's great volcano, is"
+  },
+  {
+   "unit_id": "u_4af97fedad47",
+   "class": "record",
+   "jp": "蓄えていよう",
+   "jp_show": "蓄えていよう",
+   "en": "hoarding"
+  },
+  {
+   "unit_id": "u_b0b83042df19",
+   "class": "dialogue",
+   "jp": "ギールが再び{1A}世界に現れる前に\\n{1A}そなたたちの力にて\\n{1A}邪悪なる野望を{1A}打ち砕け{1B}",
+   "jp_show": "ギールが再び 世界に現れる前に\\n そなたたちの力にて\\n 邪悪なる野望を 打ち砕け",
+   "en": "Before Gheel appears in the world again,\\n with your power,\\n crush his evil ambition."
+  },
+  {
+   "unit_id": "u_a52a3c9640e6",
+   "class": "dialogue",
+   "jp": "聖竜となりし{1A}ドラゴンは\\n{1A}大火山を鎮め\\n{1A}火口内へと{1A}舞い降りよう\\n{1E}いざ{1A}行け{1B}\\n{1A}そなたたちの力で\\n{1A}邪帝ギールを{1A}滅ぼすのだ{1B}{1B}",
+   "jp_show": "聖竜となりし ドラゴンは\\n 大火山を鎮め\\n 火口内へと 舞い降りよう\\n{1E}いざ 行け \\n そなたたちの力で\\n 邪帝ギールを 滅ぼすのだ",
+   "en": "The Holy Dragon will calm the great\\nvolcano and descend into the crater.{1E}Now go! With your power,\\ndestroy Evil Emperor Gheel!"
+  },
+  {
+   "unit_id": "u_0cc91521e392",
+   "class": "dialogue",
+   "jp": "大神官＠Ｍよ\\n{1A}王女＠Ｑよ{1A}そして\\n{1A}聖竜＠Ｄよ\\n{1E}そなたたちは{1A}ここで\\n{1A}倒れてしまっては\\n{1A}ならんのだ{1B}\\n{1E}邪帝ギールを{1A}倒し\\n{1A}世界の人々を{1A}邪悪の支配より\\n{1A}救わねばならん\\n{1E}今また\\n{1A}カリアランドの{1A}大火山へ行き\\n{1A}邪帝ギールに{1A}挑むことだ{1B}\\n{1E}そして{1A}ギールを滅ぼし\\n{1A}この世界に{1A}永遠なる平和を\\n{1A}築きあげ{1A}守りぬくことだ{1B}\\n{1E}いざ{1A}行け{1B}{1A}大火山へ{1B}\\n{1A}モンビットの力と{1A}その偉大な友\\n{1A}ドラゴンの力で{1A}ギールを倒せ{1B}{1B}",
+   "jp_show": "大神官@Mよ\\n 王女@Qよ そして\\n 聖竜@Dよ\\n{1E}そなたたちは ここで\\n 倒れてしまっては\\n ならんのだ \\n{1E}邪帝ギールを 倒し\\n 世界の人々を 邪悪の支配より\\n 救わねばならん\\n{1E}今また\\n カリアランドの 大火山へ行き\\n 邪帝ギールに 挑むことだ \\n{1E}そして ギールを滅ぼし\\n この世界に 永遠なる平和を\\n 築きあげ 守りぬくことだ \\n{1E}いざ 行け 大火山へ \\n モンビットの力と その偉大な友\\n ドラゴンの力で ギールを倒せ",
+   "en": "Great Priest @M,\\n Princess @Q, and\\n Holy Dragon @D.\\n{1E}You must not\\n fall here.\\n{1E}Defeat Evil Emperor Gheel\\n and save the world's people\\n from evil's rule.\\n{1E}Now again,\\n go to Karialand's great volcano\\n and challenge Evil Emperor Gheel.\\n{1E}Destroy Gheel,\\n build eternal peace here,\\n and guard it forever.\\n{1E}Now go, to the great volcano.\\n With the Monbit's power and their great friend\\n the dragon's, defeat Gheel."
+  },
+  {
+   "unit_id": "u_9faa90a83d2e",
+   "class": "dialogue",
+   "jp": "聖竜となりし{1A}＠Ｄは\\n{1A}大火山を鎮め\\n{1A}火口内へと{1A}舞い降りよう\\n{1E}いざ{1A}行け{1B}\\n{1A}そなたたちの力で\\n{1A}邪帝ギールを{1A}滅ぼすのだ{1B}{1B}",
+   "jp_show": "聖竜となりし @Dは\\n 大火山を鎮め\\n 火口内へと 舞い降りよう\\n{1E}いざ 行け \\n そなたたちの力で\\n 邪帝ギールを 滅ぼすのだ",
+   "en": "@D, now Holy Dragon,\\n will calm the great volcano\\n and drop into the crater.\\n{1E}Now go.\\n By your power,\\n destroy Evil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_d0391a35ad20",
+   "class": "markerless-plain",
+   "jp": "今{1A}ドラゴン＠Ｄは\\n平和の神の力により\\n最後の進化を{1A}終えようとしている\\n聖竜\\n伝説に伝え聞く\\nドラゴンの最終形態\\nみごとに生え揃った金色の鱗\\nたくましい四肢には{1A}力が溢れ\\nその瞳には{1A}勇気が燃える\\nそして\\n＠Ｄは{1A}究極の魔法である\\nドラズーガを{1A}覚えた",
+   "jp_show": "今 ドラゴン@Dは\\n平和の神の力により\\n最後の進化を 終えようとしている\\n聖竜\\n伝説に伝え聞く\\nドラゴンの最終形態\\nみごとに生え揃った金色の鱗\\nたくましい四肢には 力が溢れ\\nその瞳には 勇気が燃える\\nそして\\n@Dは 究極の魔法である\\nドラズーガを 覚えた",
+   "en": "Now the dragon @D,\\nby the God of Peace's power,\\nends its last evolution.\\nHoly Dragon\\nDragon's final form in lore.\\nGolden scales all grown.\\nStrong limbs full of power;\\ncourage burns in its eyes.\\nAnd\\n@D learned\\nthe ultimate magic,\\nDrazga."
+  },
+  {
+   "unit_id": "u_4e2a68b26919",
+   "class": "dialogue",
+   "jp": "さて{1A}よくぞ来た\\n{1A}大神官＠Ｍよ{1A}そして\\n{1A}王女＠Ｑと聖竜＠Ｄよ{1B}\\n{1E}邪帝ギールは\\n{1A}カリアランドの{1A}大火山にて\\n{1A}邪悪の力を{1A}蓄えていよう\\n{1E}それゆえ{1A}戦いも\\n{1A}なかなかの{1A}困難を\\n{1A}強いられるはず\\n{1E}そなたたち{1A}念のため\\n{1A}ここまでの戦いを{1A}記録するかな？\\n{1A}",
+   "jp_show": "さて よくぞ来た\\n 大神官@Mよ そして\\n 王女@Qと聖竜@Dよ \\n{1E}邪帝ギールは\\n カリアランドの 大火山にて\\n 邪悪の力を 蓄えていよう\\n{1E}それゆえ 戦いも\\n なかなかの 困難を\\n 強いられるはず\\n{1E}そなたたち 念のため\\n ここまでの戦いを 記録するかな？\\n",
+   "en": "So, welcome,\\n Great Priest @M, and\\n Princess @Q and Holy Dragon @D.\\n{1E}Evil Emperor Gheel\\n is storing evil power\\n in Karialand's great volcano.\\n{1E}So the fight will\\n surely be quite hard\\n for you.\\n{1E}Just in case, shall I\\n log your battles so far?"
+  },
+  {
+   "unit_id": "u_d8a12e913f9f",
+   "class": "dialogue",
+   "jp": "よくぞ{1A}我が元まで来た\\n{1A}モンビット族最後の{1A}大神官よ{1B}\\n{1A}そして王女よ{1A}ドラゴンよ{1B}\\n{1E}旅の行く先々にて{1A}人々を\\n{1A}苦しみより救い{1A}助けてきたこと\\n{1A}私には{1A}よくわかっている",
+   "jp_show": "よくぞ 我が元まで来た\\n モンビット族最後の 大神官よ \\n そして王女よ ドラゴンよ \\n{1E}旅の行く先々にて 人々を\\n 苦しみより救い 助けてきたこと\\n 私には よくわかっている",
+   "en": "You have come well to me,\\n last Great Priest of the Monbit.\\n And Princess, and dragon.\\n{1E}I know well how, on your journey,\\n you saved people from suffering\\n and helped them."
+  },
+  {
+   "unit_id": "u_8836452149e9",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは{1A}復活した",
+   "jp_show": "@Mは 復活した",
+   "en": "@M has revived."
+  },
+  {
+   "unit_id": "u_43d038f84b29",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは{1A}復活した",
+   "jp_show": "@Qは 復活した",
+   "en": "@Q has revived."
+  },
+  {
+   "unit_id": "u_394ae454e989",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは{1A}復活した",
+   "jp_show": "@Dは 復活した",
+   "en": "@D has revived."
+  },
+  {
+   "unit_id": "u_203ac21a2f88",
+   "class": "dialogue",
+   "jp": "傷つきし者よ{1B}\\n{1A}我が力にて{1A}治さん{1B}\\n{1A}再び{1A}力を与えん{1B}",
+   "jp_show": "傷つきし者よ \\n 我が力にて 治さん \\n 再び 力を与えん",
+   "en": "O wounded one,\\n I shall heal you with my power.\\n I shall grant you strength again."
+  },
+  {
+   "unit_id": "u_616b77d7f624",
+   "class": "markerless-plain",
+   "jp": "＠Ｍの傷が{1A}いえた{1B}\\n＠Ｍの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Mの傷が いえた \\n@Mの体に\\n力が みなぎった",
+   "en": "@M's wounds are healed.\\nPower fills\\n@M's body."
+  },
+  {
+   "unit_id": "u_c07868bd81c1",
+   "class": "markerless-plain",
+   "jp": "＠Ｑの傷が{1A}いえた{1B}\\n＠Ｑの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Qの傷が いえた \\n@Qの体に\\n力が みなぎった",
+   "en": "@Q's wounds are healed.\\nPower fills\\n@Q's body."
+  },
+  {
+   "unit_id": "u_a2d36a99fdbc",
+   "class": "markerless-plain",
+   "jp": "＠Ｄの傷が{1A}いえた{1B}\\n＠Ｄの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Dの傷が いえた \\n@Dの体に\\n力が みなぎった",
+   "en": "@D's wounds are healed.\\nPower fills\\n@D's body."
+  },
+  {
+   "unit_id": "u_4a3e4e2a112a",
+   "class": "dialogue",
+   "jp": "光も緑も{1A}清らかなる水も\\n{1A}暖かき大地も{1A}すべて世界には\\n{1A}欠かすことのできぬ{1A}大切なもの",
+   "jp_show": "光も緑も 清らかなる水も\\n 暖かき大地も すべて世界には\\n 欠かすことのできぬ 大切なもの",
+   "en": "Light, green, pure water,\\n and warm earth: all are precious\\n things the world needs."
+  },
+  {
+   "unit_id": "u_7898f0927ff0",
+   "class": "dialogue",
+   "jp": "思いやりのある{1A}あたたかな心\\n{1A}信頼と友情{1A}そして愛と勇気\\n{1A}それも皆{1A}人々には{1A}大切なもの",
+   "jp_show": "思いやりのある あたたかな心\\n 信頼と友情 そして愛と勇気\\n それも皆 人々には 大切なもの",
+   "en": "A warm heart full of compassion,\\n trust and friendship, and love and courage,\\n all of these too are precious to people."
+  },
+  {
+   "unit_id": "u_6a51f46e5bc6",
+   "class": "dialogue",
+   "jp": "大切なものを汚し{1A}奪おうとする\\n{1A}邪悪の者らと{1A}よく戦い\\n{1A}取り戻してきてくれた",
+   "jp_show": "大切なものを汚し 奪おうとする\\n 邪悪の者らと よく戦い\\n 取り戻してきてくれた",
+   "en": "You fought well against the evil ones\\n who try to defile and steal what is precious,\\n and you won it back."
+  },
+  {
+   "unit_id": "u_3e9b7bdd438f",
+   "class": "dialogue",
+   "jp": "だが{1A}世界の危機は変らぬ\\n{1A}邪悪の根源たる{1A}邪帝ギールを倒し\\n{1A}世界に{1A}平和をもたらせねば…",
+   "jp_show": "だが 世界の危機は変らぬ\\n 邪悪の根源たる 邪帝ギールを倒し\\n 世界に 平和をもたらせねば…",
+   "en": "But the world's crisis remains unchanged.\\n You must defeat Evil Emperor Gheel, the root of evil,\\n and bring peace to the world..."
+  },
+  {
+   "unit_id": "u_ce5ceb5ccf55",
+   "class": "dialogue",
+   "jp": "平和こそは{1A}大切なもの\\n{1A}永遠に{1A}失ってはならぬ\\n{1A}かけがえのないものだ",
+   "jp_show": "平和こそは 大切なもの\\n 永遠に 失ってはならぬ\\n かけがえのないものだ",
+   "en": "Peace itself is what is precious,\\n something that must never be lost,\\n an irreplaceable thing."
+  }
+ ]
+}

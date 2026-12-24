@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw211_b124_bank_100",
+ "source_batch": "b124_bank_100",
+ "scene": "bank_100",
+ "names": "バンガー = Banger; 海神のツノ = Sea Horn (short: SeaHorn); キクージ = Kikuji",
+ "fingerprint": "cf2f88e62b700f16",
+ "rows": [
+  {
+   "unit_id": "u_c2f93563ab6d",
+   "class": "dialogue",
+   "jp": "見たところ{1A}あなた方は\\n{1A}ふつうの人では{1A}ないようだ\\n{1A}まるで救世主の",
+   "jp_show": "見たところ あなた方は\\n ふつうの人では ないようだ\\n まるで救世主の",
+   "old_en": "From the look of you, \\n you're no ordinary people. \\n You look just like",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "42",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3ab0eb8f3675",
+   "class": "record",
+   "jp": "ように{1A}見えるが",
+   "jp_show": "ように 見えるが",
+   "old_en": "saviors, it seems.",
+   "constraints": "max_slot=9",
+   "fit": {
+    "src": "9",
+    "enc_bytes": "11",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "118",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=9"
+   }
+  },
+  {
+   "unit_id": "u_42076d4bbe98",
+   "class": "dialogue",
+   "jp": "…ならば{1A}あなたにこそ\\n{1A}これを{1A}お持ちいただきたい{1B}\\n{1A}",
+   "jp_show": "…ならば あなたにこそ\\n これを お持ちいただきたい \\n",
+   "old_en": "...Then it's you above all \\n I'd like to have take this. \\n",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "32",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c544c5b81c58",
+   "class": "dialogue",
+   "jp": "これこそ{1A}化け物より\\n{1A}必死で隠し通しました\\n{1A}海神のツノで{1A}ございます{1B}\\n{1E}これを使えば{1A}化け物の親玉がいる\\n{1A}海流の島の渦を{1A}消せるのです{1B}\\n{1A}が{1A}しかし{1A}注意してください\\n{1E}海神のツノを{1A}使えるのは\\n{1A}そちらの女の方だけなのです{1B}\\n{1A}二子岩の間に行き{1A}そして…\\n{1E}乙女の祈りをもって\\n{1A}海神のツノを{1A}海へ投じるのです{1B}\\n{1A}その時{1A}渦は消え失せましょう{1B}\\n{1E}さあ{1A}海神のツノを\\n{1A}お受けとり{1A}ください{1B}\\n{1A}",
+   "jp_show": "これこそ 化け物より\\n 必死で隠し通しました\\n 海神のツノで ございます \\n{1E}これを使えば 化け物の親玉がいる\\n 海流の島の渦を 消せるのです \\n が しかし 注意してください\\n{1E}海神のツノを 使えるのは\\n そちらの女の方だけなのです \\n 二子岩の間に行き そして…\\n{1E}乙女の祈りをもって\\n 海神のツノを 海へ投じるのです \\n その時 渦は消え失せましょう \\n{1E}さあ 海神のツノを\\n お受けとり ください \\n",
+   "old_en": "This is what I hid with my life, \\n more than from the monster: \\n the Sea Horn. \\n{1E}With it, you can erase the whirlpool on the \\n current island where the monster's leader is. \\n But please, be careful. \\n{1E}Only the woman among you \\n can use the Sea Horn. \\n Go between the Twin Rocks, and then... \\n{1E}With a maiden's prayer, \\n cast the Sea Horn into the sea. \\n Then the whirlpool will vanish. \\n{1E}Now, please accept \\n the Sea Horn. \\n",
+   "constraints": "max_slot=250;lines<=1",
+   "fit": {
+    "src": "250",
+    "enc_bytes": "260",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "18",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=250;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1ce352568c7f",
+   "class": "dialogue",
+   "jp": "その海神のツノは{1A}必ず\\n{1A}二子岩の間にて{1A}乙女の祈りと共に\\n{1A}海へ投じるのですよ{1B}\\n{1E}男の方では{1A}いけません{1B}\\n{1A}女性の持つ{1A}やさしき乙女の祈りが\\n{1A}荒れた海流を{1A}静めるのです{1B}\\n{1E}お願いします{1B}\\n{1A}私の目に{1A}くるいがなければ\\n{1A}世界を救えるのは{1A}あなた達です{1B}",
+   "jp_show": "その海神のツノは 必ず\\n 二子岩の間にて 乙女の祈りと共に\\n 海へ投じるのですよ \\n{1E}男の方では いけません \\n 女性の持つ やさしき乙女の祈りが\\n 荒れた海流を 静めるのです \\n{1E}お願いします \\n 私の目に くるいがなければ\\n 世界を救えるのは あなた達です",
+   "old_en": "The Sea Horn must be cast into the sea \\n between the Twin Rocks, with a maiden's prayer. \\n{1E}A man cannot do it. \\n Only a woman's gentle maiden's prayer \\n can calm the raging currents. \\n{1E}Please. \\n If my eyes don't deceive me, \\n you are the ones who can save the world.",
+   "constraints": "max_slot=163;lines<=1",
+   "fit": {
+    "src": "163",
+    "enc_bytes": "168",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=163;jp_lines=1"
+   }
+  }
+ ]
+}

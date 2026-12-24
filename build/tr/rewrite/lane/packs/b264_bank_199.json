@@ -1,0 +1,18 @@
+{
+ "batch_id": "b264_bank_199",
+ "scene": "bank_199",
+ "prev": [],
+ "next": [],
+ "names": "ノール = Noor",
+ "rows": [
+  {
+   "unit_id": "u_5fc949182f2c",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=16",
+   "jp": "{1A}{1A}{1A}{1A}〜{1A}ノールの村{1A}〜",
+   "jp_show": "〜 ノールの村 〜",
+   "legacy_len": 28
+  }
+ ]
+}

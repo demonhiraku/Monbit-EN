@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw121_b072_bank_054",
+ "fingerprint": "2d87616f511db85c",
+ "units": {
+  "u_394769249cc4": {
+   "old": "Sealand, you know,\\nis a land of very clean water.\\nI hope it never gets polluted.",
+   "new": "Sealand, you know,\\nhas very clean water.\\nI hope it never gets polluted.",
+   "round": 1
+  },
+  "u_8eaafcd92de5": {
+   "old": "Sealand, you know, is a land of very clean water,\\nbut it's become completely polluted...\\n{1E}It seems Evil Emperor Gheel and his army\\ndid this. They really are awful people.",
+   "new": "Sealand, you know, is a land of very clean water,\\nbut it's all polluted now...\\n{1E}It seems Evil Emperor Gheel and his army\\ndid this. What awful people they are.",
+   "round": 1
+  },
+  "u_d911c9422ae6": {
+   "old": "Outside, Gheel's army is swarming.\\nAnd they get stronger when they combine.\\nAgainst that, we don't stand a chance.",
+   "new": "Gheel's army swarms outside.\\nThey get stronger when they combine.\\nWe can't beat that.",
+   "round": 2
+  },
+  "u_6983576fe4e4": {
+   "old": "Thank goodness the medicine was found.\\nThis old man will stay here.\\n{1E}I think you have the courage and ability\\nthis old man lacks.\\nSurely you will fulfill your journey's purpose.",
+   "new": "Good, the medicine was found.\\nThis old man stays here.\\n{1E}I think you have the courage and ability\\nI lack.\\nYou'll surely fulfill your journey's purpose.",
+   "round": 2
+  },
+  "u_c0ffcabbd0d2": {
+   "old": "Oh, it's @M.\\nGlad to see you're well, ha ha ha.\\nWord of your exploits reaches me on the wind.",
+   "new": "Oh, @M!\\nGlad you're well, ha ha ha.\\nI hear of your exploits on the wind.",
+   "round": 2
+  },
+  "u_3444916068b5": {
+   "old": "What happened to @M?\\nEven with a dragon along,\\nit's hard for a young lady on her [11] own.",
+   "new": "What's wrong, @M?\\nEven with a dragon,\\na girl alone [11] has it hard.",
+   "round": 2
+  },
+  "u_06128d7bac2a": {
+   "old": "What happened to @M?\\nAnd you don't even have a dragon...\\nIt's far too dangerous for a young lady on her [11] own.",
+   "new": "What happened, @M?\\nAnd no dragon, either...\\nOne lady[11] alone is far too risky.",
+   "round": 2
+  },
+  "u_97eb3e56d0f5": {
+   "old": "Oh, my, my, young lady.\\nI am Tomohon, an old man.\\nTraveling takes courage, doesn't it?",
+   "new": "Well, well, miss.\\nI'm Tomohon, an old man.\\nTravel takes courage, doesn't it?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

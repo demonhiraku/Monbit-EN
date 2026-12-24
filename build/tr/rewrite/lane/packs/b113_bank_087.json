@@ -1,0 +1,162 @@
+{
+ "batch_id": "b113_bank_087",
+ "scene": "bank_087",
+ "prev": [],
+ "next": [],
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; ムラサキ真珠 = Purple Pearl (short: PurPearl)",
+ "rows": [
+  {
+   "unit_id": "u_699cdf5c0125",
+   "class": "fullscan-candidate",
+   "role": "inline-candidate",
+   "constraints": "max_slot=9",
+   "jp": "う{1A}ううーん…",
+   "jp_show": "う ううーん…",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_d4286184b5fc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "まあ{1B}{1A}あなたは…\\n{1A}ありがとう{1B}\\n{1A}助けに{1A}来てくださったのね{1B}",
+   "jp_show": "まあ あなたは…\\n ありがとう \\n 助けに 来てくださったのね",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_388d0a1734a5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "なんて{1A}勇気のある方でしょう\\n{1A}私はもう{1A}だいじょうぶよ\\n{1A}",
+   "jp_show": "なんて 勇気のある方でしょう\\n 私はもう だいじょうぶよ\\n",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_7cf96a867177",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "心配をかけて{1A}ごめんなさい\\n{1A}私のために道草をさせてしまって…\\n{1A}私{1A}とてもうれしいわ{1B}",
+   "jp_show": "心配をかけて ごめんなさい\\n 私のために道草をさせてしまって…\\n 私 とてもうれしいわ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_ef0f197979f3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=1",
+   "jp": "さあ{1A}行きましょう\\n{1A}邪帝ギールの城を{1A}目指して{1B}\\n{1A}",
+   "jp_show": "さあ 行きましょう\\n 邪帝ギールの城を 目指して \\n",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_3a2d3383247d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=36",
+   "jp": "王女＠Ｑが\\n＠Ｍと＠Ｄの\\n旅の仲間に{1A}加わった",
+   "jp_show": "王女@Qが\\n@Mと@Dの\\n旅の仲間に 加わった",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_133bc498305a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=81;lines<=1",
+   "jp": "あら？{1A}私の耳飾り…片方しか{1B}\\n{1A}\\n{1A}\\n王女＠Ｑが\\n話しかけてきた{1B}\\n{1A}\\n{1E}＠Ｍさま{1A}もしや…\\n{1A}耳飾りを{1A}知らないかしら？\\n{1A}",
+   "jp_show": "あら？ 私の耳飾り…片方しか \\n \\n \\n王女@Qが\\n話しかけてきた \\n \\n{1E}@Mさま もしや…\\n 耳飾りを 知らないかしら？\\n",
+   "legacy_len": 103
+  },
+  {
+   "unit_id": "u_0d054b1b22c0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=26",
+   "jp": "王女＠Ｑに{1A}耳飾りを\\n渡しますか？\\n{1A}",
+   "jp_show": "王女@Qに 耳飾りを\\n渡しますか？\\n",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_a7c8d5a57bb8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=78;lines<=6",
+   "jp": "え{1B}{1A}持っててくださったの？\\n{1A}ありがとう{1A}＠Ｍさま{1B}\\n{1A}私には{1A}大事な装備だったの{1B}\\n王女＠Ｑは\\n耳飾りを{1A}受けとった{1B}\\n{1A}",
+   "jp_show": "え 持っててくださったの？\\n ありがとう @Mさま \\n 私には 大事な装備だったの \\n王女@Qは\\n耳飾りを 受けとった \\n",
+   "legacy_len": 101
+  },
+  {
+   "unit_id": "u_0a54699c8bad",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=86",
+   "jp": "しかし{1A}モンビトは\\n耳飾りを{1A}持っていないことに\\n気がついた{1B}\\n",
+   "jp_show": "しかし モンビトは\\n耳飾りを 持っていないことに\\n気がついた \\n",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_7b4df4f68749",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "ごめんなさい{1B}{1A}気にしないで…\\n{1A}ただ{1A}片方が無いと\\n{1A}不安な{1A}気がしただけなの{1B}",
+   "jp_show": "ごめんなさい 気にしないで…\\n ただ 片方が無いと\\n 不安な 気がしただけなの",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_c95520c2e2b3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "ギャー{1B}{1A}元気ギャ？{1A}よく来たな\\n{1A}オレの言った通り{1A}南の小島に\\n{1A}ムラサキ真珠は{1A}あったギャ？",
+   "jp_show": "ギャー 元気ギャ？ よく来たな\\n オレの言った通り 南の小島に\\n ムラサキ真珠は あったギャ？",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_9b82fc12431f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=1",
+   "jp": "おまえは{1A}勇気も力もあるギャ\\n{1A}海にゃ{1A}こえー奴もいるギャでな\\n{1A}気をつけてな{1A}元気でな{1A}ギャー{1B}",
+   "jp_show": "おまえは 勇気も力もあるギャ\\n 海にゃ こえー奴もいるギャでな\\n 気をつけてな 元気でな ギャー",
+   "legacy_len": 83
+  },
+  {
+   "unit_id": "u_6075c0e6c7e5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=79;lines<=9",
+   "jp": "ギャー{1B}{1A}ギャー{1B}\\n{1A}\\n{1A}\\nプテラードが{1A}舞い降りて来た{1B}\\n{1A}\\n{1A}\\n{1E}ギャー{1B}{1A}なんギャ{1A}おまえは{1B}\\n{1A}オレのえさだギャ\\n{1A}よこどりは{1A}ゆるさんギャー{1B}",
+   "jp_show": "ギャー ギャー \\n \\n \\nプテラードが 舞い降りて来た \\n \\n \\n{1E}ギャー なんギャ おまえは \\n オレのえさだギャ\\n よこどりは ゆるさんギャー",
+   "legacy_len": 92
+  },
+  {
+   "unit_id": "u_abcd58e91996",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "ありがとう{1B}{1A}もう悪さしないギャ\\n{1A}許してもらった{1A}お礼に\\n{1A}ムラサキ真珠のこと{1A}教えるギャ",
+   "jp_show": "ありがとう もう悪さしないギャ\\n 許してもらった お礼に\\n ムラサキ真珠のこと 教えるギャ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_a7494bb35b52",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=203;lines<=1",
+   "jp": "世にも珍しい{1A}真珠だギャ{1B}\\n{1A}それがある島を{1A}知ってるギャでよ\\n{1A}この島の南の小島に{1A}あるギャ{1B}\\n{1E}それと{1A}オレの持ってる\\n{1A}世界地図を{1A}おまえさんの\\n{1A}モードに{1A}入れとくギャでよ\\n{1E}モードで{1A}地図を見れば\\n{1A}どこにいるのか{1A}すぐわかるで\\n{1A}旅が{1A}とても楽になるだギャ{1B}\\n{1E}オレもう{1A}悪させんギャ{1B}\\n{1A}約束するギャでな{1B}\\n{1A}じゃな{1B}{1A}元気でな{1B}{1A}ギャー{1B}",
+   "jp_show": "世にも珍しい 真珠だギャ \\n それがある島を 知ってるギャでよ\\n この島の南の小島に あるギャ \\n{1E}それと オレの持ってる\\n 世界地図を おまえさんの\\n モードに 入れとくギャでよ\\n{1E}モードで 地図を見れば\\n どこにいるのか すぐわかるで\\n 旅が とても楽になるだギャ \\n{1E}オレもう 悪させんギャ \\n 約束するギャでな \\n じゃな 元気でな ギャー",
+   "legacy_len": 300
+  },
+  {
+   "unit_id": "u_fe8b63231d4e",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=16",
+   "jp": "＠·10·は\\n吹雪を{1A}おこした{1B}",
+   "jp_show": "@[10]は\\n吹雪を おこした",
+   "legacy_len": 27
+  }
+ ]
+}

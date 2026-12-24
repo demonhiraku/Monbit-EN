@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw076_b047_bank_036",
+ "source_batch": "b047_bank_036",
+ "scene": "bank_036",
+ "names": "邪帝ギール = Gheel; ギャダ = Gyada; ダンダの輪 = Danda Ring (short: Danda); ハス舟の種 = Lotus Seed (short: LotusSd); 石像 = Stone Idol (short: Idol); ドイル = Doyle; エーデン = Eden; カバチ = Kabachi; モンビット族 = Monbit",
+ "fingerprint": "eda13f992d181334",
+ "rows": [
+  {
+   "unit_id": "u_ceaac62c1b53",
+   "class": "record",
+   "jp": "旅の人かい？{1A}よく来たね\\n{1A}ここは{1A}カバチの村だ",
+   "jp_show": "旅の人かい？ よく来たね\\n ここは カバチの村だ",
+   "old_en": "A traveler, huh? Welcome.\\n This is Kabachi Village.",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "34",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  },
+  {
+   "unit_id": "u_c1b891d4dbed",
+   "class": "dialogue",
+   "jp": "村の占い師さんはね\\n{1A}タップという動物を{1A}飼ってるのよ\\n{1A}とても高くジャンプするんだって{1B}",
+   "jp_show": "村の占い師さんはね\\n タップという動物を 飼ってるのよ\\n とても高くジャンプするんだって",
+   "old_en": "The village fortune-teller keeps an animal called a Tap.\\n I hear it jumps really high.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "57",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d6253d69fa70",
+   "class": "dialogue",
+   "jp": "東にある洞くつにね\\n{1A}とっても恐い{1A}ギャダっていう\\n{1A}化け物が{1A}住んじゃったみたいよ\\n{1E}もしも{1A}洞くつへ行くなら\\n{1A}ダンダの輪を{1A}お持ちなさいな\\n{1A}\\n{1E}深い洞くつの奥から\\n{1A}一瞬にして{1A}地上へ戻れるわよ\\n{1A}",
+   "jp_show": "東にある洞くつにね\\n とっても恐い ギャダっていう\\n 化け物が 住んじゃったみたいよ\\n{1E}もしも 洞くつへ行くなら\\n ダンダの輪を お持ちなさいな\\n \\n{1E}深い洞くつの奥から\\n 一瞬にして 地上へ戻れるわよ\\n",
+   "old_en": "A horrible monster called Gyada seems to have moved into the cave to the east.\\n{1E}If you go to the cave, take the Danda Ring with you.\\n \\n{1E}It can bring you back to the surface in an instant from deep inside the cave.\\n",
+   "constraints": "max_slot=121;lines<=9",
+   "fit": {
+    "src": "121",
+    "enc_bytes": "132",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=121;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_1e2f5bdb70fe",
+   "class": "dialogue",
+   "jp": "あら{1B}{1A}旅の方\\n{1A}お持ちになっているのは\\n{1A}もしかして{1A}石像？\\n{1E}まっ暗な中{1A}よく来れたなんて\\n{1A}ばかにして{1A}ごめんなさい\\n{1A}石像をほこらに{1A}おねがいします",
+   "jp_show": "あら 旅の方\\n お持ちになっているのは\\n もしかして 石像？\\n{1E}まっ暗な中 よく来れたなんて\\n ばかにして ごめんなさい\\n 石像をほこらに おねがいします",
+   "old_en": "Oh, traveler. Is that the Stone Idol you carry?\\n{1E}Sorry for mocking you, coming through such pitch darkness.\\n Please place the Stone Idol in the shrine.",
+   "constraints": "max_slot=88;lines<=6",
+   "fit": {
+    "src": "88",
+    "enc_bytes": "97",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=88;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_c245d6425c21",
+   "class": "dialogue",
+   "jp": "ほんとに{1A}良かったわねえ\\n{1A}エーデンの町もドイルの村も\\n{1A}復興して{1A}お店もできたとか",
+   "jp_show": "ほんとに 良かったわねえ\\n エーデンの町もドイルの村も\\n 復興して お店もできたとか",
+   "old_en": "That's really wonderful, isn't it?\\n I hear Eden Town and Doyle Village are rebuilt, with shops open too.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "72",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_564663c870ef",
+   "class": "dialogue",
+   "jp": "あら{1B}{1A}旅の方\\n{1A}こんな{1A}まっ暗な中\\n{1A}よく{1A}来れたわねえ{1B}",
+   "jp_show": "あら 旅の方\\n こんな まっ暗な中\\n よく 来れたわねえ",
+   "old_en": "Oh, traveler.\\n How did you get here through such pitch darkness?",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "42",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_57ac327d81ab",
+   "class": "dialogue",
+   "jp": "おい{1A}どうした{1A}さえねえ顔してさ\\n{1A}あんな女の言うこと{1A}気にすんなよ\\n{1A}彼女なんて{1A}誰でも必ずできるさ{1B}",
+   "jp_show": "おい どうした さえねえ顔してさ\\n あんな女の言うこと 気にすんなよ\\n 彼女なんて 誰でも必ずできるさ",
+   "old_en": "Hey, what's wrong? You look so glum.\\n Don't mind what that woman said.\\n Anyone can get a girlfriend, sure enough.",
+   "constraints": "max_slot=60;lines<=1",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "77",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2d49d4476479",
+   "class": "dialogue",
+   "jp": "この家の娘にゃ{1A}困ったもんさ\\n{1A}仕事もせんで{1A}鏡とにらめっこ{1B}\\n{1A}世の中が{1A}たいへんだというのにな",
+   "jp_show": "この家の娘にゃ 困ったもんさ\\n 仕事もせんで 鏡とにらめっこ \\n 世の中が たいへんだというのにな",
+   "old_en": "That daughter of this house is a real handful.\\n She won't work, just stares in the mirror,\\n even though times are so hard.",
+   "constraints": "max_slot=57;lines<=1",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "77",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=1"
+   }
+  }
+ ]
+}

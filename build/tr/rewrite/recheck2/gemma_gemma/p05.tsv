@@ -1,0 +1,151 @@
+1	Thank you very much! Thanks to you, the village was saved. We can live in peace.	OK
+2	Thank you very much. I will certainly not forget @M-sama's kindness!	WRONG	high	Our English adds the title 'Great Priest' and changes 'kindness' to 'help'.	Thank you. I'll never forget @M's kindness.
+3	As for the thing called Vine Rope, it is a mysterious rope that stretches smoothly, and it is the village's treasure!	OK
+4	It looks like the person who saved our village. That ear of yours, big sister!	WRONG	high	Our English changes 'It looks like' (referring to the ears) to 'You're like' (referring to the person). The reference specifies 'That ear' (singular), while our English uses 'Your ears' (plural).	It looks like the one who saved our village. That ear of yours, big sister!
+5	You are the person who saved our village, right! Thanks!	OK
+6	Big brother saved us, right! Our village! Thank you. But, you know, over toward the west, they say there is a much scarier guy. It seems he is the one who stole the stone statue!	WRONG	high	Our English says 'east' while the Japanese says 'west' (にし). Our English says 'Stone Idol' while the reference says 'stone statue'.	You saved our village, big brother! Thank you! But to the west there's someone way scarier. They say he stole the Stone Idol.
+7	By the evil one Bama of the cave ahead, the villagers of Mokkoro's village [were turned] into eyes that cannot even speak... Uuuuh, Bama is a subordinate of the Evil Emperor Gheel, a member of the Evil King Redda's army, and is a terrifying guy who uses magic!	WRONG	high	Our English changes 'turned into eyes that cannot even speak' to 'unable to speak'. The reference implies a physical transformation into eyes, whereas our English only describes the loss of speech.	Bama turned Mokkoro's villagers into speechless eyes... ugh... Bama serves Evil Emperor Gheel under Evil King Redda. He uses magic and is terrifying.
+8	My younger brother is so spoiled! I wonder if he can become a reliable person like big brother...	WRONG	high	Our English changes the subject of the second sentence from the brother to the speaker ('I wonder if I'll ever be' vs 'I wonder if he can become').	I wonder if he can become as dependable as you, big brother...
+9	I want to go outside already. But the outside is scary, right? Big brother, isn't it not scary? I see! You look strong, don't you? Well then, I'll give you my treasure. This is called @[11]!	OK
+10	My younger brother is so spoiled! I wonder if he can become a reliable person like his older brother...	WRONG	high	Our English changes the subject of the second sentence from the 'younger brother' to the speaker ('I'). The reference implies the speaker is wondering about the brother's potential, while our English makes it a personal question about the speaker's own growth. Also, 'spoiled' is replaced with 'such a baby'.	My little brother is so spoiled! I wonder if he can become as dependable as you, big brother...
+11	As long as the Stone Idol of the shrine's guardian deity watches over this country, we can live in peace!	OK
+12	If it were possible to place the Stone Idol of Karialand's guardian deity in a shrine, even the flow of lava would stop...	OK
+13	Oh! Could it be that you are... as I thought, a person of the Monbit tribe. Was the rumor true!	OK
+14	Moreover, that the dragon also lived, even the people who were in despair will all become animated! The mark of Karia for the purpose of evolving the dragon, it seems that Evil King Redda is hiding it! Great Priest of Monbit, I beg of you, please raise a magnificent dragon and defeat Evil Emperor Gheel!	MISSING	high	Our English changes 'the mark of Karia' to 'Karia's seal'. It also changes 'raise a magnificent dragon' to 'please!' (dropping the specific request to raise the dragon).	And the dragon lives! Even those in despair will be cheered. Evil King Redda is said to be hiding Karia's mark to evolve the dragon. Great Priest of Monbit, please raise a magnificent dragon and defeat Evil Emperor Gheel!
+15	Hi, hello! It is good weather, isn't it? If the world is peaceful with this, it is the best!	OK
+16	Hi, hello! It is good weather, isn't it? Please do not enter the field!	OK
+17	Hey, hey, don't be troubled! This is the field of the Torn Mushrooms! What are you going to do!	WRONG	high	The reference says 'don't be troubled', while our English says 'that's no good'. The reference says 'Torn Mushrooms', while our English says 'exploding mushroom'. The reference asks 'What are you going to do!', while our English asks 'Why are you giving them away?'. The Japanese 'どうして くれるんだよ' is ambiguous but often implies 'What are you doing (to me/this)?' or 'Why are you doing this?'.	Hey, hey, stop that! This is the Torn Mushroom field! What are you doing?
+18	Gyawan! Gyawan! Gyawan! Gyawan! Gyawan! Gyawan!	MISSING	low	Our English repeats the phrase 4 times instead of 6. It also uses commas between the words instead of exclamation marks.	Gyawan! Gyawan! Gyawan! Gyawan! Gyawan! Gyawan!
+19	I understand! I understand! It was the child's doing. I was also immature!	OK
+20	How about taking one of the grown mushrooms?	OK
+21	@M did not scold @D. @D is smiling!	OK
+22	That's right. It's something a child did. I was also a bit too excited, sorry. Well, from now on, please be careful!	WRONG	high	Our English changes 'please be careful' (a request for caution) to 'watch out' (a warning of immediate danger).	Right, a child did it. I got too excited, my fault. Well, be careful from now on.
+23	Well, I'll give you one mushroom! Be careful not to let it explode!	OK
+24	Are you going toward Redda's castle? It might be unnecessary, but is your equipment properly set? You should be careful of the ones who attack from a distance!	OK
+25	That long ago, it is said that the heroes of Karialand protected themselves from the flames by the Megaro Shield!	MISSING	low	Our English changes 'heroes' (plural) to 'hero' (singular). It also changes 'it is said that' to a direct statement.	
+26	It is a story that Evil King Redda uses fire often. With an ordinary shield, it probably cannot be blocked. It is said that the Megaro Shield, which the warriors of this country used in the old days, is hidden in a cave to the north. However, that northern cave is also supposed to be ravaged by evil ones. Whether the shield can be obtained...	MISSING	low	Our English changes 'warriors' (plural) to 'hero' (singular). It also changes 'hidden' to 'said to lie'.	
+27	The one who saved Karialand was a long-eared traveling boy who had very much courage and power!	OK
+28	The eerie castle in the south is Evil King Redda's castle!	OK
+29	The monsters will no longer come to the village, will they! Ah, that's good! Thank you!	OK
+30	It's not good.	WRONG	high	The Japanese 'たがないね' (Tanganai ne) means 'It's not good' or 'It's no use,' whereas 'No choice' implies a lack of options. The reference translation is more accurate to the literal meaning.	It's no use.
+31	Wooden Bow When equipped, against both long-range and short-range enemies, attack power increases by [12][14] points.	OK
+32	Copper Armor. When equipped, defense power increases by [13][10] points.	OK
+33	Young man! If you go northwest to Sania's village, it is Golan's village.	WRONG	high	Our English changes the structure from 'If you go northwest to Sania's village, it is Golan's village' to 'So you came to Sania Village. Go northwest and you'll reach Golan Village.' The reference implies that Golan's village is located northwest of Sania's village, whereas our English suggests the player is currently at Sania's village and needs to go northwest to find Golan's.	Young man! Go northwest from Sania's village to reach Golan's village.
+34	Young man! To Sania's village, to the northwest from here, Golan's village exists, but it is endlessly far. First, head toward Riska to the east. It is the old man's advice, so listen to it honestly. Fo-fo.	WRONG	high	Our English adds 'welcome to', which is not in the Japanese. The Japanese says 'To Sania's village' (implying a destination or direction), whereas our English treats it as the current location. The Japanese says 'listen to it honestly' (素直にききなされ), while our English says 'Take it'.	Young man! To Sania's village. Golan's village is northwest, but endlessly far. First, head east to Riska. It's the old man's advice, so follow it. Fo-fo.
+35	Young man! If it is the location of the shrine, it is out of the village to the south, toward the east.	WRONG	high	Our English changes the first sentence from a conditional ('If it is the location of the shrine') to a statement of purpose ('so you came to Sania Village'). It also removes the specific mention of the 'shrine'.	Young man! If you seek the shrine, go south out of the village, then east.
+36	The people of Torpono's town are all doing well, aren't they! That's good.	OK
+37	The people of Torpono's town to the west are very pitiful! They are surrounded by fire and it must be hot... If Stone Idol-sama had been watching over them, that kind of fire wouldn't have happened, but where is Stone Idol-sama?	OK
+38	I want to try traveling too. But Mom won't allow it, right? It's nice, isn't it, Big Brother!	OK
+39	Before Evil King Redda came, it wasn't like this. It was a much more beautiful country!	WRONG	high	Our English changes 'country' to 'land' and 'more beautiful' to 'fairer'. 'Fairer' can imply justice or skin tone, whereas the Japanese 'utsukushii' specifically means beautiful.	Before Evil King Redda came, it wasn't like this. It was a much more beautiful country!
+40	I have heard a story that there is a person named Toby, who is an alchemist, who can make a powder that solidifies lava. I believe it was that there is such a person in Kabaro's village...	OK
+41	Do you know that guy named Maguda, who is a subordinate of the Evil King Redda? It seems that guy stole the Stone Idol! If we don't take back the Stone Idol of the guardian deity and place it back, Karialand will be a sea of lava as it is!	OK
+42	The area in front of the cave in the west has become a huge valley! You cannot cross it unless you set up a rope.	OK
+43	Man, you never know what will happen in this world. They say that Redda was defeated!	OK
+44	If you go east, it's Riska's village. From there, to the south, what, it's the Evil King Redda's castle!	OK
+45	Recover [17][10] points of stamina. Moss Medicine	OK
+46	@M's power increased by [11].	OK
+47	@Q's power increased by [11].	WRONG	high	Our English uses 'Strength' (a specific stat) instead of 'power' (a general term).	@Q's power increased by [11].
+48	@D's power increased by [11].	OK
+49	The hot spring medicine worked!	OK
+50	@M went up [11] steps.	WRONG	high	The reference says 'steps' (physical movement), while our English says 'Wisdom' (stat increase). The Japanese '上った' (agatta) can mean both 'went up' and 'increased/rose'.	@M's Wisdom rose by [11].
+51	@Q went up [11] steps.	OK
+52	@[10] rose [11] above Chie.	WRONG	high	The reference says @D rose above Chie (implying a ranking or position), while our English says @D's Wisdom gained [11]. The Japanese '上った' (agatta) can mean 'rose/went up' in terms of rank or 'increased' in terms of a value.	@D rose [11] above Chie.
+53	This is the Toijin tribe village. It is called Kabaro. It is also called the Hot Spring Village!	OK
+54	It is a disaster! It is a disaster! The alchemy master Toby who lives in the village was taken away to the cave in the west. Toby was trying to make the powder that solidifies the flowing lava. Ah, what should I do, what should I do!	WRONG	high	The direction is opposite (west vs. east). The reference says 'taken away', our English says 'dragged off'. The reference says 'the village', our English says 'our village'. The reference says 'solidifies', our English says 'harden'.	Oh no, oh no! Toby the alchemist from the village was taken to the cave to the west! He was trying to make a powder to solidify the flowing lava. Oh, what do we do now?
+55	No, no! Only the villagers or Monbit's Great Priest are allowed to enter this hot spring!	OK
+56	It is Monbit's Great Priest, isn't it! I have heard from Toby-san. Please, please use the hot spring!	OK
+57	No, no! Outsiders cannot enter this hot spring! Unless you have the permission of the villagers!	OK
+58	Hey, are you here for the hot springs too? Or are you saying it's a good hot spring!	MISSING	low	The reference translates '湯治' (yu-ji) as 'hot springs', while our English uses 'cure' (referring to the medicinal purpose of the hot springs). Our English also changes the phrasing of the second part from a question about what the person is saying into a statement/tag question.	
+59	Oh! This is a mixed bath. My, you've turned red... you're a shameful person!	OK
+60	Hic. After getting into the hot spring, I can't stop drinking this one. Wii! Ah, it's delicious! Oh, your companion has a face that is quite inhuman, doesn't she? Just like a legendary dragon... Wii! That can't be right. Did I drink a little too much...? Hic! This is getting intense!	WRONG	high	The reference says 'companion' (お連れさん), our English says 'friend'. The reference says 'doesn't she?' (feminine), our English says 'doesn't he?' (masculine). The reference says 'This is getting intense!', our English says 'Easy now.'	Hic! Hot spring and a drink, can't beat it! Whee! Ah, so good! Oh? Your companion has a real inhuman face, doesn't she? Just like the legendary dragon... Whee! Nah, no way. Guess I drank too much... Hic! Whoa, steady now.
+61	You look young, but you are quite something. I'm going to have to show you respect!	OK
+62	To enter the cave to the west, even with a rope, that valley probably cannot be crossed. I'm sure Mokkoro's village chief had something called a Vine Rope.	WRONG	high	The reference says 'even with a rope, that valley probably cannot be crossed' (implying a rope isn't enough), whereas our English says 'you can't cross that valley without a rope' (implying a rope is the solution). The reference suggests the valley is impassable regardless, while our English suggests a rope is the requirement.	Even with a rope, that valley probably can't be crossed. I'm sure Mokkoro's chief had something called a Vine Rope.
+63	This village has been rich in hot water since long ago, and there are [17] hot springs. The secret to long life is, as expected, the hot springs.	OK
+64	They say Torpono's town was saved! According to the rumors, a traveling boy defeated an evil one. It's amazing, isn't it? You also do your best.	OK
+65	The town of Torpono in the east is surrounded by flames and is in a terrible state...!	OK
+66	Is the Evil King Redda planning to do something like burn the people of Karialand at the stake at the end?	OK
+67	It is said that there are still many evil subordinates of Evil Emperor Gheel. Please travel carefully! That aside, you must be tired, so please go enter a hot spring or something! I have told the gatekeeper.	OK
+68	The girls of this village are all beautiful! Because they enter the hot spring every day, their skin is smooth and pure white! Ufufu	OK
+69	Because I heard that there is a good hot spring in this village, I traveled and came this far.	OK
+70	Look at the others too.	OK
+71	Hey, big sister. Big sister is popular, right? Because you look very kind.	OK
+72	Older brother, if you want it, I will exchange it with Milk!	OK
+73	Ngu ngu ngu guh puwaa!	OK
+74	Ah! That's unfair! Big brother, you don't have Milk!	WRONG	high	Our English changes 'don't have' to 'do have any', turning a negative statement into a question/positive statement. It also adds 'any'.	No fair! Big brother, you don't have Milk!
+75	Unless you defeat that Evil Emperor Gheel, peace cannot be hoped for at all!	OK
+76	Do you know the Hoop Ring? If you use it, you can return in an instant to towns or villages you have been to!	WRONG	high	Our English uses 'flash back' which implies a memory or a cinematic sequence, whereas the Japanese '一瞬で帰れる' means 'can return in an instant'.	Know the Hoop Ring? Use it to return instantly to any town or village you've visited.
+77	In the ruins in the north, it is said that a long time ago, the Monbit people were making medicine for the people.	OK
+78	If it is Mokkoro's village, it is in the northeast. But an evil person...	OK
+79	It seems that Mokkoro's village is somehow doing okay. I hope the world will become peaceful soon...	OK
+80	Mokkoro's village is apparently suffering a terrible fate because of an evil person named Bama. It seems Bama took the village head away to the cave where he lives. Even if we want to save him, for us...	OK
+81	Welcome to Torpono's town! To the east, there is Riska's village, which is famous for Burst Shrooms.	OK
+82	The one who defeated Evil King Redda also had long ears like you, like the legendary Monbit.	OK
+83	It was you all who took back the Stone Idol and defeated the Evil King Redda, wasn't it!	OK
+84	Someone recovered the Stone Idol of the guardian deity, didn't they! The town was about to be completely destroyed by flames.	OK
+85	You have courage, do you not, since you are traveling through the midst where monsters roam.	OK
+86	If you all had not come, this town, no, Karialand, what would have happened... thank you!	OK
+87	Are you the person who helped Toby-san? You are a splendid person, just as the rumors say.	OK
+88	Is it the alchemist Toby? I think he is in the house above this one! It looked like he was making something.	OK
+89	How is it? Torpono's town has also become quite a town, hasn't it!	OK
+90	Surrounded by fire, it was a dangerous situation! To restore it like the original town, it will probably take more time.	WRONG	low	Our English changes 'it was a dangerous situation' to 'We nearly died'. The reference implies a general state of danger, while our English specifies the characters' survival.	It was a close call, surrounded by fire! Rebuilding it like the old town will take time.
+91	It is said that Riska's village is further east than the Stone Idol's shrine.	OK
+92	How about it! Much more magnificent houses lined up! Hen!	OK
+93	Good grief! The house has burned down. Rebuilding it is going to be tough, this!	OK
+94	It was your courage that saved our town! Please do not lose that courage!	WRONG	high	Our English says 'do ever lose' instead of 'do not lose'. The Japanese '失わないでください' is a negative request (please do not lose), while our English 'do ever lose' is grammatically incorrect and implies the opposite or a confusing command.	Please don't lose that courage.
+95	You [the] Stone Idol...! I was saved!	WRONG	high	Our English changes 'I was saved' to 'I'm relieved'. The Japanese '助かったわ' (tasukatta wa) specifically means 'I was saved' or 'That helped me', whereas 'relieved' describes an internal feeling rather than the action of being rescued.	You... Idol...! I'm saved!
+96	If it had been just a little bit later, all the people of the town were about to be burned!	OK
+97	I cannot believe it... That Evil Emperor Gheel is stronger than a dragon!	OK
+98	Huh? Are you bringing a dragon? That's amazing—it looks quite strong!	MISSING	low	Our English omits 'That's amazing' (すごいなー).	Huh? You brought a dragon? Amazing—it looks quite strong.
+99	Kyahaha! What are you bringing? A dragon? No way, there is no way it's that tiny.	OK
+100	I'm hearing from Toby! Big brother is the Great Priest, right? Amazing! So cool!	OK
+101	Oh @M-dono! You have come at just the right moment. The lava-hardening powder is finished!	OK
+102	It is said that from north of this continent of Karialand, there is a pure land of water called Sealand!	OK
+103	Hey! Did you know? The story that Monbit's Great Priest went out on a journey...	MISSING	low	Our English changes the sentence structure from a question about the player's knowledge ('Did you know?') to a statement about a rumor ('They say'). It also removes the 'Hey!' greeting.	Did you know? They say the Great Priest of Monbit has gone on a journey...
+104	Hey! Did you hear? It seems Monbit had not yet perished!	WRONG	low	Our English uses the plural 'Monbits' while the Japanese refers to a singular 'Monbit'.	They say Monbit isn't gone yet!
+105	It is said that [10]..[19] set out on a journey in order to defeat Evil Emperor Gheel... Oh... Is the one who is together a dragon? Could it be Monbit's Great Priest! This is rude, I apologize. Please take care and travel.	OK
+106	Have you gone to Kabaro's village? It is a village famous for its hot springs, isn't it? Uhon, eh-no, after all, the hot springs are...	OK
+107	Welcome to the traveler, Golan's village! This is also called the border village! The north is Sealand!	OK
+108	Because of the ground fissure, the village was split apart and all the shops went over to the other side of the bridge.	OK
+109	The fact that a bridge was built over the village's fissure is thanks to you and @D-san. All the villagers are grateful.	OK
+110	At first, I tried to defeat the monsters, but [14] against [11] is no match!	OK
+111	It got weak! Thinking that we all built a bridge, a monster came and is coming to break it.	WRONG	high	Our English changes 'It got weak' (referring to the bridge) to 'I'm weak now' (the speaker). The reference implies the monster is currently in the process of breaking it ('is coming to break'), whereas our English uses the past tense ('broke').	It's weakened! We built a bridge together, but a monster came to destroy it.
+112	As I thought, building a bridge with logs and crossing it is the fastest way!	OK
+113	Even though I built a bridge in the village, I have never crossed it myself. Because I have a fear of heights... I.	WRONG	high	Our English changes 'I built' to 'We built'.	I built the village bridge, but I've never crossed it. I'm afraid of heights...
+114	Terrible! It is too terrible! As long as that guy exists, there will be no peace in this village.	OK
+115	It's terrible, isn't it? The moment we built a bridge, a monster came and destroyed it!	OK
+116	As expected, we have to build a bridge over the fissure as soon as possible.	OK
+117	Inside Gheel's evil army, there are also things that split or merge... Travelers must be careful!	OK
+118	Against a monster with horns like this, unless it is a dragon that grew horns, it cannot be countered at all!	OK
+119	It is a terrible thing; even if we go through the trouble of building a bridge, a monster comes and destroys it.	OK
+120	I want to put a bridge over the fissure, but it seems it will take a little more time.	OK
+121	No—I had a hard time with this bridge! Thanks to @D, you will eventually become stronger!	WRONG	high	Our English changes 'you' to 'we'. The Japanese 'なれますな' is a polite way of saying 'you will become' (referring to the player/party), whereas 'we' implies the speaker is included in the growth.	This bridge was a lot of trouble. Thanks to @D, you'll get stronger soon!
+122	Everyone is troubled by this monster. Even if everyone joins forces together, we can only do as much as building a bridge...	OK
+123	Even though everyone builds a bridge, every time a monster comes and destroys the bridge. All right, everyone! Without giving up, let's build a bridge for the village once more!	OK
+124	Buhi Buhihi! No matter how many times you build a bridge, I will smash it!	OK
+125	Buhihit. What is it? That is... a lizard or a frog, you're bringing some strange thing!	WRONG	high	Our English changes 'Buhihit' (a laugh) to 'Oink-oink' (a pig sound). 'Hauling around' is a stylistic choice for 'bringing'.	Buhihit! What's this? That's... a lizard or a frog or something. You're bringing some weird thing.
+126	I am a person named Tomohon. I was defeated by Gheel in the previous battle, so I am, so to speak, a defeated warrior. Hahaha. Eh!? You [11] alone to the Island of Poison... That is a very serious matter! I wonder what kind of monsters you will encounter along the way. However, if it is for the sake of the dragon, I must open the gate. Hmm... Well then, I shall help you! Well, in times of trouble, we help each other. Shall we go...? Hahahaha	OK
+127	Outside the gate, evil ones are loitering. It is bad, but in order to protect the village, opening the gate is impossible!	OK
+128	I beg of you, Monbit-san! Please feed a lot of Dora Fruit to the dragon! And then, raise it into an even bigger and stronger dragon and defeat the evil Gheel and the others!	MISSING	high	Our English leaves out the instruction to raise the dragon to be bigger and stronger, and the goal of defeating the evil Gheel and his followers.	Please, Monbit! Feed the dragon lots of Dora Fruit to make it big and strong enough to defeat the evil Gheel!
+129	Oh, oh! They are bringing a dragon!	WRONG	high	Our English changes 'They' to 'you'. The Japanese '連れてる' (are bringing/have with them) is neutral, but our English specifies the player as the one who brought it.	Hey, they've got a dragon!
+130	That's amazing! But, you know, it's somehow strange...	OK
+131	Whoa! This guy is sick! He must not be in a place like this! Let's take him to the village chief's house!	OK
+132	Traveling is not easy, is it? Let alone with the world in this state. I wonder what will happen...	OK
+133	Hi! Are you traveling? You have courage, don't you? Well, how is the appearance of the outside...	OK
+134	If you go further east along the river from the island of the poisonous swamp north of the village, Yamp's village is there!	WRONG	high	The reference says the island is north of the village, whereas our English says the island is past the village (implying the village is the starting point). The reference says 'further east along the river from the island', while our English says 'go further east along the river' as a separate instruction.	East of the Poison Swamp Island north of the village, follow the river to find Yamp's village.
+135	Ehehe... This is just between us, but Naana-chan who is over on the other side of the valley is very cute. Huh...? Well, but you are also super cute, aren't you. I'm in trouble. Thump thump thump...	OK
+136	Ehehe... This is just between us, but Naana-chan who is over on the other side of the valley is very cute. Just because of that, it's better to refrain from going to meet her! Even if you are cool like me, you'll get rejected, so it's totally impossible for you!	OK
+137	What kind of guy is the Evil Emperor Gheel who is trying to conquer this world? He is probably scarier than Mama.	OK
+138	My child, no matter how much I say, plays Gheel play. I just scolded them now!	WRONG	low	Our English adds 'again' which is not in the Japanese. The Japanese '今も' (ima mo) implies 'even now' or 'just now', whereas 'again' implies a repeated action in the past.	I just scolded him!
+139	It was amazing! Truly, a bridge was built, so traveling to and from the village is possible!	OK
+140	I'm in a bind. At the time of the volcano's eruption, a big fissure was created, and thanks to that, our village is split in half north and south! What should we do? Seriously.	OK
+141	My name is Naana. Ah, @M-sama, who looks just like the Prince of Dreams, I cannot forget [him/her]...	WRONG	high	Our English changes 'Prince of Dreams' (a specific title/entity) to 'prince of my dreams' (a personal desire). The reference implies a specific figure, while our English makes it sound like a romantic ideal.	Ah, I can't forget @M, who looks just like the Prince of Dreams...
+142	Well, well! It is like a dream! @M-san! To meet you... Naana is happy! Chu! @M felt as if [they] gained a little bit of energy!	OK
+143	Naana is always, forever praying for @M-san's safety. I would be happy if we could meet again!	OK
+144	Eh!? No way... You are just like the wonderful prince who appears in my dreams!	OK
+145	Ah… I am sorry. I am Naana. Even so, I am surprised. It is not a dream, is it? Thump-thump… Looking at you, you seem like a traveler, but oh, what should I do… Thump-thump… If we can meet again, I would be happy! My name is Naana, do not forget it. I am praying for your safe journey!	WRONG	low	Our English changes 'Don't forget it' (referring to her name) to 'Don't forget me'.	Don't forget my name.
+146	They built a sturdy fence around the village so that the evil guys couldn't come in! How is it? It's cool, right! ...Oh? If you don't laugh, I will be very sad...	WRONG	high	Our English changes the subject from 'They' to 'I'. It also changes 'laugh' to 'take it' (which is a mistranslation of 'うけて' in this context).	They built a sturdy fence around the village so those evil guys can't get in. Pretty cool, huh? ...Oh? If you don't laugh, I'll be so sad...
+147	It is thanks to @M and the others that a bridge was built in this village!	OK
+148	Oh, you all [are the ones who] [confront] Evil King Baab! What a delightful group of people! However, yielding in the journey is forbidden.	WRONG	high	Our English says 'defeated' (past tense), while the Japanese implies 'confront' or 'are the ones who [did something to]'. Our English changes 'yielding is forbidden' to 'never let your guard down'.	Oh, you're the ones who face Evil King Baab! What a delightful group! But yielding on your journey is forbidden.
+149	Because I have heard that Evil Emperor Gheel has many amazing subordinates, please be careful!	OK
+150	Outside, Gheel's army is swarming! Moreover, those guys combine and become strong, and against something like that, we cannot win!	OK
+151	Sealand is, you see, a country where the water is very beautiful. I want it to stay clean forever!	OK

@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw243_b140_bank_109",
+ "fingerprint": "8bc53bfef1fae321",
+ "units": {
+  "u_6393c272ccd2": {
+   "old": "See, just as\\n I said,\\n Seidon helped us out! \\n{1E}Hey, are you going to\\n that ice castle you can see over there?\\n If so... \\n{1E}Be careful, okay?\\n I've got a feeling\\n there's some kind of trap.",
+   "new": "See, just as\\n I said,\\n Seidon helped us! \\n{1E}Hey, are you going to\\n that ice castle over there?\\n If so... \\n{1E}Be careful, okay?\\n I feel like\\n there's some kind of trap.",
+   "round": 1
+  },
+  "u_4e33024920b6": {
+   "old": "What's going\\n to happen to us?\\n But you know...",
+   "new": "What's going\\n to become of us?\\n But...",
+   "round": 1
+  },
+  "u_c2f0b5724950": {
+   "old": "My premonitions\\n often come true. \\n Lately... \\n{1E}I feel like something bad\\n is going to happen\\n in the village...",
+   "new": "My hunches\\n often come true. \\n Lately... \\n{1E}I feel something bad\\n will happen\\n in the village...",
+   "round": 1
+  },
+  "u_a72ad748f099": {
+   "old": "They say Evil Emperor Gheel\\n divided the [15] Monbit seals\\n among [15] Evil Kings...",
+   "new": "They say Evil Emperor Gheel\\n gave the [15] Monbit seals\\n to [15] Evil Kings...",
+   "round": 1
+  },
+  "u_719c484bff59": {
+   "old": "Just as I thought,\\n my premonition\\n came true.",
+   "new": "As I thought,\\n my hunch\\n was right.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

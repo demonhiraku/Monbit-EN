@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw227_b132_bank_105",
+ "fingerprint": "11891c0b4739a7bc",
+ "units": {
+  "u_1ad49fdabf95": {
+   "old": "Location: [12]?ke",
+   "new": "Spot: [12]?ke",
+   "round": 1
+  },
+  "u_c4083287d610": {
+   "old": "When the icebergs surrounded the continent,\\nthere were no roads and it was terribly hard.\\nIt's good that it got warm, isn't it.",
+   "new": "When ice ringed the land,\\nroads were gone and it was tough.\\nNice that it warmed up.",
+   "round": 2
+  },
+  "u_7cfa99b4ad47": {
+   "old": "Near Karialand, there's a country\\nwith a small castle, they say.\\nHave you ever been there?",
+   "new": "They say a land with a small castle\\nlies near Karialand. Have you been?",
+   "round": 2
+  },
+  "u_adfaebeed6e6": {
+   "old": "Brrr! In this freezing cold,\\nyou came all the way to Kaple.\\nWelcome to our Poko village.",
+   "new": "Brrr! You came to Kaple\\nin this cold.\\nWelcome to our Poko village!",
+   "round": 2
+  },
+  "u_973ca09e4a1a": {
+   "old": "Before, there were no icebergs at all.\\nSo we could go shopping in the town of\\nRolook to the north, too.",
+   "new": "Before, there were no icebergs.\\nSo we could also shop in Rolook,\\nthe town up north.",
+   "round": 2
+  },
+  "u_3075b22bef84": {
+   "old": "My woolen underpants,\\naren't they cute?\\nMy mom knitted them for me.",
+   "new": "My wool undies,\\naren't they cute?\\nMom knitted them for me.",
+   "round": 2
+  },
+  "u_ebf70920d452": {
+   "old": "Did you know? There's a tunnel\\nbetween Amerirand and the\\nneighboring Ausland.\\n{1E}Go through this sea tunnel and\\ngetting around to the east of\\nAmerirand should be very quick.",
+   "new": "Know what? A tunnel lies\\nbetween Amerirand and\\nneighboring Ausland.\\n{1E}Go through this sea tunnel;\\nAmerirand's east should be\\nvery close.",
+   "round": 2
+  },
+  "u_9b429f1e534d": {
+   "old": "In Trek village, they say Daokan is\\nworking hard to smash the icebergs\\nand somehow open a road.",
+   "new": "Word is Daokan toils in Trek village\\nto break icebergs and open a road\\nsomehow.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

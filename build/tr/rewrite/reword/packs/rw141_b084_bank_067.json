@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw141_b084_bank_067",
+ "source_batch": "b084_bank_067",
+ "scene": "bank_067",
+ "names": "邪王バーブ = Baab; 邪帝ギール = Gheel; ビマール = Bimaal; トムス = Tomus; モンビット族 = Monbit",
+ "fingerprint": "df3a243aa7bc3083",
+ "rows": [
+  {
+   "unit_id": "u_edd7a784d5c3",
+   "class": "dialogue",
+   "jp": "や{1B}{1A}いらっしゃい{1B}\\n{1A}だんなさん{1A}りっぱなヒゲですなあ\\n{1A}さ{1A}どうぞどうぞ{1A}中へ{1B}",
+   "jp_show": "や いらっしゃい \\n だんなさん りっぱなヒゲですなあ\\n さ どうぞどうぞ 中へ",
+   "old_en": "Oh, welcome!\\nWhat a splendid mustache, sir.\\nCome, come, right this way inside.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "55",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c5e5b6fe8421",
+   "class": "dialogue",
+   "jp": "や{1B}{1A}いらっしゃい{1B}\\n{1A}ありゃ{1A}だめだよ{1A}ここは酒場だ{1B}\\n{1A}子どもは{1A}かえった{1A}かえった{1B}",
+   "jp_show": "や いらっしゃい \\n ありゃ だめだよ ここは酒場だ \\n 子どもは かえった かえった",
+   "old_en": "Oh, welcome!\\nOh no, you can't come in. This is a tavern.\\nKids, go home, go home.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "56",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5627308f0dff",
+   "class": "dialogue",
+   "jp": "そうこなくっちゃ{1B}\\n{1A}はいよ{1A}だんな{1A}やってくれよ{1B}",
+   "jp_show": "そうこなくっちゃ \\n はいよ だんな やってくれよ",
+   "old_en": "That's what I like to hear!\\nRight away, sir, I'll take care of you.",
+   "constraints": "max_slot=26;lines<=1",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "43",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=26;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6e2b0156ff85",
+   "class": "markerless-plain",
+   "jp": "へい·13··10·ゴールドだ{1A}まいど{1B}\\n＠Ｍは{1A}お酒を飲んでしまった{1B}\\n{1A}\\n＠Ｍは{1A}気分が変になった{1B}\\n＠Ｍは{1A}酔っぱらってしまった{1B}\\n{1A}",
+   "jp_show": "へい[13][10]ゴールドだ まいど \\n@Mは お酒を飲んでしまった \\n \\n@Mは 気分が変になった \\n@Mは 酔っぱらってしまった \\n",
+   "old_en": "Here you go, [13][10] gold. Thanks as always.\\n@M drank the liquor.\\n\\n@M started feeling strange.\\n@M got drunk.",
+   "constraints": "max_slot=76",
+   "fit": {
+    "src": "76",
+    "enc_bytes": "78",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=76"
+   }
+  },
+  {
+   "unit_id": "u_425500153b33",
+   "class": "dialogue",
+   "jp": "なんだ{1A}だんなさん\\n{1A}飲まないのかい？{1A}ここは酒場だ\\n{1A}だったら{1A}また来なよ{1B}",
+   "jp_show": "なんだ だんなさん\\n 飲まないのかい？ ここは酒場だ\\n だったら また来なよ",
+   "old_en": "What's the matter, sir?\\nNot drinking? This is a tavern.\\nThen come again.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "47",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw335_b194_bank_158",
+ "fingerprint": "52eb9cb236a92b1f",
+ "units": {
+  "u_d1e954b850bf": {
+   "old": "I see.\\n Sorry I couldn't help...\\n",
+   "new": "I see.\\n Sorry I was no help...\\n",
+   "round": 1
+  },
+  "u_d35f80c3cc9b": {
+   "old": "The ring of the Monbit seal\\nshone brightly.\\n \\nKaria's seal was guided\\nand set into the ring of\\nthe Monbit seal.",
+   "new": "The Monbit seal's ring\\nglowed.\\n \\nKaria's seal was led\\nand set into the\\nMonbit seal's ring.",
+   "round": 2
+  },
+  "u_204428ac7d10": {
+   "old": "Heh heh heh... It's me, Gheel.\\n That was quite interesting.\\n Just as expected of the Great Priest's bloodline...",
+   "new": "Heh heh... It's Gheel.\\n That was fun.\\n Worthy of the Great Priest's blood...",
+   "round": 2
+  },
+  "u_d4e098fe41f9": {
+   "old": "Bufufu... So you're the one who beat Ero?\\n Come to avenge your old man?\\n Bufu... buhohohoho!",
+   "new": "Bufufu... You beat Ero?\\n Here to avenge Dad?\\n Bufu... buhohohoho!",
+   "round": 2
+  },
+  "u_5a01c3a96fc5": {
+   "old": "Ero was weak, Redda is strong.\\n Understand? Bufufufufu!\\n You'll be burnt to a crisp. Brace yourself.",
+   "new": "Ero's weak; Redda's tough.\\nSee? Bufufufu!\\nYou'll be charred. Prepare.",
+   "round": 2
+  },
+  "u_f57e98635266": {
+   "old": "A long and painful journey...\\n Heh heh heh, heh heh.\\n Hehahahahaha...",
+   "new": "A long, hard trip...\\n Hehe, heh heh.\\n Hahahaha...",
+   "round": 2
+  },
+  "u_1c8f4eabdce8": {
+   "old": "...Or so I'd say... hahahahaha!\\n How long will that spirit last?\\n Enjoy your journey while you can.",
+   "new": "In a way... hahaha!\\nHow long can that vigor last?\\nEnjoy the trip while you can.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_311b8e945791": {
+   "old": "You came to the wrong place.\\n I am Evil King Redda.\\n Buhoh... buhoho!",
+   "draft": "You came wrong.\\nI'm Evil King Redda.\\nBuhoh buhoho!",
+   "why": "still 1 B over slot (encoded 37 > slot 36)",
+   "round": 2
+  }
+ }
+}

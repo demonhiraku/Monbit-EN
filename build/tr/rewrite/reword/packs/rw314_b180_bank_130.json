@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw314_b180_bank_130",
+ "source_batch": "b180_bank_130",
+ "scene": "bank_130",
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 王家の証 = Royal Seal (short: RoySeal); ストーク = Stoke; モンビット族 = Monbit",
+ "fingerprint": "c6a46045634b8670",
+ "rows": [
+  {
+   "unit_id": "u_56ee74f72502",
+   "class": "dialogue",
+   "jp": "奴めは{1A}イン石の力を利用し\\n{1A}更に{1A}更に{1A}その邪悪の力を\\n{1A}増大させるつもりなのですじゃ",
+   "jp_show": "奴めは イン石の力を利用し\\n 更に 更に その邪悪の力を\\n 増大させるつもりなのですじゃ",
+   "old_en": "That villain means to use the In stone's power and swell its evil even more, more and more!",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "59",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_345492f74707",
+   "class": "dialogue",
+   "jp": "奴を倒せば{1A}呪われた従者たちも\\n{1A}元の姿に戻れますのじゃ\\n{1A}そして{1A}なによりも",
+   "jp_show": "奴を倒せば 呪われた従者たちも\\n 元の姿に戻れますのじゃ\\n そして なによりも",
+   "old_en": "Defeat him, and the cursed servants will return to their true forms. And above all...",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "56",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c11fb538320d",
+   "class": "dialogue",
+   "jp": "平和の鐘が{1A}再び平和の時を告げ\\n{1A}永遠の平和を願って{1A}世界中に\\n{1A}その音色を{1A}ひびかせましょう{1B}",
+   "jp_show": "平和の鐘が 再び平和の時を告げ\\n 永遠の平和を願って 世界中に\\n その音色を ひびかせましょう",
+   "old_en": "The bell of peace will announce a time of peace once more. Wishing for eternal peace, let its tone ring out across the world.",
+   "constraints": "max_slot=66;lines<=3",
+   "fit": {
+    "src": "66",
+    "enc_bytes": "79",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=66;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_659bf47c9be2",
+   "class": "dialogue",
+   "jp": "おお{1A}気がつかれて{1A}良かった{1B}\\n{1A}実は{1A}とても{1A}たいへんなことが…\\n{1A}",
+   "jp_show": "おお 気がつかれて 良かった \\n 実は とても たいへんなことが…\\n",
+   "old_en": "Oh, you're awake. Good. Actually, something terrible has...",
+   "constraints": "max_slot=39;lines<=1",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "40",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_de3034fda3f8",
+   "class": "dialogue",
+   "jp": "とうとう{1A}この地下室も\\n{1A}邪帝ギールに{1A}見つかってしまい\\n{1A}わしも{1A}兵士も{1A}何もできずに…",
+   "jp_show": "とうとう この地下室も\\n 邪帝ギールに 見つかってしまい\\n わしも 兵士も 何もできずに…",
+   "old_en": "At last, Evil Emperor Gheel has found this basement too. The soldiers and I could do nothing...",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "60",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_32778b53285b",
+   "class": "dialogue",
+   "jp": "邪帝ギールはイン石を{1A}奪うとすぐ\\n{1A}下界へと{1A}舞いおりて行きおって…\\n{1A}恐ろしいことに{1A}なってしまった",
+   "jp_show": "邪帝ギールはイン石を 奪うとすぐ\\n 下界へと 舞いおりて行きおって…\\n 恐ろしいことに なってしまった",
+   "old_en": "The moment Evil Emperor Gheel took the In stone, he swooped down to the lower world... and now things are terrible.",
+   "constraints": "max_slot=61;lines<=3",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "71",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0b37606138b1",
+   "class": "dialogue",
+   "jp": "イン石に秘められた{1A}邪悪の源を\\n{1A}ギールが{1A}その体に{1A}浴びた時\\n{1A}それこそ{1A}奴は{1A}天下無敵に…{1B}",
+   "jp_show": "イン石に秘められた 邪悪の源を\\n ギールが その体に 浴びた時\\n それこそ 奴は 天下無敵に…",
+   "old_en": "When Gheel bathed his body in the source of evil hidden in the In stone, that is when he became invincible...",
+   "constraints": "max_slot=62;lines<=3",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "68",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_94b21804ea0c",
+   "class": "dialogue",
+   "jp": "どうか{1A}どうか{1A}一刻も早く\\n{1A}下界へ戻り{1A}ギールを…{1B}\\n{1A}でないと{1A}世界は",
+   "jp_show": "どうか どうか 一刻も早く\\n 下界へ戻り ギールを… \\n でないと 世界は",
+   "old_en": "Please, please, return to the lower world at once and... Gheel... Otherwise, the world...",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "56",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  }
+ ]
+}

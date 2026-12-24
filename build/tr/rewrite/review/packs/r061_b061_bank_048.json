@@ -1,0 +1,118 @@
+{
+ "batch_id": "r061_b061_bank_048",
+ "names": "カリアランド = Karialand; バーマ = Bama; 邪帝ギール = Gheel; 邪王レッダ = Redda; 大元気のコケ = Big Vigor Moss (short: BigMoss); 銅の盾 = Copper Shield (short: CopSH); 石像 = Stone Idol (short: Idol); タウリー = Taury; モッコロ = Mokkoro; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_574d5ce6ade7",
+   "class": "dialogue",
+   "jp": "おにいちゃんが\\n{1A}たすけてくれたんでしょっ{1B}\\n{1A}ぼくたちの{1A}むらを{1B}{1A}ありがと\\n{1E}でもね{1A}にしのほうにはね\\n{1A}もーっと{1A}こわいやつがいるってさ\\n{1A}せきぞう{1A}ぬすんだやつらしいよ{1B}",
+   "jp_show": "おにいちゃんが\\n たすけてくれたんでしょっ \\n ぼくたちの むらを ありがと\\n{1E}でもね にしのほうにはね\\n もーっと こわいやつがいるってさ\\n せきぞう ぬすんだやつらしいよ",
+   "en": "You saved our village, big brother! Thank you!\\n{1E}But to the west there's someone way scarier. They say he stole the Stone Idol."
+  },
+  {
+   "unit_id": "u_25cdafece9f8",
+   "class": "dialogue",
+   "jp": "この先の{1A}洞くつの邪悪なる者\\n{1A}バーマによって{1A}モッコロの村人は\\n{1A}口もきけぬような目に…うううっ\\n{1E}バーマは{1A}邪帝ギールの部下\\n{1A}邪王レッダの軍団の者で\\n{1A}魔術を使う{1A}恐ろしい奴です{1B}",
+   "jp_show": "この先の 洞くつの邪悪なる者\\n バーマによって モッコロの村人は\\n 口もきけぬような目に…うううっ\\n{1E}バーマは 邪帝ギールの部下\\n 邪王レッダの軍団の者で\\n 魔術を使う 恐ろしい奴です",
+   "en": "The evil one in the cave ahead, Bama, left Mokkoro's villagers unable to speak... ugh...\\n{1E}Bama serves Evil Emperor Gheel under Evil King Redda. He uses magic and is terrifying."
+  },
+  {
+   "unit_id": "u_24675783c843",
+   "class": "dialogue",
+   "jp": "邪王レッダのために\\n{1A}カリアランドは{1A}すっかり\\n{1A}荒れ果ててしまいましたの…\\n{1E}守り神の石像が{1A}盗まれてしまい\\n{1A}カリアの山の{1A}大噴火を\\n{1A}おさえられなかったのです{1B}\\n{1E}村にも{1A}邪悪な者達がやって来て…\\n{1A}私達一家は{1A}どうにか逃れて\\n{1A}隠れることができたのです",
+   "jp_show": "邪王レッダのために\\n カリアランドは すっかり\\n 荒れ果ててしまいましたの…\\n{1E}守り神の石像が 盗まれてしまい\\n カリアの山の 大噴火を\\n おさえられなかったのです \\n{1E}村にも 邪悪な者達がやって来て…\\n 私達一家は どうにか逃れて\\n 隠れることができたのです",
+   "en": "Because of Evil King Redda, Karialand is in ruins...\\n{1E}The guardian Stone Idol was stolen, so the great eruption of Mt. Karia couldn't be stopped.\\n{1E}The evil ones came to our village too... but my family managed to escape and hide."
+  },
+  {
+   "unit_id": "u_259b25388a94",
+   "class": "dialogue",
+   "jp": "タウリーさんに聞いたよ{1B}\\n{1A}モンビットの人だったんだね{1B}\\n{1A}早く{1A}みんなを助けてあげてっ{1B}",
+   "jp_show": "タウリーさんに聞いたよ \\n モンビットの人だったんだね \\n 早く みんなを助けてあげてっ",
+   "en": "Taury told me. So you're one of the Monbit! Hurry and save everyone!"
+  },
+  {
+   "unit_id": "u_deb240fd6352",
+   "class": "dialogue",
+   "jp": "びっくりさせないでよ{1B}\\n{1A}またバーマが来て\\n{1A}見つかったかと{1A}思ったよ{1B}\\n{1E}モンビットさん達が{1A}いたらなあ…\\n{1A}動けなくなった村の人達を\\n{1A}助けてくれたろうになあ{1B}",
+   "jp_show": "びっくりさせないでよ \\n またバーマが来て\\n 見つかったかと 思ったよ \\n{1E}モンビットさん達が いたらなあ…\\n 動けなくなった村の人達を\\n 助けてくれたろうになあ",
+   "en": "Don't scare me like that! I thought Bama came back and found us.\\n{1E}If only the Monbit were here... they'd help the villagers who can't move."
+  },
+  {
+   "unit_id": "u_b0a72a1d5918",
+   "class": "dialogue",
+   "jp": "あたしの弟ったら{1A}甘ったれなの{1B}\\n{1A}おにいちゃん{1A}みたいに\\n{1A}しっかりした人に{1A}なれるかしら…",
+   "jp_show": "あたしの弟ったら 甘ったれなの \\n おにいちゃん みたいに\\n しっかりした人に なれるかしら…",
+   "en": "My little brother is such a baby. I wonder if he'll ever be as dependable as you, big brother..."
+  },
+  {
+   "unit_id": "u_24d06c21724c",
+   "class": "dialogue",
+   "jp": "あたし{1A}もうお外に出たいの\\n{1A}でも{1A}お外は恐いんでしょ？\\n{1A}おにいちゃん{1A}恐くないの？\\n{1E}そっかー{1B}{1A}強そうだもんね\\n{1A}んじゃ{1A}あたし宝物あげちゃうわ\\n{1A}これ{1A}＠·11·ていうのよ{1B}",
+   "jp_show": "あたし もうお外に出たいの\\n でも お外は恐いんでしょ？\\n おにいちゃん 恐くないの？\\n{1E}そっかー 強そうだもんね\\n んじゃ あたし宝物あげちゃうわ\\n これ @[11]ていうのよ",
+   "en": "I want to go out. But it's scary out there, right? Aren't you scared, big brother?\\n{1E}Oh, I see! You're strong! So take my treasure. It's called @[11]."
+  },
+  {
+   "unit_id": "u_75f09ab86885",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n＠·11·を{1A}受け取った",
+   "jp_show": "@Mは\\n@[11]を 受け取った",
+   "en": "@M received @[11]."
+  },
+  {
+   "unit_id": "u_78006123263f",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n持ち物が{1A}いっぱいで\\n＠·11·を{1A}受け取れない",
+   "jp_show": "@Mは\\n持ち物が いっぱいで\\n@[11]を 受け取れない",
+   "en": "@M's pack is full. Can't take @[11]."
+  },
+  {
+   "unit_id": "u_17c65762e7c5",
+   "class": "dialogue",
+   "jp": "えへへ{1A}おとうさんにね\\n{1A}この地下室をね\\n{1A}子供部屋にしてもらったんだー{1B}",
+   "jp_show": "えへへ おとうさんにね\\n この地下室をね\\n 子供部屋にしてもらったんだー",
+   "en": "Hee hee, Dad made this basement into a kids' room for me!"
+  },
+  {
+   "unit_id": "u_de5f2eea5d88",
+   "class": "dialogue",
+   "jp": "あたしの弟ったら{1A}甘ったれなの{1B}\\n{1A}お兄ちゃんみたいに\\n{1A}しっかりした人に{1A}なれるかしら…",
+   "jp_show": "あたしの弟ったら 甘ったれなの \\n お兄ちゃんみたいに\\n しっかりした人に なれるかしら…",
+   "en": "My little brother is such a baby. I wonder if he'll ever be as dependable as you, big brother..."
+  },
+  {
+   "unit_id": "u_1a07fb576bf2",
+   "class": "dialogue",
+   "jp": "ほこらの{1A}守り神の石像が\\n{1A}この国を{1A}見守ってくださる限り\\n{1A}安心してくらせますわ{1B}",
+   "jp_show": "ほこらの 守り神の石像が\\n この国を 見守ってくださる限り\\n 安心してくらせますわ",
+   "en": "While the shrine's guardian Stone Idol watches this land, we can live in peace."
+  },
+  {
+   "unit_id": "u_2766eddd311f",
+   "class": "dialogue",
+   "jp": "カリアランドの{1A}守り神の石像を\\n{1A}ほこらに{1A}安置できるならば\\n{1A}溶岩の流れも{1A}止まりますのに…",
+   "jp_show": "カリアランドの 守り神の石像を\\n ほこらに 安置できるならば\\n 溶岩の流れも 止まりますのに…",
+   "en": "If only Karialand's guardian Stone Idol could be enshrined in the shrine, the lava flow would stop..."
+  },
+  {
+   "unit_id": "u_39a22f818432",
+   "class": "markerless-plain",
+   "jp": "大元気のコケ（だいげんきのこけ）\\n傷ついた体に使うと{1A}体力を\\n·17··10·ポイント回復する{1A}薬のコケ",
+   "jp_show": "大元気のコケ（だいげんきのこけ）\\n傷ついた体に使うと 体力を\\n[17][10]ポイント回復する 薬のコケ",
+   "en": "Big Vigor Moss\\nHealing moss that restores\\n[17][10] HP to a wounded body."
+  },
+  {
+   "unit_id": "u_5119024bcfbb",
+   "class": "markerless-plain",
+   "jp": "銅の盾（どうのたて）\\n装備すると{1A}防御力が\\n·11··17·ポイントあがる",
+   "jp_show": "銅の盾（どうのたて）\\n装備すると 防御力が\\n[11][17]ポイントあがる",
+   "en": "Copper Shield\\nEquip: Defense +[11][17]"
+  },
+  {
+   "unit_id": "u_bf167b2837f9",
+   "class": "dialogue",
+   "jp": "＠·10·が{1A}レベルを上げるには\\n{1A}あと{1A}＠·11·の経験値を\\n{1A}積み重ねて{1A}ゆくことじゃ{1B}",
+   "jp_show": "@[10]が レベルを上げるには\\n あと @[11]の経験値を\\n 積み重ねて ゆくことじゃ",
+   "en": "@[10] needs @[11] more EXP to raise level."
+  }
+ ]
+}

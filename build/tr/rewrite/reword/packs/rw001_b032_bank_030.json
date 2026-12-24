@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw001_b032_bank_030",
+ "source_batch": "b032_bank_030",
+ "scene": "bank_030",
+ "names": "邪帝ギール = Gheel; ノール = Noor; 大神官 = Great Priest; モンビット族 = Monbit; トンテ族 = Tonte",
+ "fingerprint": "de66248c33c81944",
+ "rows": [
+  {
+   "unit_id": "u_019d1205bca2",
+   "class": "dialogue",
+   "jp": "きゃあ{1A}どうしたっていうの\\n{1A}こんなに{1A}真っ暗になってしまって\\n{1A}助けて{1A}恐いわ{1A}恐いわ{1B}",
+   "jp_show": "きゃあ どうしたっていうの\\n こんなに 真っ暗になってしまって\\n 助けて 恐いわ 恐いわ",
+   "old_en": "Kyaa! What's going on?\\n It's gone pitch black!\\n Help! I'm scared, I'm scared!",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "51",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  }
+ ]
+}

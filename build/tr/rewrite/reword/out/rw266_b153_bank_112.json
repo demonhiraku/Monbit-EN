@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw266_b153_bank_112",
+ "fingerprint": "e0bdef97c11e1c6a",
+ "units": {
+  "u_6e073946c5fa": {
+   "old": "I hear the ice seal on Rolook has somehow been broken.",
+   "new": "They say the ice seal on Rolook has somehow broken.",
+   "round": 1
+  },
+  "u_5e8c36260e77": {
+   "old": "When times are bad, bad things pile up...\\n{1E}The village treasure, the Great Priest's mantle, has been stolen.\\n{1E}According to the one who noticed, it seems it was that Ape's doing.",
+   "new": "When times are bad, bad things pile up...\\n{1E}The village treasure, the Great Priest's mantle, was stolen.\\n{1E}The one who noticed says it seems that Ape did it.",
+   "round": 1
+  },
+  "u_27f0730846fa": {
+   "old": "Welcome, traveler. How good of you to come all the way out here.",
+   "new": "Welcome, traveler. How good of you to come so far.",
+   "round": 1
+  },
+  "u_f96c83e1897c": {
+   "old": "The continent was revived like this by the power of the Stone Idol.",
+   "new": "The continent was revived like this by the Stone Idol's power.",
+   "round": 1
+  },
+  "u_75fc8a45a1ac": {
+   "old": "Judging by your looks, you must be of the Monbit tribe.",
+   "new": "From your looks, you must be of the Monbit tribe.",
+   "round": 1
+  },
+  "u_5a1bc8c54bfe": {
+   "old": "Welcome, traveler. How good of you to come all the way out here.\\n{1E}I am the village chief of Elpa village.\\n{1E}Perhaps it is the evil one's doing, but the continent is now completely shut in by snow and ice.\\n{1E}There are also places where avalanches are likely.\\n{1E}Just to be safe, we have put up signposts, but\\n{1E}I heard that even quite recently, some traveler was caught in an avalanche.\\n{1E}You don't look like such fools, but please be careful.",
+   "new": "Welcome, traveler. How good of you to come all this way.\\n{1E}I am the chief of Elpa village.\\n{1E}Maybe the evil one did it, but the continent is now all shut in by snow and ice.\\n{1E}Some spots are prone to avalanches.\\n{1E}We put up signs just in case, but\\n{1E}I heard a traveler was caught in an avalanche quite recently.\\n{1E}You don't seem like such fools, but do be careful.",
+   "round": 2
+  },
+  "u_81c624b2a507": {
+   "old": "I am the village chief of Elpa village.\\n{1E}Perhaps it is the evil one's doing, but the continent is now completely shut in by snow and ice.\\n{1E}There are also places where avalanches are likely.\\n{1E}Just to be safe, we have put up signposts, but please be careful.",
+   "new": "I'm the chief of Elpa village.\\n{1E}Maybe the evil one did it, but the whole continent is now locked in snow and ice.\\n{1E}Some spots are prone to avalanches.\\n{1E}We've put up signs just in case, but please be careful.",
+   "round": 2
+  },
+  "u_fc9bd911c719": {
+   "old": "Welcome, traveler. How good of you to come all the way out here.\\n{1E}The ice and snow have melted, and life is easy again, as in the old days. The villagers are overjoyed.\\n{1E}Just who saved the continent from the evil one?\\n{1E}Surely you aren't the ones...\\n{1E}No, no, that can't be. Long ago, a whole army fought and was defeated by the evil one's forces.\\n{1E}It seems the evil one still appears here and there.\\n{1E}Do be careful on your journey.",
+   "new": "Welcome, traveler. How kind of you to come so far.\\n{1E}The ice and snow have melted, and life is easy again, as in the old days. The villagers rejoice.\\n{1E}Who on earth saved the continent from the evil one?\\n{1E}Surely you aren't the ones...\\n{1E}No, no, impossible. Long ago, a whole army fought and lost to the evil one's forces.\\n{1E}The evil one still seems to appear here and there.\\n{1E}Do be careful on your journey.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

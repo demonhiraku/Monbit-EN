@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw184_b106_bank_080",
+ "fingerprint": "37635e2903899068",
+ "units": {
+  "u_3d17dbdb5ee9": {
+   "old": "There, now you can\\npass through to Ausland",
+   "new": "Now you can get\\nout to Ausland",
+   "round": 2
+  },
+  "u_b38dc276faeb": {
+   "old": "So, how'd it go?\\n \\n \\n{1E}Whoa, you found one?\\n Th-thanks, you saved me!\\n \\n{1E}Come on, hurry, hurry, hurry!\\n Pull the thorn out for me!\\n Use the medicine on me!",
+   "new": "So, how'd it go?\\n \\n \\n{1E}Wow, you got one?\\n Th-thanks, I'm saved!\\n \\n{1E}Hurry, hurry, hurry!\\n Pull the thorn out for me!\\n Put the medicine on me!",
+   "round": 2
+  },
+  "u_0d407696d8cf": {
+   "old": "But you know, they say Ausland has\\nEvil Emperor Gheel's castle.\\nIf you can help it, I'd rather you didn't go...\\n{1E}You've got twice the wisdom\\nand courage of anyone else.\\nUse that strength and do your best!\\n{1E}Thanks to you, I got to have\\nthe best trip ever.\\nIt was so much fun, boo hoo...\\n{1E}Sniff... Whoa, oops, my bad.\\nWater's coming out of my eyes.\\nHeh heh... See ya.\\n{1E}So long!\\nI'll be praying for your safety.\\n \\n{1E}Now and then, remember me,\\nremember Rock.\\n{1E}Well then... I'll go on ahead!\\nSo long!",
+   "new": "They say Ausland has\\nEvil Emperor Gheel's castle.\\nDon't go if you can...\\n{1E}You've twice the wisdom\\nand courage of others.\\nWith that power, do your best!\\n{1E}Thanks to you, I had\\nthe best trip yet.\\nIt was fun, boo hoo...\\n{1E}Sniff... Oops, sorry.\\nMy eyes are watering.\\nHeh heh... Bye.\\n{1E}So long!\\nI'll pray you're safe.\\n{1E}Sometimes remember me,\\nremember Rock.\\n{1E}Well... I'll go ahead!\\nSo long!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

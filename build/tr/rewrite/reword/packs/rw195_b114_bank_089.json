@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw195_b114_bank_089",
+ "source_batch": "b114_bank_089",
+ "scene": "bank_089",
+ "names": "(none)",
+ "fingerprint": "1b45d1876eec68aa",
+ "rows": [
+  {
+   "unit_id": "u_756c5b52a9c3",
+   "class": "dialogue",
+   "jp": "言っちゃったものは{1A}もうタダでも\\n{1A}しょうがないのねん{1B}{1A}温泉入る？\\n{1A}",
+   "jp_show": "言っちゃったものは もうタダでも\\n しょうがないのねん 温泉入る？\\n",
+   "old_en": "Well, what's said is said, so free it is, I suppose. Want to take a dip in the hot spring?",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "60",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d84af3b35e93",
+   "class": "dialogue",
+   "jp": "タダでもイヤなんてガメツイのねん\\n{1A}よっぽど{1A}お金残してるんでしょ？\\n{1A}よ{1B}{1A}にくいよ{1A}このお金持ち{1B}",
+   "jp_show": "タダでもイヤなんてガメツイのねん\\n よっぽど お金残してるんでしょ？\\n よ にくいよ このお金持ち",
+   "old_en": "Won't take it even for free? How greedy. You must have plenty of money saved up, right? Oh, you're so stingy, you rich person.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "85",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_20405cd455a7",
+   "class": "dialogue",
+   "jp": "どう{1A}いいお湯だったでしょ？\\n{1A}え？{1A}ＨＰは回復したけどＭＰが…\\n{1A}ぜいたく言っちゃいけないのねん",
+   "jp_show": "どう いいお湯だったでしょ？\\n え？ ＨＰは回復したけどＭＰが…\\n ぜいたく言っちゃいけないのねん",
+   "old_en": "Well? That was nice hot water, wasn't it? Huh? Your HP recovered, but your MP... I suppose I shouldn't ask for too much.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "85",
+    "overflow_bytes": "27",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_58aeb72f3db4",
+   "class": "dialogue",
+   "jp": "ぜいたくは{1A}ビンボーの敵なのねん\\n{1A}がまんすることも{1A}大切なのよん{1B}\\n{1A}弟に会ったら{1A}よろしくなのねん{1B}",
+   "jp_show": "ぜいたくは ビンボーの敵なのねん\\n がまんすることも 大切なのよん \\n 弟に会ったら よろしくなのねん",
+   "old_en": "Luxury is the enemy of the poor, I suppose. Putting up with things is important too, you know. If you meet my little brother, give him my regards.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "101",
+    "overflow_bytes": "44",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6838fdbfcd9a",
+   "class": "dialogue",
+   "jp": "ひゃあ{1A}人が来るなんて\\n{1A}とっても{1A}お久しぶりなのねん{1B}\\n{1A}ここは{1A}温泉の島なのよん{1B}",
+   "jp_show": "ひゃあ 人が来るなんて\\n とっても お久しぶりなのねん \\n ここは 温泉の島なのよん",
+   "old_en": "Oh my, it's been so very long since anyone came here, I suppose. This is the hot spring island, you know.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "69",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_db8cffeddf55",
+   "class": "dialogue",
+   "jp": "弟と二人で{1A}住んでたんだけど\\n{1A}ビンボーは{1A}いやだと言って\\n{1A}旅に出ちゃったのねん{1B}",
+   "jp_show": "弟と二人で 住んでたんだけど\\n ビンボーは いやだと言って\\n 旅に出ちゃったのねん",
+   "old_en": "My little brother and I used to live here together, but he said he hated being poor and went off on a journey.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "71",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9a7c71444a9e",
+   "class": "dialogue",
+   "jp": "旅の疲れには{1A}温泉が一番{1B}\\n{1A}ぜひ{1A}入ってくといいのねん\\n{1A}入浴料は…んーと{1A}んーと…",
+   "jp_show": "旅の疲れには 温泉が一番 \\n ぜひ 入ってくといいのねん\\n 入浴料は…んーと んーと…",
+   "old_en": "For the fatigue of travel, a hot spring is the best. By all means, you should go in. The bathing fee is... um, um...",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "75",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fc31f2b487ca",
+   "class": "dialogue",
+   "jp": "久しぶりの人で{1A}うれしいから\\n{1A}タダにしちゃうのねん{1B}{1B}{1A}あれ…\\n{1A}だから{1A}ビンボーなのかしら？",
+   "jp_show": "久しぶりの人で うれしいから\\n タダにしちゃうのねん あれ…\\n だから ビンボーなのかしら？",
+   "old_en": "I'm so happy to have a visitor after so long that I'll make it free. Huh... Is that why I'm poor, I wonder?",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "68",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  }
+ ]
+}

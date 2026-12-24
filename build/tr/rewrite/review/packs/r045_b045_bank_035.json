@@ -1,0 +1,160 @@
+{
+ "batch_id": "r045_b045_bank_035",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; 邪王エロー = Ero; ギャダ = Gyada; 光のつゆ草 = Dewgrass; 進化のコケ = Evolution Moss (short: EvoMoss); フープの輪 = Hoop Ring; ハス舟の種 = Lotus Seed (short: LotusSd); 石像 = Stone Idol (short: Idol); ドイル = Doyle; エーデン = Eden; カバチ = Kabachi; マール = Marl; ランダ = Randa; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_ccf1503f22dc",
+   "class": "dialogue",
+   "jp": "北の方の森の中に\\n{1A}ハスの池があるんですってね{1B}\\n{1A}あたしも{1A}遊びに行ってみたいなー",
+   "jp_show": "北の方の森の中に\\n ハスの池があるんですってね \\n あたしも 遊びに行ってみたいなー",
+   "en": "A lotus pond is in the northern forest, I hear.\\n I'd love to go play there too."
+  },
+  {
+   "unit_id": "u_bf71004f29d8",
+   "class": "dialogue",
+   "jp": "釣り好きの{1A}おじいちゃんたら\\n{1A}光が戻ったせいか\\n{1A}今日は{1A}とっても気げんいいの{1B}",
+   "jp_show": "釣り好きの おじいちゃんたら\\n 光が戻ったせいか\\n 今日は とっても気げんいいの",
+   "en": "That fishing grandpa is in a great mood today,\\n maybe since the light is back."
+  },
+  {
+   "unit_id": "u_cddf321d1273",
+   "class": "dialogue",
+   "jp": "ずうっと{1A}北にある\\n{1A}海底トンネルを{1A}通って行くと\\n{1A}カリアランドへ{1A}行けるのさ",
+   "jp_show": "ずうっと 北にある\\n 海底トンネルを 通って行くと\\n カリアランドへ 行けるのさ",
+   "en": "Head straight north through the undersea tunnel\\n to reach Karialand."
+  },
+  {
+   "unit_id": "u_9195fdd8cc30",
+   "class": "dialogue",
+   "jp": "旅の男にも{1A}聞かれたけど\\n{1A}進化のコケのことなら{1A}物知りの\\n{1A}じいさんが{1A}知ってるかもな",
+   "jp_show": "旅の男にも 聞かれたけど\\n 進化のコケのことなら 物知りの\\n じいさんが 知ってるかもな",
+   "en": "A traveler asked me too, but for Evolution Moss,\\n maybe the wise old man knows."
+  },
+  {
+   "unit_id": "u_bc84d4839bf1",
+   "class": "dialogue",
+   "jp": "私は{1A}ドイルの村から来ました\\n{1A}ドイルの村も{1A}この町のように\\n{1A}復興して{1A}人も増えましたよ{1B}",
+   "jp_show": "私は ドイルの村から来ました\\n ドイルの村も この町のように\\n 復興して 人も増えましたよ",
+   "en": "I came from Doyle village.\\n Doyle village has been rebuilt like this town,\\n and more people live there now."
+  },
+  {
+   "unit_id": "u_d16a4ddd3847",
+   "class": "dialogue",
+   "jp": "どうだい{1A}立派になったろう\\n{1A}地上·13·階{1A}地下·11·階なんだぜ{1B}",
+   "jp_show": "どうだい 立派になったろう\\n 地上[13]階 地下[11]階なんだぜ",
+   "en": "How about it? Pretty grand, huh?\\n [13] floors up and [11] floors down!"
+  },
+  {
+   "unit_id": "u_de64e281fbbe",
+   "class": "record",
+   "jp": "安心して{1A}温泉に入れるって\\n{1A}いいもん{1A}ですな〜",
+   "jp_show": "安心して 温泉に入れるって\\n いいもん ですな〜",
+   "en": "Being able to bathe in the hot spring without worry\\n is a fine thing, isn't it~"
+  },
+  {
+   "unit_id": "u_932d5fa4fedd",
+   "class": "dialogue",
+   "jp": "なんでも{1A}邪王エローのあやつる\\n{1A}コマの要塞が{1A}あちこちを\\n{1A}荒しまわってるそうだね",
+   "jp_show": "なんでも 邪王エローのあやつる\\n コマの要塞が あちこちを\\n 荒しまわってるそうだね",
+   "en": "I hear the spinning-top fortress that Evil King Ero controls\\n is rampaging all over the place."
+  },
+  {
+   "unit_id": "u_edf24f87af13",
+   "class": "dialogue",
+   "jp": "フープの輪っての{1A}知ってるかい？\\n{1A}旅先で{1A}困ったら{1A}使うといいや\\n{1A}望みの所へ{1A}戻れるんだ{1B}",
+   "jp_show": "フープの輪っての 知ってるかい？\\n 旅先で 困ったら 使うといいや\\n 望みの所へ 戻れるんだ",
+   "en": "Know about the Hoop Ring?\\n If you're in trouble on the road, use it.\\n It takes you back to where you want to go."
+  },
+  {
+   "unit_id": "u_392e0a3f4fa0",
+   "class": "dialogue",
+   "jp": "ここは{1A}ランダの村よ\\n{1A}北東に行けば{1A}ドイルの村で\\n{1A}ドイルから西に行くとマールの村よ",
+   "jp_show": "ここは ランダの村よ\\n 北東に行けば ドイルの村で\\n ドイルから西に行くとマールの村よ",
+   "en": "This is Randa village.\\n Northeast is Doyle village;\\n west of Doyle is Marl village."
+  },
+  {
+   "unit_id": "u_258671d14786",
+   "class": "dialogue",
+   "jp": "ここは{1A}ランダの村よ\\n{1A}ところで{1A}旅の方…\\n{1A}\\n{1E}フープの輪って{1A}ご存知？\\n{1A}それを使うと{1A}たちどころに\\n{1A}村や町へ{1A}帰れるそうよ{1B}",
+   "jp_show": "ここは ランダの村よ\\n ところで 旅の方…\\n \\n{1E}フープの輪って ご存知？\\n それを使うと たちどころに\\n 村や町へ 帰れるそうよ",
+   "en": "This is Randa village.\\n By the way, traveler...\\n \\n{1E}Know the Hoop Ring?\\n They say it takes you back to a village or town\\n at once."
+  },
+  {
+   "unit_id": "u_49ecd3985fd3",
+   "class": "dialogue",
+   "jp": "エーデンの町は{1A}あいかわらず\\n{1A}にぎやからしいね\\n{1A}やっぱり平和は{1A}ありがたいやね{1B}",
+   "jp_show": "エーデンの町は あいかわらず\\n にぎやからしいね\\n やっぱり平和は ありがたいやね",
+   "en": "Eden town is as lively as ever, I hear.\\n Peace really is a blessing."
+  },
+  {
+   "unit_id": "u_83aa39f9746a",
+   "class": "dialogue",
+   "jp": "良かったなあ{1A}石像が元にもどって\\n{1A}おかげで{1A}みんな勇気づけられて\\n{1A}元気に{1A}働いてるよ{1B}\\n{1E}エーデンの町や{1A}北のドイルの村も\\n{1A}すっかり{1A}復興して{1A}人や店も増え\\n{1A}けっこう{1A}にぎやかになったってよ",
+   "jp_show": "良かったなあ 石像が元にもどって\\n おかげで みんな勇気づけられて\\n 元気に 働いてるよ \\n{1E}エーデンの町や 北のドイルの村も\\n すっかり 復興して 人や店も増え\\n けっこう にぎやかになったってよ",
+   "en": "What a relief, the Stone Idol is back to normal.\\n Thanks to that, everyone is encouraged\\n and working hard.\\n{1E}Eden town and Doyle village in the north\\n have been fully rebuilt, with more people and shops,\\n and I hear they're quite lively now."
+  },
+  {
+   "unit_id": "u_a656ae07eadd",
+   "class": "dialogue",
+   "jp": "たいへんな事に{1A}なっちまったなあ\\n{1A}エーデンの町や{1A}ドイルの村は\\n{1A}コマ要塞に{1A}ひどくやられたってね",
+   "jp_show": "たいへんな事に なっちまったなあ\\n エーデンの町や ドイルの村は\\n コマ要塞に ひどくやられたってね",
+   "en": "This has turned into a real mess, huh?\\n I hear Eden town and Doyle village\\n got hit hard by Koma Fortress."
+  },
+  {
+   "unit_id": "u_1d23962881e6",
+   "class": "dialogue",
+   "jp": "ユーアランドの町には\\n{1A}世界で{1A}唯一の\\n{1A}あずかり屋さんが{1A}あるんですのよ",
+   "jp_show": "ユーアランドの町には\\n 世界で 唯一の\\n あずかり屋さんが あるんですのよ",
+   "en": "In Yourland town, there is\\n the only storage shop in the world."
+  },
+  {
+   "unit_id": "u_d481091ae308",
+   "class": "dialogue",
+   "jp": "ああ{1A}やっぱり{1A}光あふれる世界は\\n{1A}なんて{1A}すばらしいのでしょう\\n{1A}そう言えば{1A}ご存知かしら？\\n{1E}どこかの池にね\\n{1A}光を集めて成長し{1A}光以上の光を\\n{1A}輝かせるという植物があるそうよ\\n{1E}それはね{1A}光のつゆ草っていうの{1B}\\n{1A}光の戻った今{1A}池のほとりで\\n{1A}神秘的に{1A}輝いているはずよ",
+   "jp_show": "ああ やっぱり 光あふれる世界は\\n なんて すばらしいのでしょう\\n そう言えば ご存知かしら？\\n{1E}どこかの池にね\\n 光を集めて成長し 光以上の光を\\n 輝かせるという植物があるそうよ\\n{1E}それはね 光のつゆ草っていうの \\n 光の戻った今 池のほとりで\\n 神秘的に 輝いているはずよ",
+   "en": "Ah, a world overflowing with light really is\\n such a wonderful thing.\\n Speaking of which, did you know?\\n{1E}In some pond, they say there's a plant\\n that gathers light and grows, and shines with a light\\n greater than light itself.\\n{1E}It's called Dewgrass.\\n Now that the light has returned, it should be shining\\n mysteriously by the pond's edge."
+  },
+  {
+   "unit_id": "u_3e467f0470dd",
+   "class": "dialogue",
+   "jp": "なんて{1A}ことでしょう{1B}\\n{1A}南のほこらの{1A}大切な守り神\\n{1A}石像が{1A}盗まれてしまうなんて{1B}\\n{1E}石像を{1A}取り返して\\n{1A}ほこらに{1A}安置しないことには\\n{1A}永久に{1A}光が戻ることはないわ{1B}",
+   "jp_show": "なんて ことでしょう \\n 南のほこらの 大切な守り神\\n 石像が 盗まれてしまうなんて \\n{1E}石像を 取り返して\\n ほこらに 安置しないことには\\n 永久に 光が戻ることはないわ",
+   "en": "What a thing to happen!\\n The precious guardian deity of the southern shrine,\\n the Stone Idol, has been stolen!\\n{1E}Unless we take back the Stone Idol\\n and enshrine it in the shrine,\\n the light will never return."
+  },
+  {
+   "unit_id": "u_0d15bf29c197",
+   "class": "dialogue",
+   "jp": "北の{1A}カリアランドの国には\\n{1A}おっきな{1A}火山が{1A}あるそうだの",
+   "jp_show": "北の カリアランドの国には\\n おっきな 火山が あるそうだの",
+   "en": "I hear Karialand in the north\\n has a big volcano."
+  },
+  {
+   "unit_id": "u_a80fed568267",
+   "class": "dialogue",
+   "jp": "あなたは{1A}知っとりますかの\\n{1A}ハスの池の{1A}向こう岸に咲く\\n{1A}神秘の光のつゆ草の話をの\\n{1E}ハスの池を渡るにはの\\n{1A}舟が必要じゃろうの\\n{1A}ハス舟の種を使うと{1A}便利じゃろの",
+   "jp_show": "あなたは 知っとりますかの\\n ハスの池の 向こう岸に咲く\\n 神秘の光のつゆ草の話をの\\n{1E}ハスの池を渡るにはの\\n 舟が必要じゃろうの\\n ハス舟の種を使うと 便利じゃろの",
+   "en": "Do you know the tale\\n of the mysterious Dewgrass that blooms on the far shore\\n of the lotus pond?\\n{1E}To cross the lotus pond, you'll need a boat, won't you?\\n Using a Lotus Seed would be handy, wouldn't it?"
+  },
+  {
+   "unit_id": "u_ef47334d754d",
+   "class": "dialogue",
+   "jp": "あなたは{1A}知っとりますかの\\n{1A}進化のコケの話をの\\n{1A}不思議な力を{1A}秘めとるらしいが\\n{1E}どこに{1A}あるのかはわからんがの\\n{1A}エーデンの町に住む\\n{1A}もの知りじいさんなら知っとるかの",
+   "jp_show": "あなたは 知っとりますかの\\n 進化のコケの話をの\\n 不思議な力を 秘めとるらしいが\\n{1E}どこに あるのかはわからんがの\\n エーデンの町に住む\\n もの知りじいさんなら知っとるかの",
+   "en": "Know the tale of\\n Evolution Moss?\\n It hides a strange power, they say.\\n{1E}I don't know where it is,\\n but the wise old man in Eden town\\n may know."
+  },
+  {
+   "unit_id": "u_ee92b3204462",
+   "class": "dialogue",
+   "jp": "西へ行くと{1A}カバチの村があるよ\\n{1A}そこには{1A}占いのじいさんがいてさ\\n{1A}よく当たると{1A}評判なんだ",
+   "jp_show": "西へ行くと カバチの村があるよ\\n そこには 占いのじいさんがいてさ\\n よく当たると 評判なんだ",
+   "en": "Go west and you'll find Kabachi village.\\n There's a fortune-telling old man there,\\n famous for being very accurate."
+  },
+  {
+   "unit_id": "u_67d53d2d8cde",
+   "class": "dialogue",
+   "jp": "モンビット族の大神官どのこそ\\n{1A}我らが{1A}英雄\\n{1A}光を与えてくださった{1A}お方{1B}",
+   "jp_show": "モンビット族の大神官どのこそ\\n 我らが 英雄\\n 光を与えてくださった お方",
+   "en": "The Great Priest of the Monbit tribe is truly\\n our hero,\\n the one who gave us light."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw199_b116_bank_090",
+ "source_batch": "b116_bank_090",
+ "scene": "bank_090",
+ "names": "ムラサキ真珠 = Purple Pearl (short: PurPearl); 復活の像 = Revival Idol (short: RevIdol); モンビット族 = Monbit",
+ "fingerprint": "e147da3da12a3681",
+ "rows": [
+  {
+   "unit_id": "u_851d912a6049",
+   "class": "dialogue",
+   "jp": "ああ{1A}よかったわ\\n{1A}人間に{1A}もどることができて\\n{1A}お礼のことばも{1A}ありませんわ",
+   "jp_show": "ああ よかったわ\\n 人間に もどることができて\\n お礼のことばも ありませんわ",
+   "old_en": "Ah, thank goodness. I'm human again. I have no words to thank you.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "43",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3293fc238bf5",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました\\n{1A}心から{1A}感謝いたします\\n{1A}それに…",
+   "jp_show": "ありがとう ございました\\n 心から 感謝いたします\\n それに…",
+   "old_en": "Thank you very much. I thank you from the bottom of my heart. And...",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "44",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  }
+ ]
+}

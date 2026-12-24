@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw048_b033_bank_030",
+ "source_batch": "b033_bank_030",
+ "scene": "bank_030",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; 父の手紙 = Father's Letter (short: Dad Note); トコス = Tokos; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "a885128a687c179f",
+ "rows": [
+  {
+   "unit_id": "u_fff7181108a5",
+   "class": "dialogue",
+   "jp": "そっかあ{1A}＠Ｍは\\n{1A}モンビット族の大神官だったのかー\\n{1A}絶対{1A}ギールを倒してくれよ{1B}",
+   "jp_show": "そっかあ @Mは\\n モンビット族の大神官だったのかー\\n 絶対 ギールを倒してくれよ",
+   "old_en": "Oh, so @M was\\n the Great Priest of the Monbit tribe!\\n You'd better defeat Gheel for sure!",
+   "constraints": "max_slot=51;lines<=1",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "60",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7d69afcd8aad",
+   "class": "dialogue",
+   "jp": "東のトコスの村から先じゃ\\n{1A}アリの化け物が{1A}流砂をおこして\\n{1A}旅人の{1A}邪魔をしているそうだぜ",
+   "jp_show": "東のトコスの村から先じゃ\\n アリの化け物が 流砂をおこして\\n 旅人の 邪魔をしているそうだぜ",
+   "old_en": "Beyond Tokos village to the east,\\n ant monsters are said to stir up quicksand\\n and get in travelers' way.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "69",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_50b814b3c565",
+   "class": "dialogue",
+   "jp": "世界を{1A}ひどい目にあわしてるのは\\n{1A}邪帝ギールと{1A}·15·人の邪王なんだ\\n{1A}うーん…{1A}恐しい奴らだぜ{1B}",
+   "jp_show": "世界を ひどい目にあわしてるのは\\n 邪帝ギールと [15]人の邪王なんだ\\n うーん… 恐しい奴らだぜ",
+   "old_en": "The ones making the world suffer\\n are the Evil Emperor Gheel and [15] Evil Kings.\\n Hmm... they're terrifying fellows.",
+   "constraints": "max_slot=59;lines<=3",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "76",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f11824c7eb0b",
+   "class": "dialogue",
+   "jp": "ぼく{1A}大きくなったら\\n{1A}戦士になって{1A}邪帝ギールを\\n{1A}やっつけてやるんだ{1B}",
+   "jp_show": "ぼく 大きくなったら\\n 戦士になって 邪帝ギールを\\n やっつけてやるんだ",
+   "old_en": "When I grow up, I'm going to\\n become a warrior and beat\\n the Evil Emperor Gheel!",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "52",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a132b45a0e45",
+   "class": "dialogue",
+   "jp": "ぼく{1A}大きくなったら\\n{1A}戦士になって{1A}にくたらしい\\n{1A}邪帝ギールを{1A}やっつけるんだ{1B}",
+   "jp_show": "ぼく 大きくなったら\\n 戦士になって にくたらしい\\n 邪帝ギールを やっつけるんだ",
+   "old_en": "When I grow up, I'm going to\\n become a warrior and beat\\n that hateful Evil Emperor Gheel.",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "59",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ba7779744f4d",
+   "class": "dialogue",
+   "jp": "旅の途中で{1A}休みたくなったら\\n{1A}まじない師に{1A}おまじないを\\n{1A}お願いするといいわよ{1B}",
+   "jp_show": "旅の途中で 休みたくなったら\\n まじない師に おまじないを\\n お願いするといいわよ",
+   "old_en": "If you want to rest on your journey,\\n you should ask a Charm user\\n for a Charm.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "50",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e12418c61544",
+   "class": "dialogue",
+   "jp": "大陸のまわりは\\n{1A}とてもきれいな{1A}海だったの\\n{1A}それが{1A}すっかり汚れてしまって…\\n{1E}これもきっと{1A}あの邪帝ギールと\\n{1A}その邪悪の軍団の{1A}しわざだわ\\n{1A}",
+   "jp_show": "大陸のまわりは\\n とてもきれいな 海だったの\\n それが すっかり汚れてしまって…\\n{1E}これもきっと あの邪帝ギールと\\n その邪悪の軍団の しわざだわ\\n",
+   "old_en": "The sea around the continent\\n used to be so very beautiful.\\n Now it's completely polluted...\\n{1E}This too must surely be the work of\\n that Evil Emperor Gheel and his evil army.\\n",
+   "constraints": "max_slot=86;lines<=6",
+   "fit": {
+    "src": "86",
+    "enc_bytes": "108",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=86;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_9cea43105a06",
+   "class": "dialogue",
+   "jp": "光も戻り{1A}ユーアランドは\\n{1A}救われました{1A}でも…{1A}ギールが\\n{1A}いつまた…{1A}と思うと不安です",
+   "jp_show": "光も戻り ユーアランドは\\n 救われました でも… ギールが\\n いつまた… と思うと不安です",
+   "old_en": "The light has returned and Yourland\\n is saved. But... I worry that Gheel\\n might come again someday.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "60",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  }
+ ]
+}

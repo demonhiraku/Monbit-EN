@@ -1,0 +1,146 @@
+{
+ "batch_id": "r103_b103_bank_077",
+ "names": "ジンタ = Jinta",
+ "rows": [
+  {
+   "unit_id": "u_6002aa2d307e",
+   "class": "dialogue",
+   "jp": "この{1A}かじやのジンタ\\n{1A}一生{1A}あなたさまの\\n{1A}ご恩は{1A}忘れません{1B}",
+   "jp_show": "この かじやのジンタ\\n 一生 あなたさまの\\n ご恩は 忘れません",
+   "en": "I, Jinta the blacksmith,\\n will never forget your kindness\\n as long as I live."
+  },
+  {
+   "unit_id": "u_45c2547695c9",
+   "class": "dialogue",
+   "jp": "た{1A}助けてくださいっ{1B}\\n{1A}邪悪の者が…\\n{1A}",
+   "jp_show": "た 助けてくださいっ \\n 邪悪の者が…\\n",
+   "en": "H-help me!\\n The evil one..."
+  },
+  {
+   "unit_id": "u_deaec4edd3b7",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}ありがとう{1A}ございました{1B}\\n{1A}\\n{1E}私は\\n{1A}かじやの\\n{1A}ジンタという者です\\n{1E}邪悪の者たちに\\n{1A}武器を作るように\\n{1A}おどされて{1A}いたのです\\n{1E}危うい所を{1A}助かりました{1B}\\n{1A}\\n{1A}\\n{1E}どうか\\n{1A}このジンタのために\\n{1A}お礼を{1A}させてください{1B}\\n{1E}すいませんが\\n{1A}ちょいと{1A}そのまま\\n{1A}お待ちください{1B}",
+   "jp_show": "ありがとう ございました \\n ありがとう ございました \\n \\n{1E}私は\\n かじやの\\n ジンタという者です\\n{1E}邪悪の者たちに\\n 武器を作るように\\n おどされて いたのです\\n{1E}危うい所を 助かりました \\n \\n \\n{1E}どうか\\n このジンタのために\\n お礼を させてください \\n{1E}すいませんが\\n ちょいと そのまま\\n お待ちください",
+   "en": "Thank you very much.\\n Thank you very much.\\n \\n{1E}I am\\n a blacksmith\\n named Jinta.\\n{1E}The evil ones\\n forced me to make\\n weapons for them.\\n{1E}You saved me in the nick of time.\\n \\n \\n{1E}Please,\\n let Jinta\\n thank you for it.\\n{1E}I'm sorry, but\\n please wait right there\\n for just a moment."
+  },
+  {
+   "unit_id": "u_2de397ebff3d",
+   "class": "dialogue",
+   "jp": "これは\\n{1A}私の作りました\\n{1A}＠·11·です",
+   "jp_show": "これは\\n 私の作りました\\n @[11]です",
+   "en": "This is\\n the @[11] I made."
+  },
+  {
+   "unit_id": "u_eb61c237e454",
+   "class": "dialogue",
+   "jp": "助けていただいた{1A}お礼です\\n{1A}受け取って{1A}いただけますか？\\n{1A}",
+   "jp_show": "助けていただいた お礼です\\n 受け取って いただけますか？\\n",
+   "en": "This is my thanks for saving me.\\n Will you accept it?"
+  },
+  {
+   "unit_id": "u_fbf86e35e000",
+   "class": "dialogue",
+   "jp": "うっ{1B}{1A}ううう…\\n{1A}こ{1A}これも\\n{1A}気に入っては{1A}いただけませんか",
+   "jp_show": "うっ ううう…\\n こ これも\\n 気に入っては いただけませんか",
+   "en": "Ugh, ugh...\\n W-would you not\\n take a liking to this one either?"
+  },
+  {
+   "unit_id": "u_e992c0c7d7d9",
+   "class": "dialogue",
+   "jp": "申しわけありません\\n{1A}このジンタ{1A}未熟者ゆえ\\n{1A}これ以上の物は{1A}作れませぬ\\n{1E}何か{1A}お礼をと\\n{1A}思いましたのに…\\n{1A}誠に{1A}恥かしいことです\\n{1E}この上は{1A}ジンタにできますことは\\n{1A}あなたさまの\\n{1A}旅のご無事を{1A}祈るだけです\\n{1E}この{1A}かじやのジンタ\\n{1A}一生{1A}あなたさまの\\n{1A}ご恩は{1A}忘れません{1B}",
+   "jp_show": "申しわけありません\\n このジンタ 未熟者ゆえ\\n これ以上の物は 作れませぬ\\n{1E}何か お礼をと\\n 思いましたのに…\\n 誠に 恥かしいことです\\n{1E}この上は ジンタにできますことは\\n あなたさまの\\n 旅のご無事を 祈るだけです\\n{1E}この かじやのジンタ\\n 一生 あなたさまの\\n ご恩は 忘れません",
+   "en": "Sorry.\\n Jinta is still unskilled,\\n so I can't make anything better.\\n{1E}I wanted to give you\\n something as thanks...\\n It's truly shameful.\\n{1E}Now all Jinta can do\\n is pray for your\\n safe journey.\\n{1E}I, Jinta the smith,\\n will never forget your kindness\\n all my life."
+  },
+  {
+   "unit_id": "u_5bfd42ec0727",
+   "class": "dialogue",
+   "jp": "うっ{1B}\\n{1A}そ{1A}そうですか…\\n{1A}気に入って{1A}いただけませんか？",
+   "jp_show": "うっ \\n そ そうですか…\\n 気に入って いただけませんか？",
+   "en": "Ugh.\\n I-is that so...\\n You don't like it?"
+  },
+  {
+   "unit_id": "u_99e7a8ab6278",
+   "class": "dialogue",
+   "jp": "では{1A}すいませんが\\n{1A}ちょいと{1A}そのまま\\n{1A}お待ちください{1B}",
+   "jp_show": "では すいませんが\\n ちょいと そのまま\\n お待ちください",
+   "en": "Then, I'm sorry, but\\n please wait right there\\n for just a moment."
+  },
+  {
+   "unit_id": "u_f53aeb6bb493",
+   "class": "dialogue",
+   "jp": "また{1A}後できて下さい\\n{1A}最高の技をもって\\n{1A}剣を鍛えておきましょう{1B}\\n{1E}では{1A}さっそく\\n{1A}とりかかりたいと{1A}思います\\n{1A}失礼します",
+   "jp_show": "また 後できて下さい\\n 最高の技をもって\\n 剣を鍛えておきましょう \\n{1E}では さっそく\\n とりかかりたいと 思います\\n 失礼します",
+   "en": "Please come back later.\\n I'll forge the sword\\n with my finest skill.\\n{1E}Now then, I want\\n to get started at once.\\n Excuse me."
+  },
+  {
+   "unit_id": "u_ce8fa343084a",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}\\n{1A}",
+   "jp_show": "ありがとう ございました \\n \\n",
+   "en": "Thank you very much.\\n \\n"
+  },
+  {
+   "unit_id": "u_412cc4fcd85e",
+   "class": "dialogue",
+   "jp": "それでは{1A}さっそく\\n{1A}修行に{1A}はげみたいと思います\\n{1A}これにて{1A}失礼いたします",
+   "jp_show": "それでは さっそく\\n 修行に はげみたいと思います\\n これにて 失礼いたします",
+   "en": "Well then, I will now\\n devote myself to training.\\n So I take my leave."
+  },
+  {
+   "unit_id": "u_356beed6899e",
+   "class": "dialogue",
+   "jp": "グワーオ{1B}\\n{1A}ガルルッ{1A}ガルルル\\n{1A}",
+   "jp_show": "グワーオ \\n ガルルッ ガルルル\\n",
+   "en": "Grwaaoh!\\n Grrr, grr!"
+  },
+  {
+   "unit_id": "u_4aa84edc4fbd",
+   "class": "dialogue",
+   "jp": "う{1A}うわーっ{1B}\\n{1A}\\n{1A}\\n{1E}だ{1A}誰かーっ{1B}\\n{1A}誰か{1A}助けてくれーっ{1B}{1B}\\n{1A}",
+   "jp_show": "う うわーっ \\n \\n \\n{1E}だ 誰かーっ \\n 誰か 助けてくれーっ \\n",
+   "en": "U-uwaaah!\\n{1E}S-somebody!\\nSomebody, please help me!"
+  },
+  {
+   "unit_id": "u_52442d02d6b7",
+   "class": "dialogue",
+   "jp": "むさくるしい所で{1A}すみません\\n{1A}ここが{1A}私の仕事場です\\n{1A}これから{1A}一所懸命やりますぞ{1B}",
+   "jp_show": "むさくるしい所で すみません\\n ここが 私の仕事場です\\n これから 一所懸命やりますぞ",
+   "en": "Sorry for the cramped place.\\n This is my workshop.\\n From now on I'll work hard!"
+  },
+  {
+   "unit_id": "u_12d4e0e39e42",
+   "class": "dialogue",
+   "jp": "こ{1A}これは\\n{1A}私の命の{1A}恩人どの{1B}\\n{1A}\\n{1E}その節は\\n{1A}ありがとう{1A}ございました\\n{1A}\\n{1E}せっかく{1A}助かった命です{1B}\\n{1A}\\n{1A}\\n{1E}このジンタ\\n{1A}世界一の{1A}かじやを目指して\\n{1A}がんばります{1B}\\n{1E}あなたさまも\\n{1A}どうぞ{1A}がんばって\\n{1A}旅の目的を{1A}果たしてください{1B}",
+   "jp_show": "こ これは\\n 私の命の 恩人どの \\n \\n{1E}その節は\\n ありがとう ございました\\n \\n{1E}せっかく 助かった命です \\n \\n \\n{1E}このジンタ\\n 世界一の かじやを目指して\\n がんばります \\n{1E}あなたさまも\\n どうぞ がんばって\\n 旅の目的を 果たしてください",
+   "en": "Th-this is\\n my lifesaver!\\n \\n{1E}Thank you\\n for what you did then.\\n \\n{1E}You saved my life.\\n \\n \\n{1E}I, Jinta,\\n will strive to be\\n the world's greatest blacksmith.\\n{1E}You too,\\n please do your best\\n and fulfill your journey's purpose."
+  },
+  {
+   "unit_id": "u_23a1df8f4cdd",
+   "class": "dialogue",
+   "jp": "こ{1A}これは\\n{1A}私の命の{1A}恩人どの{1B}\\n{1A}お待ちしておりましたぞ{1B}",
+   "jp_show": "こ これは\\n 私の命の 恩人どの \\n お待ちしておりましたぞ",
+   "en": "Th-this is\\n my lifesaver!\\n I have been waiting for you."
+  },
+  {
+   "unit_id": "u_ebbff6f7048d",
+   "class": "dialogue",
+   "jp": "これは\\n{1A}私の作りました\\n{1A}＠·11·です\\n{1E}どうぞ\\n{1A}お受取り下さい{1B}\\n{1A}",
+   "jp_show": "これは\\n 私の作りました\\n @[11]です\\n{1E}どうぞ\\n お受取り下さい \\n",
+   "en": "This is the @[11]\\nI made.\\n{1E}Please, accept it."
+  },
+  {
+   "unit_id": "u_bece7101e5bf",
+   "class": "dialogue",
+   "jp": "また{1A}後できて下さい\\n{1A}最高の技をもって\\n{1A}剣を鍛えておきましょう{1B}",
+   "jp_show": "また 後できて下さい\\n 最高の技をもって\\n 剣を鍛えておきましょう",
+   "en": "Please come back later.\\n I will forge the sword\\n with my best skill."
+  },
+  {
+   "unit_id": "u_c9319e9a58ac",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}\\n{1A}\\n{1E}この{1A}かじやのジンタ\\n{1A}一生{1A}あなたさまの\\n{1A}ご恩は{1A}忘れません{1B}",
+   "jp_show": "ありがとう ございました \\n \\n \\n{1E}この かじやのジンタ\\n 一生 あなたさまの\\n ご恩は 忘れません",
+   "en": "Thank you very much.\\n \\n \\n{1E}I, Jinta the blacksmith,\\n will never forget your kindness\\n as long as I live."
+  }
+ ]
+}

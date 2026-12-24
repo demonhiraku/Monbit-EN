@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw105_b065_bank_051",
+ "source_batch": "b065_bank_051",
+ "scene": "bank_051",
+ "names": "つるのロープ = Vine Rope; トビー = Toby; カバロ = Kabaro; モッコロ = Mokkoro; 大神官 = Great Priest; モンビット族 = Monbit; トイジン族 = Toijin",
+ "fingerprint": "f55af9a432b1ae4d",
+ "rows": [
+  {
+   "unit_id": "u_51ef1cbabd8b",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n力が{1A}·11·つ上った",
+   "jp_show": "@Mは\\n力が [11]つ上った",
+   "old_en": "@M's\\nStrength rose by [11].",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "19",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "132",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_0c2c04caa9b8",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\n力が{1A}·11·つ上った",
+   "jp_show": "@Qは\\n力が [11]つ上った",
+   "old_en": "@Q's\\nStrength rose by [11].",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "19",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "132",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_85378d3820a9",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは\\n力が{1A}·11·つ上った",
+   "jp_show": "@Dは\\n力が [11]つ上った",
+   "old_en": "@D's\\nStrength rose by [11].",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "19",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "132",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_d799b89e83c7",
+   "class": "markerless-plain",
+   "jp": "温泉の薬が{1A}効いた{1B}\\n{1A}\\n{1A}",
+   "jp_show": "温泉の薬が 効いた \\n \\n",
+   "old_en": "The hot spring medicine worked.\\n",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "22",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_254588992053",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\nちえが{1A}·11·つ上った",
+   "jp_show": "@Mは\\nちえが [11]つ上った",
+   "old_en": "@M's\\nWisdom rose by [11].",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "18",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "115",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_bce324f89e0a",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\nちえが{1A}·11·つ上った",
+   "jp_show": "@Qは\\nちえが [11]つ上った",
+   "old_en": "@Q's\\nWisdom rose by [11].",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "18",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "115",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_a2524e2a5d9e",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは\\nちえが{1A}·11·つ上った",
+   "jp_show": "@Dは\\nちえが [11]つ上った",
+   "old_en": "@D's\\nWisdom rose by [11].",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "18",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "115",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_d08dec701af5",
+   "class": "dialogue",
+   "jp": "ここは{1A}トイジン族の村\\n{1A}カバロといいます\\n{1A}別名{1A}温泉の村ともいいますのよ{1B}",
+   "jp_show": "ここは トイジン族の村\\n カバロといいます\\n 別名 温泉の村ともいいますのよ",
+   "old_en": "This is the Toijin village\\n of Kabaro.\\n Folks also call it the hot spring village.",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "53",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  }
+ ]
+}

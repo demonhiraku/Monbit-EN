@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw328_b188_bank_148",
+ "fingerprint": "8cb1401224bb5b42",
+ "units": {
+  "u_00f53f9f2fd1": {
+   "old": "The Monbit temple of the god of peace appeared.",
+   "new": "The Monbit temple of the peace god appeared.",
+   "round": 1
+  },
+  "u_b1ef19575290": {
+   "old": "The house door seems to be closed.\\nYou can't go inside.",
+   "new": "The door seems shut.\\nYou can't enter the house.",
+   "round": 1
+  },
+  "u_f7d3900978db": {
+   "old": "What?!\\n@[11] is growing!",
+   "new": "Wow!\\n@[11] is growing!",
+   "round": 1
+  },
+  "u_3b0d352113c0": {
+   "old": "@[10] used Psi.\\n \\nFrom the Tree of Life in the desert,\\na gentle wave was felt.\\nPower to live for tomorrow welled up.",
+   "new": "@[10] used Psi.\\n \\nFrom the desert's Tree of Life,\\na gentle wave was felt.\\nPower to live for tomorrow welled up.",
+   "round": 1
+  },
+  "u_cc13d4949670": {
+   "old": "From the temple, the voice of the god of peace rang out.\\n",
+   "new": "From the temple, the peace god spoke.\\n",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

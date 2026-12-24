@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw210_b123_bank_098",
+ "source_batch": "b123_bank_098",
+ "scene": "bank_098",
+ "names": "石男のロック = Rock",
+ "fingerprint": "03c5cc8bbf3b8436",
+ "rows": [
+  {
+   "unit_id": "u_6d90e26fd86f",
+   "class": "markerless-plain",
+   "jp": "＠Ｄの疲れが{1A}いえた",
+   "jp_show": "@Dの疲れが いえた",
+   "old_en": "@D's fatigue is gone.",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  }
+ ]
+}

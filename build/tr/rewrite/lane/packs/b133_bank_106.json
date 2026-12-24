@@ -1,0 +1,216 @@
+{
+ "batch_id": "b133_bank_106",
+ "scene": "bank_106",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_fb186271cae7",
+   "jp": "ハッ ど どうなったんじゃ？\\n 体が動かず 頭がボーッとしてたが\\n 何がなんだか……お なんと…"
+  },
+  {
+   "unit_id": "u_04918331def4",
+   "jp": "また 子供が消えてしまったか \\n もう わしらには…まったく\\n どうしたらよいか…ああ…\\n{1E}え ？\\n あなたは 子供がどうなったのか\\n 見ることが できたじゃと… \\n{1E}そ それでは どうじゃろう\\n 子供たちを 村へ連れ戻すことは\\n できんのじゃろうか？\\n{1E}お願いじゃ \\n 行方を 調べていただけんか？\\n 村人を代表して たのみますじゃ"
+  }
+ ],
+ "names": "アルゴール = Algoll; 復活の星砂 = Revival Sand (short: RevivSand); ウタル = Utal; ギフル族 = Gifuru",
+ "rows": [
+  {
+   "unit_id": "u_d6e605e6a64e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "私{1A}これからは\\n{1A}お母さんたちの言うこと\\n{1A}ちゃんと{1A}聞くようにするわ{1B}",
+   "jp_show": "私 これからは\\n お母さんたちの言うこと\\n ちゃんと 聞くようにするわ",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_8f0b6524f015",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "お母さんたちは{1A}あぶないから\\n{1A}外に出ちゃ{1A}だめっていうのよ\\n{1A}でも{1A}お外で遊びたいもの{1A}私",
+   "jp_show": "お母さんたちは あぶないから\\n 外に出ちゃ だめっていうのよ\\n でも お外で遊びたいもの 私",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_3ed0256424d7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "子供たちを{1A}救っていただき\\n{1A}ありがとう{1A}ございました{1B}\\n{1A}安心して{1A}外で遊ばせられますよ",
+   "jp_show": "子供たちを 救っていただき\\n ありがとう ございました \\n 安心して 外で遊ばせられますよ",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_dcc0a83dbac6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=1",
+   "jp": "しまった{1B}\\n{1A}見張りをしていたのに\\n{1A}また{1A}子供たちが{1B}",
+   "jp_show": "しまった \\n 見張りをしていたのに\\n また 子供たちが",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_7b85a14c33e0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "最近{1A}おかしなことに\\n{1A}子供たちが{1A}消えてしまうんだ\\n{1A}こうして{1A}見張りをしるのだが…",
+   "jp_show": "最近 おかしなことに\\n 子供たちが 消えてしまうんだ\\n こうして 見張りをしるのだが…",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_122ea0c30914",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "まさか{1A}村の近くに\\n{1A}化け物が{1A}住んでいただなんて\\n{1A}なんて{1A}恐しい事なんでしょう",
+   "jp_show": "まさか 村の近くに\\n 化け物が 住んでいただなんて\\n なんて 恐しい事なんでしょう",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_0061bf7b22fd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "村にいる{1A}旅の人が\\n{1A}妙な事を{1A}言ってたのですけど\\n{1A}事件と{1A}関係あるのかしら？",
+   "jp_show": "村にいる 旅の人が\\n 妙な事を 言ってたのですけど\\n 事件と 関係あるのかしら？",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_6d9467bb792e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "この村は{1A}ウタルの村\\n{1A}私たちは{1A}ギフル族です\\n{1A}カボチャの家に{1A}住んでますのよ",
+   "jp_show": "この村は ウタルの村\\n 私たちは ギフル族です\\n カボチャの家に 住んでますのよ",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_f3eb30db1661",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=93;lines<=6",
+   "jp": "この村は{1A}ウタルの村\\n{1A}私たちは{1A}ギフル族です\\n{1A}カボチャの家に{1A}住んでますの\\n{1E}今{1A}村では{1A}ふしぎな事件が\\n{1A}おきてますのよ{1B}\\n{1A}子供が{1A}消えてしまうんです{1B}",
+   "jp_show": "この村は ウタルの村\\n 私たちは ギフル族です\\n カボチャの家に 住んでますの\\n{1E}今 村では ふしぎな事件が\\n おきてますのよ \\n 子供が 消えてしまうんです",
+   "legacy_len": 142
+  },
+  {
+   "unit_id": "u_03551a420396",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=1",
+   "jp": "お願いじゃ{1B}{1A}子供たちが心配です\\n{1A}行方を{1A}調べていただけんか？\\n{1A}どうか{1A}おたのみ申しますじゃ{1B}",
+   "jp_show": "お願いじゃ 子供たちが心配です\\n 行方を 調べていただけんか？\\n どうか おたのみ申しますじゃ",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_1ba9cb939492",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "あなたに{1A}助けていただいたこと\\n{1A}村の子供たちは{1A}きっと\\n{1A}大人になっても{1A}忘れんでしょう{1B}",
+   "jp_show": "あなたに 助けていただいたこと\\n 村の子供たちは きっと\\n 大人になっても 忘れんでしょう",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_2c2d97ec8def",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "これは{1A}皆{1A}消えた子供たち…{1B}\\n{1A}おお{1A}よかった{1A}よかった\\n{1A}さ{1A}早く{1A}家へ入りなさい{1B}{1B}",
+   "jp_show": "これは 皆 消えた子供たち… \\n おお よかった よかった\\n さ 早く 家へ入りなさい",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_b23be5747129",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=139;lines<=1",
+   "jp": "アルゴールという{1A}化け物に…\\n{1A}そうだったのですか{1B}\\n{1A}なんと{1A}お礼をすればよいか…\\n{1E}そうじゃ{1B}{1A}これをお持ちください\\n{1A}村に伝わる宝{1A}復活の星砂です\\n{1A}それと…\\n{1E}その恐ろしい{1A}＠·11·は\\n{1A}わしが{1A}責任をもって\\n{1A}お預かり{1A}いたしましょう",
+   "jp_show": "アルゴールという 化け物に…\\n そうだったのですか \\n なんと お礼をすればよいか…\\n{1E}そうじゃ これをお持ちください\\n 村に伝わる宝 復活の星砂です\\n それと…\\n{1E}その恐ろしい @[11]は\\n わしが 責任をもって\\n お預かり いたしましょう",
+   "legacy_len": 200
+  },
+  {
+   "unit_id": "u_f9e84e40e3c7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠·10·は\\n＠·11·を\\n手渡した",
+   "jp_show": "@[10]は\\n@[11]を\\n手渡した",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_db2c50c2fc4b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=30",
+   "jp": "＠·10·が\\n＠·12·の道具袋から\\n＠·11·を{1A}手渡した",
+   "jp_show": "@[10]が\\n@[12]の道具袋から\\n@[11]を 手渡した",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_e8f7e8aa7f0c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠·12·は\\n＠·11·を\\n手渡した",
+   "jp_show": "@[12]は\\n@[11]を\\n手渡した",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_5e6060ddfa6c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "もしも{1A}お仲間が息絶えた時\\n{1A}その星砂を{1A}お使いください{1B}\\n{1A}ありがとう{1A}ございました{1B}",
+   "jp_show": "もしも お仲間が息絶えた時\\n その星砂を お使いください \\n ありがとう ございました",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_ae4a878a2beb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "わしは{1A}村の長老ですじゃ\\n{1A}村の者たちに{1A}事件のこと\\n{1A}聞きなされましたかの",
+   "jp_show": "わしは 村の長老ですじゃ\\n 村の者たちに 事件のこと\\n 聞きなされましたかの",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_8eacc9f06aac",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "なんとも{1A}ふしぎな出来事ですじゃ\\n{1A}どこからともなく{1A}笛の音がしての\\n",
+   "jp_show": "なんとも ふしぎな出来事ですじゃ\\n どこからともなく 笛の音がしての\\n",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_26c323e8ff37",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=16",
+   "jp": "すると{1A}ワシら頭がボーッとして",
+   "jp_show": "すると ワシら頭がボーッとして",
+   "legacy_len": 19
+  },
+  {
+   "unit_id": "u_d3e54c8e8e5b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=108;lines<=1",
+   "jp": "わけがわからんようになっての\\n{1A}気がつくと{1A}子供が消えてるんじゃ\\n{1A}まったく{1A}奇怪なことじゃて…\\n{1E}ん…{1B}{1A}やや{1A}この音は…\\n{1A}これじゃ{1A}この笛の音じゃ{1B}\\n{1A}これを聞くと{1A}か{1A}体が……",
+   "jp_show": "わけがわからんようになっての\\n 気がつくと 子供が消えてるんじゃ\\n まったく 奇怪なことじゃて…\\n{1E}ん… やや この音は…\\n これじゃ この笛の音じゃ \\n これを聞くと か 体が……",
+   "legacy_len": 151
+  },
+  {
+   "unit_id": "u_c6e9957e5f9a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=50",
+   "jp": "ふしぎな笛の音が{1A}聞こえてきた{1B}\\nどうしたことか{1A}＠·10·たちは\\n動くことが{1A}できなくなった",
+   "jp_show": "ふしぎな笛の音が 聞こえてきた \\nどうしたことか @[10]たちは\\n動くことが できなくなった",
+   "legacy_len": 67
+  }
+ ]
+}

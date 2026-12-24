@@ -1,0 +1,108 @@
+{
+ "batch_id": "b100_bank_074",
+ "scene": "bank_074",
+ "prev": [],
+ "next": [],
+ "names": "邪王ブール = Buul; オンアダ = Onada",
+ "rows": [
+  {
+   "unit_id": "u_cb32e9144761",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "よお{1B}{1A}あっしですよ\\n{1A}オンアダで{1A}ござんすよ{1B}\\n{1A}へへへ{1A}この前はどうも…",
+   "jp_show": "よお あっしですよ\\n オンアダで ござんすよ \\n へへへ この前はどうも…",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_b97096acf9fb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "きっと{1A}あんたら\\n{1A}ここへ{1A}来るんじゃねえかと\\n{1A}待ってたんでやんすよ",
+   "jp_show": "きっと あんたら\\n ここへ 来るんじゃねえかと\\n 待ってたんでやんすよ",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_4d366ff7ab00",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "知ってやすかい？{1A}この城は\\n{1A}大陸を{1A}氷の世界に変えちまった\\n{1A}邪王ブールの{1A}氷の城ですぜ{1B}",
+   "jp_show": "知ってやすかい？ この城は\\n 大陸を 氷の世界に変えちまった\\n 邪王ブールの 氷の城ですぜ",
+   "legacy_len": 91
+  },
+  {
+   "unit_id": "u_37d25eae1837",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "城ん中にゃあ\\n{1A}とんでもねえ{1A}邪悪の化け物が\\n{1A}いっぱい{1A}いるって話だ",
+   "jp_show": "城ん中にゃあ\\n とんでもねえ 邪悪の化け物が\\n いっぱい いるって話だ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_8e5319fd27bc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "どうだい？\\n{1A}この前のお礼によ\\n{1A}あっしも{1A}手伝ったろうかい{1B}？",
+   "jp_show": "どうだい？\\n この前のお礼によ\\n あっしも 手伝ったろうかい ？",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_270ee9f5775d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "いやなに{1A}お互いさまよ\\n{1A}ひとりでも多い方が\\n{1A}心強いってもんでやんすよ",
+   "jp_show": "いやなに お互いさまよ\\n ひとりでも多い方が\\n 心強いってもんでやんすよ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_9077b610f8f5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=23",
+   "jp": "オンアダが\\n旅の仲間に{1A}加わった{1B}\\n{1A}",
+   "jp_show": "オンアダが\\n旅の仲間に 加わった \\n",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_2da6f2af4db7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=78;lines<=1",
+   "jp": "なんだい{1A}あんた\\n{1A}あんがい{1A}弱虫じゃねーかよ\\n{1A}\\n{1E}また{1A}冒険する気になったら来なよ\\n{1A}あっしは{1A}いつでも\\n{1A}手助けさせて{1A}もらうからよ{1B}",
+   "jp_show": "なんだい あんた\\n あんがい 弱虫じゃねーかよ\\n \\n{1E}また 冒険する気になったら来なよ\\n あっしは いつでも\\n 手助けさせて もらうからよ",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_49a165f0e054",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=156;lines<=12",
+   "jp": "まいったな\\n{1A}変な所に{1A}迷いこんじゃったよ\\n{1A}\\n{1E}この城の地下に\\n{1A}山脈を越えて{1A}南へぬける\\n{1A}トンネルが{1A}あると聞いたが…\\n{1E}この地下の奥にある\\n{1A}小部屋が{1A}怪しいと思うけど\\n{1A}どうやって{1A}いけばいいのかなあ\\n{1E}まさか\\n{1A}上の方から\\n{1A}まわってくるなんて{1A}ことは…",
+   "jp_show": "まいったな\\n 変な所に 迷いこんじゃったよ\\n \\n{1E}この城の地下に\\n 山脈を越えて 南へぬける\\n トンネルが あると聞いたが…\\n{1E}この地下の奥にある\\n 小部屋が 怪しいと思うけど\\n どうやって いけばいいのかなあ\\n{1E}まさか\\n 上の方から\\n まわってくるなんて ことは…",
+   "legacy_len": 216
+  },
+  {
+   "unit_id": "u_0a509294581a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=25",
+   "jp": "壁の氷は{1A}溶けかかり\\nうすくなっている{1B}\\n{1A}",
+   "jp_show": "壁の氷は 溶けかかり\\nうすくなっている \\n",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_9198ade8fe6f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=32",
+   "jp": "炎をはく{1A}ドラゴンならば\\n穴をあけることが{1A}できそうだ{1B}\\n{1A}",
+   "jp_show": "炎をはく ドラゴンならば\\n穴をあけることが できそうだ \\n",
+   "legacy_len": 45
+  }
+ ]
+}

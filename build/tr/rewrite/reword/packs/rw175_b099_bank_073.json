@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw175_b099_bank_073",
+ "source_batch": "b099_bank_073",
+ "scene": "bank_073",
+ "names": "ゴーザミック = Gozamic; 神火のランプ = Holy Fire Lamp (short: Holy Lamp); マランゼ = Maranze; ターラ = Tara",
+ "fingerprint": "0b7e6cf55286dc0c",
+ "rows": [
+  {
+   "unit_id": "u_cc1bd1e63c73",
+   "class": "dialogue",
+   "jp": "あんた{1A}ほしかったら\\n{1A}持ってっても{1A}ええわい\\n{1A}婆を{1A}助けてくれたしのう",
+   "jp_show": "あんた ほしかったら\\n 持ってっても ええわい\\n 婆を 助けてくれたしのう",
+   "old_en": "If you want it, \\n you can take it with you. \\n You saved this old woman, after all.",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "49",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6aa35187d420",
+   "class": "dialogue",
+   "jp": "うひゃひゃ{1B}{1A}ただし{1A}ひとつだけ\\n{1A}願いを{1A}聞いてもらいたいのじゃわ\\n{1A}あちしを{1A}仲間にしてほしいんよ",
+   "jp_show": "うひゃひゃ ただし ひとつだけ\\n 願いを 聞いてもらいたいのじゃわ\\n あちしを 仲間にしてほしいんよ",
+   "old_en": "Uhyahya! But there's just one thing \\n I'd like to ask of you. \\n I want you to take me along as a companion.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "69",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c6a7adf0d0c9",
+   "class": "dialogue",
+   "jp": "ターラの村にいる{1A}孫娘の所へ\\n{1A}あちしを{1A}連れてってくれんかの\\n{1A}勇者とはいえ{1A}婆は婆じゃ",
+   "jp_show": "ターラの村にいる 孫娘の所へ\\n あちしを 連れてってくれんかの\\n 勇者とはいえ 婆は婆じゃ",
+   "old_en": "Could you take me to my granddaughter \\n in Tara village? \\n Hero or not, an old woman is still an old woman.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "68",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0abca4c9b863",
+   "class": "dialogue",
+   "jp": "昔のようには{1A}旅もままならんでの\\n{1A}えーじゃろ？{1A}の{1B}\\n{1A}さ{1A}ターラの村まで行きまひょ{1B}",
+   "jp_show": "昔のようには 旅もままならんでの\\n えーじゃろ？ の \\n さ ターラの村まで行きまひょ",
+   "old_en": "I can't travel like I used to anymore. \\n That's fine, right? \\n Come on, let's go to Tara village.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "58",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_04ba88e58b5f",
+   "class": "dialogue",
+   "jp": "な{1A}なんだ{1B}\\n{1A}怪しい{1A}奴めっ{1B}\\n{1A}ここは{1A}ゴーザミック様の塔だ{1B}",
+   "jp_show": "な なんだ \\n 怪しい 奴めっ \\n ここは ゴーザミック様の塔だ",
+   "old_en": "Wh-what? \\n You suspicious fellow! \\n This is Lord Gozamic's tower.",
+   "constraints": "max_slot=37;lines<=1",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "40",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=1"
+   }
+  }
+ ]
+}

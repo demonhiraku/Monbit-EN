@@ -1,0 +1,108 @@
+{
+ "batch_id": "b104_bank_079",
+ "scene": "bank_079",
+ "prev": [],
+ "next": [],
+ "names": "雪男 = Ape; エルパ = Elpa; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_f3f2f1859844",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=3",
+   "jp": "＠·10·さんやないですか\\n{1A}まっとったんですわ\\n{1A}",
+   "jp_show": "@[10]さんやないですか\\n まっとったんですわ\\n",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_4df2118a4135",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "あては{1A}もう悪いことしません\\n{1A}ほんとは{1A}気の弱い雪男やねん\\n{1A}",
+   "jp_show": "あては もう悪いことしません\\n ほんとは 気の弱い雪男やねん\\n",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_b37b66214e57",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "万年雪の下で\\n{1A}おとなしく{1A}くらしてますよって\\n{1A}遊びに来てやって{1A}くだ",
+   "jp_show": "万年雪の下で\\n おとなしく くらしてますよって\\n 遊びに来てやって くだ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_d4478c1e8ee7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=113;lines<=1",
+   "jp": "クピーッ{1B}\\n{1A}＠·10·さん\\n{1A}よく{1A}来ましたなあ\\n{1E}あては{1A}ほれ{1B}\\n{1A}この通り{1A}元気にやってますでぇ\\n{1A}\\n{1E}＠·10·さんも\\n{1A}元気に{1A}旅してください{1B}\\n{1A}\\n{1E}あても\\n{1A}平和な世に{1A}なるよう\\n{1A}祈ってまっせえ{1B}",
+   "jp_show": "クピーッ \\n @[10]さん\\n よく 来ましたなあ\\n{1E}あては ほれ \\n この通り 元気にやってますでぇ\\n \\n{1E}@[10]さんも\\n 元気に 旅してください \\n \\n{1E}あても\\n 平和な世に なるよう\\n 祈ってまっせえ",
+   "legacy_len": 113
+  },
+  {
+   "unit_id": "u_9fc9cb86713d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=120;lines<=1",
+   "jp": "クピーッ{1B}\\n{1A}\\n{1A}\\n{1E}なっ{1A}なんやー\\n{1A}おまえは{1B}\\n{1A}\\n{1E}あてが\\n{1A}おっそろしい\\n{1A}雪男だと{1A}知っとるんかい？\\n{1E}クピピピピッ\\n{1A}となりの部屋を見て{1A}びびらんとは\\n{1A}ええ根性{1A}しとるやんけ{1B}\\n{1E}ぶっとばしたろかい{1B}{1B}\\n{1A}\\n{1A}",
+   "jp_show": "クピーッ \\n \\n \\n{1E}なっ なんやー\\n おまえは \\n \\n{1E}あてが\\n おっそろしい\\n 雪男だと 知っとるんかい？\\n{1E}クピピピピッ\\n となりの部屋を見て びびらんとは\\n ええ根性 しとるやんけ \\n{1E}ぶっとばしたろかい \\n \\n",
+   "legacy_len": 166
+  },
+  {
+   "unit_id": "u_fd5e29c61447",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=216;lines<=1",
+   "jp": "えらい{1A}すんませんでした\\n{1A}おわびに{1A}エルパの村で盗んだ\\n{1A}マントを{1A}さしあげます\\n{1E}あ{1A}いや…その…すんません{1B}\\n{1A}もう{1A}こんりんざい\\n{1A}盗みは{1A}いたしません{1B}\\n{1E}はい{1A}この通り\\n{1A}誓いますっ{1B}{1B}\\n{1A}\\n{1E}実は{1A}あても\\n{1A}邪悪の者らに\\n{1A}いじめられて{1A}困ってんです\\n{1E}モンビットさんが\\n{1A}いらしたと{1A}知ったら\\n{1A}勇気百倍ですわ{1B}\\n{1E}どうか\\n{1A}あの{1A}邪悪の者らを\\n{1A}こらしめてやって{1A}ください{1B}",
+   "jp_show": "えらい すんませんでした\\n おわびに エルパの村で盗んだ\\n マントを さしあげます\\n{1E}あ いや…その…すんません \\n もう こんりんざい\\n 盗みは いたしません \\n{1E}はい この通り\\n 誓いますっ \\n \\n{1E}実は あても\\n 邪悪の者らに\\n いじめられて 困ってんです\\n{1E}モンビットさんが\\n いらしたと 知ったら\\n 勇気百倍ですわ \\n{1E}どうか\\n あの 邪悪の者らを\\n こらしめてやって ください",
+   "legacy_len": 326
+  },
+  {
+   "unit_id": "u_037defe9d973",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "さあ{1A}どうぞ\\n{1A}このマントは{1A}お返しします\\n{1A}お持ちください",
+   "jp_show": "さあ どうぞ\\n このマントは お返しします\\n お持ちください",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_119ec032d93b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=89",
+   "jp": "しかし{1A}＠·10·は\\n持ち物がいっぱいで\\n＠·11·を受けとる事ができない\\n",
+   "jp_show": "しかし @[10]は\\n持ち物がいっぱいで\\n@[11]を受けとる事ができない\\n",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_d2f79de56dbe",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=1",
+   "jp": "このマントはだいじに\\n{1A}とっときますんで\\n{1A}また来てやって{1A}ください{1B}",
+   "jp_show": "このマントはだいじに\\n とっときますんで\\n また来てやって ください",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_b96883b699bf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=84;lines<=1",
+   "jp": "あては{1A}もう悪いことしません\\n{1A}ほんとは{1A}気の弱い雪男やねん\\n{1A}\\n{1E}万年雪の下で\\n{1A}おとなしく{1A}くらしてますよって\\n{1A}遊びに来てやって{1A}ください{1B}",
+   "jp_show": "あては もう悪いことしません\\n ほんとは 気の弱い雪男やねん\\n \\n{1E}万年雪の下で\\n おとなしく くらしてますよって\\n 遊びに来てやって ください",
+   "legacy_len": 126
+  },
+  {
+   "unit_id": "u_d21a6f82c7ed",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=25",
+   "jp": "＠·11·の{1A}ＭＰが\\n＠·12·ポイント回復した{1B}",
+   "jp_show": "@[11]の ＭＰが\\n@[12]ポイント回復した",
+   "legacy_len": 38
+  }
+ ]
+}

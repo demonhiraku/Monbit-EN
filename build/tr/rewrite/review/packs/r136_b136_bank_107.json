@@ -1,0 +1,139 @@
+{
+ "batch_id": "r136_b136_bank_107",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; カリアランド = Karialand; シーアランド = Sealand; 邪帝ギール = Gheel; アイスボンバ = Ice Bomber (short: IceBomb); キクージ = Kikuji; ウルバ = Ulba; ウタル = Utal; 大神官 = Great Priest; ポッポ族 = Poppo",
+ "rows": [
+  {
+   "unit_id": "u_8b66ada99944",
+   "class": "dialogue",
+   "jp": "ウルバの村へ{1A}ようこそ{1B}\\n{1A}この村には{1A}望遠鏡が\\n{1A}あるんだぜ{1B}",
+   "jp_show": "ウルバの村へ ようこそ \\n この村には 望遠鏡が\\n あるんだぜ",
+   "en": "Welcome to Ulba's village.\\nA telescope's here,\\nyou know!"
+  },
+  {
+   "unit_id": "u_a7f77bbc520a",
+   "class": "dialogue",
+   "jp": "あたし達は\\n{1A}ポッポ族という{1A}種族なのよ\\n{1A}木の中が{1A}おうちなの{1B}",
+   "jp_show": "あたし達は\\n ポッポ族という 種族なのよ\\n 木の中が おうちなの",
+   "en": "We're the Poppo race.\\nOur homes are inside the trees."
+  },
+  {
+   "unit_id": "u_9cd986685dc1",
+   "class": "dialogue",
+   "jp": "この世界のどこかの島に\\n{1A}邪悪の者のいない\\n{1A}平和な町が{1A}あるんですってね{1B}",
+   "jp_show": "この世界のどこかの島に\\n 邪悪の者のいない\\n 平和な町が あるんですってね",
+   "en": "They say on some island in this world is a peaceful town with no evil one."
+  },
+  {
+   "unit_id": "u_1e50e9774e7b",
+   "class": "dialogue",
+   "jp": "アメリランドと\\n{1A}オースランドの間には{1A}海をつなぐ\\n{1A}トンネルが{1A}あるんだぜ{1B}",
+   "jp_show": "アメリランドと\\n オースランドの間には 海をつなぐ\\n トンネルが あるんだぜ",
+   "en": "There's a tunnel joining the seas between Amerirand and Ausland."
+  },
+  {
+   "unit_id": "u_122c2027c91e",
+   "class": "dialogue",
+   "jp": "ドラゴンて{1A}飼い主の大神官が\\n{1A}愛情のある行いをするほど\\n{1A}強い味方に{1A}なってくれんでしょ{1B}",
+   "jp_show": "ドラゴンて 飼い主の大神官が\\n 愛情のある行いをするほど\\n 強い味方に なってくれんでしょ",
+   "en": "The more its master, Great Priest, loves the dragon,\\nthe stronger an ally it is, right?"
+  },
+  {
+   "unit_id": "u_5976c53c00c2",
+   "class": "dialogue",
+   "jp": "アイスボンバという\\n{1A}氷を粉々にしてしまう道具が\\n{1A}あるということですな、",
+   "jp_show": "アイスボンバという\\n 氷を粉々にしてしまう道具が\\n あるということですな、",
+   "en": "They say a tool called Ice Bomber\\nshatters ice to pieces, I hear."
+  },
+  {
+   "unit_id": "u_11b851a1b49c",
+   "class": "dialogue",
+   "jp": "このオースランドの東へまわると\\n{1A}ウタルの村があるんだ\\n{1A}かぼちゃの家に住んでるんだ",
+   "jp_show": "このオースランドの東へまわると\\n ウタルの村があるんだ\\n かぼちゃの家に住んでるんだ",
+   "en": "Go around to the east of Ausland and you'll find Utal's village.\\nThey live in pumpkin houses."
+  },
+  {
+   "unit_id": "u_f8bc06d47926",
+   "class": "dialogue",
+   "jp": "浮遊大陸には{1A}平和の鐘があっての\\n{1A}それが鳴りひびく時は{1A}この世界が\\n{1A}平和である{1A}証じゃったんじゃ\\n{1E}それが{1A}邪帝ギールが現れてからは\\n{1A}平和の鐘の音は{1A}ピタリと\\n{1A}聞こえんようになってしもうた",
+   "jp_show": "浮遊大陸には 平和の鐘があっての\\n それが鳴りひびく時は この世界が\\n 平和である 証じゃったんじゃ\\n{1E}それが 邪帝ギールが現れてからは\\n 平和の鐘の音は ピタリと\\n 聞こえんようになってしもうた",
+   "en": "The floating continent had a Bell of Peace.\\nWhen it rang out, it proved this world was at peace.\\n{1E}But since the Evil Emperor Gheel appeared,\\nthe Bell of Peace has fallen totally silent."
+  },
+  {
+   "unit_id": "u_7a16eeeccd0d",
+   "class": "dialogue",
+   "jp": "どう？{1A}浮遊大陸は見れましたか？\\n{1A}浮遊大陸は{1A}南西の海上の空に\\n{1A}浮かんでいるのよ{1B}",
+   "jp_show": "どう？ 浮遊大陸は見れましたか？\\n 浮遊大陸は 南西の海上の空に\\n 浮かんでいるのよ",
+   "en": "Well? Did you see the floating continent?\\nIt's in the sky over the southwest sea."
+  },
+  {
+   "unit_id": "u_4d14927a7b59",
+   "class": "dialogue",
+   "jp": "こんにちは{1B}\\n{1A}望遠鏡を{1A}のぞきに来たのね\\n{1A}料金は{1A}·11··10·ゴールドよ{1B}\\n{1E}今なら{1A}大空に浮かぶ\\n{1A}浮遊大陸が{1A}見れるわよ{1B}\\n{1A}料金を{1A}投入口に入れればいいの\\n{1E}のぞいてみる？\\n{1A}\\n{1A}",
+   "jp_show": "こんにちは \\n 望遠鏡を のぞきに来たのね\\n 料金は [11][10]ゴールドよ \\n{1E}今なら 大空に浮かぶ\\n 浮遊大陸が 見れるわよ \\n 料金を 投入口に入れればいいの\\n{1E}のぞいてみる？\\n \\n",
+   "en": "Hello. Here to look through the telescope?\\nThe fee is [11][10] gold.\\n{1E}Right now you can see the floating continent in the sky.\\nJust put the fee in the slot.\\n{1E}Want to take a look?\\n"
+  },
+  {
+   "unit_id": "u_7a9c041bbb6e",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n望遠鏡の{1A}料金投入口に\\n·11··10·ゴールドを{1A}入れた",
+   "jp_show": "@[10]は\\n望遠鏡の 料金投入口に\\n[11][10]ゴールドを 入れた",
+   "en": "@[10] put [11][10] gold into the telescope's fee slot."
+  },
+  {
+   "unit_id": "u_79246a8018e8",
+   "class": "dialogue",
+   "jp": "あら{1A}お仲間が前に立ってたのね\\n{1A}もう·11·度{1A}ごらんになります？\\n{1A}",
+   "jp_show": "あら お仲間が前に立ってたのね\\n もう[11]度 ごらんになります？\\n",
+   "en": "Oh, your friend was standing in front of it.\\nLook [11] more time?"
+  },
+  {
+   "unit_id": "u_b03e2aad329f",
+   "class": "markerless-plain",
+   "jp": "しかし{1A}＠·10·は\\n望遠鏡の{1A}料金が無かったので\\n見ることが{1A}できなかった",
+   "jp_show": "しかし @[10]は\\n望遠鏡の 料金が無かったので\\n見ることが できなかった",
+   "en": "But @[10] lacked the telescope's fee,\\nso couldn't look through it."
+  },
+  {
+   "unit_id": "u_5887695f1504",
+   "class": "dialogue",
+   "jp": "そうですか{1A}それは残念だわ{1B}\\n{1A}また{1A}いらしてくださいね",
+   "jp_show": "そうですか それは残念だわ \\n また いらしてくださいね",
+   "en": "I see, that's a shame.\\nPlease come again."
+  },
+  {
+   "unit_id": "u_0dc10f7faf09",
+   "class": "dialogue",
+   "jp": "カリアランドの近くにな\\n{1A}小さなお城のある国が{1A}あってな\\n{1A}なんと{1A}そこの王女さまがな…\\n{1E}邪悪の者の呪いでな\\n{1A}黒いネコに{1A}されてしまったんだと\\n{1A}王様は{1A}悲しみにくれとるとさ",
+   "jp_show": "カリアランドの近くにな\\n 小さなお城のある国が あってな\\n なんと そこの王女さまがな…\\n{1E}邪悪の者の呪いでな\\n 黒いネコに されてしまったんだと\\n 王様は 悲しみにくれとるとさ",
+   "en": "Near Karialand is a land with a small castle,\\nand its princess, wouldn't you know...\\n{1E}The evil one's curse turned her into a black cat.\\nThe king is sick with grief."
+  },
+  {
+   "unit_id": "u_e99847035333",
+   "class": "dialogue",
+   "jp": "旅先で{1A}邪悪の者が\\n{1A}シーアランドの西側の北にある\\n{1A}·13·軒家へ{1A}行くのを見たぞ\\n{1E}\\nそれも{1A}·11·人の男を連れてな\\n{1A}キクージさんに{1A}似ていたが\\n{1A}誰か{1A}助けに行ってやらんと…",
+   "jp_show": "旅先で 邪悪の者が\\n シーアランドの西側の北にある\\n [13]軒家へ 行くのを見たぞ\\n{1E}\\nそれも [11]人の男を連れてな\\n キクージさんに 似ていたが\\n 誰か 助けに行ってやらんと…",
+   "en": "On my trip I saw the evil one head to [13] houses\\nnorth of Sealand's west side.\\n{1E}\\nIt had [11] man with it.\\nHe looked like Kikuji. Someone should help him..."
+  },
+  {
+   "unit_id": "u_083ea6875583",
+   "class": "dialogue",
+   "jp": "あんたも{1A}聞いたことはないかな？\\n{1A}どこぞに{1A}ユートピアの島があると\\n{1A}ワシは{1A}クサイと見とるんじゃが…",
+   "jp_show": "あんたも 聞いたことはないかな？\\n どこぞに ユートピアの島があると\\n ワシは クサイと見とるんじゃが…",
+   "en": "Have you heard too? That a Utopia island is somewhere.\\nI reckon it's fishy, though..."
+  },
+  {
+   "unit_id": "u_e1b95e9cff70",
+   "class": "dialogue",
+   "jp": "ぼく{1A}知ってるよ{1B}\\n{1A}邪悪の星{1A}妖星ギールって\\n{1A}·13··10··10·年に一度{1A}やって来るって",
+   "jp_show": "ぼく 知ってるよ \\n 邪悪の星 妖星ギールって\\n [13][10][10]年に一度 やって来るって",
+   "en": "I know!\\nThe evil star, Comet Gheel, comes once every [13][10][10] years."
+  },
+  {
+   "unit_id": "u_784c5edf7b9f",
+   "class": "dialogue",
+   "jp": "その妖星の光を浴びたもんで\\n{1A}あの邪帝ギールの{1A}邪悪の気が\\n{1A}強大に{1A}なってしまったんでしょ{1B}",
+   "jp_show": "その妖星の光を浴びたもんで\\n あの邪帝ギールの 邪悪の気が\\n 強大に なってしまったんでしょ",
+   "en": "Bathing in that evil star's light made Evil Emperor Gheel's evil power mighty, right?"
+  }
+ ]
+}

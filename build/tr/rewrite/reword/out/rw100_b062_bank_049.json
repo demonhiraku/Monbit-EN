@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw100_b062_bank_049",
+ "fingerprint": "017d447693d99f17",
+ "units": {
+  "u_2049652af135": {
+   "old": "Oh, could you be...?\\nYou are of the Monbit, as I thought.\\nSo the rumors were true.",
+   "new": "Oh, could you be...?\\nYou are a Monbit, as I thought.\\nSo the rumors were true.",
+   "round": 1
+  },
+  "u_f4c1721dac47": {
+   "old": "Well? Will you take one of\\nthe grown mushrooms?\\n",
+   "new": "Well? Will you take a grown\\nmushroom?\\n",
+   "round": 1
+  },
+  "u_3bb2a2afaa23": {
+   "old": "@M did not scold @D.\\n\\n@D is smiling happily.\\n",
+   "new": "@M did not scold @D.\\n\\n@D smiles happily.\\n",
+   "round": 1
+  },
+  "u_216bf99958cc": {
+   "old": "Hey, hello.\\nNice weather, isn't it?\\nIf the world were at peace, it'd be perfect.",
+   "new": "Hi there!\\nNice day, huh?\\nIf the world's at peace, that's best.",
+   "round": 2
+  },
+  "u_42caa50cb6f7": {
+   "old": "Hey, hello.\\nNice weather, isn't it?\\nPlease don't go into the field.",
+   "new": "Hi there!\\nNice day, huh?\\nDon't go into the field.",
+   "round": 2
+  },
+  "u_d0c6a344bd63": {
+   "old": "All right, all right.\\nIt was a child's doing.\\nI was being childish too.",
+   "new": "Okay, okay.\\nA child did it.\\nI was being childish too.",
+   "round": 2
+  },
+  "u_a638ecbb0c08": {
+   "old": "Gya-waan, gya-waan.\\nGya-waan, gya-waan.\\nGya-waan, gya-waan.",
+   "new": "Gyawan, gyawan!\\nGyawan, gyawan!\\nGyawan, gyawan!",
+   "round": 2
+  },
+  "u_a503ba90e9a9": {
+   "old": "Hey, hey, that's no good!\\nThis is the exploding mushroom field!\\nWhy are you giving them away?",
+   "new": "Hey, no good!\\nHere's the exploding mushroom patch!\\nWhy give them?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

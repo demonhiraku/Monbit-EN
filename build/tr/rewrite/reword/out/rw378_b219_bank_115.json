@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw378_b219_bank_115",
+ "fingerprint": "058a67e978187154",
+ "units": {
+  "u_357f401c285a": {
+   "old": "I'm one of the [11] people here.\\nI'll end my days right here,\\nwith my memories of the village.",
+   "new": "I'm one of [11] villagers.\\nI'll end my life here,\\nwith my village memories.",
+   "round": 2
+  },
+  "u_2c2e11c8634a": {
+   "old": "Oga Village is just as you see it.\\nI doubt it can ever be rebuilt now.\\n{1E}At least I walk around picking up\\nkeepsakes or anything still usable.\\n{1E}You can take anything usable too.\\nGo on and look around.\\n{1E}That's a better memorial for them\\nthan letting it all be forgotten.\\nRight, you?",
+   "new": "Oga Village is just as you see it.\\nI doubt it can be rebuilt now.\\n{1E}At least I go around picking up\\nkeepsakes or things still usable.\\n{1E}You may take usable things too.\\nGo on, look around.\\n{1E}That's a better memorial for them\\nthan let it all be forgotten.\\nRight?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,180 @@
+{
+ "batch_id": "b136_bank_107",
+ "scene": "bank_107",
+ "prev": [],
+ "next": [],
+ "names": "アメリランド = Amerirand; オースランド = Ausland; カリアランド = Karialand; シーアランド = Sealand; 邪帝ギール = Gheel; アイスボンバ = Ice Bomber (short: IceBomb); キクージ = Kikuji; ウルバ = Ulba; ウタル = Utal; 大神官 = Great Priest; ポッポ族 = Poppo",
+ "rows": [
+  {
+   "unit_id": "u_8b66ada99944",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "ウルバの村へ{1A}ようこそ{1B}\\n{1A}この村には{1A}望遠鏡が\\n{1A}あるんだぜ{1B}",
+   "jp_show": "ウルバの村へ ようこそ \\n この村には 望遠鏡が\\n あるんだぜ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_a7f77bbc520a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=1",
+   "jp": "あたし達は\\n{1A}ポッポ族という{1A}種族なのよ\\n{1A}木の中が{1A}おうちなの{1B}",
+   "jp_show": "あたし達は\\n ポッポ族という 種族なのよ\\n 木の中が おうちなの",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_9cd986685dc1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "この世界のどこかの島に\\n{1A}邪悪の者のいない\\n{1A}平和な町が{1A}あるんですってね{1B}",
+   "jp_show": "この世界のどこかの島に\\n 邪悪の者のいない\\n 平和な町が あるんですってね",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_1e50e9774e7b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "アメリランドと\\n{1A}オースランドの間には{1A}海をつなぐ\\n{1A}トンネルが{1A}あるんだぜ{1B}",
+   "jp_show": "アメリランドと\\n オースランドの間には 海をつなぐ\\n トンネルが あるんだぜ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_122c2027c91e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=1",
+   "jp": "ドラゴンて{1A}飼い主の大神官が\\n{1A}愛情のある行いをするほど\\n{1A}強い味方に{1A}なってくれんでしょ{1B}",
+   "jp_show": "ドラゴンて 飼い主の大神官が\\n 愛情のある行いをするほど\\n 強い味方に なってくれんでしょ",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_5976c53c00c2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "アイスボンバという\\n{1A}氷を粉々にしてしまう道具が\\n{1A}あるということですな、",
+   "jp_show": "アイスボンバという\\n 氷を粉々にしてしまう道具が\\n あるということですな、",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_11b851a1b49c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "このオースランドの東へまわると\\n{1A}ウタルの村があるんだ\\n{1A}かぼちゃの家に住んでるんだ",
+   "jp_show": "このオースランドの東へまわると\\n ウタルの村があるんだ\\n かぼちゃの家に住んでるんだ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_f8bc06d47926",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=120;lines<=6",
+   "jp": "浮遊大陸には{1A}平和の鐘があっての\\n{1A}それが鳴りひびく時は{1A}この世界が\\n{1A}平和である{1A}証じゃったんじゃ\\n{1E}それが{1A}邪帝ギールが現れてからは\\n{1A}平和の鐘の音は{1A}ピタリと\\n{1A}聞こえんようになってしもうた",
+   "jp_show": "浮遊大陸には 平和の鐘があっての\\n それが鳴りひびく時は この世界が\\n 平和である 証じゃったんじゃ\\n{1E}それが 邪帝ギールが現れてからは\\n 平和の鐘の音は ピタリと\\n 聞こえんようになってしもうた",
+   "legacy_len": 136
+  },
+  {
+   "unit_id": "u_7a16eeeccd0d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "どう？{1A}浮遊大陸は見れましたか？\\n{1A}浮遊大陸は{1A}南西の海上の空に\\n{1A}浮かんでいるのよ{1B}",
+   "jp_show": "どう？ 浮遊大陸は見れましたか？\\n 浮遊大陸は 南西の海上の空に\\n 浮かんでいるのよ",
+   "legacy_len": 87
+  },
+  {
+   "unit_id": "u_4d14927a7b59",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=112;lines<=1",
+   "jp": "こんにちは{1B}\\n{1A}望遠鏡を{1A}のぞきに来たのね\\n{1A}料金は{1A}·11··10·ゴールドよ{1B}\\n{1E}今なら{1A}大空に浮かぶ\\n{1A}浮遊大陸が{1A}見れるわよ{1B}\\n{1A}料金を{1A}投入口に入れればいいの\\n{1E}のぞいてみる？\\n{1A}\\n{1A}",
+   "jp_show": "こんにちは \\n 望遠鏡を のぞきに来たのね\\n 料金は [11][10]ゴールドよ \\n{1E}今なら 大空に浮かぶ\\n 浮遊大陸が 見れるわよ \\n 料金を 投入口に入れればいいの\\n{1E}のぞいてみる？\\n \\n",
+   "legacy_len": 166
+  },
+  {
+   "unit_id": "u_7a9c041bbb6e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=38",
+   "jp": "＠·10·は\\n望遠鏡の{1A}料金投入口に\\n·11··10·ゴールドを{1A}入れた",
+   "jp_show": "@[10]は\\n望遠鏡の 料金投入口に\\n[11][10]ゴールドを 入れた",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_79246a8018e8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "あら{1A}お仲間が前に立ってたのね\\n{1A}もう·11·度{1A}ごらんになります？\\n{1A}",
+   "jp_show": "あら お仲間が前に立ってたのね\\n もう[11]度 ごらんになります？\\n",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_b03e2aad329f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=44",
+   "jp": "しかし{1A}＠·10·は\\n望遠鏡の{1A}料金が無かったので\\n見ることが{1A}できなかった",
+   "jp_show": "しかし @[10]は\\n望遠鏡の 料金が無かったので\\n見ることが できなかった",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_5887695f1504",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=1",
+   "jp": "そうですか{1A}それは残念だわ{1B}\\n{1A}また{1A}いらしてくださいね",
+   "jp_show": "そうですか それは残念だわ \\n また いらしてくださいね",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_0dc10f7faf09",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=104;lines<=6",
+   "jp": "カリアランドの近くにな\\n{1A}小さなお城のある国が{1A}あってな\\n{1A}なんと{1A}そこの王女さまがな…\\n{1E}邪悪の者の呪いでな\\n{1A}黒いネコに{1A}されてしまったんだと\\n{1A}王様は{1A}悲しみにくれとるとさ",
+   "jp_show": "カリアランドの近くにな\\n 小さなお城のある国が あってな\\n なんと そこの王女さまがな…\\n{1E}邪悪の者の呪いでな\\n 黒いネコに されてしまったんだと\\n 王様は 悲しみにくれとるとさ",
+   "legacy_len": 164
+  },
+  {
+   "unit_id": "u_e99847035333",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=105;lines<=7",
+   "jp": "旅先で{1A}邪悪の者が\\n{1A}シーアランドの西側の北にある\\n{1A}·13·軒家へ{1A}行くのを見たぞ\\n{1E}\\nそれも{1A}·11·人の男を連れてな\\n{1A}キクージさんに{1A}似ていたが\\n{1A}誰か{1A}助けに行ってやらんと…",
+   "jp_show": "旅先で 邪悪の者が\\n シーアランドの西側の北にある\\n [13]軒家へ 行くのを見たぞ\\n{1E}\\nそれも [11]人の男を連れてな\\n キクージさんに 似ていたが\\n 誰か 助けに行ってやらんと…",
+   "legacy_len": 127
+  },
+  {
+   "unit_id": "u_083ea6875583",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "あんたも{1A}聞いたことはないかな？\\n{1A}どこぞに{1A}ユートピアの島があると\\n{1A}ワシは{1A}クサイと見とるんじゃが…",
+   "jp_show": "あんたも 聞いたことはないかな？\\n どこぞに ユートピアの島があると\\n ワシは クサイと見とるんじゃが…",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_e1b95e9cff70",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "ぼく{1A}知ってるよ{1B}\\n{1A}邪悪の星{1A}妖星ギールって\\n{1A}·13··10··10·年に一度{1A}やって来るって",
+   "jp_show": "ぼく 知ってるよ \\n 邪悪の星 妖星ギールって\\n [13][10][10]年に一度 やって来るって",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_784c5edf7b9f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=1",
+   "jp": "その妖星の光を浴びたもんで\\n{1A}あの邪帝ギールの{1A}邪悪の気が\\n{1A}強大に{1A}なってしまったんでしょ{1B}",
+   "jp_show": "その妖星の光を浴びたもんで\\n あの邪帝ギールの 邪悪の気が\\n 強大に なってしまったんでしょ",
+   "legacy_len": 57
+  }
+ ]
+}

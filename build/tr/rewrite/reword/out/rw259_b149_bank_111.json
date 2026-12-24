@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw259_b149_bank_111",
+ "fingerprint": "3e6b7b8000660647",
+ "units": {
+  "u_fbad25dd7f5c": {
+   "old": "Thorn Whip\\nWhen equipped, attack power\\nrises by [16][17] points",
+   "new": "Thorn Whip\\nEquipping it raises attack power\\nby [16][17] points",
+   "round": 1
+  },
+  "u_3b0bde1383ec": {
+   "old": "Chakram\\nWhen equipped, attack power rises\\nby [16][12] points against both far and near enemies",
+   "new": "Chakram\\nWhen equipped, attack power rises\\nby [16][12] points vs. far and near foes",
+   "round": 1
+  },
+  "u_1b01868fe933": {
+   "old": "This shop's Soft Powder is\\n a medicine that really works\\n{1E}When I smeared a little on,\\n my skin went all soft,\\n and the thorns came right off\\n{1E}Just in case,\\n you should keep\\n one on you too",
+   "new": "This shop's Soft Powder is\\n a medicine that really works\\n{1E}I smeared a bit on,\\n my skin went all soft,\\n and the thorns came right off\\n{1E}Just in case, keep one\\n on you too",
+   "round": 2
+  },
+  "u_0681647d4cb8": {
+   "old": "You've come at a good time\\n Soft Powder is a popular item,\\n and there's only one left",
+   "new": "Good timing, you came right\\n Soft Powder sells well,\\n and only one is left",
+   "round": 2
+  },
+  "u_55729495e2c3": {
+   "old": "I'd gone up the hill behind town\\n to gather medicinal herbs,\\n so the shop was left empty",
+   "new": "I'd gone up the hill for herbs,\\n so the shop was left empty",
+   "round": 2
+  },
+  "u_b25edd7c0e82": {
+   "old": "I've decided to close\\n the medicine shop for a while\\n{1E}I've worked for a very long time,\\n and I've sold out of the wonder drug\\n Soft Powder too...\\n{1E}Taking it easy\\n for a while\\n won't bring me any bad luck",
+   "new": "I'm closing my medicine shop\\nfor a while\\n{1E}I've worked so long,\\nand sold out of Soft Powder,\\nthe wonder drug...\\n{1E}Resting for a while\\nwon't bring bad luck",
+   "round": 2
+  },
+  "u_13c446ef62fc": {
+   "old": "The medicine shop here\\n is going to be closed\\n for a while, I hear",
+   "new": "I hear this drugstore\\nis shut for now",
+   "round": 2
+  },
+  "u_143686ea5df4": {
+   "old": "How strange...\\n I can't see the medicine shop's\\n owner anywhere\\n{1E}I heard this shop's Soft Powder\\n works great for pulling out thorns,\\n so I came to buy some",
+   "new": "How odd...\\n The medicine shop owner\\n isn't around\\n{1E}I heard this shop's Soft Powder\\n is good for thorns,\\n so I came to buy it",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

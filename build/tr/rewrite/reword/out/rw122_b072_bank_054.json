@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw122_b072_bank_054",
+ "fingerprint": "6816d82dce3ccffb",
+ "units": {
+  "u_1397a5fa28a6": {
+   "old": "Combine @M's courage and love\\nwith the power the dragon holds,\\nand you will surely defeat Gheel.",
+   "new": "@M, your courage and love plus\\nthe dragon's power will surely\\nlet you defeat Gheel.",
+   "round": 1
+  },
+  "u_f08174e28ba3": {
+   "old": "Th-this is... this is terrible.\\nThese are the symptoms of the illness\\nunique to dragons, handed down since ancient times.",
+   "new": "Th-this is... awful.\\nIt's a dragon-only illness\\npassed down since long ago.",
+   "round": 2
+  },
+  "u_d0f1deff5c76": {
+   "old": "Oh, that must have been hard.\\nWell done getting the Drashin Herb...\\nNow the dragon will be saved.",
+   "new": "Oh, that must've been rough.\\nYou got the Drashin Herb...\\nNow the dragon is safe.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

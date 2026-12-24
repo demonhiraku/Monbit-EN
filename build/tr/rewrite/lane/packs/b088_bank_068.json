@@ -1,0 +1,153 @@
+{
+ "batch_id": "b088_bank_068",
+ "scene": "bank_068",
+ "prev": [
+  {
+   "unit_id": "u_7c52b3547dfb",
+   "jp": "そのオーラが 影の力を集め\\n 輝きを増した時 いつでも\\n 影の戦士を 呼びだせます"
+  },
+  {
+   "unit_id": "u_c83626c2bd80",
+   "jp": "どうぞ こののちの戦いには\\n 影の戦士を お役立てくだされ\\n 私めも…"
+  }
+ ],
+ "next": [],
+ "names": "邪帝ギール = Gheel; 影の戦士 = Shadow; デタスカ = Detaska (short: Detask); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_3324fd92a925",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "この先{1A}お伴できればよいのですが\\n{1A}これ迄の力が{1A}せいいっぱい…\\n{1A}足手まといとなるだけでしょう",
+   "jp_show": "この先 お伴できればよいのですが\\n これ迄の力が せいいっぱい…\\n 足手まといとなるだけでしょう",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_19c767fa61da",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "くれぐれも{1A}ゆだんはきんもつ{1B}\\n{1A}りっぱなドラゴンを{1A}育てあげ\\n{1A}更に{1A}力をつけなされよ{1B}",
+   "jp_show": "くれぐれも ゆだんはきんもつ \\n りっぱなドラゴンを 育てあげ\\n 更に 力をつけなされよ",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_d6b1477144e6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "この地は{1A}古よりモンビット族が\\n{1A}世界の平和を祈りし{1A}祭だ",
+   "jp_show": "この地は 古よりモンビット族が\\n 世界の平和を祈りし 祭だ",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_c8c910fc2298",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "あなたさまの{1A}ご武運と\\n{1A}世界に一日も早く{1A}平和のくるよう\\n{1A}祈りつづけることにいたします",
+   "jp_show": "あなたさまの ご武運と\\n 世界に一日も早く 平和のくるよう\\n 祈りつづけることにいたします",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_887d929af21d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=65;lines<=3",
+   "jp": "さあ{1B}{1A}行きなされ{1B}{1A}大神官どの{1B}\\n{1A}皆{1A}あなたさまを待ち望んでいます\\n{1A}世界に平和を{1A}とり戻せるのは…",
+   "jp_show": "さあ 行きなされ 大神官どの \\n 皆 あなたさまを待ち望んでいます\\n 世界に平和を とり戻せるのは…",
+   "legacy_len": 95
+  },
+  {
+   "unit_id": "u_1a8202e8a6d6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "邪帝ギールを{1A}打ち倒せるのは\\n{1A}大神官のもつ勇気と知恵{1A}そして\\n{1A}ドラゴンの力です",
+   "jp_show": "邪帝ギールを 打ち倒せるのは\\n 大神官のもつ勇気と知恵 そして\\n ドラゴンの力です",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_928c2d80fcf4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "平和とは{1A}かけがえのないもの\\n{1A}どうか必ず{1A}あなたさまの手で\\n{1A}平和な世界を復活させてください{1B}",
+   "jp_show": "平和とは かけがえのないもの\\n どうか必ず あなたさまの手で\\n 平和な世界を復活させてください",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_f56824d7560f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=5;lines<=1",
+   "jp": "デタスカ{1B}",
+   "jp_show": "デタスカ",
+   "legacy_len": 5
+  },
+  {
+   "unit_id": "u_616b51d7a086",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠ＭのＨＰが\\n回復した",
+   "jp_show": "@MのＨＰが\\n回復した",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_04f7661fae23",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠ＱのＨＰが\\n回復した",
+   "jp_show": "@QのＨＰが\\n回復した",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_6b3c1e96a61d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠ＤのＨＰが\\n回復した",
+   "jp_show": "@DのＨＰが\\n回復した",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_dc03170f1c88",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=223",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n平和こそ{1A}世の民の{1A}よろこびなり\\n平和を守ることこそ\\n我ら{1A}モンビットの{1A}つとめなり{1B}\\n平和を{1A}おびやかす者あらば\\n我らが{1A}神より{1A}さずかりし\\n偉大なる友{1A}ドラゴンの力を借りよ\\n大神官の能力と{1A}ドラゴンの力\\nそして{1A}人々の平和を望む祈りあらば\\n邪悪なるものを{1A}打ち滅ぼさん{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n平和こそ 世の民の よろこびなり\\n平和を守ることこそ\\n我ら モンビットの つとめなり \\n平和を おびやかす者あらば\\n我らが 神より さずかりし\\n偉大なる友 ドラゴンの力を借りよ\\n大神官の能力と ドラゴンの力\\nそして 人々の平和を望む祈りあらば\\n邪悪なるものを 打ち滅ぼさん",
+   "legacy_len": 348
+  },
+  {
+   "unit_id": "u_0c4c6fc14aa9",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=178",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nドラゴン{1A}·13·種の印にて光を受ける時\\n水竜となりて{1A}大海を渡らん{1B}\\n我らも{1A}大海を行くこと{1A}易し{1B}\\n邪悪の芽は{1A}海洋にもあるを知るべし\\nモンビットの民は{1A}海洋をも始め\\n安全をはかることも{1A}つとめなり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nドラゴン [13]種の印にて光を受ける時\\n水竜となりて 大海を渡らん \\n我らも 大海を行くこと 易し \\n邪悪の芽は 海洋にもあるを知るべし\\nモンビットの民は 海洋をも始め\\n安全をはかることも つとめなり",
+   "legacy_len": 280
+  },
+  {
+   "unit_id": "u_27fbe33319e3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=187",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nモンビットの神は{1A}邪悪を封ずるため\\n·15·つの神器を{1A}この世に与え給う\\n選ばれし大神官ならば{1A}探せよう…\\n世界に封印されし{1A}·15·つの神器を{1B}\\nそれを備えし時こそ{1A}真の大神官なり\\n神なる力をもちて{1A}邪悪を滅ぼせん",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nモンビットの神は 邪悪を封ずるため\\n[15]つの神器を この世に与え給う\\n選ばれし大神官ならば 探せよう…\\n世界に封印されし [15]つの神器を \\nそれを備えし時こそ 真の大神官なり\\n神なる力をもちて 邪悪を滅ぼせん",
+   "legacy_len": 320
+  },
+  {
+   "unit_id": "u_d0b0b2ff81b1",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "＠·11·は\\n攻撃を{1A}ふうじられた{1B}",
+   "jp_show": "@[11]は\\n攻撃を ふうじられた",
+   "legacy_len": 30
+  }
+ ]
+}

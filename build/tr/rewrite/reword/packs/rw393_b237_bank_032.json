@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw393_b237_bank_032",
+ "source_batch": "b237_bank_032",
+ "scene": "bank_032",
+ "names": "(none)",
+ "fingerprint": "b0d6c568c42845f4",
+ "rows": [
+  {
+   "unit_id": "u_162e827e5e94",
+   "class": "markerless-plain",
+   "jp": "だが{1A}世界の人々は{1A}いつか\\nいつの日にか{1A}邪悪の魔族を倒し\\n平和の時を{1A}とり戻してくれる",
+   "jp_show": "だが 世界の人々は いつか\\nいつの日にか 邪悪の魔族を倒し\\n平和の時を とり戻してくれる",
+   "old_en": "But the people of the world believed that someday,\\none day, they would defeat the evil demons\\nand win back a time of peace.",
+   "constraints": "max_slot=58",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "78",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58"
+   }
+  },
+  {
+   "unit_id": "u_32621349fd0e",
+   "class": "markerless-plain",
+   "jp": "大いなる人が{1A}現れることを信じ\\n希望の灯を{1A}失うことは無かった\\nそして{1A}今…",
+   "jp_show": "大いなる人が 現れることを信じ\\n希望の灯を 失うことは無かった\\nそして 今…",
+   "old_en": "Believing a great person would appear,\\nthey never lost the light of hope.\\nAnd now...",
+   "constraints": "max_slot=49",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "55",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49"
+   }
+  },
+  {
+   "unit_id": "u_ea9c33cd698e",
+   "class": "markerless-plain",
+   "jp": "タ·18·ダ·19·ダ{1A}ダ",
+   "jp_show": "タ[18]ダ[19]ダ ダ",
+   "old_en": "Ta[18]da[19]da da",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "10",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "84",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "batch_id": "r033_b033_bank_030",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; 父の手紙 = Father's Letter (short: Dad Note); トコス = Tokos; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_860951600203",
+   "class": "dialogue",
+   "jp": "んモーッ{1B}",
+   "jp_show": "んモーッ",
+   "en": "Mmph"
+  },
+  {
+   "unit_id": "u_8ec1a04587e6",
+   "class": "dialogue",
+   "jp": "わあ{1B}{1A}お姉ちゃん\\n{1A}もしかして{1A}モンビットさん？\\n{1A}お耳が{1A}すてきなのねー{1B}",
+   "jp_show": "わあ お姉ちゃん\\n もしかして モンビットさん？\\n お耳が すてきなのねー",
+   "en": "Wow, big sister!\\n Are you a Monbit?\\n Your ears are so lovely!"
+  },
+  {
+   "unit_id": "u_d935b8962c58",
+   "class": "dialogue",
+   "jp": "お兄ちゃんは{1A}＠Ｍさんね\\n{1A}ドラゴンと{1A}お友達なんでしょ？\\n{1A}すごいなー{1B}",
+   "jp_show": "お兄ちゃんは @Mさんね\\n ドラゴンと お友達なんでしょ？\\n すごいなー",
+   "en": "Big Bro's @M, right?\\nThe dragon's your pal, right?\\nWow!"
+  },
+  {
+   "unit_id": "u_5e77e4d2c3bc",
+   "class": "dialogue",
+   "jp": "村のお外には{1A}化け物がいるから\\n{1A}長老様の{1A}お許しが無いと\\n{1A}出られないのよ{1A}お兄ちゃん{1B}",
+   "jp_show": "村のお外には 化け物がいるから\\n 長老様の お許しが無いと\\n 出られないのよ お兄ちゃん",
+   "en": "Monsters are beyond the village.\\nUnless the elder agrees\\nyou can't go, big brother"
+  },
+  {
+   "unit_id": "u_c36cef2523c6",
+   "class": "dialogue",
+   "jp": "あーん{1B}{1A}あーん{1B}{1A}あーん{1B}\\n{1A}まっくらになっちゃって{1A}恐いよー\\n{1A}あーん{1B}{1A}ちびっちゃったのよー",
+   "jp_show": "あーん あーん あーん \\n まっくらになっちゃって 恐いよー\\n あーん ちびっちゃったのよー",
+   "en": "Waaah, waaah, waaah!\\n It's so dark and scary!\\n Waaah, I peed myself!"
+  },
+  {
+   "unit_id": "u_7488d75e47f0",
+   "class": "dialogue",
+   "jp": "おっ{1A}あなたですな\\n{1A}トコスの村を{1A}救ったというのは\\n{1A}いやー{1A}やりますな{1B}",
+   "jp_show": "おっ あなたですな\\n トコスの村を 救ったというのは\\n いやー やりますな",
+   "en": "Oh, so you're the one\\n who saved Tokos village!\\n Well, you sure know how to do it!"
+  },
+  {
+   "unit_id": "u_10a8c93fc378",
+   "class": "dialogue",
+   "jp": "東に行くと{1A}トコスの村だよ\\n{1A}でも{1A}あの村は{1A}流砂で\\n{1A}ひどいことになっているらしいぞ{1B}",
+   "jp_show": "東に行くと トコスの村だよ\\n でも あの村は 流砂で\\n ひどいことになっているらしいぞ",
+   "en": "Go east to Tokos village.\\n But I hear quicksand has\\n badly wrecked that village."
+  },
+  {
+   "unit_id": "u_529840030cef",
+   "class": "markerless-plain",
+   "jp": "突然{1A}光あふれる世界が\\n闇の世界へ…",
+   "jp_show": "突然 光あふれる世界が\\n闇の世界へ…",
+   "en": "Light floods the world,\\nthen darkness..."
+  },
+  {
+   "unit_id": "u_7683601c50b1",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\nモンビットの印を使った",
+   "jp_show": "@[10]は\\nモンビットの印を使った",
+   "en": "@[10] used the Monbit seal."
+  },
+  {
+   "unit_id": "u_b264f87f2e84",
+   "class": "dialogue",
+   "jp": "おいらの友達の{1A}＠Ｍは\\n{1A}モンビット族の大神官なんだぜ{1B}\\n{1A}ギールを倒しに{1A}出かけたんだ",
+   "jp_show": "おいらの友達の @Mは\\n モンビット族の大神官なんだぜ \\n ギールを倒しに 出かけたんだ",
+   "en": "My friend @M is the Great Priest\\n of the Monbit tribe, you know.\\n He set out to defeat Gheel."
+  },
+  {
+   "unit_id": "u_fff7181108a5",
+   "class": "dialogue",
+   "jp": "そっかあ{1A}＠Ｍは\\n{1A}モンビット族の大神官だったのかー\\n{1A}絶対{1A}ギールを倒してくれよ{1B}",
+   "jp_show": "そっかあ @Mは\\n モンビット族の大神官だったのかー\\n 絶対 ギールを倒してくれよ",
+   "en": "So @M was\\n the Monbit tribe's Great Priest!\\n You must defeat Gheel for sure!"
+  },
+  {
+   "unit_id": "u_7d69afcd8aad",
+   "class": "dialogue",
+   "jp": "東のトコスの村から先じゃ\\n{1A}アリの化け物が{1A}流砂をおこして\\n{1A}旅人の{1A}邪魔をしているそうだぜ",
+   "jp_show": "東のトコスの村から先じゃ\\n アリの化け物が 流砂をおこして\\n 旅人の 邪魔をしているそうだぜ",
+   "en": "Beyond Tokos village to the east,\\n ant monsters are said to stir up quicksand\\n and get in travelers' way."
+  },
+  {
+   "unit_id": "u_50b814b3c565",
+   "class": "dialogue",
+   "jp": "世界を{1A}ひどい目にあわしてるのは\\n{1A}邪帝ギールと{1A}·15·人の邪王なんだ\\n{1A}うーん…{1A}恐しい奴らだぜ{1B}",
+   "jp_show": "世界を ひどい目にあわしてるのは\\n 邪帝ギールと [15]人の邪王なんだ\\n うーん… 恐しい奴らだぜ",
+   "en": "Evil Emperor Gheel and [15] Evil Kings\\n are the ones hurting the world.\\n Hmm... scary guys."
+  },
+  {
+   "unit_id": "u_f11824c7eb0b",
+   "class": "dialogue",
+   "jp": "ぼく{1A}大きくなったら\\n{1A}戦士になって{1A}邪帝ギールを\\n{1A}やっつけてやるんだ{1B}",
+   "jp_show": "ぼく 大きくなったら\\n 戦士になって 邪帝ギールを\\n やっつけてやるんだ",
+   "en": "When I'm grown, I'll be a warrior\\n and beat the Evil Emperor Gheel!"
+  },
+  {
+   "unit_id": "u_e0813c76fd00",
+   "class": "dialogue",
+   "jp": "わーん{1B}こわいよー{1B}\\n{1A}まっくらに{1A}なっちゃったよー{1B}\\n{1A}お兄ちゃん{1A}たすけてよー{1B}",
+   "jp_show": "わーん こわいよー \\n まっくらに なっちゃったよー \\n お兄ちゃん たすけてよー",
+   "en": "Waaah, I'm scared!\\n It's gone all dark!\\n Big brother, help me!"
+  },
+  {
+   "unit_id": "u_a132b45a0e45",
+   "class": "dialogue",
+   "jp": "ぼく{1A}大きくなったら\\n{1A}戦士になって{1A}にくたらしい\\n{1A}邪帝ギールを{1A}やっつけるんだ{1B}",
+   "jp_show": "ぼく 大きくなったら\\n 戦士になって にくたらしい\\n 邪帝ギールを やっつけるんだ",
+   "en": "When I grow up, I'm going to\\n become a warrior and beat\\n that hateful Evil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_ba7779744f4d",
+   "class": "dialogue",
+   "jp": "旅の途中で{1A}休みたくなったら\\n{1A}まじない師に{1A}おまじないを\\n{1A}お願いするといいわよ{1B}",
+   "jp_show": "旅の途中で 休みたくなったら\\n まじない師に おまじないを\\n お願いするといいわよ",
+   "en": "If you want to rest on your trip,\\n ask a Charm user for a Charm."
+  },
+  {
+   "unit_id": "u_e12418c61544",
+   "class": "dialogue",
+   "jp": "大陸のまわりは\\n{1A}とてもきれいな{1A}海だったの\\n{1A}それが{1A}すっかり汚れてしまって…\\n{1E}これもきっと{1A}あの邪帝ギールと\\n{1A}その邪悪の軍団の{1A}しわざだわ\\n{1A}",
+   "jp_show": "大陸のまわりは\\n とてもきれいな 海だったの\\n それが すっかり汚れてしまって…\\n{1E}これもきっと あの邪帝ギールと\\n その邪悪の軍団の しわざだわ\\n",
+   "en": "The sea around the continent\\n was so lovely.\\n Now it's all polluted...\\n{1E}This must be the work of\\n Evil Emperor Gheel and his evil army.\\n"
+  },
+  {
+   "unit_id": "u_9cea43105a06",
+   "class": "dialogue",
+   "jp": "光も戻り{1A}ユーアランドは\\n{1A}救われました{1A}でも…{1A}ギールが\\n{1A}いつまた…{1A}と思うと不安です",
+   "jp_show": "光も戻り ユーアランドは\\n 救われました でも… ギールが\\n いつまた… と思うと不安です",
+   "en": "Light is back and Yourland\\n is saved. But... I fear Gheel\\n may come again someday."
+  },
+  {
+   "unit_id": "u_6706443efae8",
+   "class": "markerless-plain",
+   "jp": "宝箱には{1A}モンビットの印が\\n入っていた",
+   "jp_show": "宝箱には モンビットの印が\\n入っていた",
+   "en": "The chest held a Monbit seal."
+  },
+  {
+   "unit_id": "u_0714e0a420fd",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\nモンビットの印を\\n手に入れた",
+   "jp_show": "@Mは\\nモンビットの印を\\n手に入れた",
+   "en": "@M got the Monbit seal."
+  },
+  {
+   "unit_id": "u_bc8216fcd03c",
+   "class": "markerless-plain",
+   "jp": "宝箱には{1A}タマゴと父の手紙が\\n入っていた{1B}\\n{1A}\\n＠Ｍは\\nタマゴと父の手紙を\\n手に入れた",
+   "jp_show": "宝箱には タマゴと父の手紙が\\n入っていた \\n \\n@Mは\\nタマゴと父の手紙を\\n手に入れた",
+   "en": "The chest held an egg and Father's Letter.\\n \\n@M got an egg and Father's Letter."
+  }
+ ]
+}

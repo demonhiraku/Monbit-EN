@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw349_b201_bank_173",
+ "source_batch": "b201_bank_173",
+ "scene": "bank_173",
+ "names": "邪帝ギール = Gheel",
+ "fingerprint": "de5cb5066d89bd63",
+ "rows": [
+  {
+   "unit_id": "u_ef724f857305",
+   "class": "dialogue",
+   "jp": "ギールを{1A}やっつければ\\n{1A}この呪いもとけて{1A}あたしたち\\n{1A}元の姿に{1A}戻れるんです{1B}",
+   "jp_show": "ギールを やっつければ\\n この呪いもとけて あたしたち\\n 元の姿に 戻れるんです",
+   "old_en": "If you defeat Gheel,\\n this curse will lift and we\\n can return to our original forms.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "54",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_a8fd58404d1f",
+   "class": "dialogue",
+   "jp": "はははははは\\n{1A}甘いわ{1A}おまえたち{1B}\\n{1A}",
+   "jp_show": "はははははは\\n 甘いわ おまえたち \\n",
+   "old_en": "Hahahahahaha!\\n You're naive, all of you!\\n",
+   "constraints": "max_slot=21;lines<=1",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "26",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "113",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b1a23eee8c45",
+   "class": "dialogue",
+   "jp": "私が{1A}そうたやすく\\n{1A}この浮遊大陸へ{1A}入れるとでも\\n{1A}思うてかっ{1B}{1B}",
+   "jp_show": "私が そうたやすく\\n この浮遊大陸へ 入れるとでも\\n 思うてかっ",
+   "old_en": "Do you think I would let you\\n enter this floating continent\\n so easily?",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "46",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  }
+ ]
+}

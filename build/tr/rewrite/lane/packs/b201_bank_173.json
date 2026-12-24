@@ -1,0 +1,216 @@
+{
+ "batch_id": "b201_bank_173",
+ "scene": "bank_173",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_912802f4b3f7",
+   "jp": "にしても 岩の下じきにならぬとは\\n 運のよい 奴めらよのう\\n ふふふふ…"
+  },
+  {
+   "unit_id": "u_0663b11741e9",
+   "jp": "そこの岩を どけぬ限り\\n わしの元へは 来れまいが？\\n"
+  }
+ ],
+ "names": "邪帝ギール = Gheel",
+ "rows": [
+  {
+   "unit_id": "u_fc4d548e3b95",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "きゃっ{1B}{1A}びっくりしたぁ\\n{1A}もうちょっとで\\n{1A}踏んづけられちゃうとこよ{1B}",
+   "jp_show": "きゃっ びっくりしたぁ\\n もうちょっとで\\n 踏んづけられちゃうとこよ",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_6ec59047dc75",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=84;lines<=1",
+   "jp": "浮遊城には{1A}約束どおり\\n{1A}あたしたちで{1A}穴を開けたわ{1B}\\n{1A}\\n{1E}城の穴から{1A}忍び込んで\\n{1A}きっと{1A}あの憎い{1A}ギールを\\n{1A}やっつけて{1A}くださいね{1B}{1B}",
+   "jp_show": "浮遊城には 約束どおり\\n あたしたちで 穴を開けたわ \\n \\n{1E}城の穴から 忍び込んで\\n きっと あの憎い ギールを\\n やっつけて くださいね",
+   "legacy_len": 134
+  },
+  {
+   "unit_id": "u_fb60430c418b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "おっとっと{1B}\\n{1A}気をつけとくれよ\\n{1A}\\n{1E}虫メガネを{1A}持っているなら\\n{1A}そこで{1A}のぞいて\\n{1A}見とくれよ{1B}",
+   "jp_show": "おっとっと \\n 気をつけとくれよ\\n \\n{1E}虫メガネを 持っているなら\\n そこで のぞいて\\n 見とくれよ",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_a16a2d3656d1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠Ｓは\\n＠·11·を{1A}使った",
+   "jp_show": "@Sは\\n@[11]を 使った",
+   "legacy_len": 18
+  },
+  {
+   "unit_id": "u_954a30061e79",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "おれたち{1A}邪帝ギールの呪いで\\n{1A}小さくされちまったんだ\\n{1A}ひどい奴だよ{1A}あのギールは…",
+   "jp_show": "おれたち 邪帝ギールの呪いで\\n 小さくされちまったんだ\\n ひどい奴だよ あのギールは…",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_1637c31bfd91",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "そういえば{1A}ギールの奴\\n{1A}いつになく{1A}あわてて\\n{1A}帰ってきたが…",
+   "jp_show": "そういえば ギールの奴\\n いつになく あわてて\\n 帰ってきたが…",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_85263d7de105",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "そうか{1B}{1A}あんた方\\n{1A}ギールと{1A}戦ったんだね{1B}\\n{1A}そいつは{1A}すごいぜっ{1B}{1B}",
+   "jp_show": "そうか あんた方\\n ギールと 戦ったんだね \\n そいつは すごいぜっ",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_5005e9c610d6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "まあ{1B}{1A}じゃ…じゃあ\\n{1A}あのギールを{1A}倒せるかも…？\\n{1A}あたしたち{1A}助かるのね{1B}？",
+   "jp_show": "まあ じゃ…じゃあ\\n あのギールを 倒せるかも…？\\n あたしたち 助かるのね ？",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_98246f723e51",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "でも…{1A}浮遊城の扉は{1A}固く\\n{1A}閉じられて{1A}とても入ることは…\\n{1A}そ{1A}そうだわ{1B}",
+   "jp_show": "でも… 浮遊城の扉は 固く\\n 閉じられて とても入ることは…\\n そ そうだわ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_84f20a7dc129",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "あたしたち{1A}みんなで{1A}あなたが\\n{1A}お城に{1A}忍び込めるように\\n{1A}穴を{1A}開けて来ましょう{1B}",
+   "jp_show": "あたしたち みんなで あなたが\\n お城に 忍び込めるように\\n 穴を 開けて来ましょう",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_316c1375034c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=1",
+   "jp": "こういう時{1A}小さいと\\n{1A}見つからないで\\n{1A}便利だわよ{1B}",
+   "jp_show": "こういう時 小さいと\\n 見つからないで\\n 便利だわよ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_a69855111077",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "では{1A}さっそく…\\n{1A}さあ{1A}みんなーっ{1B}\\n{1A}お城に{1A}穴を開けに行くのよー{1B}{1B}",
+   "jp_show": "では さっそく…\\n さあ みんなーっ \\n お城に 穴を開けに行くのよー",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_a68dabbeecbc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "おーい{1B}{1A}おーい{1B}\\n{1A}ぼくたちですよーっ{1B}\\n{1A}踏んづけないで{1A}くださいね",
+   "jp_show": "おーい おーい \\n ぼくたちですよーっ \\n 踏んづけないで くださいね",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_b4fe48c2cb36",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=161;lines<=1",
+   "jp": "下界へ{1A}行かれるんでしょ{1B}？\\n{1A}だったら{1A}光のエレベーターを\\n{1A}お使いください\\n{1E}ぼくたちが{1A}くずれた岩を\\n{1A}かたづけて{1A}おきましたからね{1B}\\n{1A}早く{1A}ギールを追ってください{1B}\\n{1E}＠·10·さんなら{1A}きっと\\n{1A}ぼくたちを{1A}元の姿に\\n{1A}戻してくれると{1A}期待してます{1B}\\n{1E}頑張って{1A}くださいね{1B}\\n{1A}\\n{1A}",
+   "jp_show": "下界へ 行かれるんでしょ ？\\n だったら 光のエレベーターを\\n お使いください\\n{1E}ぼくたちが くずれた岩を\\n かたづけて おきましたからね \\n 早く ギールを追ってください \\n{1E}@[10]さんなら きっと\\n ぼくたちを 元の姿に\\n 戻してくれると 期待してます \\n{1E}頑張って くださいね \\n \\n",
+   "legacy_len": 258
+  },
+  {
+   "unit_id": "u_61783a4b6e8d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "おーい{1B}{1A}おーい{1B}\\n{1A}気をつけてくれー\\n{1A}踏んづけないでくれよぉ{1B}",
+   "jp_show": "おーい おーい \\n 気をつけてくれー\\n 踏んづけないでくれよぉ",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_49427e233884",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "ぼくたち{1A}足元にいるんだぜ\\n{1A}虫メガネがあるなら{1A}そこで\\n{1A}よく見て{1A}おくれよぉ{1B}",
+   "jp_show": "ぼくたち 足元にいるんだぜ\\n 虫メガネがあるなら そこで\\n よく見て おくれよぉ",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_e116a4f35324",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "やあ{1B}{1A}見つけてもらえましたね{1B}\\n{1A}ぼくら{1A}ギールのために{1A}こんなに\\n{1A}小さくされちまったんです",
+   "jp_show": "やあ 見つけてもらえましたね \\n ぼくら ギールのために こんなに\\n 小さくされちまったんです",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_c0b5d92aa207",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "くそおぅ…{1A}くやしいなぁ{1B}\\n{1A}ギールの奴に\\n{1A}浮遊城を{1A}占領されるなんて…",
+   "jp_show": "くそおぅ… くやしいなぁ \\n ギールの奴に\\n 浮遊城を 占領されるなんて…",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_b94fb7c73060",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "お願いです{1B}\\n{1A}あたしたちを{1A}助けてください{1B}\\n{1A}ギールは{1A}浮遊城にいます",
+   "jp_show": "お願いです \\n あたしたちを 助けてください \\n ギールは 浮遊城にいます",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_ef724f857305",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "ギールを{1A}やっつければ\\n{1A}この呪いもとけて{1A}あたしたち\\n{1A}元の姿に{1A}戻れるんです{1B}",
+   "jp_show": "ギールを やっつければ\\n この呪いもとけて あたしたち\\n 元の姿に 戻れるんです",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_a8fd58404d1f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=1",
+   "jp": "はははははは\\n{1A}甘いわ{1A}おまえたち{1B}\\n{1A}",
+   "jp_show": "はははははは\\n 甘いわ おまえたち \\n",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_b1a23eee8c45",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "私が{1A}そうたやすく\\n{1A}この浮遊大陸へ{1A}入れるとでも\\n{1A}思うてかっ{1B}{1B}",
+   "jp_show": "私が そうたやすく\\n この浮遊大陸へ 入れるとでも\\n 思うてかっ",
+   "legacy_len": 61
+  }
+ ]
+}

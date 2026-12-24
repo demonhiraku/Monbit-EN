@@ -1,0 +1,225 @@
+{
+ "batch_id": "b042_bank_034",
+ "scene": "bank_034",
+ "prev": [
+  {
+   "unit_id": "u_b314bad24156",
+   "jp": "ちっきしょう \\n モンビット族とドラゴンが\\n いてくれたらなあ…\\n{1E}そしたら あんな邪王エローに\\n 町を 壊されなくたって…\\n ねっ 君もそう思うだろ？"
+  },
+  {
+   "unit_id": "u_12c96caca418",
+   "jp": "世界にはな まだたくさんの人がな\\n 邪帝ギールのためにな\\n 苦しんで おるのじゃろうな"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_f7cd5faedab8",
+   "jp": "いらっしゃい \\n うちは武器屋だよ\\n どんな用事かね？"
+  },
+  {
+   "unit_id": "u_5620b8d40a17",
+   "jp": "何をみたいのかね？\\n \\n <00?>"
+  }
+ ],
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 光のつゆ草 = Dewgrass; ドーラの実 = Dora Fruit (short: DoraFruit); フープの輪 = Hoop Ring; 皮の鎧 = Leather Armor (short: HideML); 皮の兜 = Leather Helm (short: HideHL); 皮の盾 = Leather Shield (short: HideSH); ミルク = Milk; ププ = Pupu; 石像 = Stone Idol (short: Idol); マール = Marl; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_de0d7ce5cee3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "光の戻った{1A}今こそな\\n{1A}暗闇の邪王エローをな\\n{1A}倒すことが{1A}できるやも知れん{1B}",
+   "jp_show": "光の戻った 今こそな\\n 暗闇の邪王エローをな\\n 倒すことが できるやも知れん",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_802f50f239b5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=102;lines<=1",
+   "jp": "そうですじゃ{1B}\\n{1A}マールの村の{1A}さらに先のな\\n{1A}ハスの池の{1A}岸辺に咲く花こそ…\\n{1E}あの{1A}光のつゆ草の花が{1A}放つ\\n{1A}恵みの光こそが{1A}きっとな\\n{1A}エローをな{1A}倒せるやも知れん{1B}",
+   "jp_show": "そうですじゃ \\n マールの村の さらに先のな\\n ハスの池の 岸辺に咲く花こそ…\\n{1E}あの 光のつゆ草の花が 放つ\\n 恵みの光こそが きっとな\\n エローをな 倒せるやも知れん",
+   "legacy_len": 162
+  },
+  {
+   "unit_id": "u_375a28b58f09",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "ねっね{1A}見て{1A}見て{1B}\\n{1A}私のペットのププよ{1B}\\n{1A}かわいいでしょっ{1B}",
+   "jp_show": "ねっね 見て 見て \\n 私のペットのププよ \\n かわいいでしょっ",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_0035a0765f1b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=1",
+   "jp": "うちの牛のミルクは{1A}世界一{1B}",
+   "jp_show": "うちの牛のミルクは 世界一",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_143ed05c7dcb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "邪王エローが{1A}倒れたせいか\\n{1A}邪悪の者どもも\\n{1A}だいぶ{1A}おとなしくなったようだ",
+   "jp_show": "邪王エローが 倒れたせいか\\n 邪悪の者どもも\\n だいぶ おとなしくなったようだ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_f2ad05c6903a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "このユーアランドの国へ\\n{1A}攻めて来たのは{1A}邪王エローと\\n{1A}いう奴らしいな{1B}",
+   "jp_show": "このユーアランドの国へ\\n 攻めて来たのは 邪王エローと\\n いう奴らしいな",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_d8966d164c0a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "ぼくね{1A}お兄ちゃんのこと\\n{1A}日記に{1A}書いたんだよ{1B}{1A}すごいな\\n{1A}お兄ちゃんは{1A}勇者だよね{1B}",
+   "jp_show": "ぼくね お兄ちゃんのこと\\n 日記に 書いたんだよ すごいな\\n お兄ちゃんは 勇者だよね",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_5d6a5eb3ea16",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "ぼくね{1A}日記をつけてんだよ{1B}\\n{1A}今{1A}光が戻って{1A}町も{1A}にぎやかに\\n{1A}なったって{1A}書いたとこさ",
+   "jp_show": "ぼくね 日記をつけてんだよ \\n 今 光が戻って 町も にぎやかに\\n なったって 書いたとこさ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_0a793d77008b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=61;lines<=3",
+   "jp": "世界中の人々を{1A}苦しめているのは\\n{1A}邪帝ギールっていう悪者でしょ？\\n{1A}恐くて{1A}お外に出られないの",
+   "jp_show": "世界中の人々を 苦しめているのは\\n 邪帝ギールっていう悪者でしょ？\\n 恐くて お外に出られないの",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_71e46d09a815",
+   "class": "dialogue",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=71;lines<=3",
+   "jp": "世界の国々には{1A}その国の守り神の\\n{1A}石像が一体ずつ{1A}安置されてます\\n{1A}この国の石像は{1A}光の守り神様よ{1B}",
+   "jp_show": "世界の国々には その国の守り神の\\n 石像が一体ずつ 安置されてます\\n この国の石像は 光の守り神様よ",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_4c420cd2ad6c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "うちのおじいちゃんはね\\n{1A}町いちばんの{1A}もの知りなのよ\\n{1A}今{1A}釣りをしに{1A}行ってるわ{1B}",
+   "jp_show": "うちのおじいちゃんはね\\n 町いちばんの もの知りなのよ\\n 今 釣りをしに 行ってるわ",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_fe15789c3bf1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "どーでい{1B}{1A}この町は{1B}\\n{1A}わしが{1A}設計したんだぜ{1B}\\n{1A}ときどき{1A}遊びに来てくんな{1B}",
+   "jp_show": "どーでい この町は \\n わしが 設計したんだぜ \\n ときどき 遊びに来てくんな",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_b4ff9c571e9d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=26;lines<=3",
+   "jp": "たまには{1A}遊びにおいで\\n{1A}何にもないけどのう\\n{1A}",
+   "jp_show": "たまには 遊びにおいで\\n 何にもないけどのう\\n",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_4ae097c43667",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "おや？{1A}また来たのかい\\n{1A}うれしいねえ{1B}{1A}あんたぐらいさ\\n{1A}この島へ{1A}遊びに来てくれるのは",
+   "jp_show": "おや？ また来たのかい\\n うれしいねえ あんたぐらいさ\\n この島へ 遊びに来てくれるのは",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_e28bab6beeea",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "おや？{1A}よく島へ渡れたねえ\\n{1A}人と話すのは{1A}久しぶりじゃて\\n{1A}ホレ{1B}{1A}ドーラの実をやろう{1B}",
+   "jp_show": "おや？ よく島へ渡れたねえ\\n 人と話すのは 久しぶりじゃて\\n ホレ ドーラの実をやろう",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_44a3b3e3d108",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=32",
+   "jp": "＠·10·が\\n＠·11·を受け取り\\n＠·12·の道具袋に入れた",
+   "jp_show": "@[10]が\\n@[11]を受け取り\\n@[12]の道具袋に入れた",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_02670108c7c8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=20;lines<=1",
+   "jp": "また{1A}来なさい\\n{1A}とっといてやるでの{1B}",
+   "jp_show": "また 来なさい\\n とっといてやるでの",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_899c5f2d65f7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは防具屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちは防具屋だよ\\n どんな用事かね？",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_4e7b123fbb0f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "皮の兜（かわのかぶと）\\n装備すると{1A}防御力が\\n·16·ポイントあがる",
+   "jp_show": "皮の兜（かわのかぶと）\\n装備すると 防御力が\\n[16]ポイントあがる",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_fdc7ba7c4073",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "皮の鎧（かわのよろい）\\n装備すると{1A}防御力が\\n·12··10·ポイントあがる",
+   "jp_show": "皮の鎧（かわのよろい）\\n装備すると 防御力が\\n[12][10]ポイントあがる",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_29d51ebcdcdb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=39",
+   "jp": "皮の盾（かわのたて）\\n装備すると{1A}防御力が\\n·19·ポイントあがる",
+   "jp_show": "皮の盾（かわのたて）\\n装備すると 防御力が\\n[19]ポイントあがる",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_b9868a2507e6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=53",
+   "jp": "フープの輪（ふーぷのわ）\\n行ったことのある{1A}村や町へ\\n瞬時に移動できる{1A}魔法の輪",
+   "jp_show": "フープの輪（ふーぷのわ）\\n行ったことのある 村や町へ\\n瞬時に移動できる 魔法の輪",
+   "legacy_len": 68
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw039_b025_bank_019",
+ "fingerprint": "613edc24f8be5f96",
+ "units": {
+  "u_0ce390175026": {
+   "old": "@[10] \\nstarted to move.",
+   "new": "@[10] \\nbegan moving.",
+   "round": 1
+  },
+  "u_0790b1a48994": {
+   "old": "A wall of light \\nappeared on @[11].",
+   "new": "A light wall rose \\nat @[11].",
+   "round": 3
+  }
+ },
+ "unfit": {}
+}

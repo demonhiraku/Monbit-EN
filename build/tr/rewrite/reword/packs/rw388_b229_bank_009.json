@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw388_b229_bank_009",
+ "source_batch": "b229_bank_009",
+ "scene": "bank_009",
+ "names": "トビー = Toby",
+ "fingerprint": "db5154264be8cdbd",
+ "rows": [
+  {
+   "unit_id": "u_90029324d3df",
+   "class": "ui-string",
+   "jp": "ァπギぞぁ",
+   "jp_show": "ァπギぞぁ",
+   "old_en": "Api Gi zo a",
+   "constraints": "max_slot=6",
+   "fit": {
+    "src": "6",
+    "enc_bytes": "10",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "67",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=6"
+   }
+  },
+  {
+   "unit_id": "u_28baf6e36462",
+   "class": "ui-string",
+   "jp": "ァπノぞぁ",
+   "jp_show": "ァπノぞぁ",
+   "old_en": "Api No zo a",
+   "constraints": "max_slot=6",
+   "fit": {
+    "src": "6",
+    "enc_bytes": "9",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "70",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=6"
+   }
+  },
+  {
+   "unit_id": "u_8f25684412f6",
+   "class": "ui-string",
+   "jp": "ァπロぞぁ",
+   "jp_show": "ァπロぞぁ",
+   "old_en": "Api Ro zo a",
+   "constraints": "max_slot=6",
+   "fit": {
+    "src": "6",
+    "enc_bytes": "9",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "70",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=6"
+   }
+  }
+ ]
+}

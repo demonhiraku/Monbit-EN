@@ -1,0 +1,48 @@
+# MENU-KANA-2 inventory (s58, Hermes). Composer rows in CLUSTERS still drawing kana, with no
+# tr/menu_labels.tsv row. Scanned with menu_labels_patch.composer_rows on the EN disc (de-framed).
+# reading = page_font.known_code + the $00-$2E block learned here; {XX} = code not yet identified.
+# cells = the row length the walker returned (a row may be one cell short of its screen slot).
+ud	cells	hex	reading	note
+0x0890A2	6	1a ce c4 8d d8 20	ァほとヘり{20}	
+0x0890CC	6	09 0a 0b 0c 0d 0f	ゾダヂヅデバ	
+0x0890D6	6	10 12 13 8e 15 16	ビベボホピプ	
+0x0890E0	7	17 18 ca 96 c7 cb cd	ペポはヨぬひへ	
+0x08915D	5	ba b3 e3 b7 20	こう{E3}き{20}	stat name こうげき (attack)
+0x089168	5	26 b3 e1 ae 20	ょう{E1}{AE}{20}	stat name ぼうぎょ (defence) - row opens mid-label, re-read in context
+0x089173	5	bd 22 d4 bb 20	すばやさ{20}	stat name すばやさ (speed)
+0x08932F	1	04	ゴ	
+0x089369	8	20 57 49 53 de 20 20 20	{20}WISを{20}{20}{20}	stats screen: ASCII label + $DE; tile $15E ART IS A COLON, not を (page_font's linear table is wrong here)
+0x089377	8	20 56 49 54 de 20 20 20	{20}VITを{20}{20}{20}	stats screen: the $DE after the label draws a COLON
+0x089385	8	20 53 54 52 de 20 20 20	{20}STRを{20}{20}{20}	stats screen: the $DE after the label draws a COLON
+0x089393	8	20 41 47 49 de 20 20 20	{20}AGIを{20}{20}{20}	stats screen: the $DE after the label draws a COLON
+0x0893A1	8	20 41 54 4b de 20 20 20	{20}ATKを{20}{20}{20}	stats screen: the $DE after the label draws a COLON
+0x0893AF	8	20 44 45 46 de 20 20 20	{20}DEFを{20}{20}{20}	stats screen: the $DE after the label draws a COLON
+0x0893BD	8	20 4d 41 58 20 48 50 de	{20}MAX{20}HPを	stats screen: the $DE after the label draws a COLON
+0x0893CB	8	20 4d 41 58 20 4d 50 de	{20}MAX{20}MPを	stats screen: the $DE after the label draws a COLON
+0x0893D9	8	20 b6 e3 be dd bc de 20	{20}か{E3}せんしを{20}	class line: か?せんし + colon
+0x0893F9	5	20 45 58 de 20	{20}EXを{20}	stats screen: EX + colon
+0x08941E	2	82 89	ツノ	monster attack ツノ (horn), 2 cells
+0x089428	2	82 92	ツメ	monster attack ツメ (claw), 2 cells
+0x089432	3	bc af 2b	し{AF}{2B}	monster attack, 3 cells, two codes unidentified
+0x08943D	4	b6 d0 c2 b7	かみつき	monster attack かみつき (bite), 4 cells
+0x089449	3	14 9d 81	パンチ	monster attack パンチ (punch), 3 cells
+0x08945F	3	c5 d2 d9	なめる	monster attack なめる (lick), 3 cells
+0x08946A	3	b2 b6 b8	いかく	monster attack いかく (intimidate), 3 cells
+0x089475	3	b6 22 b3	かばう	monster attack かばう (guard), 3 cells
+0x08949E	8	20 33 da dd ba b3 e3 b7	{20}3れんこう{E3}き	attack row, 8 cells, needs reading in context
+0x0894AE	8	20 32 ea dd ba b3 e3 b7	{20}2{EA}んこう{E3}き	attack row, 8 cells, needs reading in context
+0x0894BE	8	20 33 ea dd ba b3 e3 b7	{20}3{EA}んこう{E3}き	attack row, 8 cells, needs reading in context
+0x0894EB	5	d5 b3 b7 20 05	ゆうき{20}ザ	attribute ゆうき MEASURED from tile art ($D5=ゆ $B3=う $B7=き) + a trailing code, 5 cells
+0x0894F6	5	b6 20 dd 20 05	か{20}ん{20}ザ	attribute かん MEASURED ($B6=か $DD=ん) + trailing code, 5 cells
+0x089501	5	00 6f 82 20 05	ガoツ{20}ザ	attribute row 3: JP was ガッツ, but $6F now draws OUR lowercase 'o' (tile $EF repainted) - on screen this row is broken today
+0x08950C	5	b3 20 dd 20 05	う{20}ん{20}ザ	attribute うん (luck) + trailing code, 5 cells
+0x089517	5	c1 20 b4 20 05	ち{20}え{20}ザ	attribute ちえ MEASURED ($C1=ち $B4=え) + trailing code, 5 cells
+0x089522	5	b1 20 b2 20 05	あ{20}い{20}ザ	attribute あい MEASURED ($B1=あ $B2=い) + trailing code, 5 cells
+0x089553	4	cf e6 c5 b2	ま{E6}ない	magic list row (5 cells), reading needs context
+0x089559	4	cc af b6 c2	ふ{AF}かつ	magic list ふっかつ (revive), 4 cells
+0x089583	4	31 7a 19 7d	1zース	one of five identical-looking 4-cell rows (1..5 + ース) - identify in context
+0x08958A	4	32 7a 19 7d	2zース	same series
+0x089591	4	33 7a 19 7d	3zース	same series
+0x089598	4	34 7a 19 7d	4zース	same series
+0x08959F	4	35 7a 19 7d	5zース	same series
+0x08962E	4	20 20 20 06	{20}{20}{20}ジ	blank + one code - art? verify

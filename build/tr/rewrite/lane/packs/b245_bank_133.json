@@ -1,0 +1,18 @@
+{
+ "batch_id": "b245_bank_133",
+ "scene": "bank_133",
+ "prev": [],
+ "next": [],
+ "names": "泥人形 = Mud Figure (short: MudFig)",
+ "rows": [
+  {
+   "unit_id": "u_4e8cc94cb35f",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=11",
+   "jp": "泥人形はきえた{1B}",
+   "jp_show": "泥人形はきえた",
+   "legacy_len": 17
+  }
+ ]
+}

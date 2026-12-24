@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw260_b149_bank_111",
+ "fingerprint": "388d25594200c4c9",
+ "units": {
+  "u_333958cdc2cb": {
+   "old": "It's a precious item...\\n All right, I'll sell it to you\\n for [11][10][10][10][10][10][10] gold",
+   "new": "Precious, this...\\n Okay, I'll sell it to you\\n for [11][10][10][10][10][10][10] gold",
+   "round": 1
+  },
+  "u_3ea785a16dce": {
+   "old": "@[10]\\nreceived @[11]\\nand put it in @[12]'s item bag",
+   "new": "@[10]\\nreceived @[11]\\nand stored it in @[12]'s bag",
+   "round": 1
+  },
+  "u_db2f14fe1eac": {
+   "old": "Hey, hey, you don't want it?\\n I think you might need it on your journey...\\n I'll keep it for you, so come again",
+   "new": "Hey, you don't want it?\\n You might need it on your trip...\\n I'll hold it, so come again",
+   "round": 1
+  },
+  "u_10cb7d801d84": {
+   "old": "The wonder drug for pulling out thorns, Soft Powder\\n Will you take some along for your journey?\\n",
+   "new": "Soft Powder, a thorn cure\\n Will you bring some on your trip?\\n",
+   "round": 2
+  },
+  "u_09788abe3045": {
+   "old": "Oops, sorry, traveler\\n You can't carry any more than that, can you?\\n I'll hold it for you, so come again",
+   "new": "Oops, sorry, traveler\\n You can't carry more, right?\\n I'll hold it, so come again",
+   "round": 2
+  },
+  "u_f5e63d456ee2": {
+   "old": "Well then, this is a good place to stop\\n I think I'll\\n close the shop for a bit",
+   "new": "Well, good time to stop,\\n so I'll shut shop a bit",
+   "round": 2
+  },
+  "u_0bb3629ef296": {
+   "old": "I am\\n the mayor of\\n the town of Rolook\\n{1E}Though the ice seal has been broken,\\n many people have vanished\\n It's a strange thing\\n{1E}According to one person,\\n when someone vanished,\\n they heard a scream\\n{1E}Uwaaah! I'm being sucked\\n into a jar... so they said\\n{1E}What in the world is this jar?\\n Traveler...\\n{1E}If, along your journey,\\n you should learn anything\\n about the vanished townsfolk...\\n{1E}And if you find a jar that seems\\n to be the one, all the more so,\\n won't you bring it to me?\\n{1E}I would be so glad\\n if you could just\\n keep that in mind",
+   "new": "I'm\\nthe mayor of\\nRolook town\\n{1E}The ice seal is broken, yet\\nmany people have vanished\\nIt's a strange thing\\n{1E}One person says that\\nwhen someone vanished,\\nthey heard a scream\\n{1E}Uwaaah! I'm being sucked\\ninto a jar... they said\\n{1E}What is this jar, anyway?\\nTraveler...\\n{1E}If, along your journey,\\nyou learn anything\\nabout the vanished townsfolk...\\n{1E}And if you find a jar that seems\\nto be the one, all the more so,\\nwon't you bring it to me?\\n{1E}I'd be glad\\nif you'd just\\nremember that",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

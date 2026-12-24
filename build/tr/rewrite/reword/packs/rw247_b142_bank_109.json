@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw247_b142_bank_109",
+ "source_batch": "b142_bank_109",
+ "scene": "bank_109",
+ "names": "オンアダ = Onada; 怪しい男 = ShadyGuy; ウホホ = Uhoho; ドーラの実 = Dora Fruit (short: DoraFruit); セイドン = Seidon",
+ "fingerprint": "82e1f78975947289",
+ "rows": [
+  {
+   "unit_id": "u_e2f5ec1eb67d",
+   "class": "dialogue",
+   "jp": "そこをなんとか{1A}お願いです{1B}\\n{1A}かんぬきを{1A}はずしてくださいよぉ\\n{1A}",
+   "jp_show": "そこをなんとか お願いです \\n かんぬきを はずしてくださいよぉ\\n",
+   "old_en": "Please, somehow, I'm begging you. \\n Take off the bolt, please!",
+   "constraints": "max_slot=35;lines<=1",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "41",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3d44c7dcbcaf",
+   "class": "dialogue",
+   "jp": "よ{1B}{1A}ありがてえなぁー\\n{1A}うれしくて{1A}涙が出ちゃいますぜ\\n{1A}へへへっ{1A}恩にきますよ",
+   "jp_show": "よ ありがてえなぁー\\n うれしくて 涙が出ちゃいますぜ\\n へへへっ 恩にきますよ",
+   "old_en": "Oh, I'm so grateful!\\n I'm so happy I could cry.\\n Heh heh heh, I owe you one.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "51",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3e790a934084",
+   "class": "dialogue",
+   "jp": "ほんと{1B}\\n{1A}はなっから{1A}いい人だなって\\n{1A}思ってたんすからぁー",
+   "jp_show": "ほんと \\n はなっから いい人だなって\\n 思ってたんすからぁー",
+   "old_en": "Really, \\n I knew from the start\\n you were a good person!",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "34",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1c105f9262ec",
+   "class": "dialogue",
+   "jp": "さ{1A}ひとつ{1A}たのみますぜ\\n{1A}さっさと{1A}開けてやってくださいよ\\n{1A}へへへっ{1A}うれしいねぇ…",
+   "jp_show": "さ ひとつ たのみますぜ\\n さっさと 開けてやってくださいよ\\n へへへっ うれしいねぇ…",
+   "old_en": "Now, one favor, please.\\n Hurry up and open it for me.\\n Heh heh heh, I'm so happy...",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "51",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_70bf7945be22",
+   "class": "dialogue",
+   "jp": "よ{1B}\\n{1A}いいとこへ{1A}来たもんだ{1B}\\n{1A}あっしは{1A}オンアダというもんさ",
+   "jp_show": "よ \\n いいとこへ 来たもんだ \\n あっしは オンアダというもんさ",
+   "old_en": "Oh, \\n you've come to the right place. \\n I'm the one called Onada.",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "40",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8df92cf5f7c0",
+   "class": "dialogue",
+   "jp": "弱っちまってんだよ\\n{1A}なーんも{1A}悪いこと\\n{1A}してねーんだぜ{1B}",
+   "jp_show": "弱っちまってんだよ\\n なーんも 悪いこと\\n してねーんだぜ",
+   "old_en": "I've gotten weak.\\n I haven't done\\n anything bad, you know.",
+   "constraints": "max_slot=32;lines<=1",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "39",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4aa95accce39",
+   "class": "dialogue",
+   "jp": "ほんと{1A}困っちまってよぉ\\n{1A}ごかいだって{1A}言ってんのにい…\\n{1A}",
+   "jp_show": "ほんと 困っちまってよぉ\\n ごかいだって 言ってんのにい…\\n",
+   "old_en": "Really, I'm in a fix.\\n I keep telling them it's a mistake...\\n",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "37",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f47e92ed91a8",
+   "class": "dialogue",
+   "jp": "たのみますよぉ{1A}ひとつ\\n{1A}あっしを{1A}助けてくださいな\\n{1A}ね{1B}{1A}ねっ{1B}",
+   "jp_show": "たのみますよぉ ひとつ\\n あっしを 助けてくださいな\\n ね ねっ",
+   "old_en": "Please, just one thing.\\n Help me out, please.\\n Come on, come on!",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "38",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  }
+ ]
+}

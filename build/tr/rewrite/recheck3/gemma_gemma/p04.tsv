@@ -1,0 +1,146 @@
+1	@[10] is being sealed by magic!	OK
+2	I heard that there is a treasure chest in your house. What is stored inside?	OK
+3	This is the northern shrine, man. Hey, I'll wait for you here!	OK
+4	We were told by the Elder to go and see how @M is doing.	OK
+5	That there was a spy among the villagers... We cannot afford to be complacent! @M, be careful.	OK
+6	Hey @M! Your ability called Nenpa can see inside boxes too, right?	OK
+7	Hey @M! The Elder was looking for you. Come along.	OK
+8	No! No! Outside is dangerous! You must not go out!	OK
+9	Kyaa, what happened? It has become so pitch black. Help me. I'm scared. I'm scared!	MISSING	low	Our English leaves out the repetition of 'I'm scared' (恐いわ 恐いわ).	
+10	Welcome home! Great Priest @M of the Monbit tribe! Please surely defeat Evil Emperor Gheel with @M's power!	MISSING	high	Our English leaves out the request to defeat Evil Emperor Gheel using @M's power.	Welcome home, Great Priest @M. Please defeat Evil Emperor Gheel with your power!
+11	Moo! Moo!	OK
+12	Wow! Big sister, by any chance, are you Monbit? Your ears are wonderful!	OK
+13	@[10] used Monbit's mark.	OK
+14	Wan! It's scary! It has become pitch black! Big brother, help me!	OK
+15	@M obtained Monbit's mark.	OK
+16	@M read Father's Letter.	OK
+17	Is that so? Even when you are tired again, please!	WRONG	high	Our English changes 'please' (an invitation/offer) to a command/instruction ('Come again'). It also omits 'Even when', which implies the invitation is open regardless of how tired they are.	I see. Please come by whenever you're tired.
+18	Oh, if you are of the Monbit tribe, the hot spring is free! Will you stay?	OK
+19	Oh @M, it was a great regret. Please be resurrected by my spell!	WRONG	high	Our English changes 'regret' to 'shame'. It also changes 'spell' to 'Charm'.	Oh, @M. What a tragedy. I'll revive you with my spell!
+20	@[10]...[19] You are the last star of hope. You must not yield to the evil ones. Do not lose heart and please continue your journey!	OK
+21	I am a sorcerer. For what business have you come?	OK
+22	I see. Then, please tell me.	WRONG	high	Our English changes the direction of the action: the reference is a request for information ('tell me'), while our English is an offer to provide information ('let me teach you').	I see. Then, tell me.
+23	Then again, when you have business, please come!	OK
+24	It seems there is no one who will revive [them]!	OK
+25	Whom are you going to revive?	WRONG	high	Our English changes the perspective from 'you' to 'I'. The Japanese 'どなたを' (whom) and 'のじゃな' (questioning the listener) indicates the speaker is asking the player/listener, not asking themselves.	Whom shall I revive?
+26	There does not seem to be anyone who is cursed!	OK
+27	Whose curse will [10]..[19] break?	WRONG	high	Our English changes the subject from '[10]..[19]' to 'I'.	Whose curse will [10]..[19] break?
+28	To raise the level, @[10] must continue to accumulate @[11] more experience!	OK
+29	Do you have any other business?	OK
+30	Please come again!	OK
+31	The journey will be painful, but please do your best, @M-san!	OK
+32	Which one can you buy?	WRONG	low	The reference uses 'can' (ability/possibility), while our English uses 'will' (intent). The Japanese 'moraeru' implies 'can get/buy' (potential).	Which one can you buy?
+33	Who will hold this, I wonder?	OK
+34	Is it okay that @[11] cannot equip this?	OK
+35	Then @[11]さん, please take this!	OK
+36	@[11] you have a lot of items. Please come again after selling or discarding some of them!	OK
+37	Which one will you sell to me?	OK
+38	Hmm, it is regrettable, but it cannot be helped.	OK
+39	Thank you very much!	OK
+40	Sorry, but @[10] cannot be bought!	WRONG	high	The reference says @[10] cannot be bought (passive/general), while our English says 'I' cannot buy @[10] (active/subjective).	Sorry, but @[10] can't be bought!
+41	Will you sell me anything else?	OK
+42	What do you want to see?	MISSING	low	Our English changes the subject from 'you' to 'it' and uses a more idiomatic phrasing ('What'll it be?') instead of a direct question about what the player wants to see.	What do you want to see?
+43	Vigor Moss. If used on a wounded body, it restores [12][15] points of stamina. Medicine Moss.	OK
+44	Please! Please, with the power of the Monbit, save the world!	OK
+45	@M obtained @[10] gold.	OK
+46	It is you who... no, it is you who is the last one of the Monbit tribe, the son of the Great Priest!	OK
+47	I hear that the Great Priest is the only one among the Monbit tribe who has the ability to communicate with dragons and raise them...	OK
+48	However, it seems that in the northern shrine mentioned by Lord Azes, there is something hidden.	OK
+49	You are the only irreplaceable person who will lead peace to the world, please I beg of you.	MISSING	low	Our English leaves out 'irreplaceable'.	You alone are the irreplaceable one who will bring peace to the world. Please, I beg you.
+50	@[10]! I have seen the people suffering for the sake of Evil Emperor Gheel during my travels.	OK
+51	Lord @M! At this moment, please save the people with your courage and power! Lord @M! It is @[11]. Please use it when you are injured during your travels!	OK
+52	@M received @[11]	OK
+53	I see! @M was the Great Priest of the Monbit tribe! Please definitely defeat Gheel!	OK
+54	** Warning! ! ** There is not enough capacity to save the file! Please reset once, delete unnecessary files, and then start the game.	OK
+55	Please select the file to load.	OK
+56	Please wait a moment.	OK
+57	Loaded.	OK
+58	Cannot load.	OK
+59	After that, a dark time ruled by anxiety and fear flowed.	OK
+60	Oh, Hero @M! Are you well?	OK
+61	What! You say you exterminated the ant monsters? What a courageous young man!	OK
+62	The ant monsters are said to be about to spit formic acid! It is completely impossible for us to withstand!	MISSING	low	Our English changes 'about to spit' to 'spit' (omitting the immediate action). It also changes 'impossible to withstand' to 'could never stand up to them' (changing the nuance of endurance to a general ability).	
+63	Ah, is the one you are bringing a dragon? Th-then you are... the Great Priest of the Monbit tribe! Oh, hope has emerged!	OK
+64	It is impossible to defeat the evil ones without a dragon, isn't it? But even if there were a dragon, if there were no Monbit who could control the dragon, well— Ah, it is already despair...	OK
+65	The quicksand disappeared! Thanks to that, it has become so that I can go to the town as well!	WRONG	high	Our English changes 'I' to 'we'. It also changes 'Thanks to that' to 'Thanks to you'.	The quicksand is gone. Now I can get to town!
+66	Oh, this is terrible! The house is going to be swallowed by quicksand! ! !	WRONG	high	Our English changes 'this is terrible' to 'help'. It also changes 'is going to be swallowed' (future/imminent) to 'is being swallowed' (present continuous).	Help! The house is being swallowed by quicksand!
+67	Hya! Energetic today too! Milk is delicious!	WRONG	high	Our English changes 'Energetic today too!' to 'The Milk is tasty today too.' The reference implies the character is energetic, while our English attributes the 'today too' to the taste of the milk.	Hya! Energetic today! Milk is tasty!
+68	Ugh!	WRONG	high	Our English uses 'Moo!', which is the sound a cow makes, whereas the Japanese 'んもーっ!' is an exclamation of frustration or annoyance (like 'Ugh!' or 'Geez!').	Ugh!
+69	Nmo mooo!	OK
+70	The soldier used @[11]!	OK
+71	Ah, thank you very much! I have gained energy! With this, I can return to the village!	OK
+72	However, @[10] did not have @[11].	OK
+73	Traveler! I would like to give you a reward, please come along!	WRONG	high	Our English changes 'give you a reward' to 'thank you'.	Traveler! I'd like to reward you. Please, come with me.
+74	Waaah waaah! I got scolded by my mother. She said I'm a bad child and she'll have me fed to the monster of the ant tower! What is she saying, it's scary!	WRONG	high	Our English changes 'she'll have me fed to' (passive/forced action by mother) to 'monsters will eat me' (general threat). It also changes the final question 'What is she saying' into an exclamation.	Waaah! Mom scolded me. She said she'll feed me to the Ant Tower monsters for being bad! It's so scary!
+75	Still, many people are probably meeting with terrible treatment for the sake of Gheel, aren't they!	OK
+76	You have well saved the village!	OK
+77	My master is a soldier. When he was previously wounded in battle, he was helped by a traveler. He was a brave boy with long ears, just like you!	WRONG	high	Our English uses 'husband' instead of 'master'. The reference uses 'helped by a traveler' while our English uses 'saved'.	My master is a soldier. A traveler helped him when he was wounded in battle before. He was a brave boy with long ears, just like you.
+78	Thank you very much for helping my master. My master is completely well!	WRONG	high	Our English uses 'husband' instead of 'master'. The reference uses 'saving' while the Japanese uses 'helping'. Our English adds 'again' to the end of the second sentence.	Thank you for helping my master. He's completely well!
+79	That brave boy of the journey who helped me! I hope he is traveling healthily...	OK
+80	The fact that you helped me, I will not forget for my whole life! Please be careful and go on your journey!	OK
+81	This is the @[11] that my father used in a war in the old days!	OK
+82	I would be happy if I can be of help. Please, please take it!	OK
+83	@[10] received @[11]	OK
+84	@[12] received @[11]	OK
+85	Do you have any other business?	OK
+86	Equipping Dirk increases attack power by [11][12] points.	OK
+87	Travel hat. When equipped, defense power increases by [12] points.	OK
+88	Trip Cape. When equipped, agility increases by [15] points.	OK
+89	If it is @[10], the purchase price is @[11] gold, but is that okay?	WRONG	high	Our English changes the perspective from the seller asking for permission ('is that okay?') to the buyer stating their offer ('I'll pay'). The Japanese 'いいかね' is a question seeking the other person's agreement on the price.	@[10] is @[11] gold. Is that okay?
+90	Welcome to the town of Eden!	OK
+91	Please look! We were also able to reconstruct the town together. How lively it is!	WRONG	low	Our English adds 'again' (which is not in the Japanese), while the reference uses 'also' (which is in the Japanese).	
+92	In this town, there is a pawnshop that is the only one in the world!	WRONG	high	The reference and Japanese use 'pawnshop' (あずかり屋), while our English uses 'storage shop'.	This town has the world's only pawnshop.
+93	Did you know? In this town, a shop that takes over items, a storage shop, has opened!	OK
+94	Light is the precious treasure of all the people in the whole world, and everyone is being careful so that the Stone Idol is not stolen!	WRONG	low	Our English changes 'everyone is being careful' to 'we all watch'. It also adds 'again' at the end, which is not in the Japanese. The Japanese says 'so that it is not stolen' (preventative), while our English implies a repeated action.	Light is a treasure to all the world. Everyone is watching out so the Stone Idol isn't stolen!
+95	Someone [10]..[19] the Stone Idol... Eh!? You at the shrine!? I don't know what thanks to say.	OK
+96	Yeah, you! Thanks to not looking, Yourland is peaceful! It's happy, isn't it!	WRONG	high	Our English says 'take a look' while the Japanese says 'don't look' (みてみねえ). Our English says 'Thanks to you' while the Japanese says 'Thanks to not looking'. Our English says 'Makes me happy' while the Japanese says 'It's happy' (referring to the land).	Hey, you! Thanks to you not looking, Yourland is peaceful! Happy, right?
+97	You were the one who got the Stone Idol back, right! You're strong, aren't you!	OK
+98	Listen, because holding the bowl is with the left, um, because it is the west, they say the speaking stone is on the right side.	WRONG	high	The reference says 'west' (にし), but our English says 'east'. The reference says 'on the right side', while our English says 'way off to the east on the right side'.	You know, you hold a bowl in your left hand, so because it's the west, they say the talking stone is on the right.
+99	Did Ishio set out on a journey! I wonder where he is at this time. It would be good if he is safe.	NAME	high	Our English translates '石男' as 'the Stone Man' instead of the name 'Ishio'.	Did Ishio set out on a journey? Where might he be now? I hope he's safe.
+100	The light has returned. If it is now, we might be able to find the Evolution Moss that Ishio desires! There must be such a rocky area somewhere that surely begins to shine when it hits the light!	NAME	high	Our English changes 'Ishio' to 'Stone Man'.	Now that the light is back, we may find the Evolution Moss Ishio wants. Somewhere there must be a rocky spot where it shines when the light hits it.
+101	Thanks to that, we are living in peace, but... the people of the other countries... are worried.	WRONG	high	Our English changes 'the people... are worried' (passive/state) to 'I worry' (active/subjective). The Japanese '心配だわ' is a feminine sentence ending, but the subject is implied to be the people of the other countries, not the speaker.	Thanks to you, we live in peace, but... the people of other lands... are worried.
+102	It was really good! Thanks to the light returning, I can work with peace of mind!	OK
+103	I heard from the traveling man, but they say there are talking stones! How strange.	OK
+104	I was thinking of going fishing today too—Shh! Don't interrupt me!	WRONG	low	Our English changes 'I was thinking of' (intent/thought) to 'I plan to' (definite plan). It also changes 'going fishing' to 'fish all day'.	I was thinking of fishing today—Shh! Don't disturb me.
+105	Moo moo	OK
+106	Nmoooo	OK
+107	Eh!? Are you a person of the Monbit tribe? Yay! Quickly raise the dragon and surely make it a peaceful world!!	OK
+108	Damn it! If only the Monbit and dragons were here... Then, the town wouldn't have been destroyed by that Evil King Ero... Right! You think so too, don't you?	OK
+109	Leather Helm When equipped, defense power increases by [16] points.	OK
+110	Leather Armor Equipping it Defense power [12][10] points go up	OK
+111	Leather Shield. When equipped, defense power increases by [19] points.	OK
+112	Thank you very much! Please use [it] again!	OK
+113	You currently have @[10] gold, how much shall we withdraw?	OK
+114	@[10] gold, right! Is that okay?	OK
+115	It is @[10], isn't it! Is that okay?	OK
+116	When withdrawing, I will receive [11][10] gold as a deposit fee, is that okay?	OK
+117	Ugh! Customer, I'm sorry, but that is a bit... Please use [10]..[19] again!	OK
+118	Which one shall I return?	WRONG	high	Our English uses 'we' instead of 'I'.	Which one shall I return?
+119	Who will hold this?	OK
+120	@[11] has a lot of items!	OK
+121	This is Randa's village. If you go northeast, it is Doyle's village, and if you go west from Doyle, it is Marl's village.	OK
+122	In the town of Yourland, there is the world's only pawnshop.	WRONG	high	Our English uses 'storage shop' instead of 'pawnshop'.	In Yourland town, there is the world's only pawnshop.
+123	Ah, as I thought, the world overflowing with light is how wonderful it is. Speaking of that, do you happen to know? They say there is a plant in some pond that gathers light to grow and shines with a light beyond light. That is, it is called Dewgrass! Now that the light has returned, it must be shining mysteriously by the side of the pond.	MISSING	high	Our English leaves out the final sentence: 'Now that the light has returned, it must be shining mysteriously by the side of the pond.'	Ah, a world overflowing with light is wonderful. Speaking of which, did you know? There's a plant in some pond that gathers light to grow and shines with a light beyond light. It's called Dewgrass. Now that the light has returned, it must be shining mysteriously by the pond.
+124	In the northern country of Karialand, it is said that there is a big volcano.	OK
+125	Oh! Great Priest of the Monbit tribe! People of the entire world are eagerly awaiting your power!	OK
+126	It seems that a very scary monster called Gyada has come to live in the cave to the east. If you are going to the cave, please carry the Danda Ring. From the depths of the deep cave, you can return to the surface in an instant.	WRONG	high	Our English says 'west' while the Japanese says 'east' (東).	A scary monster named Gyada seems to have moved into the cave to the east. If you go to the cave, take the Danda Ring. It can bring you back to the surface instantly from deep in the cave.
+127	Oh! Traveler, you have often come to Kabachi's village!	WRONG	high	Our English changes 'often come to' (frequency) to 'Welcome to' (greeting). It also changes 'Kabachi's village' (possession) to 'Kabachi Village' (proper noun).	Oh, traveler! You've visited Kabachi's village often!
+128	Yo, yo! Woman! On your cheek, yo, lipstick is attached, yo!	OK
+129	It is said that the Ishio who lives to the east of Eden possesses a rare thing called a Lotus Seed.	OK
+130	Kurukuku Kurukuu	WRONG	low	Our English changes the sound effect from 'Kurukuku' to 'Coo coo'.	Kurukuku Kurukuu
+131	Beyond the mountain to the south, when it hits the light, there is a rocky area that sparkles.	WRONG	high	The direction is opposite (north vs. south).	Beyond the mountain south, a rocky spot glitters in the light.
+132	I saw it, the monster holding the Stone Idol going to the cave in the east.	WRONG	high	Our English says 'west' instead of 'east'.	I saw it! A monster with the Stone Idol went to the east cave.
+133	Oh! You are honest and cute! I will give you a kiss. Chu!	OK
+134	So, you are friends with the older brother who was bringing the dragon, right!	WRONG	low	Our English uses 'boy' instead of 'older brother'.	So you're friends with the older brother who had the dragon!
+135	Before, you see, the fortune-telling old man, you see, at the ruins, "A dragon will be born!" he was saying. The fortune-telling old man often hits the mark. Therefore, I think that surely a dragon will be born and will save the world!	OK
+136	Equipping Sturdy Clothes increases defense by [11][10] points.	OK
+137	In a place past one northern mountain, there is a lotus pond, and there, Dewgrass grows.	OK
+138	Even if it is the Evil King, as long as there is even the Dewgrass, there will not be a single moment of respite!	WRONG	high	Our English replaces 'not a single moment of respite' with 'won't stand a chance'. The reference implies a lack of rest/relief, while our English implies defeat/failure.	With Dewgrass, even the Evil King won't find any respite!
+139	Prepare the Dewgrass. By that time, let us occupy the location of Koma Fortress!	WRONG	high	Our English changes 'occupy' (占っておきましょう) to 'divine' (which is not in the Japanese). The Japanese implies a collective action ('let us'), whereas our English uses 'I will'.	Prepare Dewgrass. By then, let's occupy the Koma Fortress location!
+140	Oh, you are!	OK
+141	Surely the Princess and @M will save this evil-filled world!	OK
+142	Oh @M-dono! It is you who is the savior who will save the world, savior-dono!	OK
+143	Oh @M-dono! Now that you have obtained Yua's mark, it is to stand at the Monbit ruins and give birth to a dragon! Only by making a dragon an ally, I request the Great Priest of the Monbit tribe's favor!	WRONG	high	Our English changes 'I request the Great Priest's favor' to 'can you win'. The Japanese implies the speaker is requesting the favor of the Great Priest (or is the Great Priest asking for favor), whereas our English turns it into a condition for winning. The Japanese also uses 'birth' (誕生させる) as a command/goal, while our English uses 'birth' as a direct instruction.	Oh, @M! With Yua's seal, go to the Monbit ruins and birth the dragon. Only with the dragon as an ally can you seek the Great Priest's favor!
+144	Oh, you have come! Great Priest's son @M-dono! I am just in the middle of fortune-telling.	OK
+145	Oh, you have come well! Great Priest's son @M-dono! Now, I was just occupying the location. Haha, I understand. Ero is hiding in the underground of the plateau northeast of Doyle's village. Oh! That Ero fellow has the mark of Yua that @M-dono is looking for! Climbing that plateau is difficult. I shall lend you the Tap that I keep!	OK
+146	This village is called Marl's village. Right nearby, there are Monbit's ruins.	OK

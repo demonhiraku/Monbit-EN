@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw081_b049_bank_036",
+ "source_batch": "b049_bank_036",
+ "scene": "bank_036",
+ "names": "邪王エロー = Ero; 邪帝ギール = Gheel; ダンダの輪 = Danda Ring (short: Danda); 光のつゆ草 = Dewgrass; ドイル = Doyle; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "19f38e6f8a008137",
+ "rows": [
+  {
+   "unit_id": "u_9bd5aff2b816",
+   "class": "dialogue",
+   "jp": "おお{1A}よく来られました\\n{1A}モンビットの大神官の息子どの{1B}\\n{1A}占いで{1A}来るとわかってました",
+   "jp_show": "おお よく来られました\\n モンビットの大神官の息子どの \\n 占いで 来るとわかってました",
+   "old_en": "Oh, welcome, son of the Monbit Great Priest. My divination told me you would come.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "56",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d7ae56ce65a7",
+   "class": "dialogue",
+   "jp": "このままでは{1A}全世界は\\n{1A}ギールと{1A}邪悪の軍団のために\\n{1A}滅ぼされてしまうことでしょう\\n{1E}まずは{1A}邪王エローを見つけ\\n{1A}倒さなくては{1A}なりません\\n{1A}しかし{1A}光を奪われてしまっては\\n{1E}私の占いは{1A}光を必要とするのです\\n{1A}光が{1A}光が再び世界を照らせば\\n{1A}エローの居場所を{1A}占えましょう{1B}",
+   "jp_show": "このままでは 全世界は\\n ギールと 邪悪の軍団のために\\n 滅ぼされてしまうことでしょう\\n{1E}まずは 邪王エローを見つけ\\n 倒さなくては なりません\\n しかし 光を奪われてしまっては\\n{1E}私の占いは 光を必要とするのです\\n 光が 光が再び世界を照らせば\\n エローの居場所を 占えましょう",
+   "old_en": "At this rate, the whole world will surely be destroyed by Gheel and his army of evil.\\n{1E}First, we must find Evil King Ero and defeat him. But now that the light has been stolen from us...\\n{1E}My divination requires light. If the light, if the light shines on the world once more, I will be able to divine where Ero is.",
+   "constraints": "max_slot=170;lines<=1",
+   "fit": {
+    "src": "170",
+    "enc_bytes": "204",
+    "overflow_bytes": "34",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "13",
+    "pages": "3",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=170;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0858e78f78c4",
+   "class": "dialogue",
+   "jp": "村はずれに{1A}住んでいる\\n{1A}じいちゃんは{1A}占い師なんだ\\n{1A}タップという動物も{1A}いるんだ{1B}",
+   "jp_show": "村はずれに 住んでいる\\n じいちゃんは 占い師なんだ\\n タップという動物も いるんだ",
+   "old_en": "The old man who lives at the edge of the village is a diviner. He also has an animal called a Tap.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "61",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2bd951b048e2",
+   "class": "markerless-plain",
+   "jp": "ダンダの輪（だんだのわ）\\n塔の中や{1A}洞くつの奥深くから\\n一瞬で地上へ脱出できる{1A}魔法の輪",
+   "jp_show": "ダンダの輪（だんだのわ）\\n塔の中や 洞くつの奥深くから\\n一瞬で地上へ脱出できる 魔法の輪",
+   "old_en": "Danda Ring\\nA magic ring that lets you escape to the surface in an instant from inside towers or deep in caves.",
+   "constraints": "max_slot=61",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "74",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61"
+   }
+  }
+ ]
+}

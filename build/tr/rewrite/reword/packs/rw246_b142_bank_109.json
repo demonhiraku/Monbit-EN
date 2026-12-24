@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw246_b142_bank_109",
+ "source_batch": "b142_bank_109",
+ "scene": "bank_109",
+ "names": "オンアダ = Onada; 怪しい男 = ShadyGuy; ウホホ = Uhoho; ドーラの実 = Dora Fruit (short: DoraFruit); セイドン = Seidon",
+ "fingerprint": "5c825177cfd312ca",
+ "rows": [
+  {
+   "unit_id": "u_364e17b44f19",
+   "class": "dialogue",
+   "jp": "この村から\\n{1A}ずっと東の沖には\\n{1A}セイドンの島が{1A}あります\\n{1E}その島には{1A}昔から\\n{1A}セイドンという\\n{1A}怪物が{1A}住んでるそうなのよ\\n{1E}なんでも\\n{1A}人をとって{1A}食べてしまうとか…\\n{1A}恐しいことですわね",
+   "jp_show": "この村から\\n ずっと東の沖には\\n セイドンの島が あります\\n{1E}その島には 昔から\\n セイドンという\\n 怪物が 住んでるそうなのよ\\n{1E}なんでも\\n 人をとって 食べてしまうとか…\\n 恐しいことですわね",
+   "old_en": "Far out to sea, east of this village,\\n lies Seidon's island.\\n{1E}They say a monster called Seidon\\n has lived there since long ago.\\n{1E}I hear it\\n snatches people and eats them...\\n How dreadful!",
+   "constraints": "max_slot=111;lines<=9",
+   "fit": {
+    "src": "111",
+    "enc_bytes": "117",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=111;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_6050298dd733",
+   "class": "dialogue",
+   "jp": "うれしいな{1B}\\n{1A}氷が溶けて{1A}あったかくなって\\n{1A}お外でも{1A}あそべるもん{1B}",
+   "jp_show": "うれしいな \\n 氷が溶けて あったかくなって\\n お外でも あそべるもん",
+   "old_en": "I'm so happy! \\n The ice melted and it's warm now,\\n so I can play outside too!",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "52",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bf9f9e9c0c80",
+   "class": "dialogue",
+   "jp": "セイドンの島に\\n{1A}村が{1A}ぶつかっちゃったわー\\n{1A}\\n{1E}みんな\\n{1A}あの{1A}セイドンに\\n{1A}食べられ{1A}ちゃうよー{1B}{1A}わーん{1B}",
+   "jp_show": "セイドンの島に\\n 村が ぶつかっちゃったわー\\n \\n{1E}みんな\\n あの セイドンに\\n 食べられ ちゃうよー わーん",
+   "old_en": "The village crashed right into\\n Seidon's island!\\n \\n{1E}Everyone's\\n going to get eaten\\n by that Seidon! Waaah!",
+   "constraints": "max_slot=60;lines<=1",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "70",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_59fdf5900c8d",
+   "class": "dialogue",
+   "jp": "やだわー{1B}\\n{1A}時々{1A}地震があるのよ",
+   "jp_show": "やだわー \\n 時々 地震があるのよ",
+   "old_en": "Oh, how awful! \\n There are earthquakes sometimes.",
+   "constraints": "max_slot=21;lines<=1",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "32",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_50ea85f295f0",
+   "class": "dialogue",
+   "jp": "ウホホン\\n{1A}わしゃ{1A}村長じゃ\\n{1A}\\n{1E}あなたでしたか\\n{1A}おなつかしい{1A}ですのう\\n{1A}元気でしたかいの\\n{1E}おかげで{1A}村は{1A}その後\\n{1A}何事もなく\\n{1A}皆{1A}元気に{1A}くらしとりますわい",
+   "jp_show": "ウホホン\\n わしゃ 村長じゃ\\n \\n{1E}あなたでしたか\\n おなつかしい ですのう\\n 元気でしたかいの\\n{1E}おかげで 村は その後\\n 何事もなく\\n 皆 元気に くらしとりますわい",
+   "old_en": "Uhoho! \\n I'm the village chief.\\n \\n{1E}Oh, it's you!\\n How nostalgic.\\n Have you been well?\\n{1E}Thanks to you, the village\\n has had no trouble since,\\n and everyone lives in good health.",
+   "constraints": "max_slot=96;lines<=9",
+   "fit": {
+    "src": "96",
+    "enc_bytes": "110",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=96;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_0049eee8651a",
+   "class": "dialogue",
+   "jp": "ウホホン\\n{1A}わしゃ{1A}村長じゃ\\n{1A}\\n{1E}あなたが{1A}いらしたおかげで\\n{1A}村が{1A}救われましたじゃ\\n{1A}ありがとう{1A}ございました\\n{1E}それはそうと\\n{1A}困ったことに\\n{1A}あの{1A}オンアダが{1A}逃げたんじゃ\\n{1E}怪しい男だったからの\\n{1A}もしも{1A}また{1A}村に\\n{1A}何かおきたら{1A}困るんじゃよ…\\n{1E}それこそ\\n{1A}村長としての{1A}立場がのう…\\n{1A}頭が{1A}いたいわい{1A}ウホホン{1B}",
+   "jp_show": "ウホホン\\n わしゃ 村長じゃ\\n \\n{1E}あなたが いらしたおかげで\\n 村が 救われましたじゃ\\n ありがとう ございました\\n{1E}それはそうと\\n 困ったことに\\n あの オンアダが 逃げたんじゃ\\n{1E}怪しい男だったからの\\n もしも また 村に\\n 何かおきたら 困るんじゃよ…\\n{1E}それこそ\\n 村長としての 立場がのう…\\n 頭が いたいわい ウホホン",
+   "old_en": "Uhoho! \\n I'm the village chief.\\n \\n{1E}Thanks to your coming,\\n the village was saved.\\n Thank you very much.\\n{1E}That aside,\\n the trouble is\\n that Onada has escaped.\\n{1E}He was a shady man, after all.\\n If something else happens\\n to the village, that would be trouble...\\n{1E}That would really\\n hurt my position as village chief...\\n My head aches, uhoho!",
+   "constraints": "max_slot=185;lines<=15",
+   "fit": {
+    "src": "185",
+    "enc_bytes": "215",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "14",
+    "pages": "7",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=185;jp_lines=15"
+   }
+  },
+  {
+   "unit_id": "u_d9b7bb6c9ef1",
+   "class": "dialogue",
+   "jp": "わしゃ{1A}村長じゃ\\n{1A}\\n{1A}\\n{1E}怪しい男を{1A}捕まえてな\\n{1A}地下の牢に{1A}閉じ込めているんじゃ\\n{1A}\\n{1E}どうも{1A}あの男が\\n{1A}村を{1A}漂流させたようなんじゃが\\n{1A}口を{1A}わらんもんでなあ\\n{1E}ウホホン\\n{1A}じゃけど{1A}問題は\\n{1A}村を{1A}元の陸地に戻すことじゃが\\n{1E}いったい\\n{1A}どうしたら{1A}ええんじゃ？\\n{1A}頭が{1A}いたいわい",
+   "jp_show": "わしゃ 村長じゃ\\n \\n \\n{1E}怪しい男を 捕まえてな\\n 地下の牢に 閉じ込めているんじゃ\\n \\n{1E}どうも あの男が\\n 村を 漂流させたようなんじゃが\\n 口を わらんもんでなあ\\n{1E}ウホホン\\n じゃけど 問題は\\n 村を 元の陸地に戻すことじゃが\\n{1E}いったい\\n どうしたら ええんじゃ？\\n 頭が いたいわい",
+   "old_en": "I'm the village chief.\\n \\n \\n{1E}We caught the shady man\\n and locked him in the underground cell.\\n \\n{1E}It seems that man\\n set the village adrift,\\n but he won't talk.\\n{1E}Uhoho!\\n But the problem is\\n getting the village back to its original land.\\n{1E}Just how\\n should we do that?\\n My head aches!",
+   "constraints": "max_slot=171;lines<=15",
+   "fit": {
+    "src": "171",
+    "enc_bytes": "182",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "13",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=171;jp_lines=15"
+   }
+  },
+  {
+   "unit_id": "u_18b11f1f0d60",
+   "class": "dialogue",
+   "jp": "ドーラの実{1A}あげちゃいますから\\n{1A}ね{1B}{1A}扉を開けてくださいなぁ{1B}\\n{1A}",
+   "jp_show": "ドーラの実 あげちゃいますから\\n ね 扉を開けてくださいなぁ \\n",
+   "old_en": "I'll give you a Dora Fruit,\\n so please open the door, okay?",
+   "constraints": "max_slot=37;lines<=1",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "38",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=1"
+   }
+  }
+ ]
+}

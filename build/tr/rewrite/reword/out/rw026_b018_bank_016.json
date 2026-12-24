@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw026_b018_bank_016",
+ "fingerprint": "1f8d5e2109819d91",
+ "units": {
+  "u_eed11089f785": {
+   "old": "Muhohohoho! \\n After all, Monbits like you \\n are no match for us!",
+   "new": "Muhohohoho! \\n Monbits like you \\n can't match us!",
+   "round": 1
+  },
+  "u_6b3026be5b2e": {
+   "old": "Defeated Gyada.",
+   "new": "Gyada slain.",
+   "round": 1
+  },
+  "u_95151ed0006a": {
+   "old": "Defeated Bama.",
+   "new": "Bama slain.",
+   "round": 1
+  },
+  "u_4cb46bf9001c": {
+   "old": "Guh, guhuhuhuhu! \\n Ero, Redda! \\n Did you see my power? \\n{1E}You trash! \\n Vanish and be gone! \\n Guh, guhuhuhuhuhu!",
+   "new": "Guh, guhuhuhuhu! \\n Ero, Redda! \\n Saw my power? \\n{1E}You trash! \\n Vanish, be gone! \\n Guh, guhuhuhuhu!",
+   "round": 2
+  },
+  "u_892ea1e623a0": {
+   "old": "Gwah! Th-this... \\n This power... no way... \\n M-Mon... g-guh! \\nDefeated Maguda.",
+   "new": "Gwah! Th-this... \\n This power... no way... \\n M-Mon... g-guh! \\nMaguda fell.",
+   "round": 2
+  },
+  "u_654127cd2c33": {
+   "old": "Bufaaah! \\n Y-you... s-strong... \\n Th-this... buko! \\nDefeated Evil King Redda.",
+   "new": "Bufaaah! \\n Y-you... strong... \\n Th-this... buko! \\nEvil King Redda is dead.",
+   "round": 2
+  },
+  "u_35f77c1c2dad": {
+   "old": "I am the Evil King \\n of all Evil Kings, \\n Buul!",
+   "new": "I'm Buul, the top \\n Evil King!",
+   "round": 3
+  },
+  "u_f3826d688284": {
+   "old": "Bufu, buhohohou! \\n Redda's strong, so strong! \\n Lord Gheel will be pleased!",
+   "new": "Bufu, buho!\\nRedda's so strong!\\nLord Gheel will rejoice!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

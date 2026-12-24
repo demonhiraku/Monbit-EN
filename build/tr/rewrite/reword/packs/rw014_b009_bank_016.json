@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw014_b009_bank_016",
+ "source_batch": "b009_bank_016",
+ "scene": "bank_016",
+ "names": "バーマ = Bama; ハンマー = Hammer; 魔法の玉 = Magic Orb (short: MagicOrb); モンビット族 = Monbit",
+ "fingerprint": "053d76542630521b",
+ "rows": [
+  {
+   "unit_id": "u_3bbb66b061ed",
+   "class": "markerless-plain",
+   "jp": "＠·10·（だんだのわ）\\n塔の中や{1A}洞くつの奥深くから\\n一瞬で地上へ脱出できる{1A}魔法の輪",
+   "jp_show": "@[10]（だんだのわ）\\n塔の中や 洞くつの奥深くから\\n一瞬で地上へ脱出できる 魔法の輪",
+   "old_en": "@[10] (Dandan Ring)\\nA magic ring that whisks you to the surface in an instant from towers or deep caves.",
+   "constraints": "max_slot=58",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "70",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58"
+   }
+  },
+  {
+   "unit_id": "u_0ad5b742489f",
+   "class": "markerless-plain",
+   "jp": "＠·10·（りゅうのうろこ）\\n戦闘中使うと\\n防御力が{1A}·12·倍にあがる",
+   "jp_show": "@[10]（りゅうのうろこ）\\n戦闘中使うと\\n防御力が [12]倍にあがる",
+   "old_en": "@[10] (Dragon Scale)\\nUsed in battle, raises defense by [12] times.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "43",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_f9f633beaee2",
+   "class": "markerless-plain",
+   "jp": "＠·10·（りゅうのつめ）\\n戦闘中使うと\\nすばやさが{1A}·12·倍にあがる",
+   "jp_show": "@[10]（りゅうのつめ）\\n戦闘中使うと\\nすばやさが [12]倍にあがる",
+   "old_en": "@[10] (Dragon Claw)\\nUsed in battle, raises agility by [12] times.",
+   "constraints": "max_slot=38",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "44",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38"
+   }
+  },
+  {
+   "unit_id": "u_7fe048c66d22",
+   "class": "markerless-plain",
+   "jp": "＠·10·（まねきのこな）\\n魔物たちの好む{1A}香りを出す粉\\n遠くの魔物を{1A}近くへ誘い寄せる",
+   "jp_show": "@[10]（まねきのこな）\\n魔物たちの好む 香りを出す粉\\n遠くの魔物を 近くへ誘い寄せる",
+   "old_en": "@[10] (Lure Powder)\\nPowder with a scent monsters love. It lures far-off monsters closer.",
+   "constraints": "max_slot=56",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "60",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56"
+   }
+  },
+  {
+   "unit_id": "u_4466d78e0f6d",
+   "class": "markerless-plain",
+   "jp": "＠·10·（どらしんのくさ）\\n毒の沼の島にしか{1A}生えないという\\nドラゴンの病気を治す{1A}薬草",
+   "jp_show": "@[10]（どらしんのくさ）\\n毒の沼の島にしか 生えないという\\nドラゴンの病気を治す 薬草",
+   "old_en": "@[10] (Dragon Herb)\\nA herb said to grow only on the poison swamp island. It cures a dragon's illness.",
+   "constraints": "max_slot=54",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "70",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54"
+   }
+  },
+  {
+   "unit_id": "u_4c330e9caa64",
+   "class": "markerless-plain",
+   "jp": "＠·10·（じりょくのいし）\\n金物を吸いつける力を持つ{1A}鉱石",
+   "jp_show": "@[10]（じりょくのいし）\\n金物を吸いつける力を持つ 鉱石",
+   "old_en": "@[10] (Magnet Stone)\\nAn ore with the power to pull metal objects to it.",
+   "constraints": "max_slot=37",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "47",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "126",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37"
+   }
+  },
+  {
+   "unit_id": "u_8effc0eac849",
+   "class": "record",
+   "jp": "＠·10·（りゅうのきば）\\n戦闘中使うと\\n攻撃力が{1A}·12·倍にあがる",
+   "jp_show": "@[10]（りゅうのきば）\\n戦闘中使うと\\n攻撃力が [12]倍にあがる",
+   "old_en": "@[10] (Dragon Fang)\\nUsed in battle, raises attack by [12] times.",
+   "constraints": "max_slot=40",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "42",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40"
+   }
+  },
+  {
+   "unit_id": "u_6b8bed56a13e",
+   "class": "markerless-plain",
+   "jp": "＠·10·（かなぐ）\\n吊りカゴを動かすのに必要な{1A}フック",
+   "jp_show": "@[10]（かなぐ）\\n吊りカゴを動かすのに必要な フック",
+   "old_en": "@[10] (Hook)\\nA hook needed to move the hanging basket.",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "37",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  }
+ ]
+}

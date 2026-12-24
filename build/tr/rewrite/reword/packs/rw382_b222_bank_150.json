@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw382_b222_bank_150",
+ "source_batch": "b222_bank_150",
+ "scene": "bank_150",
+ "names": "(none)",
+ "fingerprint": "14dd9923c00671eb",
+ "rows": [
+  {
+   "unit_id": "u_8de367263a13",
+   "class": "markerless-script",
+   "jp": "入口がふさがっている",
+   "jp_show": "入口がふさがっている",
+   "old_en": "The entrance is blocked.",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "16",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  }
+ ]
+}

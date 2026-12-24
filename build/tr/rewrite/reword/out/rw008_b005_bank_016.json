@@ -1,0 +1,25 @@
+{
+ "batch_id": "rw008_b005_bank_016",
+ "fingerprint": "5d8e081d53c8fc9c",
+ "units": {
+  "u_8b5c3dc499f4": {
+   "old": "<@[10]> MP cost @[11]\\nMagic that returns you in an instant to any village or town you have visited",
+   "new": "@[10] MP Cost @[11]\\nMagic to instantly return to visited towns or villages.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_2afb37fe75dd": {
+   "old": "<@[10]> MP cost @[11]\\n@[12] Piercing Light magic: about [11][12][10] points\\non [11] nearby enemies, about [16][10] points\\non all distant enemies",
+   "draft": "<@[10]> MP cost @[11]\\n@[12] Piercing Light magic: about [11][12][10] points\\non [11] nearby enemies, about [16][10] points\\non all distant enemies",
+   "why": "missing/empty answer block",
+   "round": 2
+  },
+  "u_dc06c3d9d322": {
+   "old": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to [11] nearby enemies\\nAbout [19][15] points to all distant enemies\\n@[12] Piercing Light magic",
+   "draft": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to [11] nearby enemies\\nAbout [19][15] points to all distant enemies\\n@[12] Piercing Light magic",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

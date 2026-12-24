@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw008_b173_bank_122",
+ "source_batch": "b173_bank_122",
+ "scene": "bank_122",
+ "names": "オンアダ = Onada; 破邪の矢じり = Anti-Evil Arrowhead (short: BaneTip); 幸運の玉 = Lucky Orb (short: LuckyOrb); 魔法の玉 = Magic Orb (short: MagicOrb); ププ = Pupu; バスチ = Baschi; バニール = Banir; トレモ = Tremo",
+ "fingerprint": "f3c8b6404e0a9a34",
+ "rows": [
+  {
+   "unit_id": "u_01cee1652f07",
+   "class": "dialogue",
+   "jp": "ねえ{1A}旅人さん\\n{1A}＠Ｍの町には{1A}ププという\\n{1A}かわいい動物が{1A}いるそうね",
+   "jp_show": "ねえ 旅人さん\\n @Mの町には ププという\\n かわいい動物が いるそうね",
+   "old_en": "Hey, traveler. In @M, there's a cute animal called Pupu, I hear.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "44",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  }
+ ]
+}

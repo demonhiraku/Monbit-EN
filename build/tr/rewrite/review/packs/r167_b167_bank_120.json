@@ -1,0 +1,160 @@
+{
+ "batch_id": "r167_b167_bank_120",
+ "names": "邪帝ギール = Gheel; カノジ = Kanoji; バニール = Banir; ガスタ = Gasta; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_572d6ede6012",
+   "class": "dialogue",
+   "jp": "ようこそ{1A}ガスタの村へ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "ようこそ ガスタの村へ \\n \\n",
+   "en": "Welcome to Gasta Village. \\n \\n"
+  },
+  {
+   "unit_id": "u_01760bb976d5",
+   "class": "dialogue",
+   "jp": "あんた{1A}すごいねえ{1B}\\n{1A}ガスタの村まで\\n{1A}よく{1A}無事に旅ができたねえ",
+   "jp_show": "あんた すごいねえ \\n ガスタの村まで\\n よく 無事に旅ができたねえ",
+   "en": "You're amazing! \\n You made it all the way to Gasta Village \\n safe and sound!"
+  },
+  {
+   "unit_id": "u_19d4c4e1513b",
+   "class": "dialogue",
+   "jp": "安心なさいな\\n{1A}村には{1A}化け物は出ませんよ{1B}\\n{1A}\\n{1E}ブタは\\n{1A}いつぱい\\n{1A}いますけどね…{1A}はははは",
+   "jp_show": "安心なさいな\\n 村には 化け物は出ませんよ \\n \\n{1E}ブタは\\n いつぱい\\n いますけどね… はははは",
+   "en": "Don't worry; no monsters\\n come here.\\n \\n{1E}Though there are\\n many pigs,\\n I must say, ha ha ha ha"
+  },
+  {
+   "unit_id": "u_f04172c99176",
+   "class": "dialogue",
+   "jp": "こらこら\\n{1A}どこの家の{1A}ブタだ？\\n{1A}逃げちゃ{1A}いかんよ{1B}",
+   "jp_show": "こらこら\\n どこの家の ブタだ？\\n 逃げちゃ いかんよ",
+   "en": "Hey, hey!\\n Whose pig is this?\\n Don't flee!"
+  },
+  {
+   "unit_id": "u_8c8b9cae0856",
+   "class": "dialogue",
+   "jp": "あんたら\\n{1A}よそから{1A}来たようだが\\n{1A}気を許しては{1A}いかんよ{1B}\\n{1E}なにしろ{1A}この頃は\\n{1A}村の中にまで{1A}邪悪の化け物が\\n{1A}出没するもんでな…",
+   "jp_show": "あんたら\\n よそから 来たようだが\\n 気を許しては いかんよ \\n{1E}なにしろ この頃は\\n 村の中にまで 邪悪の化け物が\\n 出没するもんでな…",
+   "en": "You folks\\n seem to come from elsewhere,\\n so don't drop your guard. \\n{1E}After all, these days\\n evil monsters prowl\\n even in the village..."
+  },
+  {
+   "unit_id": "u_efcd0f80af85",
+   "class": "dialogue",
+   "jp": "……{1A}……{1A}…\\n{1A}\\n{1A}\\n誰も{1A}ブタのことばは\\nわからないようだ{1B}\\n{1A}",
+   "jp_show": "…… …… …\\n \\n \\n誰も ブタのことばは\\nわからないようだ \\n",
+   "en": "... ... ...\\n \\n \\nIt seems no one\\n understands the pig's words. \\n"
+  },
+  {
+   "unit_id": "u_f0b4dacfee0e",
+   "class": "dialogue",
+   "jp": "ここのブタどもは\\n{1A}邪悪の化け物の{1A}なれの果てさ\\n{1A}ざまーみやがれってもんだ{1B}",
+   "jp_show": "ここのブタどもは\\n 邪悪の化け物の なれの果てさ\\n ざまーみやがれってもんだ",
+   "en": "These pigs here\\n are what evil monsters became.\\n Serves them right, I say."
+  },
+  {
+   "unit_id": "u_4f4db0b36d4e",
+   "class": "dialogue",
+   "jp": "村ん中まで\\n{1A}化け物どもが出よる\\n{1A}この村も{1A}おしまいかな…",
+   "jp_show": "村ん中まで\\n 化け物どもが出よる\\n この村も おしまいかな…",
+   "en": "Monsters are coming out\\n even into the middle of the village.\\n Maybe this village is done for..."
+  },
+  {
+   "unit_id": "u_2e023936fc55",
+   "class": "dialogue",
+   "jp": "ブタどもは{1A}よく働くぜ{1B}\\n{1A}荷物運びにゃ\\n{1A}もってこいってもんさ\\n{1E}なにしろ{1A}元は邪悪の化け物だ\\n{1A}力だけは{1A}ばっちりさね\\n{1A}ははは{1A}はははは…",
+   "jp_show": "ブタどもは よく働くぜ \\n 荷物運びにゃ\\n もってこいってもんさ\\n{1E}なにしろ 元は邪悪の化け物だ\\n 力だけは ばっちりさね\\n ははは はははは…",
+   "en": "The pigs work hard, you know. \\n For carrying luggage,\\n they're just the thing. \\n{1E}After all, they used to be evil monsters.\\n Their strength is second to none.\\n Ha ha ha, ha ha ha ha..."
+  },
+  {
+   "unit_id": "u_4c98c1f87499",
+   "class": "dialogue",
+   "jp": "あぶなくて\\n{1A}女や子供は{1A}外に出せねーや\\n{1A}おっかねえこったよ",
+   "jp_show": "あぶなくて\\n 女や子供は 外に出せねーや\\n おっかねえこったよ",
+   "en": "It's too dangerous,\\n so we can't let the women and children outside.\\n What a scary thing this is."
+  },
+  {
+   "unit_id": "u_e6755e8249f7",
+   "class": "dialogue",
+   "jp": "うれしいわー\\n{1A}お外に出られて{1B}",
+   "jp_show": "うれしいわー\\n お外に出られて",
+   "en": "So glad!\\n I can go out now!"
+  },
+  {
+   "unit_id": "u_8f154d491927",
+   "class": "dialogue",
+   "jp": "バニールの町って\\n{1A}＠Ｍの町って\\n{1A}呼ぶように{1A}なったってね{1B}\\n{1E}町に名前が{1A}ついちゃうなんて\\n{1A}すごい人なんだろうなー\\n{1A}\\n{1E}きっと{1A}世界を\\n{1A}救ってくれるかも{1A}しんないなー\\n{1A}どんな人だろ{1A}＠Ｍさんて{1B}",
+   "jp_show": "バニールの町って\\n @Mの町って\\n 呼ぶように なったってね \\n{1E}町に名前が ついちゃうなんて\\n すごい人なんだろうなー\\n \\n{1E}きっと 世界を\\n 救ってくれるかも しんないなー\\n どんな人だろ @Mさんて",
+   "en": "They say Banir Town\\n is now called\\n @M's Town. \\n{1E}A town named after someone...\\n He must be amazing. \\n \\n{1E}Maybe he'll even\\n save the world. \\n I wonder what @M is like."
+  },
+  {
+   "unit_id": "u_14892124e1f6",
+   "class": "dialogue",
+   "jp": "ここにいるブタが\\n{1A}邪悪の奴らだったなんて\\n{1A}信じられないでしょ{1B}？",
+   "jp_show": "ここにいるブタが\\n 邪悪の奴らだったなんて\\n 信じられないでしょ ？",
+   "en": "Hard to believe the pigs here\\n were the evil ones, isn't it?"
+  },
+  {
+   "unit_id": "u_e32f662c56b3",
+   "class": "dialogue",
+   "jp": "目に見えて{1A}世界が\\n{1A}良くなってくようですわ{1B}\\n{1A}\\n{1E}邪帝ギールも{1A}きっと\\n{1A}あわてている{1A}ことでしょうねぇ\\n{1A}それにしても…\\n{1E}どこのどなたが\\n{1A}私たちを{1A}お守りくださるのか？\\n{1A}\\n{1E}こんなことが{1A}できるのは\\n{1A}あの{1A}モンビット族の方や\\n{1A}ドラゴンの力…{1A}信じられないわ{1B}",
+   "jp_show": "目に見えて 世界が\\n 良くなってくようですわ \\n \\n{1E}邪帝ギールも きっと\\n あわてている ことでしょうねぇ\\n それにしても…\\n{1E}どこのどなたが\\n 私たちを お守りくださるのか？\\n \\n{1E}こんなことが できるのは\\n あの モンビット族の方や\\n ドラゴンの力… 信じられないわ",
+   "en": "The world is clearly\\ngetting better, it seems.\\n{1E}Evil Emperor Gheel must surely\\nbe panicking too, I'd say.\\nEven so...\\n{1E}Who, then, is\\nprotecting us?\\n{1E}Only that Monbit person\\nor a dragon's power could do this...\\nI can't believe it."
+  },
+  {
+   "unit_id": "u_69e5851c03f2",
+   "class": "dialogue",
+   "jp": "ぼくの父ちゃんは\\n{1A}カノジって",
+   "jp_show": "ぼくの父ちゃんは\\n カノジって",
+   "en": "My dad is called\\n Kanoji"
+  },
+  {
+   "unit_id": "u_d3c1e132908b",
+   "class": "record",
+   "jp": "いうんだ\\n{1A}",
+   "jp_show": "いうんだ\\n",
+   "en": "they say."
+  },
+  {
+   "unit_id": "u_9f350b367281",
+   "class": "dialogue",
+   "jp": "村を荒す{1A}邪悪の化け物を\\n{1A}みんなブタに{1A}しちゃったんだぜ\\n{1A}すごいだろ{1B}{1A}エヘン{1B}",
+   "jp_show": "村を荒す 邪悪の化け物を\\n みんなブタに しちゃったんだぜ\\n すごいだろ エヘン",
+   "en": "Village-ruining evil\\nmonsters all became pigs!\\nGreat, huh? Ahem!"
+  },
+  {
+   "unit_id": "u_51959dedd3b8",
+   "class": "dialogue",
+   "jp": "わーっ{1B}{1A}ゴ…ゴメンよー\\n{1A}薬を{1A}まちがえちゃったみたい…\\n{1A}ど{1A}どうしよう{1A}オロオロ…",
+   "jp_show": "わーっ ゴ…ゴメンよー\\n 薬を まちがえちゃったみたい…\\n ど どうしよう オロオロ…",
+   "en": "Waah! S...sorry!\\n I gave the wrong drug...\\n What now? I'm panicked..."
+  },
+  {
+   "unit_id": "u_fba2653b8ae4",
+   "class": "dialogue",
+   "jp": "ゴメンよー{1B}{1A}ブタの旅人さんたち\\n{1A}ね{1A}父ちゃんに聞いてみてよ\\n{1A}ぼくは{1A}治せないよ…オロオロ",
+   "jp_show": "ゴメンよー ブタの旅人さんたち\\n ね 父ちゃんに聞いてみてよ\\n ぼくは 治せないよ…オロオロ",
+   "en": "Sorry, pig travelers!\\n Hey, go ask my dad.\\n I can't cure you... I'm flustered."
+  },
+  {
+   "unit_id": "u_301f968a41e0",
+   "class": "dialogue",
+   "jp": "この前は{1A}ごめんなさい{1B}\\n{1A}ぼく{1A}いい子になりますから…\\n{1A}\\n{1E}人のためになるような…そう\\n{1A}あの{1A}モンビットの大神官みたいに\\n{1A}偉い人に{1A}なります{1B}\\n{1E}だから{1A}許してね{1B}{1A}ねっねっ{1B}\\n{1A}\\n{1A}",
+   "jp_show": "この前は ごめんなさい \\n ぼく いい子になりますから…\\n \\n{1E}人のためになるような…そう\\n あの モンビットの大神官みたいに\\n 偉い人に なります \\n{1E}だから 許してね ねっねっ \\n \\n",
+   "en": "Sorry about before. \\n I'll be a good kid, so... \\n \\n{1E}Someone who helps others... yes,\\n I'll be a great person\\n like that Monbit Great Priest. \\n{1E}So forgive me, okay? Okay? \\n \\n"
+  },
+  {
+   "unit_id": "u_5fd7597d5d34",
+   "class": "dialogue",
+   "jp": "よお{1B}{1A}旅のみやげ話に\\n{1A}いい物{1A}見せてやろうか？\\n{1A}",
+   "jp_show": "よお 旅のみやげ話に\\n いい物 見せてやろうか？\\n",
+   "en": "Hey, want me to show you something good\\n for your travel stories? \\n"
+  },
+  {
+   "unit_id": "u_68dbcddf178d",
+   "class": "dialogue",
+   "jp": "うちの父ちゃんは{1A}薬剤師でさ\\n{1A}すっげえ薬を{1A}作ったんだ\\n{1A}元気になる薬なんだぜ{1B}",
+   "jp_show": "うちの父ちゃんは 薬剤師でさ\\n すっげえ薬を 作ったんだ\\n 元気になる薬なんだぜ",
+   "en": "My dad is a pharmacist, you know.\\n He made an amazing medicine.\\n It's a medicine that makes you feel better."
+  }
+ ]
+}

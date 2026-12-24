@@ -1,0 +1,95 @@
+{
+ "batch_id": "b095_bank_071",
+ "ok": true,
+ "units": {
+  "u_a89fbfd1b7f2": {
+   "faithful": "Thanks to you, everyone's curses have been lifted\\n and we live in good health.\\n Thank you so very much.\\n{1E}This is shameless of me, but\\n I have a request from everyone -\\n no, from the people of the world.\\n{1E}Could you defeat Evil King Baab?\\n He holds the Stone Idol.\\n Without the Stone Idol, the water stays polluted...\\n{1E}In the Sea of Death, for you too, going forward,\\n crossing the sea and continuing your journey\\n will be difficult.\\n{1E}Actually, I have secretly made a hidden path\\n to Baab's tower island in the lake.\\n{1E}Tell the man behind the pond where\\n Seidon's child is that you heard it from me.\\n{1E}Evil King Baab is already a poisonous\\n and very terrifying fellow.\\n Please go well equipped.",
+   "final": "Thanks to you, all our curses are lifted\\n and we live in good health.\\n Thank you so very much.\\n{1E}Shameless as it is, I have a request\\n from everyone - no, from all the world's people.\\n{1E}Could you defeat Evil King Baab?\\n He holds the Stone Idol.\\n Without it, the water stays polluted...\\n{1E}In the Sea of Death, crossing the sea\\n and continuing your journey\\n will be hard for you too.\\n{1E}Actually, I secretly made a hidden path\\n to Baab's tower island in the lake.\\n{1E}Tell the man behind the pond where\\n Seidon's child is that you heard it from me.\\n{1E}Evil King Baab is already a poisonous,\\n very terrifying fellow.\\n Please go well equipped."
+  },
+  "u_c9586a90f57f": {
+   "faithful": "Tell the man behind the pond\\n that you heard it from me.",
+   "final": "Tell the man behind the pond\\n you heard it from me."
+  },
+  "u_802b79ea4328": {
+   "faithful": "Please do.\\n Be careful of Baab, please.",
+   "final": "Please do.\\n Be careful of Baab."
+  },
+  "u_8c1a417e14d1": {
+   "faithful": "Welcome.\\n We're a washing shop, we are.\\n ...Or so I'd say, but we're in trouble.\\n{1E}It's a new business I finally started, but\\n with dirty water we can't wash a thing.\\n Won't the water ever get clean?",
+   "final": "Welcome.\\n We're a washing shop, we are.\\n ...Or so I'd say, but we're in trouble.\\n{1E}It's a new business I finally started, but\\n with dirty water we can't wash a thing.\\n Won't the water ever get clean?"
+  },
+  "u_a2d56baef489": {
+   "faithful": "Welcome.\\n We're a washing shop, we are.\\n We wash anything to a sparkle.",
+   "final": "Welcome.\\n We're a washing shop, we are.\\n We wash anything to a sparkle."
+  },
+  "u_574f69670230": {
+   "faithful": "Washing anything costs [11][10] gold.\\n What'll you have washed, customer?",
+   "final": "Any wash costs [11][10] gold.\\n What'll you have washed, customer?"
+  },
+  "u_04ccad963650": {
+   "faithful": "Yes, thank you kindly.\\n So, what shall we wash for you?",
+   "final": "Yes, thank you kindly.\\n So, what shall we wash for you?"
+  },
+  "u_3298e4004caf": {
+   "faithful": "Is that so?\\n Well then, come again\\n if you need anything.",
+   "final": "Is that so?\\n Well then, come again\\n if you need anything."
+  },
+  "u_726e69b312d3": {
+   "faithful": "By the way, customer,\\n is there anything else to wash?",
+   "final": "By the way, customer,\\n is there anything else to wash?"
+  },
+  "u_f8a333bad6b7": {
+   "faithful": "Is that so? Come use us again.\\n Thank you kindly.",
+   "final": "Is that so? Come use us again.\\n Thank you kindly."
+  },
+  "u_29a9c26e70f5": {
+   "faithful": "I'm terribly sorry.\\n That item is paper, so\\n we can't wash it.",
+   "final": "I'm terribly sorry.\\n That item is paper, so\\n we can't wash it."
+  },
+  "u_2192701697ef": {
+   "faithful": "I'm terribly sorry.\\n Items made of mud\\n would break, so we can't wash them.",
+   "final": "I'm terribly sorry.\\n Items made of mud\\n would break, so we can't wash them."
+  },
+  "u_8303765cb28f": {
+   "faithful": "I'm terribly sorry.\\n Sand that fine\\n can't be washed.",
+   "final": "I'm terribly sorry.\\n Sand that fine\\n can't be washed."
+  },
+  "u_fc464bae38fc": {
+   "faithful": "Customer,\\n no matter how much you pay,\\n we can't wash liquids.",
+   "final": "Customer,\\n no matter how much you pay,\\n we can't wash liquids."
+  },
+  "u_1f7854e608d8": {
+   "faithful": "I'm terribly sorry.\\n We don't have the tools for powder or moss,\\n so we can't wash them.",
+   "final": "I'm terribly sorry.\\n We don't have the tools for powder or moss,\\n so we can't wash them."
+  },
+  "u_b66e3ffa235a": {
+   "faithful": "Sorry, customer.\\n I don't want to touch\\n cursed items.",
+   "final": "Sorry, customer.\\n I don't want to touch\\n cursed items."
+  },
+  "u_65059065c4c5": {
+   "faithful": "Thank you kindly. By the way,\\n is there anything else to wash?",
+   "final": "Thank you kindly. By the way,\\n is there anything else to wash?"
+  },
+  "u_46b25b2515c2": {
+   "faithful": "@[11], is it?\\n Then I'll hurry and wash it,\\n so wait right there.",
+   "final": "@[11], is it?\\n Then I'll hurry and wash it,\\n so wait right there."
+  },
+  "u_943d15a51765": {
+   "faithful": "Customer, no matter what,\\n you can't do without money.\\n Come again.",
+   "final": "Customer, no matter what,\\n you can't do without money.\\n Come again."
+  },
+  "u_a1b1fb932c03": {
+   "faithful": "Customer, I'm terribly sorry\\n to have kept you waiting.\\n It was awfully dirty.\\n{1E}Well then, here's your @[11],\\n now sparkling clean.\\n That'll be [11][10] gold.\\n@[10] received the clean\\n@[11]\\nand paid [11][10] gold.",
+   "final": "Customer, I'm terribly sorry\\n to have kept you waiting.\\n It was awfully dirty.\\n{1E}Well then, here's your @[11],\\n now sparkling clean.\\n That'll be [11][10] gold.\\n@[10] received the clean\\n@[11]\\nand paid [11][10] gold."
+  },
+  "u_6db2ebb97d9f": {
+   "faithful": "To my surprise,\\n when @[11] was washed,\\n it was really @[12].",
+   "final": "To my surprise,\\n when @[11] was washed,\\n it was really @[12]."
+  },
+  "u_9cae630462d9": {
+   "faithful": "My dad started what he calls\\n a new business, but with the water\\n polluted, it's no use at all.",
+   "final": "My dad started what he calls\\n a new business, but with the water\\n polluted, it's no use at all."
+  }
+ },
+ "bad": {}
+}

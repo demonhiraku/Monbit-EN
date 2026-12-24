@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw251_b145_bank_110",
+ "fingerprint": "2ce981b6474d3b60",
+ "units": {
+  "u_c2ebea7cf04b": {
+   "old": "Oh, the village hero...\\nThank goodness you're safe.\\nThank you so much.",
+   "new": "Oh, the village hero...\\nI'm so glad you're safe.\\nThank you very much.",
+   "round": 1
+  },
+  "u_38f4e8301330": {
+   "old": "The hero who lives in the village\\nwent to the tower to the west\\nto take back the Holy Fire Lamp.\\n{1E}But... I wonder what happened to him.\\nHe just won't come back.\\nI'm so worried about him.",
+   "new": "Our village hero went west\\nto the tower to take back\\nthe Holy Fire Lamp.\\n{1E}But... what happened to him?\\nHe just won't come back.\\nI'm so worried about him.",
+   "round": 1
+  },
+  "u_424df7a1e9c7": {
+   "old": "Ah, there's nothing but snow around here.\\nNothing especially rare to speak of...\\nAh, that's right...\\n{1E}If you go past the forest to the east,\\nthere was a Monbit ruin, you know.\\nBut ordinary folk can't get in.",
+   "new": "Ah, there's only snow here.\\nNothing especially rare...\\nAh, that's right...\\n{1E}Past the forest to the east,\\nthere was a Monbit ruin.\\nBut ordinary folk can't get in.",
+   "round": 1
+  },
+  "u_c8cc49e2a2af": {
+   "old": "Way up to the north,\\nthere's a mountain hut for travelers.\\nA little south of that is Tara Village.",
+   "new": "Way up north,\\nthere's a hut for travelers.\\nA little south of it is Tara Village.",
+   "round": 1
+  },
+  "u_f6669e572661": {
+   "old": "I'm bored already.\\nI only ever play inside the house...\\nBut it's cold outside, so hmm.",
+   "new": "I'm bored now.\\nI just play indoors...\\nBut it's cold outside, so hmm.",
+   "round": 2
+  },
+  "u_81c76e9d6c74": {
+   "old": "I wonder if the hero is all right...\\nCan he beat the monster\\nin the western tower?",
+   "new": "Hope the hero's okay...\\nCan he beat the monster\\nin the west tower?",
+   "round": 2
+  },
+  "u_1652df2a632c": {
+   "old": "Once the snow and ice are gone,\\nit feels kinda lonely.\\nNow I'm craving shaved ice.",
+   "new": "With snow and ice gone,\\nit feels kinda lonely.\\nI want shaved ice now.",
+   "round": 2
+  },
+  "u_d46678c0c5e3": {
+   "old": "I hear the hero's grandma\\nlives with her granddaughter\\nin Tara Village.",
+   "new": "I hear hero's granny\\nand granddaughter live\\nin Tara Village",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

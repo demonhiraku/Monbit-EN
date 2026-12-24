@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw160_b093_bank_071",
+ "fingerprint": "c048fbb48c21fa77",
+ "units": {
+  "u_a2473ac8d3a8": {
+   "old": "They say the Great Priest's loving actions\\nhave a huge effect on the dragon's growth.",
+   "new": "They say the Great Priest's loving actions\\ngreatly affect the dragon's growth.",
+   "round": 1
+  },
+  "u_a02f14603887": {
+   "old": "But the dragons and the Monbit are all gone now.\\nI wonder what kind of people they were. Right?",
+   "new": "But the dragons and the Monbit are gone now.\\nWhat kind of people were they? Right?",
+   "round": 1
+  },
+  "u_770bcf0d2d10": {
+   "old": "When that fellow Brakeel turned me into a shadow,\\nit was awful. Now I can laugh about it.",
+   "new": "When Brakeel turned me into a shadow, it\\nwas awful. Now I can laugh about it.",
+   "round": 1
+  },
+  "u_6c92e91b9112": {
+   "old": "I've had more than enough of being a shadow.\\nIt was awful, people stepping on me and all.",
+   "new": "No more being turned into a shadow for me.\\nIt was awful, people stepping on me.",
+   "round": 1
+  },
+  "u_50d8eba91f27": {
+   "old": "That shadow over there, even though everyone's curse\\nis lifted, it won't go back to normal...\\n{1E}Just kidding, that's a lie!\\nIt's just where I peed!",
+   "new": "That shadow won't return to normal,\\nthough every curse is lifted...\\n{1E}Just kidding, that's a lie!\\nIt's where I peed!",
+   "round": 2
+  },
+  "u_8be91f7343a1": {
+   "old": "Is that so... They say a grown dragon\\ncarries its master across the sea.\\nThat's something else.",
+   "new": "They say a grown dragon\\ncarries its master over the sea.\\nThat's quite a thing.",
+   "round": 2
+  },
+  "u_9f769e9c722e": {
+   "old": "I was surprised.\\nA person like a rock asked me\\nthe way to Alma's village.\\n{1E}They said they want to go to the undersea hot spring.\\nIt was a little scary,\\nbut they seemed like a kind person.",
+   "new": "A rock-like person startled me\\nasking where Alma's village is.\\n{1E}They want the undersea hot spring.\\nIt was a bit scary,\\nbut they seemed kind.",
+   "round": 2
+  },
+  "u_bdd2e5fc453e": {
+   "old": "Hello. I'm traveling too. When I got this far,\\nI was turned into a shadow. Oh boy, that was awful.\\n{1E}By the way, you've heard it too, right?\\nApparently the Monbit and dragons\\nare resisting Gheel.\\n{1E}In fact, they say Yourland and Karialand\\nare both regaining their peace.\\n{1E}Somehow it's exciting, isn't it?\\nI wonder if I'll meet a Monbit on my travels.\\nHmm, exciting.",
+   "new": "Hi. I'm traveling too. This far in,\\nI got shadowed. Oh boy, what a fix.\\n{1E}By the way, you heard too, right?\\nThe Monbit and dragons resist Gheel, I hear.\\n{1E}In fact, they say Yourland and Karialand\\nboth regain peace.\\n{1E}It's kind of exciting, huh?\\nWill I meet a Monbit en route?\\nHmm, exciting.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

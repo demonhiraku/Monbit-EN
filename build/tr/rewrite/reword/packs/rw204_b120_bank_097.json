@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw204_b120_bank_097",
+ "source_batch": "b120_bank_097",
+ "scene": "bank_097",
+ "names": "ファイヤードラゴン = Fire Dragon; プテラード = Pterad; ブン = Bun; アルマ = Alma; ムスク = Musk; コンダ族 = Konda; タルブ族 = Talb",
+ "fingerprint": "1203d4f3fb2ac4d8",
+ "rows": [
+  {
+   "unit_id": "u_fd6bdc415c7d",
+   "class": "dialogue",
+   "jp": "うおっほん{1B}\\n{1A}わしは{1A}こうみえても\\n{1A}はかせじゃ{1A}ブンはかせじゃよ{1B}\\n{1E}ちょいと{1A}いい薬をつくったんじゃ\\n{1A}ないしょじゃが{1A}おしえたろかい{1B}\\n{1A}実はの…\\n{1E}いきなり{1A}ドラゴンを成長させる\\n{1A}進化のくすりというものじゃ\\n{1A}どじゃ{1A}すっごいじゃろ？\\n{1E}じゃがのう{1A}ためしてみたいが\\n{1A}ドラゴンは{1A}絶滅したらしいしのう\\n{1A}せっかくの薬がの…残念じゃわい{1B}",
+   "jp_show": "うおっほん \\n わしは こうみえても\\n はかせじゃ ブンはかせじゃよ \\n{1E}ちょいと いい薬をつくったんじゃ\\n ないしょじゃが おしえたろかい \\n 実はの…\\n{1E}いきなり ドラゴンを成長させる\\n 進化のくすりというものじゃ\\n どじゃ すっごいじゃろ？\\n{1E}じゃがのう ためしてみたいが\\n ドラゴンは 絶滅したらしいしのう\\n せっかくの薬がの…残念じゃわい",
+   "old_en": "Ahem! \\n Even if I don't look it, I'm a scholar. Dr. Bun, that's me! \\n{1E}I've made a rather fine medicine, I have. \\n It's a secret, but shall I tell you? \\n Actually...\\n{1E}It's a thing called evolution medicine that makes a dragon grow all at once. \\n Well? Isn't that amazing?\\n{1E}But you see, I'd like to try it out, yet dragons seem to have gone extinct. \\n All that work on the medicine... what a shame.",
+   "constraints": "max_slot=188;lines<=1",
+   "fit": {
+    "src": "188",
+    "enc_bytes": "250",
+    "overflow_bytes": "62",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "18",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=188;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_cc10d4859efb",
+   "class": "dialogue",
+   "jp": "やるのう{1A}おぬし\\n{1A}わしゃ{1A}ブンはかせじゃが\\n{1A}おぬしの連れとるドラゴンな\\n{1E}りっぱなもんじゃのう{1B}\\n{1A}これなら薬なんか…\\n{1A}いや{1A}こっちのことじゃ",
+   "jp_show": "やるのう おぬし\\n わしゃ ブンはかせじゃが\\n おぬしの連れとるドラゴンな\\n{1E}りっぱなもんじゃのう \\n これなら薬なんか…\\n いや こっちのことじゃ",
+   "old_en": "Well done, you. \\n I'm Dr. Bun, and that dragon you've got with you \\n{1E}is a fine one indeed. \\n With this, medicine is... \\n No, never mind that.",
+   "constraints": "max_slot=77;lines<=1",
+   "fit": {
+    "src": "77",
+    "enc_bytes": "86",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=77;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5015f27a62d5",
+   "class": "dialogue",
+   "jp": "うおっほん{1B}\\n{1A}わしが{1A}ブンはかせじゃよ{1B}\\n{1A}おほ？{1A}もしやドラゴンを…？\\n{1E}なんと{1B}{1A}ドラゴンは生きてたか{1B}\\n{1A}こいつは{1A}グッドタイミングじゃ{1B}\\n{1A}わしのつくった薬なんじゃが…\\n{1E}ドラゴンに{1A}ためさしてくれんか？\\n{1A}ないしょじゃが{1A}進化の薬というて\\n{1A}ドラゴンを成長させる薬なんじゃ",
+   "jp_show": "うおっほん \\n わしが ブンはかせじゃよ \\n おほ？ もしやドラゴンを…？\\n{1E}なんと ドラゴンは生きてたか \\n こいつは グッドタイミングじゃ \\n わしのつくった薬なんじゃが…\\n{1E}ドラゴンに ためさしてくれんか？\\n ないしょじゃが 進化の薬というて\\n ドラゴンを成長させる薬なんじゃ",
+   "old_en": "Ahem! \\n I'm Dr. Bun, that's me. \\n Oh? Could it be a dragon...?\\n{1E}What! So dragons are still alive! \\n This is good timing. \\n It's a medicine I made, but...\\n{1E}Would you let me try it on your dragon? \\n It's a secret, but it's called evolution medicine, a medicine that makes a dragon grow.",
+   "constraints": "max_slot=152;lines<=1",
+   "fit": {
+    "src": "152",
+    "enc_bytes": "180",
+    "overflow_bytes": "28",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "12",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=152;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_439bf05f5295",
+   "class": "dialogue",
+   "jp": "どうじゃ{1A}びっくりしたろ？\\n{1A}な{1A}ええじゃろ？{1A}のましても…\\n{1A}",
+   "jp_show": "どうじゃ びっくりしたろ？\\n な ええじゃろ？ のましても…\\n",
+   "old_en": "How about that? Surprised, aren't you? \\n Right? It's good, isn't it? If you drink it...",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "57",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7c4766f9686e",
+   "class": "dialogue",
+   "jp": "おほほ{1B}{1A}そうかい{1A}そうかい{1B}\\n{1A}それでは{1A}さっそく{1A}この薬を\\n{1A}ドラゴンに{1A}与えてみようぞ{1B}",
+   "jp_show": "おほほ そうかい そうかい \\n それでは さっそく この薬を\\n ドラゴンに 与えてみようぞ",
+   "old_en": "Oh ho ho, is that so, is that so. \\n Then let's waste no time and try giving this medicine to the dragon.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "65",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_eee5b276e2c1",
+   "class": "dialogue",
+   "jp": "よく{1A}見てるんじゃよ{1B}\\n{1A}きっと{1A}びっくりすることじゃろ\\n{1A}\\nブンはかせは\\n＠Ｄに\\n薬を{1A}のませた{1B}",
+   "jp_show": "よく 見てるんじゃよ \\n きっと びっくりすることじゃろ\\n \\nブンはかせは\\n@Dに\\n薬を のませた",
+   "old_en": "Watch closely now. \\n I'm sure you'll be surprised.\\n \\nDr. Bun made\\n@D\\ndrink the medicine.",
+   "constraints": "max_slot=54;lines<=1",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "58",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5b263e6deb9b",
+   "class": "dialogue",
+   "jp": "うわっちちちち{1B}{1A}あちゃーっ{1B}\\n{1A}おー{1A}びっくりした{1B}\\n{1A}ひー{1A}あちちち{1B}{1A}まいったのー",
+   "jp_show": "うわっちちちち あちゃーっ \\n おー びっくりした \\n ひー あちちち まいったのー",
+   "old_en": "Owww, hot hot hot hot! Ouch! \\n Oh, that startled me! \\n Eek, hot hot hot, I'm done for!",
+   "constraints": "max_slot=44;lines<=1",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "62",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9b8afc178f37",
+   "class": "record",
+   "jp": "薬の効果がきれた",
+   "jp_show": "薬の効果がきれた",
+   "old_en": "The medicine wore off.",
+   "constraints": "max_slot=11",
+   "fit": {
+    "src": "11",
+    "enc_bytes": "14",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=11"
+   }
+  }
+ ]
+}

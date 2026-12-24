@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw200_b118_bank_093",
+ "source_batch": "b118_bank_093",
+ "scene": "bank_093",
+ "names": "アルゴール = Algoll; 邪帝ギール = Gheel; サラマンの笛 = Salaman Flute (short: Salaman); モンビット族 = Monbit",
+ "fingerprint": "8231439c1b3265a2",
+ "rows": [
+  {
+   "unit_id": "u_5a348c94c1f9",
+   "class": "dialogue",
+   "jp": "こいつう{1B}\\n{1A}アルゴール様を{1A}どうした{1B}\\n{1A}帰して{1A}やらないからな{1B}",
+   "jp_show": "こいつう \\n アルゴール様を どうした \\n 帰して やらないからな",
+   "old_en": "You... What did you do to Lord Algoll?\\nI won't let you go home!",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "42",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5b3d8894c190",
+   "class": "dialogue",
+   "jp": "なんだよ{1A}おまえは{1B}\\n{1A}どこから{1A}来たんだ？\\n{1A}見かけない{1A}奴だなあ",
+   "jp_show": "なんだよ おまえは \\n どこから 来たんだ？\\n 見かけない 奴だなあ",
+   "old_en": "Who are you? Where did you come from?\\nI've never seen you before.",
+   "constraints": "max_slot=37;lines<=1",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "43",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_068a5d9d5e19",
+   "class": "dialogue",
+   "jp": "あたしたちに{1A}命令できるのは\\n{1A}サラマンの笛を持つ\\n{1A}アルゴール様だけよ{1B}{1B}",
+   "jp_show": "あたしたちに 命令できるのは\\n サラマンの笛を持つ\\n アルゴール様だけよ",
+   "old_en": "Only Lord Algoll, who holds the Salaman Flute,\\ncan give us orders.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "45",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_afe3a223174f",
+   "class": "dialogue",
+   "jp": "あたしを{1A}女の子だと思って\\n{1A}甘くみると{1A}ひどいわよ{1B}\\n{1A}こう見えても{1A}邪悪の女兵なのよ{1B}",
+   "jp_show": "あたしを 女の子だと思って\\n 甘くみると ひどいわよ \\n こう見えても 邪悪の女兵なのよ",
+   "old_en": "If you think I'm just a girl and go easy on me,\\nyou'll regret it. I'm an evil female soldier, you know.",
+   "constraints": "max_slot=54;lines<=1",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "69",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_23e776ffc3c5",
+   "class": "dialogue",
+   "jp": "おまえは{1A}帰さないぞ{1B}\\n{1A}子供だからって\\n{1A}邪悪の兵士を{1A}甘くみるなよ{1B}{1B}",
+   "jp_show": "おまえは 帰さないぞ \\n 子供だからって\\n 邪悪の兵士を 甘くみるなよ",
+   "old_en": "I won't let you go home.\\nDon't underestimate evil soldiers just because I'm a kid.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "56",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ecb99a1016f3",
+   "class": "dialogue",
+   "jp": "へへへーだ{1B}\\n{1A}大人の奴ら{1A}ギール様に\\n{1A}すっかり{1A}ビクビクしやがってよ{1B}",
+   "jp_show": "へへへーだ \\n 大人の奴ら ギール様に\\n すっかり ビクビクしやがってよ",
+   "old_en": "Heh heh heh! The grown-ups are all\\nscared stiff of Lord Gheel!",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "45",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6561de1cccc8",
+   "class": "dialogue",
+   "jp": "あたい{1A}目覚めたわ{1B}\\n{1A}ギール様こそ{1A}この世界の大王{1B}\\n{1A}モンビット族なんか{1A}チョロイわ{1B}",
+   "jp_show": "あたい 目覚めたわ \\n ギール様こそ この世界の大王 \\n モンビット族なんか チョロイわ",
+   "old_en": "I've woken up. Lord Gheel is this world's true great king.\\nThe Monbit are nothing to me.",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "56",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_38418cbaf1a3",
+   "class": "dialogue",
+   "jp": "あなた{1A}なによ{1B}\\n{1A}のんびり{1A}おしゃべりなんかして\\n{1A}これから{1A}世界の征服に行くのに{1B}",
+   "jp_show": "あなた なによ \\n のんびり おしゃべりなんかして\\n これから 世界の征服に行くのに",
+   "old_en": "What are you doing, chatting so leisurely?\\nWe're about to go conquer the world.",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "51",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "147",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  }
+ ]
+}

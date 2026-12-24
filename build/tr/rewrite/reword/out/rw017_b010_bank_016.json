@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw017_b010_bank_016",
+ "fingerprint": "d50b363ac65361e4",
+ "units": {
+  "u_2e481d8e2d20": {
+   "old": "@[10] (Statue of Revival)\\nIf you are wiped out, revives everyone\\nin perfect condition after the battle.",
+   "new": "@[10] (Statue of Revival)\\nWhen wiped out, revives everyone fully\\nafter the battle.",
+   "round": 1
+  },
+  "u_923da80b3c94": {
+   "old": "@[10] (Ice Tent)\\nA magic tent that can be pitched anywhere\\nin the snowfields. Resting restores HP and MP.",
+   "new": "@[10] (Ice Tent)\\nA magic tent for any snowfield. Resting\\nin it restores HP and MP.",
+   "round": 1
+  },
+  "u_c60ce195a580": {
+   "old": "@[10] (Dirty Dress)\\nA slightly soiled, old-looking dress.",
+   "new": "@[10] (Dirty Dress)\\nA soiled, aged dress.",
+   "round": 2
+  },
+  "u_38c879a2a1fa": {
+   "old": "@[10] (Dirty Gem)\\nA slightly soiled gem with no shine.",
+   "new": "@[10] (Dirty Gem)\\nA dull, slightly grimy gem.",
+   "round": 2
+  },
+  "u_ea1612fa57b8": {
+   "old": "@[10] (Jail Key)\\nA key that opens the jail in the tower\\nwhere Gozamic lives.",
+   "new": "@[10] (Jail Key)\\nOpens the jail in Gozamic's tower.",
+   "round": 2
+  },
+  "u_7b40d502be04": {
+   "old": "@[10] (Beautiful Dress)\\nA gorgeous dress adorned with fine embroidery.",
+   "new": "@[10] (Beautiful Dress)\\nA gorgeous dress with fine stitching.",
+   "round": 2
+  },
+  "u_2b80bb52beec": {
+   "old": "@[10] (Dragon Nuts)\\nA fruit more powerful than the Dora Fruit.",
+   "new": "@[10](DragonNuts)\\nA fruit over DoraFruit",
+   "round": 2
+  },
+  "u_e939c9a2ab7f": {
+   "old": "@[10] (Miracle Lamp)\\nA mysterious lamp said to make a wall of\\nflame that wards off fierce blizzards.",
+   "new": "@[10](Miracle Lamp)\\nAn odd lamp said to form fire walls\\nstops wild blizzards.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

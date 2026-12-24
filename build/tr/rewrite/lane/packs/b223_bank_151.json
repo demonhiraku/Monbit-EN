@@ -1,0 +1,18 @@
+{
+ "batch_id": "b223_bank_151",
+ "scene": "bank_151",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_4b1821a79b9f",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=20",
+   "jp": "呼び出すには\\nオーラが{1A}足りない{1B}",
+   "jp_show": "呼び出すには\\nオーラが 足りない",
+   "legacy_len": 31
+  }
+ ]
+}

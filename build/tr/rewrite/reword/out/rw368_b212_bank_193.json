@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw368_b212_bank_193",
+ "fingerprint": "3957440682bbe5a1",
+ "units": {
+  "u_ca7ab0249786": {
+   "old": "Please stay and enjoy the show. \\n \\n",
+   "new": "Please stay and enjoy it. \\n \\n",
+   "round": 1
+  },
+  "u_958e84095943": {
+   "old": "Um...\\n Sir, \\n \\n{1E}It seems you don't have enough money.\\n Next time you come, please bring\\n [15][10] gold with you, okay?",
+   "new": "Um...\\n Sir, \\n \\n{1E}You seem short on money.\\n Next time, please bring\\n [15][10] gold with you, okay?",
+   "round": 1
+  },
+  "u_1db240effcd1": {
+   "old": "Everyone, thank you so very much\\n for watching until the very end.\\n That concludes today's show.",
+   "new": "Everyone, thank you so much\\n for watching to the very end.\\n That concludes today's show.",
+   "round": 1
+  },
+  "u_02be20a02305": {
+   "old": "Did you enjoy the show?\\n If you liked it,\\n please come again.",
+   "new": "Did you enjoy it?\\n If so, please\\n come again.",
+   "round": 2
+  },
+  "u_eac0b4652653": {
+   "old": "A breath of fresh air in uneasy times.\\n That is our troupe's motto.\\n Please, take your time and enjoy.",
+   "new": "A breath of fresh air in uneasy times.\\n That's our troupe's motto.\\n Do take your time.",
+   "round": 2
+  },
+  "u_5674b10f7996": {
+   "old": "Yes! A grand round of applause,\\n thank you very much! \\n Next up...",
+   "new": "Yes! Big applause,\\n thank you so much! \\n Next up...",
+   "round": 2
+  },
+  "u_299039ae8f81": {
+   "old": "Please make sure you haven't forgotten anything\\n as you head home.\\n We look forward to your next visit.",
+   "new": "Please leave nothing behind\\nas you head home.\\nWe await your next visit.",
+   "round": 2
+  },
+  "u_ee5c415c3d93": {
+   "old": "Come now, honored guest.\\n The show will begin shortly,\\n so please take your seat.",
+   "new": "Honored guest, the show\\nstarts soon; please\\ntake your seat.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

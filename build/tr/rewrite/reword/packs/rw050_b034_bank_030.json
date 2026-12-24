@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw050_b034_bank_030",
+ "source_batch": "b034_bank_030",
+ "scene": "bank_030",
+ "names": "父の手紙 = Father's Letter (short: Dad Note); モンビット族 = Monbit",
+ "fingerprint": "d0a2b080066e4176",
+ "rows": [
+  {
+   "unit_id": "u_e4b4cb555333",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}{1A}温泉宿屋です\\n{1A}泊りは·13·ゴールド{1A}泊りますか？\\n{1A}",
+   "jp_show": "いらっしゃい 温泉宿屋です\\n 泊りは[13]ゴールド 泊りますか？\\n",
+   "old_en": "Welcome to the hot spring inn.\\n A night is [13] gold. Will you stay?\\n",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "42",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "109",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a0000b389992",
+   "class": "dialogue",
+   "jp": "困りましたね\\n{1A}お金が{1A}たりませんよ",
+   "jp_show": "困りましたね\\n お金が たりませんよ",
+   "old_en": "Oh dear.\\n You don't have enough money.",
+   "constraints": "max_slot=20;lines<=2",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "25",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_1602114679e0",
+   "class": "dialogue",
+   "jp": "それでは\\n{1A}ごゆっくり{1A}どうぞ{1B}",
+   "jp_show": "それでは\\n ごゆっくり どうぞ",
+   "old_en": "Then\\n please relax and enjoy.",
+   "constraints": "max_slot=16;lines<=1",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "19",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8b87414828b0",
+   "class": "dialogue",
+   "jp": "疲れは{1A}とれましたか？\\n{1A}では{1A}元気に\\n{1A}旅を{1A}続けてくださいね{1B}",
+   "jp_show": "疲れは とれましたか？\\n では 元気に\\n 旅を 続けてくださいね",
+   "old_en": "Are you rested?\\n Then please continue your journey\\n in good spirits.",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "42",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_41fa0505b539",
+   "class": "dialogue",
+   "jp": "まじないをすれば{1A}再び{1A}ここへ\\n{1A}戻れましょう{1B}{1A}よいかな？\\n{1A}",
+   "jp_show": "まじないをすれば 再び ここへ\\n 戻れましょう よいかな？\\n",
+   "old_en": "With a Charm, you can return\\n here again. Is that all right?\\n",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "39",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "143",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3b16a4206fa7",
+   "class": "dialogue",
+   "jp": "復活の{1A}まじないをするのなら\\n{1A}＠·10·ゴールドじゃが{1A}よいかな？",
+   "jp_show": "復活の まじないをするのなら\\n @[10]ゴールドじゃが よいかな？",
+   "old_en": "The Charm of Revival costs\\n @[10] gold. Is that all right?",
+   "constraints": "max_slot=34;lines<=2",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "39",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_135ea4f85c34",
+   "class": "dialogue",
+   "jp": "のろいをとく{1A}まじないをするのなら\\n{1A}＠·10·ゴールドじゃが{1A}よいかな？",
+   "jp_show": "のろいをとく まじないをするのなら\\n @[10]ゴールドじゃが よいかな？",
+   "old_en": "The Charm to lift the curse costs\\n @[10] gold. Is that all right?",
+   "constraints": "max_slot=35;lines<=2",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "41",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_b2f5f1c592bf",
+   "class": "dialogue",
+   "jp": "それでは{1A}まじなう前に\\n{1A}まじないの{1A}しるしは\\n{1A}どこに{1A}しるしましょうかな？",
+   "jp_show": "それでは まじなう前に\\n まじないの しるしは\\n どこに しるしましょうかな？",
+   "old_en": "Before I cast the Charm,\\n where shall I put\\n the mark of the Charm?",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "43",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  }
+ ]
+}

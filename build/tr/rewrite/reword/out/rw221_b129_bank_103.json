@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw221_b129_bank_103",
+ "fingerprint": "6d037d3011388aa6",
+ "units": {
+  "u_4e794c75ed59": {
+   "old": "Oh, you... you're the one who faced Sheeramic, the sea's villain! So young, and so brave!",
+   "new": "Oh, you... you faced Sheeramic, the sea's villain! Young, yet so brave!",
+   "round": 1
+  },
+  "u_e9c1997b8731": {
+   "old": "Go north along the coast and you'll find Selina's village. Way down south is Kaple's village.",
+   "new": "Go north along the coast to find Selina's village. Far south is Kaple's village.",
+   "round": 1
+  },
+  "u_af1e37533ae7": {
+   "old": "Hard to believe this was once surrounded by a wall of ice.",
+   "new": "Hard to believe this was once ringed by a wall of ice.",
+   "round": 1
+  },
+  "u_0e32e74c3965": {
+   "old": "Surrounded by a wall of ice... it makes me so uneasy.",
+   "new": "Surrounded by ice walls... it makes me so uneasy.",
+   "round": 1
+  },
+  "u_a968c204a8be": {
+   "old": "shop. What can I do for you?",
+   "new": "shop. What do you need?",
+   "round": 1
+  },
+  "u_3f38a5837c0f": {
+   "old": "Since long ago, men have longed for the sea and set out on journeys. But how many ever came back...\\n{1E}If you too will cross the sea and continue your journey, don't forget to prepare.",
+   "new": "Long ago, men longed for the sea and set out. But how many came back...\\n{1E}If you too will cross the sea and travel on, don't forget to prepare.",
+   "round": 1
+  },
+  "u_410e464c2cce": {
+   "old": "Listen, you... they say out at sea there's a very wicked one called Sheeramic.\\n{1E}Don't take any reckless journeys, and treasure your life. I don't want to see people hurt by the evil one any more.",
+   "new": "Listen, you... they say a very wicked one called Sheeramic is out at sea.\\n{1E}Don't take reckless trips; treasure your life. I don't want to see the evil one hurt people any more.",
+   "round": 2
+  },
+  "u_8666dfd5177d": {
+   "old": "Welcome. This is a weapon",
+   "new": "Hello. We're a weapon",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

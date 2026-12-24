@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw133_b080_bank_064",
+ "source_batch": "b080_bank_064",
+ "scene": "bank_064",
+ "names": "シーアランド = Sealand; 邪王バーブ = Baab; 鉄の兜 = Iron Helmet (short: IronHL); 石像 = Stone Idol (short: Idol); ビマール = Bimaal; ペノン = Penon; コンダ族 = Konda; モンビット族 = Monbit",
+ "fingerprint": "b796ae71a73f50c6",
+ "rows": [
+  {
+   "unit_id": "u_4788988d392d",
+   "class": "dialogue",
+   "jp": "なんだい{1A}あんた方{1A}旅の人かね\\n{1A}どうだい{1A}村に来た記念に\\n{1A}鉱山でも{1A}見物していくかね\\n{1E}ここは{1A}鉱山の入口さね\\n{1A}よかったら{1A}入ってみるといいや{1B}\\n{1A}",
+   "jp_show": "なんだい あんた方 旅の人かね\\n どうだい 村に来た記念に\\n 鉱山でも 見物していくかね\\n{1E}ここは 鉱山の入口さね\\n よかったら 入ってみるといいや \\n",
+   "old_en": "What's this, are you folks travelers?\\n How about a look at the mine to\\n remember your visit to the village?\\n{1E}This here's the mine entrance.\\n Go on in if you like.\\n",
+   "constraints": "max_slot=93;lines<=1",
+   "fit": {
+    "src": "93",
+    "enc_bytes": "98",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=93;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_dd47fa62fdc3",
+   "class": "dialogue",
+   "jp": "北の山にかこまれた{1A}大砂漠には\\n{1A}生命の木というのが{1A}はえてて\\n{1A}\\n{1E}砂漠に迷った人が\\n{1A}生命の木の前で{1A}祈ると\\n{1A}元気が出るんだってさ{1B}",
+   "jp_show": "北の山にかこまれた 大砂漠には\\n 生命の木というのが はえてて\\n \\n{1E}砂漠に迷った人が\\n 生命の木の前で 祈ると\\n 元気が出るんだってさ",
+   "old_en": "In the great desert ringed by the northern mountains\\n grows the Tree of Life.\\n \\n{1E}They say anyone lost in the desert\\n who prays before the Tree of Life\\n gets their strength back.",
+   "constraints": "max_slot=89;lines<=1",
+   "fit": {
+    "src": "89",
+    "enc_bytes": "114",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=89;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5d9604356b8a",
+   "class": "dialogue",
+   "jp": "東の山のふもとの\\n{1A}つりかごに乗って\\n{1A}山脈をこえて行くとね\\n{1E}ビマールの町があってね\\n{1A}そこには{1A}耳の長い女の人が\\n{1A}いるんだってさ{1B}{1A}もしかして…\\n{1E}モンビット族の人じゃ\\n{1A}ないのかなぁ？\\n{1A}",
+   "jp_show": "東の山のふもとの\\n つりかごに乗って\\n 山脈をこえて行くとね\\n{1E}ビマールの町があってね\\n そこには 耳の長い女の人が\\n いるんだってさ もしかして…\\n{1E}モンビット族の人じゃ\\n ないのかなぁ？\\n",
+   "old_en": "Ride the hanging basket at the foot of the eastern\\n mountains over the range, and\\n{1E}you'll find the town of Bimaal.\\n They say a long-eared woman lives there.\\n Could it be...\\n{1E}maybe she's one of the Monbit?\\n",
+   "constraints": "max_slot=112;lines<=1",
+   "fit": {
+    "src": "112",
+    "enc_bytes": "131",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=112;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_cccd35eb807e",
+   "class": "dialogue",
+   "jp": "湖のきれいな{1A}水は\\n{1A}この村にも{1A}流れてくるのよ\\n{1A}とても澄んでて{1A}きもちいい水{1B}",
+   "jp_show": "湖のきれいな 水は\\n この村にも 流れてくるのよ\\n とても澄んでて きもちいい水",
+   "old_en": "The lake's lovely water\\n flows into this village too.\\n It's so clear and refreshing.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "54",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bcc82b763b64",
+   "class": "dialogue",
+   "jp": "以前はね{1A}とってもきれいな水が\\n{1A}湖から流れてきてたのよ{1A}それが\\n{1A}ひどいもんよね{1A}魚もすまないわ{1B}",
+   "jp_show": "以前はね とってもきれいな水が\\n 湖から流れてきてたのよ それが\\n ひどいもんよね 魚もすまないわ",
+   "old_en": "The lake used to send us really clean water.\\n Now it's awful, isn't it? Even the fish can't live in it.",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "63",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b5f0a459f005",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}ほんとによかったわ{1B}\\n{1A}水が元のように{1A}きれいになって{1B}\\n{1A}神様{1A}いつまでもお守りください{1B}",
+   "jp_show": "まあ ほんとによかったわ \\n 水が元のように きれいになって \\n 神様 いつまでもお守りください",
+   "old_en": "Oh my, how wonderful.\\n The water is clean again, just like before.\\n God, please watch over us always.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "65",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ded8a9c1182c",
+   "class": "dialogue",
+   "jp": "水が汚れたのは\\n{1A}シーアランドの守り神の石像に\\n{1A}何かあったせいだわ{1A}きっと{1B}\\n{1E}だって{1A}昔から\\n{1A}シーアランドの守り神様は\\n{1A}水の神様だっていうもの{1B}",
+   "jp_show": "水が汚れたのは\\n シーアランドの守り神の石像に\\n 何かあったせいだわ きっと \\n{1E}だって 昔から\\n シーアランドの守り神様は\\n 水の神様だっていうもの",
+   "old_en": "The water got dirty because something\\n happened to the Stone Idol, Sealand's guardian deity.\\n I'm sure of it.\\n{1E}After all, since long ago,\\n Sealand's guardian deity\\n has been the god of water.",
+   "constraints": "max_slot=90;lines<=1",
+   "fit": {
+    "src": "90",
+    "enc_bytes": "125",
+    "overflow_bytes": "35",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=90;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ea057c95099b",
+   "class": "dialogue",
+   "jp": "なんだい{1A}あんた\\n{1A}ウサギみてえな{1A}耳くっつけてよ\\n{1A}仮そう大会でも{1A}あるんかよ？",
+   "jp_show": "なんだい あんた\\n ウサギみてえな 耳くっつけてよ\\n 仮そう大会でも あるんかよ？",
+   "old_en": "What's this, you\\n stuck rabbit ears on?\\n Is there a costume contest or something?",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "55",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  }
+ ]
+}

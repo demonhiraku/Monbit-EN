@@ -1,0 +1,117 @@
+{
+ "batch_id": "b110_bank_085",
+ "scene": "bank_085",
+ "prev": [],
+ "next": [],
+ "names": "邪王ブール = Buul; 邪帝ギール = Gheel",
+ "rows": [
+  {
+   "unit_id": "u_a7411807d9e6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "ムオ{1A}ムオーン{1B}\\n{1A}おお{1A}よく来たな\\n{1A}元気そうではないか{1B}",
+   "jp_show": "ムオ ムオーン \\n おお よく来たな\\n 元気そうではないか",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_2c3f7ee23010",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "私も{1A}子供も{1A}元気でいるぞ{1B}\\n{1A}このような島でも\\n{1A}うわさは{1A}流れてくるものだ",
+   "jp_show": "私も 子供も 元気でいるぞ \\n このような島でも\\n うわさは 流れてくるものだ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_aaf63ae24d51",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "ますます{1A}たくましくなって\\n{1A}邪悪の者と\\n{1A}戦い続けているようだな",
+   "jp_show": "ますます たくましくなって\\n 邪悪の者と\\n 戦い続けているようだな",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_39a821820bcf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "ムオ{1A}ムオーン{1B}\\n{1A}その愛と{1A}勇気のある行動が\\n{1A}世界を{1A}平和にできるはずだ",
+   "jp_show": "ムオ ムオーン \\n その愛と 勇気のある行動が\\n 世界を 平和にできるはずだ",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_6342f438ff33",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=60",
+   "jp": "平和にできるはずだ\\n",
+   "jp_show": "平和にできるはずだ\\n",
+   "legacy_len": 18
+  },
+  {
+   "unit_id": "u_be99520e83a3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "だが{1A}ギールを甘くみてはいかん{1B}\\n{1A}できるだけ{1A}力をつけてから\\n{1A}戦いを{1A}挑むことだぞ",
+   "jp_show": "だが ギールを甘くみてはいかん \\n できるだけ 力をつけてから\\n 戦いを 挑むことだぞ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_45c18bd6f1c7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "さあ{1A}何を{1A}ぐずぐずしているのだ\\n{1A}村へ{1A}戻っていなさい\\n{1A}島を{1A}陸まで{1A}押してあげよう{1B}",
+   "jp_show": "さあ 何を ぐずぐずしているのだ\\n 村へ 戻っていなさい\\n 島を 陸まで 押してあげよう",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_4fba5ec4d114",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=3",
+   "jp": "ムオーン{1B}\\n{1A}おどろかんでも{1A}いいのだよ\\n{1A}",
+   "jp_show": "ムオーン \\n おどろかんでも いいのだよ\\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_83ca906a5ae7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=84;lines<=7",
+   "jp": "私が{1A}人を喰うとでも\\n{1A}思ったのかい？\\n{1A}それは{1A}人々のうわささ\\n{1E}\\nムオ{1A}ムオーン{1B}\\n{1A}私は{1A}おまえを{1A}知ってるよ\\n{1A}私の子を{1A}助けてくれただろ？",
+   "jp_show": "私が 人を喰うとでも\\n 思ったのかい？\\n それは 人々のうわささ\\n{1E}\\nムオ ムオーン \\n 私は おまえを 知ってるよ\\n 私の子を 助けてくれただろ？",
+   "legacy_len": 117
+  },
+  {
+   "unit_id": "u_e0c57d4df2ec",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=187;lines<=12",
+   "jp": "おまえが{1A}海をきれいに\\n{1A}してくれた{1A}おかげで\\n{1A}子供が{1A}帰って来れたんだよ\\n{1E}困ったことに{1A}なったようだな\\n{1A}村を{1A}流してしまうとは…\\n{1A}邪悪の者の{1A}仕業だろうさ\\n{1E}おまえは{1A}その力をもって\\n{1A}邪王ブールを倒し\\n{1A}アメリの印を{1A}取り返すのか？\\n{1E}ならば{1A}私と子供で\\n{1A}おまえと{1A}村の人々を\\n{1A}助けて{1A}やろうじゃないか",
+   "jp_show": "おまえが 海をきれいに\\n してくれた おかげで\\n 子供が 帰って来れたんだよ\\n{1E}困ったことに なったようだな\\n 村を 流してしまうとは…\\n 邪悪の者の 仕業だろうさ\\n{1E}おまえは その力をもって\\n 邪王ブールを倒し\\n アメリの印を 取り返すのか？\\n{1E}ならば 私と子供で\\n おまえと 村の人々を\\n 助けて やろうじゃないか",
+   "legacy_len": 297
+  },
+  {
+   "unit_id": "u_50d2c53a4c86",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "ムオ{1A}ムオオーン{1B}\\n{1A}なあに{1A}子供を助けてもらった\\n{1A}そのお礼だよ",
+   "jp_show": "ムオ ムオオーン \\n なあに 子供を助けてもらった\\n そのお礼だよ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_98e7057bd78e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=85;lines<=6",
+   "jp": "私らなら{1A}村の島くらい\\n{1A}大陸まで{1A}押してやる力はあるさ\\n{1A}まかしときなよ\\n{1E}村へ戻って{1A}いなさいな\\n{1A}さあ{1A}早く\\n{1A}村へ戻り{1A}じっとしてなさいな",
+   "jp_show": "私らなら 村の島くらい\\n 大陸まで 押してやる力はあるさ\\n まかしときなよ\\n{1E}村へ戻って いなさいな\\n さあ 早く\\n 村へ戻り じっとしてなさいな",
+   "legacy_len": 100
+  }
+ ]
+}

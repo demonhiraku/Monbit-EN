@@ -1,0 +1,139 @@
+{
+ "batch_id": "r137_b137_bank_108",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; 汚れたドレス = Dirty Dress (short: Dirty); 神火のランプ = Holy Fire Lamp (short: Holy Lamp); 氷のテント = Ice Tent; 霧のローブ = Mist Robe; 美しいドレス = Pretty Dress (short: Pretty); 超元気のコケ = Super Vigor Moss (short: VigorMoss); デール = Dale; マランゼ = Maranze; ターラ = Tara; 邪王 = Evil King; トスク族 = Tosk",
+ "rows": [
+  {
+   "unit_id": "u_ece27a2d1c58",
+   "class": "dialogue",
+   "jp": "おいら{1A}村の見張り番さ\\n{1A}あんたら{1A}邪悪の軍団のいる中\\n{1A}よくここまで{1A}来なすったねえ",
+   "jp_show": "おいら 村の見張り番さ\\n あんたら 邪悪の軍団のいる中\\n よくここまで 来なすったねえ",
+   "en": "I'm the village watchman.\\n With the evil army about,\\n you folks sure came far."
+  },
+  {
+   "unit_id": "u_b9e5a5a75c86",
+   "class": "dialogue",
+   "jp": "ひゅーっ{1B}{1A}まいっちまったなぁ\\n{1A}この寒い中{1A}見張り番だよ{1A}でもな\\n{1A}邪悪の軍団が{1A}やって来たらよ",
+   "jp_show": "ひゅーっ まいっちまったなぁ\\n この寒い中 見張り番だよ でもな\\n 邪悪の軍団が やって来たらよ",
+   "en": "Whew, this is rough.\\n Standing watch in this cold. But hey,\\n if the evil army comes, then..."
+  },
+  {
+   "unit_id": "u_87ca90e5bf9e",
+   "class": "dialogue",
+   "jp": "おいら·11·人じゃ{1A}どうもなんねえよ\\n{1A}にしても…{1A}あんたら\\n{1A}よくここまで{1A}来なすったねえ",
+   "jp_show": "おいら[11]人じゃ どうもなんねえよ\\n にしても… あんたら\\n よくここまで 来なすったねえ",
+   "en": "With only [11] of us, I can't do a thing.\\n Still... you folks\\n sure made it far."
+  },
+  {
+   "unit_id": "u_26ec59c6c77f",
+   "class": "dialogue",
+   "jp": "親切は{1A}決して忘れません{1B}\\n{1A}どうか{1A}無理をなさらず\\n{1A}いつまでも{1A}お元気で{1B}",
+   "jp_show": "親切は 決して忘れません \\n どうか 無理をなさらず\\n いつまでも お元気で",
+   "en": "I won't forget your kindness\\nPlease don't overdo it\\nAlways be well."
+  },
+  {
+   "unit_id": "u_c5bee8ee2317",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}お元気でなによりです\\n{1A}届けていただいた{1A}美しいドレスは\\n{1A}大切に{1A}しまってありますわ{1B}",
+   "jp_show": "まあ お元気でなによりです\\n 届けていただいた 美しいドレスは\\n 大切に しまってありますわ",
+   "en": "My, I'm glad you're well.\\n I've kept the Pretty Dress you brought\\n safe and sound."
+  },
+  {
+   "unit_id": "u_e4ca49ff9f08",
+   "class": "dialogue",
+   "jp": "まあ{1A}私の探していたドレスを…\\n{1A}うれしいー{1B}\\n{1A}早く見せて{1A}くださいなっ{1B}\\n{1E}んまあっ{1B}{1A}失礼ねっ{1B}{1B}\\n{1A}私のお母さんの形見は\\n{1A}こんな{1A}汚れたドレスじゃないわ\\n{1E}あ…ゴメンなさい\\n{1A}せっかく持って来ていただいたのに\\n{1A}でも{1A}私の探しているものは…\\n{1E}こんなに{1A}汚れていないのよ\\n{1A}美しいドレスだったのよ…グスン\\n{1A}ああ{1A}どうしましょう{1A}グスンッ\\n{1E}旅の方{1A}お願い{1B}\\n{1A}もしも{1A}美しいドレスを見かけたら\\n{1A}届けて欲しいの…お礼はするわ{1B}",
+   "jp_show": "まあ 私の探していたドレスを…\\n うれしいー \\n 早く見せて くださいなっ \\n{1E}んまあっ 失礼ねっ \\n 私のお母さんの形見は\\n こんな 汚れたドレスじゃないわ\\n{1E}あ…ゴメンなさい\\n せっかく持って来ていただいたのに\\n でも 私の探しているものは…\\n{1E}こんなに 汚れていないのよ\\n 美しいドレスだったのよ…グスン\\n ああ どうしましょう グスンッ\\n{1E}旅の方 お願い \\n もしも 美しいドレスを見かけたら\\n 届けて欲しいの…お礼はするわ",
+   "en": "Oh my, the dress I sought...\\n I'm so glad!\\n Please show me now!\\n{1E}Oh my! Forgive me!\\n My mother's keepsake\\n is no such dirty dress!\\n{1E}Ah... I'm sorry.\\n You took such trouble to bring it,\\n but what I seek is...\\n{1E}It's not so dirty.\\n It was a pretty dress... sniffle.\\n Oh, what can I do? Sniffle.\\n{1E}Traveler, please.\\n If you see a pretty dress,\\n bring it here... I'll pay you."
+  },
+  {
+   "unit_id": "u_4b63a66c6656",
+   "class": "dialogue",
+   "jp": "ああ{1A}どうしましょう{1A}おろおろ…\\n{1A}私の大切な{1A}お母さんの形見の品\\n{1A}美しいドレスを{1A}無くしたみたい\\n{1E}それとも{1A}盗まれたのかしら…\\n{1A}ああ{1A}どうしましょ{1A}おろおろ\\n{1A}旅の方{1A}お願いを聞いてね{1B}\\n{1E}もしも{1A}旅先で{1A}美しいドレスを\\n{1A}見つけることがあったなら\\n{1A}私に{1A}届けてもらえないかしら…\\n{1E}もちろん{1A}お礼はさせていただくわ\\n{1A}私のお気に入りの{1A}霧のローブを\\n{1A}あなたに{1A}さしあげましょう{1B}",
+   "jp_show": "ああ どうしましょう おろおろ…\\n 私の大切な お母さんの形見の品\\n 美しいドレスを 無くしたみたい\\n{1E}それとも 盗まれたのかしら…\\n ああ どうしましょ おろおろ\\n 旅の方 お願いを聞いてね \\n{1E}もしも 旅先で 美しいドレスを\\n 見つけることがあったなら\\n 私に 届けてもらえないかしら…\\n{1E}もちろん お礼はさせていただくわ\\n 私のお気に入りの 霧のローブを\\n あなたに さしあげましょう",
+   "en": "Oh, what do I do? I'm in a tizzy...\\n I seem to have lost my dear\\n mother's keepsake, a Pretty Dress.\\n{1E}Or maybe it was stolen...?\\n Oh, what do I do? I'm in a tizzy.\\n Traveler, please hear my plea.\\n{1E}If you ever find a Pretty Dress\\n on your travels,\\n could you bring it to me...?\\n{1E}Of course, I'll reward you.\\n My favorite Mist Robe\\n is yours."
+  },
+  {
+   "unit_id": "u_e0e49e7ae4b5",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}まあ{1A}まあ{1A}まあーっ{1B}\\n{1A}あなたの持ってらっしゃるのは…\\n{1A}",
+   "jp_show": "まあ まあ まあ まあーっ \\n あなたの持ってらっしゃるのは…\\n",
+   "en": "Oh my, oh my, oh my, oh my!\\n What you're carrying is..."
+  },
+  {
+   "unit_id": "u_c917f9d4d823",
+   "class": "dialogue",
+   "jp": "うれしいー{1B}{1A}これこそ探してた\\n{1A}お母さんの形見の{1A}美しいドレス{1B}\\n{1A}ほんとに{1A}ほんとにありがとう{1B}\\n＠·10·は\\n美しいドレスを\\n村の娘に{1A}手渡した{1B}",
+   "jp_show": "うれしいー これこそ探してた\\n お母さんの形見の 美しいドレス \\n ほんとに ほんとにありがとう \\n@[10]は\\n美しいドレスを\\n村の娘に 手渡した",
+   "en": "I'm so happy! This is the very thing I sought,\\n my mother's keepsake, the Pretty Dress.\\n Thank you, truly, truly!\\n@[10] handed the\\nPretty Dress over\\nto the village girl."
+  },
+  {
+   "unit_id": "u_7816b97ba97c",
+   "class": "dialogue",
+   "jp": "感謝感激です{1B}\\n{1A}お礼に{1A}霧のローブをさし上げます\\n{1A}どうぞ{1A}お受け取りください{1B}",
+   "jp_show": "感謝感激です \\n お礼に 霧のローブをさし上げます\\n どうぞ お受け取りください",
+   "en": "I'm truly grateful!\\n As thanks, take the Mist Robe.\\n Please accept it."
+  },
+  {
+   "unit_id": "u_74bf872ba31e",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n霧のローブを{1A}受け取った{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n霧のローブを 受け取った \\n",
+   "en": "@[10] received\\nthe Mist Robe."
+  },
+  {
+   "unit_id": "u_c70ef93bff5b",
+   "class": "dialogue",
+   "jp": "ここは{1A}私たちトスク族の村で\\n{1A}デールといいます\\n{1A}",
+   "jp_show": "ここは 私たちトスク族の村で\\n デールといいます\\n",
+   "en": "This is the village of us Tosk,\\n and it is called Dale."
+  },
+  {
+   "unit_id": "u_ec937261263b",
+   "class": "record",
+   "jp": "ラの村が{1A}ありましたのに\\n{1A}海へ流されてしまったとか…\\n{1E}ふしぎなことが{1A}あるものねえ\\n{1A}村の人たちは{1A}元気なのかしら",
+   "jp_show": "ラの村が ありましたのに\\n 海へ流されてしまったとか…\\n{1E}ふしぎなことが あるものねえ\\n 村の人たちは 元気なのかしら",
+   "en": "A village called Ra was swept out to sea...\\n{1E}How strange. Are the villagers okay?"
+  },
+  {
+   "unit_id": "u_e9cdd24af1e5",
+   "class": "dialogue",
+   "jp": "ここは{1A}私たちトスク族の村で\\n{1A}デールといいます\\n{1A}\\n{1E}南東の方角にある{1A}半島には\\n{1A}ここよりも大きな\\n{1A}ターラの村が{1A}ありますわ\\n{1E}そのターラの村には\\n{1A}マランゼの村の{1A}勇者のお婆さんの\\n{1A}お孫さんが住んでるそうですわね",
+   "jp_show": "ここは 私たちトスク族の村で\\n デールといいます\\n \\n{1E}南東の方角にある 半島には\\n ここよりも大きな\\n ターラの村が ありますわ\\n{1E}そのターラの村には\\n マランゼの村の 勇者のお婆さんの\\n お孫さんが住んでるそうですわね",
+   "en": "This is the village of us Tosk,\\n and it is called Dale.\\n \\n{1E}On the peninsula to the southeast,\\n there is the village of Tara,\\n which is larger than this one.\\n{1E}In that village of Tara, they say,\\n the grandchild of the hero's grandmother\\n from the village of Maranze lives."
+  },
+  {
+   "unit_id": "u_6497d39743c5",
+   "class": "dialogue",
+   "jp": "すごい者が{1A}いたもんだなあ{1B}\\n{1A}あの邪王ブールを倒すだなんて\\n{1A}とても{1A}おれたちにはできんぜ\\n{1E}あんた方{1A}旅をしてて{1A}その勇者に\\n{1A}出会ったことは{1A}ないのかい？\\n{1A}一度{1A}お目にかかりたいもんだよ",
+   "jp_show": "すごい者が いたもんだなあ \\n あの邪王ブールを倒すだなんて\\n とても おれたちにはできんぜ\\n{1E}あんた方 旅をしてて その勇者に\\n 出会ったことは ないのかい？\\n 一度 お目にかかりたいもんだよ",
+   "en": "What a remarkable guy!\\n To defeat that Evil King Buul...\\n We could never do that.\\n{1E}You folks, as you travel, have you never\\n met that hero?\\n I'd love to see them once.\\n"
+  },
+  {
+   "unit_id": "u_d5572cf0dbf6",
+   "class": "dialogue",
+   "jp": "どうもこの{1A}アメリランドに\\n{1A}異常な寒さを{1A}もたらしたのは\\n{1A}邪帝ギールの部下の邪王…あの",
+   "jp_show": "どうもこの アメリランドに\\n 異常な寒さを もたらしたのは\\n 邪帝ギールの部下の邪王…あの",
+   "en": "It seems the one who brought this abnormal cold\\n to Amerirand is the Evil King, a subordinate\\n of Evil Emperor Gheel... that one"
+  },
+  {
+   "unit_id": "u_33f0d1f0991a",
+   "class": "dialogue",
+   "jp": "邪王ブールの{1A}しわざらしいぜ{1B}\\n{1A}奴は{1A}ものすごい吹雪を\\n{1A}おこすことが{1A}できるそうだ{1B}",
+   "jp_show": "邪王ブールの しわざらしいぜ \\n 奴は ものすごい吹雪を\\n おこすことが できるそうだ",
+   "en": "Seems Evil King Buul did it.\\n They say he can stir up\\n a huge blizzard."
+  },
+  {
+   "unit_id": "u_129d87227dc2",
+   "class": "dialogue",
+   "jp": "そんな{1A}吹雪にでも会ったら\\n{1A}うわさに聞く神火のランプでしか\\n{1A}身を守ることは{1A}できんだろうぜ{1B}",
+   "jp_show": "そんな 吹雪にでも会ったら\\n うわさに聞く神火のランプでしか\\n 身を守ることは できんだろうぜ",
+   "en": "If a blizzard hits, only the\\n fabled Holy Fire Lamp can\\n protect you, I'd say."
+  },
+  {
+   "unit_id": "u_30a4a2d52c9e",
+   "class": "dialogue",
+   "jp": "氷のテントを{1A}見たことあったかね\\n{1A}雪の上にだけ現れる{1A}テントじゃが\\n{1A}もう{1A}見ることはないじゃろう\\n{1E}氷のテントは{1A}春の訪れと共に\\n{1A}消え失せてしまうという\\n{1A}ふしぎな物じゃからのう{1A}ほっほっ",
+   "jp_show": "氷のテントを 見たことあったかね\\n 雪の上にだけ現れる テントじゃが\\n もう 見ることはないじゃろう\\n{1E}氷のテントは 春の訪れと共に\\n 消え失せてしまうという\\n ふしぎな物じゃからのう ほっほっ",
+   "en": "Have you ever seen an Ice Tent?\\n It appears only on snow,\\n but you won't see one now.\\n{1E}They say the Ice Tent vanishes\\n when spring comes.\\n It's a strange thing, ho ho."
+  }
+ ]
+}

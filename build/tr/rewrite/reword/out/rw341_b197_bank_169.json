@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw341_b197_bank_169",
+ "fingerprint": "05caa35f46e6e8eb",
+ "units": {
+  "u_a87abeb4dc82": {
+   "old": "My, how good of you to come, traveler.\\n I am Bing, mistress of this castle.\\n",
+   "new": "Welcome, traveler.\\n I am Bing, mistress of this castle.",
+   "round": 1
+  },
+  "u_5a340fe4758d": {
+   "old": "Ho",
+   "new": "O",
+   "round": 2
+  },
+  "u_aba7f9d5b996": {
+   "old": "Eh? I... the Evil King?\\n Oh my, wherever did you hear\\n such baseless rumors... ho ho.",
+   "new": "Eh? I... Evil King?\\n Oh, where'd you hear\\n such a baseless rumor... ho ho.",
+   "round": 2
+  },
+  "u_0670de4e43f2": {
+   "old": "Bing shot red light from those eyes\\nand pierced through the eyes of @[10] and the others.",
+   "new": "Bing's eyes shone red, piercing @[10] and others' eyes.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

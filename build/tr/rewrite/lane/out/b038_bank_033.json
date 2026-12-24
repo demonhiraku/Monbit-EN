@@ -1,0 +1,95 @@
+{
+ "batch_id": "b038_bank_033",
+ "ok": true,
+ "units": {
+  "u_34e21ad2d61d": {
+   "faithful": "Oh, hero @M, how are you?",
+   "final": "Oh, hero @M, how are you?"
+  },
+  "u_18d33b875a75": {
+   "faithful": "What? You wiped out those ant monsters?\\nWhat a brave young one you are!",
+   "final": "What? You wiped out those ant monsters?\\nWhat a brave young one!"
+  },
+  "u_40968b292388": {
+   "faithful": "They say the ant monsters spit formic acid at you.\\nWe could never stand up to them.",
+   "final": "They say the ant monsters spit formic acid.\\nWe could never stand up to them."
+  },
+  "u_3909fda76ad0": {
+   "faithful": "Ah, is that a dragon you have with you?\\n \\n{1E}Th-then you are... the Great Priest of the Monbit?\\nOh, hope is rising!",
+   "final": "Ah, is that a dragon you have with you?\\n \\n{1E}Th-then you are... the Great Priest of the Monbit?\\nOh, there is hope now!"
+  },
+  "u_6bdb15d425a1": {
+   "faithful": "To defeat the evil ones,\\nyou can't do it without a dragon.\\nBut even with a dragon,\\n{1E}without a Monbit who can control the dragon,\\nit's no use.\\nAhh, it's hopeless now...",
+   "final": "To beat the evil ones,\\nyou need a dragon.\\nBut even with a dragon,\\n{1E}without a Monbit to control it,\\nit's no use.\\nAhh, it's hopeless now..."
+  },
+  "u_32f248cc8273": {
+   "faithful": "I hear the town of Eden is lively, aren't I right?\\nAnd they say there's a storage shop too.",
+   "final": "I hear the town of Eden is lively.\\nAnd they say there's a storage shop too."
+  },
+  "u_8807d2600547": {
+   "faithful": "The quicksand is gone.\\nThanks to you, we can now get to town too.",
+   "final": "The quicksand is gone.\\nThanks to you, we can get to town now."
+  },
+  "u_636c57f8a797": {
+   "faithful": "The town of Eden is to the northeast of the village,\\nbut because of the quicksand,\\nwe can no longer come and go.",
+   "final": "The town of Eden is northeast of the village,\\nbut the quicksand\\nhas cut off all travel."
+  },
+  "u_83722929d08e": {
+   "faithful": "Are you a companion of the hero who saved our village?\\nAfter all, your ears are long.",
+   "final": "Are you a friend of the hero who saved our village?\\nAfter all, your ears are long."
+  },
+  "u_deded88cddc3": {
+   "faithful": "You're the hero who stopped the quicksand, right?\\nYes, of course I remember you.",
+   "final": "You're the hero who stopped the quicksand, right?\\nYes, of course I remember you."
+  },
+  "u_478dabf1fafd": {
+   "faithful": "Ah, thank goodness, the quicksand is gone.\\nFor a while I wondered what would become of us.",
+   "final": "Ah, thank goodness, the quicksand is gone.\\nI wondered what would become of us."
+  },
+  "u_f4e5fb0fc31d": {
+   "faithful": "H-help! Our house is being swallowed by the quicksand!",
+   "final": "H-help! Our house is being swallowed by the quicksand!"
+  },
+  "u_4885a4f33132": {
+   "faithful": "This is the village of Tokos.",
+   "final": "This is Tokos village."
+  },
+  "u_0185e31a10c3": {
+   "faithful": "Hee-hee!\\nThe Milk is tasty and fresh today too.",
+   "final": "Hee-hee!\\nThe Milk is tasty today too."
+  },
+  "u_1f4814f94a04": {
+   "faithful": "The light goes out, the quicksand comes,\\nand even the cows got a fright\\nand stopped giving Milk.",
+   "final": "The light goes out, the quicksand comes,\\nand the cows got a fright\\nand stopped giving Milk."
+  },
+  "u_2ed038c64d82": {
+   "faithful": "Moo!",
+   "final": "Moo!"
+  },
+  "u_858b869b2e55": {
+   "faithful": "Moo moo!",
+   "final": "Moo moo!"
+  },
+  "u_f97a803368f2": {
+   "faithful": "D-damn... I've been done in by an evil monster.\\nAnd I was just one step from the village, but I can't move",
+   "final": "D-damn... an evil monster got me.\\nI was one step from the village, but I can't move"
+  },
+  "u_bd8221b2a688": {
+   "faithful": "my legs.",
+   "final": "my legs."
+  },
+  "u_15382b940476": {
+   "faithful": "Traveler, if... if you have @[11],\\ncould you give it to me?",
+   "final": "Traveler, if... if you have @[11],\\ncould you give it to me?"
+  },
+  "u_de3f9c6441e2": {
+   "faithful": "I-is that so... What a shame.\\nSo I'll die here after all...\\nI wanted to see my wife one more time.",
+   "final": "I-is that so... What a shame.\\nSo I'll die here after all...\\nI wanted to see my wife once more."
+  },
+  "u_7c0cdc4c6f41": {
+   "faithful": "@[10] handed @[11] to the soldier.",
+   "final": "@[10] handed @[11] to the soldier."
+  }
+ },
+ "bad": {}
+}

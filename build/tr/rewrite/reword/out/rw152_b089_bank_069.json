@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw152_b089_bank_069",
+ "fingerprint": "76208d919b7e366a",
+ "units": {
+  "u_d26a5d00e0f0": {
+   "old": "In Bimaal, they say there's a cute girl\\nwho's a great dancer.\\nI'd like to go see her once.",
+   "new": "In Bimaal, they say a cute girl\\ndances really well.\\nI'd like to see her once.",
+   "round": 1
+  },
+  "u_4eec8034f26c": {
+   "old": "Evil Emperor Gheel's army of the evil one\\nis swarming everywhere,\\nand you're traveling? You're brave.",
+   "new": "Evil Emperor Gheel's army swarms\\nall over, and you travel?\\nYou're brave.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

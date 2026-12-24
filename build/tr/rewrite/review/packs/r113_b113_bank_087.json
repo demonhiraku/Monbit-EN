@@ -1,0 +1,125 @@
+{
+ "batch_id": "r113_b113_bank_087",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; ムラサキ真珠 = Purple Pearl (short: PurPearl)",
+ "rows": [
+  {
+   "unit_id": "u_699cdf5c0125",
+   "class": "fullscan-candidate",
+   "jp": "う{1A}ううーん…",
+   "jp_show": "う ううーん…",
+   "en": "Uhh...ugh"
+  },
+  {
+   "unit_id": "u_d4286184b5fc",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}あなたは…\\n{1A}ありがとう{1B}\\n{1A}助けに{1A}来てくださったのね{1B}",
+   "jp_show": "まあ あなたは…\\n ありがとう \\n 助けに 来てくださったのね",
+   "en": "Oh, you...\\n Thank you.\\n You came to help me, right?"
+  },
+  {
+   "unit_id": "u_388d0a1734a5",
+   "class": "dialogue",
+   "jp": "なんて{1A}勇気のある方でしょう\\n{1A}私はもう{1A}だいじょうぶよ\\n{1A}",
+   "jp_show": "なんて 勇気のある方でしょう\\n 私はもう だいじょうぶよ\\n",
+   "en": "How brave you are!\\n I'm all right now.\\n"
+  },
+  {
+   "unit_id": "u_7cf96a867177",
+   "class": "dialogue",
+   "jp": "心配をかけて{1A}ごめんなさい\\n{1A}私のために道草をさせてしまって…\\n{1A}私{1A}とてもうれしいわ{1B}",
+   "jp_show": "心配をかけて ごめんなさい\\n 私のために道草をさせてしまって…\\n 私 とてもうれしいわ",
+   "en": "Sorry to worry you.\\n I made you go out of your way...\\n I'm so very happy."
+  },
+  {
+   "unit_id": "u_ef0f197979f3",
+   "class": "dialogue",
+   "jp": "さあ{1A}行きましょう\\n{1A}邪帝ギールの城を{1A}目指して{1B}\\n{1A}",
+   "jp_show": "さあ 行きましょう\\n 邪帝ギールの城を 目指して \\n",
+   "en": "Let's go.\\n To Evil Emperor Gheel's castle.\\n"
+  },
+  {
+   "unit_id": "u_3a2d3383247d",
+   "class": "markerless-plain",
+   "jp": "王女＠Ｑが\\n＠Ｍと＠Ｄの\\n旅の仲間に{1A}加わった",
+   "jp_show": "王女@Qが\\n@Mと@Dの\\n旅の仲間に 加わった",
+   "en": "Princess @Q\\nnow travels with @M\\nand @D."
+  },
+  {
+   "unit_id": "u_133bc498305a",
+   "class": "dialogue",
+   "jp": "あら？{1A}私の耳飾り…片方しか{1B}\\n{1A}\\n{1A}\\n王女＠Ｑが\\n話しかけてきた{1B}\\n{1A}\\n{1E}＠Ｍさま{1A}もしや…\\n{1A}耳飾りを{1A}知らないかしら？\\n{1A}",
+   "jp_show": "あら？ 私の耳飾り…片方しか \\n \\n \\n王女@Qが\\n話しかけてきた \\n \\n{1E}@Mさま もしや…\\n 耳飾りを 知らないかしら？\\n",
+   "en": "Oh? My earring... only one...\\n \\n \\nPrincess @Q\\nspoke to you.\\n \\n{1E}@M, could it be...\\n do you know of an earring?\\n"
+  },
+  {
+   "unit_id": "u_0d054b1b22c0",
+   "class": "markerless-plain",
+   "jp": "王女＠Ｑに{1A}耳飾りを\\n渡しますか？\\n{1A}",
+   "jp_show": "王女@Qに 耳飾りを\\n渡しますか？\\n",
+   "en": "Give the earring\\nto Princess @Q?\\n"
+  },
+  {
+   "unit_id": "u_a7c8d5a57bb8",
+   "class": "dialogue",
+   "jp": "え{1B}{1A}持っててくださったの？\\n{1A}ありがとう{1A}＠Ｍさま{1B}\\n{1A}私には{1A}大事な装備だったの{1B}\\n王女＠Ｑは\\n耳飾りを{1A}受けとった{1B}\\n{1A}",
+   "jp_show": "え 持っててくださったの？\\n ありがとう @Mさま \\n 私には 大事な装備だったの \\n王女@Qは\\n耳飾りを 受けとった \\n",
+   "en": "Oh, you kept it for me?\\n Thank you, @M.\\n It was important gear to me.\\nPrincess @Q\\nreceived the earring.\\n"
+  },
+  {
+   "unit_id": "u_0a54699c8bad",
+   "class": "markerless-plain",
+   "jp": "しかし{1A}モンビトは\\n耳飾りを{1A}持っていないことに\\n気がついた{1B}\\n",
+   "jp_show": "しかし モンビトは\\n耳飾りを 持っていないことに\\n気がついた \\n",
+   "en": "However, Monbit\\nrealized he did not\\nhave the earring.\\n"
+  },
+  {
+   "unit_id": "u_7b4df4f68749",
+   "class": "dialogue",
+   "jp": "ごめんなさい{1B}{1A}気にしないで…\\n{1A}ただ{1A}片方が無いと\\n{1A}不安な{1A}気がしただけなの{1B}",
+   "jp_show": "ごめんなさい 気にしないで…\\n ただ 片方が無いと\\n 不安な 気がしただけなの",
+   "en": "Sorry, don't mind it...\\n It's just that with one gone,\\n I felt uneasy, that's all."
+  },
+  {
+   "unit_id": "u_c95520c2e2b3",
+   "class": "dialogue",
+   "jp": "ギャー{1B}{1A}元気ギャ？{1A}よく来たな\\n{1A}オレの言った通り{1A}南の小島に\\n{1A}ムラサキ真珠は{1A}あったギャ？",
+   "jp_show": "ギャー 元気ギャ？ よく来たな\\n オレの言った通り 南の小島に\\n ムラサキ真珠は あったギャ？",
+   "en": "Gyaa! Genki-gya? You came!\\n Just like I said, the Purple Pearl\\n was on the small southern island, gya?"
+  },
+  {
+   "unit_id": "u_9b82fc12431f",
+   "class": "dialogue",
+   "jp": "おまえは{1A}勇気も力もあるギャ\\n{1A}海にゃ{1A}こえー奴もいるギャでな\\n{1A}気をつけてな{1A}元気でな{1A}ギャー{1B}",
+   "jp_show": "おまえは 勇気も力もあるギャ\\n 海にゃ こえー奴もいるギャでな\\n 気をつけてな 元気でな ギャー",
+   "en": "You've got courage and strength, gya.\\n There are scary guys in the sea too, gya,\\n so be careful. Stay well, gyaa!"
+  },
+  {
+   "unit_id": "u_6075c0e6c7e5",
+   "class": "dialogue",
+   "jp": "ギャー{1B}{1A}ギャー{1B}\\n{1A}\\n{1A}\\nプテラードが{1A}舞い降りて来た{1B}\\n{1A}\\n{1A}\\n{1E}ギャー{1B}{1A}なんギャ{1A}おまえは{1B}\\n{1A}オレのえさだギャ\\n{1A}よこどりは{1A}ゆるさんギャー{1B}",
+   "jp_show": "ギャー ギャー \\n \\n \\nプテラードが 舞い降りて来た \\n \\n \\n{1E}ギャー なんギャ おまえは \\n オレのえさだギャ\\n よこどりは ゆるさんギャー",
+   "en": "Gyaa, gyaa!\\n \\n \\nPterad swooped down.\\n \\n \\n{1E}Gyaa! What's this, gya? You're\\n my prey, gya!\\n You can't steal it, gyaa!"
+  },
+  {
+   "unit_id": "u_abcd58e91996",
+   "class": "dialogue",
+   "jp": "ありがとう{1B}{1A}もう悪さしないギャ\\n{1A}許してもらった{1A}お礼に\\n{1A}ムラサキ真珠のこと{1A}教えるギャ",
+   "jp_show": "ありがとう もう悪さしないギャ\\n 許してもらった お礼に\\n ムラサキ真珠のこと 教えるギャ",
+   "en": "Thank you. I won't be bad anymore, gya.\\n As thanks for forgiving me,\\n I'll tell you about the Purple Pearl, gya."
+  },
+  {
+   "unit_id": "u_a7494bb35b52",
+   "class": "dialogue",
+   "jp": "世にも珍しい{1A}真珠だギャ{1B}\\n{1A}それがある島を{1A}知ってるギャでよ\\n{1A}この島の南の小島に{1A}あるギャ{1B}\\n{1E}それと{1A}オレの持ってる\\n{1A}世界地図を{1A}おまえさんの\\n{1A}モードに{1A}入れとくギャでよ\\n{1E}モードで{1A}地図を見れば\\n{1A}どこにいるのか{1A}すぐわかるで\\n{1A}旅が{1A}とても楽になるだギャ{1B}\\n{1E}オレもう{1A}悪させんギャ{1B}\\n{1A}約束するギャでな{1B}\\n{1A}じゃな{1B}{1A}元気でな{1B}{1A}ギャー{1B}",
+   "jp_show": "世にも珍しい 真珠だギャ \\n それがある島を 知ってるギャでよ\\n この島の南の小島に あるギャ \\n{1E}それと オレの持ってる\\n 世界地図を おまえさんの\\n モードに 入れとくギャでよ\\n{1E}モードで 地図を見れば\\n どこにいるのか すぐわかるで\\n 旅が とても楽になるだギャ \\n{1E}オレもう 悪させんギャ \\n 約束するギャでな \\n じゃな 元気でな ギャー",
+   "en": "It's a pearl rare in this world, gya.\\n I know the island where it is, gya.\\n It's on the small island south of this island, gya.\\n{1E}Also, the world map I have,\\n I'll put it in your\\n Mode, gya.\\n{1E}Look at the map in Mode,\\n and you'll know right away where you are.\\n Travel gets much easier, gya.\\n{1E}I won't be bad anymore, gya.\\n I promise, gya.\\n Well then, stay well, gyaa!"
+  },
+  {
+   "unit_id": "u_fe8b63231d4e",
+   "class": "record",
+   "jp": "＠·10·は\\n吹雪を{1A}おこした{1B}",
+   "jp_show": "@[10]は\\n吹雪を おこした",
+   "en": "@[10] raised a blizzard."
+  }
+ ]
+}

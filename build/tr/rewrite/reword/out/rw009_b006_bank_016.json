@@ -1,0 +1,54 @@
+{
+ "batch_id": "rw009_b006_bank_016",
+ "fingerprint": "4ee18433efef18c0",
+ "units": {
+  "u_32a314c718e0": {
+   "old": "<@[10]> MP cost @[11]\\nCreates a bubble protecting all party members from enemy magic attacks",
+   "new": "@[10] Costs @[11] MP.\\nMagic that makes a bubble\\nshielding all allies from enemy magic.",
+   "round": 2
+  },
+  "u_e554ae7359b6": {
+   "old": "<@[10]> MP cost @[11]\\nAbout [18][15] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "new": "@[10] Costs MP @[11]\\n@[12] Vacuum Slash magic: about [18][15]\\npoints to all nearby foes",
+   "round": 3
+  }
+ },
+ "unfit": {
+  "u_f60eb9a6f80e": {
+   "old": "<@[10]> MP cost @[11]\\nAbout [12][15][10] points to [11] nearby enemies\\nAbout [11][12][15] points to all distant enemies\\n@[12] piercing light magic",
+   "draft": "<@[10]> MP cost @[11]\\nAbout [12][15][10] points to [11] nearby enemies\\nAbout [11][12][15] points to all distant enemies\\n@[12] piercing light magic",
+   "why": "missing/empty answer block",
+   "round": 2
+  },
+  "u_ed7c0cfbca1a": {
+   "old": "<@[10]> MP cost @[11]\\nAbout [11][13][15] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "draft": "<@[10]> MP cost @[11]\\nAbout [11][13][15] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "why": "missing/empty answer block",
+   "round": 2
+  },
+  "u_2e1b1701d8b7": {
+   "old": "<@[10]> MP cost @[11]\\nLures [11] distant enemies that show no sign of approaching closer to you",
+   "draft": "<@[10]> MP cost @[11]\\nLures [11] distant enemies that show no sign of approaching closer to you",
+   "why": "missing/empty answer block",
+   "round": 2
+  },
+  "u_1ad39575a97d": {
+   "old": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "draft": "<@[10]> MP cost @[11]\\nAbout [11][19][10] points to all nearby enemies\\n@[12] vacuum slash magic",
+   "why": "missing/empty answer block",
+   "round": 2
+  },
+  "u_8617f7fee127": {
+   "old": "<@[10]> MP cost @[11]\\nRaises the attack power of [11] party members to [12] times for the battle",
+   "draft": "<@[10]> MP cost @[11]\\nRaises the attack power of [11] party members to [12] times for the battle",
+   "why": "missing/empty answer block",
+   "round": 2
+  },
+  "u_6dc0b8fd9c29": {
+   "old": "<@[10]> MP cost @[11]\\nWraps [11] people in a mirror of light that reflects enemy magic attacks right back",
+   "draft": "<@[10]> MP cost @[11]\\nWraps [11] people in a mirror of light that reflects enemy magic attacks right back",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

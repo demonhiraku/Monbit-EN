@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw067_b042_bank_034",
+ "source_batch": "b042_bank_034",
+ "scene": "bank_034",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 光のつゆ草 = Dewgrass; ドーラの実 = Dora Fruit (short: DoraFruit); フープの輪 = Hoop Ring; 皮の鎧 = Leather Armor (short: HideML); 皮の兜 = Leather Helm (short: HideHL); 皮の盾 = Leather Shield (short: HideSH); ミルク = Milk; ププ = Pupu; 石像 = Stone Idol (short: Idol); マール = Marl; モンビット族 = Monbit",
+ "fingerprint": "824fa03d682a7798",
+ "rows": [
+  {
+   "unit_id": "u_02670108c7c8",
+   "class": "dialogue",
+   "jp": "また{1A}来なさい\\n{1A}とっといてやるでの{1B}",
+   "jp_show": "また 来なさい\\n とっといてやるでの",
+   "old_en": "Come again.\\nI'll save some for you.",
+   "constraints": "max_slot=20;lines<=1",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "21",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_899c5f2d65f7",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは防具屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちは防具屋だよ\\n どんな用事かね？",
+   "old_en": "Welcome.\\nThis is an armor shop.\\nWhat can I do for you?",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "34",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b9868a2507e6",
+   "class": "markerless-plain",
+   "jp": "フープの輪（ふーぷのわ）\\n行ったことのある{1A}村や町へ\\n瞬時に移動できる{1A}魔法の輪",
+   "jp_show": "フープの輪（ふーぷのわ）\\n行ったことのある 村や町へ\\n瞬時に移動できる 魔法の輪",
+   "old_en": "Hoop Ring\\nA magic ring that lets you instantly\\ntravel to villages and towns you've visited.",
+   "constraints": "max_slot=53",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "60",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53"
+   }
+  }
+ ]
+}

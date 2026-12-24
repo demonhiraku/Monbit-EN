@@ -1,0 +1,216 @@
+{
+ "batch_id": "b070_bank_054",
+ "scene": "bank_054",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_71fd41ad1478",
+   "jp": "ブキーッ なんだ そいつは…\\n なまいきに ツノを生やしてよ \\n おーしっ 俺様と勝負しろいっ"
+  },
+  {
+   "unit_id": "u_35086d0d6fe3",
+   "jp": "せっ者 トモホンと申す者\\n 先の戦いで ギールに敗れましてな\\n いわば落武者ですわい ハハハ\\n{1E}え ？ おぬし[11]人で毒の島へ…\\n それは大変なことで ありますぞ \\n 途中 どんな化物に出会うやら\\n{1E}しかし ドラゴンのためとあれば\\n 門を開けねば なりませんな\\n うーむ…\\n{1E}どれ せっ者お手伝いいたそう \\n なーに 困った時はおたがいさま\\n では まいりますか…ハハハハ"
+  }
+ ],
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; トモホン = Tomohon; ゴラン = Golan; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_37db2471a7a8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=1",
+   "jp": "旅の方{1A}ゴランの村へようこそ{1B}\\n{1A}ここは国境の村とも{1A}言ってね\\n{1A}北方は{1A}シーアランドなのよ{1B}",
+   "jp_show": "旅の方 ゴランの村へようこそ \\n ここは国境の村とも 言ってね\\n 北方は シーアランドなのよ",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_dc70bd7c8c04",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "モンビット族の大神官様が\\n{1A}印を使うことによって{1A}ドラゴンは\\n{1A}進化するそうですね{1B}",
+   "jp_show": "モンビット族の大神官様が\\n 印を使うことによって ドラゴンは\\n 進化するそうですね",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_20712a46c564",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "地割れのために{1A}村が別れちゃって\\n{1A}お店は{1A}みーんな\\n{1A}橋向こうに{1A}いっちゃったのよ",
+   "jp_show": "地割れのために 村が別れちゃって\\n お店は みーんな\\n 橋向こうに いっちゃったのよ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_a968000e79b0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "村の地割れに{1A}橋をかけられたのは\\n{1A}あなたと{1A}＠Ｄさんのおかげ\\n{1A}村人は皆{1A}感謝してます",
+   "jp_show": "村の地割れに 橋をかけられたのは\\n あなたと @Dさんのおかげ\\n 村人は皆 感謝してます",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_94ba0be95d0e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "始めのうちは{1A}化け物を\\n{1A}やっつけようとしたが\\n{1A}·14·対·11·でもかないやしねえ{1B}",
+   "jp_show": "始めのうちは 化け物を\\n やっつけようとしたが\\n [14]対[11]でもかないやしねえ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_a035348398f4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "弱っちまったよ{1B}\\n{1A}みんなで橋をかけたと思うと\\n{1A}化け物が来て{1A}壊して行きよるんだ",
+   "jp_show": "弱っちまったよ \\n みんなで橋をかけたと思うと\\n 化け物が来て 壊して行きよるんだ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_55d06ea6e358",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=1",
+   "jp": "やっぱり{1A}橋は\\n{1A}丸太で組んで渡すのが\\n{1A}てっとり早いよな{1B}",
+   "jp_show": "やっぱり 橋は\\n 丸太で組んで渡すのが\\n てっとり早いよな",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_d2262a358add",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=3",
+   "jp": "村に橋をかけたものの\\n{1A}自分じゃ{1A}渡ったことねえんだ\\n{1A}だって{1A}高所恐怖症なんだ…俺",
+   "jp_show": "村に橋をかけたものの\\n 自分じゃ 渡ったことねえんだ\\n だって 高所恐怖症なんだ…俺",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_e7564054be1c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "ひでえ{1B}{1A}ひどすぎる{1B}\\n{1A}奴がいる限り\\n{1A}この村にゃ平和はこねぅ",
+   "jp_show": "ひでえ ひどすぎる \\n 奴がいる限り\\n この村にゃ平和はこねぅ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_497cc3a27aba",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "ひでえよな\\n{1A}橋をかけたとたん\\n{1A}化け物がやって来て{1A}壊しちまう{1B}",
+   "jp_show": "ひでえよな\\n 橋をかけたとたん\\n 化け物がやって来て 壊しちまう",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_80b18ff419f4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "やっぱ\\n{1A}地割れには{1A}早いとこ\\n{1A}橋をかけんとな",
+   "jp_show": "やっぱ\\n 地割れには 早いとこ\\n 橋をかけんとな",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_e8f07eeb67f8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=3",
+   "jp": "ギールの邪悪な軍団の中には\\n{1A}分裂や合体する物もいるとか…\\n{1A}旅をする者は{1A}気をつけんとな{1B}",
+   "jp_show": "ギールの邪悪な軍団の中には\\n 分裂や合体する物もいるとか…\\n 旅をする者は 気をつけんとな",
+   "legacy_len": 97
+  },
+  {
+   "unit_id": "u_1f028126a92b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "こんな{1A}ツノのある化け物には\\n{1A}ツノを生やした{1A}ドラゴンでなきゃ\\n{1A}とても{1A}対抗できんぞい{1B}",
+   "jp_show": "こんな ツノのある化け物には\\n ツノを生やした ドラゴンでなきゃ\\n とても 対抗できんぞい",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_a1eb673c36ed",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "えれえこったい\\n{1A}せっかく橋をかけても\\n{1A}化け物が来て{1A}壊しちまうんだ",
+   "jp_show": "えれえこったい\\n せっかく橋をかけても\\n 化け物が来て 壊しちまうんだ",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_8bc4fdb764b8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "地割れに橋をかけたいが\\n{1A}まだ{1A}もう少し時間が\\n{1A}かかるようだな",
+   "jp_show": "地割れに橋をかけたいが\\n まだ もう少し時間が\\n かかるようだな",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_9488c20ce3e4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "いやー{1A}この橋には苦労しました{1B}\\n{1A}＠Ｄさんの{1A}おかげてす\\n{1A}いずれ{1A}もっと強くなられますな{1B}",
+   "jp_show": "いやー この橋には苦労しました \\n @Dさんの おかげてす\\n いずれ もっと強くなられますな",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_8631c2350be5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "この化け物に{1A}みんな困ってんだ\\n{1A}みんなで力を併せたって\\n{1A}橋を架けるくらいしかできんし…",
+   "jp_show": "この化け物に みんな困ってんだ\\n みんなで力を併せたって\\n 橋を架けるくらいしかできんし…",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_059facc77cbf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=85;lines<=6",
+   "jp": "せっかく{1A}みんなで\\n{1A}橋をかけても{1A}そのたんびに\\n{1A}化け物が来て{1A}橋を壊しよる\\n{1E}よーし{1A}みんな{1B}\\n{1A}めげずにもう一度\\n{1A}村のために{1A}橋をかけよーぜ{1B}",
+   "jp_show": "せっかく みんなで\\n 橋をかけても そのたんびに\\n 化け物が来て 橋を壊しよる\\n{1E}よーし みんな \\n めげずにもう一度\\n 村のために 橋をかけよーぜ",
+   "legacy_len": 122
+  },
+  {
+   "unit_id": "u_e989bd40f07f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "旅の人かい？{1A}悪いなあ\\n{1A}まだ当分{1A}地割れの向こうへ\\n{1A}行くことは無理のようだぜ{1B}",
+   "jp_show": "旅の人かい？ 悪いなあ\\n まだ当分 地割れの向こうへ\\n 行くことは無理のようだぜ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_a21ef379590e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=1",
+   "jp": "すいませーん{1B}\\n{1A}どいてくださーい{1B}",
+   "jp_show": "すいませーん \\n どいてくださーい",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_1f334aeda54d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "ブヒ{1A}ブヒヒッ\\n{1A}何度{1A}橋をかけたって\\n{1A}俺様が{1A}ぶっこわしてやるぜ{1B}",
+   "jp_show": "ブヒ ブヒヒッ\\n 何度 橋をかけたって\\n 俺様が ぶっこわしてやるぜ",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_fcd853b546b9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "ブヒヒッ{1A}なんだ？{1A}そりゃ…\\n{1A}とかげだか{1A}カエルだか\\n{1A}変なもん{1A}連れてやがるな{1B}",
+   "jp_show": "ブヒヒッ なんだ？ そりゃ…\\n とかげだか カエルだか\\n 変なもん 連れてやがるな",
+   "legacy_len": 65
+  }
+ ]
+}

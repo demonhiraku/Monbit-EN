@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw003_b068_bank_053",
+ "source_batch": "b068_bank_053",
+ "scene": "bank_053",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; ハレツキノコ = Burst Shroom (short: BurstShroom); 石像 = Stone Idol (short: Idol); トビー = Toby; リスカ = Riska; トルポノ = Torpono; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "c019c021cc2ce3cd",
+ "rows": [
+  {
+   "unit_id": "u_010ec9bd9e6e",
+   "class": "dialogue",
+   "jp": "あれ？{1A}ドラゴン連れてるの？\\n{1A}すごいなー\\n{1A}ずいぶん{1A}強そうなんだね{1B}",
+   "jp_show": "あれ？ ドラゴン連れてるの？\\n すごいなー\\n ずいぶん 強そうなんだね",
+   "old_en": "Huh? You've got a dragon with you? Wow, it looks pretty strong.",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "44",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  }
+ ]
+}

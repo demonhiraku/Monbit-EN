@@ -1,0 +1,216 @@
+{
+ "batch_id": "b205_bank_184",
+ "scene": "bank_184",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_b11906b580b6",
+   "jp": "そなたたちは この世界に\\n 平和を もたらすことのできる\\n 最後の 望み"
+  },
+  {
+   "unit_id": "u_082b75c164b8",
+   "jp": "今こそ そなたたちに\\n 我が意志を ゆだねよう\\n そして その意志の証を…"
+  }
+ ],
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; ドラズーガ = Drazga; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_32f452af60f4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "よくぞ来た\\n{1A}気力も体力も{1A}充分のようじゃな\\n{1A}ならば{1A}ギールに挑むがよい{1B}",
+   "jp_show": "よくぞ来た\\n 気力も体力も 充分のようじゃな\\n ならば ギールに挑むがよい",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_a6f05ce33461",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "邪帝ギールは\\n{1A}カリアランドの{1A}大火山にて\\n{1A}邪悪の力を",
+   "jp_show": "邪帝ギールは\\n カリアランドの 大火山にて\\n 邪悪の力を",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_4af97fedad47",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=7",
+   "jp": "蓄えていよう",
+   "jp_show": "蓄えていよう",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_b0b83042df19",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "ギールが再び{1A}世界に現れる前に\\n{1A}そなたたちの力にて\\n{1A}邪悪なる野望を{1A}打ち砕け{1B}",
+   "jp_show": "ギールが再び 世界に現れる前に\\n そなたたちの力にて\\n 邪悪なる野望を 打ち砕け",
+   "legacy_len": 83
+  },
+  {
+   "unit_id": "u_a52a3c9640e6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=84;lines<=1",
+   "jp": "聖竜となりし{1A}ドラゴンは\\n{1A}大火山を鎮め\\n{1A}火口内へと{1A}舞い降りよう\\n{1E}いざ{1A}行け{1B}\\n{1A}そなたたちの力で\\n{1A}邪帝ギールを{1A}滅ぼすのだ{1B}{1B}",
+   "jp_show": "聖竜となりし ドラゴンは\\n 大火山を鎮め\\n 火口内へと 舞い降りよう\\n{1E}いざ 行け \\n そなたたちの力で\\n 邪帝ギールを 滅ぼすのだ",
+   "legacy_len": 107
+  },
+  {
+   "unit_id": "u_0cc91521e392",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=271;lines<=1",
+   "jp": "大神官＠Ｍよ\\n{1A}王女＠Ｑよ{1A}そして\\n{1A}聖竜＠Ｄよ\\n{1E}そなたたちは{1A}ここで\\n{1A}倒れてしまっては\\n{1A}ならんのだ{1B}\\n{1E}邪帝ギールを{1A}倒し\\n{1A}世界の人々を{1A}邪悪の支配より\\n{1A}救わねばならん\\n{1E}今また\\n{1A}カリアランドの{1A}大火山へ行き\\n{1A}邪帝ギールに{1A}挑むことだ{1B}\\n{1E}そして{1A}ギールを滅ぼし\\n{1A}この世界に{1A}永遠なる平和を\\n{1A}築きあげ{1A}守りぬくことだ{1B}\\n{1E}いざ{1A}行け{1B}{1A}大火山へ{1B}\\n{1A}モンビットの力と{1A}その偉大な友\\n{1A}ドラゴンの力で{1A}ギールを倒せ{1B}{1B}",
+   "jp_show": "大神官@Mよ\\n 王女@Qよ そして\\n 聖竜@Dよ\\n{1E}そなたたちは ここで\\n 倒れてしまっては\\n ならんのだ \\n{1E}邪帝ギールを 倒し\\n 世界の人々を 邪悪の支配より\\n 救わねばならん\\n{1E}今また\\n カリアランドの 大火山へ行き\\n 邪帝ギールに 挑むことだ \\n{1E}そして ギールを滅ぼし\\n この世界に 永遠なる平和を\\n 築きあげ 守りぬくことだ \\n{1E}いざ 行け 大火山へ \\n モンビットの力と その偉大な友\\n ドラゴンの力で ギールを倒せ",
+   "legacy_len": 442
+  },
+  {
+   "unit_id": "u_9faa90a83d2e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=84;lines<=1",
+   "jp": "聖竜となりし{1A}＠Ｄは\\n{1A}大火山を鎮め\\n{1A}火口内へと{1A}舞い降りよう\\n{1E}いざ{1A}行け{1B}\\n{1A}そなたたちの力で\\n{1A}邪帝ギールを{1A}滅ぼすのだ{1B}{1B}",
+   "jp_show": "聖竜となりし @Dは\\n 大火山を鎮め\\n 火口内へと 舞い降りよう\\n{1E}いざ 行け \\n そなたたちの力で\\n 邪帝ギールを 滅ぼすのだ",
+   "legacy_len": 108
+  },
+  {
+   "unit_id": "u_d0391a35ad20",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=170",
+   "jp": "今{1A}ドラゴン＠Ｄは\\n平和の神の力により\\n最後の進化を{1A}終えようとしている\\n聖竜\\n伝説に伝え聞く\\nドラゴンの最終形態\\nみごとに生え揃った金色の鱗\\nたくましい四肢には{1A}力が溢れ\\nその瞳には{1A}勇気が燃える\\nそして\\n＠Ｄは{1A}究極の魔法である\\nドラズーガを{1A}覚えた",
+   "jp_show": "今 ドラゴン@Dは\\n平和の神の力により\\n最後の進化を 終えようとしている\\n聖竜\\n伝説に伝え聞く\\nドラゴンの最終形態\\nみごとに生え揃った金色の鱗\\nたくましい四肢には 力が溢れ\\nその瞳には 勇気が燃える\\nそして\\n@Dは 究極の魔法である\\nドラズーガを 覚えた",
+   "legacy_len": 240
+  },
+  {
+   "unit_id": "u_4e2a68b26919",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=163;lines<=1",
+   "jp": "さて{1A}よくぞ来た\\n{1A}大神官＠Ｍよ{1A}そして\\n{1A}王女＠Ｑと聖竜＠Ｄよ{1B}\\n{1E}邪帝ギールは\\n{1A}カリアランドの{1A}大火山にて\\n{1A}邪悪の力を{1A}蓄えていよう\\n{1E}それゆえ{1A}戦いも\\n{1A}なかなかの{1A}困難を\\n{1A}強いられるはず\\n{1E}そなたたち{1A}念のため\\n{1A}ここまでの戦いを{1A}記録するかな？\\n{1A}",
+   "jp_show": "さて よくぞ来た\\n 大神官@Mよ そして\\n 王女@Qと聖竜@Dよ \\n{1E}邪帝ギールは\\n カリアランドの 大火山にて\\n 邪悪の力を 蓄えていよう\\n{1E}それゆえ 戦いも\\n なかなかの 困難を\\n 強いられるはず\\n{1E}そなたたち 念のため\\n ここまでの戦いを 記録するかな？\\n",
+   "legacy_len": 232
+  },
+  {
+   "unit_id": "u_d8a12e913f9f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=109;lines<=6",
+   "jp": "よくぞ{1A}我が元まで来た\\n{1A}モンビット族最後の{1A}大神官よ{1B}\\n{1A}そして王女よ{1A}ドラゴンよ{1B}\\n{1E}旅の行く先々にて{1A}人々を\\n{1A}苦しみより救い{1A}助けてきたこと\\n{1A}私には{1A}よくわかっている",
+   "jp_show": "よくぞ 我が元まで来た\\n モンビット族最後の 大神官よ \\n そして王女よ ドラゴンよ \\n{1E}旅の行く先々にて 人々を\\n 苦しみより救い 助けてきたこと\\n 私には よくわかっている",
+   "legacy_len": 170
+  },
+  {
+   "unit_id": "u_8836452149e9",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠Ｍは{1A}復活した",
+   "jp_show": "@Mは 復活した",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_43d038f84b29",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠Ｑは{1A}復活した",
+   "jp_show": "@Qは 復活した",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_394ae454e989",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠Ｄは{1A}復活した",
+   "jp_show": "@Dは 復活した",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_203ac21a2f88",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "傷つきし者よ{1B}\\n{1A}我が力にて{1A}治さん{1B}\\n{1A}再び{1A}力を与えん{1B}",
+   "jp_show": "傷つきし者よ \\n 我が力にて 治さん \\n 再び 力を与えん",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_616b77d7f624",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "＠Ｍの傷が{1A}いえた{1B}\\n＠Ｍの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Mの傷が いえた \\n@Mの体に\\n力が みなぎった",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_c07868bd81c1",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "＠Ｑの傷が{1A}いえた{1B}\\n＠Ｑの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Qの傷が いえた \\n@Qの体に\\n力が みなぎった",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_a2d36a99fdbc",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=33",
+   "jp": "＠Ｄの傷が{1A}いえた{1B}\\n＠Ｄの体に\\n力が{1A}みなぎった",
+   "jp_show": "@Dの傷が いえた \\n@Dの体に\\n力が みなぎった",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_4a3e4e2a112a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "光も緑も{1A}清らかなる水も\\n{1A}暖かき大地も{1A}すべて世界には\\n{1A}欠かすことのできぬ{1A}大切なもの",
+   "jp_show": "光も緑も 清らかなる水も\\n 暖かき大地も すべて世界には\\n 欠かすことのできぬ 大切なもの",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_7898f0927ff0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=3",
+   "jp": "思いやりのある{1A}あたたかな心\\n{1A}信頼と友情{1A}そして愛と勇気\\n{1A}それも皆{1A}人々には{1A}大切なもの",
+   "jp_show": "思いやりのある あたたかな心\\n 信頼と友情 そして愛と勇気\\n それも皆 人々には 大切なもの",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_6a51f46e5bc6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "大切なものを汚し{1A}奪おうとする\\n{1A}邪悪の者らと{1A}よく戦い\\n{1A}取り戻してきてくれた",
+   "jp_show": "大切なものを汚し 奪おうとする\\n 邪悪の者らと よく戦い\\n 取り戻してきてくれた",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_3e9b7bdd438f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=63;lines<=3",
+   "jp": "だが{1A}世界の危機は変らぬ\\n{1A}邪悪の根源たる{1A}邪帝ギールを倒し\\n{1A}世界に{1A}平和をもたらせねば…",
+   "jp_show": "だが 世界の危機は変らぬ\\n 邪悪の根源たる 邪帝ギールを倒し\\n 世界に 平和をもたらせねば…",
+   "legacy_len": 83
+  },
+  {
+   "unit_id": "u_ce5ceb5ccf55",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "平和こそは{1A}大切なもの\\n{1A}永遠に{1A}失ってはならぬ\\n{1A}かけがえのないものだ",
+   "jp_show": "平和こそは 大切なもの\\n 永遠に 失ってはならぬ\\n かけがえのないものだ",
+   "legacy_len": 56
+  }
+ ]
+}

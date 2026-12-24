@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw172_b098_bank_072",
+ "fingerprint": "0899883b4e69a11b",
+ "units": {
+  "u_c0f57de5ae1a": {
+   "old": "In that village, there's a scholar\\nnamed Bun, they say.\\nI wonder what he's researching.",
+   "new": "A scholar named Bun lives there,\\nthey say. I wonder what\\nhe's researching.\\n",
+   "round": 1
+  },
+  "u_d14e1eab1c7a": {
+   "old": "To get to the village of Musk,\\nyou have to cross the sea,\\nthey say.",
+   "new": "To reach Musk village,\\nyou must cross the sea,\\nthey say.",
+   "round": 1
+  },
+  "u_b4064d76637b": {
+   "old": "Iron Bow\\nA ranged weapon good against distant foes.\\nAttack power rises by [13][16] points.",
+   "new": "Iron Bow\\nA ranged weapon for distant foes.\\nAttack power rises by [13][16] points.\\n",
+   "round": 1
+  },
+  "u_d205083490aa": {
+   "old": "Wood Bowgun\\nA ranged weapon good against distant foes.\\nAttack power rises by [15][10] points.",
+   "new": "Wood Bowgun\\nA ranged weapon for distant foes.\\nAttack power rises by [15][10] points.\\n",
+   "round": 1
+  },
+  "u_8c3f64d9c5d3": {
+   "old": "Sell or throw away one of them,\\nthen please come back again.",
+   "new": "Sell or discard one,\\nthen come back again.",
+   "round": 1
+  },
+  "u_e6ff3643bb1b": {
+   "old": "Build up your strength and get your\\nequipment in order, then think about it.\\n{1E}There are cunning monsters out there.\\nThe ones around here are tame.\\nFew of them have strange powers.",
+   "new": "Build up your strength and ready your\\nequipment, then think about it.\\n{1E}Cunning monsters are out there.\\nThe ones here are tame.\\nFew have strange powers.",
+   "round": 1
+  },
+  "u_0327efbf7ff4": {
+   "old": "Just east of Tomus's village,\\nthere's a village called Musk, they say.\\nBut there's a tall mountain in between.",
+   "new": "They say Musk village's just\\neast of Tomus, but a high\\nmountain is between.",
+   "round": 2
+  },
+  "u_8c73bf19dd0c": {
+   "old": "There are all sorts of islands in the sea,\\nthey say. Are they all monster islands?\\nNo...\\n{1E}Surely there's a beautiful island\\nwhere a lovely princess lives...\\nI believe so.",
+   "new": "They say the sea has various islands.\\nAre they all monster islands?\\nNo...\\n{1E}Surely a lovely island where a princess\\nlives may exist...\\nI believe so.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

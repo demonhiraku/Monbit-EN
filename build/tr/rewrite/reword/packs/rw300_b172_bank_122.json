@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw300_b172_bank_122",
+ "source_batch": "b172_bank_122",
+ "scene": "bank_122",
+ "names": "邪王ビング = Bing; 邪帝ギール = Gheel; クモ魔道 = Spider; 破邪の矢じり = Anti-Evil Arrowhead (short: BaneTip); オーロラの鏡 = Aurora Mirror (short: Aurora); ムラサキ真珠 = Purple Pearl (short: PurPearl); 石像 = Stone Idol (short: Idol); バスチ = Baschi; ベラン = Beran; ランス = Reims; タルク = Tark; トレモ = Tremo; コッコ族 = Kokko; モンビット族 = Monbit",
+ "fingerprint": "cbc02f4ebd58c6b6",
+ "rows": [
+  {
+   "unit_id": "u_e1604bf86e53",
+   "class": "dialogue",
+   "jp": "ランスの村も{1A}男たちが帰り\\n{1A}女たちも{1A}よろこんでいるだろう\\n{1A}ほんとに{1A}よかったよな\\n{1E}それにしても\\n{1A}男たちを{1A}ビングから助けた者は\\n{1A}よほどの勇気の持ち主だな",
+   "jp_show": "ランスの村も 男たちが帰り\\n 女たちも よろこんでいるだろう\\n ほんとに よかったよな\\n{1E}それにしても\\n 男たちを ビングから助けた者は\\n よほどの勇気の持ち主だな",
+   "old_en": "In Reims village too, the men are back,\\n and the women must be overjoyed.\\n It really is wonderful.\\n{1E}Still, whoever rescued the men\\n from Bing must have\\n tremendous courage.",
+   "constraints": "max_slot=93;lines<=6",
+   "fit": {
+    "src": "93",
+    "enc_bytes": "110",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "7",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=93;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_6d0753eefc78",
+   "class": "dialogue",
+   "jp": "石像のほこらの{1A}西の方\\n{1A}湖の中に{1A}不気味な城があるのを\\n{1A}知っていなさるかね\\n{1E}邪帝ギールに従う\\n{1A}邪王ビングの{1A}城だそうだ\\n{1A}\\n{1E}ビングは{1A}モンビットの印のひとつ\\n{1A}オースの印を\\n{1A}隠し持っているそうだぞ",
+   "jp_show": "石像のほこらの 西の方\\n 湖の中に 不気味な城があるのを\\n 知っていなさるかね\\n{1E}邪帝ギールに従う\\n 邪王ビングの 城だそうだ\\n \\n{1E}ビングは モンビットの印のひとつ\\n オースの印を\\n 隠し持っているそうだぞ",
+   "old_en": "Do you know of the eerie castle\\n in the lake west of the Stone Idol's shrine?\\n{1E}They say it belongs to Evil King Bing,\\n who serves Evil Emperor Gheel.\\n \\n{1E}I hear Bing secretly holds\\n one of the Monbit seals,\\n Aus's seal.",
+   "constraints": "max_slot=125;lines<=9",
+   "fit": {
+    "src": "125",
+    "enc_bytes": "141",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=125;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_445efacc0dc5",
+   "class": "dialogue",
+   "jp": "西の湾の島では{1A}その昔\\n{1A}珍しい{1A}ムラサキ真珠が\\n{1A}拾えたんですってね",
+   "jp_show": "西の湾の島では その昔\\n 珍しい ムラサキ真珠が\\n 拾えたんですってね",
+   "old_en": "Long ago, on the island in the western bay,\\n they say you could find\\n a rare Purple Pearl.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "57",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_725f6677d1b3",
+   "class": "dialogue",
+   "jp": "邪帝ギールは\\n{1A}居城に{1A}邪悪の結界を張り\\n{1A}守りを{1A}固めているとか…\\n{1E}いかなる物を{1A}用いたとて\\n{1A}それを破り入ることは\\n{1A}できんじゃろうよ",
+   "jp_show": "邪帝ギールは\\n 居城に 邪悪の結界を張り\\n 守りを 固めているとか…\\n{1E}いかなる物を 用いたとて\\n それを破り入ることは\\n できんじゃろうよ",
+   "old_en": "Evil Emperor Gheel has cast\\n an evil barrier over his castle\\n and fortified its defenses, they say...\\n{1E}No matter what you use,\\n you cannot break through\\n and enter it.",
+   "constraints": "max_slot=86;lines<=6",
+   "fit": {
+    "src": "86",
+    "enc_bytes": "109",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=86;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_77dab0f05296",
+   "class": "dialogue",
+   "jp": "邪王ビングは\\n{1A}人の心を奪う{1A}魔の術を使う者\\n{1A}オーロラの鏡が{1A}あればのう…\\n{1E}その{1A}オーロラの鏡は\\n{1A}クモ魔道のいた{1A}洞くつの\\n{1A}北の入口の近くにある…\\n{1E}ベランの村の{1A}村長さんが\\n{1A}持っていると{1A}聞きますがのう\\n{1A}\\n{1E}邪帝ギールは\\n{1A}その居城に{1A}邪悪の結界を張り\\n{1A}守りを{1A}固めているとか…\\n{1E}いかなる物を{1A}用いたとて\\n{1A}それを破り入ることは\\n{1A}できんじゃろうが…",
+   "jp_show": "邪王ビングは\\n 人の心を奪う 魔の術を使う者\\n オーロラの鏡が あればのう…\\n{1E}その オーロラの鏡は\\n クモ魔道のいた 洞くつの\\n 北の入口の近くにある…\\n{1E}ベランの村の 村長さんが\\n 持っていると 聞きますがのう\\n \\n{1E}邪帝ギールは\\n その居城に 邪悪の結界を張り\\n 守りを 固めているとか…\\n{1E}いかなる物を 用いたとて\\n それを破り入ることは\\n できんじゃろうが…",
+   "old_en": "Evil King Bing\\n uses dark arts that steal people's hearts.\\n If only we had the Aurora Mirror...\\n{1E}That Aurora Mirror\\n is near the north entrance of the cave\\n where Spider was...\\n{1E}I hear the village chief of Beran village\\n has it, though.\\n \\n{1E}Evil Emperor Gheel has cast\\n an evil barrier over his castle\\n and fortified its defenses, they say...\\n{1E}No matter what you use,\\n you cannot break through\\n and enter it...",
+   "constraints": "max_slot=226;lines<=15",
+   "fit": {
+    "src": "226",
+    "enc_bytes": "263",
+    "overflow_bytes": "37",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "18",
+    "pages": "8",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=226;jp_lines=15"
+   }
+  },
+  {
+   "unit_id": "u_bd9ceca326f8",
+   "class": "dialogue",
+   "jp": "へえーっ{1B}{1A}湖を渡ったの{1B}？\\n{1A}よく来たね{1A}タルクの村へ\\n{1A}よその人に会うの{1A}久しぶりさ",
+   "jp_show": "へえーっ 湖を渡ったの ？\\n よく来たね タルクの村へ\\n よその人に会うの 久しぶりさ",
+   "old_en": "Whoa, you crossed the lake?\\n Welcome to Tark village.\\n It's been ages since I met an outsider.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "63",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6a64900168cb",
+   "class": "dialogue",
+   "jp": "よかったわー\\n{1A}湖が{1A}きれいになって{1B}\\n{1A}私たち{1A}どうなるかと思ったもの",
+   "jp_show": "よかったわー\\n 湖が きれいになって \\n 私たち どうなるかと思ったもの",
+   "old_en": "Thank goodness.\\n The lake is clean again.\\n We wondered what would become of us.",
+   "constraints": "max_slot=39;lines<=1",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "51",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_984abb1bb5a0",
+   "class": "dialogue",
+   "jp": "石像様が{1A}ご安泰である限り\\n{1A}大陸が{1A}邪悪の呪いに\\n{1A}侵されることは{1A}ないだろうよ",
+   "jp_show": "石像様が ご安泰である限り\\n 大陸が 邪悪の呪いに\\n 侵されることは ないだろうよ",
+   "old_en": "As long as the Stone Idol is safe,\\n the continent will never be\\n invaded by the evil curse.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "59",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  }
+ ]
+}

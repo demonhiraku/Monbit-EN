@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw264_b152_bank_112",
+ "source_batch": "b152_bank_112",
+ "scene": "bank_112",
+ "names": "雪男 = Ape; フープの玉 = Hoop Gem; フープの輪 = Hoop Ring; デール = Dale; エルパ = Elpa; ロールック = Rolook; フープ = Hoop; 大神官 = Great Priest; モンビット族 = Monbit; ノス族 = Nos",
+ "fingerprint": "a072bbc74d8a6120",
+ "rows": [
+  {
+   "unit_id": "u_b28aeb4a60a2",
+   "class": "dialogue",
+   "jp": "ロールックの町が\\n{1A}復興したんだって{1B}？\\n{1A}\\n{1E}すると{1A}昔のように\\n{1A}レース場も{1A}やってるのかなあ…\\n{1A}にぎやかだろうな",
+   "jp_show": "ロールックの町が\\n 復興したんだって ？\\n \\n{1E}すると 昔のように\\n レース場も やってるのかなあ…\\n にぎやかだろうな",
+   "old_en": "I hear Rolook\\n has been rebuilt?\\n \\n{1E}Then is the racetrack\\n running again like before...?\\n It must be lively.",
+   "constraints": "max_slot=66;lines<=6",
+   "fit": {
+    "src": "66",
+    "enc_bytes": "68",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=66;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_3c2170798bce",
+   "class": "dialogue",
+   "jp": "ひゃあ{1A}恐しい目に会ったよ{1B}\\n{1A}\\n{1A}\\n{1E}西の方に行ってみたら\\n{1A}洞くつが{1A}あったもんでさ\\n{1A}のぞいてみたんだよ\\n{1E}そしたら{1A}いきなり\\n{1A}邪悪の者が{1A}現れてなあ\\n{1A}もう{1A}命からがら\\n{1E}やっと{1A}村に着いたんだよ\\n{1A}おかげで\\n{1A}服を{1A}なくしちまったんだ\\n{1E}デールの村で\\n{1A}拾ったんだけどな\\n{1A}それは{1A}美しい服だったのに…\\n{1E}あーあ\\n{1A}損しちまったよ\\n{1A}ふう…",
+   "jp_show": "ひゃあ 恐しい目に会ったよ \\n \\n \\n{1E}西の方に行ってみたら\\n 洞くつが あったもんでさ\\n のぞいてみたんだよ\\n{1E}そしたら いきなり\\n 邪悪の者が 現れてなあ\\n もう 命からがら\\n{1E}やっと 村に着いたんだよ\\n おかげで\\n 服を なくしちまったんだ\\n{1E}デールの村で\\n 拾ったんだけどな\\n それは 美しい服だったのに…\\n{1E}あーあ\\n 損しちまったよ\\n ふう…",
+   "old_en": "Yikes, what a scare!\\n \\n \\n{1E}I went west and found\\n a cave, so I took\\n a peek inside.\\n{1E}Then all of a sudden\\n the evil one appeared!\\n I barely got out alive.\\n{1E}I finally reached the village,\\n but I lost my clothes\\n along the way.\\n{1E}I'd found them\\n in Dale Village, too.\\n Such beautiful clothes...\\n{1E}Ahh,\\n what a loss.\\n Sigh...",
+   "constraints": "max_slot=198;lines<=18",
+   "fit": {
+    "src": "198",
+    "enc_bytes": "202",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "15",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=198;jp_lines=18"
+   }
+  },
+  {
+   "unit_id": "u_bb2498c46f88",
+   "class": "dialogue",
+   "jp": "えへへ\\n{1A}こわい夢を\\n{1A}見なくなったんだ{1B}",
+   "jp_show": "えへへ\\n こわい夢を\\n 見なくなったんだ",
+   "old_en": "Hee hee.\\n I don't have\\n scary dreams anymore.",
+   "constraints": "max_slot=23;lines<=3",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "27",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8d881f3a59cd",
+   "class": "dialogue",
+   "jp": "うえーん{1A}うえーん{1B}\\n{1A}こわいよー\\n{1A}",
+   "jp_show": "うえーん うえーん \\n こわいよー\\n",
+   "old_en": "Waaah, waaah! \\n I'm scared!\\n",
+   "constraints": "max_slot=19;lines<=3",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "20",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ec142322d445",
+   "class": "dialogue",
+   "jp": "困ったよ\\n{1A}おいらは{1A}ここのとこ\\n{1A}不眠症なんだ\\n{1E}眠るとな\\n{1A}変な{1A}バクの化け物が出てきて\\n{1A}見始めた夢を{1A}喰いだすんだ\\n{1E}おかげで\\n{1A}すっかり{1A}夢を見なくなってよ\\n{1A}眠るのも{1A}恐くなっちまったんだ",
+   "jp_show": "困ったよ\\n おいらは ここのとこ\\n 不眠症なんだ\\n{1E}眠るとな\\n 変な バクの化け物が出てきて\\n 見始めた夢を 喰いだすんだ\\n{1E}おかげで\\n すっかり 夢を見なくなってよ\\n 眠るのも 恐くなっちまったんだ",
+   "old_en": "I'm in trouble.\\n Lately I've got\\n insomnia.\\n{1E}When I sleep,\\n a strange baku monster comes out\\n and eats the dream I've begun to see.\\n{1E}Thanks to that,\\n I don't dream at all anymore,\\n and sleeping has become scary.",
+   "constraints": "max_slot=117;lines<=9",
+   "fit": {
+    "src": "117",
+    "enc_bytes": "132",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=117;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_7631cb8079df",
+   "class": "dialogue",
+   "jp": "お婆ちゃんに\\n{1A}聞いたことがあるの\\n{1A}\\n{1E}ずーっと昔\\n{1A}村に{1A}モンビット族の大神官様が\\n{1A}いらしたんですって\\n{1E}その時{1A}大神官様は\\n{1A}戦いに{1A}傷ついていらしたそうなの\\n{1A}\\n{1E}村の{1A}みんなで\\n{1A}介抱してさしあげたんですって\\n{1A}\\n{1E}それで{1A}お礼にって\\n{1A}大神官様のマントを\\n{1A}くださったそうよ",
+   "jp_show": "お婆ちゃんに\\n 聞いたことがあるの\\n \\n{1E}ずーっと昔\\n 村に モンビット族の大神官様が\\n いらしたんですって\\n{1E}その時 大神官様は\\n 戦いに 傷ついていらしたそうなの\\n \\n{1E}村の みんなで\\n 介抱してさしあげたんですって\\n \\n{1E}それで お礼にって\\n 大神官様のマントを\\n くださったそうよ",
+   "old_en": "I heard this\\n from my grandma.\\n \\n{1E}Long, long ago,\\n the Great Priest of the Monbit\\n came to the village, she said.\\n{1E}At that time, the Great Priest\\n was wounded in battle, she said.\\n \\n{1E}Everyone in the village\\n nursed him back to health, she said.\\n \\n{1E}And as thanks,\\n he gave them the Great Priest's cloak,\\n she said.",
+   "constraints": "max_slot=168;lines<=15",
+   "fit": {
+    "src": "168",
+    "enc_bytes": "192",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=168;jp_lines=15"
+   }
+  },
+  {
+   "unit_id": "u_61a1747ab3b9",
+   "class": "dialogue",
+   "jp": "南西の山の{1A}向こうには\\n{1A}ロールックの町が\\n{1A}あったのですが…\\n{1E}邪悪の封印により\\n{1A}町は{1A}すっかり\\n{1A}氷に{1A}固められてしまったとか\\n{1E}人々は\\n{1A}どうしているのやら\\n{1A}とても{1A}心配ですわ",
+   "jp_show": "南西の山の 向こうには\\n ロールックの町が\\n あったのですが…\\n{1E}邪悪の封印により\\n 町は すっかり\\n 氷に 固められてしまったとか\\n{1E}人々は\\n どうしているのやら\\n とても 心配ですわ",
+   "old_en": "Beyond the mountains to the southwest\\n was the town of Rolook,\\n but...\\n{1E}By the seal of evil,\\n the town was completely\\n frozen in ice, they say.\\n{1E}I wonder how\\n the people are doing.\\n I'm so worried.",
+   "constraints": "max_slot=110;lines<=9",
+   "fit": {
+    "src": "110",
+    "enc_bytes": "123",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=110;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_67fe7533002f",
+   "class": "dialogue",
+   "jp": "あたち\\n{1A}もう{1A}眠るの\\n{1A}つまんなーい{1B}\\n{1E}だって{1A}お人形さんの夢も\\n{1A}おいしい食べ物の夢も\\n{1A}全然{1A}見れないんだもの{1B}\\n{1E}変な{1A}お化けがでてきて\\n{1A}笑ってるだけなのよっ\\n{1A}もう{1A}いやーっ{1B}{1B}",
+   "jp_show": "あたち\\n もう 眠るの\\n つまんなーい \\n{1E}だって お人形さんの夢も\\n おいしい食べ物の夢も\\n 全然 見れないんだもの \\n{1E}変な お化けがでてきて\\n 笑ってるだけなのよっ\\n もう いやーっ",
+   "old_en": "I\\n don't want to sleep\\n anymore. It's boring.\\n{1E}Because I can't see\\n dreams of dolls\\n or dreams of tasty food at all.\\n{1E}A strange monster just comes out\\n and laughs.\\n I don't want it anymore!",
+   "constraints": "max_slot=109;lines<=1",
+   "fit": {
+    "src": "109",
+    "enc_bytes": "121",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=109;jp_lines=1"
+   }
+  }
+ ]
+}

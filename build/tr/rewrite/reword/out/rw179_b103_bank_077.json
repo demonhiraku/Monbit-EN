@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw179_b103_bank_077",
+ "fingerprint": "93a9dcf7aa4f9375",
+ "units": {
+  "u_fbf86e35e000": {
+   "old": "Ugh, ugh...\\n W-would you not\\n take a liking to this one either?",
+   "new": "Ugh, ugh...\\n W-would you not\\n like this one either?",
+   "round": 1
+  },
+  "u_412cc4fcd85e": {
+   "old": "Well then, I will now\\n devote myself to my training.\\n With that, I take my leave.",
+   "new": "Well then, I will now\\n devote myself to training.\\n So I take my leave.",
+   "round": 1
+  },
+  "u_356beed6899e": {
+   "old": "Grwaaoh!\\n Grrr, grrrr!",
+   "new": "Grwaaoh!\\n Grrr, grr!",
+   "round": 1
+  },
+  "u_52442d02d6b7": {
+   "old": "Sorry for the cramped place.\\n This is my workshop.\\n From now on I'll work my hardest!",
+   "new": "Sorry for the cramped place.\\n This is my workshop.\\n From now on I'll work hard!",
+   "round": 1
+  },
+  "u_f53aeb6bb493": {
+   "old": "Please come back later.\\n I will forge the sword\\n with my finest skill.\\n{1E}Now then, I would like\\n to get started at once.\\n Excuse me.",
+   "new": "Please come back later.\\n I'll forge the sword\\n with my finest skill.\\n{1E}Now then, I want\\n to get started at once.\\n Excuse me.",
+   "round": 1
+  },
+  "u_99e7a8ab6278": {
+   "old": "Then, I'm sorry, but\\n please wait right there\\n for just a moment.",
+   "new": "Sorry, but could you\\n wait right there\\n a moment?",
+   "round": 2
+  },
+  "u_e992c0c7d7d9": {
+   "old": "I am sorry.\\n Jinta is still unskilled,\\n so I cannot make anything better.\\n{1E}I wanted to give you\\n something as thanks...\\n It is truly shameful.\\n{1E}Now all Jinta can do\\n is pray for your\\n safe journey.\\n{1E}I, Jinta the blacksmith,\\n will never forget your kindness\\n as long as I live.",
+   "new": "Sorry.\\n Jinta is still unskilled,\\n so I can't make anything better.\\n{1E}I wanted to give you\\n something as thanks...\\n It's truly shameful.\\n{1E}Now all Jinta can do\\n is pray for your\\n safe journey.\\n{1E}I, Jinta the smith,\\n will never forget your kindness\\n all my life.",
+   "round": 2
+  },
+  "u_6002aa2d307e": {
+   "old": "I, Jinta the blacksmith,\\n will never forget your kindness\\n as long as I live.",
+   "new": "I, smith Jinta,\\nwon't forget your\\nfavor till I die.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

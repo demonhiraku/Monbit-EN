@@ -1,0 +1,19 @@
+{
+ "batch_id": "b144_bank_109",
+ "ok": true,
+ "units": {
+  "u_19e18d0842fa": {
+   "faithful": "Steel Sword\\nWhen equipped, attack power rises by [16][15] points.",
+   "final": "Steel Sword\\nEquipping raises attack power by [16][15] points."
+  },
+  "u_236953b6eb9a": {
+   "faithful": "Iron Bowgun\\nWhen equipped, attack power rises by [16][12] points against both distant and close enemies.",
+   "final": "Iron Bowgun\\nEquipping raises attack power by [16][12] points against both far and near enemies."
+  },
+  "u_34dd9eb0029f": {
+   "faithful": "Leather Whip\\nWhen equipped, attack power rises by [15][12] points.",
+   "final": "Leather Whip\\nEquipping raises attack power by [15][12] points."
+  }
+ },
+ "bad": {}
+}

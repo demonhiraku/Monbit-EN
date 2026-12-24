@@ -1,0 +1,97 @@
+{
+ "batch_id": "r186_b186_bank_143",
+ "names": "邪帝ギール = Gheel; 邪王レッダ = Redda; 石像 = Stone Idol (short: Idol); トビー = Toby; アルマ = Alma; カバロ = Kabaro; トルポノ = Torpono; デタスカ = Detaska (short: Detask); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_2f88200a2d5c",
+   "class": "dialogue",
+   "jp": "＠Ｍどの{1B}\\n{1A}私にも{1A}礼を言わせてください{1B}\\n{1A}ありがとう{1A}ございました{1B}{1B}",
+   "jp_show": "@Mどの \\n 私にも 礼を言わせてください \\n ありがとう ございました",
+   "en": "@M, let me thank you too.\\nThank you so much."
+  },
+  {
+   "unit_id": "u_4fb5f24fed11",
+   "class": "dialogue",
+   "jp": "しかも{1A}＠Ｍどのは{1A}あの…\\n{1A}モンビット族の大神官様だったとは\\n{1A}私{1A}二重のよろこびです{1B}\\n{1E}この上は{1A}この国の邪悪の王\\n{1A}邪王レッダを倒すために\\n{1A}とことんお手伝いさせてください\\n{1E}石像の力は{1A}きっとトルポノの町も\\n{1A}救ってくれたことでしょう\\n{1A}私は{1A}町へ行ってみます\\n{1E}町にある材料を使えば{1A}きっと\\n{1A}溶岩を固める薬も{1A}できるでしょう\\n{1A}そうすれば{1A}きっと役立つはず\\n{1E}では{1A}いったん私は{1A}お別れして\\n{1A}＠Ｍ様とは{1A}また\\n{1A}トルポノの町で{1A}お会いします{1B}",
+   "jp_show": "しかも @Mどのは あの…\\n モンビット族の大神官様だったとは\\n 私 二重のよろこびです \\n{1E}この上は この国の邪悪の王\\n 邪王レッダを倒すために\\n とことんお手伝いさせてください\\n{1E}石像の力は きっとトルポノの町も\\n 救ってくれたことでしょう\\n 私は 町へ行ってみます\\n{1E}町にある材料を使えば きっと\\n 溶岩を固める薬も できるでしょう\\n そうすれば きっと役立つはず\\n{1E}では いったん私は お別れして\\n @M様とは また\\n トルポノの町で お会いします",
+   "en": "And to think @M was that...\\nthe Monbit Great Priest!\\nI'm doubly delighted.\\n{1E}Now, to defeat this land's evil king,\\nEvil King Redda,\\nlet me help you to the end.\\n{1E}The Stone Idol's power surely\\nsaved Torpono too.\\nI'll go to the town.\\n{1E}With the town's materials, surely\\na medicine to harden the lava can be made.\\nThat should help.\\n{1E}Well, I'll leave you for now,\\nand meet @M again\\nin the town of Torpono."
+  },
+  {
+   "unit_id": "u_82bca8af4ec3",
+   "class": "dialogue",
+   "jp": "＠Ｍどの{1B}\\n{1A}あなたの勇気と力は{1A}すばらしい{1B}\\n{1A}私{1A}トビーも大感激です{1B}",
+   "jp_show": "@Mどの \\n あなたの勇気と力は すばらしい \\n 私 トビーも大感激です",
+   "en": "@M,\\nyour courage and strength are great.\\nToby is deeply moved."
+  },
+  {
+   "unit_id": "u_634c20b23c00",
+   "class": "dialogue",
+   "jp": "邪王レッダも{1A}いなくなり\\n{1A}人々にも{1A}明日への希望と活力が\\n{1A}わいてくることでしょう{1B}\\n{1E}ありがとう{1A}ございました{1B}\\n{1A}私は{1A}さっそく村へ戻り\\n{1A}皆を安心させるつもりです{1B}\\n{1E}一足先に行かせて{1A}いただきますが\\n{1A}カバロの村へ来られた時には\\n{1A}ぜひ{1A}私の家に寄ってください{1B}\\n{1E}レッダが{1A}いなくなったとはいえ\\n{1A}邪悪の者は{1A}まだうろついています\\n{1A}＠Ｍどのも{1A}お気をつけて{1B}{1B}",
+   "jp_show": "邪王レッダも いなくなり\\n 人々にも 明日への希望と活力が\\n わいてくることでしょう \\n{1E}ありがとう ございました \\n 私は さっそく村へ戻り\\n 皆を安心させるつもりです \\n{1E}一足先に行かせて いただきますが\\n カバロの村へ来られた時には\\n ぜひ 私の家に寄ってください \\n{1E}レッダが いなくなったとはいえ\\n 邪悪の者は まだうろついています\\n @Mどのも お気をつけて",
+   "en": "Evil King Redda is gone,\\nand hope and vitality for tomorrow will\\nwell up in the people too.\\n{1E}Thank you very much.\\nI will return to the village at once\\nto set everyone's minds at ease.\\n{1E}I'll go on ahead,\\nbut when you come to Kabaro village,\\nkindly stop by my house.\\n{1E}Even with Redda gone,\\nthe evil ones still roam about.\\n@M, take care."
+  },
+  {
+   "unit_id": "u_fd95b1290ee9",
+   "class": "dialogue",
+   "jp": "＠Ｍさま{1B}\\n{1A}\\n{1A}\\n王女＠Ｑが\\n話しかけてきた{1B}\\n{1A}",
+   "jp_show": "@Mさま \\n \\n \\n王女@Qが\\n話しかけてきた \\n",
+   "en": "@M\\n\\n\\nPrincess @Q\\nspoke to you."
+  },
+  {
+   "unit_id": "u_82ee9abec983",
+   "class": "dialogue",
+   "jp": "＠Ｍさま{1A}私の家は\\n{1A}アルマの村にあるの{1A}アルマの村は\\n{1A}シーアのほこらの{1A}ずっと東よ\\n{1E}＠Ｍさま{1B}\\n{1A}私{1A}アルマの村でしたくしないと\\n{1A}水には{1A}入れないわ{1B}",
+   "jp_show": "@Mさま 私の家は\\n アルマの村にあるの アルマの村は\\n シーアのほこらの ずっと東よ\\n{1E}@Mさま \\n 私 アルマの村でしたくしないと\\n 水には 入れないわ",
+   "en": "@M, my house is\\nin Alma village, far east of Shea's shrine.\\n{1E}@M,\\nI cannot enter the water until I\\nhave done what I must in Alma."
+  },
+  {
+   "unit_id": "u_6856c9f6878f",
+   "class": "dialogue",
+   "jp": "うわっははは{1B}{1A}また会ったのお\\n{1A}それとも{1A}おぬし{1A}忘れたかいや？\\n{1A}なんだぁ？{1A}びびっとるのかよ\\n{1E}名ばかりの{1A}ドラゴンを連れおって\\n{1A}あいかわらず{1A}邪帝ギールを\\n{1A}倒しに行くつもりらしいが…\\n{1E}少しは{1A}腕に力をつけたのかよ？\\n{1A}どれ{1A}モンビットの大神官さんは\\n{1A}どんなものか{1A}ためしてやるわ{1B}\\n{1E}体力もない者は{1A}相手にできんわ\\n{1A}どれ{1A}体力を{1A}満たしてやろう{1B}\\n{1A}デタスカ{1B}",
+   "jp_show": "うわっははは また会ったのお\\n それとも おぬし 忘れたかいや？\\n なんだぁ？ びびっとるのかよ\\n{1E}名ばかりの ドラゴンを連れおって\\n あいかわらず 邪帝ギールを\\n 倒しに行くつもりらしいが…\\n{1E}少しは 腕に力をつけたのかよ？\\n どれ モンビットの大神官さんは\\n どんなものか ためしてやるわ \\n{1E}体力もない者は 相手にできんわ\\n どれ 体力を 満たしてやろう \\n デタスカ",
+   "en": "Uwahahaha, we meet again!\\nOr did you forget me?\\nWhat, are you scared?\\n{1E}Dragging a dragon in name only,\\nyou still plan to beat\\nEvil Emperor Gheel, as ever...\\n{1E}You got some arm strength?\\nNow, let me test\\nMonbit Great Priest's mettle.\\n{1E}I can't face those with no stamina.\\nCome, I'll fill your stamina.\\nDetaska"
+  },
+  {
+   "unit_id": "u_9f1abcd0f9cc",
+   "class": "markerless-plain",
+   "jp": "＠·10·のＨＰが\\n回復した{1B}\\n{1A}",
+   "jp_show": "@[10]のＨＰが\\n回復した \\n",
+   "en": "@[10]'s HP\\nwas restored."
+  },
+  {
+   "unit_id": "u_04e0b8e4d9a1",
+   "class": "dialogue",
+   "jp": "けっ{1B}{1A}しょうもない{1B}\\n{1A}やめた{1A}やめたわ{1B}\\n{1A}",
+   "jp_show": "けっ しょうもない \\n やめた やめたわ \\n",
+   "en": "Hmph, how useless.\\nI quit, I quit."
+  },
+  {
+   "unit_id": "u_55cfa0396d9c",
+   "class": "dialogue",
+   "jp": "この{1A}へっぽこ大神官めが{1B}\\n{1A}よせ{1A}よせ{1B}{1A}主人がそれじゃあ\\n{1A}ドラゴンも知れるぜ{1B}{1A}はははは…",
+   "jp_show": "この へっぽこ大神官めが \\n よせ よせ 主人がそれじゃあ\\n ドラゴンも知れるぜ はははは…",
+   "en": "You pathetic Great Priest.\\nStop it, stop it. If the master is like that,\\nthe dragon's reputation suffers too. Hahahaha..."
+  },
+  {
+   "unit_id": "u_f75d7fb729e2",
+   "class": "dialogue",
+   "jp": "それ{1A}情けじゃっ\\n{1A}デタスカ{1B}",
+   "jp_show": "それ 情けじゃっ\\n デタスカ",
+   "en": "This is mercy!\\nDetaska"
+  },
+  {
+   "unit_id": "u_beb0001d8b8f",
+   "class": "markerless-plain",
+   "jp": "＠·10·のＨＰが\\n回復した",
+   "jp_show": "@[10]のＨＰが\\n回復した",
+   "en": "@[10]'s HP\\nwas restored."
+  },
+  {
+   "unit_id": "u_83e1fbc94ca0",
+   "class": "markerless-plain",
+   "jp": "よＰが＠·11·になった{1B}\\nＭＰが＠·12·になった{1B}",
+   "jp_show": "よＰが@[11]になった \\nＭＰが@[12]になった",
+   "en": "HP became @[11].\\nMP became @[12]."
+  }
+ ]
+}

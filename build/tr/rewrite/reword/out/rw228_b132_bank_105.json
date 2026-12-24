@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw228_b132_bank_105",
+ "fingerprint": "efc96ee16ff56a27",
+ "units": {
+  "u_4e0c439a12cb": {
+   "old": "I once helped a soldier on a sea island\\nwho set out on a journey without the Hoop Gem\\nand couldn't get back home.\\n{1E}He was a soldier, yet he was crying like a baby,\\nand he said he was from Talia village.",
+   "new": "I once helped a soldier on a sea island\\nwho left without the Hoop Gem\\nand couldn't get home.\\n{1E}He was a soldier, yet he cried like a baby,\\nand said he came from Talia village.",
+   "round": 1
+  },
+  "u_36035fa2cdc1": {
+   "old": "Somehow or other it got warm,\\nand the ice melted away too.\\nThanks to that, my cold got better too.",
+   "new": "Somehow it got warm,\\nand the ice melted too.\\nThanks to that, my cold is gone too.",
+   "round": 2
+  },
+  "u_b52706348fcf": {
+   "old": "On some island somewhere in the distant sea,\\nthere's a wonderful island that words\\ncan't even describe, they say.\\n{1E}When you approach that island,\\nfrom somewhere or other, a very beautiful\\nsinging voice can be heard, they say.",
+   "new": "Somewhere in the far sea, they say, is an island\\nbeyond all words to describe.\\n{1E}Come near it, and from nowhere a very\\nbeautiful singing voice is heard, they say.",
+   "round": 2
+  },
+  "u_43ffb5766485": {
+   "old": "The continent to the east is Ausland.\\nGo south and there's a big bay,\\nand on the island there... ahem.",
+   "new": "The east continent is Ausland.\\nGo south to a big bay, and on\\nits island... ahem.",
+   "round": 2
+  },
+  "u_ee632476f013": {
+   "old": "Outside is a world of ice and it's super cold,\\nbut inside our hole-in-the-ground house\\nit's very warm!",
+   "new": "Outside's icy and super cold,\\nbut inside our holey house\\nit's very warm!",
+   "round": 2
+  },
+  "u_7875a7cd53fe": {
+   "old": "Evil Emperor Gheel seems to be sending\\nhis army of evil to seas and islands too.\\nSheeramic and the like seem to lead them.",
+   "new": "Evil Emperor Gheel sends evil hosts\\nto seas and isles, they say.\\nSheeramic & co. lead.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

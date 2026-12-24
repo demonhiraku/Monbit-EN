@@ -1,0 +1,160 @@
+{
+ "batch_id": "r012_b012_bank_016",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_5e871381e202",
+   "class": "markerless-plain",
+   "jp": "＠·14·全員のＨＰが回復する",
+   "jp_show": "@[14]全員のＨＰが回復する",
+   "en": "@[14]Restores everyone's HP."
+  },
+  {
+   "unit_id": "u_ab58a1508816",
+   "class": "markerless-plain",
+   "jp": "＠·14·全敵にダメージ",
+   "jp_show": "@[14]全敵にダメージ",
+   "en": "@[14]Damage all foes"
+  },
+  {
+   "unit_id": "u_9bd208e18246",
+   "class": "ui-string",
+   "jp": "使うと王女の心をきける",
+   "jp_show": "使うと王女の心をきける",
+   "en": "Hear the princess's mind."
+  },
+  {
+   "unit_id": "u_978b2df953eb",
+   "class": "markerless-plain",
+   "jp": "＠·10·（＠·12·）\\n装備すると{1A}攻撃力が\\n＠·11·ポイントあがる",
+   "jp_show": "@[10]（@[12]）\\n装備すると 攻撃力が\\n@[11]ポイントあがる",
+   "en": "@[12]\\nEquip: Attack +@[11]"
+  },
+  {
+   "unit_id": "u_35260ea304d1",
+   "class": "ui-string",
+   "jp": "遠・近どちらの敵に対しても\\n有効な武器",
+   "jp_show": "遠・近どちらの敵に対しても\\n有効な武器",
+   "en": "A weapon good against\\nboth far and near foes."
+  },
+  {
+   "unit_id": "u_53bcc93b1485",
+   "class": "markerless-plain",
+   "jp": "＠·10·（＠·12·）\\n装備すると{1A}防御力が\\n＠·11·ポイントあがる",
+   "jp_show": "@[10]（@[12]）\\n装備すると 防御力が\\n@[11]ポイントあがる",
+   "en": "@[12]\\nEquip: Defense +@[11]"
+  },
+  {
+   "unit_id": "u_102f1c60ecd6",
+   "class": "markerless-plain",
+   "jp": "＠·10·（＠·12·）\\n装備すると{1A}素早さが\\n＠·11·ポイントあがる",
+   "jp_show": "@[10]（@[12]）\\n装備すると 素早さが\\n@[11]ポイントあがる",
+   "en": "@[12]\\nEquip: Agility +@[11]"
+  },
+  {
+   "unit_id": "u_717a6fc384f3",
+   "class": "markerless-plain",
+   "jp": "＠·10·（＠·12·）\\n装備すると{1A}素早さが\\n？ポイントあがる",
+   "jp_show": "@[10]（@[12]）\\n装備すると 素早さが\\n？ポイントあがる",
+   "en": "@[12]\\nEquip: Agility +?"
+  },
+  {
+   "unit_id": "u_67c5d52ae35f",
+   "class": "markerless-plain",
+   "jp": "戦闘中{1A}道具で使うと\\n魔法＠·10·効果を発揮",
+   "jp_show": "戦闘中 道具で使うと\\n魔法@[10]効果を発揮",
+   "en": "Used as an item in battle,\\nit casts magic @[10]."
+  },
+  {
+   "unit_id": "u_c635c3e306c5",
+   "class": "fullscan-candidate",
+   "jp": "戦闘中使うと　",
+   "jp_show": "戦闘中使うと",
+   "en": "Used in battle"
+  },
+  {
+   "unit_id": "u_61a172603de1",
+   "class": "ui-string",
+   "jp": "じょうぶなまんと",
+   "jp_show": "じょうぶなまんと",
+   "en": "Sturdy Cloak"
+  },
+  {
+   "unit_id": "u_20d8b572bdc9",
+   "class": "ui-string",
+   "jp": "せんしのまんと",
+   "jp_show": "せんしのまんと",
+   "en": "Warrior's Cape"
+  },
+  {
+   "unit_id": "u_16ca82728941",
+   "class": "ui-string",
+   "jp": "きゅらまんと",
+   "jp_show": "きゅらまんと",
+   "en": "Kyura's Cape"
+  },
+  {
+   "unit_id": "u_bdc483049931",
+   "class": "ui-string",
+   "jp": "はやぶさのまんと",
+   "jp_show": "はやぶさのまんと",
+   "en": "Falcon Cape"
+  },
+  {
+   "unit_id": "u_3aaec699c79f",
+   "class": "ui-string",
+   "jp": "けがわのまんと",
+   "jp_show": "けがわのまんと",
+   "en": "Fur Cape"
+  },
+  {
+   "unit_id": "u_8bdc1e162571",
+   "class": "ui-string",
+   "jp": "たびのぼうし",
+   "jp_show": "たびのぼうし",
+   "en": "Trip Hat"
+  },
+  {
+   "unit_id": "u_932fa881c953",
+   "class": "ui-string",
+   "jp": "かわのかぶと",
+   "jp_show": "かわのかぶと",
+   "en": "Leather Helm"
+  },
+  {
+   "unit_id": "u_1b3c75a90c50",
+   "class": "ui-string",
+   "jp": "てつのかぶと",
+   "jp_show": "てつのかぶと",
+   "en": "Iron Helmet"
+  },
+  {
+   "unit_id": "u_ba848d528b01",
+   "class": "ui-string",
+   "jp": "らいがのかめん",
+   "jp_show": "らいがのかめん",
+   "en": "Raiga's Mask"
+  },
+  {
+   "unit_id": "u_2b07d9f2652f",
+   "class": "ui-string",
+   "jp": "へんなおめん",
+   "jp_show": "へんなおめん",
+   "en": "Odd Mask"
+  },
+  {
+   "unit_id": "u_6749c5e40320",
+   "class": "ui-string",
+   "jp": "はしゃのてっかめん",
+   "jp_show": "はしゃのてっかめん",
+   "en": "Champion Iron Mask"
+  },
+  {
+   "unit_id": "u_02b5ed58e9ff",
+   "class": "record",
+   "jp": "てっかめん",
+   "jp_show": "てっかめん",
+   "en": "Iron Mask"
+  }
+ ]
+}

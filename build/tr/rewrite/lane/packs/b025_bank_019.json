@@ -1,0 +1,225 @@
+{
+ "batch_id": "b025_bank_019",
+ "scene": "bank_019",
+ "prev": [
+  {
+   "unit_id": "u_d4414a1e00c3",
+   "jp": "@[11]の\\nレベルが @[12]になった"
+  },
+  {
+   "unit_id": "u_920a4638f9aa",
+   "jp": "ＨＰが@[11]になった \\nＭＰが@[12]になった"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_38f6641321ab",
+   "jp": "@[10]の\\n@[11]が もどった"
+  },
+  {
+   "unit_id": "u_c14caf3280b7",
+   "jp": "@[11]の\\n目のくらみが もどった"
+  }
+ ],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_9920c330bfcc",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=31",
+   "jp": "攻撃力が＠·11·になった{1B}\\n防御力が＠·12·になった",
+   "jp_show": "攻撃力が@[11]になった \\n防御力が@[12]になった",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_4f27dbd3dbee",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=28",
+   "jp": "素早さが＠·11·になった{1B}\\n知恵が＠·12·になった",
+   "jp_show": "素早さが@[11]になった \\n知恵が@[12]になった",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_dc4740a5cf59",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·11·の魔法を\\nおぼえた",
+   "jp_show": "@[11]の魔法を\\nおぼえた",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_09d5fb800558",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=25",
+   "jp": "＠·11·の{1A}ＨＰが\\n＠·12·ポイント回復した",
+   "jp_show": "@[11]の ＨＰが\\n@[12]ポイント回復した",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_dcb1d3935d62",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·11·の{1A}ＨＰを\\n吸いとった",
+   "jp_show": "@[11]の ＨＰを\\n吸いとった",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_23b3e52fae92",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=25",
+   "jp": "＠·11·の{1A}ＭＰが\\n＠·12·ポイント回復した",
+   "jp_show": "@[11]の ＭＰが\\n@[12]ポイント回復した",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_e335032db3bb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·11·の{1A}ＭＰを\\n吸いとった",
+   "jp_show": "@[11]の ＭＰを\\n吸いとった",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_b647a3ed8fdf",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠·10·の\\nバリアがきえた",
+   "jp_show": "@[10]の\\nバリアがきえた",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_266e3d5faf70",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠·11·は\\nバリアをはった",
+   "jp_show": "@[11]は\\nバリアをはった",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_5e6eeac91c77",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=14",
+   "jp": "＠·10·の\\nシャボンがきえた",
+   "jp_show": "@[10]の\\nシャボンがきえた",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_9771bb6d66e2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·11·は\\nシャボンに包まれた",
+   "jp_show": "@[11]は\\nシャボンに包まれた",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_fb3adc7cff11",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·10·の\\n光の壁がきえた",
+   "jp_show": "@[10]の\\n光の壁がきえた",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_0790b1a48994",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠·11·に\\n光の壁が現われた",
+   "jp_show": "@[11]に\\n光の壁が現われた",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_ab50d250ac71",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "＠·10·は{1A}攻撃が\\nできるようになった",
+   "jp_show": "@[10]は 攻撃が\\nできるようになった",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_1c3fd3166994",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·11·は\\n攻撃を{1A}ふうじられた",
+   "jp_show": "@[11]は\\n攻撃を ふうじられた",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_fcbd66c1fbdf",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=22",
+   "jp": "＠·10·は{1A}魔法が\\n使えるようになった",
+   "jp_show": "@[10]は 魔法が\\n使えるようになった",
+   "legacy_len": 30
+  },
+  {
+   "unit_id": "u_d4bc38181094",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·11·は\\n魔法を{1A}ふうじられた",
+   "jp_show": "@[11]は\\n魔法を ふうじられた",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_47b1297d54a7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·10·は\\n動けるようになった",
+   "jp_show": "@[10]は\\n動けるようになった",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_0ce390175026",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "＠·10·は\\n動きはじめた",
+   "jp_show": "@[10]は\\n動きはじめた",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_361bbb3dfea4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=17",
+   "jp": "＠·11·は\\n動きを{1A}ふうじられた",
+   "jp_show": "@[11]は\\n動きを ふうじられた",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_a6873e6db74e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·10·の\\n＠·11·が{1A}あがった",
+   "jp_show": "@[10]の\\n@[11]が あがった",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_8dae16a2690a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·10·の\\n＠·11·が{1A}さがった",
+   "jp_show": "@[10]の\\n@[11]が さがった",
+   "legacy_len": 23
+  }
+ ]
+}

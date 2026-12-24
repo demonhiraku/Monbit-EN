@@ -1,0 +1,160 @@
+{
+ "batch_id": "r140_b140_bank_109",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪王ブール = Buul; 邪帝ギール = Gheel; オンアダ = Onada; 怪しい男 = ShadyGuy; 石像 = Stone Idol (short: Idol); セイドン = Seidon; 邪王 = Evil King; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_81181f6f6ff6",
+   "class": "dialogue",
+   "jp": "たいへんだ{1B}\\n{1A}あの{1A}村を漂流させた野郎が\\n{1A}逃げちまいやがった{1B}\\n{1E}あんたら{1A}まさか…{1B}\\n{1A}いや{1A}ごめんよ\\n{1A}うたぐったりして",
+   "jp_show": "たいへんだ \\n あの 村を漂流させた野郎が\\n 逃げちまいやがった \\n{1E}あんたら まさか… \\n いや ごめんよ\\n うたぐったりして",
+   "en": "Oh no! \\n The guy who set that village adrift\\n got away! \\n{1E}You folks... no way... \\n Sorry.\\n For doubting you."
+  },
+  {
+   "unit_id": "u_8b474afaee1d",
+   "class": "dialogue",
+   "jp": "まったく\\n{1A}とんでもねえ奴が\\n{1A}いたもんだぜ{1B}\\n{1E}村が{1A}流されるように\\n{1A}細工しやがったんだ\\n{1A}あの野郎{1B}\\n{1E}やっとこさ{1A}捕まえてよ\\n{1A}村長の家の牢に\\n{1A}放り込んであるぜ{1B}",
+   "jp_show": "まったく\\n とんでもねえ奴が\\n いたもんだぜ \\n{1E}村が 流されるように\\n 細工しやがったんだ\\n あの野郎 \\n{1E}やっとこさ 捕まえてよ\\n 村長の家の牢に\\n 放り込んであるぜ",
+   "en": "What a rotten guy\\nwe had here!\\n{1E}He rigged it so the village\\nwashed away,\\nthe bastard!\\n{1E}We finally got him\\nand threw him in\\nthe chief's house jail!"
+  },
+  {
+   "unit_id": "u_bbba6607c742",
+   "class": "dialogue",
+   "jp": "よお{1A}ちょいと{1A}聞くが\\n{1A}変な奴を\\n{1A}見かけなかったかい？\\n{1E}そうかあ…\\n{1A}なんだか{1A}妙な奴が\\n{1A}ウロついてるらしいんだよ",
+   "jp_show": "よお ちょいと 聞くが\\n 変な奴を\\n 見かけなかったかい？\\n{1E}そうかあ…\\n なんだか 妙な奴が\\n ウロついてるらしいんだよ",
+   "en": "Hey, let me ask you something.\\n Didn't you see\\n a strange guy around? \\n{1E}I see...\\n Seems some odd guy\\n has been prowling around."
+  },
+  {
+   "unit_id": "u_0a1e2044e73f",
+   "class": "dialogue",
+   "jp": "邪王ブールと共に\\n{1A}氷の城も{1A}消えちまったよ\\n{1A}おかげで{1A}村も平和なもんさ",
+   "jp_show": "邪王ブールと共に\\n 氷の城も 消えちまったよ\\n おかげで 村も平和なもんさ",
+   "en": "Evil King Buul and\\n the ice castle are gone too.\\n So the village is at peace."
+  },
+  {
+   "unit_id": "u_3511a522989f",
+   "class": "dialogue",
+   "jp": "ずこいねえ{1A}あんた{1B}\\n{1A}セイドンが{1A}助けてくれたなんて\\n{1A}信じられねえよ",
+   "jp_show": "ずこいねえ あんた \\n セイドンが 助けてくれたなんて\\n 信じられねえよ",
+   "en": "Amazing, you!\\n I can't believe Seidon\\n helped you out."
+  },
+  {
+   "unit_id": "u_926e7ce26249",
+   "class": "dialogue",
+   "jp": "セイドンが\\n{1A}あんな{1A}いい奴だったなんて\\n{1A}おれ{1A}感激しちまったぜ{1B}",
+   "jp_show": "セイドンが\\n あんな いい奴だったなんて\\n おれ 感激しちまったぜ",
+   "en": "To think Seidon\\n was such a good guy...\\n I'm really moved!"
+  },
+  {
+   "unit_id": "u_c42e25f02ee0",
+   "class": "dialogue",
+   "jp": "たいへんだー{1B}\\n{1A}む{1A}村が{1A}流されて\\n{1A}セイドンの島に{1A}ぶつかったぞ{1B}\\n{1E}氷山が{1A}くずれて\\n{1A}島が{1A}つながっちまったんだ{1B}\\n{1A}\\n{1E}どうしたら{1A}いいんだ{1B}\\n{1A}セイドンが{1A}村に入って来たら\\n{1A}みんな{1A}喰われちまうぞ{1B}\\n{1E}誰か{1A}セイドンを倒せる\\n{1A}勇敢な者は{1A}いねえのか{1B}？\\n{1A}\\n{1E}あ{1A}あんた\\n{1A}つ{1A}強そうじゃねーか？\\n{1A}おれたちを{1A}助けてくれよお{1B}",
+   "jp_show": "たいへんだー \\n む 村が 流されて\\n セイドンの島に ぶつかったぞ \\n{1E}氷山が くずれて\\n 島が つながっちまったんだ \\n \\n{1E}どうしたら いいんだ \\n セイドンが 村に入って来たら\\n みんな 喰われちまうぞ \\n{1E}誰か セイドンを倒せる\\n 勇敢な者は いねえのか ？\\n \\n{1E}あ あんた\\n つ 強そうじゃねーか？\\n おれたちを 助けてくれよお",
+   "en": "Terrible!\\n The village was washed away\\n and hit Seidon's island! \\n{1E}The iceberg crumbled,\\n and the island got joined on! \\n \\n{1E}What now?\\n If Seidon comes in the village,\\n we'll all be eaten! \\n{1E}Is no one brave enough\\n to beat Seidon? \\n \\n{1E}Ah, you!\\n Y-you seem strong, huh?\\n Please save us!"
+  },
+  {
+   "unit_id": "u_dd3a58080db9",
+   "class": "dialogue",
+   "jp": "怪しい男が\\n{1A}村に{1A}入りこんだらしいんだ\\n{1A}何か{1A}おこらなければいいんだが…",
+   "jp_show": "怪しい男が\\n 村に 入りこんだらしいんだ\\n 何か おこらなければいいんだが…",
+   "en": "Seems a Shady Man\\n got into the village.\\n I hope nothing happens..."
+  },
+  {
+   "unit_id": "u_054d923ff17c",
+   "class": "dialogue",
+   "jp": "アメリランドが\\n{1A}元のように\\n{1A}美しく{1A}よみがえったわ{1B}",
+   "jp_show": "アメリランドが\\n 元のように\\n 美しく よみがえったわ",
+   "en": "Amerirand has\\n been restored to its\\n beautiful former self."
+  },
+  {
+   "unit_id": "u_e96230f9a8bb",
+   "class": "dialogue",
+   "jp": "きっと\\n{1A}守り神の石像が\\n{1A}見守って{1A}くださってるのね{1B}",
+   "jp_show": "きっと\\n 守り神の石像が\\n 見守って くださってるのね",
+   "en": "Surely\\n the guardian Stone Idol\\n is watching over us."
+  },
+  {
+   "unit_id": "u_18ef5bf2bc33",
+   "class": "dialogue",
+   "jp": "うーん…\\n{1A}まあ{1A}私{1A}どうしてたのかしら…\\n{1A}\\n{1E}えっ{1B}{1B}\\n{1A}大陸に{1A}戻れたんですの{1B}？\\n{1A}\\n{1E}えーっ{1B}\\n{1A}邪王ブールの城のそばに…{1B}？\\n{1A}うーん…{1A}バタッ{1B}",
+   "jp_show": "うーん…\\n まあ 私 どうしてたのかしら…\\n \\n{1E}えっ \\n 大陸に 戻れたんですの ？\\n \\n{1E}えーっ \\n 邪王ブールの城のそばに… ？\\n うーん… バタッ",
+   "en": "Umm...\\n My, what was I doing... \\n \\n{1E}Eh?\\n We're back on the continent? \\n \\n{1E}Whaaat?\\n Near Evil King Buul's castle...? \\n Umm... thud"
+  },
+  {
+   "unit_id": "u_b1ecf31208c4",
+   "class": "dialogue",
+   "jp": "うーん…\\n{1A}まあ{1A}私ったら{1A}地震で\\n{1A}気絶してたんだわ…\\n{1E}えーっ{1B}\\n{1A}村が{1A}海へ流された{1B}？\\n{1A}うーん…{1A}バタッ{1B}",
+   "jp_show": "うーん…\\n まあ 私ったら 地震で\\n 気絶してたんだわ…\\n{1E}えーっ \\n 村が 海へ流された ？\\n うーん… バタッ",
+   "en": "Umm...\\n My, I fainted\\n from the earthquake... \\n{1E}Whaaat?\\n The village was swept out to sea? \\n Umm... thud"
+  },
+  {
+   "unit_id": "u_b5b849a94ffc",
+   "class": "dialogue",
+   "jp": "アメリランドが\\n{1A}氷に閉ざされて\\n{1A}しまうなんて…\\n{1E}きっと\\n{1A}守り神の石像に\\n{1A}何かあった{1A}証拠ですわ{1B}",
+   "jp_show": "アメリランドが\\n 氷に閉ざされて\\n しまうなんて…\\n{1E}きっと\\n 守り神の石像に\\n 何かあった 証拠ですわ",
+   "en": "For Amerirand\\n to be sealed in ice\\n like this... \\n{1E}This is surely proof\\n that something has happened\\n to the guardian Stone Idol."
+  },
+  {
+   "unit_id": "u_aa230ea25deb",
+   "class": "dialogue",
+   "jp": "やあ{1A}久しぶりだね{1B}\\n{1A}ぼく{1A}予感がするんだよ…\\n{1A}",
+   "jp_show": "やあ 久しぶりだね \\n ぼく 予感がするんだよ…\\n",
+   "en": "Hey, long time no see.\\n I've got a feeling...\\n"
+  },
+  {
+   "unit_id": "u_083071ca15de",
+   "class": "dialogue",
+   "jp": "世界が{1A}平和になる日も\\n{1A}近いんじゃ{1A}ないかってね{1B}\\n{1A}当ると{1A}いいなあ",
+   "jp_show": "世界が 平和になる日も\\n 近いんじゃ ないかってね \\n 当ると いいなあ",
+   "en": "That the day\\n the world becomes peaceful\\n is near. \\n I hope I'm right."
+  },
+  {
+   "unit_id": "u_6393c272ccd2",
+   "class": "dialogue",
+   "jp": "ほーら{1A}やっぱり\\n{1A}ぼくの{1A}言った通り\\n{1A}セイドンが{1A}助けてくれたろ{1B}\\n{1E}ね{1A}あっちに見える\\n{1A}氷の城に{1A}行くのかい？\\n{1A}だったら…\\n{1E}気をつけてね\\n{1A}何か{1A}わながあるような\\n{1A}気が{1A}するんだよ{1A}ぼく",
+   "jp_show": "ほーら やっぱり\\n ぼくの 言った通り\\n セイドンが 助けてくれたろ \\n{1E}ね あっちに見える\\n 氷の城に 行くのかい？\\n だったら…\\n{1E}気をつけてね\\n 何か わながあるような\\n 気が するんだよ ぼく",
+   "en": "See, just as\\n I said,\\n Seidon helped us! \\n{1E}Hey, are you going to\\n that ice castle over there?\\n If so... \\n{1E}Be careful, okay?\\n I feel like\\n there's some kind of trap."
+  },
+  {
+   "unit_id": "u_719c484bff59",
+   "class": "dialogue",
+   "jp": "やっぱり\\n{1A}ぼくの{1A}予感が\\n{1A}当ったね{1B}",
+   "jp_show": "やっぱり\\n ぼくの 予感が\\n 当ったね",
+   "en": "As I thought,\\n my hunch\\n was right."
+  },
+  {
+   "unit_id": "u_4e33024920b6",
+   "class": "dialogue",
+   "jp": "ぼくたち\\n{1A}どうなっちゃうんだろう？\\n{1A}でもね…",
+   "jp_show": "ぼくたち\\n どうなっちゃうんだろう？\\n でもね…",
+   "en": "What's going\\n to become of us?\\n But..."
+  },
+  {
+   "unit_id": "u_cc04f0dc4a68",
+   "class": "dialogue",
+   "jp": "セイドンが\\n{1A}助けてくれそうな\\n{1A}気がするんだ",
+   "jp_show": "セイドンが\\n 助けてくれそうな\\n 気がするんだ",
+   "en": "I feel like\\n Seidon might\\n help us out."
+  },
+  {
+   "unit_id": "u_c2f0b5724950",
+   "class": "dialogue",
+   "jp": "ぼくの予感は\\n{1A}よく{1A}当るんだよ{1B}\\n{1A}最近…\\n{1E}何か{1A}村に\\n{1A}よくないことが\\n{1A}おこる{1A}気がするんだ…",
+   "jp_show": "ぼくの予感は\\n よく 当るんだよ \\n 最近…\\n{1E}何か 村に\\n よくないことが\\n おこる 気がするんだ…",
+   "en": "My hunches\\n often come true. \\n Lately... \\n{1E}I feel something bad\\n will happen\\n in the village..."
+  },
+  {
+   "unit_id": "u_a98c2a1bd520",
+   "class": "dialogue",
+   "jp": "はたして\\n{1A}オースランドの人々は\\n{1A}どうしてますかのう…\\n{1E}邪帝ギールの居城は\\n{1A}オースランドに{1A}あるのだとか…\\n{1A}\\n{1E}オースランドの人々は\\n{1A}わしら以上に\\n{1A}苦労している{1A}ことじゃろうのう",
+   "jp_show": "はたして\\n オースランドの人々は\\n どうしてますかのう…\\n{1E}邪帝ギールの居城は\\n オースランドに あるのだとか…\\n \\n{1E}オースランドの人々は\\n わしら以上に\\n 苦労している ことじゃろうのう",
+   "en": "I wonder how\\n the people of Ausland\\n are doing... \\n{1E}They say Evil Emperor Gheel's castle\\n is in Ausland... \\n \\n{1E}The people of Ausland\\n must be having a harder time\\n than we are."
+  },
+  {
+   "unit_id": "u_a72ad748f099",
+   "class": "dialogue",
+   "jp": "邪帝ギールは\\n{1A}モンビットの{1A}·15·つの印を\\n{1A}·15·人の邪王に{1A}分け与えたとか…",
+   "jp_show": "邪帝ギールは\\n モンビットの [15]つの印を\\n [15]人の邪王に 分け与えたとか…",
+   "en": "They say Evil Emperor Gheel\\n gave the [15] Monbit seals\\n to [15] Evil Kings..."
+  }
+ ]
+}

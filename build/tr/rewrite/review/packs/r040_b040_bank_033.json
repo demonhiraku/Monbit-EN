@@ -1,0 +1,153 @@
+{
+ "batch_id": "r040_b040_bank_033",
+ "names": "短剣 = Dirk; ドクトリ草 = Doctor Grass (short: Doctgrass); シビレの粉 = Numb Powder (short: NumbPwd); 旅のマント = Trip Cape",
+ "rows": [
+  {
+   "unit_id": "u_3524c98e2e87",
+   "class": "dialogue",
+   "jp": "お役に立てば{1A}幸いです\\n{1A}どうぞ{1A}お持ちください{1B}\\n{1A}",
+   "jp_show": "お役に立てば 幸いです\\n どうぞ お持ちください \\n",
+   "en": "I hope it helps.\\nPlease, take it.\\n"
+  },
+  {
+   "unit_id": "u_e1284d6d5586",
+   "class": "dialogue",
+   "jp": "いつでも{1A}とりにきて下さい\\n{1A}あなたの{1A}お役に立つはずです\\n{1A}待ってますよ{1B}",
+   "jp_show": "いつでも とりにきて下さい\\n あなたの お役に立つはずです\\n 待ってますよ",
+   "en": "Come back for it anytime.\\nIt should be of use to you.\\nI'll be waiting."
+  },
+  {
+   "unit_id": "u_6c779709e1d7",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n＠·11·を\\n受け取った",
+   "jp_show": "@[10]は\\n@[11]を\\n受け取った",
+   "en": "@[10] received\\n@[11]"
+  },
+  {
+   "unit_id": "u_db1f62fcca11",
+   "class": "markerless-plain",
+   "jp": "＠·10·が\\n＠·11·を\\n＠·12·の道具袋に入れた",
+   "jp_show": "@[10]が\\n@[11]を\\n@[12]の道具袋に入れた",
+   "en": "@[10] put\\n@[11]\\ninto @[12]'s item bag"
+  },
+  {
+   "unit_id": "u_a278416ad010",
+   "class": "markerless-plain",
+   "jp": "＠·12·は\\n＠·11·を\\n受け取った",
+   "jp_show": "@[12]は\\n@[11]を\\n受け取った",
+   "en": "@[12] received\\n@[11]"
+  },
+  {
+   "unit_id": "u_c9ecc52f1061",
+   "class": "markerless-plain",
+   "jp": "しかし{1A}＠·10·は\\n持ち物がいっぱいで\\n＠·11·をとる事ができない",
+   "jp_show": "しかし @[10]は\\n持ち物がいっぱいで\\n@[11]をとる事ができない",
+   "en": "But @[10]'s\\nbag is full, so\\n@[11] cannot be taken"
+  },
+  {
+   "unit_id": "u_032b3f5fbb3d",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは武器と防具の店だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちは武器と防具の店だよ\\n どんな用事かね？",
+   "en": "Welcome.\\nThis is a weapon and armor shop.\\nWhat can I do for you?"
+  },
+  {
+   "unit_id": "u_5769b988f29c",
+   "class": "dialogue",
+   "jp": "ほかに{1A}用事は\\n{1A}あるかね？\\n{1A}",
+   "jp_show": "ほかに 用事は\\n あるかね？\\n",
+   "en": "Anything\\nelse?\\n"
+  },
+  {
+   "unit_id": "u_56d07e32f01d",
+   "class": "dialogue",
+   "jp": "＠·10·なら{1A}＠·11·ゴールドで\\n{1A}買うけど{1A}いいかね？\\n{1A}",
+   "jp_show": "@[10]なら @[11]ゴールドで\\n 買うけど いいかね？\\n",
+   "en": "For @[10], I'll pay\\n@[11] gold. Is that all right?\\n"
+  },
+  {
+   "unit_id": "u_b8536aedbdba",
+   "class": "markerless-plain",
+   "jp": "短剣（たんけん）\\n装備すると{1A}攻撃力が\\n·11··12·ポイントあがる",
+   "jp_show": "短剣（たんけん）\\n装備すると 攻撃力が\\n[11][12]ポイントあがる",
+   "en": "Dirk\\nEquip: Attack +[11][12]"
+  },
+  {
+   "unit_id": "u_1e1aa0b7df9a",
+   "class": "markerless-plain",
+   "jp": "旅のぼうし（たびのぼうし）\\n装備すると{1A}防御力が\\n·12·ポイントあがる",
+   "jp_show": "旅のぼうし（たびのぼうし）\\n装備すると 防御力が\\n[12]ポイントあがる",
+   "en": "Trip Hat\\nEquip: Defense +[12]"
+  },
+  {
+   "unit_id": "u_32d9107bdc9c",
+   "class": "markerless-plain",
+   "jp": "旅のマント（たびのまんと）\\n装備すると{1A}すばやさが\\n·15·ポイントあがる",
+   "jp_show": "旅のマント（たびのまんと）\\n装備すると すばやさが\\n[15]ポイントあがる",
+   "en": "Trip Cape\\nEquip: Agility +[15]"
+  },
+  {
+   "unit_id": "u_03a527e69355",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}{1A}温泉宿屋です\\n{1A}泊りは＠·10·ゴールド{1A}泊りますか？\\n{1A}",
+   "jp_show": "いらっしゃい 温泉宿屋です\\n 泊りは@[10]ゴールド 泊りますか？\\n",
+   "en": "Welcome to the hot spring inn.\\nA night's stay is @[10] gold. Will you stay?\\n"
+  },
+  {
+   "unit_id": "u_5b2877304e5e",
+   "class": "dialogue",
+   "jp": "では＠·10·ゴールド\\n{1A}いただきます\\n{1A}ごゆっくり{1A}どうぞ{1B}",
+   "jp_show": "では@[10]ゴールド\\n いただきます\\n ごゆっくり どうぞ",
+   "en": "That will be @[10] gold.\\nThank you.\\nPlease relax and enjoy."
+  },
+  {
+   "unit_id": "u_27d5d81e0626",
+   "class": "dialogue",
+   "jp": "平和が{1A}なによりです{1B}\\n{1A}世界中が{1A}平和に戻ると\\n{1A}いいのですが…",
+   "jp_show": "平和が なによりです \\n 世界中が 平和に戻ると\\n いいのですが…",
+   "en": "Peace is best of all.\\nI hope the entire world\\nreturns to peace..."
+  },
+  {
+   "unit_id": "u_b85f027e2127",
+   "class": "dialogue",
+   "jp": "以前{1A}北の山すそを旅した時に\\n{1A}光に輝く{1A}不思議なコケを\\n{1A}見たことがありましたな{1B}",
+   "jp_show": "以前 北の山すそを旅した時に\\n 光に輝く 不思議なコケを\\n 見たことがありましたな",
+   "en": "When I traveled the foot of the northern mountains before,\\nI saw a strange moss that shone with light."
+  },
+  {
+   "unit_id": "u_4ae6f8c9cedd",
+   "class": "record",
+   "jp": "以前{1A}北の山すそを旅した時にな\\n{1A}光に輝く{1A}コケを見たことがあるが\\n{1A}あれは{1A}なんだったのか？",
+   "jp_show": "以前 北の山すそを旅した時にな\\n 光に輝く コケを見たことがあるが\\n あれは なんだったのか？",
+   "en": "Once, traveling the north mountain's foot,\\nI saw light-shining moss.\\nWhat was that?"
+  },
+  {
+   "unit_id": "u_a5675123d55d",
+   "class": "dialogue",
+   "jp": "しかし{1A}光の無い今となっては\\n{1A}それを{1A}また探すのも無理なこと{1B}\\n{1A}光が戻ることは{1A}無いのだろうか？",
+   "jp_show": "しかし 光の無い今となっては\\n それを また探すのも無理なこと \\n 光が戻ることは 無いのだろうか？",
+   "en": "But with no light now,\\nsearching for it again is hopeless.\\nWill the light ever return?"
+  },
+  {
+   "unit_id": "u_5362ecf7a77f",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは道具屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちは道具屋だよ\\n どんな用事かね？",
+   "en": "Welcome.\\nThis is an item shop.\\nWhat do you need?"
+  },
+  {
+   "unit_id": "u_b8825586b51f",
+   "class": "markerless-plain",
+   "jp": "ドクトリ草（どくとりそう）\\n体内の毒・マヒ・シビレを{1A}すべて\\n消し去ることができる{1A}便利な薬草",
+   "jp_show": "ドクトリ草（どくとりそう）\\n体内の毒・マヒ・シビレを すべて\\n消し去ることができる 便利な薬草",
+   "en": "Doctor Grass\\nHandy herb. Cures poison,\\nparalysis, and numbness."
+  },
+  {
+   "unit_id": "u_7e2c22a38688",
+   "class": "markerless-plain",
+   "jp": "シビレの粉（しびれのこな）\\n魔物たちを{1A}シビレさせ\\n攻撃力を下げる粉・近い敵たちに有効",
+   "jp_show": "シビレの粉（しびれのこな）\\n魔物たちを シビレさせ\\n攻撃力を下げる粉・近い敵たちに有効",
+   "en": "Numb Powder\\nNumbs nearby monsters and\\ncuts their attack power."
+  }
+ ]
+}

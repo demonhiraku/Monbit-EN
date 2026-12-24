@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw189_b110_bank_085",
+ "source_batch": "b110_bank_085",
+ "scene": "bank_085",
+ "names": "邪王ブール = Buul; 邪帝ギール = Gheel",
+ "fingerprint": "d50fa9ce1b6178ff",
+ "rows": [
+  {
+   "unit_id": "u_98e7057bd78e",
+   "class": "dialogue",
+   "jp": "私らなら{1A}村の島くらい\\n{1A}大陸まで{1A}押してやる力はあるさ\\n{1A}まかしときなよ\\n{1E}村へ戻って{1A}いなさいな\\n{1A}さあ{1A}早く\\n{1A}村へ戻り{1A}じっとしてなさいな",
+   "jp_show": "私らなら 村の島くらい\\n 大陸まで 押してやる力はあるさ\\n まかしときなよ\\n{1E}村へ戻って いなさいな\\n さあ 早く\\n 村へ戻り じっとしてなさいな",
+   "old_en": "We have the strength to push\\n a village island all the way to the continent.\\n Leave it to us.\\n{1E}Go back to the village.\\n Come on, hurry.\\n Go back and stay put.",
+   "constraints": "max_slot=85;lines<=6",
+   "fit": {
+    "src": "85",
+    "enc_bytes": "95",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=85;jp_lines=6"
+   }
+  }
+ ]
+}

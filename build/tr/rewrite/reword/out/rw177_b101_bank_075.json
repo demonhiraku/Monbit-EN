@@ -1,0 +1,12 @@
+{
+ "batch_id": "rw177_b101_bank_075",
+ "fingerprint": "6cbd1dc2daa13861",
+ "units": {
+  "u_ee554491d2a3": {
+   "old": "Hm? You're not from here.\\nAre you with Gozamic, the monster in the western tower of Maranze Village?\\n{1E}If not... then prove it. Bring me the Holy Fire Lamp and show it.\\n{1E}Otherwise, I can't let you into Tara Village.",
+   "new": "Hm? You're a stranger.\\nAre you with Gozamic, the monster in Maranze Village's west tower?\\n{1E}If not... prove it. Bring me the Holy Fire Lamp to see.\\n{1E}Otherwise, you can't enter Tara Village.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

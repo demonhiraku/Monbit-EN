@@ -1,0 +1,31 @@
+{
+ "batch_id": "b073_bank_054",
+ "ok": true,
+ "units": {
+  "u_9492a40a2632": {
+   "faithful": "This illness is one that dragons easily catch during their growing period.\\n \\n{1E}Because they grow faster than usual, their bodies probably cannot endure it.\\n To cure this illness,\\n{1E}you must give it Drashin Herb.\\n If you do, the dragon's body should get used to the speed of its growth.\\n{1E}Drashin Herb is said to grow only on the island in the poisonous swamp north of the village.\\n It may be hard to find, but...\\n{1E}It would be terrible to leave it alone for a long time.\\n So hurry and get the Drashin Herb...\\n Oh, but before that,\\n{1E}Going with [11] people is dangerous in many ways,\\n so be sure to ask the Charm user on the right\\n to cast a Charm on you before you go.",
+   "final": "This illness strikes dragons easily during their growing period.\\n \\n{1E}Their bodies probably can't endure growing faster than usual.\\n To cure it,\\n{1E}you must give the dragon Drashin Herb.\\n Then its body should get used to the fast growth.\\n{1E}Drashin Herb is said to grow only on the island in the poisonous swamp north of the village.\\n It may be hard to find, but...\\n{1E}We can't leave it alone for long.\\n So hurry and get the Drashin Herb...\\n Oh, but first,\\n{1E}Going with [11] people is dangerous,\\n so be sure to ask the Charm user on the right\\n to cast a Charm on you before you go."
+  },
+  "u_48b7555e930f": {
+   "faithful": "If Tomohon has joined you, that is a relief.\\n \\n{1E}Drashin Herb is on the island in the poisonous swamp.\\n For the dragon's sake,\\n no, for your comrade's sake, hurry.",
+   "final": "If Tomohon has joined you, that's a relief.\\n \\n{1E}Drashin Herb is on the island in the poisonous swamp.\\n For the dragon's sake,\\n no, for your comrade's sake, hurry."
+  },
+  "u_b14ec7263739": {
+   "faithful": "Drashin Herb should grow on the island in the poisonous swamp north of the village.\\n Hurry, @M.",
+   "final": "Drashin Herb should grow on the island in the poisonous swamp north of the village.\\n Hurry, @M."
+  },
+  "u_9f871ff9324f": {
+   "faithful": "Well, hello there.\\n I am the village chief of Golan village.\\n Welcome, welcome.",
+   "final": "Well, hello there.\\n I'm the village chief of Golan village.\\n Welcome, welcome."
+  },
+  "u_234d949ee0ee": {
+   "faithful": "Indeed, the Charm of saving is\\n n",
+   "final": "Indeed, the Charm of saving is\\n n"
+  },
+  "u_241cd49dee7c": {
+   "faithful": "@[11]'s attack",
+   "final": "@[11]'s attack"
+  }
+ },
+ "bad": {}
+}

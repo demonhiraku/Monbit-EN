@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw067_b042_bank_034",
+ "fingerprint": "824fa03d682a7798",
+ "units": {
+  "u_899c5f2d65f7": {
+   "old": "Welcome.\\nThis is an armor shop.\\nWhat can I do for you?",
+   "new": "Welcome.\\nThis is an armor shop.\\nWhat do you need?",
+   "round": 1
+  },
+  "u_02670108c7c8": {
+   "old": "Come again.\\nI'll save some for you.",
+   "new": "Come back.\\nI'll save you some.",
+   "round": 2
+  },
+  "u_b9868a2507e6": {
+   "old": "Hoop Ring\\nA magic ring that lets you instantly\\ntravel to villages and towns you've visited.",
+   "new": "Hoop Ring\\nA magic ring that instantly\\nwarps to villages and towns you've seen.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

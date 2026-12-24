@@ -1,0 +1,160 @@
+{
+ "batch_id": "r009_b009_bank_016",
+ "names": "バーマ = Bama; ハンマー = Hammer; 魔法の玉 = Magic Orb (short: MagicOrb); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_3bbb66b061ed",
+   "class": "markerless-plain",
+   "jp": "＠·10·（だんだのわ）\\n塔の中や{1A}洞くつの奥深くから\\n一瞬で地上へ脱出できる{1A}魔法の輪",
+   "jp_show": "@[10]（だんだのわ）\\n塔の中や 洞くつの奥深くから\\n一瞬で地上へ脱出できる 魔法の輪",
+   "en": "Danda Ring\\nMagic ring that whisks you\\nout of towers and caves."
+  },
+  {
+   "unit_id": "u_0ad5b742489f",
+   "class": "markerless-plain",
+   "jp": "＠·10·（りゅうのうろこ）\\n戦闘中使うと\\n防御力が{1A}·12·倍にあがる",
+   "jp_show": "@[10]（りゅうのうろこ）\\n戦闘中使うと\\n防御力が [12]倍にあがる",
+   "en": "Dragon Scale\\nIn battle, defense rises [12] times."
+  },
+  {
+   "unit_id": "u_f9f633beaee2",
+   "class": "markerless-plain",
+   "jp": "＠·10·（りゅうのつめ）\\n戦闘中使うと\\nすばやさが{1A}·12·倍にあがる",
+   "jp_show": "@[10]（りゅうのつめ）\\n戦闘中使うと\\nすばやさが [12]倍にあがる",
+   "en": "Dragon Claw\\nIn battle, agility rises [12]x."
+  },
+  {
+   "unit_id": "u_7fe048c66d22",
+   "class": "markerless-plain",
+   "jp": "＠·10·（まねきのこな）\\n魔物たちの好む{1A}香りを出す粉\\n遠くの魔物を{1A}近くへ誘い寄せる",
+   "jp_show": "@[10]（まねきのこな）\\n魔物たちの好む 香りを出す粉\\n遠くの魔物を 近くへ誘い寄せる",
+   "en": "Lure Powder\\nIts scent lures monsters near, even from far away."
+  },
+  {
+   "unit_id": "u_37954aa45fcf",
+   "class": "markerless-plain",
+   "jp": "＠·10·（どろにんぎょう）\\n自分の身がわりに{1A}魔法攻撃を受ける\\n赤土でできた{1A}魔法の人形",
+   "jp_show": "@[10]（どろにんぎょう）\\n自分の身がわりに 魔法攻撃を受ける\\n赤土でできた 魔法の人形",
+   "en": "Mud Figure\\nMagic red clay doll. Takes\\na magic attack for you."
+  },
+  {
+   "unit_id": "u_4466d78e0f6d",
+   "class": "markerless-plain",
+   "jp": "＠·10·（どらしんのくさ）\\n毒の沼の島にしか{1A}生えないという\\nドラゴンの病気を治す{1A}薬草",
+   "jp_show": "@[10]（どらしんのくさ）\\n毒の沼の島にしか 生えないという\\nドラゴンの病気を治す 薬草",
+   "en": "Drashin Herb\\nHeals dragon ills. Grows only on the poison bog isle."
+  },
+  {
+   "unit_id": "u_4c330e9caa64",
+   "class": "markerless-plain",
+   "jp": "＠·10·（じりょくのいし）\\n金物を吸いつける力を持つ{1A}鉱石",
+   "jp_show": "@[10]（じりょくのいし）\\n金物を吸いつける力を持つ 鉱石",
+   "en": "Magnet Stone\\nAn ore that draws metal to it."
+  },
+  {
+   "unit_id": "u_8effc0eac849",
+   "class": "record",
+   "jp": "＠·10·（りゅうのきば）\\n戦闘中使うと\\n攻撃力が{1A}·12·倍にあがる",
+   "jp_show": "@[10]（りゅうのきば）\\n戦闘中使うと\\n攻撃力が [12]倍にあがる",
+   "en": "Dragon Fang\\nUse it in battle to boost\\nattack by [12] times."
+  },
+  {
+   "unit_id": "u_6b8bed56a13e",
+   "class": "markerless-plain",
+   "jp": "＠·10·（かなぐ）\\n吊りカゴを動かすのに必要な{1A}フック",
+   "jp_show": "@[10]（かなぐ）\\n吊りカゴを動かすのに必要な フック",
+   "en": "Metal Bolt\\nA bolt needed to move the basket."
+  },
+  {
+   "unit_id": "u_4149cc7b137f",
+   "class": "markerless-plain",
+   "jp": "＠·10·（よごれたいし）\\nうす汚れた{1A}ゴツゴツの石コロ",
+   "jp_show": "@[10]（よごれたいし）\\nうす汚れた ゴツゴツの石コロ",
+   "en": "Dirty Rock\\nA grimy, rough rock."
+  },
+  {
+   "unit_id": "u_52f5155358c4",
+   "class": "markerless-plain",
+   "jp": "＠·10·（よごれたつぼ）\\nうす汚れた{1A}古そうなツボ",
+   "jp_show": "@[10]（よごれたつぼ）\\nうす汚れた 古そうなツボ",
+   "en": "Dirty Jar\\nAn old, grimy jar."
+  },
+  {
+   "unit_id": "u_4cc82adf3958",
+   "class": "markerless-plain",
+   "jp": "＠·10·（おうけのあかし）\\nモンビット族の王家に\\n代々伝わる紋章",
+   "jp_show": "@[10]（おうけのあかし）\\nモンビット族の王家に\\n代々伝わる紋章",
+   "en": "Royal Seal\\nA seal long held by Monbit royalty."
+  },
+  {
+   "unit_id": "u_252adcb0463e",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ふーぷのたま）\\n行ったことのある村や町へ\\n瞬時に移動できる{1A}魔法の玉",
+   "jp_show": "@[10]（ふーぷのたま）\\n行ったことのある村や町へ\\n瞬時に移動できる 魔法の玉",
+   "en": "Hoop Gem\\nMagic gem that takes you at once to any visited town."
+  },
+  {
+   "unit_id": "u_663ed8ba20b1",
+   "class": "markerless-plain",
+   "jp": "＠·10·（なっぷるだん）\\n投げつけると{1A}破裂して\\nダメージを与える",
+   "jp_show": "@[10]（なっぷるだん）\\n投げつけると 破裂して\\nダメージを与える",
+   "en": "Napple Bomb\\nThrow it and it bursts to deal damage."
+  },
+  {
+   "unit_id": "u_a6b995af5d1a",
+   "class": "markerless-plain",
+   "jp": "＠·10·（だいや）\\n美しく輝く{1A}高価な宝石",
+   "jp_show": "@[10]（だいや）\\n美しく輝く 高価な宝石",
+   "en": "Diamond\\nA lovely, shiny, costly gem."
+  },
+  {
+   "unit_id": "u_72bf4f1e5323",
+   "class": "markerless-plain",
+   "jp": "＠·10·（むらさきしんじゅ）\\n世界の島のどこかに隠されてるという\\n全部で·14·つしかない{1A}美しい真珠",
+   "jp_show": "@[10]（むらさきしんじゅ）\\n世界の島のどこかに隠されてるという\\n全部で[14]つしかない 美しい真珠",
+   "en": "Purple Pearl\\nLovely pearl hidden on some isle. Only [14] in the world."
+  },
+  {
+   "unit_id": "u_95a1ccaca2c4",
+   "class": "markerless-plain",
+   "jp": "＠·10·（まほんのみ）\\n食べると{1A}ＭＰを全部回復できる\\n魔法の実で{1A}·11·つしか持ち歩けない",
+   "jp_show": "@[10]（まほんのみ）\\n食べると ＭＰを全部回復できる\\n魔法の実で [11]つしか持ち歩けない",
+   "en": "Mahon Fruit\\nMagic fruit that restores all MP. You can carry only [11]."
+  },
+  {
+   "unit_id": "u_4481d03e328a",
+   "class": "markerless-plain",
+   "jp": "＠·10·（かいしんのつの）\\n女性の愛の心で海の渦を静めるという\\n聖なる彫刻がほどこされた道具",
+   "jp_show": "@[10]（かいしんのつの）\\n女性の愛の心で海の渦を静めるという\\n聖なる彫刻がほどこされた道具",
+   "en": "Sea Horn\\nHoly horn. A woman's love calms sea whirlpools with it."
+  },
+  {
+   "unit_id": "u_1873feecb7b5",
+   "class": "markerless-plain",
+   "jp": "＠·10·（あいすぼんば）\\n大きな氷山でも{1A}たちどころに\\n砕いてしまうという{1A}魔法のハンマー",
+   "jp_show": "@[10]（あいすぼんば）\\n大きな氷山でも たちどころに\\n砕いてしまうという 魔法のハンマー",
+   "en": "Ice Bomber\\nMagic Hammer said to smash\\neven huge icebergs."
+  },
+  {
+   "unit_id": "u_f917c5c3f2b3",
+   "class": "markerless-plain",
+   "jp": "＠·10·（きんのつぼ）\\n純金製の{1A}高価なツボ",
+   "jp_show": "@[10]（きんのつぼ）\\n純金製の 高価なツボ",
+   "en": "Gold Jar\\nA costly jar of pure gold."
+  },
+  {
+   "unit_id": "u_48c668c7d16c",
+   "class": "markerless-plain",
+   "jp": "＠·10·（さらまんのふえ）\\n笛の音を聞いた{1A}子供たちを\\nあやつる{1A}ことができる魔笛",
+   "jp_show": "@[10]（さらまんのふえ）\\n笛の音を聞いた 子供たちを\\nあやつる ことができる魔笛",
+   "en": "Salaman Flute\\nMagic flute that controls any child who hears it."
+  },
+  {
+   "unit_id": "u_3839088a9b78",
+   "class": "markerless-plain",
+   "jp": "＠·10·（しんじつのたま）\\nいつわりの姿を{1A}あばき\\n本当の姿を写しだす{1A}ふしぎの玉",
+   "jp_show": "@[10]（しんじつのたま）\\nいつわりの姿を あばき\\n本当の姿を写しだす ふしぎの玉",
+   "en": "Truth Orb\\nOdd orb reveals the true form behind false ones."
+  }
+ ]
+}

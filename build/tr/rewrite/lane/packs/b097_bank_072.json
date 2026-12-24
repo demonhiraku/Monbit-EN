@@ -1,0 +1,216 @@
+{
+ "batch_id": "b097_bank_072",
+ "scene": "bank_072",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_7595990e4075",
+   "jp": "よかったあ 美しい海に戻って \\n きっと トムスの村の連中も\\n 昔のように 網を引いてるだろう"
+  },
+  {
+   "unit_id": "u_d43cc2d09d9b",
+   "jp": "海がこんなに 汚れていては\\n トムスの村の連中 困ってるだろう\\n あそこは 漁師の村だからなあ…"
+  }
+ ],
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; アルマ = Alma; トムス = Tomus; 大神官 = Great Priest; モンビット族 = Monbit; ロシル族 = Rosil",
+ "rows": [
+  {
+   "unit_id": "u_53938e417996",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=60;lines<=1",
+   "jp": "おお{1A}よくご無事で戻られました{1B}\\n{1A}いつも愛の心を忘れず{1A}信じあい\\n{1A}助けあって{1A}旅をおつづけなさい{1B}",
+   "jp_show": "おお よくご無事で戻られました \\n いつも愛の心を忘れず 信じあい\\n 助けあって 旅をおつづけなさい",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_205ed71f065f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=1",
+   "jp": "た{1A}たいへんじゃ{1A}＠Ｍさま{1B}\\n{1A}は{1A}はよう{1A}はよう{1A}王女さまを\\n{1A}助けてあげてください{1B}{1A}早く{1B}",
+   "jp_show": "た たいへんじゃ @Mさま \\n は はよう はよう 王女さまを\\n 助けてあげてください 早く",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_77f0ab1eaeee",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=331;lines<=1",
+   "jp": "あややー{1B}{1A}あなたさまは{1B}\\n{1A}モンビット族のお方ではっ{1B}\\n{1A}\\n{1E}まあ{1B}{1A}王女さまもごいっしょで{1B}\\n{1A}このババ{1A}心配してましたんですよ\\n{1A}もしや{1A}ギールの手の者にと…\\n{1E}そうですか{1B}{1A}あの大神官どのの…\\n{1A}そういえば{1A}よく似てらっしゃる\\n{1A}よ{1A}よかったのお…ううううっ…\\n王女＠Ｑが\\n話しかけた{1B}\\n{1A}\\n{1E}おバアちゃん{1A}私{1A}旅に出るわ{1B}\\n{1A}＠Ｍさまならば{1A}きっと\\n{1A}邪帝ギールを{1A}倒してくださるわ\\n{1E}私も{1A}モンビット族の王女です\\n{1A}＠Ｍさまと共に{1A}必ず\\n{1A}平和を{1A}とり戻せると思うの{1B}\\n{1E}では{1A}私{1A}家の中で\\n{1A}旅のしたくを{1A}ととのえてきます\\n{1A}そこで{1A}待ってらしてください{1B}",
+   "jp_show": "あややー あなたさまは \\n モンビット族のお方ではっ \\n \\n{1E}まあ 王女さまもごいっしょで \\n このババ 心配してましたんですよ\\n もしや ギールの手の者にと…\\n{1E}そうですか あの大神官どのの…\\n そういえば よく似てらっしゃる\\n よ よかったのお…ううううっ…\\n王女@Qが\\n話しかけた \\n \\n{1E}おバアちゃん 私 旅に出るわ \\n @Mさまならば きっと\\n 邪帝ギールを 倒してくださるわ\\n{1E}私も モンビット族の王女です\\n @Mさまと共に 必ず\\n 平和を とり戻せると思うの \\n{1E}では 私 家の中で\\n 旅のしたくを ととのえてきます\\n そこで 待ってらしてください",
+   "legacy_len": 333
+  },
+  {
+   "unit_id": "u_f9bb7db21b9f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "もう{1A}何も{1A}言いますまい{1B}\\n{1A}愛の心を忘れず{1A}はげましあい\\n{1A}助けあって{1A}旅をするようにの{1B}",
+   "jp_show": "もう 何も 言いますまい \\n 愛の心を忘れず はげましあい\\n 助けあって 旅をするようにの",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_ca4145aa748b",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=18",
+   "jp": "おバアさんが\\n話しかけてきた{1B}\\n{1A}",
+   "jp_show": "おバアさんが\\n話しかけてきた \\n",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_edb09e89000c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "＠Ｍさま{1A}もちろん\\n{1A}王女さまも{1A}モンビット族の方\\n{1A}さまざまな力を{1A}お持ちです",
+   "jp_show": "@Mさま もちろん\\n 王女さまも モンビット族の方\\n さまざまな力を お持ちです",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_10def7976b93",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "ですが{1A}このババから見れば\\n{1A}まだまだ{1A}こどもなのですわ\\n{1A}お願いです{1A}＠Ｍさま…",
+   "jp_show": "ですが このババから見れば\\n まだまだ こどもなのですわ\\n お願いです @Mさま…",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_61b451b60558",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "どうか{1A}王女＠Ｑさまを\\n{1A}お守りください{1B}\\n{1A}決して{1A}無理はされますな{1B}",
+   "jp_show": "どうか 王女@Qさまを\\n お守りください \\n 決して 無理はされますな",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_61eaf2bcd3a7",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=28",
+   "jp": "その力ですよ{1B}\\n{1A}りっぱな大神官であればこそ…",
+   "jp_show": "その力ですよ \\n りっぱな大神官であればこそ…",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_bd35279f4ec4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=157;lines<=1",
+   "jp": "ドラゴンも{1A}同じように\\n{1A}とても強く{1A}頼れる友となります\\n{1A}愛情を忘れないでください\\n{1E}愛する心が{1A}あればこそ\\n{1A}お互いが信じあえ{1A}勇気もみなぎり\\n{1A}力が{1A}発揮できるものです{1B}\\n{1E}そして{1A}愛の心こそが\\n{1A}邪悪の心を{1A}打ち滅ぼすでしょう{1B}\\n{1A}どうか{1A}どうか{1A}ギールを…",
+   "jp_show": "ドラゴンも 同じように\\n とても強く 頼れる友となります\\n 愛情を忘れないでください\\n{1E}愛する心が あればこそ\\n お互いが信じあえ 勇気もみなぎり\\n 力が 発揮できるものです \\n{1E}そして 愛の心こそが\\n 邪悪の心を 打ち滅ぼすでしょう \\n どうか どうか ギールを…",
+   "legacy_len": 213
+  },
+  {
+   "unit_id": "u_fa519d42d444",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "ごめんなさい{1B}\\n{1A}したくに{1A}てまどっちゃって\\n{1A}でも{1A}もう用意できたわ{1B}",
+   "jp_show": "ごめんなさい \\n したくに てまどっちゃって\\n でも もう用意できたわ",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_ac8db699f790",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "うふふっ{1A}あらためまして…\\n{1A}私が{1A}王女マーブルです{1B}\\n{1A}さあ{1A}旅をつづけましょう{1B}",
+   "jp_show": "うふふっ あらためまして…\\n 私が 王女マーブルです \\n さあ 旅をつづけましょう",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_38c081a309db",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "邪帝ギールのいる城は\\n{1A}まだまだ{1A}ずっと遠いわ\\n{1A}でも{1A}へこたれるもんですか{1B}",
+   "jp_show": "邪帝ギールのいる城は\\n まだまだ ずっと遠いわ\\n でも へこたれるもんですか",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_bfb14309aca0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "力を合わせて\\n{1A}みんなを苦しめている\\n{1A}邪帝ギールを{1A}倒しましょう{1B}",
+   "jp_show": "力を合わせて\\n みんなを苦しめている\\n 邪帝ギールを 倒しましょう",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_eee392028c28",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "おばあちゃんも{1A}心配しないでね\\n{1A}私{1A}きっと帰ってくるわ{1B}\\n{1A}さあ{1A}行きましょう{1B}{1B}",
+   "jp_show": "おばあちゃんも 心配しないでね\\n 私 きっと帰ってくるわ \\n さあ 行きましょう",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_393a6ccfa23e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=38",
+   "jp": "王女＠Ｑが\\n旅の仲間に{1A}加わった{1B}\\nと思った{1A}その瞬間",
+   "jp_show": "王女@Qが\\n旅の仲間に 加わった \\nと思った その瞬間",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_e724091779b6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "キャーッ{1B}{1A}な{1A}なんなのー？\\n{1A}たすけてー{1A}＠Ｍさまー{1B}\\n{1A}たすけてー{1A}たす…け…",
+   "jp_show": "キャーッ な なんなのー？\\n たすけてー @Mさまー \\n たすけてー たす…け…",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_0434b571ca47",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "どおも{1A}どおも{1A}こんにちはー\\n{1A}よく{1A}アルマの村へ来たね\\n{1A}うちら{1A}ロシル族のもんだよ",
+   "jp_show": "どおも どおも こんにちはー\\n よく アルマの村へ来たね\\n うちら ロシル族のもんだよ",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_cdecc6fbeace",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "プテラードは{1A}どうしたんだか\\n{1A}ここんとこ{1A}見なくなってな\\n{1A}ちっとは{1A}安心してますよ{1B}",
+   "jp_show": "プテラードは どうしたんだか\\n ここんとこ 見なくなってな\\n ちっとは 安心してますよ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_3e8f75769e6e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "なに{1B}{1A}あんたの友だちが\\n{1A}プテラードに{1A}さらわれたって？\\n{1A}そ{1A}そいつあ…気の毒だが…",
+   "jp_show": "なに あんたの友だちが\\n プテラードに さらわれたって？\\n そ そいつあ…気の毒だが…",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_9cf818e1052a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "わしらには{1A}何もできんよ\\n{1A}ただな{1A}プテラードは{1A}この近くの\\n{1A}島に住むという{1A}うわさだぜ{1B}",
+   "jp_show": "わしらには 何もできんよ\\n ただな プテラードは この近くの\\n 島に住むという うわさだぜ",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_f6f6c28582a1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=133;lines<=1",
+   "jp": "あんた{1A}のんびり歩いてると\\n{1A}あぶねえぞ{1B}\\n{1A}なんだ{1A}知らねえのか？\\n{1E}この村じゃ{1A}ここんとこ\\n{1A}プテラードつう{1A}怪物が{1A}たびたび\\n{1A}えさを探しに{1A}やってくるのさ\\n{1E}だもんでよ{1A}みんな\\n{1A}あまり外へ{1A}出ないようにしてんだ\\n{1A}あんたも{1A}気をつけなよ{1B}",
+   "jp_show": "あんた のんびり歩いてると\\n あぶねえぞ \\n なんだ 知らねえのか？\\n{1E}この村じゃ ここんとこ\\n プテラードつう 怪物が たびたび\\n えさを探しに やってくるのさ\\n{1E}だもんでよ みんな\\n あまり外へ 出ないようにしてんだ\\n あんたも 気をつけなよ",
+   "legacy_len": 125
+  }
+ ]
+}

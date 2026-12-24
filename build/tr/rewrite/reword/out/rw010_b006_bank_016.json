@@ -1,0 +1,12 @@
+{
+ "batch_id": "rw010_b006_bank_016",
+ "fingerprint": "18e84ec599706115",
+ "units": {
+  "u_cc736a37a0b6": {
+   "old": "<@[10]> MP cost @[11]\\nCreates an invisible wall protecting all party members from enemy attacks",
+   "new": "@[10] Costs MP @[11]\\nMagic that makes an unseen wall\\nto shield all allies from attack",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

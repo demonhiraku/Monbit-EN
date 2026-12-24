@@ -1,0 +1,94 @@
+offset	src_bytes	en
+# WRAP-EDGE-1 (s56): layouts chosen by build/tr/wrap_edge_fit.py - 188 px lines that still
+# fit their slot (no word changed). Re-run the tool rather than editing by hand.
+# + END-MARK (s56): 7 rows where the end-run reserve made dte_fit trim a "." - layouts that keep every dot.
+# + NAME-WIDTH (s56): 76 rows re-laid after @M/@Q/@D/@S were priced at a 6-letter name (48 px).
+0X233818	53	With the Monbit, the\ndragons died;\neven their eggs were\nburned by the evil ones.
+0X3C7791	34	Mokkor village is\nto the northeast.\nBut the evil ones...
+0X3E51D1	40	It's awful. We build a\nbridge, but monsters come,\nbreak it.
+0X41F2ED	50	Could you search the\nruins?\nAnd if you find the medicine,\nplease give it to me.
+0X4FE5FF	56	In Bimaal town there's\na cute girl who dances well,\nthey say. I'd like\nto see her once.
+0X528B98	58	Poor Seidon child in the\npond.\nHe must miss his mother.\nBut the rivers and sea are\ndirty...
+0X27569B	51	Someone took\na stone statue...\nHuh? Are you a shrimper?\nHow can I thank you?
+0X4FE522	58	Let's see...\nnorth... northwest.\nA shrine is northwest.\nFrom there you enter\nPorossa town.
+0X5C2138	44	You're all I can\nrely on. Right? Please.\nSee ya... ouch, ow ow ow...
+0X58B15F	33	Ugh! I-is that so... Won't\nyou take a liking to it?
+0X58B1DF	33	Ugh! I-is that so... Won't\nyou take a liking to it?
+0X58B25F	33	Ugh! I-is that so... Won't\nyou take a liking to it?
+0X58B2DF	33	Ugh! I-is that so... Won't\nyou take a liking to it?
+0X15A230	20	@M was\ndefeated in battle[1B]
+0X16CE35	20	@M was\ndefeated in battle[1B]
+0X17E563	20	@M was\ndefeated in battle[1B]
+0X18E9CD	20	@M was\ndefeated in battle[1B]
+0X1A416E	20	@M was\ndefeated in battle[1B]
+0X1B26BF	20	@M was\ndefeated in battle[1B]
+0X1C844A	20	@M was\ndefeated in battle[1B]
+0X1DB75A	20	@M was\ndefeated in battle[1B]
+0X1FC15B	20	@M was\ndefeated in battle[1B]
+0X20E2DB	20	@M was\ndefeated in battle[1B]
+0X224018	20	@M was\ndefeated in battle[1B]
+0X2373D7	20	@M was\ndefeated in battle[1B]
+0X2A23C0	50	Oh! Welcome! Son\nof the Great Priest, @M!\nI was just divining now.
+0X332B21	20	@M was\ndefeated in battle[1B]
+0X34673E	20	@M was\ndefeated in battle[1B]
+0X35BEB9	20	@M was\ndefeated in battle[1B]
+0X3EFE9D	20	@M was\ndefeated in battle[1B]
+0X4209C7	20	@M was\ndefeated in battle[1B]
+0X4356E0	20	@M was\ndefeated in battle[1B]
+0X44837A	20	@M was\ndefeated in battle[1B]
+0X45B381	20	@M was\ndefeated in battle[1B]
+0X4691E1	20	@M was\ndefeated in battle[1B]
+0X4EA7F5	20	@M was\ndefeated in battle[1B]
+0X54898B	20	@M was\ndefeated in battle[1B]
+0X55BB8D	20	@M was\ndefeated in battle[1B]
+0X5806D5	20	@M was\ndefeated in battle[1B]
+0X5911E5	20	@M was\ndefeated in battle[1B]
+0X5A86CB	20	@M was\ndefeated in battle[1B]
+0X5B4AA0	20	@M was\ndefeated in battle[1B]
+0X5DA004	20	@M was\ndefeated in battle[1B]
+0X5FFCD4	20	@M was\ndefeated in battle[1B]
+0X63B8F2	20	@M was\ndefeated in battle[1B]
+0X648A30	20	@M was\ndefeated in battle[1B]
+0X692E7F	20	@M was\ndefeated in battle[1B]
+0X6A88A0	20	@M was\ndefeated in battle[1B]
+0X6B64A6	20	@M was\ndefeated in battle[1B]
+0X8989D5	46	Oh@Mdo I apologize\nfor the inconvenience.\nRevive with my spell
+0X8ACC0A	20	@M was\ndefeated in battle[1B]
+0X93F9B6	20	@M was\ndefeated in battle[1B]
+0X970F21	20	@M was\ndefeated in battle[1B]
+0X983FEE	20	@M was\ndefeated in battle[1B]
+0X9966E5	20	@M was\ndefeated in battle[1B]
+0X9A8C45	20	@M was\ndefeated in battle[1B]
+0X9BA995	20	@M was\ndefeated in battle[1B]
+0X9CB0C2	20	@M was\ndefeated in battle[1B]
+0X9DEE97	20	@M was\ndefeated in battle[1B]
+0X9F6EFE	20	@M was\ndefeated in battle[1B]
+0XA09501	20	@M was\ndefeated in battle[1B]
+0XA1A969	20	@M was\ndefeated in battle[1B]
+0XA3AC06	20	@M was\ndefeated in battle[1B]
+0XA53978	20	@M was\ndefeated in battle[1B]
+0XA5F848	20	@M was\ndefeated in battle[1B]
+0XA760AE	20	@M was\ndefeated in battle[1B]
+0XA87249	20	@M was\ndefeated in battle[1B]
+0XA9A65D	20	@M was\ndefeated in battle[1B]
+0XAAF635	20	@M was\ndefeated in battle[1B]
+0XAC1A34	20	@M was\ndefeated in battle[1B]
+0XAD2C3C	20	@M was\ndefeated in battle[1B]
+0XAE5A28	20	@M was\ndefeated in battle[1B]
+0XAF9171	20	@M was\ndefeated in battle[1B]
+0XB0A50C	20	@M was\ndefeated in battle[1B]
+0XB16BAE	20	@M was\ndefeated in battle[1B]
+0XB2C629	20	@M was\ndefeated in battle[1B]
+0XB3CB4C	20	@M was\ndefeated in battle[1B]
+0XB4DE0F	20	@M was\ndefeated in battle[1B]
+0XB62E73	20	@M was\ndefeated in battle[1B]
+0XB71DD5	20	@M was\ndefeated in battle[1B]
+0XB85ACD	20	@M was\ndefeated in battle[1B]
+0XC2E97B	20	@M was\ndefeated in battle[1B]
+0XC4384C	20	@M was\ndefeated in battle[1B]
+0XC65366	20	@M was\ndefeated in battle[1B]
+0XC771AE	20	@M was\ndefeated in battle[1B]
+0XD193E3	20	@M was\ndefeated in battle[1B]
+0XD8D452	20	@M was\ndefeated in battle[1B]
+0XD9C3CD	20	@M was\ndefeated in battle[1B]
+0XDBDAFC	20	@M was\ndefeated in battle[1B]

@@ -1,0 +1,104 @@
+{
+ "batch_id": "r066_b066_bank_051",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; つるのロープ = Vine Rope; トビー = Toby; モッコロ = Mokkoro; トルポノ = Torpono; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_a72d76afc341",
+   "class": "dialogue",
+   "jp": "西の洞くつへ入るには\\n{1A}ロープでも使わにゃ\\n{1A}あの谷は{1A}渡れんだろうよ\\n{1E}たしか{1A}モッコロの村長さんが\\n{1A}つるのロープとかいう物を\\n{1A}持ってたはずだよ",
+   "jp_show": "西の洞くつへ入るには\\n ロープでも使わにゃ\\n あの谷は 渡れんだろうよ\\n{1E}たしか モッコロの村長さんが\\n つるのロープとかいう物を\\n 持ってたはずだよ",
+   "en": "To enter the cave to the west,\\nyou can't cross that valley\\nwithout a rope.\\n{1E}I'm sure the Mokkoro chief\\nhad a Vine Rope or something."
+  },
+  {
+   "unit_id": "u_e9a4e6e50bd7",
+   "class": "dialogue",
+   "jp": "この村はの{1A}昔からお湯が豊かでの\\n{1A}·17·つも温泉が{1A}ありますのじゃ\\n{1A}長生きの秘訣は{1A}やはり温泉じゃよ",
+   "jp_show": "この村はの 昔からお湯が豊かでの\\n [17]つも温泉が ありますのじゃ\\n 長生きの秘訣は やはり温泉じゃよ",
+   "en": "This village has had plenty\\nof hot water since long ago,\\nand [17] hot springs always.\\nThe secret to long life is\\nhot springs, I say."
+  },
+  {
+   "unit_id": "u_f6a3674dbd4e",
+   "class": "dialogue",
+   "jp": "トルポノの町が\\n{1A}すくわれたんですって{1B}\\n{1A}うわさだと{1A}旅の少年が\\n{1E}邪悪の者を{1A}倒したそうよ\\n{1A}すごいわよね\\n{1A}あなたも{1A}ガンバリなさい",
+   "jp_show": "トルポノの町が\\n すくわれたんですって \\n うわさだと 旅の少年が\\n{1E}邪悪の者を 倒したそうよ\\n すごいわよね\\n あなたも ガンバリなさい",
+   "en": "I hear the town of Torpono was saved.\\nThe rumor is a traveling boy\\n{1E}defeated the evil one.\\nIsn't that amazing?\\nYou should do your best too."
+  },
+  {
+   "unit_id": "u_666c1aa2b9d3",
+   "class": "record",
+   "jp": "東にある{1A}トルポノの町が\\n{1A}炎にかこまれて{1A}ひどいことに…{1B}",
+   "jp_show": "東にある トルポノの町が\\n 炎にかこまれて ひどいことに…",
+   "en": "Flames ring the eastern town Torpono;\\nhow awful..."
+  },
+  {
+   "unit_id": "u_327bbb21599f",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました\\n{1A}おかげでも少し{1A}長生きが\\n{1A}できるようですじゃ{1B}",
+   "jp_show": "ありがとう ございました\\n おかげでも少し 長生きが\\n できるようですじゃ",
+   "en": "Thank you very much.\\nThanks to you, I may live\\na little longer."
+  },
+  {
+   "unit_id": "u_d483432ad62a",
+   "class": "dialogue",
+   "jp": "邪王レッダてのは\\n{1A}しまいにゃ{1A}カリアランドの人々を\\n{1A}火あぶりにでも{1A}する気かのう…",
+   "jp_show": "邪王レッダてのは\\n しまいにゃ カリアランドの人々を\\n 火あぶりにでも する気かのう…",
+   "en": "Does Evil King Redda mean to burn\\nKarialand's people at the stake\\nin the end..."
+  },
+  {
+   "unit_id": "u_fa7381534654",
+   "class": "record",
+   "jp": "おお{1A}あなたは{1B}\\n{1A}\\n{1A}",
+   "jp_show": "おお あなたは \\n \\n",
+   "en": "Oh, you are \\n \\n"
+  },
+  {
+   "unit_id": "u_4b5f2ec33c2c",
+   "class": "dialogue",
+   "jp": "＠Ｍどのと同じ\\n{1A}モンビット族の方ですな{1B}\\n{1A}\\n{1E}私は{1A}トビーという者\\n{1A}＠Ｍどのには\\n{1A}たいへん{1A}お世話になったのですよ",
+   "jp_show": "@Mどのと同じ\\n モンビット族の方ですな \\n \\n{1E}私は トビーという者\\n @Mどのには\\n たいへん お世話になったのですよ",
+   "en": "You're a Monbit, same as @M.\\n \\n{1E}I'm Toby.\\n@M was very good to me."
+  },
+  {
+   "unit_id": "u_97a0df554b2c",
+   "class": "dialogue",
+   "jp": "これは{1A}ようこそ{1A}＠Ｍ殿{1B}\\n{1A}よく{1A}たずねて来てくださった\\n{1A}お元気で{1A}なによりです",
+   "jp_show": "これは ようこそ @M殿 \\n よく たずねて来てくださった\\n お元気で なによりです",
+   "en": "Welcome, @M.\\nThank you for visiting.\\nI'm glad you're well."
+  },
+  {
+   "unit_id": "u_02d49399dc9d",
+   "class": "dialogue",
+   "jp": "邪帝ギールには{1A}まだたくさんの\\n{1A}邪悪なる部下の者達がおるそうです\\n{1A}気をつけて{1A}旅をしてくだされ{1B}\\n{1E}それはそうと{1A}お疲れでしょう\\n{1A}温泉にでも{1A}入ってってくだされ{1B}\\n{1A}門番には{1A}言ってありますので",
+   "jp_show": "邪帝ギールには まだたくさんの\\n 邪悪なる部下の者達がおるそうです\\n 気をつけて 旅をしてくだされ \\n{1E}それはそうと お疲れでしょう\\n 温泉にでも 入ってってくだされ \\n 門番には 言ってありますので",
+   "en": "I hear Evil Emperor Gheel still has\\nmany evil subordinates.\\nPlease travel with care.\\n{1E}By the way, you must be tired.\\nPlease go soak in the hot spring.\\nI've told the gatekeeper."
+  },
+  {
+   "unit_id": "u_39eea0855116",
+   "class": "dialogue",
+   "jp": "この村の女の子は{1A}みんな美人よ{1B}\\n{1A}だって{1A}毎日温泉に入ってるから\\n{1A}お肌スベスベ{1A}まっ白{1B}{1A}うふふ",
+   "jp_show": "この村の女の子は みんな美人よ \\n だって 毎日温泉に入ってるから\\n お肌スベスベ まっ白 うふふ",
+   "en": "All the girls here are beauties.\\nThey bathe in the hot spring every day,\\nso their skin is smooth and white. Tee-hee."
+  },
+  {
+   "unit_id": "u_030eb328626d",
+   "class": "dialogue",
+   "jp": "この村にゃ\\n{1A}いい温泉があるって聞いたんでな\\n{1A}旅して{1A}ここまで来たんじゃ",
+   "jp_show": "この村にゃ\\n いい温泉があるって聞いたんでな\\n 旅して ここまで来たんじゃ",
+   "en": "I heard this village has\\na good hot spring, so I\\ncame all this way."
+  },
+  {
+   "unit_id": "u_2d7c8b9da166",
+   "class": "dialogue",
+   "jp": "ほかのも\\n{1A}見てみ",
+   "jp_show": "ほかのも\\n 見てみ",
+   "en": "Look at\\nthe rest."
+  },
+  {
+   "unit_id": "u_51a7dc853462",
+   "class": "record",
+   "jp": "るかい？\\n{1A}",
+   "jp_show": "るかい？\\n",
+   "en": "Right?"
+  }
+ ]
+}

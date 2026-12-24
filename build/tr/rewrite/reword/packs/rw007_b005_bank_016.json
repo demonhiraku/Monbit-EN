@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw007_b005_bank_016",
+ "source_batch": "b005_bank_016",
+ "scene": "bank_016",
+ "names": "ファイヤードラゴン = Fire Dragon; シードラゴン = Sea Dragon; スカイドラゴン = Sky Dragon; 影の戦士 = Shadow; モンビット族 = Monbit",
+ "fingerprint": "cd54edda02c8358a",
+ "rows": [
+  {
+   "unit_id": "u_be7e33cb9bbb",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nアメリの印は{1A}大自然の温もりで\\nオレンジ色の{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nアメリの印は 大自然の温もりで\\nオレンジ色の 輝きにみちた",
+   "old_en": "Ameri's seal, set in the ring of Monbit seals,\\nglows orange with the warmth of great nature.",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "58",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  },
+  {
+   "unit_id": "u_80ee67600e4f",
+   "class": "markerless-plain",
+   "jp": "アメリの印から\\nオレンジ色の光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "アメリの印から\\nオレンジ色の光が ほとばしり\\n@Dを 輝きに包んだ",
+   "old_en": "Orange light bursts from Ameri's seal,\\nwrapping @D in radiance.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "46",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_d49254abfead",
+   "class": "markerless-plain",
+   "jp": "今{1A}アメリの印の力で\\n＠Ｄは{1A}ファイヤードラゴンに\\n進化した{1B}\\n＠Ｄは{1A}火炎をはくことが\\nできるようになった{1B}\\n＠Ｄの{1A}傷がいえた{1B}\\n＠Ｄの体に{1A}力がみなぎった",
+   "jp_show": "今 アメリの印の力で\\n@Dは ファイヤードラゴンに\\n進化した \\n@Dは 火炎をはくことが\\nできるようになった \\n@Dの 傷がいえた \\n@Dの体に 力がみなぎった",
+   "old_en": "By the power of Ameri's seal,\\n@D evolved into a Fire Dragon.\\n@D can now breathe flames.\\n@D's wounds healed.\\nPower surges through @D's body.",
+   "constraints": "max_slot=99",
+   "fit": {
+    "src": "99",
+    "enc_bytes": "103",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=99"
+   }
+  },
+  {
+   "unit_id": "u_09643cdb0b3c",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nオースの印は{1A}人々を育む愛の力\\nムラサキの{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nオースの印は 人々を育む愛の力\\nムラサキの 輝きにみちた",
+   "old_en": "Set in the ring of Monbit seals, Aus's seal glows purple with the power of love that nurtures the people.",
+   "constraints": "max_slot=56",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "68",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56"
+   }
+  },
+  {
+   "unit_id": "u_8422925aa072",
+   "class": "markerless-plain",
+   "jp": "オースの印から\\nムラサキの光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "オースの印から\\nムラサキの光が ほとばしり\\n@Dを 輝きに包んだ",
+   "old_en": "Purple light bursts from Aus's seal,\\nwrapping @D in radiance.",
+   "constraints": "max_slot=39",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "44",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39"
+   }
+  },
+  {
+   "unit_id": "u_c7be4621c882",
+   "class": "fullscan-candidate",
+   "jp": "＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·グループに{1A}·12··10·ポイント前後の\\n＠·12·電撃の魔法",
+   "jp_show": "@[10]〉 消費ＭＰ @[11]\\n敵[11]グループに [12][10]ポイント前後の\\n@[12]電撃の魔法",
+   "old_en": "@[10]> MP cost @[11]\\n@[12] Lightning magic, about [12][10] points\\non an enemy [11] group",
+   "constraints": "max_slot=52",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "54",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52"
+   }
+  },
+  {
+   "unit_id": "u_434d9a55d254",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·グループに{1A}·17··10·ポイント前後の\\n＠·12·電撃の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]グループに [17][10]ポイント前後の\\n@[12]電撃の魔法",
+   "old_en": "<@[10]> MP cost @[11]\\n@[12] Lightning magic, about [17][10] points\\nof damage to an enemy [11] group",
+   "constraints": "max_slot=54",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "62",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54"
+   }
+  },
+  {
+   "unit_id": "u_f4c27956af58",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·グループに·11··12··10·ポイント前後の\\n＠·12·電撃の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]グループに[11][12][10]ポイント前後の\\n@[12]電撃の魔法",
+   "old_en": "<@[10]> MP cost @[11]\\n@[12] Lightning magic: about [11][12][10] points\\non an enemy [11] group",
+   "constraints": "max_slot=54",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "56",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54"
+   }
+  }
+ ]
+}

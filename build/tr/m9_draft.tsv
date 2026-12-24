@@ -1,0 +1,806 @@
+offset	src_bytes	en
+0x08E1F7	4	Ara{1A}
+0x12A1F6	15	@M used\nPsi
+0x12A206	15	@Q used\nPsi
+0x12A216	22	But...\nI felt nothing.
+0x12A22D	11	Cannot ride here
+0x12A24B	13	@D{1A}descended
+0x12A259	15	Cannot fly\nright now
+0x12A269	13	Cannot land here
+0x12A277	26	@D's vast wings\nflapped{1A}
+0x12A292	10	Can't use\nnow{1A}
+0x12A29D	19	@[10] did\nsomething useless.{1A}
+0x12A31F	22	@[12] put @[11]\nin item bag.
+0x12A356	22	@[10] tossed @[11]\nfrom {1A}item bag.
+0x12A36D	18	Couldn't drop\n@[11]
+0x12A380	18	Cannot equip that now.
+0x12A3AA	15	Cannot see\nright now
+0x12A3F2	21	@[10] tossed @[12]\nfrom item bag.
+0x12A408	17	@[12] cannot\nbe dropped
+0x12A41A	20	Put @[11] in\n@[10]'s item bag.
+0x12A42F	35	Music Route.\nChange data?\n{1A}
+0x12A453	16	Music changes\nto @[10]
+0x12A4A0	22	EFFECT{1A}NO.@[11]
+0x12A4B7	20	MUSIC{1A}NO.@[11]
+0x12B50D	9	Can't use\nnow{1A}
+0x12C8CE	18	Cannot use that here.
+0x12C916	37	@M held the princess's\nearring to her ear...\nThen:
+0x12C998	42	\n{1E}\n@M{1B}\n{1A}Even as a spirit,\n{1A}I will always be by you.
+0x12C9C3	46	\n{1E}\nHeh. @M, you needn't.\nI'm right here with you.
+0x12CB52	24	@D cheered up,\ncried no more{1A}
+0x12CB6B	20	@[12]'s HP +{1A}@[13]
+0x12CB99	17	Poison gone\n{1A}from @[12]
+0x12CBC0	21	@D drinks only\nmilk.{1A}
+0x12CBD6	22	{1E}Split fruit\nlike this?{1A}
+0x12CBED	23	@D learned\nMerzood's magic.
+0x12CC05	23	@D learned\nSaimabu's magic.
+0x12CC1D	15	Split @[11]\nfor me
+0x12CC88	20	@[12]'s MP{1A}\nrestored @[13].
+0x12CCAA	14	\n{1E}\nIce tent appeared
+0x12D11D	14	Rozomig now\nno use
+0x12D12C	15	Cannot see\nhere
+0x12E61B	20	No Monbit ring yet
+0x12E630	32	Ancient script is carved.\nWhich will you view?
+0x12E9E0	55	{1E}Priests use Aus's mark\nFiard Dragon evolves\nInto great Sword Dragon{1B}
+0x12EA18	19	@M used the\nMonbit mark
+0x12EA2C	15	But{1A}nothing happened.
+0x12EA5C	30	@M raised Monbit's\nmark-ring {1A}sky-high
+0x12EA7B	53	\n{1E}\nOria seal, set in\nMonbit ring: earth's\nbounty, full of green\nglow.
+0x12EAB1	39	Green light burst\nfrom Oria's mark\nand wrapped @D.
+0x12EAD9	118	Now Orea's seal makes\n@D evolve into\na Child Dragon.{1B}\n@D's head horns grew.{1B}\nIt can fight now.{1B}\n@D stops milk; can\neat Dora fruit now.
+0x12EB50	50	\n{1E}\nShea seal, set in\nMonbit ring: pure water's\nblue glow.
+0x12EB83	37	Blue light burst\nfrom Shea's mark\nand wrapped @D.
+0x12EBA9	114	Now Sea's seal makes\n@D evolve into\na Sea Dragon.{1B}\n@D grew webbed feet.{1B}\nIt can carry @M and\nothers swimming.{1B}\n@D healed; strength\nsurge through @D.
+0x12EC1C	57	Ameri's mark set in\nMonbit sign ring,\nfull of orange glow\nfrom nature's warmth.
+0x12EC56	41	Ameri's mark\n{1A}burst orange light,\n{1A}lit @D with radiance.
+0x12EC80	99	0x12EC80 By Ameri seal,\n@D is Fire Dragon.\n@D breathes fire.\n@D healed.\n@D full of power.
+0x12ED1D	39	Lasa light burst\nfrom Aus's mark\nand wrapped @D.
+0x12ED45	113	Now Ous's seal makes\n@D evolve into\na Sword Dragon.{1B}\n@D grew wings.{1B}\nIt can carry @M and\n@Q flying.{1B}\n@D healed; strength\nsurge through @D.
+0x12EDB7	15	Learned\n{1A}@[11] magic
+0x130647	22	Aura\nCall shadow warrior?{1A}\n{1A}
+0x13065E	22	Aura\nSummoned shadow warrior{1B}\n{1A}
+0x131C59	79	<@[10]> MP: @[11]\n[11] nearby foes: [11][12][10] pts\nAll far foes: [16][10] pts\n@[12] Piercing Light
+0x131CA9	79	<@[10]> MP: @[11]\n[11] nearby foes: [11][19][10] pts\nAll far foes: [19][15] pts\n@[12] Piercing Light
+0x131CF9	80	<@[10]> MP: @[11]\n[11] nearby foes: [12][15][10] pts\nAll far foes: [11][12][15] pts\n@[12] Piercing Light
+0x131D4A	58	<@[10]> MP @[11]\nMagic: about [18][15]\ndamage to all near foes.\n@[12], vacuum slash.
+0x131D85	59	<@[10]> MP @[11]\nMagic: about [11][13][15]\ndamage to all near foes.\n@[12], vacuum slash.
+0x131DC1	62	<@[10]> MP @[11]\nMagic: lure [11] distant\nfoes showing no approach\nclose to you.
+0x131E00	57	<@[10]> MP @[11]\nMagic: halves defense\nof one enemy row.
+0x131E3A	59	<@[10]> MP @[11]\nMagic: about [11][19][10]\ndamage to all near foes.\n@[12], vacuum slash.
+0x131E76	69	<@[10]> MP @[11]\nMagic: all allies escape\ntowers or deep caves\noutside instantly.
+0x131F56	65	<@[10]> MP @[11]\nMagic: revive [11] dead\nallies with half HP.
+0x13217B	65	<@[10]> MP @[11]\nMagic: drain enemy HP,\nrestore your HP by it.
+0x1321BD	56	@[10] MP @[11]\nBattle: raises [11] allies'\nATK [12]x
+0x1321F6	58	<@[10]> MP @[11]\nMagic: share up to half\nyour MP with an ally.
+0x132231	65	<@[10]> MP @[11]\nMagic: drain enemy MP,\nrestore your MP by it.
+0x132273	67	<@[10]> MP @[11]\nMagic: light mirrors wrap\n[11] bodies, reflect enemy\nmagic attacks unchanged.
+0x1322B7	63	<@[10]> MP @[11]\nMagic: make bubbles that\nshield all allies from\nenemy magic attacks.
+0x1322F7	63	<@[10]> MP @[11]\nMagic: make unseen wall\nshielding all allies from\nenemy attacks.
+0x132337	59	<@[10]> MP @[11]\nMagic: seal all magic\npower held by\nspellcasting foes.
+0x132373	64	<@[10]> MP @[11]\nMagic: surely slay [11]\nfoes. Some may resist.
+0x1323B4	61	<@[10]> MP @[11]\nMagic: surely retreat\nfrom battle. Some foes\nmay resist.
+0x132654	66	<@[10]> MP @[11]\nMagic: sleep foes; while\nactive, block all actions.
+0x132697	60	<@[10]> MP @[11]\nMagic: confuses foes,\nmakes them fight.
+0x1326D4	68	<@[10]> MP @[11]\nMagic: split earth, seal\nnearby foes deep\nunderground.
+0x1327F4	60	<@[10]> MP @[11]\nMagic: about [15][10][10]\ndamage to all foes.\n@[12], ultimate catastrophe.
+0x132831	57	@[10] MP @[11]\nFar foes: about [16][10]\n{1A}@[12] supersonic magic
+0x13286B	62	<@[10]> MP @[11]\nMagic: while active,\nmake travel foes harder\nto encounter.
+0x1335E8	64	@[10](Revival Sand)\nMagic sand fully revives\ndead allies in perfect\nform.
+0x133629	60	@[10](Revival Statue)\nIf wiped out, revive all\nfully after battle.
+0x1336E0	62	@[10](Ice Tent)\nMagic tent pitchable\nanywhere on snow.\nRest restores HP and MP.
+0x1337C9	44	@[10] (angel arrow)\nOn far foes, hit monsters\nare confused
+0x133931	41	@[10] (Soft Rock)\nRemoves thorns.\nRare, potent item.
+0x13395B	57	@[10] (Orola Mirror)\nHoly mirror: restores\nallies under Marineo magic
+0x133995	27	@[10] (Old Cap)\nRagged, holey cap
+0x1339B1	66	@[10](Holy Ore)\nMystic ore of Monbit\n{1A}tribe. Forge weapons\n{1A}for evil-banishing power.
+0x1339F4	47	@[10] (holy water)\nQuells evil curse flames:\nspirit water
+0x133A24	33	@[10] (crushed pot)\nOld pot, useless now
+0x133F53	67	@[10](@[12])\nLuck draws monsters near,\nso battles yield EXP.
+0x1340A1	8	@[14]bolt
+0x1342AC	34	In battle, use item:\nmagic @[10] takes effect
+0x135954	21	Quinant took\na battle stance.
+0x13596A	18	Gyada took\n{1A}battle stance.
+0x13597D	56	Evil King Elo took\nhis battle stance.\n{1A}\nAt once, he used\nthe evil power\nDark Clone.
+0x1359B6	22	Shadow Warrior\nreadied combat{1A}
+0x1359CD	50	\nBimaal took\n{1A}a fighting stance{1B}\n\nBimaal\n{1A}braced, then attacked.
+0x135A00	19	Maguda took a\ncombat stance{1A}
+0x135A14	22	Redda assumed\n{1A}fight stance.
+0x135A42	21	Great Boar took\na battle stance.
+0x135A58	20	Bragall took a\ncombat stance{1A}
+0x135A6D	22	Baab assumed\n{1A}fight stance.
+0x135A84	21	Stranger assumed\n{1A}fight stance.
+0x135A9A	20	Algoll took a\ncombat stance{1A}
+0x135AAF	38	Goza Mick took\ncombat stance.{1B}\nGoza Mick strikes first.
+0x135AD6	18	Seeba took\n{1A}battle stance.
+0x135AE9	22	Buul assumed\n{1A}fight stance.
+0x135B00	33	\n{1E}\nHeh heh. Monbit tribe\nis only this weak.
+0x135B22	34	\n{1E}\nGuohohoho!{1B}\n{1A}Pointless...\n{1A}Guohohohoho!
+0x135B45	39	{1E}Snort! Ho ho!{1B}\n{1A}Redda strong!{1B}Strong!{1B}\n{1A}Gheel pleased.
+0x135B6D	30	\n{1E}\nSnort, heeheehee\n{1A}No fleeing. Mine!
+0x135C4F	13	Defeated the spy.
+0x135C5D	13	Beat Quin Ant
+0x135C6B	10	Beat Gyada
+0x135C76	74	{1E}Gug. Guoo.\nThis cannot be...\n{1E}G-Gheel... I am sorry...\nDefeated Evil King Ero.
+0x135CC1	10	Beat Bahma
+0x135CCC	51	\n{1E}\nGuh{1B}{1A}Wh-what is\n{1A}this power... No way.\n{1A}M-Mon... G-Guh{1B}\nBeat Maguda
+0x135D32	39	{1E}Squeal...\n{1A}I...lost...\nBeat Ootsunoshishi\n
+0x135D5A	48	\n{1E}\nThese guys\nare no joke.\nB-B-Baab...\nBeat Bragall
+0x135D8B	14	Beat Baab
+0x135D9A	49	\n{1E}\nGuh{1A}Cough{1B}\n{1A}You have\n{1A}th-thus much power...\nBeat Algol
+0x135DCC	13	Beat Gozamic
+0x135DDA	114	{1E}Th-this Baal...\nI'm evil king of kings.\nTh-that is...\n{1E}Gheel...\nB-Buul is...\nregretful...\n{1E}Guh... Gah!{1B}\n{1A}\nBeat Buul
+0x135E4D	31	Villagers rushed\nto help{1B}\nVillager A's attack
+0x135F15	24	Divine lamp made\na wall of flame{1A}
+0x136711	37	Snowman took a\ncombat stance.{1B}\n{1A}\nSnowman strikes first.\n
+0x136737	21	Spider Mage took\n{1A}fight stance.
+0x136784	19	Denka took a\ncombat stance{1A}
+0x136798	21	Mechadonka took\n{1A}fight stance.
+0x1367AE	19	Onada took a\ncombat stance{1A}
+0x1367C2	21	Evil Black Dragon\ntook stance.{1A}
+0x1367D8	20	Pterad took a\ncombat stance{1A}
+0x136821	21	Sheeramic took\na battle stance.
+0x136837	20	Satrimes took a\ncombat stance{1A}
+0x13684C	20	Icebak took a\ncombat stance{1A}
+0x136861	38	{1E}Insolent fool!\n{1A}I'll show you my\n{1A}true power now.\n
+0x136888	22	\n{1E}The real fight\nstarts now.\n{1A}
+0x136ABE	31	Evil King Bing's {1A}eyes shot\nred, strong light{1B}\n{1A}
+0x136CBB	25	{1E}Kupii{1B}\n{1A}Ah, good{1B}\n{1A}I owe you
+0x136CD5	48	\n{1E}\nB-Buff!\nNo... no way...\nIt's a dream. A dream!\nBeat Bakuda
+0x136D13	11	Beat Snowman
+0x136D1F	52	{1E}Gumo{1A}Gumoeh{1B}\nThis...this...\nGumo...absurd...\nSpider Sorcerer defeated
+0x136D54	80	{1E}Gyaah.\n...\nUgh. Uuuu.\n{1E}You... you did this...\nSo bitter...\nBeat Evil King Bing
+0x136DA5	11	Beat Donka
+0x136DB1	13	Beat Mekademonka
+0x136DBF	45	\n{1E}\nTh-this is bad...\nOnada too...\nThis is...\nBeat Onada
+0x136DED	13	Beat Dark Dragon
+0x136DFB	12	Beat Pterard
+0x136E08	11	Beat Bunker
+0x136E14	13	Beat Sheelamic
+0x136E22	12	Beat Satorimes
+0x136E76	49	\n{1E}\nBa{1A}Bah{1B}\n{1A}Th-that can't be...\n{1A}A dream{1A}It must be a dream{1B}\nBeat Ice Bak
+0x136EA8	66	\n{1E}\nBah hah hah...\n{1A}Too bad. {1B}\n{1A}Bah hah hah...\n{1E}\nWander a nightmare\n{1A}you never wake from.
+0x136EEB	32	\n{1E}\nBuul's\n{1A}revenge: Kugutsuuba\n{1A}did it
+0x136F0C	27	{1E}Kupipii!\n{1A}Know my real\n{1A}power now?
+0x136F28	68	\n{1E}\nGumomomo, fool.\n{1A}Great Priest of Monbit\n{1A}tribe. {1B}\n{1E}\nYou dare face me?\n{1A}How laughable. {1B}{1A}Gumomomo
+0x136F6D	69	\n{1E}\nYour folly shocks me.\n{1A}Gah hah. {1A}\n{1E}\nDefy great Emperor Gheel,\n{1A}and this is your fate.
+0x136FFB	26	{1E}Heh heh heh\n{1A}Know my power\n{1A}now?
+0x137016	61	\n{1E}\nHeh heh.\nRegrettable, was it?\n{1E}\nBoast in the afterlife\n{1A}that Shelamic felled you.
+0x1370D2	19	@[11] Marineo\nmagic broke.
+0x1370E6	37	Truth Orb shone.\nLight veil wrapped\nMonbit tribe.
+0x13710C	20	Satrimes exposed\nthe truth{1A}{1B}\n{1A}
+0x1375F5	42	\n{1E}\nEvil Emperor Gheel\nassumed a battle stance.
+0x137620	22	Gheel assumed\n{1A}fight stance.
+0x137637	37	Bakun took a\ncombat stance.{1B}\n{1A}\nBakun strikes first.\n
+0x13765D	39	Ice Bak took a\ncombat stance.{1B}\n{1A}\nIce Bak strikes first.\n
+0x137685	109	{1E}Gwaaah.{1B}{1A}Guh...\nAgainst you,\nI, Gheel...\n{1E}Must transform? Hmm.\nFine.{1B}\n{1E}Look!{1B}{1A}My form!{1B}\n{1A}Feel my hidden power.
+0x1376F3	67	\n{1E}\nSince I changed form,\n{1A}be ready.\n{1E}\nFar beyond your level.\n{1A}Now, here I come!
+0x15065B	15	Wow: flies\non @[11].
+0x1507F0	34	From tree:\n{1A}gentle waves felt.\nLife force surged.{1B}
+0x162C2B	34	Guh gug gug\n{1A}Cart won't move.{1B}\nNot enough strength.
+0x16A239	7	Wax candle
+0x16D350	14	[10]'s\nconfusion\n{1A}cured{1B}
+0x1751D3	34	The iceberg shattered.\nThe inland road opened.
+0x186BB9	16	Found\n{1A}@[11]!{1B}\n{1A}
+0x199E5F	62	{1E}Grr-peep\nSu-peep, slurp.\nGrr, grr.{1B}\nOddly, this rock\nsnores in its sleep.
+0x1AB893	47	Then, strangely,\nthe island's whirlpools\ncalmed and vanished.
+0x1BED41	26	@M took\n@[11] damage{1A}
+0x1BEDE2	19	What...\nAn avalanche!{1A}
+0x1DB750	9	Lost{1A}breath{1B}
+0x1FC300	9	Got [11]G{1A}{1B}
+0x20A6EF	9	Tappusa?{1A}[13]
+0x224620	11	Sealed{1B}
+0x22C46F	27	Suddenly light's world\nturned to dark...
+0x22C48B	19	@[10] used\nMonbit tribe mark.
+0x231688	44	\n{1E}\nWaaah! Scary!\nIt's pitch dark!\nBig brother, help me!
+0x2316B5	48	\n{1E}\nWhen I grow up,\nI'll be a warrior\nand beat vile Gheel.
+0x231C2D	57	The chest held an egg and\nfather's letter.\n{1A}\n@M got\nthe egg and\nfather's letter.
+0x231C67	20	@M read\nfather's letter{1A}
+0x2324AE	61	\n{1E}@M, last hope star.\nNever yield to evil.\nKeep traveling.\n
+0x23264B	17	Whom{1A}revive?
+0x23265D	28	\n{1E}Let{1A}revive @[10].\n
+0x23267A	22	\n{1E}No one seems\n{1A}cursed.
+0x232700	47	\n{1E}@[10] needs @[11] more EXP\nto level up.\n
+0x2332B7	105	{1E}Great Priest @M of\nMonbit, all peoples\nnow cling to you.\n{1E}Fell [15] evil kings\nand stop Gheel's\nambition.
+0x233338	56	\n{1E}\nFoe of Monbit tribe--no,\n{1A}of all the world: Gheel\n{1A}Please, defeat him
+0x233A33	113	{1E}Wherever you go,\nGheel's agents and evil\nlegions will block you.\n{1E}But heed people and\nuse courage and wit;\nyou'll reach Gheel.
+0x233AA5	26	{1E}First, please hear\n{1A}the elder's story
+0x233AC0	97	0x233AC0 {1E}Spies in village.\nEvil Legion probes hearts.\n{1E}You are young.\nTravel with great care.
+0x233B22	29	{1E}I think you should\n{1A}hear the elder's\n{1A}story
+0x233B40	53	\n{1E}\nSo @M was Monbit\ntribe's Great Priest.\nDefeat Gheel for sure.
+0x237550	24	Won the battle\n{1A}Got @[11]G{1B}\n{1B}
+0x25042B	20	Choose the file\nto load
+0x25044D	8	Loaded
+0x250456	9	Cannot load
+0x262FBB	56	\n{1E}\nI see... Too bad.\nOshi must die here too...{1B}\nI wanted to see my wife\nonce more.
+0x262FF4	21	@[10] gave soldier\n@[11].{1A}
+0x26300A	18	Soldier used\n{1A}@[11].{1B}\n{1A}
+0x26301D	47	\n{1E}\nAh, thank you.\nI feel better now.\nI can go home.
+0x26304D	23	But {1A}@[10] did not\nhave @[11].
+0x263065	41	\n{1E}\nTraveler{1B}\n{1A}Let me thank you.\n{1A}Please follow me.
+0x26853E	18	\n{1E}\nDark out!\n{1A}Scary!
+0x268636	79	{1E}Waa! Waa!\n{1A}Mom was angry.\n{1A}\n{1E}She said bad kids\n{1A}get eaten by ant monsters.\n{1A}Scary!
+0x268686	47	\n{1E}\nSo many others must\nstill be suffering\nbecause of Gheel.
+0x2686B6	46	\n{1E}\nThey say the ant\nmonsters were defeated.\nThe ant tower broke too...
+0x269265	52	{1E}Thank you so much\n{1A}for saving my master\n{1A}Master is fully well again
+0x2694D9	50	\n{1E}\nI will never forget\n{1A}that you saved me.{1B}\n{1A}Travel carefully.
+0x26950C	43	\n{1E}\nCome anytime to get it.\n{1A}It will help you.\n{1A}I will wait.
+0x269566	18	@[12] got\n@[11].\n
+0x26A217	61	Doktori herb\nRemoves all poison,\nparalysis, numbness.\nHandy medicinal herb.
+0x2755CD	52	{1E}Look{1B}we rebuilt the town\n{1A}together again\n{1A}See how lively it is
+0x275602	37	\n{1E}\nThis town has\n{1A}the only\n{1A}storage shop\n{1A}in the world.
+0x275628	53	{1E}Know this?\n{1A}A storage shop opened here\n{1A}It keeps your items
+0x27565E	60	{1E}Light is all people's\nprecious treasure.\nWe all guard statues\nfrom theft.
+0x2756FF	42	\n{1E}\nYou got the statue back,\n{1A}did you not?{1B}\n{1A}You are strong.
+0x281680	33	{1E}This land's statues are\nguardian gods of light.{1B}
+0x2819CD	32	@[10] got @[11] and put it\nin @[12]'s bag.\n
+0x281A24	21	\n{1E}\nCome back.\nI'll keep it.
+0x283901	38	\n{1E}\nSee? Grand!\n[13] floors above,\n[11] below
+0x28F4B8	39	\n{1E}Rested?\n{1A}Then journey on\n{1A}with energy.
+0x299E0F	12	Kuruk{1A}kuku{1A}kuruk
+0x2A10B9	42	\n{1E}\nMy, you are\n{1A}honest and cute{1B}\n{1A}I will kiss you. Mwah.
+0x2A10E4	39	{1E}My, you're an\n{1A}unlovable child.\n{1A}No girlfriend for you.
+0x2A110C	58	\n{1E}\nI hate this dark world\n{1A}I'm so beautiful, yet\n{1A}no one notices
+0x2A122C	104	{1E}You control dragons?\nYou're Monbit, mister.{1B}\nRaise a strong dragon.\n{1E}Beat Gheel for sure.{1B}\n{1A}My life's request,\nbrother.
+0x2A1295	109	{1E}Old seer once said\na dragon will be born\nin the ruins.{1B}\n{1E}He's rarely wrong.\nSo a dragon will come\nand save the world.
+0x2A2E21	61	Danda Ring\nMagic ring escapes towers\nor deep caves to surface\nin an instant.
+0x2AE975	37	Zoge{1E}My grandpa guards\nthe ruins, generation on.\n
+0x2AF582	9	Will you?\n{1A}
+0x2AF68C	34	Milk\nCow's milk. Also food\nfor baby dragon.
+0x2BE603	52	{1E}Evil King Elo\n{1A}vanished when light came{1B}\n{1A}He must hate light
+0x2BE68F	112	{1E}Elo fears light.{1B}\nThat's why he stole it.\nIf only I had Dewgrass...\n{1E}Oops, sorry. Thinking\nout loud. Dewgrass?\nNot sure, but it's by\nHasu Pond.
+0x2BE700	60	{1E}Damn, giant-piece fort...\nElo's castle?{1B}\nWe're no match for it.
+0x2BE7BE	22	Cow let us\ndrink milk.{1A}
+0x2BE7D5	30	@M drank milk{1B}\nFelt a bit better
+0x2BE7F4	30	@Q drank milk{1B}\nFelt a bit better
+0x2BE813	30	@D drank milk{1B}\nFelt a bit better
+0x2C16E4	50	\n{1E}\nAmazing{1B}{1A}Amazing{1B}\n{1A}Big brother's a hero{1B}\n{1A}Let me touch you{1B}{1A}Amazing
+0x2E2E91	18	@M received\n@[11]
+0x2F58E4	21	@M placed @[11]\non {1A}altar.{1A}
+0x2F58FA	122	@M raised Monbit's\nring of seals high.{1B}\nYua's seal set in it\ngathered heaven's light,\nfull of red glow.{1B}\nRed light burst out\nand wrapped @[11].
+0x2F5975	11	Pi{1B}\npi{1A}pi{1B}\n{1A}
+0x2F5981	34	Now, by Yua's mark,\nthe last dragon\nwas born.\n{1A}
+0x2F59A4	42	Name\n{1A}your dear friend,\n{1A}the baby dragon.
+0x2F5B15	200	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nFrom lit egg, guided by\nYua mark, great dragon\nis born. Great Priest must\nraise it. Dragon cries\nwhen hungry; give milk,\nit stops. Raise it well.
+0x2F5BDE	39	@[10] used\nPsychic Wave{1B}\n{1A}\nTablet is chipped.{1B}
+0x31A358	106	{1E}Each statue guards\nits land. Mine guards\nlight for all the world.\n{1E}Let's cooperate and\nkeep this statue safe\nfrom theft again.
+0x31A3C3	109	{1E}Frightened people have\nregained courage.{1B}\nBroken towns and villages\nwill rise again.\n{1E}See the shining world,\nthanks to your courage\nand strength.
+0x31A431	54	{1E}Oh{1B}guardian god statue\n{1A}How blessed{1B}\n{1A}Place it on the pedestal
+0x31A554	29	@M raised Great Priest's\nsword high.{1B}\n{1A}
+0x31A59D	17	But @M is\ndead.\n
+0x31A5AF	28	@Q cannot use\nGreat Priest's sword.\n
+0x32CAFD	18	Chest held\n@[11].\n
+0x32CC0B	22	Chest held\n@[11] gold.
+0x330DE7	32	Wow... @M had {1A}key @[11]\nstolen
+0x330E08	16	Your foe is{1A}\nme!
+0x3315A9	32	@M took the dragon egg\nback from Quinant
+0x3315CA	49	Pack full.\nTo get the dragon egg,\n{1A}discard something.
+0x3315FC	31	@M discarded @[11]\nand got the dragon egg
+0x33161C	13	@[11]\n{1A}can't discard
+0x33163A	19	Egg held\n@[11].\n
+0x346F00	20	Ra\nCall shadow warrior?\n{1A}
+0x35C2F0	13	@[10]\nspat{1A}poison{1B}
+0x37621A	50	\n{1E}\nI heard from Taw.\n{1A}Thank you\n{1A}very much.{1B}\n{1A}Travel carefully.
+0x3762C3	101	{1E}Hey, you.\nRemember me? The tunnel\nfrom Amerirand...\n{1E}I was terrified. I quit\ntraveling. Will you go on?\nTake care.
+0x37D984	23	@M handed Tawry\n@[11].
+0x37D99C	114	{1E}...I see. But\nruins north of Alji\nmust hold medicine\nto cure villagers.\n{1E}Please. We can't\nsearch the ruins.\n@M, get the medicine.
+0x37DA0F	55	\n{1E}\nVillagers all well\nThank god...\nNever forget @M's grace
+0x37DA47	46	\n{1E}\nThank you. I'll give\nthis medicine to the\nvillagers right away.
+0x37DA76	106	{1E}@M! @M!{1B}\n{1A}Thanks to you,\nall villagers can move\nagain.{1B}\n{1E}This is @[11].{1B}\n{1A}From all Mokkoro\nvillagers. Please take it.
+0x37DDD2	43	\n{1E}\nWatching you, I wanted\n{1A}a bunny doll\n{1A}of my own.
+0x37DDFE	47	\n{1E}\nVine rope? Strange rope\nthat stretches smoothly.\nVillage treasure.
+0x37DE69	33	\n{1E}\nYou saved our village,\n{1A}right? Thanks.{1B}
+0x37DE8B	90	0x37DE8B {1E}Brother saved us, right?\nThanks for our village.\n{1E}North has scarier one.\nStole the statue.
+0x37E381	19	@M got @[11].{1A}
+0x37E395	33	@M's bag full.\n{1A}Can't take\n@[11].{1A}
+0x37F674	49	\n{1E}@[10] needs @[11] more EXP\nto level up.\n
+0x388719	53	{1E}Oh{1B}well, well, Great Priest\n{1A}Thank you so much\n{1A}Amerirand has been saved
+0x3888AF	17	Scold @D?\n{1A}\n{1A}
+0x3888C1	36	@M scolded @D.\n@D burst into tears.\n{1A}
+0x3888E6	41	Gyaoon{1B}{1A}Gyaoon{1B}\nGyaoon{1B}{1A}Gyaoon{1B}\nGyaoon{1B}{1A}Gyaoon
+0x388910	41	\n{1E}\nOK{1B}{1A}OK{1B}\n{1A}A child did it.\n{1A}I was childish too.
+0x388A3B	56	{1E}Fine{1A}I don't mind\n{1A}Kids need energy most{1B}\n{1A}Travel safe{1A}okay?
+0x3901E9	41	\n{1E}\nYou saved Orland\n{1A}for us{1B}\n{1A}Thank you.
+0x390213	33	\n{1E}\nThe eerie castle south\n{1A}is Evil King Redda's.
+0x3902F7	44	\n{1E}\nIn this village\n{1A}we used torn Ganoko\n{1A}to drive monsters away.
+0x391030	7	No doubt\n{1A}
+0x391138	52	Burst Mushroom\nThrow at evil legion:\nbursts and deals damage.
+0x3A0A75	109	{1E}Know Maguda, Redda's\nminion? He likely\nstole the statue.{1B}\n{1E}Restore and enshrine\nit, or Orealand\nwill become a lava sea.
+0x3A0C51	49	{1E}East is Liso village.\n{1A}South is the Evil King\n{1A}Redda's castle.
+0x3A1171	24	Vigor Moss{1A}\nRestores [17][10]\nHP{1A}
+0x3A11BD	61	Beckoning Powder\nPowder emits scent liked\nby monsters. Lures distant\nmonsters close.
+0x3AD6E0	17	@M's power\n{1A}rose [11]
+0x3AD6F2	17	@Q's power\n{1A}rose [11]
+0x3AD704	17	@D's power\n{1A}rose [11]
+0x3AD716	18	Spring medicine\nworked{1B}\n{1A}\n{1A}
+0x3AD729	19	@M speed +[11]{1A}
+0x3AD73D	19	@Q speed +[11]{1A}
+0x3AD751	19	@D speed +[11]{1A}
+0x3AD778	17	@M's wisdom\n{1A}rose [11]
+0x3AD78A	17	@Q's wisdom\n{1A}rose [11]
+0x3AD79C	17	@D's wisdom\n{1A}rose [11]
+0x3AD7AE	47	\n{1E}\nThis is Obaro,\nTonte tribe village.\nAlso Hot Spring Village.
+0x3AD7DE	51	\n{1E}\nAlchemist Toby is\n{1A}Obalo village's treasure.\n{1A}All villagers respect him.
+0x3AD812	38	{1E}Thanks for saving\n{1A}Toby, the village\ntreasure.
+0x3AD839	115	{1E}Trouble! Trouble!\nVillage alchemist Toby\nwas taken to west cave.\n{1E}Toby sought powder\nto harden flowing lava.\nOh, what to do?
+0x3AD8AD	54	{1E}Ah{1A}no no\n{1A}Only villagers or Monbit's\n{1A}Great Priest may enter
+0x3AD8E4	55	{1E}Great Priest of Monbit?{1B}\n{1A}Toby told me\n{1A}Please use the hot spring
+0x3AD91C	51	\n{1E}\nAh{1A}no no{1B}\n{1A}Outsiders can't enter\n{1A}this hot spring\n{1A}without village consent.
+0x3AD950	32	\n{1E}\nHey, soak too?\n{1A}Nice water, huh?
+0x3AD971	43	\n{1E}\nOh{1B}{1A}this is mixed bathing.\n{1A}Are you blushing?\n{1A}How innocent.
+0x3AD99D	152	{1E}Hic. Drink after\na hot spring.\nCan't stop.\nWhee. Ah. Good!{1B}\n{1E}Hey, your friend\nsure looks inhuman.\nLike a legend's\ndragon...\n{1E}No way. Too much\nsake... Hic.{1B}\n{1A}Well, well.
+0x3B49D0	30	Torpono town {1A}wrapped\nin flames. Horrible...{1B}
+0x3B5C30	6	Right?\n{1A}
+0x3C6176	13	Gungungun{1A}whoosh
+0x3C6184	16	@[10]\nreceived\n{1A}@[11]
+0x3C6C06	40	{1E}Unless we defeat\n{1A}that evil Gheel,\n{1A}peace will never come.\n
+0x3C6C2F	97	0x3C6C2F {1E}Traveler? Seen this?\nOria Land is ruined.\n{1E}Gheel's man, Evil King\nReta, came and did this.
+0x3D2791	37	A moment later, all\ntownsfolk would have\nburned.{1B}
+0x3D27B7	42	\n{1E}\nI cannot believe it...\n{1A}Evil Gheel is\n{1A}stronger than a dragon.
+0x3D27E2	39	{1E}Huh? Brought a dragon?\n{1A}Amazing.\n{1A}It looks so strong.
+0x3DA520	54	{1E}Toby told me{1B}\n{1A}Brother's Great Priest?\n{1A}Amazing{1A}so cool
+0x3DA66F	31	Alchemist Toby joined\nthe party again{1B}\n{1A}
+0x3E4ACD	11	Ro[1F]nchi{1A}ane[14]
+0x3E4F93	52	{1E}They say dragons evolve\n{1A}when Monbit's Great Priest\n{1A}uses the mark
+0x3E519C	52	{1E}Against that horned fiend\n{1A}only a horned dragon\n{1A}can fight it
+0x3E52E8	53	{1E}Traveler? Sorry\n{1A}For a while yet you can't\n{1A}cross beyond the fissure
+0x3E531E	19	\n{1E}\nSorry!\n{1B}\n{1A}Move!
+0x3E5332	41	{1E}Snort{1A}snort!\nBuild all\n{1A}you want.\n{1A}I'll smash 'em.
+0x3E535C	46	\n{1E}\nBuhihi. What? That's...\nLizard or Oel?\nBringing odd things, eh?
+0x3E538B	56	{1E}Guh{1B}What is it...\n{1A}How rude{1A}growing horns\n{1A}Right{1A}fight me now!
+0x3E549D	24	Tomohon joined\n@M's party
+0x3E54B6	56	{1E}Evil ones roam outside\n{1A}Sorry{1A}to guard the village\n{1A}I can't open the gate
+0x3E54EF	95	0x3E54EF {1E}Please, Monbit.\nFeed dragon Dora fruit.\n{1E}Raise it big and strong.\nBeat Gheel's men.
+0x3EDD26	61	\n{1E}\nGheel's hordes outside\n{1A}They merge and grow strong\n{1A}We can't win against that
+0x3EE364	103	{1E}Sea Land had such\nclean water, now\nso fouled...\n{1E}Gheel and his legion\nmust have done this.\nThey're truly evil.
+0x3EE847	11	Hate{1A}Ro[11]ji, Ro
+0x3EEE5A	59	The elder gave\nDrashin grass to @D\n@D's sickness was cured\n@D became healthy\n{1A}
+0x3F6B73	17	@[10] used\nPsycho Wave{1B}\n{1A}
+0x3F6B85	17	Then\nstairs appeared!{1B}\n{1A}
+0x3F6B97	203	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nMonbit's duty: guard\npeople from all disasters.\nSickness is a great evil,\nborn of evil aura. If\nsomeone suffers from it,\ngive medicine placed here.\nIt will cut off evil aura.
+0x3F6C63	170	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nYou at Monbit's holy\naltar: if you have power,\nuse it again there. With\nlove to save people, stand\non altar; power opens\nthe entrance.
+0x3F6E01	209	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nOur great friend dragon\ncannot fight as a baby;\nit hides and defends.\nAt Child Dragon evolution,\nremember: give Dora fruit.\nDora fruit wakes dragon's\nwisdom, courage, love.
+0x3FBFDF	240	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nOur great friend dragon:\nWhen horns grow, mystic\npower wakes. It cries\nfor food. Giver, guide it:\ngive Dora fruit to draw\nout mystic power. Raise\nand guide with loving,\ncourageous acts. Dragon\nbecomes a greater friend.
+0x3FC178	23	Wow: @[11] was\ninside statue.
+0x3FC1A3	29	@[10] got\n@[11] for\n@[12]'s item bag
+0x3FC1F7	15	Statue empty\ninside
+0x408EDD	7	Ro{1A}clear[14]
+0x432B00	41	{1E}I too have some\n{1A}skill with arms.\n{1A}Please let me join you.\n
+0x432B2A	50	\n{1E}\nWe can't tolerate\n{1A}letting them do as they\n{1A}please with our continent.
+0x432C00	29	Alchemist Toby\njoined your party{1A}
+0x432C1E	23	\n{1E}No, stop! {1B}\n{1A}Help! Help!
+0x448300	8	Used [11]{1A}{1B}
+0x4697E0	20	@[10]'s attack is\nsealed.{1B}
+0x48FF70	20	Too bad...\nCan't be helped{1A}
+0x490598	46	\n{1E}\nIn Penon across the river,\nthey find strange stones\nthat attract iron.
+0x4908A0	18	Save spell\n{1A}fails.
+0x49C4E6	57	\n{1E}\nOnce, clean water\nflowed from the lake.\nNow it's foul;\nno fish stay
+0x49C520	56	{1E}Ah{1B}so glad\n{1A}Water's clean again{1B}\n{1A}God{1A}guard us always
+0x49C559	91	0x49C559 {1E}Water polluted.\nShea Land guardian statue\nwas harmed.\n{1E}Guardian is water god.
+0x4A212B	26	Drop [11], eat [10]\nseeds, [17]? [18]?{1A}
+0x4A4100	12	Will you sell it?\n{1A}
+0x4AE3E8	51	It drew something in...\n\n\nIt was an Aga can!{1B}\n@[10]{1A}ditched Aga can\n{1A}
+0x4AE41C	19	@[10] used\n{1A}loadstone.
+0x4AE430	13	Pulled\n{1A}something...
+0x4AE483	32	@[10] used @[11]{1B}\nBut {1A}nothing stuck
+0x4B3910	42	Good work{1B}\n{1A}We reached the west hut.\n{1A}Please get off carefully.
+0x4B393B	24	\n{1E}\nYes. Then {1A}the\n{1A}basket departs.{1B}
+0x4B3954	43	\n{1E}\nThis is west Sealand{1B}\n{1A}Travel carefully,\n{1A}traveler.
+0x4B39DA	50	\n{1E}\nCustomer{1B}{1A}No good.\n{1A}I'm in business too{1B}\n{1A}Bring money and return.
+0x4B3A0D	34	\n{1E}\nAh, I see.\nThen come again\nwhen you want to ride.
+0x4D3703	41	@M left the bar.\nSeems he did wrong;\n{1A}regrets it a bit.
+0x4DC560	41	Ah, truly\n{1A}a fine beard, mister.\n{1A}I thought it was false{1B}
+0x4DC58A	44	\n{1E}\nHey{1B}{1A}welcome{1B}\n{1A}Nice beard, mister.\n{1A}Come on{1A}come in.
+0x4DC5B7	49	\n{1E}\nAh{1B}{1A}Welcome{1B}\n{1A}Nope{1A}not here{1A}it's a bar{1B}\n{1A}Kids, go home, go home.
+0x4DC658	76	{1E}Hey, [13][10] gold. Thanks.{1B}\n@M drank sake.{1B}\n@M's mood changed.{1B}\n@M got drunk.{1B}
+0x4DC6A5	49	\n{1E}\nHey mister,\n{1A}you must bring money.\n{1B}{1A}Don't just look around.
+0x4DC6D7	44	\n{1E}\nWhat{1A}mister?\n{1A}Not drinking? Bar.\n{1A}Come again.
+0x4DC704	16	\n{1E}\nU{1A}Weeh{1A}Hic{1A}Hic
+0x4DC773	48	\n{1E}\nWhat, old man?\nDirty fake mustache?\nWomen can't drink?
+0x4DC8D4	29	{1E}What{1A}old man{1B}\n{1A}Don't touch\n{1A}the dancer!
+0x4DC948	26	{1E}Hey{1B}\n{1A}Don't stop me for\n{1A}no reason
+0x4DC963	44	\n{1E}\nI am Amy of Bunny Curl{1B}\n{1A}Someday\n{1A}I will be the best dancer.
+0x4DC990	135	{1E}My, you're drunk.\nAll right?\n@M feels sick.{1B}\nHead spinning.{1B}\n{1A}\n{1E}Ah! Customer!{1B}\n{1A}All right?{1B}\n{1A}Customer! Customer!\nCust...\n@M passed out.
+0x4DD030	58	\n{1E}\nMy, @M, well?{1B}{1A}I was\n{1A}dancing practice just now{1B}\n{1A}I want to be top dancer
+0x4DD7C0	20	Magic ring for\ninstant travel{1A}
+0x4DE0F0	41	M, how regrettable.\n{1A}Be revived\n{1A}by my magic{1B}
+0x4E5B2F	57	\n{1E}\n@M, Azes here keeps{1B}{1A}\n{1A}praying for your victory\n{1A}as Great Priest here
+0x4E6190	24	Traces...\n{1A}I will stay here\n{1A}And then...
+0x4E629F	18	@M's HP\nrecovered
+0x4E62B2	18	@Q's HP\nrecovered
+0x4E62C5	18	@D's HP\nrecovered
+0x4E62D8	223	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nPeace joys all. Guarding\npeace is Monbit duty.\nIf peace is threatened,\nborrow our god-given\ngreat friend dragon's\npower. Great Priest skill,\ndragon power, and people's\nprayers for peace destroy\nevildoers.
+0x4F85C1	32	A traveling boy joined\n@M and @D's party
+0x4FEF11	59	\n{1E}\nHi, you're a traveler too\n{1A}A traveler came recently\n{1A}Today I'm walking outside
+0x4FF5D0	53	Koke (great-health koke)\nOn wounds, restores [17][10]\nHP: medicine koke
+0x50AF89	57	\n{1E}\nTo save Porossa town,\n{1A}use the power of the\n{1A}shadow warrior you hold.
+0x50B20B	117	{1E}Sea Land's statue\nguards water. Foul\nwater clears; Dead Sea\nglows blue.{1B}\n{1E}Go see the world,\nrevived now by\n@[10]'s courage and\nstrength.
+0x51D188	51	\n{1E}\nDid you know?\n{1A}They say a new shop,\n{1A}a wash-house, opened\n{1A}in this town.
+0x51D1E9	47	\n{1E}\nNo, no, no, no, no!\nI got beaten up bad.\nBragall was too much.
+0x51D219	37	\n{1E}\nThe elder lives\n{1A}in town's north-left\n{1A}edge house.
+0x5278F0	23	Please.\n{1A}Beware of Baab.{1B}
+0x528029	38	Surprise! Washing\n@[11] showed it was\nreally @[12].
+0x528050	51	\n{1E}\nMy dad\n{1A}started some new business,\n{1A}but dirty water's\n{1A}no good.
+0x52F5E5	55	\n{1E}\nTerrible! @M{1B}\nHurry, hurry! Save\nthe princess! Please!{1B}{1A}Hurry
+0x52FA4C	39	{1E}Sorry.{1B}\n{1A}I got held up abroad.\n{1A}But it's ready now.
+0x52FA74	48	\n{1E}\nHeh heh. Again,\nI am Princess Marble.\nNow, let's journey on.
+0x52FAA5	44	\n{1E}\nGheel's castle is\n{1A}still far, far away.\n{1A}But I will not give up.
+0x52FAD2	41	{1E}Unite and defeat\n{1A}evil Gheel, who\n{1A}torments everyone.
+0x52FAFC	48	\n{1E}\nDon't worry, Grandma.\nI'll surely come home.\nNow, let's go.
+0x52FB2D	38	Princess @Q\njoined your party.{1B}\nThat very moment...\n
+0x52FCCE	134	{1E}Strolling is unsafe.{1B}\n{1A}What? Didn't know?\n{1E}Lately a Pterard\nmonster often comes\nhere seeking food.\n{1E}So all stay inside.\nYou be careful too.
+0x53862D	94	0x53862D {1E}East of Toss Village\nis Toss Village.\n{1E}High mountains between.\nMust cross sea to reach.
+0x53994E	15	Found\nsome\nstairs
+0x5456F4	9	Key{1A}open
+0x5456FE	37	\n{1E}\nThanks! Now let's\n{1A}go beat up\n{1A}those evil ones.
+0x545766	26	Hero's grandma\njoined your party{1B}\n{1A}
+0x548DD0	13	@[10]\nthrew{1A}mud{1B}
+0x5546B7	23	Onada joined\nthe party.{1B}\n{1A}
+0x5546CF	79	{1E}You're such a coward.\n{1A}\n{1E}Come back when ready.\n{1A}I'll always help you.
+0x559A1F	25	The wall ice is melting\nand growing thin{1B}\n{1A}
+0x559A39	32	A fire-breathing dragon\ncould dig a hole{1B}\n{1A}
+0x55BD00	30	@M won{1B}\nGot @[11] G{1B}
+0x57CDFC	21	Zozo{1A}zo zo{1B}zo?\nZozo[12] buzz
+0x58B3DA	57	\n{1E}\nThanks{1B}\n{1A}\n{1E}Jinta\n{1A}never forgets\n{1A}your kindness
+0x590248	54	{1E}Sorry for the crude place\n{1A}This is my workplace\n{1A}I'll work hard from now on
+0x59027F	144	{1E}Th-this is\nmy life's savior.{1B}\n{1A}\n{1E}Thanks for saving me.\n{1A}\n{1E}I'll live this saved\nlife fully.{1B}\n{1A}\n{1E}I, Jinta, will strive\nto be world's best\nsmith.{1B}\n{1E}You too: fulfill\nyour journey's goal.
+0x590310	37	\n{1E}\nEh? This is\n{1A}my life's\n{1A}benefactor.\n{1A}I awaited you.
+0x591370	6	Got {1A}{1B}
+0x59D4B4	149	@[10] used\npsychic power{1B}\n{1A}\nThen letters\nappeared on\nthe tablet{1B}\n{1A}\nGreat Priest must\nraise and guide dragons,\nguard the crown.\nDragonuts are...\n{1A}\n{1A}\nTablet is broken.\nNo more can be read.{1B}\n{1A}
+0x59D54A	155	@[10] used\npsychic power{1B}\n{1A}\nThen letters\nappeared on\nthe tablet{1B}\n{1A}\nMonbit blood, pure\nheart, power: use it\nat the altar. Then\nthe shrine gate opens,\nbeckoning you in.
+0x59D5E6	58	@[10] used\nPsychowave.{1B}\n{1A}\nBut...\ntablet is chipped.\nCannot read it.\n
+0x5A5500	22	Sho{1B}\n{1A}Seoino Heiwo\nprays...\n{1B}
+0x5A5741	15	@M's wound\nhealed{1A}
+0x5A5751	17	@M caught\nits breath
+0x5A5763	15	@Q's wound\nhealed{1A}
+0x5A5773	17	@Q caught\nits breath
+0x5A5785	15	@D's wound\nhealed{1A}
+0x5A8C20	9	Threw a{1A}bullet{1B}
+0x5B33FA	85	{1E}I won't do bad things.\n{1A}I'm a timid snowman.\n{1A}\n{1E}I live quietly under\n{1A}the eternal snow.\n{1A}Please come play.
+0x5B4D10	22	{1A}MP restored by\n@[12] points.{1B}
+0x5C2792	186	{1E}What? The thorn was a\nrusted spear?{1B}\n{1E}Phew! Nice. I'm saved.\n{1E}Okay, my turn to help.\n{1E}You want to go to\nAmerirand, right?\n{1E}I'll move the boulder\nblocking this tunnel{1B}\n{1E}Evil ones likely put it\nthere to obstruct us.
+0x5D47D6	35	@[10] awoke{1B}\n@[10] had been\ndreaming
+0x5E6C60	29	Surely we can\n{1A}defeat Gheel{1A}\n{1A}the evil lord{1B}
+0x5E6D1B	117	{1E}Each statue guards\nits land and grants\nlocals nature's gifts.{1B}\n{1E}I'll guard this one\nso it's never stolen\nagain.
+0x610B10	43	But\n{1A}monsters took her off.\n{1A}Where? Hope she's safe.
+0x610BFF	122	{1E}My, you came here?\nWe're from the big\nisland next door.\nEvil ones came...\n{1E}We were driven out.\nThey stirred whirlpools\nso none could enter.
+0x611191	44	Napple Bullet\nThrow at foe: bursts and\ndeals damage.
+0x61DE9D	52	\n{1E}\nWhy dawdle? Return\nto the village. I'll push\nthe island to land.
+0x630D90	16	[10] got\n@[11]\n{1B}
+0x630E79	38	{1E}Hey, you too were\n{1A}summoned by song\nhere, right?
+0x630EA0	53	{1E}Hey{1A}lovely town{1B}\n{1A}World's most beautiful\n{1A}You'll like it
+0x630ED6	45	{1E}Whee! Hehe.\n{1A}This town is heaven.\n{1A}Good wine, pretty sister.
+0x630F04	45	\n{1E}\nHello. Traveler?\nTravel is hard. Well,\nrest easy here.
+0x630F32	56	{1E}I doubted legends\n{1A}But I'm glad I came\n{1A}What a lovely town
+0x639809	73	Hoop Orb\nMagic orb warps instantly\nto visited villages/towns.\nCan be used forever.{1B}\n{1A}\n{1A}
+0x642DCD	36	Princess @Q\njoined @M and @D\nas travel mates
+0x642E45	26	Give the earring\nto Princess @Q?\n{1A}
+0x642F07	50	\n{1E}\nSorry{1B}{1A}Don't mind me...\n{1A}I just felt uneasy\n{1A}without one of them.
+0x642FB1	80	{1E}Gya! Gya!\n{1A}\n{1A}\nA Pterad descended.\n{1A}\n{1A}\n{1E}Gya! What are you?\n{1A}You're my food.\n{1A}No stealing!
+0x648F70	11	Blizzard{1A}started{1B}
+0x67A2EA	48	\n{1E}\nYou crossed the sea well.\nSomething terrible is\nhappening in this castle.
+0x67A31B	44	\n{1E}\nTruly, thanks to you\n{1A}this castle is bright\n{1A}again, like before.
+0x67A590	55	The lord drones on\n{1A}about Lasa Pearl and such\n{1A}But who could bring it?
+0x67A787	59	Super Tonic Moss\nUse on wounds: restores\n[17][10] HP.\nMedicinal moss.
+0x67A801	41	Napple Bullet\nThrows and bursts,\ndealing damage.
+0x67EC08	52	{1E}My apologies{1B}\n{1A}You can destroy this\n{1A}evil world, if anyone can
+0x6930A1	13	Wisdom became @[12]{1B}
+0x6A3DF1	23	Chest held\n@[11] gold.{1A}
+0x6A3E30	19	Chest held\n@[11].{1A}
+0x6A8DC0	9	Chaos healed{1B}
+0x6B1106	55	{1E}Think I'm a girl?\n{1A}Go easy and regret it{1B}\n{1A}I'm an evil woman soldier
+0x6B113E	46	\n{1E}I won't let you go.{1B}\nDon't judge evil troops\nby a child's eyes.{1B}\n
+0x6B116D	42	\n{1E}\nHeh heh heh{1B}\n{1A}Grown-ups all shake\n{1A}before Gheel.
+0x6B11C7	47	\n{1E}\nI'll become a fine\nevil soldier that\nGheel likes. Yeah!
+0x6B11F7	41	\n{1E}\nWe fight for Gheel!\n{1A}You're not leaving!{1B}
+0x6B1221	54	{1E}I've awakened{1B}\n{1A}Gheel is world's true king{1B}\n{1A}Monbit tribe is easy
+0x6B1287	46	\n{1E}\nI am a proud evil\nsoldier. I'm loyal\nto Gheel.
+0x6B12E0	49	\n{1E}\nYou{1A}What?{1B}\n{1A}Chatting leisurely\n{1A}when we're about to\n{1A}conquer the world?
+0x6B1341	43	\n{1E}\nHow happy\n{1A}to help Gheel\n{1A}like this. It is a dream.
+0x6B1480	50	Flute wipes evil from\nkids' hearts, instills\npiper's righteous heart
+0x6C326B	15	Then stairs\nappeared
+0x6C3460	119	surfaced.{1B}\n{1A}\nThe peace god gave\nMonbit tribe sacred\nore with holy power.\nWeapons made from it\nreveal mystic might\nwhen striking evil.
+0x6C34D8	172	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nSeeking holy ore brings\ntrials. Pure heart opens\npath. With courage and\nwisdom, path... Tablet is\nchipped; cannot read more.
+0x6C8204	10	Beat Roge{1A}Shi[14]
+0x6C831E	5	A{1A}Oo
+0x6D571C	30	Then... song answered;\n{1A}cave entrance opened
+0x6E7CCA	17	Then{1A}@[10]\nbegan growing
+0x6FAD18	43	What? @D grew\n{1A}into a flying dragon{1B}\n@D breathed fire.
+0x6FADAE	10	\n{1E}\nMoo-moo
+0x6FADB9	6	\n{1E}\nMoon
+0x70CCBE	44	\n{1E}\nThank you{1B}\n{1A}Are you rested?\n{1A}Please come again.
+0x70CCEB	58	\n{1E}\nFree undersea spring{1B}\n{1A}I recall road kindness.\n{1A}Please, enter.
+0x7132FD	14	@M rested
+0x71330C	14	@Q rested
+0x71331B	14	@D rested
+0x731B00	164	{1E}Cast sea god horn into\nsea between Futago Rocks\nwith maiden prayer{1B}\n{1E}No men. A woman's gentle\nmaiden prayer calms rough\ncurrents{1B}\n{1E}Please. If my eyes are\nright, you can save world.
+0x74415E	98	{1E}Are you the rumored @M\nwho left Noor village?\n{1E}I thought so. Thanks for\nsaving us when the world\nwent dark.
+0x744386	59	\n{1E}\nHope friends are safe...\n{1A}Travel carefully.\n{1A}Sea is unpredictable.
+0x74B954	34	Kyo zo.\n{1E}\nBeyond the rear mountain\nis Eden town.
+0x7562D5	49	\n{1E}\nUgh{1A}cold{1A}so cold{1B}\n{1A}What is this coldness?{1B}\n{1A}Ah{1A}Ah{1A}AH-CHOO{1B}
+0x756460	13	I'm Kumara tribe
+0x75646E	58	{1E}My, crossing the sea to\nthis frozen land?{1B}\nThis is Selina, Kuma\ntribe's village.
+0x7564A9	45	\n{1E}\nGood. Now Amerirand\ncan travel over land too.
+0x75C6BC	61	\n{1E}\nHey, traveler, know\n{1A}the legend isle? They say\n{1A}it was a monster isle.
+0x768AE6	8	Want some?{1A}
+0x771430	26	Ground...{1B}\n{1A}Ah, good I lived\n{1A}so long
+0x77144B	49	\n{1E}\nO{1A}you who are\n{1A}the sea villain Shilamic!{1B}{1B}\n{1A}So young, yet so brave.
+0x77166E	31	\n{1E}\nSurrounded by ice\n{1A}and feeling so\n{1A}uneasy
+0x771D60	18	Pottery shop.\n{1A}Need what?
+0x78D71A	10	Ji[12]u Ro?{1A}Ke
+0x78D87C	53	{1E}Brr{1A}in this cold\n{1A}You reached Opple village\n{1A}Welcome to Poko village
+0x78D8B2	51	\n{1E}\nSomeone seems to have\nbeaten Evil King Buur.\nWhat a brave person.
+0x7A034D	17	@[10]\nhanded over\n@[11]
+0x7A035F	30	@[10] handed @[11]\nto @[12] from\nthe item bag
+0x7A03D1	53	{1E}If a companion dies\n{1A}use that stardust\n{1A}Thank you very much
+0x7A0610	50	\nA strange flute sounded{1B}\nSomehow{1A}@[10] and company\n{1A}could not move.
+0x7A79A9	38	{1E}What's happened?\n{1A}What's happened?\n{1A}My grandson vanished.\n
+0x7A7ACC	32	\n{1E}\nHuh?{1B}{1B}\n{1A}Our child vanished{1B}?\n{1A}Hmm... Thud
+0x7A7B55	48	\n{1E}\nWe won't be fooled by\nthat strange flute\nagain. See? Earplugs.
+0x7A8630	16	Ran off\nwithout a word
+0x7B8B5C	11	Rozo{1A}zo[14]dream[16]
+0x7B91F2	40	{1E}We are the Poppo tribe.\n{1A}Our home is inside trees.\n
+0x7B921B	48	\n{1E}\nThey say on some isle\nin this world there's\na peaceful town without\nevil.
+0x7B924C	42	\n{1E}\nBetween Amerirand\n{1A}and Ousland lies\n{1A}a sea tunnel.
+0x7B9277	58	\n{1E}\nDragons grow strong allies\n{1A}as their Great Priest acts\n{1A}with love, right?
+0x7B9D4C	38	@[10] put\n[11][10] gold\nin telescope slot.
+0x7CA58D	55	{1E}Well{1B}glad you're well\n{1A}Your lovely dress\n{1A}is kept safe
+0x7CA852	23	@[10] got Mist Robe.{1B}\n{1A}
+0x7CA86A	48	\n{1E}\nNever forget this.\nDon't push yourself.\nStay well always.
+0x7CAD70	67	\I hear Ra village\nwashed into the sea...\n{1E}\nStrange things happen.\nI wonder if the villagers\nare all right.
+0x7CB2C2	61	Super Health Moss\nHeals wounds: [11][16][10]\nHP. Medicine moss.\n
+0x7CB368	65	\Ice Tent\nMagic tent pitchable\nanywhere on snowfields.\nSleep restores HP and MP.
+0x7D7482	84	0x7D7482 {1E}Arrived in Ameri Land.\n{1E}We return to island.\n{1E}Defeat evil ones.\nDo not bow.
+0x7D74D7	7	Quake!{1B}
+0x7D74DF	30	Bad luck: @[10]\nslipped and fell
+0x7D7511	30	Wow! Quake shock sent\nisland {1A}drifting off
+0x7D7538	124	{1E}Hey, okay?\nKnow me? @Q.{1B}\n{1E}Please wake up soon.\n{1A}\n{1E}Tara's village\nis in trouble.\nWake up!{1B}{1B}\n@M woke to\nPrincess @Q's voice.
+0x7D7790	28	You came\n{1A}Taara Village.\n{1A}Uu, cold!{1B}
+0x7D77AD	88	0x7D77AD {1E}Our village was north.\nWashed away...\n{1E}Home is where you make it.\nGood land here.
+0x7D7899	74	\n{1E}\nHi, {1B}\n{1A}Told Seidon, saved our\n{1A}village.\n{1E}\nThanks then. {1B}\n{1A}Glad you came back.
+0x7D797B	88	{1E}Hi.\n{1A}Looking for something?\n{1A}\n{1E}The Hero's grandma's\n{1A}granddaughter's house?\n{1A}\n{1E}It's by the well.
+0x7D79D4	164	{1E}Hmm. Where did he go?\n{1E}You know that Onada guy?\n{1E}Where did he vanish? I\nnever see him anymore.\n{1E}Hope he is not doing\nevil somewhere...\n{1E}He looked sly. If you\nmeet Onada, watch out.
+0x7D7BED	190	{1E}Disaster!{1B}\n{1A}Village swept into\nSeidon's island{1B}\n{1E}Iceberg broke; islands\njoined{1B}\n{1E}What now? If Seidon\nenters village, all get\neaten{1B}\n{1E}Is there no brave one\nwho can beat Seidon?{1B}\n{1E}Hey, you look strong!\nHelp us, please!
+0x7D7D1E	91	0x7D7D1E {1E}Hm... What was I doing?\n{1E}Huh?\nBack on continent?\n{1E}Huh?\nNear Evil King's castle?\n{1E}Hm... Thud.
+0x7D7D7A	70	\n{1E}\nUgh...\n{1A}I fainted in the quake.\n{1E}\nHuh? {1B}\n{1A}Village swept to sea?\n{1A}Ugh... Thud.
+0x7D7DC1	64	\n{1E}\nAmerirand sealed in ice?\n{1E}\nProof something happened\n{1A}to the guardian statue.
+0x7E13C0	29	They said I'd\n{1A}get eaten, but\n{1A}you know...
+0x7E17AE	49	\n{1E}\nOh{1B}{1A}From Maranze...\n\n\n{1E}\nGrandma{1B}\n{1A}You came often. Glad.
+0x7E1CF0	14	It was a\nkind animal{1B}
+0x7E1CFF	78	{1E}Kyaa!\n{1A}That island is...\n{1E}Is it Seidon's island?\n{1A}\n{1A}\n{1E}We'll all be eaten!
+0x7E2A2E	155	{1E}Heh. Sorry,\nnot Dora fruit...\n{1A}\n{1E}If I get good stuff,\nI'll give it to you.{1B}\n{1A}\n{1E}Later.{1B}\n{1A}\nOops...\n{1E}To save the village,\nask Seidon.{1B}\n{1A}But...\n{1E}If eaten, too bad.\nHeh heh heh. Bye!
+0x7E3242	47	\n{1E}\nOh, @M.\nHow regrettable.\nRise by my magic.
+0x7E3272	44	\n{1E}\nKnow not what,\n{1A}but you seem troubled.\n{1A}We'll revive your friends.
+0x7E333C	42	\n{1E}\nWe all need help sometime.\n{1A}Now, travel on\n{1A}with spirit.
+0x7E3500	57	In trouble, we help.\nRelax: I'll revive you\nfree, just this once
+0x7E353A	22	\n{1E}No one can bring\nhim back.\n{1A}
+0x7E38DB	174	{1E}Gheel seems to have sent\nEvil King Bool to\nAmerirand{1E}Bool can cause terrible\nblizzards{1E}Normal gear cannot match\nit. But with god-fire\nlamp, defense may work.\n{1E}Either way, evil legions\nare frightening.
+0x7E3EA0	73	Fur Mantle\nEquip: Speed rises\n[14][10] points.\nResist snow/ice attacks\nand magic.{1B}
+0x7E41B0	18	Ring: escape\n{1A}upward.
+0x7E422C	43	Steel Sword\nEquip: Attack +[16][15].\n
+0x7E4296	40	Leather Whip\nEquip: Attack +[15][12].\n
+0x7F0695	47	\n{1E}\nMy, the village hero...\nThank goodness you're\nsafe. Thank you.
+0x7F06C5	106	{1E}Village hero went to\nthe west tower for\nthe Sacred Fire Lamp.\n{1E}But something happened;\nhe won't return.\nI worry about him.
+0x7F0BD0	19	Monsters still here?\n{1A}How scary.
+0x7F0DF9	47	\n{1E}\nYou're amazing!\nThey say you beat the evil\nGozamic. Amazing!
+0x7F10DA	123	{1E}Going deep inland?\nI won't stop you,\nbut beware...\n{1E}This continent's evil\nare Buul's elite.\nMany have frozen\nto death.
+0x7F1E30	29	Can't enter\n{1A}those ruins, but\n{1A}I felt mystery{1B}
+0x808969	40	Thorn Whip\nEquip: {1A}ATK\n+[16] +[17]
+0x809595	17	@[10] got\n@[11].\n
+0x8096E0	21	Took it.\nPut in @[12]'s bag.
+0x8096F6	17	@[12] got\n@[11].\n
+0x80A09D	5	\n{1E}\nHoi
+0x80A0A3	7	\n{1E}\nAyo!
+0x80A0B1	10	\n{1E}\nWell, well
+0x80A0BC	8	\n{1E}\nHey, hey
+0x80A0C5	6	\n{1E}\nRyah
+0x80A0E0	7	\n{1E}\nChu-
+0x80A942	13	Thanks{1A}thank you{1B}\n{1A}
+0x80A950	41	\n{1E}\n@[11] huge?\nThen I'll wash it fast\nWait here
+0x80A97A	46	\n{1E}\nCustomer, no matter what,\nyou need money here.\nCome again.
+0x80ADD7	25	@M bought\nVigor Moss{1B}\n{1A}
+0x80ADF1	67	\n{1E}Oh, thanks!{1B}\n{1A}This money lets me go home\nto my village.{1B}\n\n{1E}I will never\nforget this kindness.\n
+0x80AE35	25	@Q bought\nVigor Moss{1B}\n{1A}
+0x820660	41	The ice tent in the bag\n{1A}could not bear the warmth\n{1A}and melted{1B}
+0x820B20	174	{1E}Thank you truly{1B}\nThat power, courage:\nyou are Monbit tribe.\n{1E}How can I thank you?\nGo outside and see{1B}\n{1E}Spring now comes to\nAmerirand{1B}\n{1E}It revives as a green,\nbeautiful continent.
+0x857B68	109	{1E}Hmm. You're traveling?\nOdd in these times.\n{1E}No need to come to\nruined Ous Land.\n{1E}You look young.\nTake care of your life.
+0x8604A6	7	Chi{1A}Za
+0x860D66	44	Hero's Sword\nEquip: Attack +[18][13].\n
+0x860DBF	65	Falcon Boomerang\nEquip: {1A}far +[17],\nnear +[15] ATK
+0x87CD90	39	If only bright music\nfilled the town,\nI'd find courage too...\n
+0x87CDB8	57	{1E}This town's song is nice.\n{1A}It's the Hero's song.\n{1A}Hanaoshi composed it.
+0x88930C	176	{1E}I am composer Hanaoshi.\nBusy now.\n{1E}I must quickly write a\ntown song to inspire.\n{1E}If free, bring me someone\nwho sparks my creativity.\n{1E}For example... yes, the\nGreat Priest rumored to\nhave saved town.
+0x8893BD	118	{1E}Yes, a town song.{1B}\n{1A}Next time you visit,\ntown will ring with\nmusic.{1B}\n{1E}Great Priest,\nI'll write a town song\npraising @M's courage,\nstrength and love.
+0x88A0E0	13	Gold is fine, okay?\n{1A}
+0x88A761	59	Meteor Whip\nEquip: {1A}ATK +[18]\n+[15]; combos
+0x88AC61	31	\n{1E}\nCome again when\n{1A}ready, okay?
+0x88ACDB	50	\n{1E}\nI'm a blacksmith{1B}\n{1A}The world's only maker\n{1A}of holy weapons.
+0x88AD0E	194	{1E}I am a blacksmith.\nOnly one in the world\nwho can make holy arms.\n{1E}Holy arms need holy ore.\nI cannot get it.\n{1E}No business; I am poor.\n{1E}Wait, you... No, excuse\nme, customer! You have\nholy ore, don't you?
+0x88B340	16	Put in @[12]\nbag{1B}
+0x88B363	33	@[10] have full\nbags and cannot\naccept it
+0x8971D3	73	\n{1E}\nOur village has a\n{1A}treasure: Aurora Mirror.\n{1E}\nOnly a woman may hold it,\n{1A}or its worth is wasted.
+0x897EBF	51	\n{1E}\nOh dear...\n{1A}Well, stop by again.\n{1A}I'll hand it over\n{1A}then.
+0x897EF3	49	\n{1E}\nYou saved the village.\n{1A}I will never forget it.\n{1A}Please stay well.
+0x89845C	65	Falcon Boomerang\nEquip: Attack rises\n[14][10] points vs far\nand near foes.
+0x89849E	40	Thorn Whip\nEquip: Attack rises\n[16][10] points
+0x898690	27	?\n{1A}Well then, take care\n{1A}on your journey{1B}
+0x8A1BC4	6	Buh{1A}Bu
+0x8A1BCE	8	Huf{1A}Huf{1A}go
+0x8A1BDB	6	Bihi{1A}Bih
+0x8A1BE2	7	Bubububu{1A}Bu
+0x8A1BEA	9	Sniff{1A}Oink?
+0x8A1BF4	8	Piggy{1A}Pig
+0x8A1BFD	8	Hog{1A}hog hog
+0x8A1C06	7	Bu{1A}Bufu
+0x8A31E5	12	Rev[18]chi,I[11]i
+0x8A9A30	39	Ah...{1B}\n{1A}Back then, all I saw\n{1A}looked like monsters...
+0x8A9A58	34	\n{1E}\nKyaa!{1B}{1A}Kyaa!{1B}\n{1A}Monster!{1B}\n{1A}Don't come here!{1B}
+0x8AAC90	31	Done? Then keep\n{1A}journeying heartily{1B}
+0x8B9B70	51	\n{1E}\nStay strong\n{1A}and never gaze upon evil.\n{1A}Join forces{1A}and protect\n{1A}the village.
+0x8BA12D	35	\n{1E}\nDaddy!\n{1A}Daddy... come home!\n{1A}Daddy!
+0x8C6590	39	Official rode it\n{1A}and kept world\n{1A}peace, right?
+0x8C65B8	6	\n{1E}\nMoe!
+0x8CD3D0	26	I hear siblings live\n{1A}nearby{1A}together
+0x8CD9FD	28	@[10] dropped\n@[12] and took\n@[11]{1A}
+0x8CDA1A	19	But {1A}@[12] can't\nbe tossed.{1B}\n{1A}
+0x8CDA2E	18	Discard another item?\n{1A}\n{1A}
+0x8CDA41	23	@[10] stopped\nreceiving @[11].{1A}
+0x8CDA9B	63	\n{1E}\nDo not miss this chance\nto get this magic orb\ncalled Good Fortune.\nTrust me and take it.
+0x8CDDDB	90	{1E}My cow barks [11]x for good,\n[13]x for bad. Haha.\n{1E}When Onada came, it barked\n[13]x.
+0x8CE630	10	Want it?\n{1A}\n{1A}
+0x8CE6F5	45	Sun Sword\nEquip: Attack rises\n[11][10][15] points
+0x8D8500	19	@[10]\nmemorized\n{1A}Ena's song
+0x8D8514	91	0x8D8514 {1E}You lead a flying dragon?\nThen... Monbit...\n{1E}Oh! People of world\ndreamed of this day.
+0x8DFDE6	19	@[10] gave Ena\n{1A}Pupu.{1B}\n{1A}
+0x8E0300	34	Riding it,\n{1A}fly the continent?\n{1A}Nice. Jealous.
+0x90FF4F	174	{1E}Thank you. Thank you{1B}\n{1E}Now divine glory returns\nto Ousland; beauty\nreturns{1B}\n{1E}Troubled hearts also\nregain calm{1B}\n{1E}Go outside and see with\nyour own eyes Ousland\nrevived.
+0x9468A8	15	Broke evil\nbarrier
+0x959EC0	19	Sure,\n{1A}help yourself.{1B}
+0x95A826	157	{1E}Ah, right. @M\n{1E}Visit Tokos shrine in\nSealand once. Someone\ntied to Monbit should be\nthere; help may await.\n{1E}Please, with your power,\nsmash Evil Emperor Gheel's\nambition.
+0x95EEA2	8	Ri[16]ji{1A}ji
+0x95FBE7	201	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nWe Monbit tribe swore\nto peace god in sky\ncastle. As peace's sign,\ngod sent dragon and gave\nholy sword: Great Priest's\nsword, a divine treasure\nable to destroy all evil.
+0x95FCB1	171	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nGreat Priest's sword was\nhidden by king so evil\nones never learn its vast\nmight. In need, pure one:\nbring royal proof to\nTokos shrine in Sealand.
+0x9618C0	39	{1E}Such things are useless.\n{1B}Why?\n{1A}Because I am the king.\n
+0x9846A0	10	@[11]'s{1A}attack{1B}
+0x9BAF70	7	R{1A}Got{1B}
+0x9F7420	7	Ga{1A}Healed{1B}
+0xA09A20	10	Chaos healed{1B}
+0xA1ADC1	8	Breathed{1A}fire{1B}
+0xA29DE7	191	{1E}Halt! Who goes there?\n{1E}This is Tokos shrine.\nStrangers pass not.{1B}{1B}\n{1E}What? You are Great\nPriest of Monbit, and\nPrincess, even dragon!\n{1E}We served Monbit's royal\nfamily and guarded this\nshrine. Never dreamed of\nthis. Come, enter.
+0xA2A142	33	@M healed.{1B}\n@M's body\n{1A}surged with power.
+0xA2A164	41	Princess @Q healed{1B}\n{1A}Power filled\nPrincess @Q's body.
+0xA2A18E	33	@D healed.{1B}\n@D's body\n{1A}surged with power.
+0xA2A1B0	195	{1E}Oh, you are...{1B}\n{1A}Great Priest @M?\nYou look just like\nyour father{1B}\n{1E}Princess @Q too? And\nyou raised dragon so far.\n{1E}Good, truly good. Your\npatience paid off. You\nmust have suffered...\n{1E}God of peace, Monbit's\ngod, bless these ones.
+0xA2A274	149	{1E}Oh? That's...\nthe royal crest?{1B}\n{1A}\n{1E}With it, Monbit's\ngod-given sword seal\nwill break.{1B}\n{1E}The sword is the\nlegendary Great\nPriest's blade.{1B}\n{1A}Use its might to\nfell Gheel.
+0xA2A30A	52	\n{1E}\nNow{1A}go down stairs\n{1A}break Great Priest's\n{1A}sword seal by royal proof
+0xA2A86C	20	@[10] got @[11].{1B}\n{1A}
+0xA2A881	26	@[12] put\n@[11] into\n@[10]'s item bag
+0xA2A89C	43	@[10] can no longer\nhold things, so I will\n{1A}give them to @[12].
+0xA2AC99	39	\n{1E}\n@[10] will surely\n{1A}beat Gheel.\n{1A}I believe it.
+0xA2AF01	25	I have something I\n{1A}must give to\n{1A}@[10]
+0xA2AF34	18	@[10]\nreceived\n{1A}@[11]
+0xA2B44C	217	@[10] used psychic power{1B}\n{1A}\nText appeared on\nthe tablet{1B}\n{1A}\nWhen Great Priest's sword\nlives again and power\nreturns, take it, search\nthe east desert, raise it.\nSeekers hear god's oracle:\nMonbit is peace's god.\nObey it; holy shrine\nappears on earth.
+0xA3563E	59	Monbit mark ring\nshone bright\n{1A}\nYua's mark was guided\ninto the Monbit mark ring
+0xA3567A	21	@[10] got\nYua's mark.
+0xA358BB	19	Something fell\n{1A}on the right.
+0xA3B040	10	\nPoisoned{1A}by it{1B}
+0xA49A4E	19	@[10]'s HP\nrecovered.{1B}\n{1A}
+0xA49A62	43	\n{1E}\nReady to face it?...\n{1A}Come forth{1B}{1A}my other self,\n{1A}Shadow Warrior!{1B}
+0xA49AF3	17	@[10]'s HP\nrecovered.\n
+0xA53B50	26	YP became @[11]{1B}\nMP became @[12]{1B}
+0xA5A544	55	{1E}Lord Gheel{1B}Look{1B}\n{1A}Now offer this fool's soul\n{1A}to Lord Gheel
+0xA5A57C	59	Monbit mark ring\nshone bright\n{1A}\nShea's mark was guided\ninto the Monbit mark ring
+0xA5A5B8	21	@[10] got\nShia's mark.
+0xA76290	16	{1B}\nMP became\n@[12]{1B}
+0xAA56B7	21	Princess @Q cannot\nuse @[11].{1A}
+0xAA56CD	27	@M raised\n@[11] high above{1B}\nThen...
+0xAA56E9	30	Monbit peace god's\n{1A}shrine appeared
+0xAA5742	33	The house door seems shut.\nCannot go inside.
+0xAA5764	20	Wow{1B}\nHouse was a monster{1B}\n{1A}
+0xAA5822	40	{1A}I sense someone inside.\n{1B}But I cannot enter.\n
+0xAA584B	72	@[10] used\nPsycho Wave.{1B}\nFelt gentle waves from\ndesert life-tree.\nWill to live rose.
+0xAC1F50	13	{1A}confusion cleared{1B}
+0xAC9C5E	13	Entrance blocked
+0xAD32F0	8	[11]'s{1A}attack{1B}
+0xAE58F0	20	Nigone cannot\nbe used here{1A}{1B}
+0xAE6220	10	Not enough{1A}power{1B}
+0xB125CB	26	The evil army was\nlying in wait{1B}\n{1A}
+0xB125E6	19	\n{1E}\nTake this too!\n{1B}\n{1A}
+0xB1267B	43	\n{1E}\nNo. Before you draw,\nI'll freeze and shatter\nyou all.{1B}
+0xB126D4	58	Monbit mark ring\nshone bright\n{1A}\nAmeri's mark was guided\ninto the Monbit mark ring
+0xB1270F	21	@[10] got\nAmeri's mark.
+0xB1285C	52	\n{1E}\nWell{1A}do as you like.\n{1A}I await the day you\n{1A}come to my castle.
+0xB128A9	31	Wow{1B}\nThe door is locked{1B}\nCan't get out
+0xB1298C	22	@[10] pressed statue\nswitch.{1A}
+0xB129A3	17	Then...\nstairs{1A}\nappeared
+0xB129B5	26	@[10] stopped\npressing the\nstatue switch
+0xB28BE0	11	Eh... you{1B}
+0xB28E04	95	@[10] used psychowaves.\nIt was a fresh hotcake,\nso delicious-looking.\nAll ate hotcake.\nMunch munch munch\nThen... strangely...
+0xB28E64	18	@MP rose{1A}
+0xB2CC30	12	R{1A}sealed{1B}
+0xB3CD70	11	Grace became @[12]{1B}
+0xB5BD90	45	Heh. Beat Elo, you?\n{1A}Dad's revenge? Came?\n{1A}Buh. Buhohoho!
+0xB5BE40	59	Monbit mark ring\nshone bright\n{1A}\nOria's mark was guided\ninto the Monbit mark ring
+0xB5BE7C	21	@[10] got\nOria's mark.
+0xB6DED9	31	Wow, the chest was\na bomb set by\nOnada
+0xBFAA84	9	[19][10]Ma?[10][16]ma{1A}
+0xC00823	73	\Voice Cast: {1A}Galaxy\nBanjou\nKishino {1A}Yukimasa\nInoue {1A}Amami
+0xC0086D	65	\Voice Cast: Sato\nMasaharu\nEmori Hiroko\nKakegawa Hirohiko
+0xC008AF	65	\Voice Cast: Miyauchi\nKohei\nSekine Akiko\nMachi Yuji
+0xC00B9D	62	\Designer: Okada\nToshio\nUrata Tomoaki\nSato Daisuke
+0xC00C47	75	Music: Nakahashi Nozomu\nSE: Nakamura Masahiro\nCD-Audio: Inoue Masaaki
+0xC00C93	49	Ending Theme\n{1A}{1E}\nYouth, Tiny Us[1F]\n{1A}{1A}{1A}{1A}{1A}Song{1A}{1A}{1A}{1A}Inoue{1A}{1A}Mami
+0xC00CCA	64	\Lyrics: Tazawa Nobumi\nMusic: Makiya Koji\nArrangement: Hagita Mitsuo
+0xC00D0B	47	Ending Theme Help\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}F\nHouse\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Merry-Go-Round
+0xC00E67	31	Oki {1A}{1A}Takahisa\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Akamatsu {1A}{1A}Naoto
+0xC00E91	31	Matsuo {1A}{1A}Hiroyuki\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Kitade {1A}{1A}Kazuhiko
+0xC00EBB	31	Chiba {1A}{1A}Keiichi\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Nakahara {1A}{1A}Kazuhiko
+0xC00F19	52	Kawada Tadayuki\nTakatsu Toshiyuki\nIchizawa Yasuhiro
+0xC00F58	31	Matsuura {1A}{1A}Hiroshi\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Yamamoto {1A}{1A}Tsugiyuki
+0xC00F82	51	\n{1E}\nNagayama{1A}{1A}{1A}Yutaka\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Nakata{1A}{1A}Shinichi\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Sawaguchi{1A}{1A}Takeshi
+0xC00FF3	31	Takahashi {1A}{1A}Mitsuhiro\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Tsubota {1A}{1A}Kazuo
+0xC0101D	31	Tomita {1A}{1A}Masahide\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Tabata {1A}{1A}Shoichi
+0xC01076	28	Produced{1A}{1A}{1A}HUDSON{1A}SOFT
+0xC25AA4	24	@[10] and friends\nobeyed Bing.{1A}
+0xC25ABD	58	Monbit mark ring\nshone bright\n{1A}\nOus's mark was guided\ninto the Monbit mark ring
+0xC25AF8	21	@[10] got\nAus's mark.
+0xC25B31	37	\n{1E}\nHeh... Can't be helped.\n{1A}Prepare yourself.
+0xC25CA2	37	Bing's eyes shot\nred light, striking\n@[10]'s eyes
+0xC25DB0	46	\n{1E}\nAsk once more.\nDrop Aurora Mirror;\nserve under me.
+0xC395CF	151	{1E}Well.{1B}{1A}Brought a dragon?\nYou're Monbit's\nGreat Priest?\nMonbit still lives?\n{1E}Can your arm fell\nGheel? Let's test you.{1B}\n{1E}No strength, no\ntalk. I'll fill you\nup.{1B}\n{1A}Deathso
+0xC397F1	32	Going to kill it?\n{1A}Th-the Great Priest?{1B}{1A}Hahaha
+0xC39812	17	\n{1E}\nThat{1A}pity...\n{1A}Desuwo
+0xC3985F	31	\n{1E}\nI only talk, meh\n{1A}Strictly secret, meh
+0xC6268A	25	Lo! On the platform\n{1A}lay @[11]
+0xC65230	18	Nugone, that\n{1A}fails here.{1B}
+0xC65B60	8	Not enough{1B}
+0xC70229	56	{1E}Oops{1B}\n{1A}Careful now\n{1A}\n{1E}Got a magnifier?\n{1A}Peek in there\n{1A}Take a look
+0xC70355	50	\n{1E}\nWe'll all\n{1A}dig a hole so you can\n{1A}sneak into\n{1A}the castle.
+0xC70388	33	\n{1E}\nSmall size helps now.\n{1A}You won't be found.
+0xC703AA	43	\n{1E}\nNow, at once...\n{1A}Come, all{1B}\n{1A}Let's hole the castle{1B}
+0xC75370	35	What to do...\n{1A}Yes, you all...\n{1A}Heh... Ha ha ha ha.
+0xC77830	14	But{1A}no one\ncame{1B}
+0xCA3270	14	{1B}Hi{1A}hi{1B}hi{1A}hi{1B}hi{1A}hi{1B}hi
+0xCFC74D	9	Oops, fell{1A}on
+0xD06111	63	{1E}Wo[18] wo[19] wo, wo?\nWo? Wo--\n{1E}Wo[1F], wo? wo? Ah ha\nhee hee hu hu e eh o
+0xD14953	31	\n{1E}\nSavor the terror of\n{1A}evil to your fill{1B}
+0xD14973	38	{1E}Fuhahaha! Know\n{1A}you can no longer\n{1A}escape from us.\n
+0xD1499A	54	{1E}Come forth{1B}my servants\n{1A}You who obey my life\n{1A}Awaken to my voice{1A}and rise
+0xD149D1	41	{1E}Gheel,\n{1A}Elo reporting.\n{1A}I'll never be late again.
+0xD149FB	40	{1E}Redda revived!{1B}\n{1A}Redda, now fight\n{1A}for Gheel.
+0xD14A24	39	{1E}Heh, Gheel.\n{1A}This Barb hides more\n{1A}power. It has revived.
+0xD14A4C	51	\n{1E}\nBool has arrived.\n{1A}Now, for Gheel's sake,\n{1A}let us all\n{1A}fight together.
+0xD14A80	52	\n{1E}\nHeh... Bing here.\nLeave these worms to us,\nthe [15] Evil Kings
+0xD14B14	60	{1E}Power splits the earth.\nVoice thunders like\nlightning in heaven.\nEvil dragon, Dark Dragon!{1B}
+0xD14B51	53	\n{1E}\nStrike those who fear me.{1B}\nWipe out Monbit tribe.{1B}\nBeat the dragon serving\nthem.
+0xD14B87	14	\n{1E}\nGo{1B}{1A}Dark Dragon
+0xD14B96	42	\n{1E}\nGrrrrrah{1B}\n{1A}You still dare\n{1A}challenge Gheel?
+0xD14BC1	19	\n{1E}\nNo mercy!\n{1B}\n{1A}Can't spare.
+0xD14BD5	26	{1E}I'll fell you\n{1A}and split you in\n{1A}eight!{1B}
+0xD14BF0	30	@M and co. halted by\n{1A}peace god's voice
+0xD14F18	47	\n{1E}\nYou who fell lifeless,\nrevive by my power.\nI grant strength again.
+0xD14F48	31	@[11] revived{1B}\nPower surged through\n@[11]'s body
+0xD14F68	46	\n{1E}\nYou who were wounded\nin battle, I heal your\nwounds. Strength again.
+0xD14F97	31	@[11]'s wounds healed{1B}\n@[11] filled with power
+0xD4028C	13	@M{1A}revived
+0xD402B6	39	{1E}O wounded one,{1B}\n{1A}I heal you by my power.{1B}\n{1A}Power returns.
+0xD402DE	33	@M healed.{1B}\n@M's body\n{1A}surged with power.
+0xD40300	33	@Q healed.{1B}\n@Q's body\n{1A}surged with power.
+0xD40322	33	@D healed.{1B}\n@D's body\n{1A}surged with power.
+0xD407D0	25	Se{1B}\n{1A}By holy dragon,\n{1A}crush evil!{1B}
+0xD407EA	49	\n{1E}\nNow go{1B}{1A}to Great Volcano...\n{1A}to bring priceless peace\n{1A}to the world.{1B}
+0xD4087C	156	{1E}Then you...\n{1E}Before Gheel returns,\ncrush evil ambition\nwith
+0xD40919	188	{1E}Then ready mind and body\nand challenge Gheel{1B}\n{1E}Before Gheel returns,\nsmash its evil ambition\nwith your power{1B}\n{1E}Holy dragon calms great\nvolcano, descends into\ncrater{1B}\n{1E}Go now. With your power,\ndestroy Evil Emperor Gheel{1B}
+0xD840BE	18	@[10] used\n{1A}Psycho Wave{1B}\n{1A}
+0xD9C5D0	15	Defense became\n@[12]{1B}
+0xDBDAB0	15	Used @[11]\nmagic{1B}
+0xDCC990	12	Ticket is so huge{1B}
+0xDD5398	7	Ro{1A}hide[14]
+0xDD5620	7	Ro{1A}confuse[14]
+0xDD5AD5	12	Race results
+0xDD5AE2	22	Wow{1B}\nThe race ticket\nwon.\n{1B}
+0xDD5C94	22	The race ticket\nlost.\n{1B}
+0xDD5D81	50	\n{1E}\nLies start theft{1B}\n{1A}No money, yet you say\n{1A}"go ahead"? Bold.
+0xDD5DB4	53	{1E}Stingy{1A}stingy{1B}\n{1A}Show some care for those\n{1A}in need
+0xDD5DEA	43	{1E}Lucky day!\n{1A}Do [11] more,\n{1A}buy clothes!
+0xDDE2D8	69	{1E}Um, customer.{1B}\n{1E}You lack gold.\nNext time bring\n[15][10] gold, okay?
+0xE042FE	33	\n{1E}\nLook! We've returned\nto our original forms!

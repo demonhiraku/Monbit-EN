@@ -1,0 +1,216 @@
+{
+ "batch_id": "b115_bank_090",
+ "scene": "bank_090",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_08dca652cbb6",
+   "jp": "おっ おお そなた\\n"
+  },
+  {
+   "unit_id": "u_bbf2d3127c78",
+   "jp": "ムラサキ真珠を [14]つお持ちか \\n なんと ありがたい\\n"
+  }
+ ],
+ "names": "邪帝ギール = Gheel; ナップル弾 = Napple Bomb (short: Napple); ムラサキ真珠 = Purple Pearl (short: PurPearl); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_6dc78194716a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "えらい{1B}{1A}あんたはえらい{1B}\\n{1A}初めて{1A}会った時から\\n{1A}えらいと思ってましたよ{1B}{1A}ほんと",
+   "jp_show": "えらい あんたはえらい \\n 初めて 会った時から\\n えらいと思ってましたよ ほんと",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_ebed6c50289c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=1",
+   "jp": "たいへんじゃ{1A}たいへんなこっちゃ\\n{1A}お姫様が{1A}たいへんじゃあ{1B}\\n{1A}",
+   "jp_show": "たいへんじゃ たいへんなこっちゃ\\n お姫様が たいへんじゃあ \\n",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_6e951188faf7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "姫様を{1A}助けていただき\\n{1A}ありがとう{1A}ございました{1B}\\n{1A}いつでも{1A}お立ち寄りくだされ{1B}",
+   "jp_show": "姫様を 助けていただき\\n ありがとう ございました \\n いつでも お立ち寄りくだされ",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_87d30cc4c5ae",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "よく{1A}海を渡って来られましたな\\n{1A}このお城じゃ{1A}今\\n{1A}えらいことが{1A}おきてんですよ{1B}",
+   "jp_show": "よく 海を渡って来られましたな\\n このお城じゃ 今\\n えらいことが おきてんですよ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_2f6f0b22b512",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "ほんと{1A}あなたのおかげで\\n{1A}このお城も{1A}以前のように\\n{1A}明るく{1A}なりましたわ{1B}",
+   "jp_show": "ほんと あなたのおかげで\\n このお城も 以前のように\\n 明るく なりましたわ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_f63598d3a5ed",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "うううっ{1A}おかわいそうに\\n{1A}お姫様…私たちには\\n{1A}どうしようも{1A}できないわ",
+   "jp_show": "うううっ おかわいそうに\\n お姫様…私たちには\\n どうしようも できないわ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_d2d09fd0f8ff",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "おら{1A}まっこと{1A}うれしいだ{1B}\\n{1A}お姫様{1A}また{1A}前とおんなじによ\\n{1A}べっぴんさんに{1A}もどられてよお",
+   "jp_show": "おら まっこと うれしいだ \\n お姫様 また 前とおんなじによ\\n べっぴんさんに もどられてよお",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_01e4cc6c8411",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "おーん{1A}おーん\\n{1A}お姫様が{1A}てえへんだよお\\n{1A}どーすんべえよお",
+   "jp_show": "おーん おーん\\n お姫様が てえへんだよお\\n どーすんべえよお",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_8517ebe1c3b3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "くれぐれも{1A}お気をつけて\\n{1A}旅をなされませ\\n{1A}ギールを{1A}あなどりませぬように{1B}",
+   "jp_show": "くれぐれも お気をつけて\\n 旅をなされませ\\n ギールを あなどりませぬように",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_ea7a4f1f6384",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "こんな{1A}ちっぽけな島の王国にまで\\n{1A}あの邪帝ギールの手が{1A}のびるとは\\n{1A}まったく{1A}恐しいことです",
+   "jp_show": "こんな ちっぽけな島の王国にまで\\n あの邪帝ギールの手が のびるとは\\n まったく 恐しいことです",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_ed083fbbb183",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "ひゃーっ{1B}\\n{1A}あんたあ{1A}よっぽど勇気があるのお\\n{1A}よく{1A}真珠を集めたもんだべよお",
+   "jp_show": "ひゃーっ \\n あんたあ よっぽど勇気があるのお\\n よく 真珠を集めたもんだべよお",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_246444e24f9b",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=56",
+   "jp": "王様は{1A}ムラサキ真珠だのなんのと\\n{1A}言ってらっしゃるけんどよお\\n{1A}誰が{1A}持って来れるもんかのお？",
+   "jp_show": "王様は ムラサキ真珠だのなんのと\\n 言ってらっしゃるけんどよお\\n 誰が 持って来れるもんかのお？",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_637e76982680",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=59",
+   "jp": "大元気のこけ（だいげんきのこけ）\\n傷ついた体に使うと{1A}体力を\\n·17··10·ポイント回復する{1A}薬のコケ",
+   "jp_show": "大元気のこけ（だいげんきのこけ）\\n傷ついた体に使うと 体力を\\n[17][10]ポイント回復する 薬のコケ",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_6e2ce6e944d0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "ナップル弾（なっぷるだん）\\n投げつけると{1A}破裂して\\nダメージを与える",
+   "jp_show": "ナップル弾（なっぷるだん）\\n投げつけると 破裂して\\nダメージを与える",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_bc7a8a633deb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "おみそれいたしました{1B}\\n{1A}あなたなら{1A}この邪悪の世界を\\n{1A}打ち滅ぼすことも{1A}できましょう{1B}",
+   "jp_show": "おみそれいたしました \\n あなたなら この邪悪の世界を\\n 打ち滅ぼすことも できましょう",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_5ffac216a2dc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "王様の{1A}なげき悲しむお姿を見ると\\n{1A}わしらも{1A}心が痛みましてなー\\n{1A}なんとか{1A}ならんもんでしょうか？",
+   "jp_show": "王様の なげき悲しむお姿を見ると\\n わしらも 心が痛みましてなー\\n なんとか ならんもんでしょうか？",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_b7ad0018f68a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "よかったわあ{1A}ほんとうに\\n{1A}でもまた{1A}邪悪の者が来たら…\\n{1A}やだわ{1A}そんなことないわよねっ",
+   "jp_show": "よかったわあ ほんとうに\\n でもまた 邪悪の者が来たら…\\n やだわ そんなことないわよねっ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_bab2c9b8c8d1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "お姫様を{1A}助けてくれた人には\\n{1A}お城の宝を{1A}さしあげるとまで\\n{1A}王様は{1A}言っていらっしゃるのよ",
+   "jp_show": "お姫様を 助けてくれた人には\\n お城の宝を さしあげるとまで\\n 王様は 言っていらっしゃるのよ",
+   "legacy_len": 86
+  },
+  {
+   "unit_id": "u_0710e5fe433a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "もう{1A}二度とこの城には\\n{1A}邪悪の者など{1A}入れはせんぞ{1B}\\n{1A}わしら兵士の力を{1A}見せてやる{1B}",
+   "jp_show": "もう 二度とこの城には\\n 邪悪の者など 入れはせんぞ \\n わしら兵士の力を 見せてやる",
+   "legacy_len": 86
+  },
+  {
+   "unit_id": "u_471d9cc1361e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "この城には{1A}戦いに倒れた者皆を\\n{1A}救ってくれるという\\n{1A}たいした宝が{1A}あるのだそうだ",
+   "jp_show": "この城には 戦いに倒れた者皆を\\n 救ってくれるという\\n たいした宝が あるのだそうだ",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_ae3e772c0d6f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "そなたのように{1A}勇気と力とそして\\n{1A}やさしさを持つ女の子は{1A}珍しい{1B}\\n{1A}かのモンビット族のようじゃ{1B}",
+   "jp_show": "そなたのように 勇気と力とそして\\n やさしさを持つ女の子は 珍しい \\n かのモンビット族のようじゃ",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_849736405f73",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=65;lines<=1",
+   "jp": "そなたのように{1A}真の勇気ある者を\\n{1A}姫のむこに{1A}迎えたいものじゃが…\\n{1A}無理は申すまい{1A}元気に旅されよ{1B}",
+   "jp_show": "そなたのように 真の勇気ある者を\\n 姫のむこに 迎えたいものじゃが…\\n 無理は申すまい 元気に旅されよ",
+   "legacy_len": 81
+  }
+ ]
+}

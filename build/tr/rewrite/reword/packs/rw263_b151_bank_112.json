@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw263_b151_bank_112",
+ "source_batch": "b151_bank_112",
+ "scene": "bank_112",
+ "names": "オースランド = Ausland; オンアダ = Onada; フープの玉 = Hoop Gem; フープの輪 = Hoop Ring; 元気のコケ = Vigor Moss (short: Vigor); エルパ = Elpa; フープ = Hoop; ノス族 = Nos",
+ "fingerprint": "13e0d8fe29cdc0cf",
+ "rows": [
+  {
+   "unit_id": "u_d17b400ca0b9",
+   "class": "dialogue",
+   "jp": "ちょぇーす{1B}",
+   "jp_show": "ちょぇーす",
+   "old_en": "Hey there!",
+   "constraints": "max_slot=6;lines<=1",
+   "fit": {
+    "src": "6",
+    "enc_bytes": "7",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "72",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=6;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_df8ccd99b9d0",
+   "class": "dialogue",
+   "jp": "そうでっか{1A}また利用したってや{1B}",
+   "jp_show": "そうでっか また利用したってや",
+   "old_en": "Is that so? Come shop here again, y'hear!",
+   "constraints": "max_slot=18;lines<=3",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "27",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_154e99dfe55e",
+   "class": "dialogue",
+   "jp": "はあー{1A}困りました\\n{1A}どうして{1A}よいのやら…\\n{1A}\\n{1E}私は{1A}オースランドの者ですが\\n{1A}用意してきた\\n{1A}旅の{1A}お金を…うう\\n{1E}オンアダという男に\\n{1A}ぜんぶ{1A}だまし取られてしまって…\\n{1A}あーどうしよう{1B}{1A}うう…ううう\\n{1E}どうでしょう{1A}あなた\\n{1A}私の持つ{1A}元気のコケを…\\n{1A}",
+   "jp_show": "はあー 困りました\\n どうして よいのやら…\\n \\n{1E}私は オースランドの者ですが\\n 用意してきた\\n 旅の お金を…うう\\n{1E}オンアダという男に\\n ぜんぶ だまし取られてしまって…\\n あーどうしよう うう…ううう\\n{1E}どうでしょう あなた\\n 私の持つ 元気のコケを…\\n",
+   "old_en": "Ohh, I'm in trouble.\\n What am I to do...\\n \\n{1E}I'm from Ausland, but\\n the travel money\\n I had prepared... ohh\\n{1E}A man named Onada\\n swindled me out of all of it...\\n Oh, what shall I do... ohh... ohhh\\n{1E}What do you say, you\\n take this Vigor Moss I have...\\n",
+   "constraints": "max_slot=151;lines<=1",
+   "fit": {
+    "src": "151",
+    "enc_bytes": "162",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=151;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_feda6f53d4e2",
+   "class": "dialogue",
+   "jp": "おお{1A}ありがたいっ{1B}\\n{1A}このお金で{1A}国の村へ\\n{1A}帰ることが{1A}できます{1B}\\n{1E}この{1A}ご恩は\\n{1A}私ぜったいに\\n{1A}忘れません{1B}",
+   "jp_show": "おお ありがたいっ \\n このお金で 国の村へ\\n 帰ることが できます \\n{1E}この ご恩は\\n 私ぜったいに\\n 忘れません",
+   "old_en": "Oh, thank you!\\n With this money I can\\n return to my village in the country.\\n{1E}I will never, ever\\n forget this kindness\\n you have shown me.",
+   "constraints": "max_slot=66;lines<=1",
+   "fit": {
+    "src": "66",
+    "enc_bytes": "86",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=66;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c389ef903da6",
+   "class": "dialogue",
+   "jp": "で{1A}でも{1A}あなた\\n{1A}それ以上{1A}物は{1A}持てんでしょう{1B}\\n{1A}\\n{1E}しょうが{1A}ないですよね\\n{1A}はいと{1A}言ってくださった\\n{1A}お気持ちだけで{1A}うれしいです",
+   "jp_show": "で でも あなた\\n それ以上 物は 持てんでしょう \\n \\n{1E}しょうが ないですよね\\n はいと 言ってくださった\\n お気持ちだけで うれしいです",
+   "old_en": "B-but you\\n can't carry any more things, can you?\\n \\n{1E}It can't be helped, right?\\n Just the fact that you said yes\\n makes me happy enough.",
+   "constraints": "max_slot=78;lines<=1",
+   "fit": {
+    "src": "78",
+    "enc_bytes": "82",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=78;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f80522133f8d",
+   "class": "dialogue",
+   "jp": "あの…気持は\\n{1A}うれしいのですが\\n{1A}お金が{1A}足りないようですよ…\\n{1E}あなたも\\n{1A}本当は{1A}苦労なさってんですね\\n{1A}お互いに{1A}がんばりましょう{1B}",
+   "jp_show": "あの…気持は\\n うれしいのですが\\n お金が 足りないようですよ…\\n{1E}あなたも\\n 本当は 苦労なさってんですね\\n お互いに がんばりましょう",
+   "old_en": "Um... I'm happy\\n for the thought, but\\n it seems you don't have enough money...\\n{1E}You must be having\\n a hard time too, really.\\n Let's both do our best.",
+   "constraints": "max_slot=81;lines<=6",
+   "fit": {
+    "src": "81",
+    "enc_bytes": "92",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=81;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_95a34c57a4f6",
+   "class": "dialogue",
+   "jp": "そうですか…{1A}ううう…うっ\\n{1A}世間の風は{1A}きびしいですなあ\\n{1A}いいんです{1A}いいんですとも\\n{1E}他人様の{1A}親切に\\n{1A}すがろうとした{1A}この自分が\\n{1A}甘かったんですから…",
+   "jp_show": "そうですか… ううう…うっ\\n 世間の風は きびしいですなあ\\n いいんです いいんですとも\\n{1E}他人様の 親切に\\n すがろうとした この自分が\\n 甘かったんですから…",
+   "old_en": "Is that so... ohh... ohh\\n The world is harsh, isn't it.\\n It's fine, it's quite fine.\\n{1E}It was my own fault for trying\\n to lean on the kindness\\n of others...",
+   "constraints": "max_slot=95;lines<=6",
+   "fit": {
+    "src": "95",
+    "enc_bytes": "98",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=95;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_acb4f5fe2dfa",
+   "class": "record",
+   "jp": "＠·10·たちの\\n忘れていた\\n記憶が{1A}よみがえった{1B}\\nフープの輪の\\n使い方を{1A}思い出した{1B}\\n{1A}\\nフープの玉の\\n使い方を{1A}思い出した{1B}\\n{1A}\\n魔法のフープの\\n使い方を{1A}思い出した{1B}\\n{1A}",
+   "jp_show": "@[10]たちの\\n忘れていた\\n記憶が よみがえった \\nフープの輪の\\n使い方を 思い出した \\n \\nフープの玉の\\n使い方を 思い出した \\n \\n魔法のフープの\\n使い方を 思い出した \\n",
+   "old_en": "The forgotten\\n memories of @[10] and the others\\n have come back.\\n They remembered how\\n to use the Hoop Ring.\\n \\n They remembered how\\n to use the Hoop Gem.\\n \\n They remembered how\\n to use the Magic Hoop.\\n",
+   "constraints": "max_slot=107",
+   "fit": {
+    "src": "107",
+    "enc_bytes": "122",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "10",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=107"
+   }
+  }
+ ]
+}

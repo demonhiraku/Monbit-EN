@@ -1,0 +1,147 @@
+1	@M-sama, my house is in Alma's village. Alma's village is far to the east of Shea's shrine. @M-sama! If I do not want to be in Alma's village, I won't enter the water!	WRONG	high	The reference says 'If I do not want to be in Alma's village, I won't enter the water!', which implies a conditional choice or a strange logic. Our English changes this to a requirement ('until I have done what I must'), which is not in the Japanese. The Japanese '～たくしないと' (if I don't want to...) is actually a slightly broken/unnatural construction in the source, but our English adds a specific 'task' that isn't there.	@M, my house is in Alma's village, far east of Shea's shrine. @M, if I don't want to be in Alma's village, I won't enter the water!
+2	Uwahahahaha! We met again, or did you forget? What? Are you scared? Bringing a dragon in name only, it seems you intend to go defeat Evil Emperor Gheel as usual... Have you put some strength into your arms? Now, I shall test what Monbit's Great Priest is like! One who has no stamina cannot face me. Now, I shall fill your stamina! Detaska!	WRONG	high	The reference asks 'did you forget?', while our English says 'did you forget me?'. The reference says 'One who has no stamina cannot face me', while our English says 'I can't face those with no stamina' (changing the subject of who cannot face whom).	Uwahahaha! We meet again! Or did you forget? What, are you scared? Bringing a dragon in name only, you still plan to beat Evil Emperor Gheel, as ever... You got some arm strength? Now, let me test Monbit's Great Priest's mettle. Those with no stamina cannot face me. Come, I'll fill your stamina. Detaska
+3	Keh! How trivial! I quit, I quit!	OK
+4	You useless Great Priest! Stop, stop! If the master is like that, even dragons will know! Hahahaha...	WRONG	high	Our English changes 'even dragons will know' (implying they will find out/be aware) to 'the dragon's reputation suffers too'. The Japanese implies a loss of secrecy or being exposed, whereas our English focuses on reputation.	If the master is like that, even dragons will find out!
+5	That is mercy, Detaska!	OK
+6	Gufufufu! I have been waiting! Are you the one who carries the blood of the Great Priest? How, you are still a brat!	OK
+7	To be defeated by someone like you, you wretched Brakeel, what a pitiful guy... let alone Ero and Redda as well.	OK
+8	Gufufu. You want the Stone Idol of Sealand's guardian deity and the mark of Sealand, don't you?	WRONG	high	Our English uses 'Shia's seal' instead of 'the mark of Sealand'. The Japanese says 'シーアの印' (Shia no shirushi), which could be a shorthand for Sealand, but the reference translates it as 'the mark of Sealand'.	Gufufu... You want Sealand's guardian Stone Idol and Sealand's mark, right?
+9	This Baab has them. Both of them... But, you cannot hold them in your hands.	WRONG	high	Our English changes 'cannot hold' (physical impossibility/restriction) to 'will never get your hands on' (future intent/prohibition).	This Baab holds both... But you cannot hold them.
+10	Gufufu. Because you will fall here. By the hands of this Baab-sama!	OK
+11	It is I, Evil Emperor Gheel! I am happy to meet you again. Yes, you little brat of the Great Priest.	OK
+12	You seem to have gained quite a bit of power. Fufufu. I am relieved. You are not a weakling.	OK
+13	I am waiting with pleasure. However, I wonder if you can come to my castle? You must cross the sea...	WRONG	high	Our English changes 'waiting with pleasure' (waiting for the person) to 'eager to see it' (referring to an object/place). The Japanese '楽しみに待っている' implies waiting for the person's arrival.	I'm looking forward to it. But can you reach my castle? You must cross the sea...
+14	The sea is a scary place, Baab. A fool like you isn't here. I hope it's a fun journey! Hahahaha...	WRONG	high	Our English changes 'A fool like you isn't here' (implying the person is currently not in the scary place) to 'No fool like Baab will be there' (a prediction about the future). Our English also changes 'fun journey' to 'enjoy the trip'.	The sea is a scary place, Baab. A fool like you isn't here. I hope it's a fun trip! Hahahaha...
+15	A lightning-fast strike!	WRONG	high	Our English removes the adjective 'fast' (or 'lightning-fast'), changing the description from a strike that is quick to a strike of lightning.	A lightning-fast strike!
+16	The temple of the god of peace of the Monbit tribe appeared.	OK
+17	From the temple, the voice of the god of peace could be heard!	OK
+18	The house door seems to be closed. Entering inside is not possible.	OK
+19	@[10] used nenha! From the tree of life living in the desert, [he/she] felt a gentle wave. The power to live until tomorrow welled up.	OK
+20	The entrance is blocked.	OK
+21	That being said, you have done well to come this far.	OK
+22	Fufufu. But, you see, coming here is a matter of misfortune.	OK
+23	To this Buul, who is the Evil King within the Evil King, your sword will not work!	OK
+24	On the contrary, before drawing my sword, I will freeze you all and shatter you!!	WRONG	high	Our English changes the subject of 'drawing the sword' from the speaker to the players ('you' instead of 'I'). The Japanese 'おまえらなど' (you all) is the object of the freezing/shattering, not the ones drawing the sword.	I'll freeze and shatter you all before I even draw my sword!
+25	Lord Gheel, I will deliver something like a frozen dragon later, so look forward to it... Fufufufu	WRONG	high	Our English changes 'something like a frozen dragon' to 'the freezing dragon'.	Lord Gheel, I'll deliver something like a frozen dragon later, so look forward to it... heh heh heh heh.
+26	Monbit's ring of marks shone brightly! Ameri's mark was guided and was fitted into Monbit's ring of marks.	OK
+27	To talk about being the Evil King among Evil Kings... what a pathetic guy.	OK
+28	Well, it seems you all are dreaming of trying to defeat me to the very end...	OK
+29	If one is a wise person, they do not make useless efforts!	OK
+30	Moreover, to continue a journey of hardship where the result is already known... it is completely a foolish thing!	MISSING	low	Our English replaces 'Moreover' with 'Much less'. The reference includes 'hardship' (苦難), which our English omits.	Much less continue a journey of hardship with a known outcome... Utterly foolish.
+31	Fufufu... Fuhaha fuhahahahahahaha...	OK
+32	@[10] pressed the Stone Idol's switch.	OK
+33	Then... stairs appeared.	OK
+34	@[10] stopped pressing the Stone Idol's switch.	OK
+35	@[10] began to move!	OK
+36	Ah, thank you! Hand... hand... ah... ah... ahhh!	OK
+37	No, such a... ah, ahhh! Hand, hand is... Hyaaah! Remember this! !	MISSING	high	Our English changes 'Remember this!' to 'My hand... my hand...', which repeats the body part instead of the command to remember. It also changes 'such a... [cruel/refined/etc.]' to 'How cruel...'.	N-no! So cruel... A-aaah! My hand... Hyaaah! Remember this!
+38	Onada fell down with force.	WRONG	high	The reference says 'with force' (implying a heavy or forceful fall), while our English says 'grew weak' (implying a loss of strength). The Japanese '力つき' (chikara-tsuki) is slightly ambiguous but often relates to the manner of the action; however, 'grew weak' is a significant shift in meaning from 'with force'.	Onada fell with a heavy thud.
+39	Weee, hic... It's happy, isn't it? The sake is delicious, and Lord Bing is beautiful, if you say so...	MISSING	low	Our English leaves out the mention of the sake being delicious and the comment about Lord Bing being beautiful.	
+40	Dehehehe—eh, the Bing-sama of this castle is Gheel's subordinate?	OK
+41	The guy who says such a thing, I will give him a heavy blow, you idiot!	OK
+42	Haaaaaa... ... From the time I heard Lord Bing's voice, my chest has been pounding non-stop... My fiancée in the village flew away to the other side of the mist. Let alone Reims's village... I will offer this body as Lord Bing's warrior. Ah, my master Lord Bing!	WRONG	high	Our English says 'devote my body to her', but the Japanese 'この身をささげる' (this body I offer) is a general declaration of devotion to the master (Bing), not specifically to a female 'her'. The reference translation correctly implies devotion to the master.	As Lord Bing's warrior, I'll devote my body to him.
+43	That the witch lives in this castle was a ridiculous rumor! Because, isn't it true? Does Bing-sama, who is that beautiful and kind, look like a witch?	NAME	low	Our English changes 'Bing-sama' to 'Lord Bing'.	Could someone so pretty and kind as Bing-sama look like a witch?
+44	Keh! I don't want to go back to the village anymore.	OK
+45	I can't stand looking at the faces of kids who cry about horned gods or BB anymore!	WRONG	high	Our English changes 'gods' (カミさん) to 'wife'. It also changes 'kids' (plural) to 'brat' (singular). The reference includes 'anymore', which our English omits.	I'm sick of seeing kids cry about horned gods and BB!
+46	Hehehe, it's truly heaven, isn't it? The sake is all-you-can-drink! The food is all-you-can-eat, geez! An-san, you should try tasting something too! It's delicious--!!	MISSING	low	Our English omits 'truly' (まったく) and the specific name 'An-san' (あんさん).	
+47	As for my wife, if I were to say something, she is persistent and it's no good. When I go there, it is not bothersome and I ended up liking it. Hehehe...	OK
+48	What? Evil Emperor Gheel? That guy is... hic... by my hands, I'll defeat him!	OK
+49	Hic... Wee... Generally, something like Monbit, man. Yoe.	MISSING	high	Our English leaves out 'Generally, something like Monbit, man' and 'Yoe'.	Hic... wheee... Something like Monbit, man. Yoe.
+50	Ke-ke-ke. That guy, when he gets drunk, his spirit becomes big, doesn't it.	WRONG	high	Our English changes 'that guy' (そいつ) to 'you' (you). The reference uses 'his spirit becomes big' (気が大きくなる), while our English uses 'big-headed'.	Heh heh heh. That guy gets bold when he's drunk, you see.
+51	It's nice... staying here, one forgets about business, doesn't one? Already, I'm tired of being a tool shop, aren't I?	WRONG	high	Our English changes 'I'm tired of being a tool shop' (the speaker's identity/role) to 'I don't wanna run an item shop' (an action/desire). The reference uses 'tool shop' while our English uses 'item shop'.	I'm tired of being a tool shop.
+52	Phew... I can't eat anymore... while saying that, munch munch...	OK
+53	Oh, our Bing-sama... The Aurora Mirror... I will surely find it and smash it to pieces... Bing-sama...	OK
+54	If I drink alcohol, the more I drink, if I eat food, the more I eat, it seems like I am forgetting something... I was supposed to have come for something... Well... it's fine! Let's have fun, let's have fun!	MISSING	low	Our English combines the 'drinking' and 'eating' clauses into one sequence, whereas the Japanese treats them as two separate 'the more X, the more Y' structures. Our English also changes 'I was supposed to have come' (implying a past purpose/obligation) to 'I came here' (a simple past action).	
+55	We seem to have been completely made fools by Evil King Bing's evil magic. You all defeated Bing for us, didn't you! Thanks to you, I have awakened. We must return to the village as soon as possible and reassure the women and children... Fortunately, the evil aura of this room seems to have vanished. Now, let us return to Reims's village with us! The village man used the Danda Ring!	OK
+56	@[10] used a thought wave! It was a very delicious-looking freshly baked hotcake! Everyone devoured the hotcakes! Mogu mogu mogu Then... mysteriously	OK
+57	Gumomomo! You finally came, survivor of the Monbit tribe!	OK
+58	To try to resist the Evil Emperor Gheel still, gumomomo, you foolish guy. You all too, gumomo, are joining the ranks of the skeletons over there! Gumomomoo!	OK
+59	Hehehe. Hello, Lord Buul. I am Onada.	OK
+60	Onada, you are still making a cheerful face, fufufufu. By the way...	OK
+61	Onada, they were not able to become Seidon's prey, were they.	WRONG	high	Our English changes the subject of the action: the reference implies the 'fellows' were unable to become prey (passive/state), while our English implies Onada was unable to 'make' them into prey (active).	Onada, they weren't able to become Seidon's prey, were they?
+62	Fufufu. Well, it is good. Since they have entered my castle of ice, their fate is as good as decided.	WRONG	high	Our English replaces 'it is good' with 'never mind'.	Heh heh heh, well, it's good.
+63	I will freeze you and throw you into the sea. Fufufufu.	WRONG	high	Our English uses 'them' while the reference uses 'you'. Our English adds 'solid'. The laughter 'Heh heh heh heh heh' differs in style from 'Fufufufu'.	I'll freeze you and toss you into the sea. Fufufufu.
+64	Ehehehe! This is quite something, Evil King Buul. By the way, if I may be rude...	WRONG	high	Our English changes 'This is quite something' (こりゃどうも) to 'thank you kindly'. The Japanese 'こりゃどうも' is an exclamation of surprise or acknowledgment of a situation, not necessarily a direct 'thank you'.	Heh heh heh! Well, this is quite something, Evil King Buul. By the way, if I may be rude...
+65	Those guys, for some reason, cannot be defeated.	WRONG	high	Our English changes the meaning from 'cannot be defeated' to 'cannot let our guard down.' The reference specifies the inability to win, while our English describes a state of alertness. The phrase 'for some reason' is also omitted.	Those guys are hard to beat.
+66	After all, Ero-sama and Redda-sama, and even Baab-sama...	OK
+67	Fufufu... Onada, I am very ashamed that those people call me the Evil King.	WRONG	high	Our English changes the subject of the shame from the speaker to the 'fellows'. The Japanese says the speaker is ashamed that others call him the Evil King; our English says it is shameful that the fellows are called Evil Kings.	Heh heh heh... Onada, I'm ashamed they call me the Evil King.
+68	I am the Evil King among the Evil Kings, who possesses the thick trust of Evil Emperor Gheel!	OK
+69	Fufufu. Well, you should watch. Because I have also made my subordinates wait in ambush. Their journey has been until now.	OK
+70	Lord Buul, I have entrusted it to you. Because Evil Emperor Gheel is also looking forward to it.	OK
+71	Well then, Lord Buul, I shall [do so] with this...	OK
+72	Onada, the castle floor is slippery, so be careful. Fufufu...	OK
+73	Hehehe. Lord Buul, surely you will not fall by betting... Well then, please treat me well!	WRONG	high	Our English changes 'fall by betting' (すべって落ちる) to 'slip and fall'. The reference implies a specific action related to 'betting' or 'sliding' (すべる), while our English interprets it as a physical trip/slip. Also, 'I leave it to you' is a stylistic change from 'please treat me well'.	Heh heh heh, Lord Buul, surely you won't fall by betting... Well then, I'm in your hands!
+74	Fufufu. Did you defeat Ero? Is it the father's revenge? Did you come? Fuh. Buhohohohoh.	OK
+75	You, coming here is a mistake. I am Evil King Redda. Buho. Buhohoh.	OK
+76	Ero is weak! Redda is strong! Do you understand!? Buhuhuhuhu You are a black scorch. Prepare yourself!	WRONG	low	Our English changes 'weak' to 'was weak' (past tense). It changes 'black scorch' to 'burnt to a crisp'. It changes 'Prepare yourself' to 'Brace yourself'.	Ero is weak! Redda is strong! Understand? Buhuhuhuhu! You're a black scorch. Prepare yourself!
+77	Monbit's ring of marks shone brightly! Karia's mark was guided and fitted into Monbit's ring of marks.	OK
+78	Fufufu... It is I, Gheel! It was quite interesting. As expected of one who carries the blood of the Great Priest...	OK
+79	That is the situation... Hahahaha! I wonder how long that energy will continue; at best, it is to enjoy the journey.	WRONG	high	Our English changes 'at best, it is to enjoy the journey' (a statement of purpose/fate) into a command/imperative 'Enjoy the trip while you can.' It also adds 'while you can' which is not in the Japanese.	At best, just enjoy the journey.
+80	A long and painful journey, huh... Fufufu fufu fufafafafafa...	OK
+81	Is that so? I cannot be of help...	WRONG	low	Our English changes 'I cannot be of help' (present/future inability) to 'I was no help' (past tense).	I see. I can't be of help...
+82	Lord @M! Will you solidify the lava on the right?	OK
+83	Lord @M! Will you solidify the lava on the left?	OK
+84	Oh, oh, oh! They are truly persistent guys! You have some nerve coming all the way here.	WRONG	high	Our English changes 'persistent' to 'stubborn'. It also changes 'You have some nerve' (an expression of indignation) to 'You really made it' (a statement of fact).	Oh, oh, oh! Such persistent guys. You've got some nerve coming all this way.
+85	Everyone, come out and give these guys plenty of love!	OK
+86	Heh heh heh, you guys, don't be surprised. Even if you regret it, it's already too late!	WRONG	high	Our English changes 'don't be surprised' to 'don't get cocky'. The reference implies the characters should not be shocked/astonished, while our English implies they should not be arrogant.	Heh heh heh. Don't be surprised. It's too late for regrets now!
+87	Damn, damn, damnnn! I'll tear your guts out!	WRONG	high	Our English changes the action from 'tearing out guts' to 'pulling a trick'. The Japanese 'なめたまね' (nametamane) refers to a mocking imitation or a disrespectful act, but 'しゃーがって' (shagatte) is a violent verb for tearing/ripping apart. The reference interprets 'nametamane' as a trick, while our English interprets it as a dare/mockery.	Damn it, damn it, daaamn it! I'll tear you apart!
+88	Heh heh heh! Do you think I will be defeated that easily!	OK
+89	Heh heh heh! Sorry, my persistence is the best in the world...	OK
+90	What, the treasure chest was a bomb set by Onada.	OK
+91	You scoundrels! You actually managed to come this far. However, I too am Sheeramic! I cannot let you return. I have been ordered not to let you into Amerirand... However, to care about people like you is not like Evil Emperor Gheel... Fufufufufu, I too am a Knight of the Demon Sea. At least, so that you do not suffer, I shall make you sea scum with a single strike!!	OK
+92	Please! Please save us! Gheel is in the floating castle.	MISSING	high	The information that Gheel is in the floating castle is missing.	Please! Help us! Gheel is in the floating castle.
+93	Production / General Direction: Yuji Kudo	OK
+94	Cooperation Banana Glove Studio	WRONG	low	The Japanese says 'Cooperation' (協力), while our English uses 'With'. The Japanese says 'Grove' (グローブ) while our English says 'Grove' (Wait, the Japanese is 'Gurobu' which is 'Glove', but 'Grove' is a common translation error/choice).	Cooperation: Banana Glove Studio
+95	Evil Emperor Gheel! This Bing shall offer these people's souls and swear further loyalty!	OK
+96	@[10] followed what Bing said.	OK
+97	Monbit's ring of marks shone brightly! Oth's mark was guided and fitted into Monbit's ring of marks.	WRONG	high	Our English uses 'seal' instead of 'mark'. The reference uses 'Oth' while our English uses 'Aus'. The reference uses 'fitted into' while our English uses 'led into'.	Monbit's ring of marks glowed. Oth's mark was guided into Monbit's ring of marks.
+98	Instant, the Aurora Mirror shone white and blocked the red light.	NAME	high	Our English omits the word 'Mirror' from the name 'Aurora Mirror'.	At once, the Aurora Mirror shone white, blocking the red light.
+99	Hohoho... It cannot be helped, can it? Shall I have you prepare yourself!	WRONG	high	Our English changes 'I suppose' to 'So be it' (which implies acceptance rather than the Japanese 'it cannot be helped'). It also changes 'Shall I have you' (a command/offer) to 'you'd best' (advice).	Ho ho ho... It can't be helped. I'll have you prepare yourself!
+100	Thinking about it, Ero and Redda and Baab and Buul, as for the men, they are completely careless...	WRONG	high	Our English changes 'careless' to 'spineless creatures'.	Come to think of it, Ero, Redda, Baab, and Buul... men are just so careless...
+101	Even if you say they are the Great Priest of the Monbit tribe or a princess, to children like these... hohoho...	OK
+102	Even as a dragon, the previous Great Priest raised it much more splendidly. But it was not our enemy.	WRONG	high	Our English changes 'it was not our enemy' to 'it was no match for us.' The Japanese '敵ではなかった' (teki de wa nakatta) means 'was not an enemy,' whereas 'no match' implies a defeat in combat. Additionally, 'former' is used instead of 'previous.'	Even as a dragon, the former Great Priest raised it much better. But it wasn't our enemy.
+103	You all, if you thought I would be kind just because I am a woman, it is a big mistake. Hohohohoho...	OK
+104	In an instant, the Aurora Mirror emitted a radiance and blocked even Bing's red light!	OK
+105	Ma... Maa! That is the Aurora Mirror. I do not like the radiance of that mirror. Please discard it...	OK
+106	Bing, emitting a red light from those eyes, pierced the eyes of @[10]s.	OK
+107	In an instant, the Aurora Mirror shone white and blocked even Bing's red light!	OK
+108	That is correct. I am Evil King Bing! To defy Lord Gheel, you all are such fools.	WRONG	high	Our English changes the structure: the Japanese says 'To defy Lord Gheel, you all are such fools,' whereas our English implies defying both the speaker and Lord Gheel. The Japanese also places 'Evil King Bing' as a self-introduction ('I am...'), while our English treats it as a title/appositive.	That's right. I am Evil King Bing! To defy Lord Gheel, you all are such fools.
+109	The men of Reims's village, you fools, did not act like you by losing their lives!	WRONG	high	Our English changes 'you fools' to 'clever' (which is a mistranslation of 'rikou' as a personality trait rather than a sarcastic remark or a specific context). The reference implies they didn't 'act like you' by dying, whereas our English frames it as a comparison of behavior.	The men of Reims's village were clever; they didn't lose their lives like you did!
+110	I will ask once more. Abandon the Aurora Mirror and work as my subordinate!	OK
+111	Bing, emitting a red light from those eyes, pierced the eyes of @[10]s.	OK
+112	Well, you have come. Traveler, I am the master of the castle, Bing.	WRONG	high	Our English changes 'master' to 'mistress'.	Welcome, traveler. I am Bing, master of this castle.
+113	Eh!? I... Evil King!? Oh, where did you hear such groundless rumors... hoho	OK
+114	Ho	WRONG	high	Our English is a different character/sound than the Japanese and reference.	Ho
+115	I am one who has lived in this castle for generations. There is not even a little bit of anything such as being hated by the people. Please do not worry about such things; since you have come all this way, please stay and play. In that room, a meal has also been prepared. Please let me hear stories of your journey as well. The men from the neighboring village also came to play and seem to have liked this place completely. Now, now, please do not hesitate and to that room...	OK
+116	It is good to release a useless dragon into the field and polish your sword a little. Fufufu	OK
+117	Never be afraid and do not run away! You must come to this Evil Emperor Gheel! Haha... Hahahaha...	OK
+118	Hmm... Have you come... this far... You are those who know no fear, aren't you.	OK
+119	This Gheel has quite impressed me. But...	WRONG	high	Our English changes the subject of the impression. The Japanese (感心させられた) is passive, meaning Gheel was impressed by someone/something else. Our English (is quite impressed) makes it sound like Gheel is the one feeling the emotion, whereas the reference (has quite impressed me) correctly identifies that Gheel impressed the speaker.	Gheel has impressed me quite a bit. But...
+120	Even if you [15] people defeated the Evil King, do not get carried away.	WRONG	high	Our English changes 'the Evil King' (singular) to 'Evil Kings' (plural). The Japanese uses '邪王' (Evil King) without a plural marker, but in context, it refers to the specific boss they just defeated.	Don't get cocky just because you beat the Evil King.
+121	I have not relied on those people from the start. The things I believe in are...	OK
+122	Power! This Gheel's own possessing, from the Heaven-flowing Evil Star Gheel obtained, great evil power! !	OK
+123	This power is the source that gave birth to the army of evil, destroyed the Monbit tribe, and then made the world submit!	OK
+124	Even if you try to raise a dragon or try to evolve it, it will never reach my power!	OK
+125	Hou! To have a dragon with you, are you Monbit's Great Priest? Was Monbit still there?	WRONG	high	Our English changes 'Was Monbit still there?' (past tense/location) to 'So the Monbit are still around?' (present tense/existence). The reference implies a specific location or state of being, while our English implies the group/entity still exists.	Was Monbit still there?
+126	Well then, can you defeat Evil Emperor Gheel with your skills? Shall I give it a little test! If you have no stamina, it won't do anything. Now, I shall fill your stamina! Detaska!	OK
+127	What? With that level of skill, the Evil Emperor Gheel.	OK
+128	You're going to go defeat him? What's wrong with the Great Priest! Hahahaha	OK
+129	That I can speak is a secret, absolutely, Mo!	OK
+130	Yo! What's up? I can talk, you know. Why do you think so? Well, it's a total secret, but it's because I licked the Evolution Moss. You were surprised, weren't you?	WRONG	high	Our English translates 'なんつって' as 'just kidding' (which implies a joke was told), whereas the Japanese is a casual 'What's up?' or 'Just saying.' Our English also adds 'Bet' to the final sentence, which is not in the Japanese.	Yo! Just saying, moo. I can talk, moo. Why do you think that is? Moo. It's a total secret, but moo, it's because I licked the Evolution Moss, moo. Surprised you, didn't it, moo?
+131	You might want Evolution Moss too.	OK
+132	About me, it is absolutely a secret, Mo! Then, search the rocks later, Mo! Because I messed up, Mo, there are only a little bit, though, Mo.	WRONG	high	Our English changes 'messed up' (なめちゃった) to 'licked it'. It also changes 'later' (あと) to 'behind'.	Keep me a secret, moo. Now search the rocks later, moo. I messed up, moo, so there's only a bit left, moo.
+133	I see. In that case it is fine, but moo. What I can speak is moo, absolutely a secret, moo!	OK
+134	Even if you try to forget, you can't forget? Hehe, this is a problem! Hello.	OK
+135	Heh heh heh. Honestly, "summer insects flying into the fire." You said that well.	OK
+136	Now, Demunga soldiers, it is your turn! Everyone, let's entertain the guests!	OK
+137	Tch, you jerk! Don't think you won with this!	WRONG	low	Our English replaces 'you jerk' with 'damn it all'.	Tch, you jerk! Don't think you've won with this!
+138	Ho ho, you have come this far. As expected of those who inherit the blood of the Monbit.	OK
+139	The power to raise and manipulate a dragon to that extent is no ordinary thing. Even though you are an enemy, it is quite something!	OK
+140	There is something I want to hand over to you before the battle, inheriting that courage and power.	WRONG	high	The reference uses 'inheriting' (たたえて), while our English uses 'In praise of'. The Japanese 'たたえて' implies carrying over or inheriting the courage/power into the next action, rather than expressing admiration for it.	Inheriting that courage and strength, I have something to give you before the battle.
+141	If you can win the battle against me after this, you will be able to restore the royal family of the Monbit tribe with that proof.	WRONG	high	Our English uses 'seal' instead of 'proof' (証). It adds 'surely' which is not in the Japanese. It changes 'royal family of the Monbit tribe' to 'Monbit royal family'.	If you win our battle, that proof will let you restore the Monbit royal family.
+142	You will do the final battle with me, with that Royal Seal as a souvenir for the underworld!	OK
+143	Fufufufu... Now! Do not hesitate, take it!	WRONG	high	Our English changes 'Do not hesitate' to 'no shame' and 'Now!' to 'Come on'.	Heh heh heh... Now! Don't hesitate, take it!
+144	What, on the table, @[11] was placed.	WRONG	high	The reference says 'table', our English says 'pedestal'.	What! On the table, @[11] sat there.
+145	Whoa, whoa! Be careful. If you have magnifying glasses, look through them from there!	WRONG	high	Our English adds 'where you step' (not in Japanese), and 'see' (redundant). The Japanese says 'look through it from there' (そこでのぞいて), while our English says 'right there' (そこを).	Whoa, whoa! Be careful. If you have a magnifying glass, look through it from there!
+146	Come to think of it, that guy Gheel came back in an unusual hurry, but...	OK
+147	Well! Then... then maybe we can defeat that Gheel...? We will be saved, right!?	WRONG	high	Our English changes 'we can defeat' to 'you can beat'.	Well, then... then maybe we can beat Gheel...? We'll be saved, right?

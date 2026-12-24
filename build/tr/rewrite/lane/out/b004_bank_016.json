@@ -1,0 +1,95 @@
+{
+ "batch_id": "b004_bank_016",
+ "ok": true,
+ "units": {
+  "u_4cab8b6f17e7": {
+   "faithful": "An Ice Tent appeared",
+   "final": "An Ice Tent appeared"
+  },
+  "u_dba86e12ba18": {
+   "faithful": "Goodness, @[10] hit their head, and from the shock\\nhas forgotten how to use it",
+   "final": "Oh no! @[10] hit their head and\\nfrom the shock forgot how to use it"
+  },
+  "u_bdf577645470": {
+   "faithful": "Rozomig cannot be used now",
+   "final": "Rozomig can't be used now"
+  },
+  "u_3be05278e02c": {
+   "faithful": "It cannot be used now",
+   "final": "Can't use it now"
+  },
+  "u_2a14e5ced901": {
+   "faithful": "You cannot look at it here",
+   "final": "You can't look at it here"
+  },
+  "u_2a7f7c36c2f0": {
+   "faithful": "You have not obtained the Monbit Ring",
+   "final": "You don't have the Monbit Ring"
+  },
+  "u_9a6b9743df4e": {
+   "faithful": "Old characters are carved into the seal.\\nWhich one will you look at?",
+   "final": "Old letters are carved on the seals.\\nWhich one will you look at?"
+  },
+  "u_d3e1cd7e2d18": {
+   "faithful": "This ring is proof of the Monbit Great Priest.\\nIt is the ring that bears the Monbit seal.\\nWith the [15] seals that are the symbols of the [15] continents,\\nthe Monbit seal is formed.\\nThe power of the seal is what guides the dragon.\\nOne who carries the blood of the Great Priest,\\nwhen holding the ring of seals, in response to it,\\nthe door of the northern shrine shall be opened.",
+   "final": "This ring is proof of the Monbit Great Priest.\\nIt bears the Monbit seal.\\nWith the [15] seals, symbols of the [15] continents,\\nthe Monbit seal is made.\\nThe seal's power guides the dragon.\\nOne of the Great Priest's blood,\\nholding the ring of seals, shall find\\nthat the northern shrine's door opens in answer."
+  },
+  "u_3a815c677d54": {
+   "faithful": "Yua's seal is the symbol of Yourland.\\nIt represents the god who guards light,\\nheaven's blessing.\\nWhen the power of Yua's seal is used at the altar,\\nthe dragon's egg will break and its form\\nwill appear on the earth.",
+   "final": "Yua's seal is the symbol of Yourland.\\nIt represents the god who guards light,\\nheaven's blessing.\\nWhen the power of Yua's seal is used at the altar,\\nthe dragon's egg will break and its form\\nwill appear on the earth."
+  },
+  "u_a59d74fd307f": {
+   "faithful": "Karia's seal is the symbol of Karialand.\\nIt represents the god who guards the green earth.\\nWhen the Great Priest uses the power of Karia's seal,\\nthe Baby Dragon will evolve\\nand become a Child Dragon.",
+   "final": "Karia's seal is the symbol of Karialand.\\nIt represents the god who guards the green earth.\\nWhen the Great Priest uses Karia's seal's power,\\nthe Baby Dragon will evolve\\ninto a Child Dragon."
+  },
+  "u_84ac781eda26": {
+   "faithful": "Shia's seal is the symbol of Sealand.\\nIt represents the god who guards the pure water.\\nWhen the Great Priest uses the power of Shia's seal,\\nthe Child Dragon will evolve\\nand become a Sea Dragon.",
+   "final": "Shia's seal is the symbol of Sealand.\\nIt represents the god who guards the pure water.\\nWhen the Great Priest uses the power of Shia's seal,\\nthe Child Dragon will evolve\\ninto a Sea Dragon."
+  },
+  "u_97a4776cfd1f": {
+   "faithful": "Ameri's seal is the symbol of Amerirand.\\nIt represents the god who guards the warmth of nature.\\nWhen the Great Priest uses the power of Ameri's seal,\\nthe Sea Dragon will evolve\\ninto a Fire Dragon.",
+   "final": "Ameri's seal is the symbol of Amerirand.\\nIt represents the god who guards nature's warmth.\\nWhen the Great Priest uses Ameri's seal's power,\\nthe Sea Dragon evolves\\ninto a Fire Dragon."
+  },
+  "u_1397f5050578": {
+   "faithful": "When the Great Priest uses the power of the Aus's seal,\\nthe Fire Dragon will evolve\\nand become the great Sky Dragon.",
+   "final": "When the Great Priest uses the Aus's seal's power,\\nthe Fire Dragon will evolve\\ninto the great Sky Dragon."
+  },
+  "u_8e441f169674": {
+   "faithful": "@M used the Monbit seal",
+   "final": "@M used the Monbit seal"
+  },
+  "u_aaeb8922b63e": {
+   "faithful": "But nothing happened",
+   "final": "But nothing happened"
+  },
+  "u_dc99321fd867": {
+   "faithful": "@M raised the ring of the Monbit seal\\nhigh into the sky",
+   "final": "@M raised the ring of the Monbit seal\\nhigh into the sky"
+  },
+  "u_371f737463ae": {
+   "faithful": "Karia's seal, set into the ring of the Monbit seal,\\nwas filled with a green radiance,\\nthe blessing of the earth.",
+   "final": "Karia's seal, set in the Monbit seal ring,\\nglowed with green light,\\nthe blessing of the earth."
+  },
+  "u_805d10bb2d94": {
+   "faithful": "From Karia's seal,\\na green light burst forth\\nand wrapped @D in radiance.",
+   "final": "From Karia's seal,\\na green light burst forth\\nand enveloped @D in radiance."
+  },
+  "u_bb0f579aeafe": {
+   "faithful": "Now, by the power of Karia's seal,\\n@D evolved into a Child Dragon.\\n@D's head horns grew longer.\\nIt became able to fight.\\n@D no longer drinks Milk,\\nand can now be given Dora Fruit.",
+   "final": "By the power of Karia's seal,\\n@D evolved into a Child Dragon.\\n@D's head horns grew longer.\\nIt can now fight.\\n@D no longer drinks Milk,\\nand can now be fed Dora Fruit."
+  },
+  "u_4eeb11c24920": {
+   "faithful": "Shia's seal, set into the ring of the Monbit seal,\\nwas filled with the blue radiance\\nof pure water.",
+   "final": "Shia's seal, set in the Monbit seal ring,\\nglowed with the blue radiance\\nof pure water."
+  },
+  "u_9fe744d0d600": {
+   "faithful": "From Shia's seal,\\na blue light burst forth\\nand wrapped @D in radiance.",
+   "final": "From Shia's seal,\\na blue light burst forth\\nand wrapped @D in radiance."
+  },
+  "u_94447d742b39": {
+   "faithful": "By the power of Shia's seal,\\n@D evolved into a Sea Dragon.\\n@D grew webbing.\\nIt can now carry @M and the others\\nand swim.\\n@D's wounds healed.\\nPower surged through @D's body.",
+   "final": "By the power of Shia's seal,\\n@D evolved into a Sea Dragon.\\n@D grew webbing.\\nIt can now carry @M and the others\\nand swim.\\n@D's wounds healed.\\nPower surged through @D's body."
+  }
+ },
+ "bad": {}
+}

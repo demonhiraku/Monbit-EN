@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw270_b156_bank_116",
+ "fingerprint": "dc41cfb3d0eb008a",
+ "units": {
+  "u_c62040259f9d": {
+   "old": "Hmph.\\n This is the village of Norton.\\n Outsiders, get out.",
+   "new": "Hmph.\\n This is Norton village.\\n Outsiders, leave.",
+   "round": 1
+  },
+  "u_2b5d8901ab20": {
+   "old": "Hmm? How strange.\\n Until recently,\\n it was as if someone was controlling me...",
+   "new": "Hmm? How odd.\\n Lately it seemed\\n someone was controlling me...",
+   "round": 2
+  },
+  "u_52c7e2cecaa0": {
+   "old": "Oh my, a traveler.\\n Welcome to the village of Norton.\\n You must be tired, aren't you?",
+   "new": "My, a traveler!\\n Welcome to Norton village.\\n You must be worn out, no?",
+   "round": 2
+  },
+  "u_0443ba25837a": {
+   "old": "What do you want, you?\\n If you don't get out,\\n I'll peck you with my beak.",
+   "new": "Who are you? Get out\\n or I'll peck you with my beak.",
+   "round": 2
+  },
+  "u_42a36d20a135": {
+   "old": "Wh-what are you?\\n With those strange ears... You're not from the village.\\n Get out, go on, get out!",
+   "new": "Wh-what are you?\\nOdd ears... You're no villager.\\nGet out, go on, get out!",
+   "round": 2
+  },
+  "u_0b1762ae3cf9": {
+   "old": "I hear the town of Banir\\n has been rebuilt.\\n It must be lively now.",
+   "new": "Banir town's rebuilt,\\n I hear.\\n Must be lively now.",
+   "round": 2
+  },
+  "u_89a014f9bc54": {
+   "old": "How rude of you.\\n Don't just walk\\n into someone's house.",
+   "new": "How rude of you.\\n Don't barge into\\n someone's house.",
+   "round": 2
+  },
+  "u_cbe297e37ca3": {
+   "old": "Don't go casually\\n talking to a woman, you know.\\n Pervert. Hmph.",
+   "new": "Don't talk so freely\\nto a woman, okay?\\nPervert. Hmph.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw371_b214_bank_195",
+ "source_batch": "b214_bank_195",
+ "scene": "bank_195",
+ "names": "邪帝ギール = Gheel; 大神官 = Great Priest",
+ "fingerprint": "b7050b8629b2d2d0",
+ "rows": [
+  {
+   "unit_id": "u_f688703ecf55",
+   "class": "dialogue",
+   "jp": "うれしくて{1A}うれしくて\\n{1A}こんな{1A}感激は{1A}ありません{1B}\\n{1A}",
+   "jp_show": "うれしくて うれしくて\\n こんな 感激は ありません \\n",
+   "old_en": "I'm so happy, so happy! \\n I've never been so moved!",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "34",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_25e1ac6f185c",
+   "class": "dialogue",
+   "jp": "おおっ{1B}{1A}大神官どの{1B}\\n{1A}よくぞ{1A}よくぞ{1A}邪帝ギールを\\n",
+   "jp_show": "おおっ 大神官どの \\n よくぞ よくぞ 邪帝ギールを\\n",
+   "old_en": "Oh, Great Priest! \\n Well done, well done, defeating Evil Emperor Gheel!",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "49",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  }
+ ]
+}

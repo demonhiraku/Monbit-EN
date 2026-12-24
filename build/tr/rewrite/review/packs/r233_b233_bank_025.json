@@ -1,0 +1,27 @@
+{
+ "batch_id": "r233_b233_bank_025",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_fa180050782a",
+   "class": "record",
+   "jp": "なんと{1A}ふしぎなことに\\n岩山の中から{1A}子供の声が\\n聞こえてきた{1B}",
+   "jp_show": "なんと ふしぎなことに\\n岩山の中から 子供の声が\\n聞こえてきた",
+   "en": "Oddly, a child's voice\\ncame from inside a\\nrocky peak."
+  },
+  {
+   "unit_id": "u_8d5a94c00daa",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を{1A}使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n岩山の中へと\\n吸い込まれてしまった",
+   "jp_show": "@[10]は\\n念波を 使った \\n \\nすると ふしぎなことに\\n岩山の中へと\\n吸い込まれてしまった",
+   "en": "@[10] used\\nPsi.\\n \\nThen, oddly enough,\\nthey were pulled\\ninto the rocky mountain."
+  },
+  {
+   "unit_id": "u_b21393e7497d",
+   "class": "record",
+   "jp": "＠·11·は\\n傷つき{1A}息たえた{1B}",
+   "jp_show": "@[11]は\\n傷つき 息たえた",
+   "en": "@[11] was hurt and fell"
+  }
+ ]
+}

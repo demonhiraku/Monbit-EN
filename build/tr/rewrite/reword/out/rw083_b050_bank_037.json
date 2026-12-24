@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw083_b050_bank_037",
+ "fingerprint": "8978e9cdd9c42c0c",
+ "units": {
+  "u_aac605a693d9": {
+   "old": "The treasure chest contained @[11].",
+   "new": "The chest held @[11].",
+   "round": 1
+  },
+  "u_8f619a00deb1": {
+   "old": "I love Milk. It kind of makes me feel a little more energetic.\\n{1E}I've heard that long ago, baby dragons drank Milk when they got hungry, too.",
+   "new": "I love Milk. It kind of makes me feel a bit more energetic.\\n{1E}I've heard that long ago, baby dragons drank Milk when hungry, too.",
+   "round": 1
+  },
+  "u_3f3e0d3478f4": {
+   "old": "In every country of the world, one Stone Idol of the god that protects that country's peace is enshrined in a shrine.",
+   "new": "Each country in the world enshrines one Stone Idol of the god guarding its peace in a shrine.",
+   "round": 1
+  },
+  "u_bbeee639608a": {
+   "old": "Maybe Kabachi Village's fortune-teller knows where the rampaging Koma Fortress is? But...\\n{1E}Even if we knew, who could defeat Evil King Ero?\\nAnd there are no Monbit left now...",
+   "new": "Maybe Kabachi Village's fortune-teller knows where the rampaging Koma Fortress is? But...\\n{1E}Even if we knew, who could beat Evil King Ero?\\nAnd no Monbit are left now...",
+   "round": 1
+  },
+  "u_30ec79883504": {
+   "old": "Ruins like the one near the village are said to exist in countries all over the world.",
+   "new": "Ruins like the village's are said to exist in all countries.",
+   "round": 1
+  },
+  "u_426d7fed630e": {
+   "old": "Milk\\nAlso serves as food for the Baby Dragon.\\nCow's milk.",
+   "new": "Milk\\nAlso feeds the Baby Dragon.\\nCow's milk.",
+   "round": 1
+  },
+  "u_363f6c0a899f": {
+   "old": "They say there's a really pretty lotus pond to the north.\\nI'd like to go boating there.",
+   "new": "Up north is a lovely lotus pond, they say.\\nI'd love to go boating.",
+   "round": 2
+  },
+  "u_e23f0b0b531c": {
+   "old": "The ruins near the village are said to be the place where the Great Priest of the Monbit brought the dragon to life in ancient times.",
+   "new": "They say the ruins by the village are where the Monbit Great Priest once bore a dragon.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw095_b058_bank_045",
+ "source_batch": "b058_bank_045",
+ "scene": "bank_045",
+ "names": "邪王エロー = Ero; ギャダ = Gyada; 石像 = Stone Idol (short: Idol)",
+ "fingerprint": "30a485243e3ceae3",
+ "rows": [
+  {
+   "unit_id": "u_15421c5d2045",
+   "class": "dialogue",
+   "jp": "おーっ{1A}こぞぉーっ{1B}\\n{1A}石像を{1A}取り返しに{1A}来たかぁ{1B}\\n{1A}",
+   "jp_show": "おーっ こぞぉーっ \\n 石像を 取り返しに 来たかぁ \\n",
+   "old_en": "Ohh, you foooools! \\n Come to take back the Stone Idol, huh?",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "37",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9781e3cd433a",
+   "class": "dialogue",
+   "jp": "俺が{1A}邪王エロー様の{1A}片腕\\n{1A}ギャダと知って{1A}のこのこ来たか\\n{1A}ばか者め{1B}{1A}倒してくれるわ{1B}",
+   "jp_show": "俺が 邪王エロー様の 片腕\\n ギャダと知って のこのこ来たか\\n ばか者め 倒してくれるわ",
+   "old_en": "You came waltzing in knowing I'm Gyada, right arm of Lord Ero, the Evil King? Fools! I'll destroy you!",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "69",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  }
+ ]
+}

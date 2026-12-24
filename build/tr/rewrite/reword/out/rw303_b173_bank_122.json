@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw303_b173_bank_122",
+ "fingerprint": "df80a3d8ad896618",
+ "units": {
+  "u_f2d6f3601b6a": {
+   "old": "Come on, be bold and throw something away. Yeah, that's the way. Come on, hurry.",
+   "new": "Come on, be bold and toss something away. Yeah, that's right. Hurry up.",
+   "round": 1
+  },
+  "u_e34ebd6e7b60": {
+   "old": "However, @[12] cannot be thrown away.",
+   "new": "Yet @[12] cannot be discarded.",
+   "round": 1
+  },
+  "u_3ccdebcb3fdb": {
+   "old": "@[10] stopped trying to receive @[11].",
+   "new": "@[10] gave up on receiving @[11].",
+   "round": 1
+  },
+  "u_98b96e683b25": {
+   "old": "If you miss this chance, you won't get this magic orb called the Lucky Orb. Trust me and take it, please.",
+   "new": "Miss this chance and this magic orb, the Lucky Orb, is gone. Trust me and take it, please.",
+   "round": 1
+  },
+  "u_8ab64ecd172a": {
+   "old": "As you can see, I've turned over a new leaf and want to apologize sincerely. Please understand that.",
+   "new": "See, I've reformed and want to apologize sincerely. Please get it.",
+   "round": 2
+  },
+  "u_793dc786204c": {
+   "old": "Heh heh heh, heh. You came out ahead, you did. Heh heh.",
+   "new": "Heh heh heh heh!\\nYou gained.\\nHeh heh.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

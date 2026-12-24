@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw004_b111_bank_086",
+ "source_batch": "b111_bank_086",
+ "scene": "bank_086",
+ "names": "邪帝ギール = Gheel; サトリメス = Satrimes; ブーメラン = Boomerang (short: Bmrng); 水晶のナイフ = Crystal Knife (short: Crystal); 星のナイフ = Star Knife (short: StarKnife); 真実の玉 = Truth Orb (short: TrueOrb)",
+ "fingerprint": "0a13d87787356e44",
+ "rows": [
+  {
+   "unit_id": "u_01aa79e53211",
+   "class": "dialogue",
+   "jp": "誰か{1A}サトリメスを\\n{1A}倒しては{1A}くれないだろうか？\\n{1A}でないと{1A}永久にオレたちは…",
+   "jp_show": "誰か サトリメスを\\n 倒しては くれないだろうか？\\n でないと 永久にオレたちは…",
+   "old_en": "Won't someone\\n defeat Satrimes for us?\\n Otherwise we're stuck forever...",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "48",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  }
+ ]
+}

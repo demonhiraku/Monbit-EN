@@ -1,0 +1,29 @@
+{
+ "batch_id": "rw071_b044_bank_034",
+ "fingerprint": "77ddd0ecd336f241",
+ "units": {
+  "u_5a4602a5a349": {
+   "old": "Here you are. We received\\n @[12] gold as the storage fee.",
+   "new": "Here you go. We took\\n @[12] gold as the storage fee.",
+   "round": 1
+  },
+  "u_8af7e70737a3": {
+   "old": "Customer, you don't\\n seem to have enough money.",
+   "new": "Customer, you seem\\n short on money.",
+   "round": 1
+  },
+  "u_13a15665fa53": {
+   "old": "Sorry, the storehouse is full,\\n so we can't store it. \\n Please come again.",
+   "new": "Sorry, storage is full,\\n so we can't hold it. \\n Please come back.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_4bd6001e2986": {
+   "old": "Storage shops sure are handy.",
+   "draft": "Storage shops are handy.",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

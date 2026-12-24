@@ -1,0 +1,41 @@
+{
+ "batch_id": "r215_b215_bank_020",
+ "names": "アイスボンバ = Ice Bomber (short: IceBomb); マランゼ = Maranze; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_3ad66b1823ab",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を{1A}使った{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n念波を 使った \\n",
+   "en": "@[10] used Psi. \\n"
+  },
+  {
+   "unit_id": "u_d7341720c146",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n立て札の\\n文字を{1A}読んだ{1B}\\n",
+   "jp_show": "@[10]は\\n立て札の\\n文字を 読んだ \\n",
+   "en": "@[10] read the signpost. \\n"
+  },
+  {
+   "unit_id": "u_0ea954477d20",
+   "class": "dialogue",
+   "jp": "北{1A}マランゼの村\\n{1A}東{1A}モンビットの遺跡\\n{1A}南{1A}高山のため通行不可",
+   "jp_show": "北 マランゼの村\\n 東 モンビットの遺跡\\n 南 高山のため通行不可",
+   "en": "North:Maranze Village\\nEast:Monbit Ruins\\nSouth:high peaks closed"
+  },
+  {
+   "unit_id": "u_4e05a1e75045",
+   "class": "markerless-plain",
+   "jp": "＠Ｓは\\nアイスボンバを{1A}氷山に打ちつけた{1B}\\nすると…",
+   "jp_show": "@Sは\\nアイスボンバを 氷山に打ちつけた \\nすると…",
+   "en": "@S hit the iceberg with Ice Bomber. Then... \\n"
+  },
+  {
+   "unit_id": "u_aabae63e2dd3",
+   "class": "markerless-plain",
+   "jp": "氷山は{1A}砕け散った{1B}\\n内陸へ通じる{1A}道は開かれた",
+   "jp_show": "氷山は 砕け散った \\n内陸へ通じる 道は開かれた",
+   "en": "The iceberg shattered. \\nThe road inland is now open."
+  }
+ ]
+}

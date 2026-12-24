@@ -1,0 +1,216 @@
+{
+ "batch_id": "b068_bank_053",
+ "scene": "bank_053",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_854fb4d62a3f",
+   "jp": "トビーさんから 聞いてるよ \\n おにいちゃんは 大神官様でしょ？\\n すごいなー かっこいいなー"
+  },
+  {
+   "unit_id": "u_275d22d792a3",
+   "jp": "おお @Mどの \\n ちょうど 良い所へ来られました\\n 溶岩固めの粉が できましたぞ"
+  }
+ ],
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; ハレツキノコ = Burst Shroom (short: BurstShroom); 石像 = Stone Idol (short: Idol); トビー = Toby; リスカ = Riska; トルポノ = Torpono; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_2eb936f84681",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "トルポノの町に{1A}ようこそ{1B}\\n{1A}東には{1A}ハレツキノコで有名な\\n{1A}リスカの村があるのよ",
+   "jp_show": "トルポノの町に ようこそ \\n 東には ハレツキノコで有名な\\n リスカの村があるのよ",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_e469e767b38f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "邪王レッダを{1A}倒したあの方も\\n{1A}あなたのように{1A}耳が長かったわ\\n{1A}伝説の{1A}モンビット族のように",
+   "jp_show": "邪王レッダを 倒したあの方も\\n あなたのように 耳が長かったわ\\n 伝説の モンビット族のように",
+   "legacy_len": 92
+  },
+  {
+   "unit_id": "u_393086db0085",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "石像を取り戻してくださり\\n{1A}邪王レッダを{1A}倒されたのも\\n{1A}あなた方でしたのね{1B}",
+   "jp_show": "石像を取り戻してくださり\\n 邪王レッダを 倒されたのも\\n あなた方でしたのね",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_3ae8d391d818",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "なんて勇気のある\\n{1A}立派な方々なのでしょう{1A}まるで\\n{1A}伝説のモンビット族のようですわ{1B}",
+   "jp_show": "なんて勇気のある\\n 立派な方々なのでしょう まるで\\n 伝説のモンビット族のようですわ",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_750f779898c5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "どなたか{1A}守り神の石像を\\n{1A}取り戻して{1A}くださったのね{1B}\\n{1A}町は炎で{1A}全滅するところでした",
+   "jp_show": "どなたか 守り神の石像を\\n 取り戻して くださったのね \\n 町は炎で 全滅するところでした",
+   "legacy_len": 84
+  },
+  {
+   "unit_id": "u_6cacc8761b0d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "あなたは{1A}勇気がありますな\\n{1A}化け物のうろつく中を\\n{1A}旅を{1A}なされているのだから",
+   "jp_show": "あなたは 勇気がありますな\\n 化け物のうろつく中を\\n 旅を なされているのだから",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_a0f6ee710440",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "あんた達が{1A}来てくれなかったら\\n{1A}この町は{1A}いやカリアランドは\\n{1A}どうなっていたか…ありがとう{1B}",
+   "jp_show": "あんた達が 来てくれなかったら\\n この町は いやカリアランドは\\n どうなっていたか…ありがとう",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_0c8cba98dd04",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "あんたが{1A}トビーさんを\\n{1A}助けてくれた人かい？\\n{1A}噂どおりの{1A}立派な人だねえ",
+   "jp_show": "あんたが トビーさんを\\n 助けてくれた人かい？\\n 噂どおりの 立派な人だねえ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_765cd8c1e93d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "れん金術師のトビーさんかい？\\n{1A}この上の家に{1A}いると思うぜ{1B}\\n{1A}何か{1A}作ってるようだったな",
+   "jp_show": "れん金術師のトビーさんかい？\\n この上の家に いると思うぜ \\n 何か 作ってるようだったな",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_37124a592ee1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=1",
+   "jp": "どうです\\n{1A}トルポノの町も\\n{1A}なかなかの町に{1A}なったでしょう{1B}",
+   "jp_show": "どうです\\n トルポノの町も\\n なかなかの町に なったでしょう",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_756e7becf696",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=1",
+   "jp": "火に囲まれて{1A}危いところでした{1B}\\n{1A}元の町のように{1A}復興させるには\\n{1A}まだ時間が{1A}かかるでしょうな",
+   "jp_show": "火に囲まれて 危いところでした \\n 元の町のように 復興させるには\\n まだ時間が かかるでしょうな",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_ea326e3806d7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=2",
+   "jp": "石像のほこらより{1A}もっと東に\\n{1A}リスカの村が{1A}あるそうね",
+   "jp_show": "石像のほこらより もっと東に\\n リスカの村が あるそうね",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_0b273d9ed27e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "どーでい{1B}\\n{1A}前より{1A}ずっと立派な家が\\n{1A}建ち並んだぜ{1B}{1A}へん{1B}",
+   "jp_show": "どーでい \\n 前より ずっと立派な家が\\n 建ち並んだぜ へん",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_dd6b82eb2115",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "なんてこったい{1B}\\n{1A}家が燃えちまったぜ\\n{1A}建て直しが{1A}てーへんだ{1A}こりゃ{1B}",
+   "jp_show": "なんてこったい \\n 家が燃えちまったぜ\\n 建て直しが てーへんだ こりゃ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_3ba0137afce8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "私達の町を{1A}救ってくださった方は\\n{1A}とても勇気のある{1A}お方ですわ{1B}\\n{1A}",
+   "jp_show": "私達の町を 救ってくださった方は\\n とても勇気のある お方ですわ \\n",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_329b9dd00001",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "あなたの勇気が{1A}私達の町を\\n{1A}救ってくださったのですわ{1B}\\n{1A}その勇気を{1A}失わないでください{1B}",
+   "jp_show": "あなたの勇気が 私達の町を\\n 救ってくださったのですわ \\n その勇気を 失わないでください",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_c2a4ce9c55ba",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=3",
+   "jp": "あなたが石像を…{1B}{1A}助かったわ{1B}\\n",
+   "jp_show": "あなたが石像を… 助かったわ \\n",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_c712f0affe3a",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=37",
+   "jp": "あと少し遅かったら{1A}町の人は皆\\n{1A}焼かれてしまうところでした{1B}",
+   "jp_show": "あと少し遅かったら 町の人は皆\\n 焼かれてしまうところでした",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_029eca0782bf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "ぼく{1A}信じられないな…\\n{1A}邪帝ギールが\\n{1A}ドラゴンより{1A}強いだなんてさ{1B}",
+   "jp_show": "ぼく 信じられないな…\\n 邪帝ギールが\\n ドラゴンより 強いだなんてさ",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_010ec9bd9e6e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "あれ？{1A}ドラゴン連れてるの？\\n{1A}すごいなー\\n{1A}ずいぶん{1A}強そうなんだね{1B}",
+   "jp_show": "あれ？ ドラゴン連れてるの？\\n すごいなー\\n ずいぶん 強そうなんだね",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_48546407bb27",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "きゃははっ{1A}何連れているの？\\n{1A}ドラゴン？{1A}うっそでーい\\n{1A}そんな{1A}ちっこいわけないじゃんか",
+   "jp_show": "きゃははっ 何連れているの？\\n ドラゴン？ うっそでーい\\n そんな ちっこいわけないじゃんか",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_c1968c6b2e29",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "わあ{1B}{1A}おねえちゃんの耳って\\n{1A}長くて{1A}ふさふさしてて\\n{1A}とても{1A}かわいいんだねぇ{1B}",
+   "jp_show": "わあ おねえちゃんの耳って\\n 長くて ふさふさしてて\\n とても かわいいんだねぇ",
+   "legacy_len": 60
+  }
+ ]
+}

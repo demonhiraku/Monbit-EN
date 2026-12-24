@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw331_b190_bank_154",
+ "source_batch": "b190_bank_154",
+ "scene": "bank_154",
+ "names": "オンアダ = Onada; 石像 = Stone Idol (short: Idol)",
+ "fingerprint": "5b3dbc60bda963f2",
+ "rows": [
+  {
+   "unit_id": "u_f6a03144740a",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n石像の\\nスイッチを{1A}押した",
+   "jp_show": "@[10]は\\n石像の\\nスイッチを 押した",
+   "old_en": "@[10] pressed \\nthe Stone Idol's \\nswitch.",
+   "constraints": "max_slot=22",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "24",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "124",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22"
+   }
+  },
+  {
+   "unit_id": "u_8e3c145018bf",
+   "class": "markerless-plain",
+   "jp": "すると…\\n階段が{1A}現れた",
+   "jp_show": "すると…\\n階段が 現れた",
+   "old_en": "Then... \\nA staircase appeared.",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "21",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "124",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_70a07af9ea47",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n石像の\\nスイッチを{1A}押すのをやめた",
+   "jp_show": "@[10]は\\n石像の\\nスイッチを 押すのをやめた",
+   "old_en": "@[10] stopped \\npressing \\nthe Stone Idol's switch.",
+   "constraints": "max_slot=26",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "30",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26"
+   }
+  },
+  {
+   "unit_id": "u_9c467e07c45c",
+   "class": "record",
+   "jp": "＠·10·は\\n動きはじめた{1B}",
+   "jp_show": "@[10]は\\n動きはじめた",
+   "old_en": "@[10] \\nstarted to move.",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "15",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  },
+  {
+   "unit_id": "u_983f683395af",
+   "class": "dialogue",
+   "jp": "あ{1A}ありがてえ{1B}\\n{1A}手{1A}手を…\\n{1A}あ…ああ…ああああっ",
+   "jp_show": "あ ありがてえ \\n 手 手を…\\n あ…ああ…ああああっ",
+   "old_en": "Th-thank you! \\nMy hand... my hand...\\nAh... aah... aaaaaah!",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "40",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "123",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0fd8ba8fc0e6",
+   "class": "markerless-plain",
+   "jp": "オンアダは{1A}力つき\\n落ちてしまった\\n{1A}",
+   "jp_show": "オンアダは 力つき\\n落ちてしまった\\n",
+   "old_en": "Onada ran out of strength \\nand fell.",
+   "constraints": "max_slot=21",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "25",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21"
+   }
+  }
+ ]
+}

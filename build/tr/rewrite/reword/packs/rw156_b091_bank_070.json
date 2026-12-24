@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw156_b091_bank_070",
+ "source_batch": "b091_bank_070",
+ "scene": "bank_070",
+ "names": "カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; 邪王バーブ = Baab; ブラキール = Brakeel; 邪帝ギール = Gheel; 影の戦士 = Shadow; 大神官の剣 = Great Priest's Sword (short: PriestSW); 石像 = Stone Idol (short: Idol); アゼス = Azes; アルマ = Alma; ポロッサ = Porossa; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "990e84a805da5376",
+ "rows": [
+  {
+   "unit_id": "u_d2fa8b428731",
+   "class": "dialogue",
+   "jp": "おい{1B}{1A}＠Ｍよ\\n{1A}ちょっと{1A}聞いてほしいことが\\n{1A}あるんだ{1B}\\n{1E}実は{1A}ぼくは…いえ{1A}私は\\n{1A}あなたと同じ\\n{1A}モンビット族の者です\\n{1E}モンビット族の王女\\n{1A}＠Ｑと{1A}いいます\\n{1A}だまっていて{1A}ごめんなさい\\n{1E}私は{1A}あなたのお父さまの大神官に\\n{1A}助けていただき{1A}うばに育てられ\\n{1A}シーアランドに{1A}隠れていました\\n{1E}ですが{1A}うわさで{1A}ユーアランドや\\n{1A}カリアランドを{1A}救った方がいると\\n{1A}聞いて{1A}もしやと思ったのです",
+   "jp_show": "おい @Mよ\\n ちょっと 聞いてほしいことが\\n あるんだ \\n{1E}実は ぼくは…いえ 私は\\n あなたと同じ\\n モンビット族の者です\\n{1E}モンビット族の王女\\n @Qと いいます\\n だまっていて ごめんなさい\\n{1E}私は あなたのお父さまの大神官に\\n 助けていただき うばに育てられ\\n シーアランドに 隠れていました\\n{1E}ですが うわさで ユーアランドや\\n カリアランドを 救った方がいると\\n 聞いて もしやと思ったのです",
+   "old_en": "Hey, @M.\\n There's something I want to tell you. \\n{1E}Actually, I... no, I am\\n a Monbit, just like you.\\n{1E}My name is @Q,\\n princess of the Monbit.\\n I'm sorry for hiding it.\\n{1E}Your father, the Great Priest,\\n saved me. My nurse raised me\\n and hid me away in Sealand.\\n{1E}But I heard a rumor that someone\\n had saved Yourland and Karialand,\\n and I wondered if it might be you.",
+   "constraints": "max_slot=230;lines<=15",
+   "fit": {
+    "src": "230",
+    "enc_bytes": "233",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "16",
+    "pages": "7",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=230;jp_lines=15"
+   }
+  },
+  {
+   "unit_id": "u_757a2a2cf10d",
+   "class": "dialogue",
+   "jp": "本当に{1A}その方が{1A}うわさ通りの\\n{1A}勇気のある方であったなら\\n{1A}私の力になってくれるはず{1B}",
+   "jp_show": "本当に その方が うわさ通りの\\n 勇気のある方であったなら\\n 私の力になってくれるはず",
+   "old_en": "If that person truly had the courage\\n the rumors spoke of,\\n they should lend me their strength.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "65",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2006a928ef07",
+   "class": "dialogue",
+   "jp": "そう思い{1A}うばの止めるのも聞かず\\n{1A}一日でも早く会わなければと\\n{1A}私も{1A}旅に出たのです",
+   "jp_show": "そう思い うばの止めるのも聞かず\\n 一日でも早く会わなければと\\n 私も 旅に出たのです",
+   "old_en": "Thinking that, I ignored my nurse's protests\\n and set out myself, so I could\\n meet you a day sooner.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "67",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_031e1d8107e3",
+   "class": "dialogue",
+   "jp": "それが{1A}同じモンビット族の\\n{1A}しかも{1A}大神官のむすこどのと知り\\n{1A}おどろきました{1B}{1A}ですが…もし",
+   "jp_show": "それが 同じモンビット族の\\n しかも 大神官のむすこどのと知り\\n おどろきました ですが…もし",
+   "old_en": "But when I learned it was a fellow Monbit,\\n and the Great Priest's son at that,\\n I was astonished. But... if",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "66",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_42d8c9074936",
+   "class": "dialogue",
+   "jp": "勇気や力が{1A}うわさ通りでなければ\\n{1A}私の力となって{1A}ギールを倒すなど\\n{1A}とても無理なことです\\n{1E}それで{1A}身分を明さずに\\n{1A}ここまで{1A}ついて来たのです{1A}でも\\n{1A}あなたは{1A}とても勇気のある方{1B}\\n{1E}邪帝ギールは{1A}モンビット族の…\\n{1A}いや{1A}世界の人びと{1A}皆の敵です{1B}\\n{1A}私の力に{1A}なってください…いえ\\n{1E}私を{1A}ぜひ旅の仲間にしてください\\n{1A}王家の魔法を使って{1A}あなたや\\n{1A}ドラゴンを{1A}助けられましょう{1B}\\n{1E}私の住んでいた{1A}アルマの村まで\\n{1A}行っていただけますか？{1A}うばに\\n{1A}あいさつを{1A}したいのです\\n{1E}アルマの村は{1A}ほこらのずっと東\\n{1A}私も{1A}したくをととのえなければ…\\n{1A}さあ{1B}{1A}行きましょう{1B}",
+   "jp_show": "勇気や力が うわさ通りでなければ\\n 私の力となって ギールを倒すなど\\n とても無理なことです\\n{1E}それで 身分を明さずに\\n ここまで ついて来たのです でも\\n あなたは とても勇気のある方 \\n{1E}邪帝ギールは モンビット族の…\\n いや 世界の人びと 皆の敵です \\n 私の力に なってください…いえ\\n{1E}私を ぜひ旅の仲間にしてください\\n 王家の魔法を使って あなたや\\n ドラゴンを 助けられましょう \\n{1E}私の住んでいた アルマの村まで\\n 行っていただけますか？ うばに\\n あいさつを したいのです\\n{1E}アルマの村は ほこらのずっと東\\n 私も したくをととのえなければ…\\n さあ 行きましょう",
+   "old_en": "If your courage and strength were not as the rumors said,\\n lending you my power and defeating Gheel\\n would be utterly impossible.\\n{1E}So I followed you this far without revealing\\n who I was. But you are truly\\n a person of great courage. \\n{1E}The Evil Emperor Gheel is the enemy of the Monbit...\\n no, of all the people of the world.\\n Please let me lend you my strength... no,\\n{1E}please let me join your journey.\\n With the royal magic, I can help\\n you and the dragon. \\n{1E}Would you go to Alma Village, where I lived?\\n I want to greet my nurse.\\n{1E}Alma Village is far east of the shrine.\\n I must get my things ready too...\\n Come, let's go.",
+   "constraints": "max_slot=340;lines<=1",
+   "fit": {
+    "src": "340",
+    "enc_bytes": "402",
+    "overflow_bytes": "62",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "28",
+    "pages": "11",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=340;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8af4ebd560ba",
+   "class": "dialogue",
+   "jp": "平和の神殿は{1A}砂漠の中に\\n{1A}その姿を隠されたものと\\n{1A}聞いてます\\n{1E}大神官の剣の力が{1A}復活した時\\n{1A}きっと{1A}あなたの前に\\n{1A}神殿が{1A}その姿を現しましょう",
+   "jp_show": "平和の神殿は 砂漠の中に\\n その姿を隠されたものと\\n 聞いてます\\n{1E}大神官の剣の力が 復活した時\\n きっと あなたの前に\\n 神殿が その姿を現しましょう",
+   "old_en": "I hear the Temple of Peace\\n hides its form within the desert.\\n{1E}When the power of the Great Priest's Sword is revived,\\n surely the temple will reveal itself\\n before you.",
+   "constraints": "max_slot=99;lines<=6",
+   "fit": {
+    "src": "99",
+    "enc_bytes": "107",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=99;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_981650d0e769",
+   "class": "dialogue",
+   "jp": "よくぞ{1A}来てくださいました\\n{1A}や{1B}？{1A}その剣は{1A}大神官の剣{1B}\\n{1A}ははあ…{1A}わかりました",
+   "jp_show": "よくぞ 来てくださいました\\n や ？ その剣は 大神官の剣 \\n ははあ… わかりました",
+   "old_en": "Welcome, you have come.\\n Oh? That sword is the Great Priest's Sword.\\n Aha... I understand.",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "55",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d5cad965f622",
+   "class": "dialogue",
+   "jp": "シーアランドの石像は{1A}水の守り神\\n{1A}清らかなる水の精霊の力を\\n{1A}剣に授けてくれましょう\\n{1E}あなたが{1A}水の汚れを清めたのです\\n{1A}きっと{1A}求めに応じ{1A}石像も\\n{1A}答えてくださるはずです{1B}",
+   "jp_show": "シーアランドの石像は 水の守り神\\n 清らかなる水の精霊の力を\\n 剣に授けてくれましょう\\n{1E}あなたが 水の汚れを清めたのです\\n きっと 求めに応じ 石像も\\n 答えてくださるはずです",
+   "old_en": "The Stone Idol of Sealand is the guardian of water.\\n It will bestow the power of the pure water spirit\\n upon your sword.\\n{1E}You have cleansed the water's filth.\\n Surely the Stone Idol will answer\\n your request.",
+   "constraints": "max_slot=110;lines<=1",
+   "fit": {
+    "src": "110",
+    "enc_bytes": "136",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=110;jp_lines=1"
+   }
+  }
+ ]
+}

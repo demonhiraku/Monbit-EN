@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw183_b105_bank_080",
+ "source_batch": "b105_bank_080",
+ "scene": "bank_080",
+ "names": "やわらか粉 = Soft Powder (short: SoftPwd); 石男のロック = Rock",
+ "fingerprint": "4338cae329d31146",
+ "rows": [
+  {
+   "unit_id": "u_823f1b3b869c",
+   "class": "dialogue",
+   "jp": "こうして{1A}話してても\\n{1A}けっこう{1A}つらいんさ\\n{1A}\\n{1E}もし{1A}薬が{1A}手に入ったら\\n{1A}また{1A}ここへ{1A}来てくれよ\\n{1A}おら{1A}まってるでよ\\n{1E}おまえさんだけが{1A}たよりだよ\\n{1A}なっ{1B}{1A}頼むよ{1B}\\n{1A}じゃあな…たたっ{1A}あいたたた…",
+   "jp_show": "こうして 話してても\\n けっこう つらいんさ\\n \\n{1E}もし 薬が 手に入ったら\\n また ここへ 来てくれよ\\n おら まってるでよ\\n{1E}おまえさんだけが たよりだよ\\n なっ 頼むよ \\n じゃあな…たたっ あいたたた…",
+   "old_en": "Even talking like this\\n is pretty painful.\\n \\n{1E}If you get your hands on the medicine,\\n come back here again.\\n I'll be waiting.\\n{1E}You're my only hope.\\n Come on, please.\\n Bye... ow, ow ow ow...",
+   "constraints": "max_slot=114;lines<=1",
+   "fit": {
+    "src": "114",
+    "enc_bytes": "117",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=114;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3835b4bc381a",
+   "class": "dialogue",
+   "jp": "おら{1A}石男のロックつうもんだ\\n{1A}と{1A}言っても{1A}成長して\\n{1A}今じゃ{1A}岩男のロックだけどな{1B}\\n{1E}おじょうさん{1A}よく見ると\\n{1A}おらの知ってる{1A}モンビトに\\n{1A}よく似た姿を{1A}しているが…\\n{1E}お仲間かね？\\n{1A}おら{1A}こう見えても{1A}やさしんだぜ\\n{1A}はははは{1A}は…あっ{1A}いたたた…\\n{1E}おー{1A}いてえよぉ…\\n{1A}笑うと{1A}ひびくんだよぉ\\n{1A}\\n{1E}実はよ{1A}足にな\\n{1A}何か{1A}さしちまったんだよ\\n{1A}",
+   "jp_show": "おら 石男のロックつうもんだ\\n と 言っても 成長して\\n 今じゃ 岩男のロックだけどな \\n{1E}おじょうさん よく見ると\\n おらの知ってる モンビトに\\n よく似た姿を しているが…\\n{1E}お仲間かね？\\n おら こう見えても やさしんだぜ\\n はははは は…あっ いたたた…\\n{1E}おー いてえよぉ…\\n 笑うと ひびくんだよぉ\\n \\n{1E}実はよ 足にな\\n 何か さしちまったんだよ\\n",
+   "old_en": "I'm called Rock.\\n Though, well, I've grown,\\n so now I'm Rock the rock man.\\n{1E}Little miss, looking closely,\\n you look a lot like\\n a Monbit I know...\\n{1E}Are you one of them?\\n I'm gentle, even if I don't look it.\\n Ha ha ha ha, ha... ow, ow ow ow...\\n{1E}Ohh, it hurts...\\n Laughing makes it throb.\\n \\n{1E}Actually, you see, in my foot\\n something got stuck in it.",
+   "constraints": "max_slot=205;lines<=1",
+   "fit": {
+    "src": "205",
+    "enc_bytes": "229",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "14",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=205;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b52a57e66fdc",
+   "class": "dialogue",
+   "jp": "そこの町へでも{1A}行きゃ\\n{1A}こいつを{1A}ぬくような\\n{1A}薬も{1A}あるんだろうが",
+   "jp_show": "そこの町へでも 行きゃ\\n こいつを ぬくような\\n 薬も あるんだろうが",
+   "old_en": "If you went to that town over there,\\n there'd probably be some medicine\\n that could pull this out.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "63",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_73b151d80404",
+   "class": "dialogue",
+   "jp": "この体じゃ\\n{1A}町の人を\\n{1A}おどろかしちまうしなぁ…",
+   "jp_show": "この体じゃ\\n 町の人を\\n おどろかしちまうしなぁ…",
+   "old_en": "In this body,\\n I'd scare\\n the townsfolk, after all...",
+   "constraints": "max_slot=29;lines<=3",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "34",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_cd9073af4522",
+   "class": "dialogue",
+   "jp": "おじょうさん{1A}悪いけどよ\\n{1A}町にでも{1A}行ったなら\\n{1A}薬を{1A}探しちゃ{1A}もらえんかね？",
+   "jp_show": "おじょうさん 悪いけどよ\\n 町にでも 行ったなら\\n 薬を 探しちゃ もらえんかね？",
+   "old_en": "Sorry to ask, little miss, but\\n if you go to town,\\n could you look for some medicine for me?",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "57",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_cbd8614a9354",
+   "class": "dialogue",
+   "jp": "こうして{1A}話してても\\n{1A}けっこう{1A}つらいんでよ\\n{1A}あっちで{1A}ねてるよ\\n{1E}もし{1A}薬が{1A}手に入ったら\\n{1A}また{1A}ここへ来てくれよ\\n{1A}おら{1A}出てくっからよ{1B}\\n{1E}おじょうさんだけが{1A}頼りだよ\\n{1A}なっ{1B}{1A}頼むよ{1B}\\n{1A}じゃあな…たたっ{1A}あいたたた…",
+   "jp_show": "こうして 話してても\\n けっこう つらいんでよ\\n あっちで ねてるよ\\n{1E}もし 薬が 手に入ったら\\n また ここへ来てくれよ\\n おら 出てくっからよ \\n{1E}おじょうさんだけが 頼りだよ\\n なっ 頼むよ \\n じゃあな…たたっ あいたたた…",
+   "old_en": "Even talking like this\\n is pretty painful, so\\n I'll go lie down over there.\\n{1E}If you get your hands on the medicine,\\n come back here again.\\n I'll come out for you.\\n{1E}You're my only hope, little miss.\\n Come on, please.\\n Bye... ow, ow ow ow...",
+   "constraints": "max_slot=127;lines<=1",
+   "fit": {
+    "src": "127",
+    "enc_bytes": "147",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=127;jp_lines=1"
+   }
+  }
+ ]
+}

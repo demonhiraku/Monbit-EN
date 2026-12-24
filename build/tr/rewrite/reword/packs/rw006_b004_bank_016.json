@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw006_b004_bank_016",
+ "source_batch": "b004_bank_016",
+ "scene": "bank_016",
+ "names": "アメリランド = Amerirand; カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; ベビードラゴン = Baby Dragon; チャイルドドラゴン = Child Dragon; ファイヤードラゴン = Fire Dragon; シードラゴン = Sea Dragon; スカイドラゴン = Sky Dragon; ドーラの実 = Dora Fruit (short: DoraFruit); ドラゴンの卵 = Dragon Egg (short: DragonEgg); 氷のテント = Ice Tent; ミルク = Milk; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "f7c41ac0e547eb3e",
+ "rows": [
+  {
+   "unit_id": "u_dc99321fd867",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\nモンビットの印の輪を\\n天高く{1A}かかげた",
+   "jp_show": "@Mは\\nモンビットの印の輪を\\n天高く かかげた",
+   "old_en": "@M raised the ring of the Monbit seal\\nhigh into the sky",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "38",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_371f737463ae",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nカリアの印は{1A}大地の恵みたる\\n緑色の{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nカリアの印は 大地の恵みたる\\n緑色の 輝きにみちた",
+   "old_en": "Karia's seal, set in the Monbit seal ring,\\nglowed with green light,\\nthe blessing of the earth.",
+   "constraints": "max_slot=53",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "60",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53"
+   }
+  },
+  {
+   "unit_id": "u_805d10bb2d94",
+   "class": "markerless-plain",
+   "jp": "カリアの印から\\n緑色の光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "カリアの印から\\n緑色の光が ほとばしり\\n@Dを 輝きに包んだ",
+   "old_en": "From Karia's seal,\\na green light burst forth\\nand enveloped @D in radiance.",
+   "constraints": "max_slot=39",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "53",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39"
+   }
+  },
+  {
+   "unit_id": "u_bb0f579aeafe",
+   "class": "markerless-plain",
+   "jp": "今{1A}カリアの印の力で\\n＠Ｄは{1A}チャイルドドラゴンに\\n進化した{1B}\\n＠Ｄは{1A}頭の角がのびた{1B}\\n戦うことが{1A}できるようになった{1B}\\n＠Ｄは{1A}ミルクを飲まなくなり\\nドーラの実を{1A}与えることが\\nできるようになった",
+   "jp_show": "今 カリアの印の力で\\n@Dは チャイルドドラゴンに\\n進化した \\n@Dは 頭の角がのびた \\n戦うことが できるようになった \\n@Dは ミルクを飲まなくなり\\nドーラの実を 与えることが\\nできるようになった",
+   "old_en": "By the power of Karia's seal,\\n@D evolved into a Child Dragon.\\n@D's head horns grew longer.\\nIt can now fight.\\n@D no longer drinks Milk,\\nand can now be fed Dora Fruit.",
+   "constraints": "max_slot=118",
+   "fit": {
+    "src": "118",
+    "enc_bytes": "122",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=118"
+   }
+  },
+  {
+   "unit_id": "u_4eeb11c24920",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪に{1A}はめこまれた\\nシーアの印は{1A}清らかなる水の\\n青き{1A}輝きにみちた",
+   "jp_show": "モンビットの印の輪に はめこまれた\\nシーアの印は 清らかなる水の\\n青き 輝きにみちた",
+   "old_en": "Shia's seal, set in the Monbit seal ring,\\nglowed with the blue radiance\\nof pure water.",
+   "constraints": "max_slot=50",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "57",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50"
+   }
+  },
+  {
+   "unit_id": "u_9fe744d0d600",
+   "class": "markerless-plain",
+   "jp": "シーアの印から\\n青き光が{1A}ほとばしり\\n＠Ｄを{1A}輝きに包んだ",
+   "jp_show": "シーアの印から\\n青き光が ほとばしり\\n@Dを 輝きに包んだ",
+   "old_en": "From Shia's seal,\\na blue light burst forth\\nand wrapped @D in radiance.",
+   "constraints": "max_slot=37",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "52",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37"
+   }
+  },
+  {
+   "unit_id": "u_94447d742b39",
+   "class": "markerless-plain",
+   "jp": "今{1A}シーアの印の力で\\n＠Ｄは{1A}シードラゴンに\\n進化した{1B}\\n＠Ｄは{1A}水かきがはえた{1B}\\n＠Ｍたちを乗せて\\n泳ぐことが{1A}できるようになった{1B}\\n＠Ｄの{1A}傷がいえた{1B}\\n＠Ｄの体に{1A}力がみなぎった",
+   "jp_show": "今 シーアの印の力で\\n@Dは シードラゴンに\\n進化した \\n@Dは 水かきがはえた \\n@Mたちを乗せて\\n泳ぐことが できるようになった \\n@Dの 傷がいえた \\n@Dの体に 力がみなぎった",
+   "old_en": "By the power of Shia's seal,\\n@D evolved into a Sea Dragon.\\n@D grew webbing.\\nIt can now carry @M and the others\\nand swim.\\n@D's wounds healed.\\nPower surged through @D's body.",
+   "constraints": "max_slot=114",
+   "fit": {
+    "src": "114",
+    "enc_bytes": "127",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "9",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=114"
+   }
+  }
+ ]
+}

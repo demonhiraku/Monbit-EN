@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw021_b011_bank_016",
+ "fingerprint": "def10ad30d220350",
+ "units": {
+  "u_793909b4b821": {
+   "old": "Strong vs. fire attacks",
+   "new": "Tough vs. fire",
+   "round": 1
+  },
+  "u_7e25a3cd1818": {
+   "old": "@[14]Casts lightning",
+   "new": "@[14]Thunder",
+   "round": 1
+  },
+  "u_629f2c61f0be": {
+   "old": "Harder to be poisoned",
+   "new": "Resists poison",
+   "round": 1
+  },
+  "u_d7cc118f7f9a": {
+   "old": "Sells for a high price",
+   "new": "Sells for much gold",
+   "round": 1
+  },
+  "u_d980fff88a80": {
+   "old": "Lightning-fast strikes come easily,\\nbut attacks are easily dodged too",
+   "new": "Fast hits land often,\\nbut yours get dodged too",
+   "round": 2
+  },
+  "u_e920e66b68d5": {
+   "old": "Lightning-fast strikes come easily",
+   "new": "Quick strikes come easily",
+   "round": 2
+  },
+  "u_8cdf39aee8a9": {
+   "old": "Consecutive attacks come easily",
+   "new": "Combos come easily",
+   "round": 2
+  },
+  "u_26b44098dbf9": {
+   "old": "Dodges attack magic easily",
+   "new": "Evades magic easily",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

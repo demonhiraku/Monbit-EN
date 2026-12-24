@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw059_b038_bank_033",
+ "source_batch": "b038_bank_033",
+ "scene": "bank_033",
+ "names": "ミルク = Milk; エーデン = Eden; トコス = Tokos; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "4793c212bb65468a",
+ "rows": [
+  {
+   "unit_id": "u_bd8221b2a688",
+   "class": "record",
+   "jp": "けんのだ",
+   "jp_show": "けんのだ",
+   "old_en": "my legs.",
+   "constraints": "max_slot=4",
+   "fit": {
+    "src": "4",
+    "enc_bytes": "5",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "51",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=4"
+   }
+  },
+  {
+   "unit_id": "u_15382b940476",
+   "class": "dialogue",
+   "jp": "旅のお方{1B}{1A}も{1A}もし\\n{1A}＠·11·を{1A}お持ちなら\\n{1A}いただけんか？\\n{1A}",
+   "jp_show": "旅のお方 も もし\\n @[11]を お持ちなら\\n いただけんか？\\n",
+   "old_en": "Traveler, if... if you have @[11],\\ncould you give it to me?",
+   "constraints": "max_slot=36;lines<=4",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "38",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=4"
+   }
+  },
+  {
+   "unit_id": "u_de3f9c6441e2",
+   "class": "dialogue",
+   "jp": "そ{1A}そうですか…残念です\\n{1A}ワシも{1A}ここでくち果てるのか…{1B}\\n{1A}今一度{1A}妻に会いたかった{1B}",
+   "jp_show": "そ そうですか…残念です\\n ワシも ここでくち果てるのか… \\n 今一度 妻に会いたかった",
+   "old_en": "I-is that so... What a shame.\\nSo I'll die here after all...\\nI wanted to see my wife once more.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "60",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7c0cdc4c6f41",
+   "class": "markerless-plain",
+   "jp": "＠·10·は{1A}兵士に\\n＠·11·を{1A}渡した",
+   "jp_show": "@[10]は 兵士に\\n@[11]を 渡した",
+   "old_en": "@[10] handed @[11] to the soldier.",
+   "constraints": "max_slot=21",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "23",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "142",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21"
+   }
+  }
+ ]
+}

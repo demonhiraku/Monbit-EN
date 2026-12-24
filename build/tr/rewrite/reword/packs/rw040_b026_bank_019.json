@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw040_b026_bank_019",
+ "source_batch": "b026_bank_019",
+ "scene": "bank_019",
+ "names": "(none)",
+ "fingerprint": "2226a9a77e189c81",
+ "rows": [
+  {
+   "unit_id": "u_c14caf3280b7",
+   "class": "markerless-plain",
+   "jp": "＠·11·の\\n目のくらみが{1A}もどった",
+   "jp_show": "@[11]の\\n目のくらみが もどった",
+   "old_en": "@[11]'s dizziness came back.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "19",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "142",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_710a2220df10",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\nようすをみている",
+   "jp_show": "@[10]は\\nようすをみている",
+   "old_en": "@[10] is\\nwatching closely",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "16",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  },
+  {
+   "unit_id": "u_75c0cc14ea1d",
+   "class": "markerless-plain",
+   "jp": "＠·10·の{1A}真空切り",
+   "jp_show": "@[10]の 真空切り",
+   "old_en": "@[10]'s vacuum slash",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "14",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "102",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  },
+  {
+   "unit_id": "u_43d95faaabd5",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\nマヒ毒を{1A}はいた",
+   "jp_show": "@[10]は\\nマヒ毒を はいた",
+   "old_en": "@[10]\\nspat paralyzing venom",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "17",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "125",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  },
+  {
+   "unit_id": "u_2ed5fab7ebd7",
+   "class": "markerless-plain",
+   "jp": "＠·10·の\\nかいかい攻撃",
+   "jp_show": "@[10]の\\nかいかい攻撃",
+   "old_en": "@[10]'s\\nscratch attack",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  }
+ ]
+}

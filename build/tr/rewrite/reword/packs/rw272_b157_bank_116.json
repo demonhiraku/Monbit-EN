@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw272_b157_bank_116",
+ "source_batch": "b157_bank_116",
+ "scene": "bank_116",
+ "names": "アメリランド = Amerirand; オンアダ = Onada; 竜のツメ = Dragon Claw (short: DrgnClaw); 勇者の剣 = Hero's Sword (short: HeroSW); 元気のコケ = Vigor Moss (short: Vigor); カヤバシー = Kayabashi; ガスタ = Gasta; リントン = Linton; ロールック = Rolook",
+ "fingerprint": "6f906b1345a6c1cb",
+ "rows": [
+  {
+   "unit_id": "u_7b2ad5c91536",
+   "class": "dialogue",
+   "jp": "東にある{1A}リントンの町は\\n{1A}全滅しちゃったそうよ\\n{1A}かわいそうに…\\n{1E}リントンの町から南にある\\n{1A}ガスタの村は\\n{1A}だいじょぶだったのかしら…？",
+   "jp_show": "東にある リントンの町は\\n 全滅しちゃったそうよ\\n かわいそうに…\\n{1E}リントンの町から南にある\\n ガスタの村は\\n だいじょぶだったのかしら…？",
+   "old_en": "I hear Linton, to the east,\\n was wiped out completely.\\n How awful...\\n{1E}I wonder if Gasta village,\\n south of Linton,\\n was all right...?",
+   "constraints": "max_slot=80;lines<=6",
+   "fit": {
+    "src": "80",
+    "enc_bytes": "84",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=80;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_33d8d864be81",
+   "class": "dialogue",
+   "jp": "アメリランドの\\n{1A}ロールックの町には\\n{1A}洗い物屋が{1A}あるんだってな\\n{1E}汚れた{1A}落し物でも\\n{1A}洗ってみりゃ\\n{1A}案外{1A}高い物も{1A}あるのかもな{1B}",
+   "jp_show": "アメリランドの\\n ロールックの町には\\n 洗い物屋が あるんだってな\\n{1E}汚れた 落し物でも\\n 洗ってみりゃ\\n 案外 高い物も あるのかもな",
+   "old_en": "They say Rolook town in Amerirand\\n has a laundry shop.\\n{1E}Wash some dirty lost items,\\n and you might find\\n something surprisingly valuable.",
+   "constraints": "max_slot=81;lines<=6",
+   "fit": {
+    "src": "81",
+    "enc_bytes": "94",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=81;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_623afc95883c",
+   "class": "dialogue",
+   "jp": "いやー{1A}よかった\\n{1A}おれは{1A}うれしいんだ{1B}\\n{1A}\\n{1E}最近は\\n{1A}村のみんなの顔が\\n{1A}明るくなってね\\n{1E}邪悪の者らに\\n{1A}負けちゃいけないって\\n{1A}そう思う者も{1A}増えてきたよ{1B}",
+   "jp_show": "いやー よかった\\n おれは うれしいんだ \\n \\n{1E}最近は\\n 村のみんなの顔が\\n 明るくなってね\\n{1E}邪悪の者らに\\n 負けちゃいけないって\\n そう思う者も 増えてきたよ",
+   "old_en": "Oh, thank goodness.\\n I'm so glad.\\n \\n{1E}Lately\\n everyone in the village\\n looks brighter.\\n{1E}More and more people think\\n we mustn't lose\\n to the evil one and his lot.",
+   "constraints": "max_slot=95;lines<=1",
+   "fit": {
+    "src": "95",
+    "enc_bytes": "99",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=95;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_11d8192c706b",
+   "class": "markerless-plain",
+   "jp": "チよゲ{1A}ざジぁ",
+   "jp_show": "チよゲ ざジぁ",
+   "old_en": "Chiyoge zaji",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "10",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "82",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  },
+  {
+   "unit_id": "u_09a41613a4b2",
+   "class": "dialogue",
+   "jp": "はい{1A}いらっしゃい{1B}\\n{1A}うちは{1A}武器屋だよ\\n{1A}\\n{1E}おおーっ{1B}{1A}あ{1A}あなたは{1B}\\n{1A}\\n{1A}\\n{1E}私ですよ{1B}\\n{1A}ロールックの町で{1A}困っていた時\\n{1A}元気のコケを{1A}買ってもらった…\\n{1E}思い出して{1A}いただけましたか？\\n{1A}その節は{1A}助かりました\\n{1A}こうして{1A}家に帰ってこれました\\n{1E}そうだ{1B}\\n{1A}なにか{1A}お礼を\\n{1A}させて{1A}ください{1B}",
+   "jp_show": "はい いらっしゃい \\n うちは 武器屋だよ\\n \\n{1E}おおーっ あ あなたは \\n \\n \\n{1E}私ですよ \\n ロールックの町で 困っていた時\\n 元気のコケを 買ってもらった…\\n{1E}思い出して いただけましたか？\\n その節は 助かりました\\n こうして 家に帰ってこれました\\n{1E}そうだ \\n なにか お礼を\\n させて ください",
+   "old_en": "Yes, welcome.\\n This is a weapon shop.\\n \\n{1E}Oh! Ah, it's you!\\n \\n \\n{1E}It's me!\\n When I was in trouble in Rolook town,\\n you bought Vigor Moss from me...\\n{1E}Do you remember?\\n You helped me so much then.\\n Thanks to that, I could come home.\\n{1E}That's right.\\n Please let me\\n thank you somehow.",
+   "constraints": "max_slot=174;lines<=1",
+   "fit": {
+    "src": "174",
+    "enc_bytes": "175",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "15",
+    "pages": "5",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=174;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8460de89d2fb",
+   "class": "dialogue",
+   "jp": "店の品物を{1A}半額にしましょう\\n{1A}さあ{1A}どれでも\\n{1A}ひとつ{1A}お選びください{1B}",
+   "jp_show": "店の品物を 半額にしましょう\\n さあ どれでも\\n ひとつ お選びください",
+   "old_en": "I'll make the shop's items half price.\\n Now, please choose\\n any one you like.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "47",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e6f68e3d9bc8",
+   "class": "dialogue",
+   "jp": "はい{1A}いらっしゃい{1B}\\n{1A}うちは{1A}武器屋だよ\\n{1A}\\n{1E}お客さんも{1A}旅人だね？\\n{1A}私も{1A}旅では\\n{1A}ひどい目に{1A}会いましたよ\\n{1E}オンアダという奴に\\n{1A}旅のお金を{1A}だまし取られてね\\n{1A}誰も{1A}助けては{1A}くれないし…\\n{1E}ま{1A}こんな世の中じゃ\\n{1A}他人に{1A}かまっちゃ\\n{1A}いられん{1A}でしょうけどね\\n{1E}つい{1A}この前\\n{1A}やっとのことで\\n{1A}こうして{1A}帰れたんですよ",
+   "jp_show": "はい いらっしゃい \\n うちは 武器屋だよ\\n \\n{1E}お客さんも 旅人だね？\\n 私も 旅では\\n ひどい目に 会いましたよ\\n{1E}オンアダという奴に\\n 旅のお金を だまし取られてね\\n 誰も 助けては くれないし…\\n{1E}ま こんな世の中じゃ\\n 他人に かまっちゃ\\n いられん でしょうけどね\\n{1E}つい この前\\n やっとのことで\\n こうして 帰れたんですよ",
+   "old_en": "Yes, welcome.\\n This is a weapon shop.\\n \\n{1E}You're a traveler too, aren't you?\\n I met with a terrible time\\n on my travels too.\\n{1E}A fellow named Onada\\n swindled me out of my travel money,\\n and nobody would help me...\\n{1E}Well, in a world like this,\\n you can't expect others\\n to bother with you, I suppose.\\n{1E}Just the other day,\\n I finally managed\\n to get home like this.",
+   "constraints": "max_slot=192;lines<=1",
+   "fit": {
+    "src": "192",
+    "enc_bytes": "228",
+    "overflow_bytes": "36",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "18",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=192;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_27fff137e747",
+   "class": "dialogue",
+   "jp": "あ{1A}すいませんね\\n{1A}長話{1A}しちゃって{1B}\\n{1A}どんな{1A}ご用でしょうか？",
+   "jp_show": "あ すいませんね\\n 長話 しちゃって \\n どんな ご用でしょうか？",
+   "old_en": "Ah, sorry about that.\\n I went on and on.\\n What can I do for you?",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "39",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw022_b011_bank_016",
+ "source_batch": "b011_bank_016",
+ "scene": "bank_016",
+ "names": "モンビット族 = Monbit",
+ "fingerprint": "7c098f6b76c0662b",
+ "rows": [
+  {
+   "unit_id": "u_340c58145e2b",
+   "class": "markerless-plain",
+   "jp": "＠·14·火炎がでる",
+   "jp_show": "@[14]火炎がでる",
+   "old_en": "@[14]Casts flame",
+   "constraints": "max_slot=10",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "11",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=10"
+   }
+  },
+  {
+   "unit_id": "u_8e53a112285e",
+   "class": "markerless-plain",
+   "jp": "＠·14·火炎・雷・氷弾がでる",
+   "jp_show": "@[14]火炎・雷・氷弾がでる",
+   "old_en": "@[14]Casts fire, lightning, and ice shots",
+   "constraints": "max_slot=20",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "29",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20"
+   }
+  }
+ ]
+}

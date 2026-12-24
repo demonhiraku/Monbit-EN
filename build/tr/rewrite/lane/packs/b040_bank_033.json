@@ -1,0 +1,207 @@
+{
+ "batch_id": "b040_bank_033",
+ "scene": "bank_033",
+ "prev": [
+  {
+   "unit_id": "u_586b3afa5a0c",
+   "jp": "あなたに 助けていただいたことは\\n 一生忘れません \\n 気をつけて 旅をしてください"
+  },
+  {
+   "unit_id": "u_2978a8cf39a6",
+   "jp": "これは 私の父が その昔\\n 戦さで使った\\n @[11]です"
+  }
+ ],
+ "next": [],
+ "names": "短剣 = Dirk; ドクトリ草 = Doctor Grass (short: Doctgrass); シビレの粉 = Numb Powder (short: NumbPwd); 旅のマント = Trip Cape",
+ "rows": [
+  {
+   "unit_id": "u_3524c98e2e87",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=1",
+   "jp": "お役に立てば{1A}幸いです\\n{1A}どうぞ{1A}お持ちください{1B}\\n{1A}",
+   "jp_show": "お役に立てば 幸いです\\n どうぞ お持ちください \\n",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_e1284d6d5586",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "いつでも{1A}とりにきて下さい\\n{1A}あなたの{1A}お役に立つはずです\\n{1A}待ってますよ{1B}",
+   "jp_show": "いつでも とりにきて下さい\\n あなたの お役に立つはずです\\n 待ってますよ",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_6c779709e1d7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·10·は\\n＠·11·を\\n受け取った",
+   "jp_show": "@[10]は\\n@[11]を\\n受け取った",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_db1f62fcca11",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=26",
+   "jp": "＠·10·が\\n＠·11·を\\n＠·12·の道具袋に入れた",
+   "jp_show": "@[10]が\\n@[11]を\\n@[12]の道具袋に入れた",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_a278416ad010",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·12·は\\n＠·11·を\\n受け取った",
+   "jp_show": "@[12]は\\n@[11]を\\n受け取った",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_c9ecc52f1061",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=34",
+   "jp": "しかし{1A}＠·10·は\\n持ち物がいっぱいで\\n＠·11·をとる事ができない",
+   "jp_show": "しかし @[10]は\\n持ち物がいっぱいで\\n@[11]をとる事ができない",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_032b3f5fbb3d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは武器と防具の店だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちは武器と防具の店だよ\\n どんな用事かね？",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_5769b988f29c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=3",
+   "jp": "ほかに{1A}用事は\\n{1A}あるかね？\\n{1A}",
+   "jp_show": "ほかに 用事は\\n あるかね？\\n",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_56d07e32f01d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=3",
+   "jp": "＠·10·なら{1A}＠·11·ゴールドで\\n{1A}買うけど{1A}いいかね？\\n{1A}",
+   "jp_show": "@[10]なら @[11]ゴールドで\\n 買うけど いいかね？\\n",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_b8536aedbdba",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=38",
+   "jp": "短剣（たんけん）\\n装備すると{1A}攻撃力が\\n·11··12·ポイントあがる",
+   "jp_show": "短剣（たんけん）\\n装備すると 攻撃力が\\n[11][12]ポイントあがる",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_1e1aa0b7df9a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "旅のぼうし（たびのぼうし）\\n装備すると{1A}防御力が\\n·12·ポイントあがる",
+   "jp_show": "旅のぼうし（たびのぼうし）\\n装備すると 防御力が\\n[12]ポイントあがる",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_32d9107bdc9c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=39",
+   "jp": "旅のマント（たびのまんと）\\n装備すると{1A}すばやさが\\n·15·ポイントあがる",
+   "jp_show": "旅のマント（たびのまんと）\\n装備すると すばやさが\\n[15]ポイントあがる",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_03a527e69355",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "いらっしゃい{1B}{1A}温泉宿屋です\\n{1A}泊りは＠·10·ゴールド{1A}泊りますか？\\n{1A}",
+   "jp_show": "いらっしゃい 温泉宿屋です\\n 泊りは@[10]ゴールド 泊りますか？\\n",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_5b2877304e5e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=3",
+   "jp": "では＠·10·ゴールド\\n{1A}いただきます\\n{1A}ごゆっくり{1A}どうぞ{1B}",
+   "jp_show": "では@[10]ゴールド\\n いただきます\\n ごゆっくり どうぞ",
+   "legacy_len": 43
+  },
+  {
+   "unit_id": "u_27d5d81e0626",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=1",
+   "jp": "平和が{1A}なによりです{1B}\\n{1A}世界中が{1A}平和に戻ると\\n{1A}いいのですが…",
+   "jp_show": "平和が なによりです \\n 世界中が 平和に戻ると\\n いいのですが…",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_b85f027e2127",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=54;lines<=1",
+   "jp": "以前{1A}北の山すそを旅した時に\\n{1A}光に輝く{1A}不思議なコケを\\n{1A}見たことがありましたな{1B}",
+   "jp_show": "以前 北の山すそを旅した時に\\n 光に輝く 不思議なコケを\\n 見たことがありましたな",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_4ae6f8c9cedd",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=56",
+   "jp": "以前{1A}北の山すそを旅した時にな\\n{1A}光に輝く{1A}コケを見たことがあるが\\n{1A}あれは{1A}なんだったのか？",
+   "jp_show": "以前 北の山すそを旅した時にな\\n 光に輝く コケを見たことがあるが\\n あれは なんだったのか？",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_a5675123d55d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=59;lines<=1",
+   "jp": "しかし{1A}光の無い今となっては\\n{1A}それを{1A}また探すのも無理なこと{1B}\\n{1A}光が戻ることは{1A}無いのだろうか？",
+   "jp_show": "しかし 光の無い今となっては\\n それを また探すのも無理なこと \\n 光が戻ることは 無いのだろうか？",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_5362ecf7a77f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは道具屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちは道具屋だよ\\n どんな用事かね？",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_b8825586b51f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=61",
+   "jp": "ドクトリ草（どくとりそう）\\n体内の毒・マヒ・シビレを{1A}すべて\\n消し去ることができる{1A}便利な薬草",
+   "jp_show": "ドクトリ草（どくとりそう）\\n体内の毒・マヒ・シビレを すべて\\n消し去ることができる 便利な薬草",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_7e2c22a38688",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=58",
+   "jp": "シビレの粉（しびれのこな）\\n魔物たちを{1A}シビレさせ\\n攻撃力を下げる粉・近い敵たちに有効",
+   "jp_show": "シビレの粉（しびれのこな）\\n魔物たちを シビレさせ\\n攻撃力を下げる粉・近い敵たちに有効",
+   "legacy_len": 66
+  }
+ ]
+}

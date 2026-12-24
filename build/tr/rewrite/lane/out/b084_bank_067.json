@@ -1,0 +1,95 @@
+{
+ "batch_id": "b084_bank_067",
+ "ok": true,
+ "units": {
+  "u_9d5e007672e0": {
+   "faithful": "@M sobered up from being drunk. It seems the fake mustache was lost while drunk.",
+   "final": "@M sobered up.\\nSeems the fake mustache got lost while drunk."
+  },
+  "u_38631c1ee151": {
+   "faithful": "@M seems to have done something bad after leaving the tavern,\\nand feels a little regretful.",
+   "final": "@M seems to have done something bad after leaving the tavern,\\nand feels a little regretful."
+  },
+  "u_a1e602dd1146": {
+   "faithful": "Oh my, your ears are long, aren't they? Huh? Monbit? Then... then, that...\\n{1E}Could that girl at that shop over there be a fellow Monbit, the same as you...?",
+   "final": "Oh my, what long ears you have!\\nHuh? A Monbit?\\nThen... then, that...\\n{1E}Is that girl at that shop over there\\na Monbit too, one of your kind...?"
+  },
+  "u_22ac9fdedcea": {
+   "faithful": "Oh my, oh my, where did you come from? The journey must have been hard. This is the town of Bimaal, you know.",
+   "final": "Oh my, where did you come from?\\nThe trip must have been hard.\\nThis is the town of Bimaal."
+  },
+  "u_69f3515c46c8": {
+   "faithful": "As expected of one of the Monbit. I can tell, of course. It was you who defeated Baab, wasn't it?\\n{1E}Ho ho ho, how delightful. That Gheel must be gnashing his teeth in frustration. Even this old body is getting its spirit back.",
+   "final": "As expected of a Monbit.\\nI can tell, of course. You're the one\\nwho defeated Baab, aren't you?\\n{1E}Ho ho ho, how delightful!\\nThat Gheel must be fuming.\\nEven this old body feels young again."
+  },
+  "u_c67bf2feb209": {
+   "faithful": "You can tell just by looking. You are of the Monbit, aren't you? Your people fought well for us.\\n{1E}However... the power of Evil Emperor Gheel was far too great... Even a dragon such as that...\\n{1E}Ah, no, no, I've gone and said something pointless... When you get old, you get timid. Please take good care of your life.",
+   "final": "I can tell just by looking.\\nYou're a Monbit, aren't you?\\nYour people fought well for us.\\n{1E}But the power of Evil Emperor Gheel\\nwas far too great...\\nEven a dragon like that...\\n{1E}Ah, no, no, I've said something pointless.\\nOld age makes a man timid.\\nPlease take good care of your life."
+  },
+  "u_5c732038e43a": {
+   "faithful": "How about it? A fine mustache, isn't it? Actually, this is a fake mustache. I bought it from the mustache shop owner.",
+   "final": "How about it? A fine mustache, eh?\\nActually, this is a fake mustache.\\nI bought it from the mustache shop owner."
+  },
+  "u_aebb4c57a9af": {
+   "faithful": "Moo, moo.",
+   "final": "Moo, moo."
+  },
+  "u_0a873780ec4b": {
+   "faithful": "Mooo!",
+   "final": "Mooo!"
+  },
+  "u_62f53c9fd6af": {
+   "faithful": "Well, you see, far to the east from here there's a peninsula, and they say there are Monbit ruins there.",
+   "final": "You see, far to the east from here\\nthere's a peninsula, and they say\\nMonbit ruins are there."
+  },
+  "u_35452d7b8749": {
+   "faithful": "Honestly... our innkeeper has been holed up in the tavern again.",
+   "final": "Honestly...\\nOur innkeeper is holed up\\nin the tavern again."
+  },
+  "u_e6d7684232f4": {
+   "faithful": "They say there's a place called Tomus Village on the coast far, far to the east.",
+   "final": "They say Tomus Village is on the coast\\nfar, far to the east."
+  },
+  "u_1b4d717b9582": {
+   "faithful": "My, truly, what a really splendid mustache, sir. I thought it might be a fake mustache.",
+   "final": "My, what a truly splendid mustache, sir.\\nI thought it might be a fake one."
+  },
+  "u_edd7a784d5c3": {
+   "faithful": "Oh, welcome. What a splendid mustache you have, sir. Come, come, right this way inside.",
+   "final": "Oh, welcome!\\nWhat a splendid mustache, sir.\\nCome, come, right this way inside."
+  },
+  "u_c5e5b6fe8421": {
+   "faithful": "Oh, welcome. Oh no, you can't come in. This is a tavern. Kids, go home, go home.",
+   "final": "Oh, welcome!\\nOh no, you can't come in. This is a tavern.\\nKids, go home, go home."
+  },
+  "u_7f67b44bc67f": {
+   "faithful": "Oh, oh, sir, have you gone and gotten drunk already? Go take it easy in the back.",
+   "final": "Oh, oh, sir,\\nare you drunk already?\\nGo relax in the back."
+  },
+  "u_2014084ba1fe": {
+   "faithful": "Mustache sir, have a drink. It's [13][10] gold.",
+   "final": "Mustache sir, have a drink.\\nIt's [13][10] gold."
+  },
+  "u_5627308f0dff": {
+   "faithful": "That's what I like to hear. Right away, sir, I'll take care of you.",
+   "final": "That's what I like to hear!\\nRight away, sir, I'll take care of you."
+  },
+  "u_6e2b0156ff85": {
+   "faithful": "Here you go, [13][10] gold. Thank you as always.\\n@M drank the liquor.\\n\\n@M started feeling strange.\\n@M got drunk.",
+   "final": "Here you go, [13][10] gold. Thanks as always.\\n@M drank the liquor.\\n\\n@M started feeling strange.\\n@M got drunk."
+  },
+  "u_e16bcdb8cf4f": {
+   "faithful": "What's this, sir? You have to bring money. Please don't tease me.",
+   "final": "What's this, sir?\\nYou have to bring money.\\nPlease don't tease me."
+  },
+  "u_425500153b33": {
+   "faithful": "What's the matter, sir? Not drinking? This is a tavern. Then come again.",
+   "final": "What's the matter, sir?\\nNot drinking? This is a tavern.\\nThen come again."
+  },
+  "u_422f56c937c1": {
+   "faithful": "U, uwee... hic, hic.",
+   "final": "U, uwee... hic, hic."
+  }
+ },
+ "bad": {}
+}

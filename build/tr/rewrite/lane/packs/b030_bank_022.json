@@ -1,0 +1,72 @@
+{
+ "batch_id": "b030_bank_022",
+ "scene": "bank_022",
+ "prev": [],
+ "next": [],
+ "names": "石男のロック = Rock",
+ "rows": [
+  {
+   "unit_id": "u_d2af1811dbd8",
+   "class": "markerless-script",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠Ｍは\\n念波を使った",
+   "jp_show": "@Mは\\n念波を使った",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_3b8f0896da31",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=61;lines<=1",
+   "jp": "ぐー{1A}ピー\\n{1A}すー{1A}ピー{1A}ズズッ\\n{1A}ぐおーっ{1A}ぐおーっ{1B}\\nふしぎなことに\\nこの岩は{1A}いびきをかいて\\n眠っているようだ{1B}",
+   "jp_show": "ぐー ピー\\n すー ピー ズズッ\\n ぐおーっ ぐおーっ \\nふしぎなことに\\nこの岩は いびきをかいて\\n眠っているようだ",
+   "legacy_len": 94
+  },
+  {
+   "unit_id": "u_261fe13a57c2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠Ｍは\\n＠·11·を使った",
+   "jp_show": "@Mは\\n@[11]を使った",
+   "legacy_len": 13
+  },
+  {
+   "unit_id": "u_0ff761f4a5d5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=198",
+   "jp": "がった{1B}\\n{1A}\\n",
+   "jp_show": "がった \\n \\n",
+   "legacy_len": 7
+  },
+  {
+   "unit_id": "u_f264957d3aa5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=190;lines<=1",
+   "jp": "ふあーっ{1A}あーっ{1B}\\n{1A}よく{1A}ねちまったなあ…\\n{1A}おや？{1A}おまえさんは{1A}たしか…\\n{1E}やっぱり{1A}そうかい{1B}\\n{1A}おらだよ{1A}石男のロックだよ{1B}\\n{1A}へへー{1A}楽しく旅をしてるぜえ{1B}\\n{1E}旅すんとよ{1A}腹へっちまってや\\n{1A}うめえコケだの{1A}泥喰ってたらよ\\n{1A}前よりちっと{1A}でかくなったんさ\\n{1E}さあてと{1A}ゆっくりねたしよ\\n{1A}先へ行って{1A}みっかな\\n{1A}そんじゃよ{1A}元気でな{1B}{1B}",
+   "jp_show": "ふあーっ あーっ \\n よく ねちまったなあ…\\n おや？ おまえさんは たしか…\\n{1E}やっぱり そうかい \\n おらだよ 石男のロックだよ \\n へへー 楽しく旅をしてるぜえ \\n{1E}旅すんとよ 腹へっちまってや\\n うめえコケだの 泥喰ってたらよ\\n 前よりちっと でかくなったんさ\\n{1E}さあてと ゆっくりねたしよ\\n 先へ行って みっかな\\n そんじゃよ 元気でな",
+   "legacy_len": 209
+  },
+  {
+   "unit_id": "u_c840632a5fb4",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=14",
+   "jp": "＠·10·は\\n身がまえている{1B}",
+   "jp_show": "@[10]は\\n身がまえている",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_7b51edcb0762",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=16",
+   "jp": "＠·10·の\\n混乱が{1A}なおった",
+   "jp_show": "@[10]の\\n混乱が なおった",
+   "legacy_len": 34
+  }
+ ]
+}

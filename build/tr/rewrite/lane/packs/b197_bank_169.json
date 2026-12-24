@@ -1,0 +1,216 @@
+{
+ "batch_id": "b197_bank_169",
+ "scene": "bank_169",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_d97fe805faf1",
+   "jp": "私は 先祖代々 この城に住む者\\n 人々に 憎まれるようなことは\\n これっぽっちも ございませんわ\\n{1E}そんなことは 気にせずに\\n せっかく いらしたんですもの\\n 遊んでいって くださいな\\n{1E}あちらの部屋に\\n お食事も 用意してございます\\n 旅の話でも 聞かせてください\\n{1E}近所の村の男たちも 遊びに来て\\n すっかり ここが\\n 気に入ったようですのよ\\n{1E}さあ さあ\\n えんりょ なさらずに\\n あちらの部屋へ…"
+  },
+  {
+   "unit_id": "u_aa2857f2795c",
+   "jp": "それが証拠に おまえの父\\n 大神官は……\\n ふはは ふははははははっ"
+  }
+ ],
+ "names": "邪王バーブ = Baab; 邪王ビング = Bing; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; オーロラの鏡 = Aurora Mirror (short: Aurora); ランス = Reims; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_63a7c55b2015",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "邪帝ギール様{1B}{1A}このビングが\\n{1A}この者たちの{1A}魂をささげ\\n{1A}更なる忠誠を{1A}ちかいましょう{1B}",
+   "jp_show": "邪帝ギール様 このビングが\\n この者たちの 魂をささげ\\n 更なる忠誠を ちかいましょう",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_4836b64765f3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=24",
+   "jp": "＠·10·たちは\\nビングの{1A}言うことに\\n従った",
+   "jp_show": "@[10]たちは\\nビングの 言うことに\\n従った",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_2e3b3d7f10dc",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=58",
+   "jp": "モンビットの印の輪が\\n光り輝いた{1B}\\n{1A}\\nオースの印は{1A}みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "jp_show": "モンビットの印の輪が\\n光り輝いた \\n \\nオースの印は みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_18b14329b59d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=21",
+   "jp": "＠·10·は\\nオースの印を\\n手に入れた",
+   "jp_show": "@[10]は\\nオースの印を\\n手に入れた",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_6a47cd803232",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=34",
+   "jp": "瞬間{1A}オーロラの鏡は{1A}白く輝き\\n赤い光を\\nさえぎった",
+   "jp_show": "瞬間 オーロラの鏡は 白く輝き\\n赤い光を\\nさえぎった",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_dac9dd2aafe0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=1",
+   "jp": "ほほほ…\\n{1A}仕方のないことね\\n{1A}覚悟をして{1A}いただこうかしら{1B}",
+   "jp_show": "ほほほ…\\n 仕方のないことね\\n 覚悟をして いただこうかしら",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_4100444c2ec0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "思えば{1A}エローもレッダも\\n{1A}バーブもブールも{1A}まったく\\n{1A}男たちときたら{1A}だらしのない…",
+   "jp_show": "思えば エローもレッダも\\n バーブもブールも まったく\\n 男たちときたら だらしのない…",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_d0a351215d2f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "モンビット族の大神官だとか\\n{1A}王女だとか言っても\\n{1A}このような{1A}子供らに…ほほほ…",
+   "jp_show": "モンビット族の大神官だとか\\n 王女だとか言っても\\n このような 子供らに…ほほほ…",
+   "legacy_len": 78
+  },
+  {
+   "unit_id": "u_21525fb2da18",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "ドラゴンとて{1A}先の大神官の方が\\n{1A}よほど立派に{1A}育てていたわ\\n{1A}でも{1A}我らの敵では{1A}なかったわ",
+   "jp_show": "ドラゴンとて 先の大神官の方が\\n よほど立派に 育てていたわ\\n でも 我らの敵では なかったわ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_477ca2b7a078",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "あなたたち{1A}私が{1A}女だからって\\n{1A}やさしくすると思ってたら\\n{1A}大きなまちがいよ{1A}ほほほほほ…",
+   "jp_show": "あなたたち 私が 女だからって\\n やさしくすると思ってたら\\n 大きなまちがいよ ほほほほほ…",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_1fcf7b2f8b8a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=115",
+   "jp": "瞬間{1A}オーロラの鏡は{1A}輝きを放ち\\nビングの{1A}赤い光を\\nさえぎった{1B}\\n",
+   "jp_show": "瞬間 オーロラの鏡は 輝きを放ち\\nビングの 赤い光を\\nさえぎった \\n",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_13130a062342",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=73;lines<=1",
+   "jp": "ま…まあっ{1B}\\n{1A}それは{1A}オーロラの鏡ですね\\n{1A}\\n{1E}私は{1A}その鏡の輝きは\\n{1A}好きでは{1A}ありませんの\\n{1A}ね{1A}それを{1A}捨ててくださいな…",
+   "jp_show": "ま…まあっ \\n それは オーロラの鏡ですね\\n \\n{1E}私は その鏡の輝きは\\n 好きでは ありませんの\\n ね それを 捨ててくださいな…",
+   "legacy_len": 96
+  },
+  {
+   "unit_id": "u_20a6dcb5b6cd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=37",
+   "jp": "ビングは{1A}その瞳から\\n赤い光を放つと\\n＠·10·たちの目を{1A}射た",
+   "jp_show": "ビングは その瞳から\\n赤い光を放つと\\n@[10]たちの目を 射た",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_01d30da4a696",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=130",
+   "jp": "瞬間{1A}オーロラの鏡は{1A}白く輝き\\nビングの{1A}赤い光を\\nさえぎった{1B}\\n",
+   "jp_show": "瞬間 オーロラの鏡は 白く輝き\\nビングの 赤い光を\\nさえぎった \\n",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_84f43044cb92",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=89;lines<=1",
+   "jp": "う{1A}ううう…{1A}そ{1A}そうなの…\\n{1A}どうも{1A}私の言うことは\\n{1A}聞いて{1A}もらえないようね\\n{1E}仕方ないわね{1A}旅の方…\\n{1A}いいえ\\n{1A}モンビット族の{1A}生き残りさん{1B}",
+   "jp_show": "う ううう… そ そうなの…\\n どうも 私の言うことは\\n 聞いて もらえないようね\\n{1E}仕方ないわね 旅の方…\\n いいえ\\n モンビット族の 生き残りさん",
+   "legacy_len": 124
+  },
+  {
+   "unit_id": "u_952f6675b2c6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=1",
+   "jp": "その通りよ{1A}私が{1A}邪王ビング{1B}\\n{1A}ギールさまに{1A}さからおうなんて\\n{1A}おバカさんね{1A}あなたたち",
+   "jp_show": "その通りよ 私が 邪王ビング \\n ギールさまに さからおうなんて\\n おバカさんね あなたたち",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_65bc81e9fc15",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=1",
+   "jp": "ランスの村の男たちは{1A}りこうよ\\n{1A}あなたたちのように\\n{1A}命を落すまねは{1A}しなかったわ{1B}",
+   "jp_show": "ランスの村の男たちは りこうよ\\n あなたたちのように\\n 命を落すまねは しなかったわ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_f961df688426",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "もう一度{1A}聞きます\\n{1A}オーロラの鏡を捨て\\n{1A}私の部下として{1A}働きなさい{1B}",
+   "jp_show": "もう一度 聞きます\\n オーロラの鏡を捨て\\n 私の部下として 働きなさい",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_0670de4e43f2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=39",
+   "jp": "ビングは{1A}その瞳から\\n赤い光を放つと\\n＠·10·たちの目を{1A}射ぬいた",
+   "jp_show": "ビングは その瞳から\\n赤い光を放つと\\n@[10]たちの目を 射ぬいた",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_a87abeb4dc82",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "まあ{1A}よく来られました{1A}旅の方\\n{1A}私が{1A}城の主ビングですわ\\n{1A}",
+   "jp_show": "まあ よく来られました 旅の方\\n 私が 城の主ビングですわ\\n",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_aba7f9d5b996",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "えっ{1B}？{1A}私が…{1A}邪王{1B}？\\n{1A}あら{1A}どこでそのような\\n{1A}根も葉もない{1A}うわさを…ほほ",
+   "jp_show": "えっ ？ 私が… 邪王 ？\\n あら どこでそのような\\n 根も葉もない うわさを…ほほ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_5a340fe4758d",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=1",
+   "jp": "ほ",
+   "jp_show": "ほ",
+   "legacy_len": 1
+  }
+ ]
+}

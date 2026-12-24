@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw039_b025_bank_019",
+ "source_batch": "b025_bank_019",
+ "scene": "bank_019",
+ "names": "(none)",
+ "fingerprint": "613edc24f8be5f96",
+ "rows": [
+  {
+   "unit_id": "u_0790b1a48994",
+   "class": "markerless-plain",
+   "jp": "＠·11·に\\n光の壁が現われた",
+   "jp_show": "@[11]に\\n光の壁が現われた",
+   "old_en": "A wall of light \\nappeared on @[11].",
+   "constraints": "max_slot=17",
+   "fit": {
+    "src": "17",
+    "enc_bytes": "21",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=17"
+   }
+  },
+  {
+   "unit_id": "u_0ce390175026",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n動きはじめた",
+   "jp_show": "@[10]は\\n動きはじめた",
+   "old_en": "@[10] \\nstarted to move.",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "15",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  }
+ ]
+}

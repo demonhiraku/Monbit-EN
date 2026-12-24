@@ -1,0 +1,146 @@
+1	Lord @M! Will you solidify the lava above?	OK
+2	Lord @M! Will you solidify the lava below?	OK
+3	Lord @M! Will you solidify the lava on the right?	OK
+4	Lord @M! Will you solidify the lava on the left?	OK
+5	@[10] used @[11]!	OK
+6	Is [12][10]?<8885?> Di[17] wa	WRONG	high	Our English removes the word 'Di' (ヂ) and changes the sentence structure from a question about 'Di[17]' to a statement about '[17]'.	Is [12][10]? Di[17] is
+7	@[10] is being sealed from attacking!	OK
+8	Oryoryo! @M-dono, you have come to visit me often. I am healthy just as I am.	MISSING	low	Our English changes 'often' (よく) to a general greeting ('How good of you'). The reference implies a repeated action, while our English treats it as a single instance.	
+9	Is that so... that is a worrying thing. It was dozens of years ago or so, but the Great Priest came to fetch the Drashin Herb...	OK
+10	Then I shall tell you! The place of pure water where only one Drashin Herb remains in Sealand.	WRONG	high	Our English says the herb is at 'the one remaining pure water' (implying there is only one pure water left), whereas the Japanese says it is the 'place of pure water where only one Drashin Herb remains' (implying there might be many pure water places, but only one herb).	Then I shall tell you. The place of pure water in Sealand where only one Drashin Herb remains.
+11	@M, what! At this rate, the water of the entire world will be polluted. The pond of this island too...	OK
+12	@M, please! Heal the dragon as soon as possible and with that power, bring peace to the world!	OK
+13	Yeah yeah yeah, one thing, yeah! That Evil King Baab has fallen and the water has returned to being clean... but...	OK
+14	This is the entrance to the mine. If you like, you should try entering!	OK
+15	The gatekeeper uncle, you see, said he has some business and has gone somewhere!	OK
+16	Iron Helmet Equipping it Defense power [11][12] points go up	OK
+17	@[10] used the Magnet Stone!	OK
+18	@[10] used the Magnet Stone.	OK
+19	Tomohon spoke to me!	WRONG	high	Our English uses 'them' instead of 'me' (私/implicit).	Tomohon spoke to you!
+20	@[10]! I understand your feelings, but we cannot dally!	OK
+21	No, please do that, customer... The Magnet Stone for [15][10][10] gold!	NAME	low	Our English uses 'traveler' instead of 'customer'.	No, come on, please, customer... The Magnet Stone for [15][10][10] gold.
+22	This is the west side of Sealand! Be careful as you travel, traveler!	WRONG	high	Our English uses 'customer' instead of 'traveler'.	This is the west side of Sealand. Travel carefully, traveler.
+23	Yes, customer, welcome! The price is [11][10] gold! Will you ride?	OK
+24	Ah, is that so? Well then, please come again when you want to ride!	OK
+25	Oh my, your ears are long! Eh!? Monbit! Then... then that... that girl in the shop over there, is she also a fellow Monbit of the same kind as you...?	OK
+26	Moa moa	OK
+27	Nmooo!	OK
+28	Good grief... when it comes to our inn, they are hanging around the tavern again!	OK
+29	No, really, truly, it is a very magnificent beard, sir. I thought it was a fake beard!	WRONG	high	Our English uses 'mustache' instead of 'beard' (ヒゲ). The reference includes 'No, really, truly' while our English uses 'My'.	My, what a truly splendid beard, sir. I thought it might be a fake one.
+30	Oh my, oh my, master, have you already gotten drunk? Come and relax in the back.	OK
+31	Mr. Beard, go drink. It is [13][10] gold!	NAME	high	Our English uses 'Mustache sir' instead of 'Mr. Beard'.	Mr. Beard, have a drink. It's [13][10] gold.
+32	Why, if you're going to be the husband, you have to bring money, you know! Please give me a show!	WRONG	high	Our English changes 'Why' to 'What's this'. It changes 'if you're going to be the husband' to 'sir'. It changes 'give me a show' (hiyakashi) to 'don't tease me'. The reference translation of 'hiyakashi' as 'give me a show' is likely a mistranslation of the Japanese context; 'hiyakashi' usually refers to a mock ceremony or a show of status, but our English 'don't tease me' captures a different sentiment entirely.	If you're the husband, you've got to bring money! Give me a show!
+33	Uu ueeh hic hic!	OK
+34	Yo, yo, big sister! I love you! Sora, you're out, you're out!	WRONG	high	Our English changes 'big sister' to 'missy'. It changes 'you're out' (referring to a game/elimination) to 'dance, dance'. The Japanese 'おどれ' (odore) is a command to dance, but the reference 'you're out' suggests a game context (like tag or hide and seek) where 'おどれ' might be a misinterpretation or a very specific local dialect/slang for 'you're out'. However, 'おどれ' literally means 'dance'.	Hey, hey, big sister! I love you! Dance, dance!
+35	Ge gebo gege! Ueeh, it feels disgusting! Gegege gerro ugeh!	OK
+36	Well, it seems like you are quite drunk, customer. Are you okay? @M felt sick! My head started spinning! Kyaa! Customer! Are you okay! Customer! Customer! Custome... @M has lost consciousness!	OK
+37	Yes, young man, I'll put it on you! Whew! Handsome man! It suits you! You look quite adult!	MISSING	high	Our English changes 'young man' to 'kid'. It changes 'Handsome man!' to 'It suits a hunk' (changing a compliment into a statement about the item). It removes 'You look quite adult!' entirely.	Yes, kid, I'll put it on. Whew! You're a hunk! It suits you! You look pretty grown up!
+38	If you have business again, don't come!	WRONG	high	The Japanese and reference are negative commands ('don't come'), while our English is a positive invitation ('Come back').	Don't come back if you need anything.
+39	No, you young one! If you don't have [11][10][10] gold, don't come back again with money.	WRONG	high	The reference says 'don't come back again with money' (implying they shouldn't return if they don't have it, or a confusing double negative), but the Japanese says 'don't come back again' if they don't have the gold. Our English changes the instruction from a prohibition ('don't come back') to a command ('come back').	No good, kid. No [11][10][10] gold? Don't come back.
+40	You mean the girl with the long ears, right? Yes, I think I saw her in Tomus's village!	OK
+41	I am Amy the bunny girl! Because this is my house, please rest assured. Why did you do such a thing?	OK
+42	I am practicing dancing. Therefore, I think I am at home. Come over to play anytime!	OK
+43	Equipping the Steel Axe increases attack power by [14][17] points.	OK
+44	I am called Azes. I am one who is praying for the good fortune of @M-dono at the ruins' altar.	OK
+45	Then, are you prepared... Come forth! My clone, Shadow! !	OK
+46	Ugh, wait a moment. Not like this, @M-dono! @M has stopped the attack!	OK
+47	The power to wield my Shadow, I shall convey it to you now!	OK
+48	Now, with this, you have acquired the aura as a Shadow user.	OK
+49	Please, in this upcoming battle, please make use of the Shadow. I also...	OK
+50	By all means, the treasure is yours! Raise a splendid dragon and further increase its power!	WRONG	high	Our English changes 'the treasure is yours' to 'stay on your guard'. It also changes 'increase its power' (referring to the dragon) to 'grow even stronger' (implying the player).	The treasure is yours! Raise a fine dragon and increase its power!
+51	This land is a festival where the Monbit people have prayed for the peace of the world since ancient times.	OK
+52	I shall continue to pray for your good fortune and for peace to come to the world as soon as possible.	OK
+53	Come! Go forth! Great Priest! Everyone is waiting for you. The one who can restore peace to the world is...	WRONG	high	Our English adds 'Only you' to the final sentence, which is not explicitly in the Japanese (the Japanese ends with 'The one who can restore peace to the world is...'). The Japanese is a fragment leading into a name or title, while our English completes the thought as a statement of exclusivity.	Now go, Great Priest! Everyone awaits you. The one who can restore peace to the world is...
+54	Peace is an irreplaceable thing. Please, no matter what, please restore a peaceful world with your hands!	MISSING	low	Our English omits 'no matter what' (どうか必ず).	Peace is irreplaceable. No matter what, restore a peaceful world with your own hands.
+55	@M's HP was restored.	OK
+56	@[10]'s HP was restored.	OK
+57	@D's HP has been restored.	OK
+58	@[11] was blocked from attacking!	OK
+59	Hi! This is Tomus's village! It is a village of us Rosil. We live in a shell house!	OK
+60	You too heard while traveling, right? That this sea has become completely dirty and has become a sea of death... We are a fishing village, so there is no way to be in such trouble. It is likely the doing of Evil King Baab... But we have no power to do anything with Baab, and we cannot return the Stone Idol of the guardian deity either, this situation...	WRONG	high	Our English changes 'We've never been in such trouble' (implying a first-time occurrence) from the Japanese 'こんなに 困っちまうこたあねえ' (implying 'there is no way/it's impossible to be in this much trouble'). Our English also adds 'not us' at the end, which is a stylistic interpretation of 'うちらには できねえこんだ'.	We're a fishing village. We can't handle this much trouble. It seems to be Evil King Baab's doing... We have no power to deal with Baab, and we can't even return the guardian Stone Idol... this situation...
+61	I end up thinking that maybe the Monbit tribe and dragons are actually living!	OK
+62	Oh, is that so? Next time you can take it back, come and get the pot!	OK
+63	A boy of travel spoke to me!	WRONG	high	Our English changes the perspective from 'me' (the player's character) to 'you' (the player).	A traveling boy spoke to you!
+64	In each country, there is a Stone Idol of the god, and they are protecting our world. Also, if the Stone Idol is stolen, it would be an apology to @M-dono. We will continue to protect it together!	WRONG	high	Our English changes 'it would be an apology to @M-dono' (implying a sense of shame/debt) to 'I couldn't face @M'. It also changes 'We will continue to protect it together' to 'If one were taken again', which turns a future resolution into a hypothetical condition. The Japanese says 'everyone' (みんなで) will protect it, which is missing from our English.	Each land has a Stone Idol guarding our world. If stolen, I'd be ashamed before @M. We must protect them together!
+65	The Stone Idol of Sealand, may the polluted water become pure, and may the sea of death shine blue! Now, please go outside and see! By the courage and power of Lord @M, this world that is now being reborn!	MISSING	high	Our English changes 'may the polluted water become pure' (a wish/prayer) to 'will be made pure' (a statement of fact). It also omits the final sentence regarding the world being reborn by the courage and power of Lord @M.	The Stone Idol of Sealand: may the fouled water be purified and the Sea of Death shine blue! Now, go outside and see! By Lord @M's courage and power, this world is reborn!
+66	In order to save the people of Porossa's town, it is to use the Shadow's ability that you possess!	MISSING	low	Our English omits 'town' (町).	To save the people of Porossa's town, you must use the Shadow's power.
+67	Oh, you [the power] of the Shadow! However, if you are going ahead, it is better to take your companions... Please search for [them] in the nearby village. After all, ahead there is a terrible monster.	OK
+68	Azes-dono and the companions are searching for it. And Porossa's town... the Stone Idol... please!	WRONG	high	Our English changes 'searching for' to 'save'. The Japanese 'さがす' (sagasu) means 'search for' or 'look for', not 'save'.	Find Azes and companions. Then Porossa's town... the Stone Idol... please!
+69	Did you know? I heard that a new shop called a dishwashing shop opened in this town!	WRONG	high	Our English uses 'the cleaning shop' instead of 'a dishwashing shop'.	Did you know? A new dishwashing shop just opened in town!
+70	I, you see, have heard about it in legends. Dragons are Monbit.	OK
+71	Ah, I understood! To be made into a shadow, I won't believe it!	OK
+72	It is said that Alma's village is on the seaside, if you go out from the shrine and go east for a long time!	WRONG	high	Our English says 'west' while the Japanese says 'east' (東). Our English says 'shore' while the Japanese says 'seaside' (海辺).	Leave the shrine and go far east; Alma's village is on the coast.
+73	But be careful! Because they say the Black Forest where Brakeel is in has become a maze!	OK
+74	How should I say it... I have no words of thanks! The people were saved.	OK
+75	Please, please be careful of Baab.	OK
+76	Dishwashing is anything [11][10] gold, customer! What shall I wash?	OK
+77	So big. You used it again! Thank you!	WRONG	high	The reference says 'You used it again' (past tense/action), while our English says 'Come use us again' (future request/invitation). The reference implies the user already did something, while our English asks them to do it in the future. 'Thank you kindly' adds a polite tone not explicitly in the reference.	So big. Use us again! Thanks!
+78	I am very sorry, but because those items are paper, they cannot be washed.	WRONG	high	Our English says 'we can wash it' while the Japanese and reference say 'cannot be washed' (opposite meaning). Our English also uses 'item' (singular) while the Japanese uses '品物' (plural/general items).	Sorry, but those are paper, so you can't wash them.
+79	I am very sorry, because items made of mud will break, they cannot be washed.	WRONG	high	Our English says 'we can wash them' while the Japanese and reference say they 'cannot be washed' (あらえまへん).	I'm terribly sorry. Items made of mud will break, so they can't be washed.
+80	I am very sorry, that much fine sand cannot be washed.	OK
+81	Excuse me, customer. You must not touch the cursed items.	WRONG	high	Our English changes the meaning from a prohibition ('must not') to a personal preference ('I don't want to').	Sorry, customer. Don't touch the cursed items.
+82	@[11] Big? Well, I'll go wash it quickly, so wait there!	OK
+83	Customer, no matter what, you have to have money, it won't do. Come again!	OK
+84	To my surprise, when @[11] was washed, it was actually @[12].	OK
+85	Quo Quon! Quo...	OK
+86	Is that so! You came to hear about the secret path from the Elder, didn't you? Then please come with me. I will tell you the secret path that goes to the island where Evil King Baab is!	OK
+87	Steel Shield When equipped Defense power increases by [13][15] points	OK
+88	It is a great disaster @M-sama! Quickly, quickly, please save the Princess! Hurry!	OK
+89	Please protect Princess @Q! Do not push yourself at all!	WRONG	high	Our English changes the subject of the second sentence from the speaker (the person being addressed) to the Princess. The Japanese '無理はされますな' is a polite way of telling the listener not to overexert themselves, whereas our English tells the listener not to let the Princess be reckless.	Please protect Princess @Q. Don't overdo it!
+90	Grandmother, please do not worry. I will surely return! Now, let's go!	WRONG	low	Our English adds 'either' to the first sentence, which is not in the Japanese. The Japanese 'も' (mo) is attached to 'おばあちゃん' (Grandmother), implying 'Grandmother too' (as in, 'You too, Grandmother'), whereas 'either' usually implies 'me too' or 'neither'.	Granny, don't worry. I'll surely come back. Now, let's go.
+91	Kyaa! Wh-what is it? Help me, Lord @M! Help me, hel...p...	MISSING	low	Our English uses 'this' instead of 'it'. Our English omits 'Lord'.	Eek! Wh-what is it?! Help me, Lord @M! Help me, hel...p...
+92	My husband was a warrior... but by Gheel's subordinates, the evil ones... Ah... how terrible... If I were a man, I would surely have taken revenge... Ah, it is so frustrating!	WRONG	high	Our English uses 'average him' instead of 'taken revenge'. The Japanese 'かたきをうつのに' means to take revenge/avenge, whereas 'average' is a mistranslation.	I'd surely have taken revenge...
+93	If you are intending to travel even to the extent of crossing the sea, I won't say anything bad!	WRONG	low	Our English changes 'I won't say anything bad' to 'I won't stop you'. The Japanese implies a lack of verbal disapproval/scolding rather than a physical or literal prohibition.	If you're really set on traveling across the sea, I won't say a word against it!
+94	@[12] obtained @[11]!	OK
+95	Hey, you! Who are you! !	OK
+96	Help me! I am the village's hero! I have been captured by an evil person named Gozamic!	OK
+97	@S used @[11]	OK
+98	Thanks! Now, let's go defeat the evil ones!	OK
+99	The hero's grandmother joined the companions!	OK
+100	I came to take back the Holy Fire Lamp, but it seems to be up there.	OK
+101	@[10] threw mud!	OK
+102	I was waiting because I thought you all would come here.	OK
+103	Do you know? This castle is the ice castle of the Evil King Buul, who turned the continent into a world of ice!	WRONG	high	Our English uses 'who' to refer to the castle instead of Buul. The reference correctly attributes the action to Buul.	Did you know? This is the ice castle of Evil King Buul, who turned the continent to ice!
+104	Onada joined the travel companions!	OK
+105	Oh! The Holy Fire Lamp...! How is it that it is said you defeated the rumored Gozamic!?	OK
+106	This is amazing!! A reliable person has come. Now, please pass through!	OK
+107	Good day! Please come to Tara's village anytime.	OK
+108	What! You all... the Evil King Buul...!	OK
+109	Please help me! An evil one is...	OK
+110	Thank you very much! Thank you very much! I am a person named Jinta of the blacksmith. I was being coerced by the evil ones to make weapons. I was saved at a dangerous moment! Please, let me give a reward for this Jinta! I am sorry, but please wait just a moment like that!	OK
+111	This is the @[11] that I made.	OK
+112	It is a thanks for the help you gave me. Will you receive it?	WRONG	high	Our English changes 'help' to 'saving me'.	This is a thanks for your help. Will you accept it?
+113	Ugh! I-Is that so... Would you please like it?	WRONG	high	The reference asks a question ('Would you please like it?'), while our English makes a statement ('You don't like it?'). The Japanese 'いただけませんか' is a polite request/question asking for permission or favor (e.g., 'Won't you please accept/like it?'), which our English interprets as a negative confirmation.	Ugh. I-is that so... Won't you like it?
+114	Thank you very much!	OK
+115	U-Uwaa! S-Someone! Someone help me!	OK
+116	This is my savior! I have been waiting for you!	OK
+117	This is the @[11] that I made. Please receive it!	OK
+118	@[10] used a psychic wave! However... the stone tablet is chipped. It is not possible to read the characters.	OK
+119	Gigi Wagash Monbit-sama was caught. Oh! You are receiving a wound.	WRONG	high	Our English changes 'was caught' to 'welcome'. It also adds the adverb 'badly' to the wound description.	Gigi. Lord Monbit was caught. Oh, you're wounded.
+120	Mow, Monbit-sama is not one who should come... I have committed a rudeness. Gigi.	WRONG	high	Our English changes 'not one who should come' (implying he shouldn't be here/is forbidden) to 'has passed on' (implying he is dead). The reference implies a social taboo or restriction, while our English implies a death.	Lord Monbit shouldn't be here... My apologies. Gigi.
+121	Is it not @[10]-san? I was waiting.	OK
+122	I am staying quietly under the perennial snow, so please come to play.	OK
+123	Kupi! @[10]さん, you came well. As for me, look! I am doing well. @[10]さん, please travel healthily too! As for me, I will pray so that it becomes a peaceful world!	OK
+124	Kupi! Wh- what are you! Do you know that you are a terrifying Ape? Kpipipipi, you have good guts not to be scared looking at the next room! Shall I blow you away! !	OK
+125	I am very sorry. As an apology, I will give you the cloak stolen from Elpa's village. Ah, no... that... I'm sorry! I will no longer commit theft or crimes! Yes, as you see, I swear!! Actually, I am in trouble because I am being bullied by evil people. Knowing that Monbit-san has come gives me a hundred times the courage! Please, punish those evil people for me!	WRONG	low	Our English says 'I heard the Monbit had come' (past tense/completed action), whereas the Japanese 'いらしたと 知ったら' implies 'Knowing that Monbit-san has come' (the current state of his arrival). Our English also says 'the Monbit' instead of 'Monbit-san'.	Knowing you're here gives me a hundred times the courage!
+126	Now, please. I will return this cloak. Please take it.	OK
+127	However, @[10] is full of items and cannot receive @[11].	OK
+128	I will keep this cloak safely, so please come back again!	OK
+129	I won't do anything bad. To be honest, I am a weak-willed Ape. I am living quietly under the snow for ten thousand years, so please come and play with me!	OK
+130	You are the only one I can rely on, okay! I beg of you! Well then... ta-ta... ouch ouch ouch...	OK
+131	Yo! As I thought, it's you!	OK
+132	Yo! Sorry for surprising you, cute young lady!	OK
+133	Yo! I was waiting!	OK
+134	@S applied Soft Powder to Rock's foot! Then, the rock of that part became soft and the thorn fell off with a pop.	OK
+135	What, the thorn was a rusted spear! Phew! It feels good. You saved me. Oh, well, then it is my turn to be useful! You guys want to go to Ausland, right? Then I will move the giant rock that blocks this tunnel! That thing was probably placed there by an evil person to get in the way!	OK
+136	Will be done!	WRONG	high	Our English completely replaces the meaning of the Japanese. The Japanese is a verb ending indicating a future action ('can be done' or 'will be done'), while our English is a prepositional phrase ('from here').	Will be done!
+137	You certainly didn't tremble at my nightmare sorcery!	OK
+138	Baf Bafu! You really didn't get scared of my nightmare sorcery! It was I who made the humans see nightmares or not see dreams! The townspeople also had this Bakun-sama locked inside the Trapped Jar! If you want to save them, you must defeat this me... oh, this Icebak-sama! Bafufufufu... I'll warn you, this is not a dream! It's not a dream, but it will show you a nightmare even worse than a nightmare!	WRONG	high	The reference says 'didn't get scared' (negative), while our English says 'always flinched' (positive). The reference says 'not see dreams', our English says 'took their dreams away'. The reference says 'had this Bakun-sama locked', our English says 'I, great Bakun, locked'.	Bafu, bafuu! You didn't flinch at my nightmare curse, did you? I'm the one who gave humans nightmares and took their dreams away! I, great Bakun, locked the townsfolk in the Trapped Jar! Want to save them? Then beat me... oops, great Icebak! Bafufufufu... One warning: this is no dream! No dream, but I'll show you a nightmare worse than any nightmare!
+139	Learned @[11]'s magic!	OK
+140	The power of the Great Priest's Sword is truly tremendous, and I hear that it cuts through evil.	OK
+141	Oh! The object you are holding is... without a doubt, the Stone Idol of the guardian deity!! How grateful a thing it is!	OK
+142	What a find, @[11].	OK
+143	But [he/she/it] was taken away by a monster. Where [he/she/it] is... if [he/she/it] is safe, that would be good...	OK
+144	Napple Bomb: When thrown at an enemy, it bursts and deals damage.	OK
+145	Muon! It is okay to be surprised.	OK
+146	Did you think that I eat people? That is the people's rumor. Muo Muon! I know you. You saved my child, didn't you?	OK

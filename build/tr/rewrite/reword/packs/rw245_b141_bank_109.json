@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw245_b141_bank_109",
+ "source_batch": "b141_bank_109",
+ "scene": "bank_109",
+ "names": "オースランド = Ausland; 邪王ブール = Buul; 邪帝ギール = Gheel; セイドン = Seidon; マランゼ = Maranze; 邪王 = Evil King; モンビット族 = Monbit",
+ "fingerprint": "f01ef9a6a972613b",
+ "rows": [
+  {
+   "unit_id": "u_e1c6f0158ac5",
+   "class": "dialogue",
+   "jp": "孫娘の家まで\\n{1A}送ってくれて{1A}ありがとうよ\\n{1A}この恩は{1A}忘れはせんよ{1B}",
+   "jp_show": "孫娘の家まで\\n 送ってくれて ありがとうよ\\n この恩は 忘れはせんよ",
+   "old_en": "Thank you for seeing me\\n all the way to my granddaughter's house.\\n I will never forget this kindness.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "67",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f16d37201084",
+   "class": "dialogue",
+   "jp": "うひゃひゃ{1B}\\n{1A}助かったぞい\\n{1A}ありがとうよ{1B}\\n{1E}会いたかった\\n{1A}孫娘に会えて\\n{1A}あちしは{1A}とてもうれしいぞい{1B}",
+   "jp_show": "うひゃひゃ \\n 助かったぞい\\n ありがとうよ \\n{1E}会いたかった\\n 孫娘に会えて\\n あちしは とてもうれしいぞい",
+   "old_en": "Hee hee hee.\\n I'm saved.\\n Thank you.\\n{1E}I got to see the granddaughter\\n I wanted to see,\\n and I am so very happy.",
+   "constraints": "max_slot=61;lines<=1",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "71",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5396d2dd5229",
+   "class": "dialogue",
+   "jp": "しっかし{1A}旅は疲れたわい\\n{1A}どじゃ{1A}肩をもんでくれんかの？\\n{1A}",
+   "jp_show": "しっかし 旅は疲れたわい\\n どじゃ 肩をもんでくれんかの？\\n",
+   "old_en": "Still, travel is tiring.\\n So, would you rub my shoulders for me?",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "45",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2a96307a2615",
+   "class": "dialogue",
+   "jp": "うひゃひゃ{1B}{1A}冗談じゃよ\\n{1A}あんたは{1A}ほんとに\\n{1A}えー人だぞい",
+   "jp_show": "うひゃひゃ 冗談じゃよ\\n あんたは ほんとに\\n えー人だぞい",
+   "old_en": "Hee hee hee, I'm only joking.\\n You really are\\n a good person.",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "40",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_7067c0c01b27",
+   "class": "dialogue",
+   "jp": "あちしは\\n{1A}死ぬまで\\n{1A}あんた方のことは{1A}忘れんよ{1B}",
+   "jp_show": "あちしは\\n 死ぬまで\\n あんた方のことは 忘れんよ",
+   "old_en": "Until the day I die,\\n I will never forget\\n you folks.",
+   "constraints": "max_slot=29;lines<=1",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "34",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d428e6ebf614",
+   "class": "dialogue",
+   "jp": "うひゃひゃ{1B}{1A}冗談じゃよ\\n{1A}そんでも{1A}思ったよりは\\n{1A}やさしく{1A}ないんじゃね\\n{1E}なんにしても\\n{1A}あちしは{1A}死ぬまで\\n{1A}あんた方のことは{1A}忘れんよ{1B}",
+   "jp_show": "うひゃひゃ 冗談じゃよ\\n そんでも 思ったよりは\\n やさしく ないんじゃね\\n{1E}なんにしても\\n あちしは 死ぬまで\\n あんた方のことは 忘れんよ",
+   "old_en": "Hee hee hee, I'm only joking.\\n Still, you're not as gentle\\n as I thought, are you?\\n{1E}In any case, until the day I die,\\n I will never forget\\n you folks.",
+   "constraints": "max_slot=79;lines<=1",
+   "fit": {
+    "src": "79",
+    "enc_bytes": "100",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=79;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_172473ad39d8",
+   "class": "dialogue",
+   "jp": "村を{1A}助けてくれた\\n{1A}あの{1A}セイドンの親子は\\n{1A}元気かしらね",
+   "jp_show": "村を 助けてくれた\\n あの セイドンの親子は\\n 元気かしらね",
+   "old_en": "I wonder if that Seidon\\n and his child, who saved the village,\\n are doing well.",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "50",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6e98485de0b0",
+   "class": "record",
+   "jp": "さしい{1A}動物だったのね{1B}",
+   "jp_show": "さしい 動物だったのね",
+   "old_en": "a gentle animal, wasn't he?",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "18",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  }
+ ]
+}

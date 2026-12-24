@@ -1,0 +1,225 @@
+{
+ "batch_id": "b007_bank_016",
+ "scene": "bank_016",
+ "prev": [
+  {
+   "unit_id": "u_cc736a37a0b6",
+   "jp": "〈@[10]〉 消費ＭＰ @[11]\\n敵の攻撃から 仲間全員を守る\\n見えない壁を 作り出す魔法"
+  },
+  {
+   "unit_id": "u_a810dbb5c3b4",
+   "jp": "〈@[10]〉 消費ＭＰ @[11]\\n魔法を使う敵たちの持つ 魔力を\\nすべて 封じてしまう魔法"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_29d98f03d98e",
+   "jp": "〈@[10]〉 消費ＭＰ @[11]\\n効力の続く間は 旅の途中にいる\\n敵たちを 出にくくさせる魔法"
+  },
+  {
+   "unit_id": "u_f6a692969375",
+   "jp": "ダメージを与える"
+  }
+ ],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_5840e05a1637",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=64",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·匹を{1A}確実に倒せる必殺の魔法\\nしかし{1A}効かない敵もいるらしい",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]匹を 確実に倒せる必殺の魔法\\nしかし 効かない敵もいるらしい",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_7c9a7f6705ff",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=61",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n戦いから{1A}確実に退却できる魔法\\nしかし{1A}効かない敵もいるらしい",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n戦いから 確実に退却できる魔法\\nしかし 効かない敵もいるらしい",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_e45910da863d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=57",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n戦いの間{1A}仲間全員の防御力を\\n·12·倍に高める魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n戦いの間 仲間全員の防御力を\\n[12]倍に高める魔法",
+   "legacy_len": 86
+  },
+  {
+   "unit_id": "u_6c522fab2187",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n全敵に{1A}·11··11··10·ポイント前後の\\n＠·12·大気爆発の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n全敵に [11][11][10]ポイント前後の\\n@[12]大気爆発の魔法",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_5b96e9651a93",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=56",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n全敵に{1A}·11··16··10·ポイント前後の\\n＠·12·大気爆発の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n全敵に [11][16][10]ポイント前後の\\n@[12]大気爆発の魔法",
+   "legacy_len": 69
+  },
+  {
+   "unit_id": "u_06384cbd3534",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=52",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵の目をくらませ{1A}攻撃に\\nミスを{1A}生じさせる魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵の目をくらませ 攻撃に\\nミスを 生じさせる魔法",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_44b477589be5",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=55",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·匹に{1A}·13··10··10·ポイント前後の\\n＠·12·火炎弾の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]匹に [13][10][10]ポイント前後の\\n@[12]火炎弾の魔法",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_90cd093288f0",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=55",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·匹に{1A}·13··16··10·ポイント前後の\\n＠·12·火炎弾の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]匹に [13][16][10]ポイント前後の\\n@[12]火炎弾の魔法",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_098ce02ef789",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=55",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵·11·匹に{1A}·14··10··10·ポイント前後の\\n＠·12·火炎弾の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵[11]匹に [14][10][10]ポイント前後の\\n@[12]火炎弾の魔法",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_e17fd99f5a0e",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=52",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n全敵に{1A}·11··10··10·ポイント前後の\\n＠·12·火炎の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n全敵に [11][10][10]ポイント前後の\\n@[12]火炎の魔法",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_47d0dca06a08",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=52",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n全敵に{1A}·11··13··15·ポイント前後の\\n＠·12·火炎の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n全敵に [11][13][15]ポイント前後の\\n@[12]火炎の魔法",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_c0926acad940",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=52",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n全敵に{1A}·11··18··10·ポイント前後の\\n＠·12·火炎の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n全敵に [11][18][10]ポイント前後の\\n@[12]火炎の魔法",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_7451b8f44675",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=57",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n遠くの敵たちに{1A}·18··10·ポイント前後の\\n＠·12·超音波の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n遠くの敵たちに [18][10]ポイント前後の\\n@[12]超音波の魔法",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_8195c9548bcc",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=66",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵を眠らせてしまい{1A}効力の続く間は\\nすべての行動を{1A}封じてしまう魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵を眠らせてしまい 効力の続く間は\\nすべての行動を 封じてしまう魔法",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_1017a1ddef37",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=60",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵たちの間に{1A}混乱を生じさせ\\n同士討ちを{1A}ひき起こす魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵たちの間に 混乱を生じさせ\\n同士討ちを ひき起こす魔法",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_3f26be4d4cee",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=68",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n大地に地割れを起こし近くの敵たちを\\n地中深く{1A}封じ込めてしまう魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n大地に地割れを起こし近くの敵たちを\\n地中深く 封じ込めてしまう魔法",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_f827c21587b7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=54",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵全員に{1A}·11··13··15·ポイント前後の\\n＠·12·落雷の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵全員に [11][13][15]ポイント前後の\\n@[12]落雷の魔法",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_680ebabcb654",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=54",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵全員に{1A}·11··16··15·ポイント前後の\\n＠·12·落雷の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵全員に [11][16][15]ポイント前後の\\n@[12]落雷の魔法",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_653cba4bb82b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=54",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵全員に{1A}·13··10··10·ポイント前後の\\n＠·12·落雷の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵全員に [13][10][10]ポイント前後の\\n@[12]落雷の魔法",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_263226fd38a4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=53",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n全敵に{1A}·12··10··10·ポイント前後の\\n＠·12·竜巻きの魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n全敵に [12][10][10]ポイント前後の\\n@[12]竜巻きの魔法",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_14da707648c4",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=60",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵全員に{1A}·15··10··10·ポイント前後の\\n＠·12·究極の大天災魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵全員に [15][10][10]ポイント前後の\\n@[12]究極の大天災魔法",
+   "legacy_len": 90
+  },
+  {
+   "unit_id": "u_39a546fc7fe7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=57",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n遠くの敵たちに{1A}·16··10·ポイント前後の\\n＠·12·超音波の魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n遠くの敵たちに [16][10]ポイント前後の\\n@[12]超音波の魔法",
+   "legacy_len": 67
+  }
+ ]
+}

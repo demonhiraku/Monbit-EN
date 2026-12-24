@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw017_b010_bank_016",
+ "source_batch": "b010_bank_016",
+ "scene": "bank_016",
+ "names": "ゴーザミック = Gozamic; ドーラの実 = Dora Fruit (short: DoraFruit); ガラス = Glass; ロールック = Rolook; モンビット族 = Monbit",
+ "fingerprint": "d50b363ac65361e4",
+ "rows": [
+  {
+   "unit_id": "u_2e481d8e2d20",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ふっかつのぞう）\\n不幸にして{1A}全滅してしまった時\\n戦いの後{1A}全員を完全な体に復活",
+   "jp_show": "@[10]（ふっかつのぞう）\\n不幸にして 全滅してしまった時\\n戦いの後 全員を完全な体に復活",
+   "old_en": "@[10] (Statue of Revival)\\nIf you are wiped out, revives everyone\\nin perfect condition after the battle.",
+   "constraints": "max_slot=60",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "72",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60"
+   }
+  },
+  {
+   "unit_id": "u_c60ce195a580",
+   "class": "markerless-plain",
+   "jp": "＠·10·（よごれたどれす）\\nうす汚れた{1A}古そうなドレス",
+   "jp_show": "@[10]（よごれたどれす）\\nうす汚れた 古そうなドレス",
+   "old_en": "@[10] (Dirty Dress)\\nA slightly soiled, old-looking dress.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "42",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_38c879a2a1fa",
+   "class": "markerless-plain",
+   "jp": "＠·10·（よごれたほうせき）\\nうす汚れた{1A}輝きのない宝石",
+   "jp_show": "@[10]（よごれたほうせき）\\nうす汚れた 輝きのない宝石",
+   "old_en": "@[10] (Dirty Gem)\\nA slightly soiled gem with no shine.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "38",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_923da80b3c94",
+   "class": "markerless-plain",
+   "jp": "＠·10·（こおりのてんと）\\n雪原なら{1A}どこにでも張れる{1A}魔法の\\nテントで{1A}泊まるとＨＰとＭＰが回復",
+   "jp_show": "@[10]（こおりのてんと）\\n雪原なら どこにでも張れる 魔法の\\nテントで 泊まるとＨＰとＭＰが回復",
+   "old_en": "@[10] (Ice Tent)\\nA magic tent that can be pitched anywhere\\nin the snowfields. Resting restores HP and MP.",
+   "constraints": "max_slot=62",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "69",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62"
+   }
+  },
+  {
+   "unit_id": "u_e939c9a2ab7f",
+   "class": "markerless-plain",
+   "jp": "＠·10·（じんかのらんぷ）\\n炎のカベを作り出し{1A}猛吹雪を防ぐと\\n伝えられる{1A}ふしぎなランプ",
+   "jp_show": "@[10]（じんかのらんぷ）\\n炎のカベを作り出し 猛吹雪を防ぐと\\n伝えられる ふしぎなランプ",
+   "old_en": "@[10] (Miracle Lamp)\\nA mysterious lamp said to make a wall of\\nflame that wards off fierce blizzards.",
+   "constraints": "max_slot=54",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "70",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54"
+   }
+  },
+  {
+   "unit_id": "u_7b40d502be04",
+   "class": "markerless-plain",
+   "jp": "＠·10·（うつくしいどれす）\\n細かいししゅうが{1A}施された\\nきらびやかなドレス",
+   "jp_show": "@[10]（うつくしいどれす）\\n細かいししゅうが 施された\\nきらびやかなドレス",
+   "old_en": "@[10] (Beautiful Dress)\\nA gorgeous dress adorned with fine embroidery.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "49",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "121",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_2b80bb52beec",
+   "class": "markerless-plain",
+   "jp": "＠·10·（どらごなっつ）\\nドーラの実よりも{1A}強力な実",
+   "jp_show": "@[10]（どらごなっつ）\\nドーラの実よりも 強力な実",
+   "old_en": "@[10] (Dragon Nuts)\\nA fruit more powerful than the Dora Fruit.",
+   "constraints": "max_slot=31",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "43",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31"
+   }
+  },
+  {
+   "unit_id": "u_ea1612fa57b8",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ろうやのかぎ）\\nゴーザミックが住む塔の\\n牢屋を開ける{1A}カギ",
+   "jp_show": "@[10]（ろうやのかぎ）\\nゴーザミックが住む塔の\\n牢屋を開ける カギ",
+   "old_en": "@[10] (Jail Key)\\nA key that opens the jail in the tower\\nwhere Gozamic lives.",
+   "constraints": "max_slot=40",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "52",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40"
+   }
+  }
+ ]
+}

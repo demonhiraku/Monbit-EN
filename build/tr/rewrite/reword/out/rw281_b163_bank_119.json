@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw281_b163_bank_119",
+ "fingerprint": "517e72ef91cca680",
+ "units": {
+  "u_062a9458450d": {
+   "old": "You're a cheapskate.\\n Go on holding it your whole life.\\n Hmph!",
+   "new": "You're a cheapskate.\\n Go on holding it all your life.\\n Hmph!",
+   "round": 1
+  },
+  "u_1394da96a049": {
+   "old": "Then I'll make it for you\\n for [14][10][10][10][10] gold.\\n Is that too expensive...?",
+   "new": "Then I'll make it for you\\n for [14][10][10][10][10] gold.\\n Is that too pricey...?",
+   "round": 1
+  },
+  "u_00eef13f3318": {
+   "old": "Customer... no, you.\\n Saying yes without enough gold is sneaky.\\n Better come back later.",
+   "new": "Customer... no, you.\\n Saying yes short on gold is sneaky.\\n Come back again later.",
+   "round": 2
+  },
+  "u_ad1edbfa9e68": {
+   "old": "Oh, oh, customer!\\n You've made a good decision.\\n Ho ho ho, how delightful.",
+   "new": "Oh, oh, customer!\\n A fine choice you made.\\n Ho ho ho, so glad.",
+   "round": 2
+  },
+  "u_71714fe901be": {
+   "old": "I'm offering the world's only technique.\\n Besides, I'm a little\\n short on gold, you see.\\n{1E}So... think of it as helping me out.\\n The price is [14][10][10][10][10] gold.\\n",
+   "new": "I offer the world's only technique.\\n Besides, I'm a bit\\n short on gold.\\n{1E}So... help me out here.\\n It's [14][10][10][10][10] gold.\\n",
+   "round": 2
+  },
+  "u_912d04e629e5": {
+   "old": "I'm a blacksmith.\\n But I don't make ordinary weapons or armor.\\n I carry on the techniques of long ago.\\n{1E}My ancestors served the Monbit,\\n and I hold their techniques.\\n So I can't make that sort of thing.\\n{1E}That's why\\n I'm so very poor,\\n and honestly, I'm in trouble.\\n{1E}The weapons I make\\n are called sacred weapons,\\n and their material is Holy Ore.\\n{1E}But I can't get that ore.\\n If someone brings it,\\n I can make one anytime.",
+   "new": "I'm a blacksmith,\\n but I don't make ordinary weapons or armor.\\n I keep the old techniques alive.\\n{1E}My ancestors served the Monbit,\\n and I hold their skills.\\n So I can't make that sort of thing.\\n{1E}That's why\\n I'm so very poor,\\n and honestly, I'm in trouble.\\n{1E}The weapons I make\\n are called sacred weapons,\\n and their material is Holy Ore.\\n{1E}But I can't get that ore.\\n If someone brings it,\\n I can make one anytime.",
+   "round": 2
+  },
+  "u_b781fde722cc": {
+   "old": "It's called the Sword of Holy Flame,\\n and it's truly, truly strong.\\n After all, it's a sacred weapon.",
+   "new": "They call it FlameSW,\\nIt's so very strong.\\nA sacred weapon, after all.",
+   "round": 2
+  },
+  "u_19726cfc45fd": {
+   "old": "By the way, from the ore\\n I can make only [11] kinds of sacred weapons.\\n Namely...",
+   "new": "Anyway, the ore makes\\nonly [11] kinds of holy weapons.\\nThey're...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

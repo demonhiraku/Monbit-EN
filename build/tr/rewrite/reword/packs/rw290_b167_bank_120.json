@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw290_b167_bank_120",
+ "source_batch": "b167_bank_120",
+ "scene": "bank_120",
+ "names": "邪帝ギール = Gheel; カノジ = Kanoji; バニール = Banir; ガスタ = Gasta; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "cb969f93aef8b191",
+ "rows": [
+  {
+   "unit_id": "u_01760bb976d5",
+   "class": "dialogue",
+   "jp": "あんた{1A}すごいねえ{1B}\\n{1A}ガスタの村まで\\n{1A}よく{1A}無事に旅ができたねえ",
+   "jp_show": "あんた すごいねえ \\n ガスタの村まで\\n よく 無事に旅ができたねえ",
+   "old_en": "You're amazing! \\n You made it all the way to Gasta Village \\n safe and sound!",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "49",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_19d4c4e1513b",
+   "class": "dialogue",
+   "jp": "安心なさいな\\n{1A}村には{1A}化け物は出ませんよ{1B}\\n{1A}\\n{1E}ブタは\\n{1A}いつぱい\\n{1A}いますけどね…{1A}はははは",
+   "jp_show": "安心なさいな\\n 村には 化け物は出ませんよ \\n \\n{1E}ブタは\\n いつぱい\\n いますけどね… はははは",
+   "old_en": "Don't worry.\\n No monsters appear in this village. \\n \\n{1E}Though there are\\n plenty of pigs,\\n I must say... ha ha ha ha",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "69",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f04172c99176",
+   "class": "dialogue",
+   "jp": "こらこら\\n{1A}どこの家の{1A}ブタだ？\\n{1A}逃げちゃ{1A}いかんよ{1B}",
+   "jp_show": "こらこら\\n どこの家の ブタだ？\\n 逃げちゃ いかんよ",
+   "old_en": "Hey, hey!\\n Whose pig is this?\\n Don't run away!",
+   "constraints": "max_slot=30;lines<=3",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "32",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "119",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8c8b9cae0856",
+   "class": "dialogue",
+   "jp": "あんたら\\n{1A}よそから{1A}来たようだが\\n{1A}気を許しては{1A}いかんよ{1B}\\n{1E}なにしろ{1A}この頃は\\n{1A}村の中にまで{1A}邪悪の化け物が\\n{1A}出没するもんでな…",
+   "jp_show": "あんたら\\n よそから 来たようだが\\n 気を許しては いかんよ \\n{1E}なにしろ この頃は\\n 村の中にまで 邪悪の化け物が\\n 出没するもんでな…",
+   "old_en": "You folks\\n seem to be from out of town,\\n but you mustn't let your guard down. \\n{1E}After all, these days\\n evil monsters are prowling\\n even inside the village...",
+   "constraints": "max_slot=82;lines<=1",
+   "fit": {
+    "src": "82",
+    "enc_bytes": "96",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=82;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f0b4dacfee0e",
+   "class": "dialogue",
+   "jp": "ここのブタどもは\\n{1A}邪悪の化け物の{1A}なれの果てさ\\n{1A}ざまーみやがれってもんだ{1B}",
+   "jp_show": "ここのブタどもは\\n 邪悪の化け物の なれの果てさ\\n ざまーみやがれってもんだ",
+   "old_en": "The pigs around here\\n are the sorry remains of evil monsters.\\n Serves them right, I say.",
+   "constraints": "max_slot=44;lines<=1",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "55",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4f4db0b36d4e",
+   "class": "dialogue",
+   "jp": "村ん中まで\\n{1A}化け物どもが出よる\\n{1A}この村も{1A}おしまいかな…",
+   "jp_show": "村ん中まで\\n 化け物どもが出よる\\n この村も おしまいかな…",
+   "old_en": "Monsters are coming out\\n even into the middle of the village.\\n Maybe this village is done for...",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "58",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2e023936fc55",
+   "class": "dialogue",
+   "jp": "ブタどもは{1A}よく働くぜ{1B}\\n{1A}荷物運びにゃ\\n{1A}もってこいってもんさ\\n{1E}なにしろ{1A}元は邪悪の化け物だ\\n{1A}力だけは{1A}ばっちりさね\\n{1A}ははは{1A}はははは…",
+   "jp_show": "ブタどもは よく働くぜ \\n 荷物運びにゃ\\n もってこいってもんさ\\n{1E}なにしろ 元は邪悪の化け物だ\\n 力だけは ばっちりさね\\n ははは はははは…",
+   "old_en": "The pigs work hard, you know. \\n For carrying luggage,\\n they're just the thing. \\n{1E}After all, they used to be evil monsters.\\n Their strength is second to none.\\n Ha ha ha, ha ha ha ha...",
+   "constraints": "max_slot=83;lines<=6",
+   "fit": {
+    "src": "83",
+    "enc_bytes": "116",
+    "overflow_bytes": "33",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=83;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_4c98c1f87499",
+   "class": "dialogue",
+   "jp": "あぶなくて\\n{1A}女や子供は{1A}外に出せねーや\\n{1A}おっかねえこったよ",
+   "jp_show": "あぶなくて\\n 女や子供は 外に出せねーや\\n おっかねえこったよ",
+   "old_en": "It's too dangerous,\\n so we can't let the women and children outside.\\n What a scary thing this is.",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "61",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  }
+ ]
+}

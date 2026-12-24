@@ -1,0 +1,216 @@
+{
+ "batch_id": "b170_bank_121",
+ "scene": "bank_121",
+ "prev": [],
+ "next": [
+  {
+   "unit_id": "u_568681ed8987",
+   "jp": "あたし お父さんに\\n うーんと 甘えちゃうんだ \\n えへへ"
+  },
+  {
+   "unit_id": "u_f0129a46b8f0",
+   "jp": "[15]人の邪王の中に\\n ビングっていう\\n 魔女のいること 知ってる？\\n{1E}そのビングを\\n やっつけに行ったのよ \\n お父さんたち"
+  }
+ ],
+ "names": "邪王ビング = Bing; 石像 = Stone Idol (short: Idol); バニール = Banir; ランス = Reims; 邪王 = Evil King",
+ "rows": [
+  {
+   "unit_id": "u_a08fae985583",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=66;lines<=6",
+   "jp": "よかったのう\\n{1A}男たちが{1A}無事帰って来て\\n{1A}\\n{1E}女たちの顔にも{1A}笑顔が戻って\\n{1A}村も{1A}活気づきますわい\\n{1A}",
+   "jp_show": "よかったのう\\n 男たちが 無事帰って来て\\n \\n{1E}女たちの顔にも 笑顔が戻って\\n 村も 活気づきますわい\\n",
+   "legacy_len": 109
+  },
+  {
+   "unit_id": "u_eeb732fe50ae",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=116;lines<=9",
+   "jp": "やはり{1A}あの湖の城には\\n{1A}魔女が{1A}住んでおるんじゃ…\\n{1A}\\n{1E}昔より{1A}魔女は\\n{1A}男たちの心を奪い\\n{1A}人形のように{1A}操るというが\\n{1E}村の男たちも{1A}みんな\\n{1A}ああ…なんて\\n{1A}なんて{1A}悲しいことじゃろう",
+   "jp_show": "やはり あの湖の城には\\n 魔女が 住んでおるんじゃ…\\n \\n{1E}昔より 魔女は\\n 男たちの心を奪い\\n 人形のように 操るというが\\n{1E}村の男たちも みんな\\n ああ…なんて\\n なんて 悲しいことじゃろう",
+   "legacy_len": 153
+  },
+  {
+   "unit_id": "u_7c98eb2f4954",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "すいませんけど\\n{1A}ごえんりょしてね\\n{1A}ねえ{1A}あなたぁん{1B}",
+   "jp_show": "すいませんけど\\n ごえんりょしてね\\n ねえ あなたぁん",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_93ed44882aa7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=1",
+   "jp": "おーん{1A}おんおん\\n{1A}あなた…{1A}あなたーっ{1B}{1B}\\n{1A}おーん{1A}おんおんおん",
+   "jp_show": "おーん おんおん\\n あなた… あなたーっ \\n おーん おんおんおん",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_ab95670c0cdb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "ありがとう{1A}ございました\\n{1A}おかげで{1A}ランスの村は\\n{1A}もう{1A}大丈夫ですわ{1B}",
+   "jp_show": "ありがとう ございました\\n おかげで ランスの村は\\n もう 大丈夫ですわ",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_28d12a0b4778",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=86;lines<=6",
+   "jp": "旅の方{1A}せっかく\\n{1A}ランスの村へ{1A}いらしたのに\\n{1A}村は…{1A}村は…{1A}ううう\\n{1E}男たちは\\n{1A}邪悪の城へ{1A}戦いに出たまま\\n{1A}ついに未だ…{1A}うっううう",
+   "jp_show": "旅の方 せっかく\\n ランスの村へ いらしたのに\\n 村は… 村は… ううう\\n{1E}男たちは\\n 邪悪の城へ 戦いに出たまま\\n ついに未だ… うっううう",
+   "legacy_len": 130
+  },
+  {
+   "unit_id": "u_0b864d8bf40d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "へへへ{1A}悪いね\\n{1A}久しぶりに{1A}女房に会えたもんでね\\n{1A}出てって{1A}もらえるかね{1B}？",
+   "jp_show": "へへへ 悪いね\\n 久しぶりに 女房に会えたもんでね\\n 出てって もらえるかね ？",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_4e01a37f9e34",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=86;lines<=6",
+   "jp": "バニールの町の名が\\n{1A}＠Ｍの町に{1A}変ったってな\\n{1A}その名こそは…\\n{1E}隠されているようだが\\n{1A}あなたのことでは…{1A}ないのかね？\\n{1A}おれは{1A}そう思うがな、",
+   "jp_show": "バニールの町の名が\\n @Mの町に 変ったってな\\n その名こそは…\\n{1E}隠されているようだが\\n あなたのことでは… ないのかね？\\n おれは そう思うがな、",
+   "legacy_len": 122
+  },
+  {
+   "unit_id": "u_dfc821daa16e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "バニールの町が{1A}復興したらしいな\\n{1A}なんと{1A}地中に\\n{1A}埋れていたんだそうだぜ",
+   "jp_show": "バニールの町が 復興したらしいな\\n なんと 地中に\\n 埋れていたんだそうだぜ",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_41466b19bcaa",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=87;lines<=6",
+   "jp": "うちの人が\\n{1A}帰って来れたのは\\n{1A}あなたさまの{1A}おかげ\\n{1E}あなたさまこそが{1A}いつの日か\\n{1A}この絶望の世界に{1A}希望を\\n{1A}与えてくださるような{1A}気がします",
+   "jp_show": "うちの人が\\n 帰って来れたのは\\n あなたさまの おかげ\\n{1E}あなたさまこそが いつの日か\\n この絶望の世界に 希望を\\n 与えてくださるような 気がします",
+   "legacy_len": 127
+  },
+  {
+   "unit_id": "u_3f52e7e98670",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=73;lines<=6",
+   "jp": "石像のほこらは\\n{1A}東の湖に\\n{1A}ありますわ…ああ…\\n{1E}これ以上{1A}とても旅の方と\\n{1A}お話する気には\\n{1A}なれません…{1A}ああ…",
+   "jp_show": "石像のほこらは\\n 東の湖に\\n ありますわ…ああ…\\n{1E}これ以上 とても旅の方と\\n お話する気には\\n なれません… ああ…",
+   "legacy_len": 111
+  },
+  {
+   "unit_id": "u_a2a7afc74c7f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "ぼくの父ちゃんが\\n{1A}邪王ビングを{1A}倒したんだぞ{1B}\\n{1A}おまえも{1A}ソンケーしろよ{1B}",
+   "jp_show": "ぼくの父ちゃんが\\n 邪王ビングを 倒したんだぞ \\n おまえも ソンケーしろよ",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_443cb5ef2ac1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "くそー{1B}{1A}くそ{1A}くっそー{1B}\\n{1A}うちの父ちゃんの仇\\n{1A}城の魔物は{1A}ぼくが倒すぞっ{1B}",
+   "jp_show": "くそー くそ くっそー \\n うちの父ちゃんの仇\\n 城の魔物は ぼくが倒すぞっ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_e8cb3802b342",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=78;lines<=6",
+   "jp": "子供も{1A}すっかりよろこんで\\n{1A}失礼を申し上げて{1A}すいません\\n{1A}\\n{1E}うちの人に\\n{1A}それほどの力が{1A}無いことは\\n{1A}私には{1A}よくわかってますわ",
+   "jp_show": "子供も すっかりよろこんで\\n 失礼を申し上げて すいません\\n \\n{1E}うちの人に\\n それほどの力が 無いことは\\n 私には よくわかってますわ",
+   "legacy_len": 115
+  },
+  {
+   "unit_id": "u_71026305c845",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "うちの人も{1A}他の村人と共に\\n{1A}あの{1A}いまわしい城へ…\\n{1A}残された子供が{1A}ふびんで…ううう",
+   "jp_show": "うちの人も 他の村人と共に\\n あの いまわしい城へ…\\n 残された子供が ふびんで…ううう",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_0b28b296b4bc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "あなたのおかげで\\n{1A}我らは{1A}目が覚めました\\n{1A}この後は…",
+   "jp_show": "あなたのおかげで\\n 我らは 目が覚めました\\n この後は…",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_a7912e9a23e6",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=51",
+   "jp": "心を強くもち\\n{1A}決して{1A}邪悪に見入られぬよう\\n{1A}力を合せて{1A}村を守ってみせます{1B}",
+   "jp_show": "心を強くもち\\n 決して 邪悪に見入られぬよう\\n 力を合せて 村を守ってみせます",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_7e97e38deabb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "悪いな…\\n{1A}つい{1A}子供に見栄はっちまってね\\n{1A}あなたには{1A}感謝してますぜ",
+   "jp_show": "悪いな…\\n つい 子供に見栄はっちまってね\\n あなたには 感謝してますぜ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_827d207f9493",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "うれしいなっ{1B}{1A}うれしいなっ{1B}\\n{1A}おとうたんが\\n{1A}帰ってきて{1A}うれしいなっ{1B}",
+   "jp_show": "うれしいなっ うれしいなっ \\n おとうたんが\\n 帰ってきて うれしいなっ",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_7a84505e3201",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=1",
+   "jp": "おとうたーん{1B}\\n{1A}おとうたん…{1A}帰ってきてー\\n{1A}おとうたーん{1B}{1B}",
+   "jp_show": "おとうたーん \\n おとうたん… 帰ってきてー\\n おとうたーん",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_ad31d25a601d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=1",
+   "jp": "私たち{1A}結婚するんです{1B}\\n{1A}何もかも{1A}旅の方のおかげ\\n{1A}ありがとう{1A}ございます",
+   "jp_show": "私たち 結婚するんです \\n 何もかも 旅の方のおかげ\\n ありがとう ございます",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_7536b5f26a40",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=82;lines<=1",
+   "jp": "私の大事な{1A}あの人\\n{1A}結婚の約束を{1A}していたのに…\\n{1A}戦いに行くなんて{1B}\\n{1E}帰ってきて\\n{1A}きっと帰ってきて{1B}\\n{1A}私は{1A}信じて待ちます",
+   "jp_show": "私の大事な あの人\\n 結婚の約束を していたのに…\\n 戦いに行くなんて \\n{1E}帰ってきて\\n きっと帰ってきて \\n 私は 信じて待ちます",
+   "legacy_len": 133
+  }
+ ]
+}

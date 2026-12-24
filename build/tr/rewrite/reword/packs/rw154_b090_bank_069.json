@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw154_b090_bank_069",
+ "source_batch": "b090_bank_069",
+ "scene": "bank_069",
+ "names": "邪帝ギール = Gheel; ビマール = Bimaal; ポロッサ = Porossa",
+ "fingerprint": "ed7dcc23408f8144",
+ "rows": [
+  {
+   "unit_id": "u_9cad4e779a01",
+   "class": "dialogue",
+   "jp": "はあ？{1A}おや{1A}あんたかい{1B}\\n{1A}汚れたつぼは{1A}売れたかいのお？\\n{1A}親切は{1A}一生忘れんからの{1B}",
+   "jp_show": "はあ？ おや あんたかい \\n 汚れたつぼは 売れたかいのお？\\n 親切は 一生忘れんからの",
+   "old_en": "Huh? Oh, it's you.\\n Did you sell the dirty pot?\\n I'll never forget your kindness as long as I live.",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "69",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3522bc78de73",
+   "class": "dialogue",
+   "jp": "はあ？{1A}あんただれじゃい\\n{1A}としをとると{1A}どうも\\n{1A}ものわすれが{1A}ひどくていかんのう",
+   "jp_show": "はあ？ あんただれじゃい\\n としをとると どうも\\n ものわすれが ひどくていかんのう",
+   "old_en": "Huh? Who are you?\\n When you get old, your memory\\n gets terribly bad, you know.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "55",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5e4293ebcf13",
+   "class": "dialogue",
+   "jp": "ああ{1A}そうかい{1A}そうかい\\n{1A}あんたあ{1A}ええ子に見えるが\\n{1A}けっこう{1A}つめ",
+   "jp_show": "ああ そうかい そうかい\\n あんたあ ええ子に見えるが\\n けっこう つめ",
+   "old_en": "Oh, I see, I see.\\n You look like a good child,\\n but you're quite cold-hearted.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "50",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "136",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bd003e49f6d2",
+   "class": "dialogue",
+   "jp": "はあ？{1A}おや{1A}あんたかい\\n{1A}肩もんでもろうて{1A}うれしかったよ\\n{1A}忘れんで{1A}必ず礼はするでの{1B}",
+   "jp_show": "はあ？ おや あんたかい\\n 肩もんでもろうて うれしかったよ\\n 忘れんで 必ず礼はするでの",
+   "old_en": "Huh? Oh, it's you.\\n I was glad you rubbed my shoulders.\\n I won't forget. I'll surely thank you.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "65",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5813545a8cd6",
+   "class": "markerless-plain",
+   "jp": "しかし{1A}＠·10·は\\n持ち物がいっぱいで\\n＠·11·をとる事ができない\\n",
+   "jp_show": "しかし @[10]は\\n持ち物がいっぱいで\\n@[11]をとる事ができない\\n",
+   "old_en": "However, @[10]'s\\n belongings are full,\\n so @[11] cannot be taken.",
+   "constraints": "max_slot=148",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "39",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34"
+   }
+  },
+  {
+   "unit_id": "u_579a8a75b90f",
+   "class": "dialogue",
+   "jp": "はあ？{1A}ああ{1A}ええ天気じゃの{1B}\\n{1A}えー？{1A}ああ{1A}なんじゃ{1A}あちし？\\n{1A}あちしは{1A}村長のおばばじゃがよ",
+   "jp_show": "はあ？ ああ ええ天気じゃの \\n えー？ ああ なんじゃ あちし？\\n あちしは 村長のおばばじゃがよ",
+   "old_en": "Huh? Ah, nice weather, isn't it.\\n Eh? Oh, what is it, me?\\n I'm the chief's old granny.",
+   "constraints": "max_slot=54;lines<=1",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "61",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8e41d0be97e1",
+   "class": "dialogue",
+   "jp": "あんたあ{1A}ええとこ来よったの\\n{1A}どじゃ{1A}肩もんでってくれんかの？\\n{1A}",
+   "jp_show": "あんたあ ええとこ来よったの\\n どじゃ 肩もんでってくれんかの？\\n",
+   "old_en": "You've come to a good place.\\n How about rubbing my shoulders for me?",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "44",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1611d8f9b502",
+   "class": "dialogue",
+   "jp": "ほい{1A}そりゃたすかるわの\\n{1A}んじゃ{1A}もんでくりょ{1B}\\n{1A}",
+   "jp_show": "ほい そりゃたすかるわの\\n んじゃ もんでくりょ \\n",
+   "old_en": "Oh, that would help a lot.\\n Then go on and rub them.",
+   "constraints": "max_slot=27;lines<=3",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "35",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=3"
+   }
+  }
+ ]
+}

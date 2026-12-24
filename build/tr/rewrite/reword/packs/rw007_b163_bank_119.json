@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw007_b163_bank_119",
+ "source_batch": "b163_bank_119",
+ "scene": "bank_119",
+ "names": "聖なる原石 = Holy Ore; 聖炎の剣 = Sword of Holy Flame (short: FlameSW); バスチ = Baschi; タルク = Tark; モンビット族 = Monbit",
+ "fingerprint": "b3fad44bd3123ed6",
+ "rows": [
+  {
+   "unit_id": "u_00eef13f3318",
+   "class": "dialogue",
+   "jp": "お客さん…いや{1A}あんた{1B}\\n{1A}金が足りんのに{1A}はいはズルイ{1B}\\n{1A}また来ると{1A}いいのである",
+   "jp_show": "お客さん…いや あんた \\n 金が足りんのに はいはズルイ \\n また来ると いいのである",
+   "old_en": "Customer... no, you.\\n Saying yes without enough gold is sneaky.\\n Better come back later.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "52",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  }
+ ]
+}

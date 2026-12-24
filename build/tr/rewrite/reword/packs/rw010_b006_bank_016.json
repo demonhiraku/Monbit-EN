@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw010_b006_bank_016",
+ "source_batch": "b006_bank_016",
+ "scene": "bank_016",
+ "names": "(none)",
+ "fingerprint": "18e84ec599706115",
+ "rows": [
+  {
+   "unit_id": "u_cc736a37a0b6",
+   "class": "markerless-plain",
+   "jp": "〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\\n敵の攻撃から{1A}仲間全員を守る\\n見えない壁を{1A}作り出す魔法",
+   "jp_show": "〈@[10]〉 消費ＭＰ @[11]\\n敵の攻撃から 仲間全員を守る\\n見えない壁を 作り出す魔法",
+   "old_en": "<@[10]> MP cost @[11]\\nCreates an invisible wall protecting all party members from enemy attacks",
+   "constraints": "max_slot=63",
+   "fit": {
+    "src": "63",
+    "enc_bytes": "68",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=63"
+   }
+  }
+ ]
+}

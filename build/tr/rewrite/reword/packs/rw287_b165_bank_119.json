@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw287_b165_bank_119",
+ "source_batch": "b165_bank_119",
+ "scene": "bank_119",
+ "names": "オースランド = Ausland; 邪帝ギール = Gheel; クモ魔道 = Spider; オーロラの鏡 = Aurora Mirror (short: Aurora); ププ = Pupu; 精霊の水 = Spirit Water (short: SpritWtr); 石像 = Stone Idol (short: Idol); バニール = Banir; ベラン = Beran; ガスタ = Gasta; リントン = Linton; ナスト族 = Nast",
+ "fingerprint": "896635130cdc0d80",
+ "rows": [
+  {
+   "unit_id": "u_11ed1f7245a2",
+   "class": "dialogue",
+   "jp": "さあ{1A}その精霊の水で\\n{1A}村人を狂わせる{1A}邪悪の炎を\\n{1A}消し去ってください{1B}",
+   "jp_show": "さあ その精霊の水で\\n 村人を狂わせる 邪悪の炎を\\n 消し去ってください",
+   "old_en": "Now, with that Spirit Water,\\n please extinguish the evil flame\\n that drives the villagers mad.\\n",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "59",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_cbe10b597ae0",
+   "class": "dialogue",
+   "jp": "なっなんと\\n{1A}あなたは{1A}精霊の水を\\n{1A}お持ちに{1A}なったのですか{1B}\\n{1E}ありがとう{1A}ございます\\n{1A}それがあれば\\n{1A}村人は{1A}正気に戻れましょう{1B}\\n{1E}さあ{1A}その精霊の水で\\n{1A}村人を狂わせる{1A}邪悪の炎を\\n{1A}消し去ってください{1B}",
+   "jp_show": "なっなんと\\n あなたは 精霊の水を\\n お持ちに なったのですか \\n{1E}ありがとう ございます\\n それがあれば\\n 村人は 正気に戻れましょう \\n{1E}さあ その精霊の水で\\n 村人を狂わせる 邪悪の炎を\\n 消し去ってください",
+   "old_en": "Wh-what!\\n You have obtained\\n the Spirit Water?\\n{1E}Thank you very much.\\n With that,\\n the villagers can return to their senses.\\n{1E}Now, with that Spirit Water,\\n please extinguish the evil flame\\n that drives the villagers mad.\\n",
+   "constraints": "max_slot=128;lines<=1",
+   "fit": {
+    "src": "128",
+    "enc_bytes": "139",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=128;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c5ac33a6a3a3",
+   "class": "dialogue",
+   "jp": "リントンの町で\\n{1A}精霊の水を{1A}手に入れて\\n{1A}邪悪の炎を{1A}消してください{1B}\\n{1E}ベランの村人を\\n{1A}正気に{1A}戻してください{1B}\\n{1A}",
+   "jp_show": "リントンの町で\\n 精霊の水を 手に入れて\\n 邪悪の炎を 消してください \\n{1E}ベランの村人を\\n 正気に 戻してください \\n",
+   "old_en": "Get the Spirit Water in\\n the town of Linton\\n and extinguish the evil flame.\\n{1E}Please bring the villagers of Beran\\n back to their senses.\\n",
+   "constraints": "max_slot=76;lines<=1",
+   "fit": {
+    "src": "76",
+    "enc_bytes": "84",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=76;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "batch_id": "b199_bank_170",
+ "ok": true,
+ "units": {
+  "u_c9176618905d": {
+   "faithful": "Oh? You bring a dragon with you.\\nAre you the Great Priest of the Monbit?\\nSo the Monbit still exist, do they?",
+   "final": "Oh? You've got a dragon with you.\\nAre you the Monbit Great Priest?\\nSo the Monbit are still around?"
+  },
+  "u_29b46234ed76": {
+   "faithful": "Now then, can you defeat the Evil Emperor Gheel with your own skill?\\nI'll give you a little test.\\n{1E}Without stamina, there's no talking.\\nHere, let me fill your stamina.\\nDetaska",
+   "final": "Now then, can you beat the Evil Emperor Gheel with your own skill?\\nLet me give you a little test.\\n{1E}No stamina, no talking.\\nHere, I'll fill your stamina.\\nDetaska"
+  },
+  "u_92018152897d": {
+   "faithful": "What's this? With skill like that, the Evil Emperor Gheel...",
+   "final": "What's this? With skill like that, the Evil Emperor Gheel..."
+  },
+  "u_eb256897c4e6": {
+   "faithful": "You're going to defeat him, you say?\\nWhat kind of Great Priest are you? Ha ha ha ha!",
+   "final": "Going to defeat him, you say?\\nSome Great Priest you are! Ha ha ha ha!"
+  },
+  "u_1bbd2f2730fd": {
+   "faithful": "Moo, moo.\\nMooo! Ho ho ho.\\nYou fool! I am Kaugau.",
+   "final": "Moo, moo.\\nMooo! Ho ho ho.\\nYou fool! I'm Kaugau."
+  },
+  "u_80db7d888e10": {
+   "faithful": "The fact that I can talk, moo...\\nis absolutely a secret, moo!",
+   "final": "The fact that I can talk, moo...\\nis absolutely a secret, moo!"
+  },
+  "u_6b981f964f72": {
+   "faithful": "Yo, just kidding, moo.\\nI can talk, moo.\\nWhy do you think that is? Moo.\\n{1E}It's absolutely a secret, but moo,\\nit's because I licked the Evolution Moss, moo.\\nBet that surprised you, moo!",
+   "final": "Yo, just kidding, moo.\\nI can talk, moo.\\nWhy do you think that is? Moo.\\n{1E}It's absolutely a secret, but moo,\\nit's because I licked the Evolution Moss, moo.\\nBet that surprised you, moo!"
+  },
+  "u_dcf0bc83af6b": {
+   "faithful": "Maybe you want some Evolution Moss too, moo?",
+   "final": "Maybe you want some Evolution Moss too, moo?"
+  },
+  "u_0bdab31b54c3": {
+   "faithful": "About me...\\nit's absolutely a secret, moo.\\nNow go search the rock gap behind here, moo.\\n{1E}Since I licked it, moo,\\nthere's only a little left, though, moo.",
+   "final": "About me...\\nit's absolutely a secret, moo.\\nNow go search the rock gap behind here, moo.\\n{1E}Since I licked it, moo,\\nthere's only a little left, though, moo."
+  },
+  "u_843ad5a1a4ee": {
+   "faithful": "Is that so? Then that's fine, moo.\\nThe fact that I can talk, moo,\\nis absolutely a secret, moo!",
+   "final": "Is that so? Then that's fine, moo.\\nThe fact that I can talk, moo,\\nis absolutely a secret, moo!"
+  },
+  "u_263db94b760f": {
+   "faithful": "@[10] threw a bomb.",
+   "final": "@[10] threw a bomb."
+  }
+ },
+ "bad": {}
+}

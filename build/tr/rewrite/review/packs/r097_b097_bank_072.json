@@ -1,0 +1,160 @@
+{
+ "batch_id": "r097_b097_bank_072",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; アルマ = Alma; トムス = Tomus; 大神官 = Great Priest; モンビット族 = Monbit; ロシル族 = Rosil",
+ "rows": [
+  {
+   "unit_id": "u_53938e417996",
+   "class": "dialogue",
+   "jp": "おお{1A}よくご無事で戻られました{1B}\\n{1A}いつも愛の心を忘れず{1A}信じあい\\n{1A}助けあって{1A}旅をおつづけなさい{1B}",
+   "jp_show": "おお よくご無事で戻られました \\n いつも愛の心を忘れず 信じあい\\n 助けあって 旅をおつづけなさい",
+   "en": "Oh, how good that you returned safely.\\nNever forget a heart of love. Believe in\\none another, help one another, and journey on."
+  },
+  {
+   "unit_id": "u_205ed71f065f",
+   "class": "dialogue",
+   "jp": "た{1A}たいへんじゃ{1A}＠Ｍさま{1B}\\n{1A}は{1A}はよう{1A}はよう{1A}王女さまを\\n{1A}助けてあげてください{1B}{1A}早く{1B}",
+   "jp_show": "た たいへんじゃ @Mさま \\n は はよう はよう 王女さまを\\n 助けてあげてください 早く",
+   "en": "Th-this is terrible, @M!\\nH-hurry, hurry and save the Princess! Quickly!"
+  },
+  {
+   "unit_id": "u_77f0ab1eaeee",
+   "class": "dialogue",
+   "jp": "あややー{1B}{1A}あなたさまは{1B}\\n{1A}モンビット族のお方ではっ{1B}\\n{1A}\\n{1E}まあ{1B}{1A}王女さまもごいっしょで{1B}\\n{1A}このババ{1A}心配してましたんですよ\\n{1A}もしや{1A}ギールの手の者にと…\\n{1E}そうですか{1B}{1A}あの大神官どのの…\\n{1A}そういえば{1A}よく似てらっしゃる\\n{1A}よ{1A}よかったのお…ううううっ…\\n王女＠Ｑが\\n話しかけた{1B}\\n{1A}\\n{1E}おバアちゃん{1A}私{1A}旅に出るわ{1B}\\n{1A}＠Ｍさまならば{1A}きっと\\n{1A}邪帝ギールを{1A}倒してくださるわ\\n{1E}私も{1A}モンビット族の王女です\\n{1A}＠Ｍさまと共に{1A}必ず\\n{1A}平和を{1A}とり戻せると思うの{1B}\\n{1E}では{1A}私{1A}家の中で\\n{1A}旅のしたくを{1A}ととのえてきます\\n{1A}そこで{1A}待ってらしてください{1B}",
+   "jp_show": "あややー あなたさまは \\n モンビット族のお方ではっ \\n \\n{1E}まあ 王女さまもごいっしょで \\n このババ 心配してましたんですよ\\n もしや ギールの手の者にと…\\n{1E}そうですか あの大神官どのの…\\n そういえば よく似てらっしゃる\\n よ よかったのお…ううううっ…\\n王女@Qが\\n話しかけた \\n \\n{1E}おバアちゃん 私 旅に出るわ \\n @Mさまならば きっと\\n 邪帝ギールを 倒してくださるわ\\n{1E}私も モンビット族の王女です\\n @Mさまと共に 必ず\\n 平和を とり戻せると思うの \\n{1E}では 私 家の中で\\n 旅のしたくを ととのえてきます\\n そこで 待ってらしてください",
+   "en": "Oh my, you're a Monbit,\\naren't you?\\n{1E}My, the Princess is with you too.\\nThis old granny worried so.\\nI feared Gheel's men took you...\\n{1E}So that's the Great Priest...\\nNow you say so, you look\\njust like him. Th-thank goodness...\\nboo hoo...\\nPrincess @Q said to her.\\n{1E}Granny, I'll go on a journey.\\nWith @M, he'll surely defeat\\nEvil Emperor Gheel.\\n{1E}I'm a Monbit princess too.\\nWith @M, we can surely\\nbring back peace.\\n{1E}Then I'll go in and get ready\\nfor the journey.\\nPlease wait for me there."
+  },
+  {
+   "unit_id": "u_f9bb7db21b9f",
+   "class": "dialogue",
+   "jp": "もう{1A}何も{1A}言いますまい{1B}\\n{1A}愛の心を忘れず{1A}はげましあい\\n{1A}助けあって{1A}旅をするようにの{1B}",
+   "jp_show": "もう 何も 言いますまい \\n 愛の心を忘れず はげましあい\\n 助けあって 旅をするようにの",
+   "en": "I'll say no more. Never forget a heart of love.\\nEncourage one another, help one another,\\nand journey on."
+  },
+  {
+   "unit_id": "u_ca4145aa748b",
+   "class": "record",
+   "jp": "おバアさんが\\n話しかけてきた{1B}\\n{1A}",
+   "jp_show": "おバアさんが\\n話しかけてきた \\n",
+   "en": "The old woman called to them."
+  },
+  {
+   "unit_id": "u_edb09e89000c",
+   "class": "dialogue",
+   "jp": "＠Ｍさま{1A}もちろん\\n{1A}王女さまも{1A}モンビット族の方\\n{1A}さまざまな力を{1A}お持ちです",
+   "jp_show": "@Mさま もちろん\\n 王女さまも モンビット族の方\\n さまざまな力を お持ちです",
+   "en": "@M, the Princess too, as one of\\nthe Monbit, has various powers."
+  },
+  {
+   "unit_id": "u_10def7976b93",
+   "class": "dialogue",
+   "jp": "ですが{1A}このババから見れば\\n{1A}まだまだ{1A}こどもなのですわ\\n{1A}お願いです{1A}＠Ｍさま…",
+   "jp_show": "ですが このババから見れば\\n まだまだ こどもなのですわ\\n お願いです @Mさま…",
+   "en": "But to this old granny, she's\\nstill just a child.\\nPlease, @M..."
+  },
+  {
+   "unit_id": "u_61b451b60558",
+   "class": "dialogue",
+   "jp": "どうか{1A}王女＠Ｑさまを\\n{1A}お守りください{1B}\\n{1A}決して{1A}無理はされますな{1B}",
+   "jp_show": "どうか 王女@Qさまを\\n お守りください \\n 決して 無理はされますな",
+   "en": "Please watch over Princess @Q.\\nAnd please don't push yourself too hard."
+  },
+  {
+   "unit_id": "u_61eaf2bcd3a7",
+   "class": "record",
+   "jp": "その力ですよ{1B}\\n{1A}りっぱな大神官であればこそ…",
+   "jp_show": "その力ですよ \\n りっぱな大神官であればこそ…",
+   "en": "That power is what makes\\na fine Great Priest..."
+  },
+  {
+   "unit_id": "u_bd35279f4ec4",
+   "class": "dialogue",
+   "jp": "ドラゴンも{1A}同じように\\n{1A}とても強く{1A}頼れる友となります\\n{1A}愛情を忘れないでください\\n{1E}愛する心が{1A}あればこそ\\n{1A}お互いが信じあえ{1A}勇気もみなぎり\\n{1A}力が{1A}発揮できるものです{1B}\\n{1E}そして{1A}愛の心こそが\\n{1A}邪悪の心を{1A}打ち滅ぼすでしょう{1B}\\n{1A}どうか{1A}どうか{1A}ギールを…",
+   "jp_show": "ドラゴンも 同じように\\n とても強く 頼れる友となります\\n 愛情を忘れないでください\\n{1E}愛する心が あればこそ\\n お互いが信じあえ 勇気もみなぎり\\n 力が 発揮できるものです \\n{1E}そして 愛の心こそが\\n 邪悪の心を 打ち滅ぼすでしょう \\n どうか どうか ギールを…",
+   "en": "A dragon, too, becomes a very\\nstrong, reliable friend.\\nDon't forget love.\\n{1E}With a loving heart, you trust\\neach other, courage swells,\\nand your power shines.\\n{1E}A heart of love is what will\\ncrush an evil heart.\\nPlease, please, Gheel..."
+  },
+  {
+   "unit_id": "u_fa519d42d444",
+   "class": "dialogue",
+   "jp": "ごめんなさい{1B}\\n{1A}したくに{1A}てまどっちゃって\\n{1A}でも{1A}もう用意できたわ{1B}",
+   "jp_show": "ごめんなさい \\n したくに てまどっちゃって\\n でも もう用意できたわ",
+   "en": "Sorry.\\nGetting ready took too long.\\nBut I'm all set now."
+  },
+  {
+   "unit_id": "u_ac8db699f790",
+   "class": "dialogue",
+   "jp": "うふふっ{1A}あらためまして…\\n{1A}私が{1A}王女マーブルです{1B}\\n{1A}さあ{1A}旅をつづけましょう{1B}",
+   "jp_show": "うふふっ あらためまして…\\n 私が 王女マーブルです \\n さあ 旅をつづけましょう",
+   "en": "Hee hee. Again, I'm Princess Marble.\\nNow, let's go on with our journey."
+  },
+  {
+   "unit_id": "u_38c081a309db",
+   "class": "dialogue",
+   "jp": "邪帝ギールのいる城は\\n{1A}まだまだ{1A}ずっと遠いわ\\n{1A}でも{1A}へこたれるもんですか{1B}",
+   "jp_show": "邪帝ギールのいる城は\\n まだまだ ずっと遠いわ\\n でも へこたれるもんですか",
+   "en": "The castle where Evil Emperor Gheel is\\nis still very far away.\\nBut I won't give up!"
+  },
+  {
+   "unit_id": "u_bfb14309aca0",
+   "class": "dialogue",
+   "jp": "力を合わせて\\n{1A}みんなを苦しめている\\n{1A}邪帝ギールを{1A}倒しましょう{1B}",
+   "jp_show": "力を合わせて\\n みんなを苦しめている\\n 邪帝ギールを 倒しましょう",
+   "en": "Let's join forces and beat\\nEvil Emperor Gheel, who hurts\\nus all."
+  },
+  {
+   "unit_id": "u_eee392028c28",
+   "class": "dialogue",
+   "jp": "おばあちゃんも{1A}心配しないでね\\n{1A}私{1A}きっと帰ってくるわ{1B}\\n{1A}さあ{1A}行きましょう{1B}{1B}",
+   "jp_show": "おばあちゃんも 心配しないでね\\n 私 きっと帰ってくるわ \\n さあ 行きましょう",
+   "en": "Granny, don't worry either.\\nI'll surely come back.\\nNow, let's go."
+  },
+  {
+   "unit_id": "u_393a6ccfa23e",
+   "class": "markerless-plain",
+   "jp": "王女＠Ｑが\\n旅の仲間に{1A}加わった{1B}\\nと思った{1A}その瞬間",
+   "jp_show": "王女@Qが\\n旅の仲間に 加わった \\nと思った その瞬間",
+   "en": "Princess @Q joined the party.\\nJust as they thought so..."
+  },
+  {
+   "unit_id": "u_e724091779b6",
+   "class": "dialogue",
+   "jp": "キャーッ{1B}{1A}な{1A}なんなのー？\\n{1A}たすけてー{1A}＠Ｍさまー{1B}\\n{1A}たすけてー{1A}たす…け…",
+   "jp_show": "キャーッ な なんなのー？\\n たすけてー @Mさまー \\n たすけてー たす…け…",
+   "en": "Eek! Wh-what is this?!\\nHelp me, @M!\\nHelp me, hel...p..."
+  },
+  {
+   "unit_id": "u_0434b571ca47",
+   "class": "dialogue",
+   "jp": "どおも{1A}どおも{1A}こんにちはー\\n{1A}よく{1A}アルマの村へ来たね\\n{1A}うちら{1A}ロシル族のもんだよ",
+   "jp_show": "どおも どおも こんにちはー\\n よく アルマの村へ来たね\\n うちら ロシル族のもんだよ",
+   "en": "Hello, hello, how do you do.\\nYou've come all the way to Alma Village.\\nWe're of the Rosil people."
+  },
+  {
+   "unit_id": "u_cdecc6fbeace",
+   "class": "dialogue",
+   "jp": "プテラードは{1A}どうしたんだか\\n{1A}ここんとこ{1A}見なくなってな\\n{1A}ちっとは{1A}安心してますよ{1B}",
+   "jp_show": "プテラードは どうしたんだか\\n ここんとこ 見なくなってな\\n ちっとは 安心してますよ",
+   "en": "I wonder what's become of Pterad.\\nIt hasn't been seen around here lately.\\nI'm a little relieved, at least."
+  },
+  {
+   "unit_id": "u_3e8f75769e6e",
+   "class": "dialogue",
+   "jp": "なに{1B}{1A}あんたの友だちが\\n{1A}プテラードに{1A}さらわれたって？\\n{1A}そ{1A}そいつあ…気の毒だが…",
+   "jp_show": "なに あんたの友だちが\\n プテラードに さらわれたって？\\n そ そいつあ…気の毒だが…",
+   "en": "What, your friend was abducted\\nby Pterad?\\nTh-that's... I'm sorry to hear it, but..."
+  },
+  {
+   "unit_id": "u_9cf818e1052a",
+   "class": "dialogue",
+   "jp": "わしらには{1A}何もできんよ\\n{1A}ただな{1A}プテラードは{1A}この近くの\\n{1A}島に住むという{1A}うわさだぜ{1B}",
+   "jp_show": "わしらには 何もできんよ\\n ただな プテラードは この近くの\\n 島に住むという うわさだぜ",
+   "en": "We can't do anything.\\nBut the rumor is Pterad lives\\non an island near here."
+  },
+  {
+   "unit_id": "u_f6f6c28582a1",
+   "class": "dialogue",
+   "jp": "あんた{1A}のんびり歩いてると\\n{1A}あぶねえぞ{1B}\\n{1A}なんだ{1A}知らねえのか？\\n{1E}この村じゃ{1A}ここんとこ\\n{1A}プテラードつう{1A}怪物が{1A}たびたび\\n{1A}えさを探しに{1A}やってくるのさ\\n{1E}だもんでよ{1A}みんな\\n{1A}あまり外へ{1A}出ないようにしてんだ\\n{1A}あんたも{1A}気をつけなよ{1B}",
+   "jp_show": "あんた のんびり歩いてると\\n あぶねえぞ \\n なんだ 知らねえのか？\\n{1E}この村じゃ ここんとこ\\n プテラードつう 怪物が たびたび\\n えさを探しに やってくるのさ\\n{1E}だもんでよ みんな\\n あまり外へ 出ないようにしてんだ\\n あんたも 気をつけなよ",
+   "en": "Walking around so carelessly is\\ndangerous, you know.\\nWhat, you didn't know?\\n{1E}Lately a monster called Pterad\\nkeeps coming to this village\\nfor food.\\n{1E}So everyone stays in mostly.\\nYou be careful too."
+  }
+ ]
+}

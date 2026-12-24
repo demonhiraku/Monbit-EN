@@ -1,0 +1,27 @@
+{
+ "batch_id": "b107_bank_081",
+ "ok": true,
+ "units": {
+  "u_85c45db8b17f": {
+   "faithful": "You sure didn't flinch at my nightmare curse, did you?",
+   "final": "You didn't flinch at my nightmare curse, huh?"
+  },
+  "u_eae88c4b00b1": {
+   "faithful": "It was I who made the humans see nightmares and stopped them from dreaming!\\n{1E}The townsfolk too, I, the great Icebak, sealed them inside the Trapped Jar!\\n{1E}If you want to save them, you'll have to defeat me, the great Icebak! Bafufufufu...\\n{1E}Let me warn you: I am not Bakun, I am Icebak! This is no dream!\\n{1E}It's no dream, but I'll show you a nightmare worse than any nightmare!",
+   "final": "I'm the one who gave the humans nightmares and took away their dreams!\\n{1E}I, the great Icebak, sealed the townsfolk in the Trapped Jar!\\n{1E}Want to save them? Then defeat me, the great Icebak! Bafufufufu...\\n{1E}One warning: I'm not Bakun, I'm Icebak! This is no dream!\\n{1E}No dream, but I'll show you a nightmare worse than any nightmare!"
+  },
+  "u_6c7f6233c5a6": {
+   "faithful": "@[10] and the others woke up.\\n@[10] and the others\\nseem to have been dreaming.",
+   "final": "@[10] and the others woke up.\\n@[10] and the others\\nseem to have been dreaming."
+  },
+  "u_e5ca5616fefe": {
+   "faithful": "Bafu, bafuu! You sure didn't flinch at my nightmare curse, did you?\\n{1E}It was I who made the humans see nightmares and stopped them from dreaming!\\n{1E}The townsfolk too, I, the great Bakun, sealed them inside the Trapped Jar!\\n{1E}If you want to save them, you'll have to defeat me... oops, I mean the great Icebak! Bafufufufu...\\n{1E}Let me warn you: this is no dream!\\n \\n{1E}It's no dream, but I'll show you a nightmare worse than any nightmare!",
+   "final": "Bafu, bafuu! You didn't flinch at my nightmare curse, huh?\\n{1E}I'm the one who gave the humans nightmares and took away their dreams!\\n{1E}I, the great Bakun, sealed the townsfolk in the Trapped Jar!\\n{1E}Want to save them? Then defeat me... oops, the great Icebak! Bafufufufu...\\n{1E}One warning: this is no dream!\\n \\n{1E}No dream, but I'll show you a nightmare worse than any nightmare!"
+  },
+  "u_9b01ab0c5565": {
+   "faithful": "Learned @[11]'s magic.",
+   "final": "Learned @[11]'s magic."
+  }
+ },
+ "bad": {}
+}

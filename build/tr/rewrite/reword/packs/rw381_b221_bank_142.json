@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw381_b221_bank_142",
+ "source_batch": "b221_bank_142",
+ "scene": "bank_142",
+ "names": "邪王エロー = Ero; 邪帝ギール = Gheel; ドラゴンの卵 = Dragon Egg (short: DragonEgg); 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "52ce13f62f127b78",
+ "rows": [
+  {
+   "unit_id": "u_c338fe486fc9",
+   "class": "dialogue",
+   "jp": "だが{1A}はたして{1A}おまえに\\n{1A}ドラゴンを育て{1A}私に挑むだけの\\n{1A}勇気と力は{1A}あるものかな？",
+   "jp_show": "だが はたして おまえに\\n ドラゴンを育て 私に挑むだけの\\n 勇気と力は あるものかな？",
+   "old_en": "But do you truly have\\n the courage and strength to raise a dragon\\n and challenge me?",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "55",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5829888adccc",
+   "class": "dialogue",
+   "jp": "エローなど{1A}邪王と言えど\\n{1A}たかだか{1A}偵察隊の\\n{1A}隊長にすぎぬわ{1B}",
+   "jp_show": "エローなど 邪王と言えど\\n たかだか 偵察隊の\\n 隊長にすぎぬわ",
+   "old_en": "Ero and the like, though called an Evil King,\\n are nothing more than\\n the captain of a scouting party.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "66",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_88143efccdf2",
+   "class": "dialogue",
+   "jp": "私には{1A}おまえの父をはじめ\\n{1A}モンビット族を{1A}滅ぼしたほどの\\n{1A}邪悪の軍団が{1A}あるのだぞ",
+   "jp_show": "私には おまえの父をはじめ\\n モンビット族を 滅ぼしたほどの\\n 邪悪の軍団が あるのだぞ",
+   "old_en": "I have an army of evil ones\\n that destroyed the Monbit tribe,\\n including your father.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "54",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_539e6d9361e2",
+   "class": "dialogue",
+   "jp": "なんにしても{1A}楽しみが増えたよ\\n{1A}このまま{1A}世界を我が手にしても\\n{1A}退屈するところで{1A}あったからな",
+   "jp_show": "なんにしても 楽しみが増えたよ\\n このまま 世界を我が手にしても\\n 退屈するところで あったからな",
+   "old_en": "In any case, this adds to my enjoyment.\\n Even if I take the world as it is,\\n I would have been bored.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "63",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_07d53fe03fa7",
+   "class": "dialogue",
+   "jp": "ふふふ…{1A}大神官のむすこよ\\n{1A}再び会えることを{1A}願っておるぞ\\n{1A}ただし…",
+   "jp_show": "ふふふ… 大神官のむすこよ\\n 再び会えることを 願っておるぞ\\n ただし…",
+   "old_en": "Fufufu... Son of the Great Priest,\\n I hope we meet again.\\n Provided...",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "45",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0bfa3b672e07",
+   "class": "dialogue",
+   "jp": "さて{1A}また会うことができるかな？\\n{1A}はは{1A}ははは\\n{1A}はっはっはははははは…",
+   "jp_show": "さて また会うことができるかな？\\n はは ははは\\n はっはっはははははは…",
+   "old_en": "Well then, can we meet again?\\n Haha, hahaha.\\n Hah hah hahahahahaha...",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "44",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f69ee63168be",
+   "class": "markerless-plain",
+   "jp": "右の方で\\nなにかがくずれたようだ",
+   "jp_show": "右の方で\\nなにかがくずれたようだ",
+   "old_en": "Something seems to have collapsed\\n on the right.",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "29",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  }
+ ]
+}

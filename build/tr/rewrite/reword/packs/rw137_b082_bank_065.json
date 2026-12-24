@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw137_b082_bank_065",
+ "source_batch": "b082_bank_065",
+ "scene": "bank_065",
+ "names": "磁力の石 = Magnet Stone (short: Magnet); 金具 = Metal Bolt (short: Bolt); トモホン = Tomohon; ビマール = Bimaal",
+ "fingerprint": "76bf8a31b55e8ebb",
+ "rows": [
+  {
+   "unit_id": "u_ede8a7876ab9",
+   "class": "markerless-plain",
+   "jp": "何かを{1A}吸いつけた…\\n{1A}\\n{1A}\\nなんと{1A}それは{1A}アキ缶だった{1B}\\n＠·10·は{1A}アキ缶を捨てた\\n{1A}",
+   "jp_show": "何かを 吸いつけた…\\n \\n \\nなんと それは アキ缶だった \\n@[10]は アキ缶を捨てた\\n",
+   "old_en": "It pulled something in...\\n \\n \\nWhy, it was an empty can!\\n@[10] threw away the empty can.\\n",
+   "constraints": "max_slot=51",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "54",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51"
+   }
+  },
+  {
+   "unit_id": "u_23b6af63211a",
+   "class": "markerless-plain",
+   "jp": "何かを{1A}吸いつけた…",
+   "jp_show": "何かを 吸いつけた…",
+   "old_en": "It pulled something in...",
+   "constraints": "max_slot=13",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "15",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13"
+   }
+  },
+  {
+   "unit_id": "u_a0f4b61154b9",
+   "class": "markerless-plain",
+   "jp": "＠·10·は{1A}＠·11·を使った{1B}\\nしかし{1A}何も吸いつかなかった",
+   "jp_show": "@[10]は @[11]を使った \\nしかし 何も吸いつかなかった",
+   "old_en": "@[10] used @[11].\\nBut it didn't pull anything in.",
+   "constraints": "max_slot=32",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "33",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "153",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32"
+   }
+  },
+  {
+   "unit_id": "u_30544db2418f",
+   "class": "dialogue",
+   "jp": "あっ{1A}お客さん{1A}こんにちは{1B}\\n{1A}えっ{1B}{1A}磁力の石？{1A}そうかあ{1B}\\n{1A}そいつで金具を{1A}カチンと…{1B}\\n{1E}すいませんねえ{1A}お客さん\\n{1A}下の草っぱらですぜ{1A}落としたの\\n{1A}ひとつ{1A}金具をお願いしますよ{1B}",
+   "jp_show": "あっ お客さん こんにちは \\n えっ 磁力の石？ そうかあ \\n そいつで金具を カチンと… \\n{1E}すいませんねえ お客さん\\n 下の草っぱらですぜ 落としたの\\n ひとつ 金具をお願いしますよ",
+   "old_en": "Oh, hello there, traveler.\\nHuh? The Magnet Stone? I see...\\nSo with that, the Metal Bolt would go clink...\\n{1E}Sorry about this, traveler.\\nIt's in the grass down below. The one I dropped.\\nPlease, I'm begging you for that Metal Bolt.",
+   "constraints": "max_slot=109;lines<=1",
+   "fit": {
+    "src": "109",
+    "enc_bytes": "147",
+    "overflow_bytes": "38",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=109;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_03079bbb36e0",
+   "class": "dialogue",
+   "jp": "あっこんにちは{1A}いらっしゃい{1B}\\n{1A}こんな危険な道を{1A}よく来ましたな\\n{1A}つりかごに乗りたいんでしょ？\\n{1E}申しわけ無いっ{1B}{1A}実は…\\n{1A}つりかごを動かす{1A}大切な金具を\\n{1A}どっかへ落としちまったんですわ\\n{1E}あれが無いと{1A}動かせないんですよ\\n{1A}下の草っぱらで落としたみたいで\\n{1A}草が深くて{1A}見つからないんです\\n{1E}お客さん{1A}なんとか\\n{1A}金具を見つける方法は{1A}無いかねえ\\n{1A}ほんとに困っちまってんですわ",
+   "jp_show": "あっこんにちは いらっしゃい \\n こんな危険な道を よく来ましたな\\n つりかごに乗りたいんでしょ？\\n{1E}申しわけ無いっ 実は…\\n つりかごを動かす 大切な金具を\\n どっかへ落としちまったんですわ\\n{1E}あれが無いと 動かせないんですよ\\n 下の草っぱらで落としたみたいで\\n 草が深くて 見つからないんです\\n{1E}お客さん なんとか\\n 金具を見つける方法は 無いかねえ\\n ほんとに困っちまってんですわ",
+   "old_en": "Oh, hello, welcome.\\nYou came all this way down such a dangerous road.\\nYou want to ride the gondola, right?\\n{1E}I'm sorry, but the truth is...\\nI dropped the important Metal Bolt that moves\\nthe gondola somewhere.\\n{1E}Without it, it won't move at all.\\nI think I dropped it in the grass down below,\\nbut the grass is deep and I can't find it.\\n{1E}Traveler, isn't there some way\\nyou could find the Metal Bolt?\\nI'm really in a fix here.",
+   "constraints": "max_slot=225;lines<=1",
+   "fit": {
+    "src": "225",
+    "enc_bytes": "279",
+    "overflow_bytes": "54",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "20",
+    "pages": "8",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=225;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_103b118abaa5",
+   "class": "dialogue",
+   "jp": "や{1A}やや{1A}それはつりかごの＠·10·{1B}\\n{1A}お客さん{1B}{1A}ありがとうございます\\n{1A}これで{1A}つりかごを動かせます{1B}\\n＠Ｍは{1A}＠·10·を{1A}男に渡した{1B}",
+   "jp_show": "や やや それはつりかごの@[10] \\n お客さん ありがとうございます\\n これで つりかごを動かせます \\n@Mは @[10]を 男に渡した",
+   "old_en": "O-oh, that's the gondola's @[10]!\\nThank you, traveler.\\nNow I can move the gondola.\\n@M handed the @[10] to the man.",
+   "constraints": "max_slot=74;lines<=4",
+   "fit": {
+    "src": "74",
+    "enc_bytes": "76",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=74;jp_lines=4"
+   }
+  },
+  {
+   "unit_id": "u_9b9fda9e5370",
+   "class": "dialogue",
+   "jp": "その{1A}磁力の石ってな便利ですなあ\\n{1A}·15··10··10·ゴールドでゆずっては…？\\n{1A}",
+   "jp_show": "その 磁力の石ってな便利ですなあ\\n [15][10][10]ゴールドでゆずっては…？\\n",
+   "old_en": "That Magnet Stone sure is handy.\\nHow about I let you have it for [15][10][10] gold...?\\n",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "47",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_61825584bb79",
+   "class": "dialogue",
+   "jp": "ま{1A}ま{1A}お客さん{1B}{1A}どうかひとつ\\n{1A}·15··10··10·ゴールドで{1A}磁力の石を{1B}\\n{1A}",
+   "jp_show": "ま ま お客さん どうかひとつ\\n [15][10][10]ゴールドで 磁力の石を \\n",
+   "old_en": "N-now, traveler, please, just this once,\\n[15][10][10] gold for the Magnet Stone.\\n",
+   "constraints": "max_slot=39;lines<=1",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "46",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=1"
+   }
+  }
+ ]
+}

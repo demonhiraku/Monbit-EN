@@ -1,0 +1,27 @@
+{
+ "batch_id": "b150_bank_111",
+ "ok": true,
+ "units": {
+  "u_c5b39431b684": {
+   "faithful": "Huh? What did you say? The townspeople who vanished are in the jar you have...",
+   "final": "Huh? What's that? The townsfolk who vanished are in that jar you carry..."
+  },
+  "u_211140c56019": {
+   "faithful": "Oh, such a thing... A-anyway, put the jar down over there and let me see it.\\n@[10] set the Trapped Jar on the floor.",
+   "final": "Oh, is that so... A-anyway, set the jar down there and let me see it.\\n@[10] set the Trapped Jar on the floor."
+  },
+  "u_46faf1d2acf6": {
+   "faithful": "Oh! This is indeed... I see, so the jar was the Trapped Jar after all.",
+   "final": "Oh! This is truly... I see, so that jar is the Trapped Jar."
+  },
+  "u_b399edf44ae3": {
+   "faithful": "I have heard of this in old tales.\\n I believe...\\n \\n{1E}Those trapped in the jar, when called by a voice they remember,\\n can come out of the jar, or so they say...\\n{1E}If they are townsfolk,\\n they should know my voice.\\n \\n{1E}All right.\\n Let us call them.\\n \\n{1E}Hey! Hey!\\n It is me, the mayor!\\n Everyone, come on out!",
+   "final": "I've heard of this in old tales.\\n I believe...\\n \\n{1E}Those trapped in the jar can come out\\n when called by a voice they remember,\\n or so they say...\\n{1E}If they're townsfolk,\\n they should know my voice.\\n \\n{1E}All right.\\n Let's call them.\\n \\n{1E}Hey! Hey!\\n It's me, the mayor!\\n Everyone, come on out!"
+  },
+  "u_943b6639589c": {
+   "faithful": "Everyone, I am glad you are all well. I am so...",
+   "final": "Everyone, I'm glad you're all well. I'm so..."
+  }
+ },
+ "bad": {}
+}

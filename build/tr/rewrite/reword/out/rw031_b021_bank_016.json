@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw031_b021_bank_016",
+ "fingerprint": "e0a7375d97844938",
+ "units": {
+  "u_3ecca0879e99": {
+   "old": "Defeated Demunga",
+   "new": "Demunga beaten",
+   "round": 1
+  },
+  "u_596d9109ebbb": {
+   "old": "Defeated Mega Demunga",
+   "new": "Mega Demunga down",
+   "round": 1
+  },
+  "u_31dee0752e63": {
+   "old": "I'm appalled by\\n your foolishness.\\n Kihihi...\\n{1E}This is what happens\\n when you defy our great\\n Emperor Gheel!",
+   "new": "Your foolishness\\n appalls me.\\n Kihihi...\\n{1E}This is what happens\\n when you defy our great\\n Emperor Gheel!",
+   "round": 1
+  },
+  "u_96dbb1ac80c5": {
+   "old": "B-bwah!\\n S-such a thing...\\n It's a dream, it must be a dream!\\nDefeated Icebak",
+   "new": "B-bwah!\\n S-such a thing...\\n It's a dream, it has to be!\\nBeat Icebak",
+   "round": 2
+  },
+  "u_1c6de435b782": {
+   "old": "Bahahahaha...\\n Too bad for you.\\n Bahahahaha...\\n{1E}Wander forever in a\\n nightmare world from which\\n you'll never wake!",
+   "new": "Bahahahaha...\\n Too bad for you.\\n Bahahahaha...\\n{1E}Roam forever in a\\n nightmare where you\\n never wake up!",
+   "round": 2
+  },
+  "u_53ef160b6178": {
+   "old": "A-as expected of Demunga.\\n What a feat!\\n Lord Gheel will be overjoyed.",
+   "new": "Wow, Demunga!\\nWhat a feat!\\nLord Gheel will be thrilled.",
+   "round": 2
+  },
+  "u_0c11cd68dbfb": {
+   "old": "Gumomomo, how foolish,\\n Great Priest of the Monbit.\\n \\n{1E}To face me with\\n such meager strength\\n is utterly laughable, gumomomo.",
+   "new": "Gumomomo, you fool,\\n Great Priest of the Monbit.\\n \\n{1E}To face me\\n with such weak power\\n is absurd, gumomomo.",
+   "round": 2
+  },
+  "u_2329b1f937e5": {
+   "old": "Heh, serves you right.\\n Mega Demunga,\\n you did well!",
+   "new": "Ha, serves ya right\\nMega Demunga,\\nNice!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

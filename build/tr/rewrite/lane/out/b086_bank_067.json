@@ -1,0 +1,83 @@
+{
+ "batch_id": "b086_bank_067",
+ "ok": true,
+ "units": {
+  "u_6d20579ee88b": {
+   "faithful": "Sure thing, young one, I'll put it on you.\\nWhoosh! It suits a handsome man.\\nYou look quite grown-up, you know.",
+   "final": "Sure, kid, I'll put it on you.\\nWhoosh! Suits a handsome man.\\nYou look quite grown-up!"
+  },
+  "u_991aaa7bb25b": {
+   "faithful": "Come by again if you need anything.\\n\\n",
+   "final": "Come back if you need anything."
+  },
+  "u_f7746ec7a2ac": {
+   "faithful": "No good, young one.\\nIf you don't have [11][10][10] gold,\\nbring your money and come again.",
+   "final": "No good, kid.\\nNo [11][10][10] gold? Bring money and come back."
+  },
+  "u_14f594a01d37": {
+   "faithful": "Heh heh, is that so?\\nCome by again when you feel like it.\\n",
+   "final": "Heh heh, is that so?\\nCome back whenever you feel like it."
+  },
+  "u_81489cc161a9": {
+   "faithful": "I'm Amy, a bunny girl.\\nMy dream is to surely become\\nthe world's number one dancer someday.",
+   "final": "I'm Amy, a bunny girl.\\nMy dream is to become\\nthe world's number one dancer someday."
+  },
+  "u_62d868537c75": {
+   "faithful": "Oh, @M, how are you?\\nI was just practicing my dancing.\\nI want to become the world's number one dancer.",
+   "final": "Oh, @M, how are you?\\nI was just practicing my dancing.\\nI want to be the world's number one dancer."
+  },
+  "u_f49ac1fb1c42": {
+   "faithful": "You mean the girl with the long ears?\\nYes, I think I saw her\\nin Tomus's village, I believe.",
+   "final": "The girl with the long ears?\\nYes, I think I saw her\\nin Tomus's village."
+  },
+  "u_c2e3454590ed": {
+   "faithful": "Oh, @M, how are you?\\nIf it's the girl with the long ears,\\nI did see her in Tomus's village.",
+   "final": "Oh, @M, how are you?\\nThe girl with the long ears?\\nI did see her in Tomus's village."
+  },
+  "u_3f59c9945aee": {
+   "faithful": "Well, you finally noticed, good.\\nWearing a fake mustache and drinking liquor,\\nthat's no good, you know. You scared me.",
+   "final": "Well, you finally noticed. Good.\\nFake mustache and drinking liquor?\\nThat's no good! You scared me."
+  },
+  "u_9f294bc65b42": {
+   "faithful": "I'm Amy, a bunny girl.\\nThis is my home, so relax.\\nWhy did you do a thing like that?",
+   "final": "I'm Amy, a bunny girl.\\nThis is my home, so relax.\\nWhy did you do that?"
+  },
+  "u_0b790d0c7724": {
+   "faithful": "I see... I thought there might be\\na long-eared companion like you here.",
+   "final": "I see... I thought there might be\\na long-eared friend like you here."
+  },
+  "u_d4d5fa5eafdd": {
+   "faithful": "Sorry.\\nThese ears are just decoration.\\nAh, but wait a moment...",
+   "final": "Sorry.\\nThese ears are just decoration.\\nAh, but wait a moment..."
+  },
+  "u_33159cff33b1": {
+   "faithful": "Yes, yes, that's right, I'm sure...\\nWhen I went to Tomus's village to the east,\\nI caught sight of a girl with long ears.",
+   "final": "Yes, yes, that's right...\\nWhen I went east to Tomus's village,\\nI saw a girl with long ears."
+  },
+  "u_380a9bdeeada": {
+   "faithful": "Don't ever do a thing like that again.\\nEveryone was worried about you.\\nBe careful on your journey.",
+   "final": "Don't ever do that again.\\nEveryone was worried about you.\\nBe careful on your journey."
+  },
+  "u_7b1b4a4772a1": {
+   "faithful": "I'm practicing my dancing.\\nSo I think I'll be at home.\\nCome visit me anytime.",
+   "final": "I'm practicing my dancing.\\nSo I'll be at home.\\nCome visit me anytime."
+  },
+  "u_9ed839c38783": {
+   "faithful": "A magic ring that can move you instantly",
+   "final": "A magic ring that moves you instantly"
+  },
+  "u_177416dd243b": {
+   "faithful": "Steel Axe\\nWhen equipped, attack power rises by [14][17] points.",
+   "final": "Steel Axe\\nWhen equipped, attack power\\nrises by [14][17] points."
+  },
+  "u_a956706cba77": {
+   "faithful": "Iron Sword\\nWhen equipped, attack power rises by [14][13] points.",
+   "final": "Iron Sword\\nWhen equipped, attack power\\nrises by [14][13] points."
+  },
+  "u_f57a923a8479": {
+   "faithful": "Iron Armor\\nWhen equipped, defense power rises by [14][15] points.",
+   "final": "Iron Armor\\nWhen equipped, defense power\\nrises by [14][15] points."
+  }
+ },
+ "bad": {}
+}

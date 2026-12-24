@@ -1,0 +1,95 @@
+{
+ "batch_id": "b062_bank_049",
+ "ok": true,
+ "units": {
+  "u_ed295e42ac14": {
+   "faithful": "We are the Talb. Welcome to Riska's village, traveler.",
+   "final": "We are the Talb.\\nWelcome to Riska's village, traveler."
+  },
+  "u_89f0862ba4b6": {
+   "faithful": "Oh, oh, it's the Great Priest! Thank you so very much. Karialand has been saved.",
+   "final": "Oh, it's the Great Priest!\\nThank you so much.\\nKarialand is saved."
+  },
+  "u_2049652af135": {
+   "faithful": "Oh, could you be...? As I thought, you are one of the Monbit. So the rumors were true.",
+   "final": "Oh, could you be...?\\nYou are of the Monbit, as I thought.\\nSo the rumors were true."
+  },
+  "u_3324a7ff3c22": {
+   "faithful": "Moreover, to think the dragon was alive too! The people who had despaired will all be heartened.\\n{1E}It seems Evil King Redda is secretly keeping Karia's seal, which is needed to evolve the dragon.\\n{1E}Great Priest of the Monbit, I beg you: raise a splendid dragon and defeat Evil Emperor Gheel.",
+   "final": "And the dragon lives too! Those who had lost all hope will take heart again.\\n{1E}Evil King Redda is said to be hiding Karia's seal, needed to evolve the dragon.\\n{1E}Great Priest of the Monbit, please! Raise a splendid dragon and defeat Evil Emperor Gheel."
+  },
+  "u_216bf99958cc": {
+   "faithful": "Hey, hello. Nice weather, isn't it? If only the world were at peace, it'd be perfect.",
+   "final": "Hey, hello.\\nNice weather, isn't it?\\nIf the world were at peace, it'd be perfect."
+  },
+  "u_42caa50cb6f7": {
+   "faithful": "Hey, hello. Nice weather, isn't it? Don't go into the field, please.",
+   "final": "Hey, hello.\\nNice weather, isn't it?\\nPlease don't go into the field."
+  },
+  "u_a503ba90e9a9": {
+   "faithful": "Hey, hey, that's a problem! This is the field of exploding mushrooms! Why are you giving them away?",
+   "final": "Hey, hey, that's no good!\\nThis is the exploding mushroom field!\\nWhy are you giving them away?"
+  },
+  "u_201b64841cca": {
+   "faithful": "Will you scold @D?\\n",
+   "final": "Scold @D?\\n"
+  },
+  "u_8210e2389eeb": {
+   "faithful": "@M scolded @D.\\n@D burst into tears.\\n",
+   "final": "@M scolded @D.\\n@D burst into tears.\\n"
+  },
+  "u_a638ecbb0c08": {
+   "faithful": "Gya-waan, gya-waan.\\nGya-waan, gya-waan.\\nGya-waan, gya-waan.",
+   "final": "Gya-waan, gya-waan.\\nGya-waan, gya-waan.\\nGya-waan, gya-waan."
+  },
+  "u_d0c6a344bd63": {
+   "faithful": "All right, all right. It was a child's doing. I was being childish too.",
+   "final": "All right, all right.\\nIt was a child's doing.\\nI was being childish too."
+  },
+  "u_f4c1721dac47": {
+   "faithful": "Well? Will you take one of the grown mushrooms with you?",
+   "final": "Well? Will you take one of\\nthe grown mushrooms?\\n"
+  },
+  "u_3bb2a2afaa23": {
+   "faithful": "@M did not scold @D.\\n\\n@D is smiling happily.\\n",
+   "final": "@M did not scold @D.\\n\\n@D is smiling happily.\\n"
+  },
+  "u_e798081cee9a": {
+   "faithful": "That's right, it was a child's doing. I got carried away too, and that was wrong of me. Well, be more careful from now on.",
+   "final": "You're right, it was a child's doing.\\nI got carried away too, my fault.\\nWell, be more careful from now on."
+  },
+  "u_323ec222c266": {
+   "faithful": "Then I'll give you one mushroom. Be careful it doesn't explode.",
+   "final": "Then I'll give you one mushroom.\\nBe careful it doesn't explode.\\n"
+  },
+  "u_a3e2439221cb": {
+   "faithful": "However, @[10]'s belongings are full,\\nso they cannot receive @[11].",
+   "final": "But @[10]'s pack is full,\\nso they can't take @[11]."
+  },
+  "u_d9e44a6e1e03": {
+   "faithful": "Is that so? I don't mind, though. Well, a child being lively is best. Travel carefully, now.",
+   "final": "Is that so? I don't mind.\\nWell, a lively child is best.\\nTravel carefully, now."
+  },
+  "u_9f930b115983": {
+   "faithful": "Are you heading for Redda's castle? It may be none of my business, but is your equipment in order?\\n{1E}You'd best be careful of the ones that attack from far away.",
+   "final": "Heading for Redda's castle?\\nMaybe it's none of my business, but\\nis your equipment in order?\\n{1E}Best be careful of foes that\\nattack from far away."
+  },
+  "u_ec6341fe8ee8": {
+   "faithful": "Long ago, the hero of Karialand is said to have protected himself from flames with the Megaro Shield.",
+   "final": "Long ago, Karialand's hero\\nprotected himself from flames\\nwith the Megaro Shield."
+  },
+  "u_3c15039b21bc": {
+   "faithful": "Evil King Redda is said to use fire often. An ordinary shield won't hold it off.\\n{1E}Long ago, the Megaro Shield used by this country's hero is said to be hidden in the northern cave.\\n{1E}But that northern cave should be ravaged by the evil ones too. Whether you can get the shield or not...",
+   "final": "Evil King Redda is said to\\nuse fire often. An ordinary shield\\nwon't hold it off.\\n{1E}Long ago, the Megaro Shield used by\\nthis land's hero is said to be\\nhidden in the northern cave.\\n{1E}But that northern cave should be\\nravaged by the evil ones too.\\nWhether you can get the shield..."
+  },
+  "u_3cc8ebfd4a9a": {
+   "faithful": "The one who saved Karialand was a long-eared traveling boy with great courage and strength.",
+   "final": "The one who saved Karialand was\\na long-eared traveling boy of\\ngreat courage and strength."
+  },
+  "u_8ad3925455ea": {
+   "faithful": "So you are the one who saved Karialand. Thank you very much.",
+   "final": "So you saved Karialand.\\nThank you very much."
+  }
+ },
+ "bad": {}
+}

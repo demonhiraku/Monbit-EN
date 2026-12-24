@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw063_b040_bank_033",
+ "source_batch": "b040_bank_033",
+ "scene": "bank_033",
+ "names": "短剣 = Dirk; ドクトリ草 = Doctor Grass (short: Doctgrass); シビレの粉 = Numb Powder (short: NumbPwd); 旅のマント = Trip Cape",
+ "fingerprint": "f0adfeac38bc587b",
+ "rows": [
+  {
+   "unit_id": "u_a5675123d55d",
+   "class": "dialogue",
+   "jp": "しかし{1A}光の無い今となっては\\n{1A}それを{1A}また探すのも無理なこと{1B}\\n{1A}光が戻ることは{1A}無いのだろうか？",
+   "jp_show": "しかし 光の無い今となっては\\n それを また探すのも無理なこと \\n 光が戻ることは 無いのだろうか？",
+   "old_en": "But now that there is no light,\\nsearching for it again is impossible.\\nWill the light ever return?",
+   "constraints": "max_slot=59;lines<=1",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "63",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=59;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5362ecf7a77f",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは道具屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちは道具屋だよ\\n どんな用事かね？",
+   "old_en": "Welcome.\\nThis is an item shop.\\nWhat can I do for you?",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "33",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b8825586b51f",
+   "class": "markerless-plain",
+   "jp": "ドクトリ草（どくとりそう）\\n体内の毒・マヒ・シビレを{1A}すべて\\n消し去ることができる{1A}便利な薬草",
+   "jp_show": "ドクトリ草（どくとりそう）\\n体内の毒・マヒ・シビレを すべて\\n消し去ることができる 便利な薬草",
+   "old_en": "Doctor Grass\\nA handy herb that can wipe away\\nall poison, paralysis, and numbness in the body",
+   "constraints": "max_slot=61",
+   "fit": {
+    "src": "61",
+    "enc_bytes": "65",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=61"
+   }
+  },
+  {
+   "unit_id": "u_7e2c22a38688",
+   "class": "markerless-plain",
+   "jp": "シビレの粉（しびれのこな）\\n魔物たちを{1A}シビレさせ\\n攻撃力を下げる粉・近い敵たちに有効",
+   "jp_show": "シビレの粉（しびれのこな）\\n魔物たちを シビレさせ\\n攻撃力を下げる粉・近い敵たちに有効",
+   "old_en": "Numb Powder\\nA powder that numbs monsters\\nand lowers their attack power. Effective on nearby enemies",
+   "constraints": "max_slot=58",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "70",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58"
+   }
+  }
+ ]
+}

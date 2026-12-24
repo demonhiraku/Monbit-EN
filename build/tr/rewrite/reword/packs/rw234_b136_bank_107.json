@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw234_b136_bank_107",
+ "source_batch": "b136_bank_107",
+ "scene": "bank_107",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; カリアランド = Karialand; シーアランド = Sealand; 邪帝ギール = Gheel; アイスボンバ = Ice Bomber (short: IceBomb); キクージ = Kikuji; ウルバ = Ulba; ウタル = Utal; 大神官 = Great Priest; ポッポ族 = Poppo",
+ "fingerprint": "213bc729c372cc9d",
+ "rows": [
+  {
+   "unit_id": "u_8b66ada99944",
+   "class": "dialogue",
+   "jp": "ウルバの村へ{1A}ようこそ{1B}\\n{1A}この村には{1A}望遠鏡が\\n{1A}あるんだぜ{1B}",
+   "jp_show": "ウルバの村へ ようこそ \\n この村には 望遠鏡が\\n あるんだぜ",
+   "old_en": "Welcome to Ulba's village.\\nWe've got a telescope here,\\nyou know!",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "43",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9cd986685dc1",
+   "class": "dialogue",
+   "jp": "この世界のどこかの島に\\n{1A}邪悪の者のいない\\n{1A}平和な町が{1A}あるんですってね{1B}",
+   "jp_show": "この世界のどこかの島に\\n 邪悪の者のいない\\n 平和な町が あるんですってね",
+   "old_en": "They say there's a peaceful town on some island in this world, with no evil one.",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "48",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_1e50e9774e7b",
+   "class": "dialogue",
+   "jp": "アメリランドと\\n{1A}オースランドの間には{1A}海をつなぐ\\n{1A}トンネルが{1A}あるんだぜ{1B}",
+   "jp_show": "アメリランドと\\n オースランドの間には 海をつなぐ\\n トンネルが あるんだぜ",
+   "old_en": "There's a tunnel linking the seas between Amerirand and Ausland, you know.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "51",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_122c2027c91e",
+   "class": "dialogue",
+   "jp": "ドラゴンて{1A}飼い主の大神官が\\n{1A}愛情のある行いをするほど\\n{1A}強い味方に{1A}なってくれんでしょ{1B}",
+   "jp_show": "ドラゴンて 飼い主の大神官が\\n 愛情のある行いをするほど\\n 強い味方に なってくれんでしょ",
+   "old_en": "The more its master, the Great Priest, acts with love, the stronger an ally the dragon becomes, right?",
+   "constraints": "max_slot=57;lines<=1",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "64",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5976c53c00c2",
+   "class": "dialogue",
+   "jp": "アイスボンバという\\n{1A}氷を粉々にしてしまう道具が\\n{1A}あるということですな、",
+   "jp_show": "アイスボンバという\\n 氷を粉々にしてしまう道具が\\n あるということですな、",
+   "old_en": "They say there's a tool called Ice Bomber\\nthat shatters ice to pieces, I hear.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "50",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_11b851a1b49c",
+   "class": "dialogue",
+   "jp": "このオースランドの東へまわると\\n{1A}ウタルの村があるんだ\\n{1A}かぼちゃの家に住んでるんだ",
+   "jp_show": "このオースランドの東へまわると\\n ウタルの村があるんだ\\n かぼちゃの家に住んでるんだ",
+   "old_en": "Go around to the east of Ausland and you'll find Utal's village.\\nHe lives in a pumpkin house.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "59",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f8bc06d47926",
+   "class": "dialogue",
+   "jp": "浮遊大陸には{1A}平和の鐘があっての\\n{1A}それが鳴りひびく時は{1A}この世界が\\n{1A}平和である{1A}証じゃったんじゃ\\n{1E}それが{1A}邪帝ギールが現れてからは\\n{1A}平和の鐘の音は{1A}ピタリと\\n{1A}聞こえんようになってしもうた",
+   "jp_show": "浮遊大陸には 平和の鐘があっての\\n それが鳴りひびく時は この世界が\\n 平和である 証じゃったんじゃ\\n{1E}それが 邪帝ギールが現れてからは\\n 平和の鐘の音は ピタリと\\n 聞こえんようになってしもうた",
+   "old_en": "The floating continent had a Bell of Peace.\\nWhen it rang out, it proved this world was at peace.\\n{1E}But since the Evil Emperor Gheel appeared,\\nthe Bell of Peace has fallen completely silent.",
+   "constraints": "max_slot=120;lines<=6",
+   "fit": {
+    "src": "120",
+    "enc_bytes": "122",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "9",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=120;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_7a16eeeccd0d",
+   "class": "dialogue",
+   "jp": "どう？{1A}浮遊大陸は見れましたか？\\n{1A}浮遊大陸は{1A}南西の海上の空に\\n{1A}浮かんでいるのよ{1B}",
+   "jp_show": "どう？ 浮遊大陸は見れましたか？\\n 浮遊大陸は 南西の海上の空に\\n 浮かんでいるのよ",
+   "old_en": "Well? Did you see the floating continent?\\nIt floats in the sky over the sea to the southwest.",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "63",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  }
+ ]
+}

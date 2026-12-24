@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw191_b111_bank_086",
+ "source_batch": "b111_bank_086",
+ "scene": "bank_086",
+ "names": "邪帝ギール = Gheel; サトリメス = Satrimes; ブーメラン = Boomerang (short: Bmrng); 水晶のナイフ = Crystal Knife (short: Crystal); 星のナイフ = Star Knife (short: StarKnife); 真実の玉 = Truth Orb (short: TrueOrb)",
+ "fingerprint": "0b1f503e13a55789",
+ "rows": [
+  {
+   "unit_id": "u_04bdaa964bdf",
+   "class": "dialogue",
+   "jp": "こんな島{1A}来なきゃよかったわ\\n{1A}国の{1A}お母さんに会いたい…\\n{1A}お母さん{1A}私を許してっ{1B}",
+   "jp_show": "こんな島 来なきゃよかったわ\\n 国の お母さんに会いたい…\\n お母さん 私を許してっ",
+   "old_en": "I wish I'd never come to this island. I want to see my mother back home... Mother, forgive me.",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "58",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_01aa79e53211",
+   "class": "dialogue",
+   "jp": "誰か{1A}サトリメスを\\n{1A}倒しては{1A}くれないだろうか？\\n{1A}でないと{1A}永久にオレたちは…",
+   "jp_show": "誰か サトリメスを\\n 倒しては くれないだろうか？\\n でないと 永久にオレたちは…",
+   "old_en": "Won't someone\\n defeat Satrimes for us?\\n Otherwise we're stuck forever...",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "48",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a688f19c1e42",
+   "class": "dialogue",
+   "jp": "つめたくて{1A}さみしくて\\n{1A}もうイヤ{1A}こんなところ{1B}\\n{1A}どこが{1A}ユートピアの島なの{1B}{1B}",
+   "jp_show": "つめたくて さみしくて\\n もうイヤ こんなところ \\n どこが ユートピアの島なの",
+   "old_en": "It's cold and lonely.\\n I've had enough of this place.\\n What's utopian about this island?",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "55",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b24918e15749",
+   "class": "dialogue",
+   "jp": "こんなことなら\\n{1A}友だちの言うことを\\n{1A}聞いとくんだったよ{1A}あーあ…",
+   "jp_show": "こんなことなら\\n 友だちの言うことを\\n 聞いとくんだったよ あーあ…",
+   "old_en": "If I'd known,\\n I should have listened\\n to my friend. Oh, what a shame...",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "43",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_466d6372a600",
+   "class": "dialogue",
+   "jp": "おまえ{1A}よく幻を見破ったねえ\\n{1A}みな{1A}だまされてるとも知らず\\n{1A}おとなしく{1A}えさになったのに{1B}",
+   "jp_show": "おまえ よく幻を見破ったねえ\\n みな だまされてるとも知らず\\n おとなしく えさになったのに",
+   "old_en": "You saw through the illusion well.\\n Everyone else became bait\\n without even knowing they were fooled.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "65",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6e50340e72d3",
+   "class": "dialogue",
+   "jp": "ウヒヒヒヒ{1A}おまえたち\\n{1A}悪いけど{1A}帰ることはできないよ\\n{1A}本当の事を{1A}話されては困るのさ\\n{1E}タマシイとなって\\n{1A}この島で{1A}楽しく暮すんだね{1B}\\n{1A}仲間は{1A}いっぱいいるよ{1A}ウヒヒヒ",
+   "jp_show": "ウヒヒヒヒ おまえたち\\n 悪いけど 帰ることはできないよ\\n 本当の事を 話されては困るのさ\\n{1E}タマシイとなって\\n この島で 楽しく暮すんだね \\n 仲間は いっぱいいるよ ウヒヒヒ",
+   "old_en": "Hee hee hee hee. Sorry, you lot,\\n you can't go home. It's a problem\\n if you tell the truth.\\n{1E}\\nBecome spirits and live happily\\n on this island. Plenty of friends\\n here. Hee hee hee.",
+   "constraints": "max_slot=101;lines<=1",
+   "fit": {
+    "src": "101",
+    "enc_bytes": "116",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=101;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3cb80b152f50",
+   "class": "dialogue",
+   "jp": "この町へ来てから\\n{1A}ふしぎなことに{1A}腹が減らないんだ\\n{1A}なんにしても{1A}いい町だわなあ",
+   "jp_show": "この町へ来てから\\n ふしぎなことに 腹が減らないんだ\\n なんにしても いい町だわなあ",
+   "old_en": "Since I came to this town,\\n strangely I never get hungry.\\n Anyway, it's a good town.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "54",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_49491b57615f",
+   "class": "dialogue",
+   "jp": "まあ{1B}{1A}邪悪の者を倒しに旅を…\\n{1A}えらいのねえ{1B}\\n{1A}でも{1A}この町は平和そのものよ",
+   "jp_show": "まあ 邪悪の者を倒しに旅を…\\n えらいのねえ \\n でも この町は平和そのものよ",
+   "old_en": "My, traveling to defeat the evil one...\\n how admirable.\\n But this town is pure peace.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "54",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw162_b094_bank_071",
+ "source_batch": "b094_bank_071",
+ "scene": "bank_071",
+ "names": "邪王バーブ = Baab; ブラキール = Brakeel; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); アゼス = Azes; セイドン = Seidon; アルマ = Alma; ポロッサ = Porossa; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "86ece683d66b31f4",
+ "rows": [
+  {
+   "unit_id": "u_ece81f62f1ff",
+   "class": "dialogue",
+   "jp": "皆が{1A}呪いをとかれるとは…\\n{1A}アゼスさまが{1A}来たんじゃろか？\\n{1A}そ{1A}そうにちがいないわえ{1B}\\n{1E}あたしが{1A}まだ若いころにゃ\\n{1A}アゼスさまは{1A}娘たちのあこがれ{1B}\\n{1A}アゼスさま…ひと目みたかったのう",
+   "jp_show": "皆が 呪いをとかれるとは…\\n アゼスさまが 来たんじゃろか？\\n そ そうにちがいないわえ \\n{1E}あたしが まだ若いころにゃ\\n アゼスさまは 娘たちのあこがれ \\n アゼスさま…ひと目みたかったのう",
+   "old_en": "Everyone's curse is lifted...\\n Did Lord Azes come?\\n Y-yes, he must have!\\n{1E}When I was young,\\n Lord Azes was all the girls' idol.\\n Lord Azes... I wanted to see him once.",
+   "constraints": "max_slot=104;lines<=1",
+   "fit": {
+    "src": "104",
+    "enc_bytes": "108",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=104;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_64ea354266ec",
+   "class": "dialogue",
+   "jp": "おそろしや{1A}おそろしや…\\n{1A}ブラキールの呪いを{1A}破れるのは\\n{1A}昔聞いた{1A}アゼスさまの力だけじゃ",
+   "jp_show": "おそろしや おそろしや…\\n ブラキールの呪いを 破れるのは\\n 昔聞いた アゼスさまの力だけじゃ",
+   "old_en": "How dreadful, how dreadful...\\n The only thing that can break Brakeel's curse\\n is Lord Azes's power, as I heard long ago.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "76",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_bd08ac3c32f8",
+   "class": "dialogue",
+   "jp": "わあっ{1B}{1A}よかったあ{1B}\\n{1A}海もきれいになって{1A}セイドンの子\\n{1A}元気に{1A}海へ帰っていったわ{1B}",
+   "jp_show": "わあっ よかったあ \\n 海もきれいになって セイドンの子\\n 元気に 海へ帰っていったわ",
+   "old_en": "Oh, thank goodness!\\n The sea is clean again, and Seidon's child\\n went back to the sea, safe and sound.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "65",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_474460d7b8da",
+   "class": "dialogue",
+   "jp": "きっと{1A}セイドンの親も\\n{1A}海のどこかで{1A}心配してるでしょう\\n{1A}会えると{1A}いいわねー{1B}",
+   "jp_show": "きっと セイドンの親も\\n 海のどこかで 心配してるでしょう\\n 会えると いいわねー",
+   "old_en": "Surely Seidon's parent is\\n worrying somewhere in the sea.\\n I hope they meet again.",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "51",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2472cf5a86e9",
+   "class": "dialogue",
+   "jp": "よかったなあ{1A}お池にいる\\n{1A}セイドンの子も{1A}ぶじで{1B}\\n{1A}でもお…\\n{1E}水は{1A}きれいには{1A}ならないのかな\\n{1A}きれいになれば{1A}セイドンの子も\\n{1A}海へ{1A}帰って行けるのになあ{1B}",
+   "jp_show": "よかったなあ お池にいる\\n セイドンの子も ぶじで \\n でもお…\\n{1E}水は きれいには ならないのかな\\n きれいになれば セイドンの子も\\n 海へ 帰って行けるのになあ",
+   "old_en": "Thank goodness. Seidon's child in the pond\\n is safe too.\\n But...\\n{1E}I wonder if the water won't get clean.\\n If it did, Seidon's child\\n could go back to the sea.",
+   "constraints": "max_slot=91;lines<=1",
+   "fit": {
+    "src": "91",
+    "enc_bytes": "105",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=91;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6edef4a03948",
+   "class": "dialogue",
+   "jp": "こわくて{1A}皆{1A}外へ出られないのよ\\n{1A}困ったなー{1A}あっそういえば…\\n{1A}お池に{1A}セイドンの子がいたわ{1B}\\n{1E}セイドンは海に住む{1A}動物なのよ\\n{1A}その子どもが{1A}海が汚れたので\\n{1A}川をのぼり{1A}町へ逃げてきたのよ\\n{1E}でも{1A}川も汚れてしまったので\\n{1A}みんなで池を{1A}つくってあげて\\n{1A}そこに{1A}入れてあげたのよ\\n{1E}あの{1A}セイドンの子\\n{1A}ブラキールに{1A}なにも\\n{1A}されなかったかしら？{1A}心配だわ…",
+   "jp_show": "こわくて 皆 外へ出られないのよ\\n 困ったなー あっそういえば…\\n お池に セイドンの子がいたわ \\n{1E}セイドンは海に住む 動物なのよ\\n その子どもが 海が汚れたので\\n 川をのぼり 町へ逃げてきたのよ\\n{1E}でも 川も汚れてしまったので\\n みんなで池を つくってあげて\\n そこに 入れてあげたのよ\\n{1E}あの セイドンの子\\n ブラキールに なにも\\n されなかったかしら？ 心配だわ…",
+   "old_en": "Everyone is too scared to go outside.\\n What a mess... Ah, that reminds me...\\n There's a child of Seidon in the pond.\\n{1E}Seidon is an animal that lives in the sea.\\n Its child, because the sea got polluted,\\n swam up the river and fled to town.\\n{1E}But the river got polluted too, so\\n we all made a pond for it\\n and put it in there.\\n{1E}That child of Seidon...\\n I wonder if Brakeel did\\n anything to it? I'm worried...",
+   "constraints": "max_slot=211;lines<=1",
+   "fit": {
+    "src": "211",
+    "enc_bytes": "263",
+    "overflow_bytes": "52",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "17",
+    "pages": "7",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=211;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b649cbbe22ad",
+   "class": "dialogue",
+   "jp": "すげえ{1B}{1A}邪王をやっつけたの？\\n{1A}話に聞く{1A}モンビットの大神官か\\n{1A}それより強いんじゃないのかい{1B}",
+   "jp_show": "すげえ 邪王をやっつけたの？\\n 話に聞く モンビットの大神官か\\n それより強いんじゃないのかい",
+   "old_en": "Wow, you beat the Evil King?\\n Aren't you even stronger than\\n the Monbit Great Priest I've heard about?",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "67",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_317bdbfe0481",
+   "class": "dialogue",
+   "jp": "でもね…邪王たちをあやつってる\\n{1A}邪帝ギールって{1A}はんぱじゃないよ\\n{1A}もんのすごく{1A}強いんだってさ{1B}{1B}",
+   "jp_show": "でもね…邪王たちをあやつってる\\n 邪帝ギールって はんぱじゃないよ\\n もんのすごく 強いんだってさ",
+   "old_en": "But you know... the one controlling the Evil King and his lot,\\n Evil Emperor Gheel, is no joke.\\n They say he's incredibly strong.",
+   "constraints": "max_slot=57;lines<=1",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "87",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "batch_id": "b081_bank_064",
+ "scene": "bank_064",
+ "prev": [
+  {
+   "unit_id": "u_4c7b3964979b",
+   "jp": "よお めずらしくお客さんかい\\n こんな穴ぐらに よく来たな\\n ここじゃ @[11]を掘ってんだ"
+  },
+  {
+   "unit_id": "u_b76d0e0f0bcc",
+   "jp": "まあ せっかく来たんだ\\n @[11]を ひとつ持ってくかい？\\n"
+  }
+ ],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_9ec5036ca495",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=30;lines<=1",
+   "jp": "気が向いたら\\n{1A}いつでも{1A}来るといいや{1B}\\n{1A}まってるよ",
+   "jp_show": "気が向いたら\\n いつでも 来るといいや \\n まってるよ",
+   "legacy_len": 38
+  }
+ ]
+}

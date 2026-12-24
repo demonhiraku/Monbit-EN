@@ -1,0 +1,91 @@
+{
+ "batch_id": "b179_bank_130",
+ "ok": true,
+ "units": {
+  "u_f0f6f6ce7588": {
+   "faithful": "@[10] \\n @[10] \\n",
+   "final": "@[10] \\n @[10] \\n"
+  },
+  "u_b30cc46b44f4": {
+   "faithful": "Are you all right?\\n Please wake up quickly!\\n Something terrible has...\\n{1E}@[10]\\n Ah, thank goodness.\\n You've come to.",
+   "final": "Are you all right?\\n Please wake up!\\n Something awful has...\\n{1E}@[10]\\n Ah, thank goodness.\\n You're awake."
+  },
+  "u_db9e48bdc58d": {
+   "faithful": "If you are traveling beneath the floating continent,\\n please use this Hovercar.\\n Ah... um...\\n{1E}Please... do your best\\n against Evil Emperor Gheel.\\n I beg of you.",
+   "final": "If you're traveling under the floating continent,\\n please use this Hovercar.\\n Ah... um...\\n{1E}Please... do your best\\n against Evil Emperor Gheel.\\n I beg of you."
+  },
+  "u_5609baffee99": {
+   "faithful": "This is the Hovercar boarding platform.\\n Oh, it's you two.",
+   "final": "This is the Hovercar platform.\\n Oh, it's you."
+  },
+  "u_233cc753a29b": {
+   "faithful": "...\\n Please ride as you like.",
+   "final": "...\\n Please ride as you like."
+  },
+  "u_07e70c7dd924": {
+   "faithful": "Oh, you are of the Monbit tribe.\\n This is the underground vehicle,\\n the Hovercar boarding platform.\\n{1E}If it is you, then\\n please ride as you like.\\n \\n{1E}Ah... that's right.\\n On the surface, our\\n comrades are there, but...\\n{1E}Everyone was made small\\n by Gheel's curse.\\n \\n{1E}If you can get out to the surface,\\n I think it would be good\\n to take a magnifying glass.\\n{1E}I think the magnifying glass\\n was placed somewhere\\n in this underground area...\\n{1E}Now, please go ahead.\\n Step onto the center\\n of the platform.",
+   "final": "Oh, you're of the Monbit tribe.\\n This is the underground vehicle,\\n the Hovercar platform.\\n{1E}If it's you, then\\n please ride as you like.\\n \\n{1E}Ah... that's right.\\n Our comrades are on the surface, but...\\n{1E}Everyone was made small\\n by Gheel's curse.\\n \\n{1E}If you can get to the surface,\\n I think you should take\\n a magnifying glass.\\n{1E}I think the magnifying glass\\n was left somewhere\\n down here...\\n{1E}Now, please go ahead.\\n Step onto the center\\n of the platform."
+  },
+  "u_79924fe56e1f": {
+   "faithful": "Mm, who goes there?\\n \\n",
+   "final": "Mm, who goes there?\\n \\n"
+  },
+  "u_620d96a69785": {
+   "faithful": "From the look of you, you don't seem\\n to be in Evil Emperor Gheel's service, but...\\n \\n{1E}This is the Hovercar platform\\n for traveling underground.\\n I cannot let strangers ride.",
+   "final": "You don't look like one of\\n Evil Emperor Gheel's men, but...\\n \\n{1E}This is the Hovercar platform\\n for traveling underground.\\n I can't let strangers ride."
+  },
+  "u_371439204484": {
+   "faithful": "I'm sorry...\\n My power was not enough...\\n \\n{1E}The Evil In Stone was taken from us.\\n I am so sorry.\\n Ugh... I'm so ashamed...",
+   "final": "I'm sorry...\\n My power wasn't enough...\\n \\n{1E}The Evil In Stone was taken.\\n I'm so sorry.\\n Ugh... I'm so ashamed..."
+  },
+  "u_343d199d4e55": {
+   "faithful": "Underground there is the Spring of Revival.\\n You should go there by Hovercar.\\n And, praying for your safety in battle...\\n{1E}Hooray, hooray, @M!\\n Hooray, hooray, @Q!\\n Hooray, hooray, @D!",
+   "final": "The Spring of Revival is underground.\\n You should go there by Hovercar.\\n And, praying for your safety in battle...\\n{1E}Hooray, hooray, @M!\\n Hooray, hooray, @Q!\\n Hooray, hooray, @D!"
+  },
+  "u_9fe9a79154aa": {
+   "faithful": "I did not know you were of the Monbit tribe.\\n Forgive my rudeness.\\n Please go on through.",
+   "final": "I didn't know you were of the Monbit tribe.\\n Forgive my rudeness.\\n Please go on through."
+  },
+  "u_0d4ae31238b9": {
+   "faithful": "Ah, you lot!\\n Where did you come from?\\n Are you in Evil Emperor Gheel's service?",
+   "final": "Ah, you lot!\\n Where did you come from?\\n Are you with Evil Emperor Gheel?"
+  },
+  "u_d79b96d42a0c": {
+   "faithful": "No... you seem different.\\n You have clear eyes.\\n And oddly long ears, but...\\n{1E}Eh... M-Monbit tribe?!\\n Forgive my rudeness.\\n Please go on through.",
+   "final": "No... you seem different.\\n You have clear eyes.\\n And oddly long ears, but...\\n{1E}Eh... M-Monbit tribe?!\\n Forgive my rudeness.\\n Please go on through."
+  },
+  "u_c1f4c822affe": {
+   "faithful": "Oh... ohh!\\n At last, the dragon has become\\n a Holy Dragon...\\n{1E}Until now, the Holy Dragon\\n has been heard of only in legend.\\n Its power is said to shake heaven and earth...\\n{1E}If so, then defeating Evil Emperor Gheel\\n and building a peaceful world again\\n is no longer a dream.",
+   "final": "Oh... ohh!\\n At last, the dragon has become\\n a Holy Dragon...\\n{1E}Until now, the Holy Dragon\\n was only heard of in legend.\\n Its power is said to shake heaven and earth...\\n{1E}If so, then defeating Evil Emperor Gheel\\n and building a peaceful world again\\n is no longer a dream."
+  },
+  "u_801bb29cca7c": {
+   "faithful": "If you defeat Evil Emperor Gheel, the curse on my attendants\\n will be lifted and peace will be restored\\n to the world, but...\\n{1E}From now on, when you come from the lower world,\\n please come using Hoop.\\n You can return here easily, you see.",
+   "final": "If you defeat Evil Emperor Gheel, the curse on my attendants\\n will be lifted and peace restored\\n to the world, but...\\n{1E}From now on, when you come from the lower world,\\n please come using Hoop.\\n You can return here easily, you see."
+  },
+  "u_79fcf8f4961e": {
+   "faithful": "Ah... that's right.\\n From now on, when you come from the lower world,\\n please use Hoop.\\n{1E}You can come to this Floating Sage's room\\n in no time at all, you see.",
+   "final": "Ah... that's right.\\n From now on, when you come from the lower world,\\n please use Hoop.\\n{1E}You can come to this Floating Sage's room\\n in no time at all, you see."
+  },
+  "u_db341213b3f3": {
+   "faithful": "Oh, those ears... the Monbit tribe.\\n How good of you to come\\n all the way to the floating continent.",
+   "final": "Oh, those ears... the Monbit tribe.\\n How good of you to come\\n all the way to the floating continent."
+  },
+  "u_c97f74a39214": {
+   "faithful": "I am one who lives in the floating castle\\n and has tended the Bell of Peace,\\n which announces times of peace to the people of the lower world.",
+   "final": "I live in the floating castle\\n and tend the Bell of Peace,\\n which announces peace to the lower world."
+  },
+  "u_9a26fbc2134d": {
+   "faithful": "But the floating castle\\n was attacked by Evil Emperor Gheel,\\n so I fled underground.",
+   "final": "But the floating castle\\n was attacked by Evil Emperor Gheel,\\n so I fled underground."
+  },
+  "u_793ec094ced7": {
+   "faithful": "Gheel is a terrible fellow.\\n With his curse, he turned my attendants\\n into small forms... uuu...",
+   "final": "Gheel is a terrible fellow.\\n With his curse, he turned my attendants\\n into small forms... uuu..."
+  },
+  "u_463bbcb05f92": {
+   "faithful": "Gheel's aim is the fragment of the Demon Star Gheel\\n that lies here,\\n the In Stone that hides the source of evil.",
+   "final": "Gheel's aim is the fragment of the Demon Star Gheel\\n that lies here,\\n the In Stone that hides the source of evil."
+  }
+ },
+ "bad": {}
+}

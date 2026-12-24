@@ -1,0 +1,95 @@
+{
+ "batch_id": "b023_bank_019",
+ "ok": true,
+ "units": {
+  "u_3057bbf6ade1": {
+   "faithful": "Tomohon",
+   "final": "Tomohon"
+  },
+  "u_2946bb2d3544": {
+   "faithful": "Traveling Boy",
+   "final": "Traveling Boy"
+  },
+  "u_90e57b41f0f8": {
+   "faithful": "Hero's Old Woman",
+   "final": "Hero's Old Woman"
+  },
+  "u_13bd9c8df1db": {
+   "faithful": "Bite",
+   "final": "Bite"
+  },
+  "u_60d9b0638dfe": {
+   "faithful": "Attack Power",
+   "final": "Attack"
+  },
+  "u_2557c1078773": {
+   "faithful": "Defense Power",
+   "final": "Defense"
+  },
+  "u_037b0f62d5bf": {
+   "faithful": "Agility",
+   "final": "Agility"
+  },
+  "u_d31931c8c553": {
+   "faithful": "ake...ko [17][18]sadott",
+   "final": "ake...ko [17][18]sadott"
+  },
+  "u_d50101ebb9f5": {
+   "faithful": "There's nothing to be done. Let's wait for someone else, some traveler, to pass by.\\n I'm so sorry...",
+   "final": "Can't be helped. Let's wait for another traveler to pass by.\\n Sorry about that..."
+  },
+  "u_e87a3e1d6552": {
+   "faithful": "No, no, that's quite all right.\\n Please don't push yourself.\\n Well, I'm sure it'll work out somehow...",
+   "final": "No, no, it's fine.\\n Don't strain yourself.\\n I'm sure it'll work out somehow..."
+  },
+  "u_b08c280ffd48": {
+   "faithful": "Oh dear, I'm in a fix.\\n The cart's wheel got stuck in a rut\\n and it won't move at all.\\n{1E}Sorry, but could you\\n lend me a hand, by any chance?",
+   "final": "Oh dear, I'm in a fix.\\n The cart's wheel got stuck in a rut\\n and it won't move at all.\\n{1E}Sorry, but could you\\n lend me a hand?"
+  },
+  "u_4a89e671b56d": {
+   "faithful": "That would be a lifesaver.\\n So, could you push it up\\n from behind a little?",
+   "final": "That'd be a lifesaver.\\n Could you push it up\\n from behind a little?"
+  },
+  "u_cf927b071436": {
+   "faithful": "Eh? Ah, no... ha ha ha.\\n It's, it's quite cold, isn't it.\\n I'll wait for someone else to pass by.",
+   "final": "Eh? Ah, no... ha ha ha.\\n It's, it's pretty cold, isn't it.\\n I'll wait for someone else to pass by."
+  },
+  "u_b56b323b9c5b": {
+   "faithful": "Grr, grr, grr.\\nThe cart won't move.\\nIt seems there isn't enough strength.",
+   "final": "Grr, grr, grr.\\nThe cart won't move.\\nNot enough strength, it seems."
+  },
+  "u_e14b7223ae85": {
+   "faithful": "No good after all, huh...\\n What a fix. If we dawdle like this,\\n some monster might come out...\\n{1E}There's nothing to be done. Let's wait for someone else, some traveler, to pass by.\\n I'm so sorry...",
+   "final": "No good after all, huh...\\n What a fix. If we dawdle,\\n a monster might show up...\\n{1E}Can't be helped. Let's wait for another traveler to pass by.\\n Sorry about that..."
+  },
+  "u_eeba69989738": {
+   "faithful": "The cart moved",
+   "final": "The cart moved"
+  },
+  "u_af7d9c5dfc14": {
+   "faithful": "Woohoo, it moved!\\n Thanks to you, I'm saved.\\n Thank you so much.\\n{1E}I live in Alma Village.\\n If you ever come to the village,\\n please do stop by.\\n{1E}Sorry, but I'm in a hurry...\\n You really saved me.\\n Be sure to come to the village, okay?",
+   "final": "Woohoo, it moved!\\n Thanks to you, I'm saved.\\n Thank you so much.\\n{1E}I live in Alma Village.\\n If you ever come to the village,\\n please do stop by.\\n{1E}Sorry, but I'm in a hurry...\\n You really saved me.\\n Be sure to come to the village, okay?"
+  },
+  "u_47493d319302": {
+   "faithful": "aro...mado...ko",
+   "final": "aro...mado...ko"
+  },
+  "u_3930ca700b85": {
+   "faithful": "That\\ncannot be used here.",
+   "final": "That\\ncan't be used here."
+  },
+  "u_60bbe69fef86": {
+   "faithful": "@[10]'s attack",
+   "final": "@[10]'s attack"
+  },
+  "u_9cf8ae8265f4": {
+   "faithful": "@[10]'s consecutive attack",
+   "final": "@[10]'s combo attack"
+  },
+  "u_f2c8f63cb974": {
+   "faithful": "A lightning-fast blow",
+   "final": "A lightning-fast blow"
+  }
+ },
+ "bad": {}
+}

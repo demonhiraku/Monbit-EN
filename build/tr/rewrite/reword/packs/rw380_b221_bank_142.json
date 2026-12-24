@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw380_b221_bank_142",
+ "source_batch": "b221_bank_142",
+ "scene": "bank_142",
+ "names": "邪王エロー = Ero; 邪帝ギール = Gheel; ドラゴンの卵 = Dragon Egg (short: DragonEgg); 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "4ed20d6a14bc28d8",
+ "rows": [
+  {
+   "unit_id": "u_e2dc95b1b871",
+   "class": "dialogue",
+   "jp": "ククククッ{1A}これは{1A}これは\\n{1A}モンビットの大神官の{1A}むすこどの\\n{1A}隠れていなされば{1A}よいものを…",
+   "jp_show": "ククククッ これは これは\\n モンビットの大神官の むすこどの\\n 隠れていなされば よいものを…",
+   "old_en": "Kukukuku! Well, well, well...\\n If the Monbit Great Priest's son had just stayed hidden, this would never have happened...",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "81",
+    "overflow_bytes": "28",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0441615fd4a5",
+   "class": "dialogue",
+   "jp": "わざわざ{1A}我がコマ要塞まで\\n{1A}おいでいただけるとはな{1A}クククク\\n{1A}それほど{1A}父の仇を討ちたいか？",
+   "jp_show": "わざわざ 我がコマ要塞まで\\n おいでいただけるとはな クククク\\n それほど 父の仇を討ちたいか？",
+   "old_en": "You came all the way to my Koma Fortress.\\n Kukukuku.\\n Do you want to avenge your father that badly?",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "66",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b97b2578a8a2",
+   "class": "dialogue",
+   "jp": "私も{1A}邪帝ギールさまに従う\\n{1A}·15·人の邪王のひとり{1A}エローよ\\n{1A}おまえの目的は{1A}果たせまいて",
+   "jp_show": "私も 邪帝ギールさまに従う\\n [15]人の邪王のひとり エローよ\\n おまえの目的は 果たせまいて",
+   "old_en": "I serve Evil Emperor Gheel too.\\n I am Ero, one of the [15] Evil Kings.\\n Your goal will not be achieved.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "65",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d440a3a9d1cb",
+   "class": "dialogue",
+   "jp": "その代わり{1A}冥土のみやげに\\n{1A}我が能力を{1A}とくと見よ\\n{1A}クククッ{1A}これぞ{1A}闇分身なり{1B}",
+   "jp_show": "その代わり 冥土のみやげに\\n 我が能力を とくと見よ\\n クククッ これぞ 闇分身なり",
+   "old_en": "In return, as a souvenir for the afterlife,\\n behold my power well.\\n Kukuku! This is the Shadow Clone.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "67",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_458c3a4813eb",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪が\\n光りかがやいた{1B}\\n{1A}\\nユーアの印は{1A}みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "jp_show": "モンビットの印の輪が\\n光りかがやいた \\n \\nユーアの印は みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "old_en": "The Monbit seal ring\\n shone brightly.\\n \\nYua's seal was guided\\n and set into the ring\\n of the Monbit seal.",
+   "constraints": "max_slot=59",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "67",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59"
+   }
+  },
+  {
+   "unit_id": "u_70077c980e33",
+   "class": "dialogue",
+   "jp": "何を{1A}おどろいておる{1B}\\n{1A}かべの映像を{1A}通して\\n{1A}すべては{1A}見せてもらったわ",
+   "jp_show": "何を おどろいておる \\n かべの映像を 通して\\n すべては 見せてもらったわ",
+   "old_en": "Why are you surprised?\\n Through the image on the wall,\\n I was shown everything.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "49",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_f81f44ea8cbc",
+   "class": "dialogue",
+   "jp": "ふふふ…\\n{1A}私だよ\\n{1A}私が{1A}邪帝ギールだよ",
+   "jp_show": "ふふふ…\\n 私だよ\\n 私が 邪帝ギールだよ",
+   "old_en": "Fufufu...\\n It is I.\\n I am Evil Emperor Gheel.",
+   "constraints": "max_slot=26;lines<=3",
+   "fit": {
+    "src": "26",
+    "enc_bytes": "28",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "130",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=26;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8aca905f5f5d",
+   "class": "dialogue",
+   "jp": "なるほどな{1A}大神官め\\n{1A}最後のドラゴンの卵を\\n{1A}むすこに託し{1A}隠しておったか",
+   "jp_show": "なるほどな 大神官め\\n 最後のドラゴンの卵を\\n むすこに託し 隠しておったか",
+   "old_en": "I see, Great Priest.\\n So you entrusted the last Dragon Egg\\n to your son and hid it away.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "58",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  }
+ ]
+}

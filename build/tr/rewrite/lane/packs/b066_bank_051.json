@@ -1,0 +1,144 @@
+{
+ "batch_id": "b066_bank_051",
+ "scene": "bank_051",
+ "prev": [
+  {
+   "unit_id": "u_15d5af0eaf88",
+   "jp": "れんきんじゅつしの\\n トビーちゃまの おうちだったら\\n どうぐやさんの にかいだよ"
+  },
+  {
+   "unit_id": "u_eb801f37d501",
+   "jp": "あんた 見たとこ若いのに\\n たいしたもんだね\\n おいら ソンケーしちゃうね"
+  }
+ ],
+ "next": [],
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; つるのロープ = Vine Rope; トビー = Toby; モッコロ = Mokkoro; トルポノ = Torpono; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_a72d76afc341",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=85;lines<=6",
+   "jp": "西の洞くつへ入るには\\n{1A}ロープでも使わにゃ\\n{1A}あの谷は{1A}渡れんだろうよ\\n{1E}たしか{1A}モッコロの村長さんが\\n{1A}つるのロープとかいう物を\\n{1A}持ってたはずだよ",
+   "jp_show": "西の洞くつへ入るには\\n ロープでも使わにゃ\\n あの谷は 渡れんだろうよ\\n{1E}たしか モッコロの村長さんが\\n つるのロープとかいう物を\\n 持ってたはずだよ",
+   "legacy_len": 133
+  },
+  {
+   "unit_id": "u_e9a4e6e50bd7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=62;lines<=3",
+   "jp": "この村はの{1A}昔からお湯が豊かでの\\n{1A}·17·つも温泉が{1A}ありますのじゃ\\n{1A}長生きの秘訣は{1A}やはり温泉じゃよ",
+   "jp_show": "この村はの 昔からお湯が豊かでの\\n [17]つも温泉が ありますのじゃ\\n 長生きの秘訣は やはり温泉じゃよ",
+   "legacy_len": 89
+  },
+  {
+   "unit_id": "u_f6a3674dbd4e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=77;lines<=6",
+   "jp": "トルポノの町が\\n{1A}すくわれたんですって{1B}\\n{1A}うわさだと{1A}旅の少年が\\n{1E}邪悪の者を{1A}倒したそうよ\\n{1A}すごいわよね\\n{1A}あなたも{1A}ガンバリなさい",
+   "jp_show": "トルポノの町が\\n すくわれたんですって \\n うわさだと 旅の少年が\\n{1E}邪悪の者を 倒したそうよ\\n すごいわよね\\n あなたも ガンバリなさい",
+   "legacy_len": 110
+  },
+  {
+   "unit_id": "u_666c1aa2b9d3",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=34",
+   "jp": "東にある{1A}トルポノの町が\\n{1A}炎にかこまれて{1A}ひどいことに…{1B}",
+   "jp_show": "東にある トルポノの町が\\n 炎にかこまれて ひどいことに…",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_327bbb21599f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "ありがとう{1A}ございました\\n{1A}おかげでも少し{1A}長生きが\\n{1A}できるようですじゃ{1B}",
+   "jp_show": "ありがとう ございました\\n おかげでも少し 長生きが\\n できるようですじゃ",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_d483432ad62a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "邪王レッダてのは\\n{1A}しまいにゃ{1A}カリアランドの人々を\\n{1A}火あぶりにでも{1A}する気かのう…",
+   "jp_show": "邪王レッダてのは\\n しまいにゃ カリアランドの人々を\\n 火あぶりにでも する気かのう…",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_fa7381534654",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=12",
+   "jp": "おお{1A}あなたは{1B}\\n{1A}\\n{1A}",
+   "jp_show": "おお あなたは \\n \\n",
+   "legacy_len": 13
+  },
+  {
+   "unit_id": "u_4b5f2ec33c2c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=72;lines<=1",
+   "jp": "＠Ｍどのと同じ\\n{1A}モンビット族の方ですな{1B}\\n{1A}\\n{1E}私は{1A}トビーという者\\n{1A}＠Ｍどのには\\n{1A}たいへん{1A}お世話になったのですよ",
+   "jp_show": "@Mどのと同じ\\n モンビット族の方ですな \\n \\n{1E}私は トビーという者\\n @Mどのには\\n たいへん お世話になったのですよ",
+   "legacy_len": 86
+  },
+  {
+   "unit_id": "u_97a0df554b2c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "これは{1A}ようこそ{1A}＠Ｍ殿{1B}\\n{1A}よく{1A}たずねて来てくださった\\n{1A}お元気で{1A}なによりです",
+   "jp_show": "これは ようこそ @M殿 \\n よく たずねて来てくださった\\n お元気で なによりです",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_02d49399dc9d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=117;lines<=1",
+   "jp": "邪帝ギールには{1A}まだたくさんの\\n{1A}邪悪なる部下の者達がおるそうです\\n{1A}気をつけて{1A}旅をしてくだされ{1B}\\n{1E}それはそうと{1A}お疲れでしょう\\n{1A}温泉にでも{1A}入ってってくだされ{1B}\\n{1A}門番には{1A}言ってありますので",
+   "jp_show": "邪帝ギールには まだたくさんの\\n 邪悪なる部下の者達がおるそうです\\n 気をつけて 旅をしてくだされ \\n{1E}それはそうと お疲れでしょう\\n 温泉にでも 入ってってくだされ \\n 門番には 言ってありますので",
+   "legacy_len": 190
+  },
+  {
+   "unit_id": "u_39eea0855116",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=62;lines<=3",
+   "jp": "この村の女の子は{1A}みんな美人よ{1B}\\n{1A}だって{1A}毎日温泉に入ってるから\\n{1A}お肌スベスベ{1A}まっ白{1B}{1A}うふふ",
+   "jp_show": "この村の女の子は みんな美人よ \\n だって 毎日温泉に入ってるから\\n お肌スベスベ まっ白 うふふ",
+   "legacy_len": 82
+  },
+  {
+   "unit_id": "u_030eb328626d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "この村にゃ\\n{1A}いい温泉があるって聞いたんでな\\n{1A}旅して{1A}ここまで来たんじゃ",
+   "jp_show": "この村にゃ\\n いい温泉があるって聞いたんでな\\n 旅して ここまで来たんじゃ",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_2d7c8b9da166",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=10;lines<=3",
+   "jp": "ほかのも\\n{1A}見てみ",
+   "jp_show": "ほかのも\\n 見てみ",
+   "legacy_len": 10
+  },
+  {
+   "unit_id": "u_51a7dc853462",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=6",
+   "jp": "るかい？\\n{1A}",
+   "jp_show": "るかい？\\n",
+   "legacy_len": 6
+  }
+ ]
+}

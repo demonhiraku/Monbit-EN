@@ -1,0 +1,27 @@
+{
+ "batch_id": "b192_bank_155",
+ "scene": "bank_155",
+ "prev": [
+  {
+   "unit_id": "u_6b81e5ff4ae0",
+   "jp": "@Mの ＭＰが回復した"
+  },
+  {
+   "unit_id": "u_1d5d173b61e9",
+   "jp": "@Qの ＭＰが回復した"
+  }
+ ],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_e86b3d8f35f2",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠Ｄの{1A}ＭＰが回復した",
+   "jp_show": "@Dの ＭＰが回復した",
+   "legacy_len": 19
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "batch_id": "b182_bank_137",
+ "scene": "bank_137",
+ "prev": [],
+ "next": [],
+ "names": "邪帝ギール = Gheel",
+ "rows": [
+  {
+   "unit_id": "u_3196e77d5eb3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "ふっふっふふふふふ\\n{1A}ついに{1A}来おったか\\n{1A}ここまで{1A}ふふふふ…",
+   "jp_show": "ふっふっふふふふふ\\n ついに 来おったか\\n ここまで ふふふふ…",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_544e1db78061",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=25;lines<=3",
+   "jp": "お会いできて\\n{1A}このギール\\n{1A}とても{1A}うれしいよ",
+   "jp_show": "お会いできて\\n このギール\\n とても うれしいよ",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_5e84fedea5df",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "正直{1A}その勇気は{1A}たいしたものよ\\n{1A}部下どもにも{1A}見習わせたいわ\\n{1A}ふふふふふ…",
+   "jp_show": "正直 その勇気は たいしたものよ\\n 部下どもにも 見習わせたいわ\\n ふふふふふ…",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_42f690d737f8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "おまえたちの{1A}生命など\\n{1A}いつでも{1A}奪うことができる…が\\n{1A}今は{1A}見逃してやるわ",
+   "jp_show": "おまえたちの 生命など\\n いつでも 奪うことができる…が\\n 今は 見逃してやるわ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_571a0233dbe6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "おまえたちのいう\\n{1A}平和の神とかにでも\\n{1A}感謝することだな{1A}はははは…",
+   "jp_show": "おまえたちのいう\\n 平和の神とかにでも\\n 感謝することだな はははは…",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_9904240488fc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "ふふふ…{1A}おまえたち\\n{1A}わしを{1A}追えるならば\\n{1A}追ってくるがよい{1B}",
+   "jp_show": "ふふふ… おまえたち\\n わしを 追えるならば\\n 追ってくるがよい",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_02e17044be66",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=164;lines<=1",
+   "jp": "が…せっかく助かった{1A}その生命\\n{1A}長生きしたくば{1A}二度とは\\n{1A}わしの前に{1A}現われぬことだな\\n{1E}言っておくが{1A}わしは隠れはせぬ{1B}\\n{1A}天空の{1A}浮遊大陸に\\n{1A}この身を{1A}移すだけよ{1B}\\n{1E}ふふふ…果して{1A}おまえたちに\\n{1A}浮遊大陸まで{1A}わしを追う\\n{1A}度胸は{1A}あるかな？{1A}はははは…",
+   "jp_show": "が…せっかく助かった その生命\\n 長生きしたくば 二度とは\\n わしの前に 現われぬことだな\\n{1E}言っておくが わしは隠れはせぬ \\n 天空の 浮遊大陸に\\n この身を 移すだけよ \\n{1E}ふふふ…果して おまえたちに\\n 浮遊大陸まで わしを追う\\n 度胸は あるかな？ はははは…",
+   "legacy_len": 217
+  },
+  {
+   "unit_id": "u_a8a4e9c210ad",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=3",
+   "jp": "だがな{1A}おまえたちは\\n{1A}それがため{1A}犯したまちがいに\\n{1A}気付くべきよ",
+   "jp_show": "だがな おまえたちは\\n それがため 犯したまちがいに\\n 気付くべきよ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_2959804cbc67",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "妖星ギールより受けたる\\n{1A}我が{1A}邪悪の力には{1A}とうてい\\n{1A}かなう者は{1A}いないのだとな{1B}",
+   "jp_show": "妖星ギールより受けたる\\n 我が 邪悪の力には とうてい\\n かなう者は いないのだとな",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_0c8e46c294ec",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "見れば{1A}さすがに\\n{1A}これまでの疲労は{1A}隠せぬようす\\n{1A}肩で{1A}息しとるようではないか？",
+   "jp_show": "見れば さすがに\\n これまでの疲労は 隠せぬようす\\n 肩で 息しとるようではないか？",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_9a827f26e336",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "ふふふふふ…{1A}それでは\\n{1A}話は{1A}これぐらいにしておくか\\n{1A}私も{1A}忙しい身なのでな",
+   "jp_show": "ふふふふふ… それでは\\n 話は これぐらいにしておくか\\n 私も 忙しい身なのでな",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_78f97242eba5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "おまえたちと{1A}遊んでやったがため\\n{1A}私の計画が\\n{1A}ちと{1A}遅れてしまったわ",
+   "jp_show": "おまえたちと 遊んでやったがため\\n 私の計画が\\n ちと 遅れてしまったわ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_e931a3d7345d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "よくここまで{1A}頑張ったものよ\\n{1A}そろそろ{1A}ここいらで\\n{1A}楽になっても{1A}よかろうよ",
+   "jp_show": "よくここまで 頑張ったものよ\\n そろそろ ここいらで\\n 楽になっても よかろうよ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_7b14722f2505",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "さあ{1A}おまえたち\\n{1A}最後に{1A}この邪帝ギールを\\n{1A}楽しませてもらおうか",
+   "jp_show": "さあ おまえたち\\n 最後に この邪帝ギールを\\n 楽しませてもらおうか",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_4329ca95ffc4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=3",
+   "jp": "はっはっ\\n{1A}ははははははは…\\n{1A}ゆくぞ{1B}{1B}",
+   "jp_show": "はっはっ\\n ははははははは…\\n ゆくぞ",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_513697b72979",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=15",
+   "jp": "＠·10·の\\n＠·11·が{1A}もどった{1B}",
+   "jp_show": "@[10]の\\n@[11]が もどった",
+   "legacy_len": 27
+  }
+ ]
+}

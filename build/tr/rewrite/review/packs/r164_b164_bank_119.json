@@ -1,0 +1,160 @@
+{
+ "batch_id": "r164_b164_bank_119",
+ "names": "邪帝ギール = Gheel; バスチ = Baschi; バニール = Banir; タルク = Tark; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_e6abeadedfd2",
+   "class": "dialogue",
+   "jp": "モンビット族の遺跡は\\n{1A}山が高くて{1A}入れないよ\\n{1A}空でも飛べなきゃ{1A}無理だね",
+   "jp_show": "モンビット族の遺跡は\\n 山が高くて 入れないよ\\n 空でも飛べなきゃ 無理だね",
+   "en": "The Monbit ruins are up in the mountains,\\n and they're too high to reach.\\n You'd have to fly to get in."
+  },
+  {
+   "unit_id": "u_e3fb962946b4",
+   "class": "dialogue",
+   "jp": "前に{1A}ほこらの南の湖にある\\n{1A}タルクの村で{1A}バスチという\\n{1A}弓つくりの伝説を{1A}聞いたっけな、",
+   "jp_show": "前に ほこらの南の湖にある\\n タルクの村で バスチという\\n 弓つくりの伝説を 聞いたっけな、",
+   "en": "Before, at Tark Village by the lake south of the shrine,\\n I heard the legend of Baschi, the bow maker."
+  },
+  {
+   "unit_id": "u_9f6a3fac5f13",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1A}良い名を\\n{1A}ありがとう{1A}ございました\\n{1A}また{1A}＠Ｍの町へ{1A}どうぞ{1B}",
+   "jp_show": "@M様 良い名を\\n ありがとう ございました\\n また @Mの町へ どうぞ",
+   "en": "@M, thank you so much for the fine name.\\n Do visit @M Town again."
+  },
+  {
+   "unit_id": "u_c6a54267aea3",
+   "class": "dialogue",
+   "jp": "わしゃ{1A}＠Ｍの町の町長です\\n{1A}みな{1A}新しい町の名を\\n{1A}すっかり{1A}気に入ったようです",
+   "jp_show": "わしゃ @Mの町の町長です\\n みな 新しい町の名を\\n すっかり 気に入ったようです",
+   "en": "I'm the mayor of @M Town.\\n Everyone seems to have taken\\n quite a liking to the new name."
+  },
+  {
+   "unit_id": "u_934c2fc0d7cb",
+   "class": "dialogue",
+   "jp": "わしゃ{1A}バニールの町の\\n{1A}町長じゃよ\\n{1A}考えごとを{1A}してたんじゃ\\n{1E}せっかく{1A}町が復興したし\\n{1A}あんな{1A}目には\\n{1A}もう{1A}会いたくはないしのう\\n{1E}それに{1A}人々はまだ\\n{1A}邪悪の影に{1A}おびえてるようじゃ\\n{1A}そこでの…\\n{1E}町の名を{1A}いっそ改めて\\n{1A}縁起の良い名にしたいと\\n{1A}こう{1A}思っとるわけじゃよ\\n{1E}どうも{1A}良い名が{1A}うかばんのじゃ\\n{1A}ふうーっ{1A}弱ったのう\\n{1A}",
+   "jp_show": "わしゃ バニールの町の\\n 町長じゃよ\\n 考えごとを してたんじゃ\\n{1E}せっかく 町が復興したし\\n あんな 目には\\n もう 会いたくはないしのう\\n{1E}それに 人々はまだ\\n 邪悪の影に おびえてるようじゃ\\n そこでの…\\n{1E}町の名を いっそ改めて\\n 縁起の良い名にしたいと\\n こう 思っとるわけじゃよ\\n{1E}どうも 良い名が うかばんのじゃ\\n ふうーっ 弱ったのう\\n",
+   "en": "I'm Banir Town's mayor.\\n I was deep in thought.\\n{1E}The town's finally rebuilt,\\n and I never want to see\\n that again.\\n{1E}Besides, the people still seem\\n afraid of the shadow of evil,\\n so...\\n{1E}I was thinking we should just\\n rename the town to one\\n with good fortune.\\n{1E}But no good name comes to mind.\\n Whew... I'm at a loss."
+  },
+  {
+   "unit_id": "u_66d5667d6b4b",
+   "class": "dialogue",
+   "jp": "わしゃ{1A}バニールの町の\\n{1A}町長じゃよ\\n{1A}考えごとを{1A}してたんじゃ",
+   "jp_show": "わしゃ バニールの町の\\n 町長じゃよ\\n 考えごとを してたんじゃ",
+   "en": "I'm the mayor of Banir Town.\\n I was deep in thought."
+  },
+  {
+   "unit_id": "u_28e87ee89110",
+   "class": "dialogue",
+   "jp": "せっかく{1A}町が復興したし\\n{1A}あんな目には\\n{1A}もう{1A}会いたくないしのう",
+   "jp_show": "せっかく 町が復興したし\\n あんな目には\\n もう 会いたくないしのう",
+   "en": "The town's back, and I\\n don't want to face that\\n again, I say."
+  },
+  {
+   "unit_id": "u_7fff8c5355a9",
+   "class": "dialogue",
+   "jp": "それに{1A}人々はまだ\\n{1A}邪悪の影に{1A}おびえてるようじゃ\\n{1A}そこでの…",
+   "jp_show": "それに 人々はまだ\\n 邪悪の影に おびえてるようじゃ\\n そこでの…",
+   "en": "Besides, the people still seem\\n to be afraid of the shadow of evil,\\n so..."
+  },
+  {
+   "unit_id": "u_94ce8650110c",
+   "class": "dialogue",
+   "jp": "町の名を{1A}いっそ改めて\\n{1A}縁起の良い名にしたいと\\n{1A}こう{1A}思っとるのだ……えっ{1B}？",
+   "jp_show": "町の名を いっそ改めて\\n 縁起の良い名にしたいと\\n こう 思っとるのだ……えっ ？",
+   "en": "I was thinking we should just\\n rename the town to something\\n lucky... Huh?"
+  },
+  {
+   "unit_id": "u_a620987cc02e",
+   "class": "dialogue",
+   "jp": "あっあなたこそは{1A}もしや…あの{1B}\\n{1A}\\n{1A}\\n{1E}やはり{1A}あなたが\\n{1A}大陸を{1A}そして町を救ったお方…\\n{1A}これは{1A}失礼をいたしました{1B}\\n{1E}そうじゃっ{1B}\\n{1A}どうか{1A}あなたの{1A}そのお名前を\\n{1A}この町に{1A}いただけませんか？\\n{1E}町を助けた方の{1A}お名前じゃ\\n{1A}人々も{1A}大喜びじゃろうし\\n{1A}勇気も{1A}わいてくるというもの{1B}\\n{1E}＠Ｍの町…{1A}うん{1B}\\n{1A}何がどうあっても{1A}この名にします\\n{1A}＠Ｍの町…うん{1A}うん{1B}\\n{1E}これからは{1A}＠Ｍの町と\\n{1A}呼びましょう{1B}\\n{1A}\\n{1E}＠Ｍ様{1A}良い名を\\n{1A}ありがとう{1A}ございました\\n{1A}また{1A}＠Ｍの町へ{1A}どうぞ{1B}",
+   "jp_show": "あっあなたこそは もしや…あの \\n \\n \\n{1E}やはり あなたが\\n 大陸を そして町を救ったお方…\\n これは 失礼をいたしました \\n{1E}そうじゃっ \\n どうか あなたの そのお名前を\\n この町に いただけませんか？\\n{1E}町を助けた方の お名前じゃ\\n 人々も 大喜びじゃろうし\\n 勇気も わいてくるというもの \\n{1E}@Mの町… うん \\n 何がどうあっても この名にします\\n @Mの町…うん うん \\n{1E}これからは @Mの町と\\n 呼びましょう \\n \\n{1E}@M様 良い名を\\n ありがとう ございました\\n また @Mの町へ どうぞ",
+   "en": "Ah, are you... that...\\n{1E}I knew it, you're the one who saved\\nthe continent and town...\\nPardon my rudeness.\\n{1E}Yes, indeed!\\nWon't you lend your name\\nto this town?\\n{1E}The name of the town's savior!\\nPeople will be overjoyed,\\nand it will give them courage.\\n{1E}@M Town... Yes.\\nNo matter what, this is the name.\\n@M Town... Yes, yes.\\n{1E}From now on, we'll call it @M Town.\\n{1E}@M, thank you so much for the fine name.\\nPlease come to @M Town again."
+  },
+  {
+   "unit_id": "u_90b2128572c7",
+   "class": "dialogue",
+   "jp": "あれ…\\n{1A}おれたち{1A}何を\\n{1A}していたんだ？",
+   "jp_show": "あれ…\\n おれたち 何を\\n していたんだ？",
+   "en": "Huh...\\n What were we\\n doing?"
+  },
+  {
+   "unit_id": "u_93b35a9172d0",
+   "class": "dialogue",
+   "jp": "ウーラー{1B}{1A}ウーラー{1B}\\n{1A}ギールさまあ\\n{1A}",
+   "jp_show": "ウーラー ウーラー \\n ギールさまあ\\n",
+   "en": "Ooh-la, ooh-la,\\n Gheel-sama!"
+  },
+  {
+   "unit_id": "u_cdfdfde8ebef",
+   "class": "dialogue",
+   "jp": "邪悪の炎は{1A}永遠なりー\\n{1A}ウーラー{1B}{1A}ウーララー{1B}\\n{1A}ギールさまあ……",
+   "jp_show": "邪悪の炎は 永遠なりー\\n ウーラー ウーララー \\n ギールさまあ……",
+   "en": "Evil's flame is eternal-\\n Ooh-la, ooh-la-la,\\n Gheel-sama!"
+  },
+  {
+   "unit_id": "u_76df759ca909",
+   "class": "dialogue",
+   "jp": "あれぇ？\\n{1A}何が{1A}あったのぉ…\\n{1A}",
+   "jp_show": "あれぇ？\\n 何が あったのぉ…\\n",
+   "en": "Huh?\\n What happened...?"
+  },
+  {
+   "unit_id": "u_17e8c27a0587",
+   "class": "dialogue",
+   "jp": "あらら…\\n{1A}私{1A}なんで\\n{1A}こんな所に{1A}いるの？",
+   "jp_show": "あらら…\\n 私 なんで\\n こんな所に いるの？",
+   "en": "Oh my...\\n Why am I\\n in a place like this?"
+  },
+  {
+   "unit_id": "u_91ff5b6281c5",
+   "class": "dialogue",
+   "jp": "ふにゃ…\\n{1A}どうしたんじゃろ？\\n{1A}",
+   "jp_show": "ふにゃ…\\n どうしたんじゃろ？\\n",
+   "en": "Huh...\\n What's going on?"
+  },
+  {
+   "unit_id": "u_b4fc9e486a40",
+   "class": "dialogue",
+   "jp": "ウーラー{1B}{1A}ウーラー{1B}",
+   "jp_show": "ウーラー ウーラー",
+   "en": "Ooh-la ooh-la"
+  },
+  {
+   "unit_id": "u_4f9c787e1521",
+   "class": "record",
+   "jp": "ギールさまあ\\n{1A}",
+   "jp_show": "ギールさまあ\\n",
+   "en": "Gheel-sama!"
+  },
+  {
+   "unit_id": "u_9f705b797a8c",
+   "class": "dialogue",
+   "jp": "ふが…\\n{1A}何が{1A}どうなってんだ？\\n{1A}店に{1A}いたはずなのに…",
+   "jp_show": "ふが…\\n 何が どうなってんだ？\\n 店に いたはずなのに…",
+   "en": "Huh...\\n What on earth happened?\\n I was supposed to be in the shop..."
+  },
+  {
+   "unit_id": "u_e28dcb49240c",
+   "class": "dialogue",
+   "jp": "何者だ{1B}\\n{1A}おまえは{1A}異教の者だな{1B}\\n{1A}",
+   "jp_show": "何者だ \\n おまえは 異教の者だな \\n",
+   "en": "Who are you?\\n You're a heretic, right?"
+  },
+  {
+   "unit_id": "u_03ee349433c2",
+   "class": "dialogue",
+   "jp": "我らは\\n{1A}邪帝ギール様を{1A}信奉する者だ{1B}\\n{1A}よそ者は{1A}村に入るな{1B}\\n{1E}皆の衆{1B}\\n{1A}異端の者が{1A}ここにおるぞーっ{1B}\\n{1A}\\n{1E}帰れ{1B}{1A}帰れ{1B}\\n{1A}村から{1A}出て行け{1B}{1B}\\n{1A}",
+   "jp_show": "我らは\\n 邪帝ギール様を 信奉する者だ \\n よそ者は 村に入るな \\n{1E}皆の衆 \\n 異端の者が ここにおるぞーっ \\n \\n{1E}帰れ 帰れ \\n 村から 出て行け \\n",
+   "en": "We follow the Evil Emperor Gheel.\\n Outsiders must not enter the village.\\n{1E}Everyone!\\n There's a heretic here!\\n \\n{1E}Go away, go away!\\n Get out of the village!"
+  },
+  {
+   "unit_id": "u_66ffb77a8a72",
+   "class": "dialogue",
+   "jp": "はあ…\\n{1A}どうしたんでしょ\\n{1A}頭が{1A}ボーッとして…",
+   "jp_show": "はあ…\\n どうしたんでしょ\\n 頭が ボーッとして…",
+   "en": "Huh...\\n What's going on?\\n My head is fuzzy..."
+  }
+ ]
+}

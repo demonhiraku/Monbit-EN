@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw378_b219_bank_115",
+ "source_batch": "b219_bank_115",
+ "scene": "bank_115",
+ "names": "オーガ = Oga",
+ "fingerprint": "058a67e978187154",
+ "rows": [
+  {
+   "unit_id": "u_357f401c285a",
+   "class": "dialogue",
+   "jp": "わしは{1A}·11·人もんじゃで\\n{1A}村の思い出とともに\\n{1A}ここで{1A}一生を終えるつもりじゃよ",
+   "jp_show": "わしは [11]人もんじゃで\\n 村の思い出とともに\\n ここで 一生を終えるつもりじゃよ",
+   "old_en": "I'm one of the [11] people here.\\nI'll end my days right here,\\nwith my memories of the village.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "58",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "158",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_2c2e11c8634a",
+   "class": "dialogue",
+   "jp": "オーガの村は{1A}この通りじゃよ\\n{1A}もう{1A}復興することも\\n{1A}できんじゃろうなあ\\n{1E}せめて{1A}遺品なり\\n{1A}使えるものでもあればと\\n{1A}拾って歩いてんじゃよ\\n{1E}あんたも{1A}使えるものでもあれば\\n{1A}持って行っても{1A}かまわんよ\\n{1A}探してごらんな\\n{1E}このまま{1A}忘れ去られるより\\n{1A}その方が{1A}供養にも{1A}なろうよ\\n{1A}ねえ{1A}あんた",
+   "jp_show": "オーガの村は この通りじゃよ\\n もう 復興することも\\n できんじゃろうなあ\\n{1E}せめて 遺品なり\\n 使えるものでもあればと\\n 拾って歩いてんじゃよ\\n{1E}あんたも 使えるものでもあれば\\n 持って行っても かまわんよ\\n 探してごらんな\\n{1E}このまま 忘れ去られるより\\n その方が 供養にも なろうよ\\n ねえ あんた",
+   "old_en": "Oga Village is just as you see it.\\nI doubt it can ever be rebuilt now.\\n{1E}At least I walk around picking up\\nkeepsakes or anything still usable.\\n{1E}You can take anything usable too.\\nGo on and look around.\\n{1E}That's a better memorial for them\\nthan letting it all be forgotten.\\nRight, you?",
+   "constraints": "max_slot=170;lines<=12",
+   "fit": {
+    "src": "170",
+    "enc_bytes": "183",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=170;jp_lines=12"
+   }
+  }
+ ]
+}

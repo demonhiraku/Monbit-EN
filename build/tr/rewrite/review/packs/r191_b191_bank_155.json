@@ -1,0 +1,160 @@
+{
+ "batch_id": "r191_b191_bank_155",
+ "names": "邪王ビング = Bing; 邪帝ギール = Gheel; オーロラの鏡 = Aurora Mirror (short: Aurora); ダンダの輪 = Danda Ring (short: Danda); ランス = Reims; 邪王 = Evil King; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_fb8ef51499c2",
+   "class": "dialogue",
+   "jp": "ウイーッ{1A}ヒック…\\n{1A}うれしいねぇ{1A}酒はうまいし\\n{1A}ビング様は{1A}きれいとくりゃあ…",
+   "jp_show": "ウイーッ ヒック…\\n うれしいねぇ 酒はうまいし\\n ビング様は きれいとくりゃあ…",
+   "en": "Wheee, hic...\\n I'm so happy! Good booze,\\n and Lord Bing is so pretty..."
+  },
+  {
+   "unit_id": "u_5cd3122452b1",
+   "class": "dialogue",
+   "jp": "でへへへーえっ\\n{1A}この城の{1A}ビング様が\\n{1A}ギールの手下だってぇー？",
+   "jp_show": "でへへへーえっ\\n この城の ビング様が\\n ギールの手下だってぇー？",
+   "en": "Heh heh heh, huh?\\n Lord Bing of this castle\\n is one of Gheel's men?!"
+  },
+  {
+   "unit_id": "u_f217c5c5cb21",
+   "class": "dialogue",
+   "jp": "てやんでいっ{1B}\\n{1A}ビング様が{1A}邪王なわけねーだろ{1B}\\n{1A}天使よ{1A}おれたちの天使様よ{1B}",
+   "jp_show": "てやんでいっ \\n ビング様が 邪王なわけねーだろ \\n 天使よ おれたちの天使様よ",
+   "en": "You fool!\\n Lord Bing can't be the Evil King!\\n She's an angel, our angel!"
+  },
+  {
+   "unit_id": "u_1b60cc3e2640",
+   "class": "dialogue",
+   "jp": "そんなこと{1A}いうやつあ\\n{1A}おれ様が{1A}ガツンだぜっ\\n{1A}この{1A}すっとこどっこいめい{1B}",
+   "jp_show": "そんなこと いうやつあ\\n おれ様が ガツンだぜっ\\n この すっとこどっこいめい",
+   "en": "Anyone who says that\\n gets a wallop from me!\\n You blithering fool!"
+  },
+  {
+   "unit_id": "u_dbe3f1c33e11",
+   "class": "dialogue",
+   "jp": "はぁぁぁーっ…{1A}…\\n{1A}ビング様の{1A}お声を聞いた時から\\n{1A}ぼくの胸は{1A}高鳴りっぱなし…\\n{1E}村にいる{1A}婚約者なんて\\n{1A}霧の彼方へ{1A}すっ飛んじゃったよ\\n{1A}まして{1A}ランスの村なんて…\\n{1E}ぼくは{1A}ビング様の戦士として\\n{1A}この身を{1A}ささげるんだ\\n{1A}ああ{1A}我が主ビングさまぁー",
+   "jp_show": "はぁぁぁーっ… …\\n ビング様の お声を聞いた時から\\n ぼくの胸は 高鳴りっぱなし…\\n{1E}村にいる 婚約者なんて\\n 霧の彼方へ すっ飛んじゃったよ\\n まして ランスの村なんて…\\n{1E}ぼくは ビング様の戦士として\\n この身を ささげるんだ\\n ああ 我が主ビングさまぁー",
+   "en": "Aaaah...\\n Since I heard Lord Bing's voice,\\n my heart's pounded nonstop...\\n{1E}My fiancee in the village\\n flew off beyond the mist!\\n Let alone the village of Reims...\\n{1E}As Lord Bing's warrior,\\n I'll devote my body to her.\\n Ah, my lord Bing!"
+  },
+  {
+   "unit_id": "u_e3f7f9e9b9f3",
+   "class": "dialogue",
+   "jp": "この城に{1A}魔女が住むなんて\\n{1A}とんでもない{1A}デマだったぜ{1B}\\n{1A}\\n{1E}だって{1A}そうだろ？\\n{1A}あんなに{1A}きれいでやさしい\\n{1A}ビング様が{1A}魔女に見えるかい？",
+   "jp_show": "この城に 魔女が住むなんて\\n とんでもない デマだったぜ \\n \\n{1E}だって そうだろ？\\n あんなに きれいでやさしい\\n ビング様が 魔女に見えるかい？",
+   "en": "A witch in this castle\\n was just a false rumor!\\n \\n{1E}Right?\\n Could someone so pretty and kind\\n as Lord Bing look like a witch?"
+  },
+  {
+   "unit_id": "u_8eeba6e7011d",
+   "class": "dialogue",
+   "jp": "ケッ{1B}\\n{1A}おいら{1A}もう村にゃ\\n{1A}帰りたかねーやい",
+   "jp_show": "ケッ \\n おいら もう村にゃ\\n 帰りたかねーやい",
+   "en": "Hmph!\\n I don't wanna go back\\n to the village no more!"
+  },
+  {
+   "unit_id": "u_fbf5be47bb2e",
+   "class": "dialogue",
+   "jp": "角の生えた{1A}カミさんや\\n{1A}ビービー泣く{1A}ガキの面なんて\\n{1A}もう{1A}みたかねーやい{1B}",
+   "jp_show": "角の生えた カミさんや\\n ビービー泣く ガキの面なんて\\n もう みたかねーやい",
+   "en": "A horned wife and\\n a bawling brat's face,\\n I've seen enough of that!"
+  },
+  {
+   "unit_id": "u_0fa665f68c72",
+   "class": "dialogue",
+   "jp": "へへへっ{1A}まったく天国だねぇ\\n{1A}酒は{1A}飲み放題{1B}\\n{1A}料理は{1A}くい放題とくらぁ\\n{1E}あんさんも\\n{1A}何か{1A}くってみりゃいいや{1B}\\n{1A}うめえぞー{1B}{1B}",
+   "jp_show": "へへへっ まったく天国だねぇ\\n 酒は 飲み放題 \\n 料理は くい放題とくらぁ\\n{1E}あんさんも\\n 何か くってみりゃいいや \\n うめえぞー",
+   "en": "Heh heh, this is heaven.\\n All the booze you can drink,\\n all the food you can eat!\\n{1E}You should try\\n some food too.\\n It's delicious!"
+  },
+  {
+   "unit_id": "u_400a7453fc32",
+   "class": "dialogue",
+   "jp": "うちの女房ときたら\\n{1A}何かというと\\n{1A}しつこくていけねぇ\\n{1E}そこへいくと\\n{1A}ここは{1A}わずらわしくなくて\\n{1A}気に入っちまったね{1A}へへへ…",
+   "jp_show": "うちの女房ときたら\\n 何かというと\\n しつこくていけねぇ\\n{1E}そこへいくと\\n ここは わずらわしくなくて\\n 気に入っちまったね へへへ…",
+   "en": "My wife, she's always\\n nagging about one thing\\n or another, and it's unbearable.\\n{1E}But here, there's no bother at all,\\n and I've taken quite a liking to it. Heh heh..."
+  },
+  {
+   "unit_id": "u_0d8999e3a792",
+   "class": "dialogue",
+   "jp": "なに？{1A}邪帝ギールだ？\\n{1A}そんな奴は…ヒック…\\n{1A}おいらの手で{1A}ペペペンさ{1B}",
+   "jp_show": "なに？ 邪帝ギールだ？\\n そんな奴は…ヒック…\\n おいらの手で ペペペンさ",
+   "en": "What? Evil Emperor Gheel?\\n That one... hic...\\n I'll beat him myself!"
+  },
+  {
+   "unit_id": "u_7adbec58813c",
+   "class": "dialogue",
+   "jp": "ヒック…{1A}ウイーッ\\n{1A}だいたい{1A}モンビットなんてなぁ\\n{1A}よえー{1A}よ",
+   "jp_show": "ヒック… ウイーッ\\n だいたい モンビットなんてなぁ\\n よえー よ",
+   "en": "Hic... wheee...\\n Besides, Monbits are\\n weak, weak!"
+  },
+  {
+   "unit_id": "u_e580541fd5db",
+   "class": "record",
+   "jp": "えー…なぁ{1A}あんた{1B}",
+   "jp_show": "えー…なぁ あんた",
+   "en": "Uh... hey, you"
+  },
+  {
+   "unit_id": "u_10684ab2b112",
+   "class": "dialogue",
+   "jp": "ケケケ{1A}そいつはよ\\n{1A}酔っぱらうとな\\n{1A}気が{1A}大きくなっちまうんさね",
+   "jp_show": "ケケケ そいつはよ\\n 酔っぱらうとな\\n 気が 大きくなっちまうんさね",
+   "en": "Heh heh heh, that's how it is.\\n When you get drunk,\\n you get big-headed, you see."
+  },
+  {
+   "unit_id": "u_93c1ffdf0867",
+   "class": "dialogue",
+   "jp": "いいねぇ…ここに居ると\\n{1A}商売なんて{1A}忘れちゃうね\\n{1A}もう{1A}道具屋なんてやだもんね",
+   "jp_show": "いいねぇ…ここに居ると\\n 商売なんて 忘れちゃうね\\n もう 道具屋なんてやだもんね",
+   "en": "This is nice... Being here,\\n I forget all about business.\\n I don't wanna run an item shop no more."
+  },
+  {
+   "unit_id": "u_561f45a56536",
+   "class": "dialogue",
+   "jp": "フーッ…\\n{1A}もう{1A}食べられましぇーん…\\n{1A}と言いつつ{1A}ムシャムシャ…",
+   "jp_show": "フーッ…\\n もう 食べられましぇーん…\\n と言いつつ ムシャムシャ…",
+   "en": "Phew...\\n I can't eat more...\\n ...he says, still munching away..."
+  },
+  {
+   "unit_id": "u_fbb622edd1f2",
+   "class": "dialogue",
+   "jp": "おお{1A}我らが\\n{1A}ビングさまぁ…\\n{1A}オーロラの鏡なんて…\\n{1E}きっと{1A}おいらが見つけて\\n{1A}ぶちこわしてやりますよぉ…\\n{1A}ビングさまぁ…",
+   "jp_show": "おお 我らが\\n ビングさまぁ…\\n オーロラの鏡なんて…\\n{1E}きっと おいらが見つけて\\n ぶちこわしてやりますよぉ…\\n ビングさまぁ…",
+   "en": "Oh, our\\n Lord Bing...\\n The Aurora Mirror, huh...\\n{1E}I'm sure I'll find it\\n and smash it up for you...\\n Lord Bing..."
+  },
+  {
+   "unit_id": "u_2966e361c171",
+   "class": "dialogue",
+   "jp": "酒を飲めば{1A}飲むほど\\n{1A}料理を食べれば{1A}食べるほど\\n{1A}何か{1A}忘れていくようだ…\\n{1E}何かしに{1A}来たはずだったんだけど\\n{1A}…ま…いいかっ{1B}\\n{1A}楽しくやろっ{1A}楽しくねっ{1B}",
+   "jp_show": "酒を飲めば 飲むほど\\n 料理を食べれば 食べるほど\\n 何か 忘れていくようだ…\\n{1E}何かしに 来たはずだったんだけど\\n …ま…いいかっ \\n 楽しくやろっ 楽しくねっ",
+   "en": "The more I drink,\\n the more I eat,\\n the more I seem to forget...\\n{1E}I came here for something,\\n but... well... never mind.\\n Let's have fun, have fun!"
+  },
+  {
+   "unit_id": "u_7225769eb1b6",
+   "class": "dialogue",
+   "jp": "我らは{1A}すっかり\\n{1A}邪王ビングの{1A}邪悪な魔法で\\n{1A}ふぬけに{1A}されていたようです\\n{1E}あなたたちが{1A}ビングを\\n{1A}やっつけて{1A}くれたのですね{1B}\\n{1A}おかげで{1A}目がさめました\\n{1E}我らは{1A}一刻も早く{1A}村へ戻り\\n{1A}女や子供たちを{1A}安心させねば…\\n{1A}\\n{1E}幸い{1A}この部屋の邪悪な気は\\n{1A}消え去った{1A}ようです\\n{1A}\\n{1E}さあ{1A}我らと共に\\n{1A}ランスの村へ{1A}帰りましょう{1B}\\n{1A}\\n村の男は\\nダンダの輪を{1A}使った{1B}\\n{1A}",
+   "jp_show": "我らは すっかり\\n 邪王ビングの 邪悪な魔法で\\n ふぬけに されていたようです\\n{1E}あなたたちが ビングを\\n やっつけて くれたのですね \\n おかげで 目がさめました\\n{1E}我らは 一刻も早く 村へ戻り\\n 女や子供たちを 安心させねば…\\n \\n{1E}幸い この部屋の邪悪な気は\\n 消え去った ようです\\n \\n{1E}さあ 我らと共に\\n ランスの村へ 帰りましょう \\n \\n村の男は\\nダンダの輪を 使った \\n",
+   "en": "We were all made spineless\\n by Evil King Bing's evil magic.\\n{1E}So you're the ones who\\n beat Bing.\\n Thanks to you, we've woken up.\\n{1E}We must hurry back to the village\\n and ease the women and children...\\n \\n{1E}Luckily, the evil air in this room\\n seems to be gone.\\n \\n{1E}Now, come with us\\n back to the village of Reims.\\n \\nThe village men\\nused the Danda Ring.\\n"
+  },
+  {
+   "unit_id": "u_5c8c7d455b22",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nそれは\\nとても{1A}おいしそうな\\n焼きたての{1A}ホットケーキだった{1B}\\nみんなで\\nホットケーキを{1A}ほおばった{1B}\\nモグ{1A}モグ{1A}モグ\\nすると…\\nふしぎなことに\\n{1A}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nそれは\\nとても おいしそうな\\n焼きたての ホットケーキだった \\nみんなで\\nホットケーキを ほおばった \\nモグ モグ モグ\\nすると…\\nふしぎなことに\\n",
+   "en": "@[10] used\\nPsi.\\n \\nIt was\\na tasty-looking\\nfresh hotcake stack.\\nEveryone\\ngobbled the hotcakes.\\nMunch munch munch\\nThen...\\noddly,\\n"
+  },
+  {
+   "unit_id": "u_6b81e5ff4ae0",
+   "class": "markerless-plain",
+   "jp": "＠Ｍの{1A}ＭＰが回復した",
+   "jp_show": "@Mの ＭＰが回復した",
+   "en": "@M's MP was restored."
+  },
+  {
+   "unit_id": "u_1d5d173b61e9",
+   "class": "markerless-plain",
+   "jp": "＠Ｑの{1A}ＭＰが回復した",
+   "jp_show": "@Qの ＭＰが回復した",
+   "en": "@Q's MP was restored."
+  }
+ ]
+}

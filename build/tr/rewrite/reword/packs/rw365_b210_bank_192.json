@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw365_b210_bank_192",
+ "source_batch": "b210_bank_192",
+ "scene": "bank_192",
+ "names": "当たり券 = Winning Ticket (short: WinTix)",
+ "fingerprint": "08715b20f5f75082",
+ "rows": [
+  {
+   "unit_id": "u_6364add46599",
+   "class": "dialogue",
+   "jp": "やったね{1A}お客さん{1B}\\n{1A}おめでとう{1B}\\n{1A}\\n{1E}では{1A}レース券と引き換えに\\n{1A}当たり券を{1A}さしあげましょう{1B}\\n{1A}",
+   "jp_show": "やったね お客さん \\n おめでとう \\n \\n{1E}では レース券と引き換えに\\n 当たり券を さしあげましょう \\n",
+   "old_en": "You did it, sir!\\nCongratulations!\\n{1E}Now, in exchange for your race ticket,\\nI'll give you a Winning Ticket.",
+   "constraints": "max_slot=60;lines<=1",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "73",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=60;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_43fb97c63890",
+   "class": "dialogue",
+   "jp": "当たり券があれば\\n{1A}いつでも{1A}交換所で\\n{1A}品物を選ぶことができま",
+   "jp_show": "当たり券があれば\\n いつでも 交換所で\\n 品物を選ぶことができま",
+   "old_en": "With a Winning Ticket,\\nyou can choose items at the exchange shop\\nanytime.",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "49",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3f838ee2e971",
+   "class": "dialogue",
+   "jp": "残念だったね{1A}お客さん{1B}\\n{1A}はずれた{1A}レース券は\\n{1A}いただいときましょう{1B}\\n{1E}また{1A}遊びたくなったら\\n{1A}ぜひ{1A}来てくださいな{1B}\\n{1A}",
+   "jp_show": "残念だったね お客さん \\n はずれた レース券は\\n いただいときましょう \\n{1E}また 遊びたくなったら\\n ぜひ 来てくださいな \\n",
+   "old_en": "Too bad, sir.\\nI'll take the losing race ticket off your hands.\\n{1E}If you feel like playing again,\\nplease do come back.",
+   "constraints": "max_slot=71;lines<=1",
+   "fit": {
+    "src": "71",
+    "enc_bytes": "78",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=71;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fb7875f12afb",
+   "class": "markerless-plain",
+   "jp": "＠·11·着\\n{1A}＠·10·",
+   "jp_show": "@[11]着\\n @[10]",
+   "old_en": "@[11]th place\\n@[10]",
+   "constraints": "max_slot=10",
+   "fit": {
+    "src": "10",
+    "enc_bytes": "12",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "131",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=10"
+   }
+  },
+  {
+   "unit_id": "u_22f93bdd3255",
+   "class": "dialogue",
+   "jp": "おお{1A}神よ…\\n{1A}この次は{1A}当りますように…\\n{1A}なんとか{1A}なんとか{1A}ひとつ{1B}\\n{1E}これで{1A}手ぶらで\\n{1A}帰ったりしたら\\n{1A}母ちゃんに{1A}怒られちまうよー",
+   "jp_show": "おお 神よ…\\n この次は 当りますように…\\n なんとか なんとか ひとつ \\n{1E}これで 手ぶらで\\n 帰ったりしたら\\n 母ちゃんに 怒られちまうよー",
+   "old_en": "Oh, God...\\nPlease let me win this time...\\nSomehow, somehow, just once...\\n{1E}If I go home empty-handed like this,\\nMa will give me an earful!",
+   "constraints": "max_slot=81;lines<=1",
+   "fit": {
+    "src": "81",
+    "enc_bytes": "89",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=81;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b46f621bde74",
+   "class": "dialogue",
+   "jp": "よ{1B}{1A}この太っ腹{1B}\\n{1A}親切{1A}世界一\\n{1A}この恩は{1A}海よりも深いのねん{1B}",
+   "jp_show": "よ この太っ腹 \\n 親切 世界一\\n この恩は 海よりも深いのねん",
+   "old_en": "Oh, you big spender!\\nThe kindest in the world!\\nThis kindness is deeper than the sea, I tell ya.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "65",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c2fd8073b90e",
+   "class": "dialogue",
+   "jp": "うそは{1A}ドロボーの始りなのねん{1B}\\n{1A}お金持ってないのに\\n{1A}はいだなんて{1A}調子いいのねん{1B}",
+   "jp_show": "うそは ドロボーの始りなのねん \\n お金持ってないのに\\n はいだなんて 調子いいのねん",
+   "old_en": "Lying is the start of thievery, I tell ya.\\nSaying yes with no money,\\nwhat a smooth talker you are.",
+   "constraints": "max_slot=49;lines<=1",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "62",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_eada1b0246a3",
+   "class": "dialogue",
+   "jp": "けち{1A}けち{1A}けちなのねん{1B}\\n{1A}困ってる人を{1A}助けるぐらいの\\n{1A}愛情は{1A}持っててほしいのねん{1B}",
+   "jp_show": "けち けち けちなのねん \\n 困ってる人を 助けるぐらいの\\n 愛情は 持っててほしいのねん",
+   "old_en": "Stingy, stingy, so stingy, I tell ya.\\nI wish you had at least enough love\\nto help someone in trouble.",
+   "constraints": "max_slot=52;lines<=1",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "67",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=1"
+   }
+  }
+ ]
+}

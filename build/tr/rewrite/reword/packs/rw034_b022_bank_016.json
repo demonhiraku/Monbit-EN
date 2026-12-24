@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw034_b022_bank_016",
+ "source_batch": "b022_bank_016",
+ "scene": "bank_016",
+ "names": "邪帝ギール = Gheel; アイスバク = Icebak; サトリメス = Satrimes; オーロラの鏡 = Aurora Mirror (short: Aurora); 真実の玉 = Truth Orb (short: TrueOrb); モンビット族 = Monbit",
+ "fingerprint": "75a9ba3f490d88e8",
+ "rows": [
+  {
+   "unit_id": "u_9c6e9d23cdfc",
+   "class": "dialogue",
+   "jp": "ウオオオオーッ{1B}\\n{1A}これぞ{1A}妖星ギールの力\\n{1A}我は最強を極めたり{1B}\\n{1E}我に{1A}はむかう者\\n{1A}粉みじんと\\n{1A}してくれよう{1B}",
+   "jp_show": "ウオオオオーッ \\n これぞ 妖星ギールの力\\n 我は最強を極めたり \\n{1E}我に はむかう者\\n 粉みじんと\\n してくれよう",
+   "old_en": "Uwooooh!\\nThis is the power of Comet Gheel!\\nI have reached the pinnacle of strength!\\n{1E}Those who defy me,\\nI'll grind to dust!",
+   "constraints": "max_slot=69;lines<=1",
+   "fit": {
+    "src": "69",
+    "enc_bytes": "83",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=69;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e12b0d66d017",
+   "class": "dialogue",
+   "jp": "ぬあああーっ{1B}\\n{1A}バ…バカな\\n{1A}この{1A}ギールが……",
+   "jp_show": "ぬあああーっ \\n バ…バカな\\n この ギールが……",
+   "old_en": "Nuaaah!\\nIm... impossible!\\nFor Gheel to be...",
+   "constraints": "max_slot=28;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "33",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "110",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d3f332030eb0",
+   "class": "dialogue",
+   "jp": "我が力は{1A}偉大にして\\n{1A}む…無敵の邪悪の力\\n{1A}それが……\\n{1E}う…ぐぐぐ……\\n{1A}ぐああああーっ……{1B}\\n{1A}\\n邪帝ギールを{1A}倒した{1B}",
+   "jp_show": "我が力は 偉大にして\\n む…無敵の邪悪の力\\n それが……\\n{1E}う…ぐぐぐ……\\n ぐああああーっ…… \\n \\n邪帝ギールを 倒した",
+   "old_en": "My power is great and...\\nun... undefeated evil power.\\nAnd yet...\\n{1E}U... ggggh...\\nGuaaaah...\\n\\nDefeated the Evil Emperor Gheel.",
+   "constraints": "max_slot=83;lines<=1",
+   "fit": {
+    "src": "83",
+    "enc_bytes": "87",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=83;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ebf46a1ea686",
+   "class": "dialogue",
+   "jp": "ふふふふふ……\\n{1A}よく{1A}ここまで\\n{1A}戦ったものよ{1A}が……\\n{1E}しょせんは{1A}そこまでよ\\n{1A}我が力の前に\\n{1A}敵は無しと知れい{1B}",
+   "jp_show": "ふふふふふ……\\n よく ここまで\\n 戦ったものよ が……\\n{1E}しょせんは そこまでよ\\n 我が力の前に\\n 敵は無しと知れい",
+   "old_en": "Fufufufufu...\\nYou've fought well\\nto get this far, but...\\n{1E}In the end, that's all.\\nKnow that before my power\\nthere is no enemy.",
+   "constraints": "max_slot=71;lines<=1",
+   "fit": {
+    "src": "71",
+    "enc_bytes": "76",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=71;jp_lines=1"
+   }
+  }
+ ]
+}

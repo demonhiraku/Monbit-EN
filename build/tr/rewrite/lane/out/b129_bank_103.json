@@ -1,0 +1,55 @@
+{
+ "batch_id": "b129_bank_103",
+ "ok": true,
+ "units": {
+  "u_4e794c75ed59": {
+   "faithful": "Oh, you... you're the one who took on Sheeramic, the villain of the sea! So young, and what courage!",
+   "final": "Oh, you... you're the one who faced Sheeramic, the sea's villain! So young, and so brave!"
+  },
+  "u_410e464c2cce": {
+   "faithful": "Listen, you... they say out at sea there's a very wicked one called Sheeramic.\\n{1E}Don't take any reckless journeys, and treasure your life. I don't want to see people hurt by the evil one any more than this.",
+   "final": "Listen, you... they say out at sea there's a very wicked one called Sheeramic.\\n{1E}Don't take any reckless journeys, and treasure your life. I don't want to see people hurt by the evil one any more."
+  },
+  "u_e9c1997b8731": {
+   "faithful": "If you go north along the coast, they say there's a place called Selina's village. And way down south is Kaple's village.",
+   "final": "Go north along the coast and you'll find Selina's village. Way down south is Kaple's village."
+  },
+  "u_af1e37533ae7": {
+   "faithful": "It's hard to believe this place used to be surrounded by a wall of ice.",
+   "final": "Hard to believe this was once surrounded by a wall of ice."
+  },
+  "u_0e32e74c3965": {
+   "faithful": "Being surrounded by a wall of ice... it makes me so uneasy.",
+   "final": "Surrounded by a wall of ice... it makes me so uneasy."
+  },
+  "u_8666dfd5177d": {
+   "faithful": "Welcome. This is a weapon",
+   "final": "Welcome. This is a weapon"
+  },
+  "u_a968c204a8be": {
+   "faithful": "shop. What can I do for you?",
+   "final": "shop. What can I do for you?"
+  },
+  "u_a990070c4104": {
+   "faithful": "Crystal Knife\\nWhen equipped, attack power\\nrises by [13][10] points.",
+   "final": "Crystal Knife\\nWhen equipped, attack power\\nrises by [13][10] points."
+  },
+  "u_3f38a5837c0f": {
+   "faithful": "Since long ago, men have longed for the sea and set out on journeys. But how many ever came back...\\n{1E}If you too are going to cross the sea and continue your journey, you must not forget to prepare.",
+   "final": "Since long ago, men have longed for the sea and set out on journeys. But how many ever came back...\\n{1E}If you too will cross the sea and continue your journey, don't forget to prepare."
+  },
+  "u_675843584234": {
+   "faithful": "This is a tale I heard on my travels: there is an item that only the Great Priest of the Monbit can wear...\\n{1E}In the last battle, the evil one attacked like a gale, so swift that there was no time to don equipment, they say.\\n{1E}Some items were carried off by the evil one, and some were hidden somewhere or other. With that, the army of the evil one would be...\\n{1E}Hmph... that said, the Great Priest who could wear it now... in this world...",
+   "final": "A tale I heard on my travels: there is an item only the Great Priest of the Monbit can wear...\\n{1E}In the last battle, the evil one attacked like a gale, so swift there was no time to don equipment, they say.\\n{1E}Some items were carried off by the evil one, and some were hidden somewhere. With that, the army of the evil one would be...\\n{1E}Hmph... that said, the Great Priest who could wear it now... in this world..."
+  },
+  "u_fc4887faad0a": {
+   "faithful": "The snowman I made has melted... sniffle.",
+   "final": "The snowman I made melted away... sniffle."
+  },
+  "u_ac6eb80dc2a9": {
+   "faithful": "Did you see the snowman I made at the entrance?",
+   "final": "Did you see the snowman I made at the entrance?"
+  }
+ },
+ "bad": {}
+}

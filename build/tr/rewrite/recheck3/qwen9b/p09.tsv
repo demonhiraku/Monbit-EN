@@ -1,0 +1,146 @@
+1	Alas... Why am I here in such a place?	OK
+2	Hmph... What is going on?	OK
+3	Lord Gheel...	OK
+4	Eek! There is a person of a foreign religion here!	OK
+5	@S used the Spirit Water.	OK
+6	Hello! Welcome to Beran Village. This is the village of the Nast tribe.	OK
+7	Many volunteers went to the cave near the village. But none of them... ohh, ohh. My master never came back either. Ohh, ohhh...	OK
+8	Oh! You are...?!	OK
+9	I was saved. To be able to meet someone in their right mind... The villagers of Beran have completely been bewitched by the evil flame and have lost their minds. The evil flame cannot be extinguished unless Spirit Water is poured on it. I have heard that Spirit Water is a treasure passed down in Linton town. Even if the town is destroyed, surely someone is holding the Spirit Water and hiding it underground... If you have the courage and strength to come this far... please! Go to Linton town, get the Spirit Water, and extinguish the evil flame! Please return the villagers of Beran to their right minds!	OK
+10	It is said that in Banir town there is a skilled craftsman who makes holy weapons.	OK
+11	We will never forget that you saved our village. Please be well!	OK
+12	Well, it's a problem... Then please come again without forgetting. At that time, I will hand it over to you!	MISSING	high	The Japanese explicitly states 'At that time, I will hand it over to you!' (referring to an item or key), while the English only says 'Please come back again' and drops the promise to give something. This is a missing instruction/reason for the visit.	Oh dear, what a problem... Please come back again. I'll give it to you then!
+13	Welcome to Gasta Village!	OK
+14	... ... ... It seems no one understands the pig's words!	OK
+15	My father is called Kanoji	OK
+16	They say.	OK
+17	Sorry! Pig travelers, hey, ask my dad. I can't cure you... I'm flustered.	OK
+18	Oh, you're a traveler! To come this far... Far to the west is Beran village. But... I don't know if it's safe. This village is like this.	OK
+19	Equipping Shining Shield raises defense by [16][18] points.	OK
+20	Good, the men returned safely, the women's faces regained smiles, and the village becomes lively.	OK
+21	Ohh, oh oh, you... you! Ohh, oh oh oh.	OK
+22	Thank you very much. Thanks to you, Reims village is now safe!	OK
+23	My person returned home thanks to you, you-sama. I feel you are the one who will someday give hope to this world of despair.	OK
+24	My dad beat Evil King Bing! You too, show respect!	OK
+25	Even the children are completely overjoyed. I apologize for my rudeness. I know very well that my people do not have such power.	WRONG	high	The Japanese says 'my people' (うちの人) have no power, while the English says 'my husband'. The Japanese also includes an apology for rudeness which is present in the English, but the subject of the lack of power is different.	Even the children are completely overjoyed. I apologize for my rudeness. I know very well that my people do not have such power.
+26	It's bad... I just got carried away showing off in front of the child.	OK
+27	Daddy! Daddy... come back! Daddy! Daddy!	OK
+28	I get all spoiled with my dad... hee hee.	OK
+29	The shop owner also went out to fight, so the armor shop and item shop are not doing business now.	OK
+30	When the Hero's Armor is equipped, defense rises by [18][13] points.	OK
+31	In Reims village, near Evil King Bing's castle, they must be in trouble. After all, the men went to the castle and haven't come back yet...	OK
+32	Traveler, have you heard? They say a song praising the hero is playing in town? They say that hero might be the Monbit or the dragon... The villagers are talking about it too. If so, how happy and encouraged everyone would be!	OK
+33	Long ago, there were dragons with wings flying around.	OK
+34	Moo!	OK
+35	Welcome. This is Tark village. We are called the Kokko people.	OK
+36	I have heard stories about Baschi. Long ago, he lived near Tremo village in the south, they say.	OK
+37	They say the brothers live nearby.	OK
+38	Yo, yoo-hoo! It's me, me! Did you forget me?	OK
+39	I will give you this rare thing I got on my travels, so please, do accept it.	OK
+40	Do you want to throw something away?	MISSING	high	The Japanese says 'Do you want to throw something away?' (question), while the English says 'Throw something away?' (imperative/question). The Japanese is a polite question, while the English is a direct command/question. The meaning is slightly different.	Do you want to throw something away?
+41	What do you throw away?	OK
+42	Is @[12] okay?	OK
+43	@[10] threw away @[12] and received @[11].	OK
+44	Throw away another item?	OK
+45	If you equip the Sun Sword, attack power rises by [11][10][15] points.	OK
+46	@[10] memorized Ena's song.	OK
+47	You are that one... Please do your best! We have no one else to rely on but you.	OK
+48	Are the sages and people of the floating continent safe?! I am very worried!	OK
+49	[@10] gave Pupu to Ena!	OK
+50	Ah, thank you! Well, I understood my favorite animal.	WRONG	high	The Japanese says 'I understood my favorite animal' (implying the speaker now knows what it is), whereas the English asks 'How did you know my favorite animal?'. The meaning is reversed: the Japanese states a fact of understanding, the English questions the method of knowing.	Ah, thank you! Now I understand my favorite animal.
+51	O gentle, brave, righteous one, I want to repay the Pupu I received... All I can do is sing. It is a song passed from Baschi. But I cannot sing in front of people. Baschi forbids it. So... I will sing it to Pupu. Let's sing loudly! Now, please go outside.	OK
+52	I am Ena, of Baschi's blood. Indeed, Baschi sealed the Anti-Evil Arrowhead in the cave to the east. And I alone have been taught, in some way, the method to break that seal. But I cannot teach you. If the Anti-Evil Arrowhead is given to one with an evil heart, terrible things will happen. Only your eyes are clear and righteous. You seem to have courage too. But I cannot tell you directly how to break the seal. Baschi forbids it. I cannot tell any human. That is why I love good and evil-less gentle animals so much.	OK
+53	Did something good happen? Ena has started singing in front of people lately.	OK
+54	Ena has [12] older brothers, I hear. I want an older brother too!	OK
+55	I heard there is a hidden village connected to the Monbit tribe on the west side of Sealand.	WRONG	high	The Japanese says 'I heard' (あるそうだぜ - implying hearsay/rumor), while the English says 'I'm sure' (I'm sure there's...). The Japanese expresses uncertainty or hearsay, whereas the English expresses certainty.	I heard there's a hidden Monbit village on the west side of Sealand.
+56	We are descendants of Baschi, the famous bowmaker of old. I am his brother, Nakka. Our sister Ena loves animals. Ena often sang songs to the animals. It was a strange song, wasn't it?	OK
+57	Something is strange... Very mysterious... What is this basement?	OK
+58	I came here having heard that Banir's town is here...	OK
+59	It is said that only in a peaceful world can everyone live brightly and full of life. I can only pray that the day of peace will come even one day sooner.	OK
+60	Oh, it is Lord @M! How wonderful to see you well. As you can see, the guardian Stone Idol watches over the people of Ausland today as well. All of this is thanks to Lord @M. Thank you so very much!	OK
+61	Oh, it is Lord @Q! How wonderful to see you well. As you can see, the guardian Stone Idol watches over the people of Ausland today as well. All of this is thanks to Lord @Q. Thank you so very much!	OK
+62	Indeed, you are the son of the Great Priest, Lord @M!	OK
+63	Moreover, our guardian Stone Idol has been stolen, the people's hearts are in utter turmoil, and everyone trembles with fear.	OK
+64	A barrier is set up at the entrance of the tower by the power of evil!	OK
+65	@S used @[11].	OK
+66	Broke the barrier of evil.	OK
+67	Mr. @[10]! Mr. @[10]!	MISSING	high	The English drops the honorific 'san' (Mr./Sir/Mr.) and the repetition of the name, making it sound like a stutter or just the name repeated without address.	Mr. @[10]! Mr. @[10]!
+68	Are you all right? Please wake up quickly! Something terrible is happening... Mr. @[10]! Ah, thank goodness, you've noticed.	MISSING	high	The English splits the long Japanese sentence into two distinct thoughts. It adds 'Please wake up!' which is implied but not explicit in the first half. It changes 'Something awful has...' (incomplete thought in JP) to 'Something awful has...' then immediately jumps to 'Ah, thank goodness. You're awake.' The Japanese implies the person just noticed the danger; the English makes it sound like they are being woken up from sleep, then suddenly awake. The urgency of 'wake up quickly' is softened to 'wake up'.	Are you all right? Wake up quickly! Something terrible is happening... Mr. @[10]! Ah, thank goodness, you've noticed.
+69	Please, feel free to ride!	WRONG	high	The English adds 'as you like' which changes the meaning from a permission to ride to a suggestion on how to ride. The Japanese is a simple invitation to mount.	Please, feel free to ride!
+70	Mm! Who are you!	WRONG	high	The English changes 'Who are you' (identity) to 'Who goes there?' (location/arrival). The Japanese is a direct challenge to the intruder's identity.	Mm! Who are you!
+71	I'm sorry... My power didn't reach... The Evil In Stone was stolen. I'm very sorry. Ugh... I'm so ashamed...	MISSING	high	The English changes 'didn't reach' (my power wasn't enough to stop it) to 'wasn't enough' (ambiguous). It changes 'stolen' (奪われて) to 'taken' (less specific). It drops the final 'I'm so ashamed' (ショボン) which is a key emotional beat.	I'm sorry... My power didn't reach... The Evil In Stone was stolen. I'm so sorry. Ugh... I'm so ashamed...
+72	You came chasing Gheel. Please, with your courage and strength, defeat Gheel!	OK
+73	This irreplaceable world must never be taken by Gheel alone!	OK
+74	Once you visit Stoke's shrine in Sealand, it would be good.	OK
+75	Ah... that's right! Once you visit Stoke's shrine in Sealand, someone connected to the Monbit tribe should be there, so help may be found. Please, with that power, smash Evil Emperor Gheel's ambition to pieces!	OK
+76	But such a thing is of no use! Because... the king is me!	OK
+77	Preemptive strike by the evil one!	OK
+78	Attack of @[11]!	OK
+79	Hehehe... If you can chase me, then come and chase me!	WRONG	high	The Japanese is a bit ambiguous: 'おまえたち わしを 追えるならば 追ってくるがよい' literally means 'If you can chase me, then [I] will come and chase [you]'. The English translates it as 'If you can chase me, then come and chase me' (implying the player chases the player). This changes the meaning: the Japanese implies the villain will chase the player if the player dares to chase the villain; the English implies the player should chase the villain. This is a logical reversal.	Hehehe... If you can chase me, then come on, I'll chase you!
+80	Hehehehehe... So let's leave the talk at this point. I am also a busy person.	OK
+81	Because I played with you, my plan has been delayed a little.	OK
+82	To be able to meet you like this, we are greatly honored. It is something that says 'it was worth it' that we guarded this shrine for many years, many decades!	OK
+83	Great Priest @M-sama! Princess @Q-sama! And Dragon @D! You have come far on the road of suffering. O God, God of Monbit, blessings be upon these people!	OK
+84	@M-sama! Princess @Q-sama! Please take back the Royal Seal from Gheel and come to this shrine.	OK
+85	Oh, you are... Great Priest @M-sama, I see. You are a living copy of your father! And Princess @Q-sama is also here... Moreover, it is truly good that you raised the dragon this far. Truly good. Your endurance has paid off. You must have worked hard... O God, God of peace, God of Monbit, blessings be upon these people!	WRONG	high	The English says 'You look just like your brother' (お父様に 生き写しじゃ - You are a living copy of your FATHER). This is a WRONG translation. The Japanese says 'father', the English says 'brother'.	Oh, you are... the Great Priest @M, I see. You look just like your father! And Princess @Q is with you too... and you have raised the dragon this far. Good, truly good. Your patience has paid off. It must have been hard... O God, God of the Monbit, God of peace, bless these people-
+86	Oh? Th-that is... isn't that the Royal Seal?	OK
+87	We sealed the treasured sword in the cave below, but... in truth... even we cannot open it.	OK
+88	To break the seal, the Royal Seal is necessary. But... it is...	OK
+89	Lord @M! Somehow recover the Royal Seal and [the seal below] is broken.	WRONG	high	The Japanese states that the seal 'is broken' (past tense/fact: とかれ), whereas the English instructs the player to 'break' the seal (future tense/command). The Japanese implies the seal is already broken or the action is complete, while the English treats it as a task to be done.	Lord @M! Somehow recover the Royal Seal and break the seal below.
+90	!	MISSING	low	The Japanese is an exclamation mark (likely a typo in the source text for 'yo!' or just a punctuation error), while the English translates it as 'yo'. The Japanese does not contain the word 'yo'.	
+91	Great Priest @M-sama and Princess @Q-sama, it is best that you are safe. The people of the whole world are spending uneasy days, anxious that peace will arrive today or tomorrow. Now, the only ones who can save the world are the two of you, who are Monbit, and the power of the dragon!	OK
+92	Then, when you come again, I will hand over @[11]!	OK
+93	@[10] received @[11]!	OK
+94	@[12] put @[11] into @[10]'s tool bag.	OK
+95	What a pity! Then, when you come again, I will hand over the Light Staff!	OK
+96	This is... Great Priest @M-sama! You look very much like your father. So you were safe after all! Wh-what, Princess @Q-sama is with you too? If this isn't a miracle, what is... For Princess @Q-sama, there is an item entrusted by the King. It is this Light Staff. I have heard that the holy radiance of the Light Staff gives a great blow to the evil. To protect yourself, please take this Light Staff!	WRONG	high	The Japanese says 'father' (お父様) but the English says 'brother'. The Japanese says 'I have heard' (聞いております) while the English says 'I have what' (I have). The Japanese explicitly states the staff gives a 'great blow' to the evil, which is slightly more specific than the English 'strikes... a great blow' but the meaning is effectively the same. The Japanese ends with a stronger request 'please take it' vs English 'please take it' (same).	This is... Great Priest @M-sama! You look so much like your father. So you were safe after all. Wh-what, Princess @Q-sama is with you too? If this isn't a miracle, what is... For Princess @Q-sama, I have what the King entrusted to me. It is this Light Staff. I hear its holy radiance strikes the evil one a great blow. To protect yourself, please take it.
+97	This is, this is... Great Priest @[10], you have come well! If it is because of @[10]'s loving heart, then the dragon grew to that extent. The dragon's power lives only through @[10]'s wisdom. I believe you will surely defeat the Evil Emperor Gheel and destroy evil!	OK
+98	This is, this is... Great Priest @[10], you have come well!	OK
+99	It is a thing that [if one] sees the dragon again, [one] understands what @[10] did on the journey.	OK
+100	It seems @[10] has piled up a heart of love on this journey, as many times as the number of @[11].	OK
+101	Please receive this @[11]!	OK
+102	@[10] received @[11].	OK
+103	@[12] received @[11].	OK
+104	That is unavoidable. Please let me give it to you when you come here again!	OK
+105	@S raised @[11] high.	OK
+106	Or do you want the seal of Yua that I hold? Kukukuku! Either way...	OK
+107	@[10] obtained the seal of Yua.	OK
+108	Hmm, so that was the case... But still, you Ero, what a sloppy thing to do... fufufufu.	OK
+109	Fufufu... How is it? Can you break through that and advance towards me?	WRONG	high	The English says 'defeat them' (plural enemies), while the Japanese says 'break through that' (singular object/barrier). The Japanese implies overcoming an obstacle to reach the speaker, whereas the English implies defeating a group of enemies.	Fufufu... How is it? Can you break through that and advance towards me?
+110	Provided you are not defeated by my evil army...	OK
+111	@M! Let me allow myself to express gratitude! Thank you very much!!	OK
+112	@M-sama! Princess @Q came to speak with you!	OK
+113	Lord @M, my house is in Alma village. Alma village is far east of Shea's shrine, Lord @M! I, Alma village, will not allow entry into the water!	WRONG	high	The Japanese says the village is 'far east' of Shea's shrine; the English says 'far west'. The Japanese also has a confusing phrasing 'I, Alma village' which likely means 'I am from Alma village' or 'As for Alma village', whereas the English changes this to 'I cannot enter the water until I have done what I must in Alma', adding a specific condition ('done what I must') that is not explicitly in the Japanese text (which just says 'will not allow entry').	@M, my house is in Alma village, far east of Shea's shrine. @M, I won't let you enter the water!
+114	@[10]'s HP was restored!	OK
+115	@[10]'s HP was restored	OK
+116	Good P became @[11]! MP became @[12]!	OK
+117	To Evil Emperor Gheel! Look! Now, let us offer this fool's soul to Lord Gheel!	OK
+118	The ring of the Monbit seal glowed brightly. Shia's seal was guided and fitted into the ring of the Monbit seal.	OK
+119	@[10] obtained Shia's seal.	OK
+120	@[10] can do nothing!	OK
+121	Princess @Q cannot use @[11].	OK
+122	@M held @[11] high up in the sky! Then...	OK
+123	Come now! Enter my temple!	OK
+124	What a surprise! The house was a monster!	OK
+125	I felt the presence of a person inside the house! However, it is impossible to enter inside.	OK
+126	That [thing] cannot be used here!	OK
+127	To summon it, the aura is not enough!	OK
+128	The evil army was lying in ambush!	OK
+129	From here on, it is a long way!	WRONG	high	The Japanese says the path is long/distant ('too-san'), while the English says it is blocked ('cannot pass'). This is a complete opposite meaning regarding the state of the path.	From here on, it is a long way!
+130	The evil army was lying in ambush!	OK
+131	Hraaah! Take this!	OK
+132	Every last one of them is useless!	OK
+133	@[10] obtained Ameri's seal.	OK
+134	It is quite impressive, you surviving Monbits... I am Gheel!	MISSING	high	The Japanese explicitly identifies the speaker as 'Gheel' at the end. The English translation omits the name 'Gheel' entirely, leaving the speaker unidentified.	Quite impressive, you surviving Monbits... I am Gheel.
+135	To think you would grow this much... It is truly remarkable.	OK
+136	Even the Monbit princess was with you... I am a little surprised.	OK
+137	Even so, Buul is a big fool!	OK
+138	Well, do as you like. I am waiting with pleasure for the day you come to my castle!	OK
+139	What?! The door is locked. We cannot get out.	OK
+140	@[10] used Thought Wave! What?! The Stone Idol had a switch!	OK
+141	Press the switch?	OK
+142	H-hey! It's me, Onada!	OK
+143	I slipped and fell! I'm gonna fall! Please! Give me a hand! Help me, come on! Hurry, hurry! Help me... my hand... my hand...	OK
+144	Help Onada?	OK
+145	Aaaah!	OK
+146	So, such a cruel... ah, ah, ah... hand... hand... Hyaaah! Remember this!	OK

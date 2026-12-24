@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw273_b157_bank_116",
+ "fingerprint": "4fb4754d1dfe4293",
+ "units": {
+  "u_3aae14e26c76": {
+   "old": "@[10], right?\\n Then at half price,\\n it's @[11] gold.",
+   "new": "@[10], yes?\\n Then half price,\\n @[11] gold.",
+   "round": 1
+  },
+  "u_ffc8cf126543": {
+   "old": "You went to the trouble of choosing it,\\n but it seems you can't carry any more.\\n \\n{1E}How about coming back after\\n throwing something away or selling it?\\n I'll make it half price.",
+   "new": "You chose it, but it seems you can't carry more.\\n \\n{1E}Why not come back after selling or tossing something?\\n I'll halve the price.",
+   "round": 1
+  },
+  "u_145a3faaf02b": {
+   "old": "Hmm...\\n It seems you don't have enough money.\\n",
+   "new": "Hmm...\\n You seem short on money.\\n",
+   "round": 1
+  },
+  "u_0ae1670cb0a3": {
+   "old": "keep up, you see.",
+   "new": "go on",
+   "round": 1
+  },
+  "u_ee7063a2f3fd": {
+   "old": "How about it?\\n Why not come back with some money?\\n I'll make it half price for you.",
+   "new": "How about it?\\n Why not return with money?\\n I'll make it half price.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

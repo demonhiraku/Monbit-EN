@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw173_b098_bank_072",
+ "source_batch": "b098_bank_072",
+ "scene": "bank_072",
+ "names": "邪帝ギール = Gheel; プテラード = Pterad; 鉄の弓 = Iron Bow (short: IronBW); 木のボーガン = Wood Bowgun (short: Wood Xbow); ブン = Bun; ムスク = Musk; ポロッサ = Porossa; トムス = Tomus; モンビット族 = Monbit",
+ "fingerprint": "93418df3fc8715d9",
+ "rows": [
+  {
+   "unit_id": "u_07584fc93b73",
+   "class": "markerless-plain",
+   "jp": "なんと\\n階段を\\nみつけた",
+   "jp_show": "なんと\\n階段を\\nみつけた",
+   "old_en": "What!\\nFound\\na staircase.",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "17",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "128",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  }
+ ]
+}

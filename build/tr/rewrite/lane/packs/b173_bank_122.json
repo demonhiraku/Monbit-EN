@@ -1,0 +1,225 @@
+{
+ "batch_id": "b173_bank_122",
+ "scene": "bank_122",
+ "prev": [
+  {
+   "unit_id": "u_547d3b1a3fa2",
+   "jp": "バスチさんのように\\n 破邪の矢じりを 作れる人なんて\\n もう いないんだろうね"
+  },
+  {
+   "unit_id": "u_19356c97b5cc",
+   "jp": "ぼく バスチさんのお話\\n 聞いたことあるよ\\n \\n{1E}ずっと昔に\\n 南の方の トレモの村近くに\\n 住んでいたんだってさ"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_df0b322010e2",
+   "jp": "幸運の玉は 魔法の玉さね\\n 戦いの時に きっと\\n 幸運が つきまといますぜ"
+  },
+  {
+   "unit_id": "u_582aa30615ec",
+   "jp": "そいつを 知っている者は皆\\n 法をぬいて 魔の玉と\\n 呼んでやすがね… へへへ"
+  }
+ ],
+ "names": "オンアダ = Onada; 破邪の矢じり = Anti-Evil Arrowhead (short: BaneTip); 幸運の玉 = Lucky Orb (short: LuckyOrb); 魔法の玉 = Magic Orb (short: MagicOrb); ププ = Pupu; バスチ = Baschi; バニール = Banir; トレモ = Tremo",
+ "rows": [
+  {
+   "unit_id": "u_b44908398c99",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "バスチさんていうのは\\n{1A}破邪の矢じりを{1A}作ったという\\n{1A}伝説の{1A}弓つくりの名人だよ",
+   "jp_show": "バスチさんていうのは\\n 破邪の矢じりを 作ったという\\n 伝説の 弓つくりの名人だよ",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_9de6620f32ca",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=3",
+   "jp": "伝説に聞く{1A}バスチさんの子孫が\\n{1A}トレモの村の",
+   "jp_show": "伝説に聞く バスチさんの子孫が\\n トレモの村の",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_026f263a67e4",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=26",
+   "jp": "近くに{1A}兄弟で\\n{1A}住んでらっしゃるらしいわよ",
+   "jp_show": "近くに 兄弟で\\n 住んでらっしゃるらしいわよ",
+   "legacy_len": 38
+  },
+  {
+   "unit_id": "u_01cee1652f07",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "ねえ{1A}旅人さん\\n{1A}＠Ｍの町には{1A}ププという\\n{1A}かわいい動物が{1A}いるそうね",
+   "jp_show": "ねえ 旅人さん\\n @Mの町には ププという\\n かわいい動物が いるそうね",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_df404fca6ad6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "ねえ{1A}旅人さん\\n{1A}バニールの町には{1A}ププという\\n{1A}かわいい動物が{1A}いるそうね",
+   "jp_show": "ねえ 旅人さん\\n バニールの町には ププという\\n かわいい動物が いるそうね",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_45abbc31d569",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "よっ{1B}{1A}よおーっ{1B}\\n{1A}あっしだよ{1A}あっし{1B}\\n{1A}忘れちまったかい？",
+   "jp_show": "よっ よおーっ \\n あっしだよ あっし \\n 忘れちまったかい？",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_c2d5cbdf6a85",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "オンアダで{1A}ござんすよ{1B}\\n{1A}いやいや{1A}奇遇だねぇ\\n{1A}元気そうじゃありませんか{1B}",
+   "jp_show": "オンアダで ござんすよ \\n いやいや 奇遇だねぇ\\n 元気そうじゃありませんか",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_0ec84f33470f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "前んときゃあ\\n{1A}悪いこと{1A}しちまったねぇ\\n{1A}おわびと言っちゃ{1A}なんだけどね",
+   "jp_show": "前んときゃあ\\n 悪いこと しちまったねぇ\\n おわびと言っちゃ なんだけどね",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_5ef6024c768a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "あっしが旅先で{1A}手に入れた\\n{1A}この珍しい物を{1A}さしあげますんで\\n{1A}どうか{1A}受け取っておくんなまし",
+   "jp_show": "あっしが旅先で 手に入れた\\n この珍しい物を さしあげますんで\\n どうか 受け取っておくんなまし",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_feec8e4febb7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=50;lines<=3",
+   "jp": "ほら{1A}これ{1B}{1A}幸運の玉っていう\\n{1A}魔法の玉なんですぜ{1B}\\n{1A}さあ{1A}手に取ってくださいな",
+   "jp_show": "ほら これ 幸運の玉っていう\\n 魔法の玉なんですぜ \\n さあ 手に取ってくださいな",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_6e839c2b6098",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "ちっ{1B}{1A}しょーがねえなぁ\\n{1A}人が{1A}せっかくおわびに\\n{1A}いい物{1A}あげましょうってのに…",
+   "jp_show": "ちっ しょーがねえなぁ\\n 人が せっかくおわびに\\n いい物 あげましょうってのに…",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_f2d6f3601b6a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "ね{1B}{1A}思いきって\\n{1A}何か{1A}捨てちまいましょうよ\\n{1A}ね{1A}それがいいっすよ{1B}{1A}さ{1A}早く",
+   "jp_show": "ね 思いきって\\n 何か 捨てちまいましょうよ\\n ね それがいいっすよ さ 早く",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_965af8b6a2d6",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "何か{1A}捨てますか？\\n{1A}\\n{1A}",
+   "jp_show": "何か 捨てますか？\\n \\n",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_3617717afb54",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "何を{1A}捨てますか？\\n{1A}\\n{1A}",
+   "jp_show": "何を 捨てますか？\\n \\n",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_41270f54113a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "＠·12·で{1A}いいですか？\\n{1A}\\n{1A}",
+   "jp_show": "@[12]で いいですか？\\n \\n",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_cfb91b5d8f31",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=28",
+   "jp": "＠·10·は\\n＠·12·を{1A}捨てて\\n＠·11·を{1A}受け取った",
+   "jp_show": "@[10]は\\n@[12]を 捨てて\\n@[11]を 受け取った",
+   "legacy_len": 41
+  },
+  {
+   "unit_id": "u_e34ebd6e7b60",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=19",
+   "jp": "しかし{1A}＠·12·は\\n捨てられない{1B}\\n{1A}",
+   "jp_show": "しかし @[12]は\\n捨てられない \\n",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_b8a4dcb12248",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "他の物を{1A}捨てますか？\\n{1A}\\n{1A}",
+   "jp_show": "他の物を 捨てますか？\\n \\n",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_3ccdebcb3fdb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=23",
+   "jp": "＠·10·は\\n＠·11·を\\n受け取るのを{1A}やめた",
+   "jp_show": "@[10]は\\n@[11]を\\n受け取るのを やめた",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_8ab64ecd172a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=3",
+   "jp": "あっしは{1A}この通り\\n{1A}心を洗って{1A}素直にわびてぇんすよ\\n{1A}そいつを{1A}察してくださいよ",
+   "jp_show": "あっしは この通り\\n 心を洗って 素直にわびてぇんすよ\\n そいつを 察してくださいよ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_98b96e683b25",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=62;lines<=3",
+   "jp": "今を逃したら{1A}この幸運の玉という\\n{1A}魔法の玉は{1A}手に入りませんぜ\\n{1A}信じて{1A}受け取ってくださいよ{1B}",
+   "jp_show": "今を逃したら この幸運の玉という\\n 魔法の玉は 手に入りませんぜ\\n 信じて 受け取ってくださいよ",
+   "legacy_len": 105
+  },
+  {
+   "unit_id": "u_793dc786204c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=1",
+   "jp": "へっへへへ{1A}へっ{1B}\\n{1A}あんたは{1A}得しましたぜ{1B}\\n{1A}へへっ",
+   "jp_show": "へっへへへ へっ \\n あんたは 得しましたぜ \\n へへっ",
+   "legacy_len": 30
+  }
+ ]
+}

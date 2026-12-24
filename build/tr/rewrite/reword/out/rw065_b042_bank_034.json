@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw065_b042_bank_034",
+ "fingerprint": "9094f3d21e504ef0",
+ "units": {
+  "u_802f50f239b5": {
+   "old": "Indeed. The flower blooming on the shore\\nof Hasu Pond, beyond Marl's village...\\n{1E}The blessed light of the Dewgrass flower\\nmay surely be able to defeat Ero.",
+   "new": "Indeed. The flower on the shore of Hasu Pond,\\nbeyond Marl's village...\\n{1E}The blessed light of the Dewgrass flower\\nmay surely be able to defeat Ero.",
+   "round": 1
+  },
+  "u_375a28b58f09": {
+   "old": "Hey, hey, look, look!\\nMy pet Pupu! Isn't it cute?",
+   "new": "Hey, look, look!\\nMy pet Pupu! Isn't it cute?",
+   "round": 1
+  },
+  "u_de0d7ce5cee3": {
+   "old": "Now that the light has returned,\\nwe may be able to defeat\\nthe Evil King Ero of darkness.",
+   "new": "Now that the light's back, we may be able\\nto beat Evil King Ero of darkness.",
+   "round": 2
+  },
+  "u_143ed05c7dcb": {
+   "old": "Maybe because the Evil King Ero fell,\\nthe evil ones have become\\nquite a bit more docile.",
+   "new": "Since Evil King Ero fell, maybe\\nthe evil ones have become\\nmuch calmer.",
+   "round": 2
+  },
+  "u_f2ad05c6903a": {
+   "old": "The one who attacked this country\\nof Yourland seems to be\\na fellow called the Evil King Ero.",
+   "new": "The one who attacked Yourland\\nseems to be a man named\\nEvil King Ero.",
+   "round": 2
+  },
+  "u_d8966d164c0a": {
+   "old": "I wrote about you in my diary,\\nbig brother. You're amazing!\\nYou're a hero, aren't you?",
+   "new": "I put you in my diary, big brother.\\nYou're amazing! You're a hero, right?",
+   "round": 2
+  },
+  "u_5d6a5eb3ea16": {
+   "old": "I keep a diary, you know. I just wrote\\nthat now the light is back, the town\\nis lively again.",
+   "new": "I keep a diary. I just wrote that\\nthe light is back and the town\\nis lively again.",
+   "round": 2
+  },
+  "u_0035a0765f1b": {
+   "old": "Our cow's Milk is the best in the world.",
+   "new": "Our cow's Milk beats all.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

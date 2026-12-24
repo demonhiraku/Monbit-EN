@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw085_b051_bank_038",
+ "source_batch": "b051_bank_038",
+ "scene": "bank_038",
+ "names": "邪王エロー = Ero; 光のつゆ草 = Dewgrass; ミルク = Milk; ドイル = Doyle; マール = Marl; モンビット族 = Monbit",
+ "fingerprint": "e536cbe81c796394",
+ "rows": [
+  {
+   "unit_id": "u_0668e4ec842a",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは{1A}ミルクを飲んだ{1B}\\nちょっぴり{1A}元気がでた",
+   "jp_show": "@Dは ミルクを飲んだ \\nちょっぴり 元気がでた",
+   "old_en": "@D drank the Milk.\\n Felt a little better.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "31",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_6f886e759026",
+   "class": "dialogue",
+   "jp": "あーびっくりした{1B}\\n{1A}また{1A}エローが来たのかと\\n{1A}思っちゃったよ{1B}\\n{1E}邪王エローってさ\\n{1A}すげえ魔法を{1A}使ったんだよ\\n{1A}みんなで{1A}戦ったんだよ{1B}\\n{1E}それなのに{1A}全然{1A}平気なんだ{1B}\\n{1A}あんな魔法を使われちゃったら\\n{1A}誰が{1A}やっつけられるんだい？",
+   "jp_show": "あーびっくりした \\n また エローが来たのかと\\n 思っちゃったよ \\n{1E}邪王エローってさ\\n すげえ魔法を 使ったんだよ\\n みんなで 戦ったんだよ \\n{1E}それなのに 全然 平気なんだ \\n あんな魔法を使われちゃったら\\n 誰が やっつけられるんだい？",
+   "old_en": "Whoa, you scared me!\\n I thought Evil King Ero was back!\\n{1E}You know, Evil King Ero\\n used some incredible magic.\\n We all fought him.\\n{1E}And he was totally fine.\\n If he can use magic like that,\\n who could ever beat him?",
+   "constraints": "max_slot=137;lines<=1",
+   "fit": {
+    "src": "137",
+    "enc_bytes": "139",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=137;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_26f281004a83",
+   "class": "dialogue",
+   "jp": "なんてことじゃ\\n{1A}村は{1A}めちゃくちゃじゃわい\\n{1A}牛も{1A}逃げちまったわい",
+   "jp_show": "なんてことじゃ\\n 村は めちゃくちゃじゃわい\\n 牛も 逃げちまったわい",
+   "old_en": "What a mess!\\n The village is in ruins!\\n Even the cows ran off!",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "40",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  }
+ ]
+}

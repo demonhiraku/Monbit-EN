@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw126_b075_bank_057",
+ "source_batch": "b075_bank_057",
+ "scene": "bank_057",
+ "names": "バーマ = Bama; 石像 = Stone Idol (short: Idol); タウリー = Taury; モッコロ = Mokkoro; モンビット族 = Monbit",
+ "fingerprint": "66e1d4ac8259b7dd",
+ "rows": [
+  {
+   "unit_id": "u_5397388a5ab0",
+   "class": "dialogue",
+   "jp": "遺跡を{1A}調べてはもらえませんか\\n{1A}そして{1A}薬がありましたら\\n{1A}どうかそれを{1A}いただけませんか",
+   "jp_show": "遺跡を 調べてはもらえませんか\\n そして 薬がありましたら\\n どうかそれを いただけませんか",
+   "old_en": "Would you investigate the ruins for us?\\nAnd if there is medicine there,\\ncould you please give it to us?",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "68",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fa94ef0f226d",
+   "class": "dialogue",
+   "jp": "お願いです\\n{1A}どうか{1A}モッコロの村人たちを\\n{1A}お助けください{1B}",
+   "jp_show": "お願いです\\n どうか モッコロの村人たちを\\n お助けください",
+   "old_en": "Please, I beg you.\\nPlease save the people\\nof Mokkoro Village.",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "37",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c7d1da51cab7",
+   "class": "dialogue",
+   "jp": "遺跡を守る{1A}番人には\\n{1A}この事を{1A}伝えておきましょう\\n{1A}",
+   "jp_show": "遺跡を守る 番人には\\n この事を 伝えておきましょう\\n",
+   "old_en": "I will tell this to the guardian\\nwho protects the ruins.\\n",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "38",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_10d06a0fbe07",
+   "class": "dialogue",
+   "jp": "私は{1A}モッコロの村へ戻り\\n{1A}薬が見つかることを{1A}神に祈り\\n{1A}あなたを{1A}お待ちしております{1B}",
+   "jp_show": "私は モッコロの村へ戻り\\n 薬が見つかることを 神に祈り\\n あなたを お待ちしております",
+   "old_en": "I will return to Mokkoro Village,\\npray to God that the medicine is found,\\nand wait for you.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "60",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e924d63cab44",
+   "class": "record",
+   "jp": "＠·11·に\\n＠·12·のダメージ{1B}",
+   "jp_show": "@[11]に\\n@[12]のダメージ",
+   "old_en": "@[11] takes\\n@[12] damage",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "106",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  }
+ ]
+}

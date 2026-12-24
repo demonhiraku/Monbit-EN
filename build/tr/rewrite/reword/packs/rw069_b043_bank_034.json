@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw069_b043_bank_034",
+ "source_batch": "b043_bank_034",
+ "scene": "bank_034",
+ "names": "銅の剣 = Copper Sword (short: CopSW); ハンマー = Hammer; フープの輪 = Hoop Ring; 皮の盾 = Leather Shield (short: HideSH); 石の斧 = Stone Axe (short: StneAX)",
+ "fingerprint": "d9ebf837f9656b3a",
+ "rows": [
+  {
+   "unit_id": "u_da8b010d0fca",
+   "class": "dialogue",
+   "jp": "何を{1A}あずかりましょうか？",
+   "jp_show": "何を あずかりましょうか？",
+   "old_en": "What shall we store for you?",
+   "constraints": "max_slot=14;lines<=1",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "17",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "155",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b79c9f0b2fc3",
+   "class": "dialogue",
+   "jp": "何を{1A}お出ししょうか？",
+   "jp_show": "何を お出ししょうか？",
+   "old_en": "What will you leave with us?",
+   "constraints": "max_slot=13;lines<=1",
+   "fit": {
+    "src": "13",
+    "enc_bytes": "16",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=13;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_08361a3468d4",
+   "class": "dialogue",
+   "jp": "いくら\\n{1A}あずかりましょうか？",
+   "jp_show": "いくら\\n あずかりましょうか？",
+   "old_en": "How much\\n shall we store for you?",
+   "constraints": "max_slot=15;lines<=2",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "19",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_5f16e388c4c8",
+   "class": "dialogue",
+   "jp": "すいませんが{1A}蔵がいっぱいで\\n{1A}あずかれません{1B}",
+   "jp_show": "すいませんが 蔵がいっぱいで\\n あずかれません",
+   "old_en": "Sorry, the storehouse is full,\\n so we can't take it.",
+   "constraints": "max_slot=25;lines<=2",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "31",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_c9a3535b2ea7",
+   "class": "dialogue",
+   "jp": "では{1A}確かに{1A}あずかりました{1B}",
+   "jp_show": "では 確かに あずかりました",
+   "old_en": "Then we've certainly taken it into our care.",
+   "constraints": "max_slot=16;lines<=1",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "28",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4b4de34a1e3a",
+   "class": "dialogue",
+   "jp": "お客さん\\n{1A}お金がたりませんよ{1B}",
+   "jp_show": "お客さん\\n お金がたりませんよ",
+   "old_en": "Customer,\\n you don't have enough money.",
+   "constraints": "max_slot=18;lines<=1",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "24",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_05bd0173b72a",
+   "class": "dialogue",
+   "jp": "お客さん{1A}それ以上\\n{1A}お金は{1A}持てないようですが…",
+   "jp_show": "お客さん それ以上\\n お金は 持てないようですが…",
+   "old_en": "Customer, it seems you can't\\n carry any more money than that...",
+   "constraints": "max_slot=31;lines<=2",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "39",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_96ede7176f75",
+   "class": "record",
+   "jp": "では{1A}どうぞ{1B}",
+   "jp_show": "では どうぞ",
+   "old_en": "Here you go.",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "8",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "84",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  }
+ ]
+}

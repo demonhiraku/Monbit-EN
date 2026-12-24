@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw147_b087_bank_068",
+ "fingerprint": "022d859296d80bd2",
+ "units": {
+  "u_5a5729510761": {
+   "old": "Ah, no, forgive me.\\nAzes will stay in this land forever,\\nand keep praying for your fortune in battle.",
+   "new": "Oh, sorry.\\nAzes will stay here forever,\\npraying for your luck in battle.",
+   "round": 2
+  },
+  "u_990784ada314": {
+   "old": "Hmm... It seems you've\\nbecome a little\\nmore capable.\\n{1E}Then I myself\\nshall be your opponent.\\n",
+   "new": "Hmm... You've gotten\\na bit better.\\n{1E}Then I'll take\\nyou on myself.\\n",
+   "round": 2
+  },
+  "u_b52dc8170919": {
+   "old": "Before you set out,\\nthis is my heartfelt gift to you.\\n",
+   "new": "Before you go,\\nthis is my heartfelt gift.\\n",
+   "round": 2
+  },
+  "u_9d60e9f61ea8": {
+   "old": "You fool!\\nYou can't even beat Shadow,\\nand you call yourself the Great Priest?",
+   "new": "Fool! You can't beat Shadow,\\nso what Great Priest are you?",
+   "round": 2
+  },
+  "u_f580b0de40e8": {
+   "old": "Go wash your face and come back.\\nI'll wait right here for you.\\n...Hmph, you're not worth my time.",
+   "new": "Wash up and come back.\\nI'll wait right here.\\n...Hmph, you're hopeless.",
+   "round": 2
+  },
+  "u_2647acacf19d": {
+   "old": "@M, here in this land Azes\\nwill keep praying for the fortune in battle\\nof you, the Great Priest.",
+   "new": "@M Azes here keeps praying for\\nyour battle luck, Great Priest\\nof this land.",
+   "round": 2
+  },
+  "u_fd45b7a90ebd": {
+   "old": "Heh heh heh, I've been waiting.\\nSurely you haven't\\nforgotten me?\\n{1E}With such a timid stance,\\nhow did you even get this far?\\nHave you improved a little?\\n{1E}Ho... It seems your dragon companion\\nhas grown a little too.\\nEven so, you...\\n{1E}Still spouting nonsense\\nabout defeating Evil Emperor Gheel?\\nWhat kind of Great Priest can't beat me?\\n{1E}I'll test you once more.\\nIf you can't beat me, cover your ears\\nand vanish somewhere.\\n{1E}Without stamina,\\nthere's no point talking.\\nI'll fill it up for you.",
+   "new": "Heh heh heh, I've waited.\\nSurely you haven't\\nforgotten me?\\n{1E}Such a timid stance,\\nyet you got this far?\\nHave you improved?\\n{1E}Ho... Your dragon companion\\nseems to have grown too.\\nEven so, you...\\n{1E}Still spouting nonsense\\nabout beating Evil Emperor Gheel?\\nWhat Great Priest loses to me?\\n{1E}I'll test you again.\\nIf you lose, cover your ears\\nand vanish somewhere.\\n{1E}Without stamina,\\nwe can't talk.\\nI'll fill it up for you.",
+   "round": 2
+  },
+  "u_ad1cf3f946e7": {
+   "old": "Oh, @M.\\nYou grow more like the Great Priest every day.\\nIf only your father were still alive... boo hoo.",
+   "new": "Oh @M.\\nYou're ever more the Great Priest.\\nIf only Father lived... boohoo.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

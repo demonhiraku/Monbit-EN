@@ -1,0 +1,171 @@
+{
+ "batch_id": "b224_bank_157",
+ "scene": "bank_157",
+ "prev": [],
+ "next": [],
+ "names": "邪王バーブ = Baab; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; オンアダ = Onada; 邪王レッダ = Redda; セイドン = Seidon; 邪王 = Evil King",
+ "rows": [
+  {
+   "unit_id": "u_db7fd29f56fc",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=21",
+   "jp": "＠·10·は{1A}攻撃が\\nできるようになった{1B}",
+   "jp_show": "@[10]は 攻撃が\\nできるようになった",
+   "legacy_len": 25
+  },
+  {
+   "unit_id": "u_71690fd38a5a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "へへへ{1A}どーも{1A}ブールさま\\n{1A}ごきげんうるわしゅう\\n{1A}オンアダで{1A}ございます",
+   "jp_show": "へへへ どーも ブールさま\\n ごきげんうるわしゅう\\n オンアダで ございます",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_5b2bfe361743",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "オンアダか{1A}あいかわらず\\n{1A}調子のよい{1A}ツラをしとるの\\n{1A}フフフフ{1A}ところで…",
+   "jp_show": "オンアダか あいかわらず\\n 調子のよい ツラをしとるの\\n フフフフ ところで…",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_8abf0dcfdde9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "オンアダよ{1A}あやつらを\\n{1A}セイドンの{1A}えじきには\\n{1A}できんようだったな",
+   "jp_show": "オンアダよ あやつらを\\n セイドンの えじきには\\n できんようだったな",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_ec604b8902be",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "フフフ{1A}まあ{1A}よいわ\\n{1A}我が{1A}氷の城へ入ったからには\\n{1A}あやつらの{1A}運命は決ったも同然",
+   "jp_show": "フフフ まあ よいわ\\n 我が 氷の城へ入ったからには\\n あやつらの 運命は決ったも同然",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_a8d576e4de9b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "氷に固めて\\n{1A}海へでも{1A}放り込んでやるわ\\n{1A}フフフフフ",
+   "jp_show": "氷に固めて\\n 海へでも 放り込んでやるわ\\n フフフフフ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_544126c89782",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=3",
+   "jp": "オンアダよ\\n{1A}あとは{1A}この邪王ブールに\\n{1A}まかせてもらおう",
+   "jp_show": "オンアダよ\\n あとは この邪王ブールに\\n まかせてもらおう",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_28220ca6dfb3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=3",
+   "jp": "それ{1B}\\n{1A}これは{1A}ほうびよ\\n{1A}取っておけ{1B}",
+   "jp_show": "それ \\n これは ほうびよ\\n 取っておけ",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_85bc8b4bd33c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=3",
+   "jp": "えっへへへ{1B}\\n{1A}こりゃどうも{1A}邪王ブールさま\\n{1A}ところで{1A}せんえつながら…",
+   "jp_show": "えっへへへ \\n こりゃどうも 邪王ブールさま\\n ところで せんえつながら…",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_688d52c4ab0e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "あやつら{1A}なかなかどうして\\n{1A}ゆだんは{1A}できませんぜ\\n{1A}",
+   "jp_show": "あやつら なかなかどうして\\n ゆだんは できませんぜ\\n",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_2494e84f9dd6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=33;lines<=3",
+   "jp": "なにしろ{1A}エローさまやレッダさま\\n{1A}それに{1A}バーブさままで…\\n{1A}",
+   "jp_show": "なにしろ エローさまやレッダさま\\n それに バーブさままで…\\n",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_39ff4b8878db",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "フフフ…{1A}オンアダよ\\n{1A}私は{1A}あの者たちが邪王とは\\n{1A}とても{1A}恥かしいぞ",
+   "jp_show": "フフフ… オンアダよ\\n 私は あの者たちが邪王とは\\n とても 恥かしいぞ",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_530acf271738",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=3",
+   "jp": "私こそは\\n{1A}邪帝ギールさまの{1A}信頼厚き\\n{1A}邪王の中の邪王よ{1B}",
+   "jp_show": "私こそは\\n 邪帝ギールさまの 信頼厚き\\n 邪王の中の邪王よ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_c5d7dd8109e0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "フフフ{1A}まあ{1A}見ておるがよい\\n{1A}部下も{1A}待ちぶせさせておるのでな\\n{1A}あやつらの旅も{1A}これまでよ",
+   "jp_show": "フフフ まあ 見ておるがよい\\n 部下も 待ちぶせさせておるのでな\\n あやつらの旅も これまでよ",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_1a5b8f692da7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "ブールさま{1A}頼みましたぜ\\n{1A}邪帝ギールさまも{1A}楽しみにして\\n{1A}いらっしゃいますからね",
+   "jp_show": "ブールさま 頼みましたぜ\\n 邪帝ギールさまも 楽しみにして\\n いらっしゃいますからね",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_32c733baf351",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=23;lines<=3",
+   "jp": "では{1A}ブールさま\\n{1A}あっしは{1A}これにて…\\n{1A}",
+   "jp_show": "では ブールさま\\n あっしは これにて…\\n",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_b26959afc2f2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "オンアダよ\\n{1A}城の床は{1A}すべりやすいのでな\\n{1A}気をつけろよ{1A}フフフ…",
+   "jp_show": "オンアダよ\\n 城の床は すべりやすいのでな\\n 気をつけろよ フフフ…",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_57307a8230a5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "へへへっ{1A}ブールさま\\n{1A}まさか{1A}すべって落ちたりは\\n{1A}しませんや…{1A}では{1A}よろしく{1B}",
+   "jp_show": "へへへっ ブールさま\\n まさか すべって落ちたりは\\n しませんや… では よろしく",
+   "legacy_len": 60
+  }
+ ]
+}

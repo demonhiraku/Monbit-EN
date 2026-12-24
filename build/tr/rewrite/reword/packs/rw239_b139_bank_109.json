@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw239_b139_bank_109",
+ "source_batch": "b139_bank_109",
+ "scene": "bank_109",
+ "names": "アメリランド = Amerirand; 邪帝ギール = Gheel; オンアダ = Onada; セイドン = Seidon; ターラ = Tara",
+ "fingerprint": "2a622fd74f220646",
+ "rows": [
+  {
+   "unit_id": "u_8aab3db232aa",
+   "class": "dialogue",
+   "jp": "さあ{1A}アメリランドに\\n{1A}着きましたぞ{1B}\\n{1A}\\n{1E}私らは{1A}また島に\\n{1A}帰っていよう{1B}\\n{1A}\\n{1E}邪悪の者共に\\n{1A}屈することなく\\n{1A}打ち勝ってくだされよ{1B}",
+   "jp_show": "さあ アメリランドに\\n 着きましたぞ \\n \\n{1E}私らは また島に\\n 帰っていよう \\n \\n{1E}邪悪の者共に\\n 屈することなく\\n 打ち勝ってくだされよ",
+   "old_en": "Well now, we've arrived at Amerirand.\\n \\n{1E}We'll be heading back to the island now.\\n \\n{1E}Stand firm against the evil ones\\n and defeat them, I pray.",
+   "constraints": "max_slot=83;lines<=1",
+   "fit": {
+    "src": "83",
+    "enc_bytes": "92",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=83;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_f6b06c8e3445",
+   "class": "markerless-plain",
+   "jp": "地震だ{1B}",
+   "jp_show": "地震だ",
+   "old_en": "Earthquake!",
+   "constraints": "max_slot=7",
+   "fit": {
+    "src": "7",
+    "enc_bytes": "8",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "88",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=7"
+   }
+  },
+  {
+   "unit_id": "u_71ea02a97167",
+   "class": "markerless-plain",
+   "jp": "運の悪いことに\\n＠·10·たちは\\nすべって転んでしまった",
+   "jp_show": "運の悪いことに\\n@[10]たちは\\nすべって転んでしまった",
+   "old_en": "As bad luck would have it,\\n@[10] and the others\\nslipped and fell down.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "48",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_2d9678594961",
+   "class": "markerless-plain",
+   "jp": "＠·10·たちは\\n気絶してしまった",
+   "jp_show": "@[10]たちは\\n気絶してしまった",
+   "old_en": "@[10] and the others\\nfainted.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "19",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_63f440f93105",
+   "class": "markerless-plain",
+   "jp": "なんと\\n地震のショックで\\n島が{1A}流れだしてしまった",
+   "jp_show": "なんと\\n地震のショックで\\n島が 流れだしてしまった",
+   "old_en": "Good heavens!\\nThe shock of the earthquake\\nset the island adrift!",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "44",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_c9ead7613a97",
+   "class": "dialogue",
+   "jp": "ね{1A}ね{1A}大丈夫？\\n{1A}私よ{1A}わかる？\\n{1A}＠Ｑよ{1B}\\n{1E}お願い{1B}\\n{1A}早く{1A}目を覚ましてちょうだい\\n{1A}\\n{1E}村が…\\n{1A}ターラの村が{1A}大変なの\\n{1A}気がついてちょうだい{1B}{1B}\\n＠Ｍは\\n王女＠Ｑの声で\\n気が{1A}ついた{1B}",
+   "jp_show": "ね ね 大丈夫？\\n 私よ わかる？\\n @Qよ \\n{1E}お願い \\n 早く 目を覚ましてちょうだい\\n \\n{1E}村が…\\n ターラの村が 大変なの\\n 気がついてちょうだい \\n@Mは\\n王女@Qの声で\\n気が ついた",
+   "old_en": "H-hey, are you all right?\\n It's me, do you know me?\\n It's @Q.\\n{1E}Please,\\n wake up quickly.\\n \\n{1E}The village...\\n Tara's village is in trouble.\\n Please wake up.\\n@M woke up\\nat the voice of Princess @Q.",
+   "constraints": "max_slot=123;lines<=1",
+   "fit": {
+    "src": "123",
+    "enc_bytes": "136",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=123;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8d39e8ccc757",
+   "class": "dialogue",
+   "jp": "よう来たねえ\\n{1A}ここは{1A}ターラの村さ",
+   "jp_show": "よう来たねえ\\n ここは ターラの村さ",
+   "old_en": "Welcome, welcome.\\nThis here's Tara village.",
+   "constraints": "max_slot=20;lines<=2",
+   "fit": {
+    "src": "20",
+    "enc_bytes": "26",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=20;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_a28b5251e9b1",
+   "class": "dialogue",
+   "jp": "やー{1A}よかったあ{1B}\\n{1A}なんだか知らんが{1A}陸に着いたよ\\n{1A}一時は{1A}どうなるかと思ったよ",
+   "jp_show": "やー よかったあ \\n なんだか知らんが 陸に着いたよ\\n 一時は どうなるかと思ったよ",
+   "old_en": "Oh, thank goodness!\\nI don't know how, but we made it to land.\\nFor a while there, I thought we were done for.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "72",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  }
+ ]
+}

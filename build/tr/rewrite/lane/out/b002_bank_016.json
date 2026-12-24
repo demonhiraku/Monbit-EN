@@ -1,0 +1,95 @@
+{
+ "batch_id": "b002_bank_016",
+ "ok": true,
+ "units": {
+  "u_d69cb177846f": {
+   "faithful": "You cannot see it right now.",
+   "final": "You can't see it now."
+  },
+  "u_44d5a0a0003c": {
+   "faithful": "@[11] was lying there.",
+   "final": "@[11] was lying there."
+  },
+  "u_fa3f469b4fe5": {
+   "faithful": "The item bag is full.\\nWill you throw something away?\\n",
+   "final": "Your item bag is full.\\nThrow something away?\\n"
+  },
+  "u_30ce39eb9b97": {
+   "faithful": "Is it all right to throw away @[11]?\\n",
+   "final": "Throw away @[11]?\\n"
+  },
+  "u_ff47b0bf83b5": {
+   "faithful": "Threw away @[12] from @[10]'s item bag.",
+   "final": "Threw @[12] from @[10]'s item bag."
+  },
+  "u_80b28f605595": {
+   "faithful": "@[12] cannot be thrown away.",
+   "final": "@[12] can't be thrown away."
+  },
+  "u_69c7d1b830e7": {
+   "faithful": "Put @[11] in @[10]'s item bag.",
+   "final": "Put @[11] in @[10]'s item bag."
+  },
+  "u_1c628e60b8b7": {
+   "faithful": "This is the Music Room.\\nWill you change the data?\\n",
+   "final": "This is the Music Room.\\nChange the data?\\n"
+  },
+  "u_e476e6b9b7a3": {
+   "faithful": "Changing to Music @[10].",
+   "final": "Switching to Music @[10]."
+  },
+  "u_5b53c815fd76": {
+   "faithful": "EFFECT NO. @[11]",
+   "final": "EFFECT NO. @[11]"
+  },
+  "u_c6ee8b54a253": {
+   "faithful": "MUSIC NO. @[11]",
+   "final": "MUSIC NO. @[11]"
+  },
+  "u_a2c0e719eb7f": {
+   "faithful": "Since you have turned into a pig,\\nyou cannot do anything.",
+   "final": "You've turned into a pig,\\nso you can't do anything."
+  },
+  "u_7eff326338ed": {
+   "faithful": "You cannot use it now.",
+   "final": "Can't use it now."
+  },
+  "u_61582ec0642b": {
+   "faithful": "@M's magic is sealed.",
+   "final": "@M's magic is sealed."
+  },
+  "u_d4edaa2a7135": {
+   "faithful": "There is no one to revive you.",
+   "final": "No one can revive you."
+  },
+  "u_133f2c960b15": {
+   "faithful": "Not enough MP.",
+   "final": "Not enough MP."
+  },
+  "u_c0d6b497294b": {
+   "faithful": "@[10] used @[11]'s magic.",
+   "final": "@[10] used @[11]'s magic."
+  },
+  "u_4f1fe97047e3": {
+   "faithful": "However...\\nit had no meaning at all.",
+   "final": "But...\\nit was all for nothing."
+  },
+  "u_6189dc822b0e": {
+   "faithful": "@[12]'s HP recovered by @[13].",
+   "final": "@[12]'s HP recovered by @[13]."
+  },
+  "u_21b22e38168b": {
+   "faithful": "@[10] was revived.",
+   "final": "@[10] was revived."
+  },
+  "u_25cd801ee0bd": {
+   "faithful": "@[12]'s poison is gone.",
+   "final": "@[12]'s poison is gone."
+  },
+  "u_01884905d29c": {
+   "faithful": "@[12]'s MP recovered by @[13].",
+   "final": "@[12]'s MP recovered by @[13]."
+  }
+ },
+ "bad": {}
+}

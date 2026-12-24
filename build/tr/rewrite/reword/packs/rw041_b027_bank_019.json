@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw041_b027_bank_019",
+ "source_batch": "b027_bank_019",
+ "scene": "bank_019",
+ "names": "泥人形 = Mud Figure (short: MudFig); ナップル弾 = Napple Bomb (short: Napple); 木の人形 = Wood Doll (short: WoodDoll)",
+ "fingerprint": "f28379ca95837d61",
+ "rows": [
+  {
+   "unit_id": "u_8967f43b4ca5",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\nナップル弾を{1A}投げた",
+   "jp_show": "@[10]は\\nナップル弾を 投げた",
+   "old_en": "@[10] threw a Napple Bomb.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "19",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  },
+  {
+   "unit_id": "u_65c598f2a519",
+   "class": "markerless-plain",
+   "jp": "泥人形は\\n邪悪の魔法を{1A}うけた",
+   "jp_show": "泥人形は\\n邪悪の魔法を うけた",
+   "old_en": "The Mud Figure took the evil magic.",
+   "constraints": "max_slot=23",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "24",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23"
+   }
+  },
+  {
+   "unit_id": "u_02a269edbdd0",
+   "class": "markerless-plain",
+   "jp": "泥人形はきえた",
+   "jp_show": "泥人形はきえた",
+   "old_en": "The Mud Figure vanished.",
+   "constraints": "max_slot=11",
+   "fit": {
+    "src": "11",
+    "enc_bytes": "16",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=11"
+   }
+  },
+  {
+   "unit_id": "u_c6d0242486af",
+   "class": "markerless-plain",
+   "jp": "木の人形はきえた",
+   "jp_show": "木の人形はきえた",
+   "old_en": "The Wood Doll vanished.",
+   "constraints": "max_slot=12",
+   "fit": {
+    "src": "12",
+    "enc_bytes": "14",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=12"
+   }
+  },
+  {
+   "unit_id": "u_9111fe72c00d",
+   "class": "markerless-plain",
+   "jp": "呪いの目は{1A}＠·10·と＠·11·だった",
+   "jp_show": "呪いの目は @[10]と@[11]だった",
+   "old_en": "The cursed eyes were @[10] and @[11].",
+   "constraints": "max_slot=19",
+   "fit": {
+    "src": "19",
+    "enc_bytes": "24",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=19"
+   }
+  },
+  {
+   "unit_id": "u_4c7ce161ee9f",
+   "class": "markerless-plain",
+   "jp": "＠·11·の\\n息の根を{1A}とめた",
+   "jp_show": "@[11]の\\n息の根を とめた",
+   "old_en": "@[11]'s life was snuffed out.",
+   "constraints": "max_slot=16",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "21",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16"
+   }
+  },
+  {
+   "unit_id": "u_e6c533bf265d",
+   "class": "markerless-plain",
+   "jp": "＠·11·を\\n大地に{1A}封じこめた",
+   "jp_show": "@[11]を\\n大地に 封じこめた",
+   "old_en": "@[11] was sealed into the earth.",
+   "constraints": "max_slot=18",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "19",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18"
+   }
+  }
+ ]
+}

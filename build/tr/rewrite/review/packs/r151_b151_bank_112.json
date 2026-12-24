@@ -1,0 +1,160 @@
+{
+ "batch_id": "r151_b151_bank_112",
+ "names": "オースランド = Ausland; オンアダ = Onada; フープの玉 = Hoop Gem; フープの輪 = Hoop Ring; 元気のコケ = Vigor Moss (short: Vigor); エルパ = Elpa; フープ = Hoop; ノス族 = Nos",
+ "rows": [
+  {
+   "unit_id": "u_82cfb86ac88d",
+   "class": "record",
+   "jp": "うれしい{1A}うう…",
+   "jp_show": "うれしい うう…",
+   "en": "Yay, wah..."
+  },
+  {
+   "unit_id": "u_337f22d40b31",
+   "class": "dialogue",
+   "jp": "さあさ{1A}みなの衆よ\\n{1A}力を合せて{1A}町の再興じゃ{1B}\\n{1A}\\n{1E}みなさん\\n{1A}お願い{1A}しましたぞーっ{1B}{1B}\\n{1A}\\n{1E}なんと{1A}お礼を\\n{1A}述べれば{1A}よいのやら…\\n{1A}ありがとう{1A}ございました\\n{1E}これで{1A}この町も\\n{1A}以前のように\\n{1A}復興できましょう{1B}",
+   "jp_show": "さあさ みなの衆よ\\n 力を合せて 町の再興じゃ \\n \\n{1E}みなさん\\n お願い しましたぞーっ \\n \\n{1E}なんと お礼を\\n 述べれば よいのやら…\\n ありがとう ございました\\n{1E}これで この町も\\n 以前のように\\n 復興できましょう",
+   "en": "Come on, everyone!\\n Help us rebuild the town!\\n \\n{1E}Everyone,\\n thank you so much!\\n \\n{1E}How can I ever\\n thank you enough...\\n Thank you so very much!\\n{1E}Now this town can\\n recover just as it\\n was before."
+  },
+  {
+   "unit_id": "u_cd3d24ec208a",
+   "class": "record",
+   "jp": "ほーい{1B}<00?>",
+   "jp_show": "ほーい <00?>",
+   "en": "Hey!"
+  },
+  {
+   "unit_id": "u_f1e19e22066b",
+   "class": "dialogue",
+   "jp": "あいよーっ{1B}",
+   "jp_show": "あいよーっ",
+   "en": "Sure thing!"
+  },
+  {
+   "unit_id": "u_0257e937e830",
+   "class": "record",
+   "jp": "おーう{1B}<00?>",
+   "jp_show": "おーう <00?>",
+   "en": "Ohh!"
+  },
+  {
+   "unit_id": "u_de553594cbd2",
+   "class": "dialogue",
+   "jp": "そりゃ{1A}そりゃっ{1B}",
+   "jp_show": "そりゃ そりゃっ",
+   "en": "Oh my, oh my!"
+  },
+  {
+   "unit_id": "u_83367a5f5ccf",
+   "class": "dialogue",
+   "jp": "あい{1A}あーい{1B}",
+   "jp_show": "あい あーい",
+   "en": "Yep, yep!"
+  },
+  {
+   "unit_id": "u_4eade863695a",
+   "class": "dialogue",
+   "jp": "うりゃー{1B}",
+   "jp_show": "うりゃー",
+   "en": "Hya!"
+  },
+  {
+   "unit_id": "u_f67860139627",
+   "class": "fullscan-candidate",
+   "jp": "もぉー",
+   "jp_show": "もぉー",
+   "en": "Oh"
+  },
+  {
+   "unit_id": "u_a3a7c1b69f84",
+   "class": "dialogue",
+   "jp": "ども{1A}どーもぉ{1B}",
+   "jp_show": "ども どーもぉ",
+   "en": "Thanks, thanks a lot!"
+  },
+  {
+   "unit_id": "u_d17b400ca0b9",
+   "class": "dialogue",
+   "jp": "ちょぇーす{1B}",
+   "jp_show": "ちょぇーす",
+   "en": "Hey there!"
+  },
+  {
+   "unit_id": "u_df8ccd99b9d0",
+   "class": "dialogue",
+   "jp": "そうでっか{1A}また利用したってや{1B}",
+   "jp_show": "そうでっか また利用したってや",
+   "en": "I see. Come again, y'hear!"
+  },
+  {
+   "unit_id": "u_dffb7eca8df3",
+   "class": "record",
+   "jp": "おおきに{1A}ありがとう{1B}\\n{1A}",
+   "jp_show": "おおきに ありがとう \\n",
+   "en": "Thank you very much!\\n"
+  },
+  {
+   "unit_id": "u_154e99dfe55e",
+   "class": "dialogue",
+   "jp": "はあー{1A}困りました\\n{1A}どうして{1A}よいのやら…\\n{1A}\\n{1E}私は{1A}オースランドの者ですが\\n{1A}用意してきた\\n{1A}旅の{1A}お金を…うう\\n{1E}オンアダという男に\\n{1A}ぜんぶ{1A}だまし取られてしまって…\\n{1A}あーどうしよう{1B}{1A}うう…ううう\\n{1E}どうでしょう{1A}あなた\\n{1A}私の持つ{1A}元気のコケを…\\n{1A}",
+   "jp_show": "はあー 困りました\\n どうして よいのやら…\\n \\n{1E}私は オースランドの者ですが\\n 用意してきた\\n 旅の お金を…うう\\n{1E}オンアダという男に\\n ぜんぶ だまし取られてしまって…\\n あーどうしよう うう…ううう\\n{1E}どうでしょう あなた\\n 私の持つ 元気のコケを…\\n",
+   "en": "Ohh, I'm in trouble.\\n What can I do...\\n \\n{1E}I'm from Ausland, but\\n the travel money\\n I'd saved... ohh\\n{1E}A man named Onada\\n swindled me out of all of it...\\n Oh, what do I do... ohh... ohhh\\n{1E}What do you say, you\\n take my Vigor Moss...\\n"
+  },
+  {
+   "unit_id": "u_ff30c45e5a1c",
+   "class": "dialogue",
+   "jp": "できれば{1A}·11··10··10··10·ゴールドで\\n{1A}買っては{1A}もらえませんか？\\n{1A}",
+   "jp_show": "できれば [11][10][10][10]ゴールドで\\n 買っては もらえませんか？\\n",
+   "en": "If you can, could you buy it for [11][10][10][10] gold?\\n"
+  },
+  {
+   "unit_id": "u_054a20b44b0d",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n元気のコケを{1A}買い取った{1B}\\n{1A}",
+   "jp_show": "@Mは\\n元気のコケを 買い取った \\n",
+   "en": "@M bought the Vigor Moss.\\n"
+  },
+  {
+   "unit_id": "u_feda6f53d4e2",
+   "class": "dialogue",
+   "jp": "おお{1A}ありがたいっ{1B}\\n{1A}このお金で{1A}国の村へ\\n{1A}帰ることが{1A}できます{1B}\\n{1E}この{1A}ご恩は\\n{1A}私ぜったいに\\n{1A}忘れません{1B}",
+   "jp_show": "おお ありがたいっ \\n このお金で 国の村へ\\n 帰ることが できます \\n{1E}この ご恩は\\n 私ぜったいに\\n 忘れません",
+   "en": "Oh, thank you!\\n With this money I can\\n return to my village in the country.\\n{1E}I will never, ever\\n forget this kindness\\n you have shown me."
+  },
+  {
+   "unit_id": "u_bf61ce97936d",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\n元気のコケを{1A}買い取った{1B}\\n{1A}",
+   "jp_show": "@Qは\\n元気のコケを 買い取った \\n",
+   "en": "@Q bought the Vigor Moss.\\n"
+  },
+  {
+   "unit_id": "u_c389ef903da6",
+   "class": "dialogue",
+   "jp": "で{1A}でも{1A}あなた\\n{1A}それ以上{1A}物は{1A}持てんでしょう{1B}\\n{1A}\\n{1E}しょうが{1A}ないですよね\\n{1A}はいと{1A}言ってくださった\\n{1A}お気持ちだけで{1A}うれしいです",
+   "jp_show": "で でも あなた\\n それ以上 物は 持てんでしょう \\n \\n{1E}しょうが ないですよね\\n はいと 言ってくださった\\n お気持ちだけで うれしいです",
+   "en": "B-but you\\n can't carry any more things, can you?\\n \\n{1E}It can't be helped, right?\\n Just your saying yes\\n makes me happy enough."
+  },
+  {
+   "unit_id": "u_f80522133f8d",
+   "class": "dialogue",
+   "jp": "あの…気持は\\n{1A}うれしいのですが\\n{1A}お金が{1A}足りないようですよ…\\n{1E}あなたも\\n{1A}本当は{1A}苦労なさってんですね\\n{1A}お互いに{1A}がんばりましょう{1B}",
+   "jp_show": "あの…気持は\\n うれしいのですが\\n お金が 足りないようですよ…\\n{1E}あなたも\\n 本当は 苦労なさってんですね\\n お互いに がんばりましょう",
+   "en": "Um... I'm glad\\n you thought of me, but\\n you seem short on money...\\n{1E}You've had it hard too,\\n really. Let's both do our best."
+  },
+  {
+   "unit_id": "u_95a34c57a4f6",
+   "class": "dialogue",
+   "jp": "そうですか…{1A}ううう…うっ\\n{1A}世間の風は{1A}きびしいですなあ\\n{1A}いいんです{1A}いいんですとも\\n{1E}他人様の{1A}親切に\\n{1A}すがろうとした{1A}この自分が\\n{1A}甘かったんですから…",
+   "jp_show": "そうですか… ううう…うっ\\n 世間の風は きびしいですなあ\\n いいんです いいんですとも\\n{1E}他人様の 親切に\\n すがろうとした この自分が\\n 甘かったんですから…",
+   "en": "Is that so... ohh... ohh\\n The world is harsh, isn't it.\\n It's fine, it's quite fine.\\n{1E}It's my own fault for trying\\n to lean on others'\\n kindness..."
+  },
+  {
+   "unit_id": "u_acb4f5fe2dfa",
+   "class": "record",
+   "jp": "＠·10·たちの\\n忘れていた\\n記憶が{1A}よみがえった{1B}\\nフープの輪の\\n使い方を{1A}思い出した{1B}\\n{1A}\\nフープの玉の\\n使い方を{1A}思い出した{1B}\\n{1A}\\n魔法のフープの\\n使い方を{1A}思い出した{1B}\\n{1A}",
+   "jp_show": "@[10]たちの\\n忘れていた\\n記憶が よみがえった \\nフープの輪の\\n使い方を 思い出した \\n \\nフープの玉の\\n使い方を 思い出した \\n \\n魔法のフープの\\n使い方を 思い出した \\n",
+   "en": "@[10] and the others\\nremembered what they\\nhad forgotten. They\\nrecalled the Hoop\\nRing's use.\\n \\nThey recalled the\\nHoop Gem's use.\\n \\nThey recalled the\\nMagic Hoop's use."
+  }
+ ]
+}

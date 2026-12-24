@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw049_b033_bank_030",
+ "source_batch": "b033_bank_030",
+ "scene": "bank_030",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; 父の手紙 = Father's Letter (short: Dad Note); トコス = Tokos; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "fd468b8870b56d95",
+ "rows": [
+  {
+   "unit_id": "u_6706443efae8",
+   "class": "markerless-plain",
+   "jp": "宝箱には{1A}モンビットの印が\\n入っていた",
+   "jp_show": "宝箱には モンビットの印が\\n入っていた",
+   "old_en": "The treasure chest contained a Monbit seal.",
+   "constraints": "max_slot=24",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "27",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24"
+   }
+  },
+  {
+   "unit_id": "u_bc8216fcd03c",
+   "class": "markerless-plain",
+   "jp": "宝箱には{1A}タマゴと父の手紙が\\n入っていた{1B}\\n{1A}\\n＠Ｍは\\nタマゴと父の手紙を\\n手に入れた",
+   "jp_show": "宝箱には タマゴと父の手紙が\\n入っていた \\n \\n@Mは\\nタマゴと父の手紙を\\n手に入れた",
+   "old_en": "The treasure chest contained an egg and Father's Letter.\\n \\n@M\\nobtained an egg and Father's Letter.",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "70",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  }
+ ]
+}

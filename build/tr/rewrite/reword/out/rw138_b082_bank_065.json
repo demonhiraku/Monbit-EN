@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw138_b082_bank_065",
+ "fingerprint": "258d8563c5a4123c",
+ "units": {
+  "u_58e6c2f8efd3": {
+   "old": "Hmm, is that so...no deal, huh?\\nI'm a man too. I'll give up.\\nYes, I've given up.",
+   "new": "Hmm, I see...no deal, huh?\\nI'm a man too. I'll give up.\\nYes, I've given up.",
+   "round": 1
+  },
+  "u_d4e98a60331b": {
+   "old": "Yes, welcome, traveler.\\nThe gondola is [11][10] gold. Will you ride?",
+   "new": "Yes, welcome, traveler.\\nThe gondola is [11][10] gold. Riding?",
+   "round": 1
+  },
+  "u_a038d76f2d16": {
+   "old": "Yes, welcome, you've come a long way.\\nThis is the eastern gondola hut.\\nBimaal town is just ahead.",
+   "new": "Welcome, you've come far.\\nThis is the east gondola hut.\\nBimaal town is just ahead.",
+   "round": 2
+  },
+  "u_8d0df4e89bae": {
+   "old": "Oh, is that so?\\nWhy, thank you very much.\\nHere, [15][10][10] gold for you.\\n@M received [15][10][10] gold\\nand handed the @[10]\\nto the man.",
+   "new": "Oh, I see?\\nWell, thank you very much.\\nHere, [15][10][10] gold for you.\\n@M took [15][10][10] gold\\nand gave @[10] to the man.",
+   "round": 2
+  },
+  "u_7cd6c7c62e12": {
+   "old": "Oh dear, that's a problem, traveler.\\nCome back again when you have\\n[11][10] gold.",
+   "new": "Oh no, what a bother, traveler.\\nCome back when you have\\n[11][10] gold.",
+   "round": 2
+  },
+  "u_f96f5f2e10b4": {
+   "old": "Right then, please board the gondola.\\nI've received the [11][10] gold fare.\\nNow, it's moving, so be careful...",
+   "new": "Right, into the gondola.\\nI've taken your [11][10] gold.\\nIt's moving now, so be careful...",
+   "round": 2
+  },
+  "u_03f082c43098": {
+   "old": "I see, you'll pass, then?\\nIf you ever feel like riding again,\\nplease do come by.",
+   "new": "I see, you'll pass?\\nIf you want to ride again,\\nplease do come by.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_524479636ce5": {
+   "old": "Now then, traveler, please board the gondola.\\nOver mountains and valleys, I'll carry you to the eastern hut.\\nThe fare is free this time. It's my thanks.",
+   "draft": "Ride the gondola, guest.\\nOver hill and valley to the east hut.\\nIt's free this time-my thanks.",
+   "why": "still 1 B over slot (encoded 63 > slot 62)",
+   "round": 2
+  }
+ }
+}

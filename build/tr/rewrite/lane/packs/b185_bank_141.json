@@ -1,0 +1,135 @@
+{
+ "batch_id": "b185_bank_141",
+ "scene": "bank_141",
+ "prev": [
+  {
+   "unit_id": "u_e1d6bebb74ab",
+   "jp": "@[10]様が 必ず\\n 邪帝ギールを 倒されると\\n 信じております"
+  },
+  {
+   "unit_id": "u_e70ec6c3be72",
+   "jp": "これは これは…\\n 大神官@[10]様\\n よく 来られました"
+  }
+ ],
+ "next": [],
+ "names": "邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_2fa55d59e7d5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "モンビット族が{1A}このまま\\n{1A}絶えてしまうとは\\n{1A}思えません",
+   "jp_show": "モンビット族が このまま\\n 絶えてしまうとは\\n 思えません",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_1b24919c6237",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "いつか{1A}必ず\\n{1A}お会いできると{1A}信じて\\n{1A}こうして{1A}待っておりました",
+   "jp_show": "いつか 必ず\\n お会いできると 信じて\\n こうして 待っておりました",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_0b8eeb349532",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "＠·10·様の{1A}目を見れば\\n{1A}どれだけの{1A}苦難を越えて\\n{1A}来られたか{1A}よくわかります",
+   "jp_show": "@[10]様の 目を見れば\\n どれだけの 苦難を越えて\\n 来られたか よくわかります",
+   "legacy_len": 77
+  },
+  {
+   "unit_id": "u_a8244d93f816",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "また{1A}ドラゴンを見れば\\n{1A}＠·10·様の{1A}道中での行いも\\n{1A}わかるというものです",
+   "jp_show": "また ドラゴンを見れば\\n @[10]様の 道中での行いも\\n わかるというものです",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_995096d8c3f2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "＠·10·様は{1A}この旅で\\n{1A}愛の心を{1A}＠·11·の数だけ\\n{1A}積み重ねて{1A}こられたようです",
+   "jp_show": "@[10]様は この旅で\\n 愛の心を @[11]の数だけ\\n 積み重ねて こられたようです",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_e4ecff2ddd19",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=25",
+   "jp": "＠·10·に{1A}ぜひとも\\n{1A}渡したき物が{1A}ございます",
+   "jp_show": "@[10]に ぜひとも\\n 渡したき物が ございます",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_400a40a0059b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=23;lines<=3",
+   "jp": "この{1A}＠·11·を\\n{1A}お受け取りください{1B}\\n{1A}",
+   "jp_show": "この @[11]を\\n お受け取りください \\n",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_3126ce19a6cd",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·10·は\\n＠·11·を{1A}受け取った",
+   "jp_show": "@[10]は\\n@[11]を 受け取った",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_a4bbc2cdd8b7",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠·12·は\\n＠·11·を{1A}受け取った",
+   "jp_show": "@[12]は\\n@[11]を 受け取った",
+   "legacy_len": 21
+  },
+  {
+   "unit_id": "u_072fa51455e1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "それは{1A}いたしかたありません\\n{1A}また{1A}ここへ来られた時に\\n{1A}お渡し{1A}しましょう{1B}",
+   "jp_show": "それは いたしかたありません\\n また ここへ来られた時に\\n お渡し しましょう",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_1aeea5961953",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=18",
+   "jp": "＠Ｓは\\n＠·11·を高く掲げた",
+   "jp_show": "@Sは\\n@[11]を高く掲げた",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_ede1df5a01b8",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=209",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n大神官の剣こそは\\nモンビットが神より{1A}授かりし\\n神聖にして{1A}最強の剣なり\\nその威力{1A}すさまじきにより\\n力を{1A}封印したるものなり\\nその力{1A}再び得んとする時\\n五大陸の{1A}守り神の石像の前にて\\n剣を{1A}かかげよ{1B}\\n大自然の精霊が力にて{1A}剣は復活す{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n大神官の剣こそは\\nモンビットが神より 授かりし\\n神聖にして 最強の剣なり\\nその威力 すさまじきにより\\n力を 封印したるものなり\\nその力 再び得んとする時\\n五大陸の 守り神の石像の前にて\\n剣を かかげよ \\n大自然の精霊が力にて 剣は復活す",
+   "legacy_len": 300
+  },
+  {
+   "unit_id": "u_ccc2cfdb3ed3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=217",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n大神官の剣に\\n再び{1A}生命が宿り\\nその力{1A}復活したる時\\n大神官の剣を持ちて\\n東の砂漠を\\n探し求め{1A}剣をかかげよ{1B}\\n求めたる者には\\n神のお告げが{1A}聞こえよう\\nそは{1A}モンビットが平和の神なり{1B}\\n神の{1A}お告げに従う時\\n聖なる神殿は{1A}地上に\\n現れ出よう{1B}{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n大神官の剣に\\n再び 生命が宿り\\nその力 復活したる時\\n大神官の剣を持ちて\\n東の砂漠を\\n探し求め 剣をかかげよ \\n求めたる者には\\n神のお告げが 聞こえよう\\nそは モンビットが平和の神なり \\n神の お告げに従う時\\n聖なる神殿は 地上に\\n現れ出よう",
+   "legacy_len": 263
+  }
+ ]
+}

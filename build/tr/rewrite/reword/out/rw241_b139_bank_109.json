@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw241_b139_bank_109",
+ "fingerprint": "3c7880004a1026fd",
+ "units": {
+  "u_803579a74a77": {
+   "old": "Damn it!\\nThe one who did this to us\\nmust be Evil Emperor Gheel.\\n{1E}What a dirty trick!\\nWhat did we ever do?!\\nSo frustrating... if only I had power...",
+   "new": "Damn it!\\nThis must be Evil Emperor Gheel's doing.\\n{1E}What a dirty trick!\\nWhat did we ever do?!\\nSo frustrating... if only I had power...",
+   "round": 1
+  },
+  "u_3b368e599b8d": {
+   "old": "Oh, you mean the house of\\nthe hero's old granny's granddaughter?\\n \\n{1E}If so,\\nthe house beside the well\\nis the one.",
+   "new": "Oh, the hero's old granny's\\ngranddaughter's house?\\n \\n{1E}Then it's the house\\nbeside the well.",
+   "round": 1
+  },
+  "u_875892dc01d2": {
+   "old": "Hmm...\\nWhere did he go off to...\\n \\n{1E}You know him, right?\\nThat fellow called Onada.\\n \\n{1E}Where he vanished to,\\nI've stopped seeing him altogether.\\n \\n{1E}I hope he isn't up to\\nsome mischief somewhere...\\n \\n{1E}He was a sly one, that guy.\\nIf you run into Onada,\\nyou'd better watch your backs.",
+   "new": "Hmm...\\nWhere did he go...\\n \\n{1E}You know him, right?\\nThat guy Onada.\\n \\n{1E}Where he vanished to,\\nI don't see him at all now.\\n \\n{1E}I hope he isn't up to\\nsome mischief somewhere...\\n \\n{1E}He was a sly one, that guy.\\nIf you meet Onada,\\nyou'd better take care.",
+   "round": 2
+  },
+  "u_843fb383a892": {
+   "old": "Hey.\\nWhat's up? Looking for something?",
+   "new": "Hey.\\nWhat's up? Looking around?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

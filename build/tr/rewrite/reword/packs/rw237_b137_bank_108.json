@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw237_b137_bank_108",
+ "source_batch": "b137_bank_108",
+ "scene": "bank_108",
+ "names": "アメリランド = Amerirand; 邪王ブール = Buul; 邪帝ギール = Gheel; 汚れたドレス = Dirty Dress (short: Dirty); 神火のランプ = Holy Fire Lamp (short: Holy Lamp); 氷のテント = Ice Tent; 霧のローブ = Mist Robe; 美しいドレス = Pretty Dress (short: Pretty); 超元気のコケ = Super Vigor Moss (short: VigorMoss); デール = Dale; マランゼ = Maranze; ターラ = Tara; 邪王 = Evil King; トスク族 = Tosk",
+ "fingerprint": "dac93604d592e529",
+ "rows": [
+  {
+   "unit_id": "u_ec937261263b",
+   "class": "record",
+   "jp": "ラの村が{1A}ありましたのに\\n{1A}海へ流されてしまったとか…\\n{1E}ふしぎなことが{1A}あるものねえ\\n{1A}村の人たちは{1A}元気なのかしら",
+   "jp_show": "ラの村が ありましたのに\\n 海へ流されてしまったとか…\\n{1E}ふしぎなことが あるものねえ\\n 村の人たちは 元気なのかしら",
+   "old_en": "There was a village called Ra, they say,\\n but it was washed away to sea...\\n{1E}Strange things do happen, don't they?\\n I wonder if the villagers are all right.",
+   "constraints": "max_slot=67",
+   "fit": {
+    "src": "67",
+    "enc_bytes": "96",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=67"
+   }
+  },
+  {
+   "unit_id": "u_e9cdd24af1e5",
+   "class": "dialogue",
+   "jp": "ここは{1A}私たちトスク族の村で\\n{1A}デールといいます\\n{1A}\\n{1E}南東の方角にある{1A}半島には\\n{1A}ここよりも大きな\\n{1A}ターラの村が{1A}ありますわ\\n{1E}そのターラの村には\\n{1A}マランゼの村の{1A}勇者のお婆さんの\\n{1A}お孫さんが住んでるそうですわね",
+   "jp_show": "ここは 私たちトスク族の村で\\n デールといいます\\n \\n{1E}南東の方角にある 半島には\\n ここよりも大きな\\n ターラの村が ありますわ\\n{1E}そのターラの村には\\n マランゼの村の 勇者のお婆さんの\\n お孫さんが住んでるそうですわね",
+   "old_en": "This is the village of us Tosk,\\n and it is called Dale.\\n \\n{1E}On the peninsula to the southeast,\\n there is the village of Tara,\\n which is larger than this one.\\n{1E}In that village of Tara, they say,\\n the grandchild of the hero's grandmother\\n from the village of Maranze lives.",
+   "constraints": "max_slot=129;lines<=9",
+   "fit": {
+    "src": "129",
+    "enc_bytes": "165",
+    "overflow_bytes": "36",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "11",
+    "pages": "5",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=129;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_6497d39743c5",
+   "class": "dialogue",
+   "jp": "すごい者が{1A}いたもんだなあ{1B}\\n{1A}あの邪王ブールを倒すだなんて\\n{1A}とても{1A}おれたちにはできんぜ\\n{1E}あんた方{1A}旅をしてて{1A}その勇者に\\n{1A}出会ったことは{1A}ないのかい？\\n{1A}一度{1A}お目にかかりたいもんだよ",
+   "jp_show": "すごい者が いたもんだなあ \\n あの邪王ブールを倒すだなんて\\n とても おれたちにはできんぜ\\n{1E}あんた方 旅をしてて その勇者に\\n 出会ったことは ないのかい？\\n 一度 お目にかかりたいもんだよ",
+   "old_en": "What a remarkable person!\\n To think they defeated that Evil King Buul.\\n We could never do such a thing.\\n{1E}You folks, as you travel, have you never\\n met that hero?\\n I'd love to see them just once.",
+   "constraints": "max_slot=110;lines<=6",
+   "fit": {
+    "src": "110",
+    "enc_bytes": "127",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=110;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_d5572cf0dbf6",
+   "class": "dialogue",
+   "jp": "どうもこの{1A}アメリランドに\\n{1A}異常な寒さを{1A}もたらしたのは\\n{1A}邪帝ギールの部下の邪王…あの",
+   "jp_show": "どうもこの アメリランドに\\n 異常な寒さを もたらしたのは\\n 邪帝ギールの部下の邪王…あの",
+   "old_en": "It seems the one who brought this abnormal cold\\n to Amerirand is the Evil King, a subordinate\\n of Evil Emperor Gheel... that one",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "81",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_33f0d1f0991a",
+   "class": "dialogue",
+   "jp": "邪王ブールの{1A}しわざらしいぜ{1B}\\n{1A}奴は{1A}ものすごい吹雪を\\n{1A}おこすことが{1A}できるそうだ{1B}",
+   "jp_show": "邪王ブールの しわざらしいぜ \\n 奴は ものすごい吹雪を\\n おこすことが できるそうだ",
+   "old_en": "It seems it's the work of Evil King Buul.\\n They say he can stir up\\n a tremendous blizzard.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "58",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_129d87227dc2",
+   "class": "dialogue",
+   "jp": "そんな{1A}吹雪にでも会ったら\\n{1A}うわさに聞く神火のランプでしか\\n{1A}身を守ることは{1A}できんだろうぜ{1B}",
+   "jp_show": "そんな 吹雪にでも会ったら\\n うわさに聞く神火のランプでしか\\n 身を守ることは できんだろうぜ",
+   "old_en": "If you ever meet such a blizzard,\\n only the legendary Holy Fire Lamp\\n could protect you, I'd say.",
+   "constraints": "max_slot=56;lines<=1",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "67",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=56;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_30a4a2d52c9e",
+   "class": "dialogue",
+   "jp": "氷のテントを{1A}見たことあったかね\\n{1A}雪の上にだけ現れる{1A}テントじゃが\\n{1A}もう{1A}見ることはないじゃろう\\n{1E}氷のテントは{1A}春の訪れと共に\\n{1A}消え失せてしまうという\\n{1A}ふしぎな物じゃからのう{1A}ほっほっ",
+   "jp_show": "氷のテントを 見たことあったかね\\n 雪の上にだけ現れる テントじゃが\\n もう 見ることはないじゃろう\\n{1E}氷のテントは 春の訪れと共に\\n 消え失せてしまうという\\n ふしぎな物じゃからのう ほっほっ",
+   "old_en": "Have you ever seen an Ice Tent?\\n It's a tent that appears only on the snow,\\n but you won't be seeing one now.\\n{1E}They say the Ice Tent vanishes away\\n with the coming of spring.\\n It's a strange thing, ho ho.",
+   "constraints": "max_slot=110;lines<=6",
+   "fit": {
+    "src": "110",
+    "enc_bytes": "133",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=110;jp_lines=6"
+   }
+  }
+ ]
+}

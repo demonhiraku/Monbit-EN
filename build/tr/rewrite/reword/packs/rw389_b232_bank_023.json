@@ -1,0 +1,51 @@
+{
+ "batch_id": "rw389_b232_bank_023",
+ "source_batch": "b232_bank_023",
+ "scene": "bank_023",
+ "names": "海神のツノ = Sea Horn (short: SeaHorn)",
+ "fingerprint": "59cb1da9d9d30732",
+ "rows": [
+  {
+   "unit_id": "u_c9f349bfdd6f",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは\\n海よ静まれと祈りつつ{1A}海神のツノを\\n海へ{1A}投げ入れた",
+   "jp_show": "@Qは\\n海よ静まれと祈りつつ 海神のツノを\\n海へ 投げ入れた",
+   "old_en": "@Q prayed, \"Sea, be still,\" and cast the Sea Horn into the sea.",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "43",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_3a920eb387cf",
+   "class": "markerless-plain",
+   "jp": "すると…{1A}ふしぎなことに\\n島をかこむ渦が{1A}静まりだした\\nそして{1A}渦は消え去った",
+   "jp_show": "すると… ふしぎなことに\\n島をかこむ渦が 静まりだした\\nそして 渦は消え去った",
+   "old_en": "Then... strangely, the whirlpool around the island began to calm. And then it vanished away.",
+   "constraints": "max_slot=47",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "60",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47"
+   }
+  }
+ ]
+}

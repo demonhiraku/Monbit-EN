@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw296_b169_bank_120",
+ "source_batch": "b169_bank_120",
+ "scene": "bank_120",
+ "names": "輝きの盾 = Shining Shield (short: ShineSH); カノジ = Kanoji; バニール = Banir; ベラン = Beran",
+ "fingerprint": "6da36ec8a082d672",
+ "rows": [
+  {
+   "unit_id": "u_5e5cb27b7006",
+   "class": "dialogue",
+   "jp": "北西の方に{1A}町があるよ\\n{1A}バニールの町って{1A}いうんだ\\n{1A}やられてなきゃ{1A}いいけどなー",
+   "jp_show": "北西の方に 町があるよ\\n バニールの町って いうんだ\\n やられてなきゃ いいけどなー",
+   "old_en": "There's a town to the northwest.\\nIt's called Banir.\\nI hope it hasn't been destroyed.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "54",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_306625b2c8ae",
+   "class": "record",
+   "jp": "恐かったわー{1B}\\n{1A}あの頃は{1A}見る物はみな\\n{1A}化け物に{1A}見えたもの…",
+   "jp_show": "恐かったわー \\n あの頃は 見る物はみな\\n 化け物に 見えたもの…",
+   "old_en": "It was so frightening...\\nBack then, everything I saw\\nlooked like a monster...",
+   "constraints": "max_slot=41",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "50",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "152",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41"
+   }
+  },
+  {
+   "unit_id": "u_dd8a13e40d90",
+   "class": "dialogue",
+   "jp": "きゃー{1B}{1A}きゃー{1B}\\n{1A}化けものおーっ{1B}\\n{1A}こっち来ないでっ{1B}{1B}",
+   "jp_show": "きゃー きゃー \\n 化けものおーっ \\n こっち来ないでっ",
+   "old_en": "Kyaa! Kyaa!\\nA monster! Ohh!\\nDon't come over here!",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "37",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_13848adaec32",
+   "class": "dialogue",
+   "jp": "ヤア{1B}{1A}すごいぜ\\n{1A}カノジさんの薬で\\n{1A}化け物は{1A}みんなブタになった{1B}",
+   "jp_show": "ヤア すごいぜ\\n カノジさんの薬で\\n 化け物は みんなブタになった",
+   "old_en": "Hey, amazing!\\nWith Kanoji's medicine,\\nall the monsters turned into pigs!",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "50",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "149",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_fa22edb26211",
+   "class": "dialogue",
+   "jp": "薬剤師の{1A}カノジさん\\n{1A}化け物を{1A}退治できるような\\n{1A}薬を{1A}作れんのかなあ…",
+   "jp_show": "薬剤師の カノジさん\\n 化け物を 退治できるような\\n 薬を 作れんのかなあ…",
+   "old_en": "Kanoji the apothecary...\\nI wonder if he can make a medicine\\nthat can get rid of the monsters...",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "58",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9f34682325f0",
+   "class": "dialogue",
+   "jp": "いつ{1A}化け物が入って来るやら\\n{1A}もう{1A}恐くて{1A}恐くて\\n{1A}生きたここちが{1A}しないわっ",
+   "jp_show": "いつ 化け物が入って来るやら\\n もう 恐くて 恐くて\\n 生きたここちが しないわっ",
+   "old_en": "A monster could come in any moment.\\nI'm so scared, so scared,\\nI don't feel alive at all!",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "57",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  }
+ ]
+}

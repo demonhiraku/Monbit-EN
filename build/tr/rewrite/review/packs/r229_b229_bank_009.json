@@ -1,0 +1,69 @@
+{
+ "batch_id": "r229_b229_bank_009",
+ "names": "トビー = Toby",
+ "rows": [
+  {
+   "unit_id": "u_6796239673ce",
+   "class": "fullscan-candidate",
+   "jp": "トビー",
+   "jp_show": "トビー",
+   "en": "Toby"
+  },
+  {
+   "unit_id": "u_7b245bccb8db",
+   "class": "record",
+   "jp": "印の輪　",
+   "jp_show": "印の輪",
+   "en": "Signet"
+  },
+  {
+   "unit_id": "u_821e287c6570",
+   "class": "ui-string",
+   "jp": "ユーアの印",
+   "jp_show": "ユーアの印",
+   "en": "Yua's Seal"
+  },
+  {
+   "unit_id": "u_0fc151d09611",
+   "class": "ui-string",
+   "jp": "カリアの印",
+   "jp_show": "カリアの印",
+   "en": "Karia Seal"
+  },
+  {
+   "unit_id": "u_07436eee34e6",
+   "class": "ui-string",
+   "jp": "シーアの印",
+   "jp_show": "シーアの印",
+   "en": "Shia Seal"
+  },
+  {
+   "unit_id": "u_bf83d5347371",
+   "class": "ui-string",
+   "jp": "アメリの印",
+   "jp_show": "アメリの印",
+   "en": "Ameri Seal"
+  },
+  {
+   "unit_id": "u_d3f2703d11ac",
+   "class": "ui-string",
+   "jp": "オースの印",
+   "jp_show": "オースの印",
+   "en": "Aus's Seal"
+  },
+  {
+   "unit_id": "u_6640e4a39293",
+   "class": "ui-string",
+   "jp": "メッセージ",
+   "jp_show": "メッセージ",
+   "en": "Message"
+  },
+  {
+   "unit_id": "u_77a668549022",
+   "class": "ui-string",
+   "jp": "世界地図",
+   "jp_show": "世界地図",
+   "en": "WorldMap"
+  }
+ ]
+}

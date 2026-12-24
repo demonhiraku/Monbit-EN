@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw051_b034_bank_030",
+ "source_batch": "b034_bank_030",
+ "scene": "bank_030",
+ "names": "父の手紙 = Father's Letter (short: Dad Note); モンビット族 = Monbit",
+ "fingerprint": "bbe527394de2783f",
+ "rows": [
+  {
+   "unit_id": "u_24a0d82cedff",
+   "class": "dialogue",
+   "jp": "確かに{1A}セーブのまじないは\\n{1A}いたしましたぞ{1B}",
+   "jp_show": "確かに セーブのまじないは\\n いたしましたぞ",
+   "old_en": "The Charm of Saving has\\n certainly been cast.",
+   "constraints": "max_slot=24;lines<=2",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "30",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_9845293429fd",
+   "class": "dialogue",
+   "jp": "うーむ{1A}セーブのまじないが\\n{1A}効きませんな",
+   "jp_show": "うーむ セーブのまじないが\\n 効きませんな",
+   "old_en": "Hmm, the Charm of Saving\\n doesn't seem to work.",
+   "constraints": "max_slot=22;lines<=2",
+   "fit": {
+    "src": "22",
+    "enc_bytes": "32",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=22;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_734d5cbf9dff",
+   "class": "dialogue",
+   "jp": "悪いが{1A}まじないをするには\\n{1A}お金が{1A}たりないようじゃのお\\n{1A}また{1A}来てくださらんか",
+   "jp_show": "悪いが まじないをするには\\n お金が たりないようじゃのお\\n また 来てくださらんか",
+   "old_en": "Sorry, but you don't have enough\\n money to cast the Charm.\\n Will you come again?",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "49",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "3",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_748ee31c4463",
+   "class": "dialogue",
+   "jp": "では{1A}＠·10·さんに\\n{1A}復活のまじないをしましょう{1B}",
+   "jp_show": "では @[10]さんに\\n 復活のまじないをしましょう",
+   "old_en": "Then I'll cast the Charm of Revival\\n on @[10].",
+   "constraints": "max_slot=27;lines<=1",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "29",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=1"
+   }
+  }
+ ]
+}

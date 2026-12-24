@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw144_b085_bank_067",
+ "source_batch": "b085_bank_067",
+ "scene": "bank_067",
+ "names": "邪帝ギール = Gheel; エミー = Amy; モンビット族 = Monbit",
+ "fingerprint": "97bd561840b90e8d",
+ "rows": [
+  {
+   "unit_id": "u_a3264920c562",
+   "class": "dialogue",
+   "jp": "うん{1A}だいじょぶ{1A}だいじょぶ\\n{1A}よくにあってるさ{1A}そのつけヒゲ\\n{1A}どこから見ても{1A}おとなだぜ{1B}",
+   "jp_show": "うん だいじょぶ だいじょぶ\\n よくにあってるさ そのつけヒゲ\\n どこから見ても おとなだぜ",
+   "old_en": "Yeah, it's fine, it's fine.\\n That fake beard suits you well.\\n You look like an adult from any angle.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "62",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8e1ff2fc06ef",
+   "class": "dialogue",
+   "jp": "いらっしゃい{1A}お若いの{1B}\\n{1A}うちは{1A}つけヒゲ屋さんだよ\\n{1A}ヒゲつけて{1A}もてようってのかい",
+   "jp_show": "いらっしゃい お若いの \\n うちは つけヒゲ屋さんだよ\\n ヒゲつけて もてようってのかい",
+   "old_en": "Welcome, young one.\\n This is a fake-beard shop.\\n Putting on a beard to be popular, are you?",
+   "constraints": "max_slot=46;lines<=1",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "57",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_3510f5df7462",
+   "class": "dialogue",
+   "jp": "ははは{1A}ひやかして{1A}ごめんよ\\n{1A}·11··10··10·ゴールドだけど{1A}つけるか？\\n{1A}",
+   "jp_show": "ははは ひやかして ごめんよ\\n [11][10][10]ゴールドだけど つけるか？\\n",
+   "old_en": "Ha ha ha, sorry for teasing you.\\n It's [11][10][10] gold, but will you wear it?",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "42",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  }
+ ]
+}

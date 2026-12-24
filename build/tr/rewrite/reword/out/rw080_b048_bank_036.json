@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw080_b048_bank_036",
+ "fingerprint": "840deb5e3fe46133",
+ "units": {
+  "u_2b175ca4b522": {
+   "old": "Ride the Tap and the plateau is one leap away.\\nSo, can you go right now?",
+   "new": "Ride the Tap and the plateau's a leap away.\\nCan you go now?",
+   "round": 1
+  },
+  "u_1d15131d6ce6": {
+   "old": "Then please get on the Tap.\\nI'm counting on you, @M.",
+   "new": "Board the Tap now.\\nI'm counting on you, @M.",
+   "round": 2
+  },
+  "u_c1f0b471f890": {
+   "old": "Indeed. To defeat Evil King Ero,\\nyou'll need proper preparation.\\nEro is weak to light, after all.",
+   "new": "Yes. To beat Evil King Ero\\nyou'll need proper prep.\\nEro is weak to light, after all.",
+   "round": 2
+  },
+  "u_dc4dc602a8c0": {
+   "old": "As I thought, Evil King Ero is a creature of darkness.\\nFearing the light, he seems to have hidden\\nsomewhere with the whole Koma Fortress...\\n{1E}To defeat Ero, powerful light is needed...\\nYes, @M.\\n{1E}Over one mountain to the north is a lotus pond,\\nand Dewgrass grows there.\\n{1E}With Dewgrass, even the Evil King\\nwon't stand a chance.\\n{1E}Prepare Dewgrass.\\nBy then I will divine the location\\nof the Koma Fortress.",
+   "new": "As I thought, Evil King Ero is a dark creature.\\nFearing the light, he seems to have hidden\\nsomewhere with the whole Koma Fortress...\\n{1E}To defeat Ero, strong light is needed...\\nYes, @M.\\n{1E}Past one mountain to the north is a lotus pond,\\nand Dewgrass grows there.\\n{1E}With Dewgrass, even the Evil King\\nwon't stand a chance.\\n{1E}Prepare Dewgrass.\\nBy then I'll divine where\\nthe Koma Fortress lies.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

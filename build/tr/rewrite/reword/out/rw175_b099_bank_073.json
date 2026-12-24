@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw175_b099_bank_073",
+ "fingerprint": "0b7e6cf55286dc0c",
+ "units": {
+  "u_6aa35187d420": {
+   "old": "Uhyahya! But there's just one thing \\n I'd like to ask of you. \\n I want you to take me along as a companion.",
+   "new": "Uhyahya! But I'd like to ask one thing: \\n please take me along as a companion.",
+   "round": 1
+  },
+  "u_cc1bd1e63c73": {
+   "old": "If you want it, \\n you can take it with you. \\n You saved this old woman, after all.",
+   "new": "Take it if you want it. \\n You saved this old woman, \\n so it's yours.",
+   "round": 2
+  },
+  "u_04ba88e58b5f": {
+   "old": "Wh-what? \\n You suspicious fellow! \\n This is Lord Gozamic's tower.",
+   "new": "Wh-what? \\n You shady man! \\n This is Lord Gozamic's tower.",
+   "round": 2
+  },
+  "u_c6a7adf0d0c9": {
+   "old": "Could you take me to my granddaughter \\n in Tara village? \\n Hero or not, an old woman is still an old woman.",
+   "new": "Take me to my granddaughter in Tara village. \\n I'm old, hero or not.",
+   "round": 2
+  },
+  "u_0abca4c9b863": {
+   "old": "I can't travel like I used to anymore. \\n That's fine, right? \\n Come on, let's go to Tara village.",
+   "new": "I can't travel as I did. \\n That's OK, eh? \\n Come on, let's go to Tara village.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

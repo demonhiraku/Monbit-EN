@@ -1,0 +1,20 @@
+{
+ "batch_id": "r235_b235_bank_027",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_6ba231566cbb",
+   "class": "markerless-plain",
+   "jp": "なんと\\n＠·11·を\\n見つけた",
+   "jp_show": "なんと\\n@[11]を\\n見つけた",
+   "en": "You found\\n@[11]!"
+  },
+  {
+   "unit_id": "u_41f565899dc2",
+   "class": "record",
+   "jp": "＠Ｍは\\n戦いに{1A}勝った{1B}\\n＠·11·Ｇを{1A}得た{1B}",
+   "jp_show": "@Mは\\n戦いに 勝った \\n@[11]Ｇを 得た",
+   "en": "@M won the battle\\nand gained @[11]G"
+  }
+ ]
+}

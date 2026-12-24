@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw324_b185_bank_141",
+ "source_batch": "b185_bank_141",
+ "scene": "bank_141",
+ "names": "邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 石像 = Stone Idol (short: Idol); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "fe4d572e9c2bbaa1",
+ "rows": [
+  {
+   "unit_id": "u_2fa55d59e7d5",
+   "class": "dialogue",
+   "jp": "モンビット族が{1A}このまま\\n{1A}絶えてしまうとは\\n{1A}思えません",
+   "jp_show": "モンビット族が このまま\\n 絶えてしまうとは\\n 思えません",
+   "old_en": "I can't believe the Monbit\\nwill just die out like this.",
+   "constraints": "max_slot=32;lines<=3",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "34",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "141",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=32;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_1b24919c6237",
+   "class": "dialogue",
+   "jp": "いつか{1A}必ず\\n{1A}お会いできると{1A}信じて\\n{1A}こうして{1A}待っておりました",
+   "jp_show": "いつか 必ず\\n お会いできると 信じて\\n こうして 待っておりました",
+   "old_en": "I believed we would surely\\nmeet someday, so I have\\nbeen waiting here like this.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "52",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0b8eeb349532",
+   "class": "dialogue",
+   "jp": "＠·10·様の{1A}目を見れば\\n{1A}どれだけの{1A}苦難を越えて\\n{1A}来られたか{1A}よくわかります",
+   "jp_show": "@[10]様の 目を見れば\\n どれだけの 苦難を越えて\\n 来られたか よくわかります",
+   "old_en": "Looking into @[10]'s eyes,\\nI can tell well how many\\nhardships you overcame to come.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "54",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e4ecff2ddd19",
+   "class": "record",
+   "jp": "＠·10·に{1A}ぜひとも\\n{1A}渡したき物が{1A}ございます",
+   "jp_show": "@[10]に ぜひとも\\n 渡したき物が ございます",
+   "old_en": "There is something I\\nvery much want to give\\nto @[10].",
+   "constraints": "max_slot=25",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "32",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  },
+  {
+   "unit_id": "u_ede1df5a01b8",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n大神官の剣こそは\\nモンビットが神より{1A}授かりし\\n神聖にして{1A}最強の剣なり\\nその威力{1A}すさまじきにより\\n力を{1A}封印したるものなり\\nその力{1A}再び得んとする時\\n五大陸の{1A}守り神の石像の前にて\\n剣を{1A}かかげよ{1B}\\n大自然の精霊が力にて{1A}剣は復活す{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n大神官の剣こそは\\nモンビットが神より 授かりし\\n神聖にして 最強の剣なり\\nその威力 すさまじきにより\\n力を 封印したるものなり\\nその力 再び得んとする時\\n五大陸の 守り神の石像の前にて\\n剣を かかげよ \\n大自然の精霊が力にて 剣は復活す",
+   "old_en": "@[10] used Psi.\\n \\nThen, strangely, letters rose\\nfrom the stone tablet.\\n \\nThe Great Priest's Sword is the\\nsacred, mightiest sword the\\nMonbit received from God.\\nIts power is so great that it\\nwas sealed away.\\nTo regain that power, raise\\nthe sword before the Stone Idols\\nof the five continents' guardian gods.\\nBy the spirits of nature, the\\nsword will be revived.",
+   "constraints": "max_slot=209",
+   "fit": {
+    "src": "209",
+    "enc_bytes": "241",
+    "overflow_bytes": "32",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "18",
+    "pages": "6",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=209"
+   }
+  },
+  {
+   "unit_id": "u_ccc2cfdb3ed3",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n大神官の剣に\\n再び{1A}生命が宿り\\nその力{1A}復活したる時\\n大神官の剣を持ちて\\n東の砂漠を\\n探し求め{1A}剣をかかげよ{1B}\\n求めたる者には\\n神のお告げが{1A}聞こえよう\\nそは{1A}モンビットが平和の神なり{1B}\\n神の{1A}お告げに従う時\\n聖なる神殿は{1A}地上に\\n現れ出よう{1B}{1B}",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n大神官の剣に\\n再び 生命が宿り\\nその力 復活したる時\\n大神官の剣を持ちて\\n東の砂漠を\\n探し求め 剣をかかげよ \\n求めたる者には\\n神のお告げが 聞こえよう\\nそは モンビットが平和の神なり \\n神の お告げに従う時\\n聖なる神殿は 地上に\\n現れ出よう",
+   "old_en": "@[10] used Psi.\\n \\nThen, strangely, letters rose\\nfrom the stone tablet.\\n \\nLife dwells once more in the\\nGreat Priest's Sword.\\nWhen its power is revived,\\ntake the Great Priest's Sword,\\nsearch the eastern desert,\\nand raise the sword.\\nTo the seeker, God's oracle\\nwill be heard.\\nThat is the Monbit's god of peace.\\nWhen you obey God's oracle,\\nthe holy temple will appear\\nupon the earth.",
+   "constraints": "max_slot=217",
+   "fit": {
+    "src": "217",
+    "enc_bytes": "247",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "21",
+    "pages": "7",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=217"
+   }
+  }
+ ]
+}

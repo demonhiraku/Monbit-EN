@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw140_b084_bank_067",
+ "fingerprint": "12d513af8e635b54",
+ "units": {
+  "u_22ac9fdedcea": {
+   "old": "Oh my, where did you come from?\\nThe trip must have been hard.\\nThis is the town of Bimaal.",
+   "new": "Oh my, where are you from?\\nThe trip must have been hard.\\nThis is Bimaal town.",
+   "round": 1
+  },
+  "u_69f3515c46c8": {
+   "old": "As expected of a Monbit.\\nI can tell, of course. You're the one\\nwho defeated Baab, aren't you?\\n{1E}Ho ho ho, how delightful!\\nThat Gheel must be fuming.\\nEven this old body feels young again.",
+   "new": "As a Monbit, you surely know.\\nYou're the one who beat Baab,\\naren't you?\\n{1E}Ho ho ho, how delightful!\\nGheel must be fuming.\\nThis old body feels young again.",
+   "round": 2
+  },
+  "u_5c732038e43a": {
+   "old": "How about it? A fine mustache, eh?\\nActually, this is a fake mustache.\\nI bought it from the mustache shop owner.",
+   "new": "A fine mustache, eh?\\nIt's actually fake.\\nGot it from the mustache shop owner.",
+   "round": 2
+  },
+  "u_e6d7684232f4": {
+   "old": "They say Tomus Village is on the coast\\nfar, far to the east.",
+   "new": "They say Tomus Village lies far east\\non the coast.",
+   "round": 2
+  },
+  "u_62f53c9fd6af": {
+   "old": "You see, far to the east from here\\nthere's a peninsula, and they say\\nMonbit ruins are there.",
+   "new": "Far east of here there's a peninsula,\\nand they say Monbit ruins are there.",
+   "round": 2
+  },
+  "u_c67bf2feb209": {
+   "old": "I can tell just by looking.\\nYou're a Monbit, aren't you?\\nYour people fought well for us.\\n{1E}But the power of Evil Emperor Gheel\\nwas far too great...\\nEven a dragon like that...\\n{1E}Ah, no, no, I've said something pointless.\\nOld age makes a man timid.\\nPlease take good care of your life.",
+   "new": "I can tell by looking.\\nYou're a Monbit, right?\\nYour people fought well.\\n{1E}But Evil Emperor Gheel's power\\nwas far too great...\\nEven a dragon like that...\\n{1E}Ah, no, I've said something silly.\\nOld age makes a man timid.\\nPlease treasure your life.",
+   "round": 2
+  },
+  "u_38631c1ee151": {
+   "old": "@M seems to have done something bad after leaving the tavern,\\nand feels a little regretful.",
+   "new": "@M did wrong after the tavern\\nand feels a little regret.",
+   "round": 2
+  },
+  "u_9d5e007672e0": {
+   "old": "@M sobered up.\\nSeems the fake mustache got lost while drunk.",
+   "new": "@M is sober.\\nSeems he lost a fake mustache drunk.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

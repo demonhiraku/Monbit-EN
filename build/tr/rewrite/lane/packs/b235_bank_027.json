@@ -1,0 +1,27 @@
+{
+ "batch_id": "b235_bank_027",
+ "scene": "bank_027",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_6ba231566cbb",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=15",
+   "jp": "なんと\\n＠·11·を\\n見つけた",
+   "jp_show": "なんと\\n@[11]を\\n見つけた",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_41f565899dc2",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=28",
+   "jp": "＠Ｍは\\n戦いに{1A}勝った{1B}\\n＠·11·Ｇを{1A}得た{1B}",
+   "jp_show": "@Mは\\n戦いに 勝った \\n@[11]Ｇを 得た",
+   "legacy_len": 38
+  }
+ ]
+}

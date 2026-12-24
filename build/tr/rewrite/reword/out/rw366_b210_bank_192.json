@@ -1,0 +1,24 @@
+{
+ "batch_id": "rw366_b210_bank_192",
+ "fingerprint": "962e33b09698ab53",
+ "units": {
+  "u_b0a2cd6dcdb9": {
+   "old": "Today is my lucky day, I tell ya.\\nI'll play [11] more times\\nand buy some clothes, I tell ya.",
+   "new": "Lucky today, eh!\\nI'll do [11] more and\\nI must buy clothes, eh.",
+   "round": 2
+  },
+  "u_a8ffa0665dd6": {
+   "old": "As promised, I'll pay back the debt, I tell ya.\\nDouble it...\\nHere, [12][10][10] gold.",
+   "new": "As promised, I'll pay my debt, eh\\nDouble it...\\nHere's [12][10][10] gold",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_37e3f6236382": {
+   "old": "Psi, psi, psi!\\nThanks to you, it's a big win, I tell ya!",
+   "draft": "Psi Psi Psi!\\nThanks t'ya, we won big-I say!",
+   "why": "still 2 B over slot (encoded 34 > slot 32)",
+   "round": 2
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "batch_id": "r156_b156_bank_116",
+ "names": "アメリランド = Amerirand; オースランド = Ausland; 邪帝ギール = Gheel; バニール = Banir; ガスタ = Gasta; リントン = Linton; ノートン = Norton; オーガ = Oga; ロールック = Rolook; コッコ族 = Kokko",
+ "rows": [
+  {
+   "unit_id": "u_c4ad86cc87cf",
+   "class": "dialogue",
+   "jp": "大陸も{1A}バニールの町も\\n{1A}復興したというのに\\n{1A}すなおに{1A}よろこべないわ\\n{1E}だって{1A}そうでしょ\\n{1A}邪帝ギールが{1A}いる限り\\n{1A}不安は{1A}つきまとうのよ{1B}",
+   "jp_show": "大陸も バニールの町も\\n 復興したというのに\\n すなおに よろこべないわ\\n{1E}だって そうでしょ\\n 邪帝ギールが いる限り\\n 不安は つきまとうのよ",
+   "en": "The continent and Banir are rebuilt,\\n yet I can't truly rejoice.\\n{1E}You feel it too, right?\\n As long as Evil Emperor Gheel lives,\\n fear will never leave us."
+  },
+  {
+   "unit_id": "u_098f3ad987e1",
+   "class": "dialogue",
+   "jp": "ふーん\\n{1A}あんた{1A}旅してんの？\\n{1A}もの好きね{1A}このご時世に…\\n{1E}何も{1A}こんなに荒れ果てた\\n{1A}オースランドまで\\n{1A}来なくてもいいのに\\n{1E}見れば{1A}若そうだし\\n{1A}あんたあ\\n{1A}命は{1A}大切におしよ{1B}",
+   "jp_show": "ふーん\\n あんた 旅してんの？\\n もの好きね このご時世に…\\n{1E}何も こんなに荒れ果てた\\n オースランドまで\\n 来なくてもいいのに\\n{1E}見れば 若そうだし\\n あんたあ\\n 命は 大切におしよ",
+   "en": "Hmm.\\n So you're a traveler?\\n Curious sort, in times like these...\\n{1E}No need to come all the way\\n to Ausland, so ruined as it is.\\n{1E}You look young, too.\\n You there,\\n take good care of your life."
+  },
+  {
+   "unit_id": "u_d78b1d6350e9",
+   "class": "dialogue",
+   "jp": "やれ{1A}うれしやな\\n{1A}大陸が{1A}元のようになったわ\\n{1A}\\n{1E}すさみきっていた\\n{1A}人々の心にも\\n{1A}希望の光が{1A}ともったようじゃ",
+   "jp_show": "やれ うれしやな\\n 大陸が 元のようになったわ\\n \\n{1E}すさみきっていた\\n 人々の心にも\\n 希望の光が ともったようじゃ",
+   "en": "Oh, what joy!\\n The continent is as it once was.\\n \\n{1E}A light of hope now shines\\n even in the people's hearts,\\n once so utterly desolate."
+  },
+  {
+   "unit_id": "u_035b113c1cb8",
+   "class": "dialogue",
+   "jp": "この{1A}ノートンの村も\\n{1A}いつまで\\n{1A}こうして{1A}あるのかのう\\n{1E}なにしろ{1A}北のオーガの村も\\n{1A}東のリントンの町も\\n{1A}全滅だと{1A}いうことじゃ\\n{1E}邪悪の軍団が{1A}荒しまわる\\n{1A}このご時世じゃもんなあ\\n{1A}\\n{1E}あちしら\\n{1A}コッコ族の者も\\n{1A}滅びて{1A}しまうのかのう",
+   "jp_show": "この ノートンの村も\\n いつまで\\n こうして あるのかのう\\n{1E}なにしろ 北のオーガの村も\\n 東のリントンの町も\\n 全滅だと いうことじゃ\\n{1E}邪悪の軍団が 荒しまわる\\n このご時世じゃもんなあ\\n \\n{1E}あちしら\\n コッコ族の者も\\n 滅びて しまうのかのう",
+   "en": "How long will this village of Norton\\n go on like this,\\n I wonder?\\n{1E}After all, they say the village of Oga in the north\\n and the town of Linton in the east\\n were both wiped out.\\n{1E}With the evil army rampaging\\n in times like these...\\n \\n{1E}Will we\\n Kokko folk, too,\\n be wiped out, I wonder?"
+  },
+  {
+   "unit_id": "u_ab6df20c6984",
+   "class": "dialogue",
+   "jp": "よかったー{1B}\\n{1A}バニールの町も\\n{1A}にぎやかに{1A}なったってねー\\n{1E}これが\\n{1A}幻では\\n{1A}ありませんよーに…",
+   "jp_show": "よかったー \\n バニールの町も\\n にぎやかに なったってねー\\n{1E}これが\\n 幻では\\n ありませんよーに…",
+   "en": "Great!\\n Banir's town is\\n lively again too.\\n{1E}I hope this\\n isn't\\n an illusion..."
+  },
+  {
+   "unit_id": "u_8cbd49402918",
+   "class": "dialogue",
+   "jp": "なんだよ\\n{1A}うっせーなあ\\n{1A}あっちいけよ{1B}",
+   "jp_show": "なんだよ\\n うっせーなあ\\n あっちいけよ",
+   "en": "What do you want?\\n You're so noisy.\\n Get out of here."
+  },
+  {
+   "unit_id": "u_da35737cf6f6",
+   "class": "dialogue",
+   "jp": "おれたちが\\n{1A}いくじなしだったから\\n{1A}邪悪な奴らに{1A}つけ込まれたんだ\\n{1E}みんなで{1A}力を合せて\\n{1A}村を{1A}守るんだ{1B}\\n{1A}いや{1A}世界に平和をとり戻すんだ{1B}",
+   "jp_show": "おれたちが\\n いくじなしだったから\\n 邪悪な奴らに つけ込まれたんだ\\n{1E}みんなで 力を合せて\\n 村を 守るんだ \\n いや 世界に平和をとり戻すんだ",
+   "en": "We were cowards,\\n so the evil ones moved in on us.\\n{1E}We'll all join forces\\n to guard the village.\\n No, to bring peace back to the world."
+  },
+  {
+   "unit_id": "u_d623435c7f0d",
+   "class": "dialogue",
+   "jp": "ちっきしょー{1B}\\n{1A}おれたちゃ\\n{1A}どーなっちまうんだよぉ\\n{1E}どこかへ{1A}逃げたくても\\n{1A}村の外は{1A}邪悪な奴らで\\n{1A}いっぱいなんだぜ{1B}",
+   "jp_show": "ちっきしょー \\n おれたちゃ\\n どーなっちまうんだよぉ\\n{1E}どこかへ 逃げたくても\\n 村の外は 邪悪な奴らで\\n いっぱいなんだぜ",
+   "en": "Damn it!\\n What's going to\\n happen to us?\\n{1E}Even if we wanted to flee,\\n the outside of the village is\\n crawling with evil ones."
+  },
+  {
+   "unit_id": "u_2b5d8901ab20",
+   "class": "dialogue",
+   "jp": "はて？{1A}おかしなことじゃ\\n{1A}このあいだまで\\n{1A}誰かに{1A}あやつられていたような…",
+   "jp_show": "はて？ おかしなことじゃ\\n このあいだまで\\n 誰かに あやつられていたような…",
+   "en": "Hmm? How strange.\\n Until recently,\\n it was as if someone was controlling me..."
+  },
+  {
+   "unit_id": "u_42a36d20a135",
+   "class": "dialogue",
+   "jp": "な{1A}なんだい{1A}あんた{1B}\\n{1A}妙な耳して…{1A}村の者じゃないね{1B}\\n{1A}出ておいきよ{1A}おいきったら{1B}",
+   "jp_show": "な なんだい あんた \\n 妙な耳して… 村の者じゃないね \\n 出ておいきよ おいきったら",
+   "en": "Wh-what are you?\\n With those strange ears... You're not from the village.\\n Get out, go on, get out!"
+  },
+  {
+   "unit_id": "u_52c7e2cecaa0",
+   "class": "dialogue",
+   "jp": "まあ{1A}旅の人\\n{1A}ノートンの村へ{1A}ようこそ{1B}\\n{1A}お疲れに{1A}なったでしょ{1B}？",
+   "jp_show": "まあ 旅の人\\n ノートンの村へ ようこそ \\n お疲れに なったでしょ ？",
+   "en": "My, a traveler!\\n Welcome to Norton village.\\n You must be worn out, no?"
+  },
+  {
+   "unit_id": "u_c62040259f9d",
+   "class": "dialogue",
+   "jp": "ふん{1B}\\n{1A}ここは{1A}ノートンの村よ{1B}\\n{1A}よそ者は{1A}出てってよ{1B}",
+   "jp_show": "ふん \\n ここは ノートンの村よ \\n よそ者は 出てってよ",
+   "en": "Hmph.\\n This is the village of Norton.\\n Outsiders, get out."
+  },
+  {
+   "unit_id": "u_83a3c8738885",
+   "class": "dialogue",
+   "jp": "ぼくたち{1A}コッコ族の口ばし\\n{1A}立派でしょ{1B}？\\n{1A}えへへへっ\\n{1E}邪悪な奴らが来たら\\n{1A}この口ばしで\\n{1A}突っついてやるんだい{1B}",
+   "jp_show": "ぼくたち コッコ族の口ばし\\n 立派でしょ ？\\n えへへへっ\\n{1E}邪悪な奴らが来たら\\n この口ばしで\\n 突っついてやるんだい",
+   "en": "Our Kokko beaks\\n are splendid, aren't they?\\n Hee hee hee.\\n{1E}If the evil ones come,\\n I'll peck them\\n with this beak."
+  },
+  {
+   "unit_id": "u_0443ba25837a",
+   "class": "dialogue",
+   "jp": "なんだい{1A}おめーはっ{1B}\\n{1A}出てかないと{1A}ぼくの口ばしで\\n{1A}突っついてやるぞ{1B}",
+   "jp_show": "なんだい おめーはっ \\n 出てかないと ぼくの口ばしで\\n 突っついてやるぞ",
+   "en": "What do you want, you?\\n If you don't get out,\\n I'll peck you with my beak."
+  },
+  {
+   "unit_id": "u_4bcd8086ca24",
+   "class": "dialogue",
+   "jp": "ねえ{1A}バニールの町の名が\\n{1A}＠Ｍの町の名にに\\n{1A}変ったんですって{1B}？\\n{1E}町の名になるような方って\\n{1A}どんな人なのでしょう？\\n{1A}きっと{1A}とっても立派な方なのねー",
+   "jp_show": "ねえ バニールの町の名が\\n @Mの町の名にに\\n 変ったんですって ？\\n{1E}町の名になるような方って\\n どんな人なのでしょう？\\n きっと とっても立派な方なのねー",
+   "en": "Hey, they say the town of Banir\\n has been renamed\\n after @M?\\n{1E}What kind of person\\n gets a town named after them?\\n They must be truly great."
+  },
+  {
+   "unit_id": "u_0b1762ae3cf9",
+   "class": "dialogue",
+   "jp": "バニールの町が\\n{1A}復興したそうね{1B}\\n{1A}きっと{1A}にぎやかだろうなー",
+   "jp_show": "バニールの町が\\n 復興したそうね \\n きっと にぎやかだろうなー",
+   "en": "I hear the town of Banir\\n has been rebuilt.\\n It must be lively now."
+  },
+  {
+   "unit_id": "u_cbe297e37ca3",
+   "class": "dialogue",
+   "jp": "女性に{1A}気安く\\n{1A}声をかけないでよね{1B}\\n{1A}エッチ{1B}{1A}ツーン{1B}{1B}",
+   "jp_show": "女性に 気安く\\n 声をかけないでよね \\n エッチ ツーン",
+   "en": "Don't talk so freely\\nto a woman, okay?\\nPervert. Hmph."
+  },
+  {
+   "unit_id": "u_8bee032d9934",
+   "class": "dialogue",
+   "jp": "あたし{1A}以前に\\n{1A}失礼なこと\\n{1A}申し上げませんでしたっけ？\\n{1E}なんだか{1A}前は\\n{1A}妙にイライラ{1A}してたようですわ…\\n{1A}自分では{1A}覚えてないんですの\\n{1E}まるで{1A}何者かに\\n{1A}意志を{1A}コントロールされて\\n{1A}いるようでしたわ",
+   "jp_show": "あたし 以前に\\n 失礼なこと\\n 申し上げませんでしたっけ？\\n{1E}なんだか 前は\\n 妙にイライラ してたようですわ…\\n 自分では 覚えてないんですの\\n{1E}まるで 何者かに\\n 意志を コントロールされて\\n いるようでしたわ",
+   "en": "Did I\\n say something rude\\n to you before?\\n{1E}Somehow, before,\\n I seemed strangely irritated...\\n I don't remember it myself.\\n{1E}It was as if my will\\n was being controlled\\n by someone."
+  },
+  {
+   "unit_id": "u_89a014f9bc54",
+   "class": "dialogue",
+   "jp": "やあねー{1A}あんた\\n{1A}人の家に\\n{1A}勝手に{1A}入って来ないでよ{1B}",
+   "jp_show": "やあねー あんた\\n 人の家に\\n 勝手に 入って来ないでよ",
+   "en": "How rude of you.\\n Don't barge into\\n someone's house."
+  },
+  {
+   "unit_id": "u_22bb98db55e8",
+   "class": "dialogue",
+   "jp": "なに{1A}つっ立ってんのさ\\n{1A}早く{1A}出て行きなさいよ{1B}\\n{1A}さあ{1B}{1A}シッシッシッ{1B}",
+   "jp_show": "なに つっ立ってんのさ\\n 早く 出て行きなさいよ \\n さあ シッシッシッ",
+   "en": "What are you standing there for?\\n Hurry up and get out.\\n Come on, shoo, shoo, shoo."
+  },
+  {
+   "unit_id": "u_a13f1a6a8ab8",
+   "class": "markerless-plain",
+   "jp": "ね{1B}{1A}聞いたぁ？\\n{1A}\\n{1A}\\n",
+   "jp_show": "ね 聞いたぁ？\\n \\n \\n",
+   "en": "Hey, did you hear?"
+  },
+  {
+   "unit_id": "u_3b6c37149af7",
+   "class": "dialogue",
+   "jp": "ガスタの村じゃ\\n{1A}邪悪の化け物たちを\\n{1A}ブタにしちゃったんだって{1B}",
+   "jp_show": "ガスタの村じゃ\\n 邪悪の化け物たちを\\n ブタにしちゃったんだって",
+   "en": "They say in Gasta village\\nevil monsters became\\npigs."
+  }
+ ]
+}

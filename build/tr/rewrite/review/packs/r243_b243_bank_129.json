@@ -1,0 +1,20 @@
+{
+ "batch_id": "r243_b243_bank_129",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_9273e5c3b87d",
+   "class": "record",
+   "jp": "塔の入口には\\n邪悪の力により\\n結界が{1A}張られている{1B}",
+   "jp_show": "塔の入口には\\n邪悪の力により\\n結界が 張られている",
+   "en": "A barrier of evil power\\nseals the tower's entrance."
+  },
+  {
+   "unit_id": "u_ae041e7ca0fc",
+   "class": "markerless-plain",
+   "jp": "邪悪の結界を破った",
+   "jp_show": "邪悪の結界を破った",
+   "en": "Broke the evil barrier"
+  }
+ ]
+}

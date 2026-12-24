@@ -1,0 +1,19 @@
+{
+ "batch_id": "b226_bank_125",
+ "ok": true,
+ "units": {
+  "u_2ef2f8987ab9": {
+   "faithful": "Strange...\\n Very mysterious...\\n What could this basement be?",
+   "final": "Strange...\\n Very mysterious...\\n What is this basement?"
+  },
+  "u_ceec071baef0": {
+   "faithful": "I heard there was a town of Banir\\n here, so I came...\\n",
+   "final": "I heard Banir's town was here,\\n so I came..."
+  },
+  "u_de5bf95b79bd": {
+   "faithful": "Nothing but [11] empty houses, huh...\\n Could it be that Evil Emperor Gheel\\n has the power to wipe out a town...",
+   "final": "Only [11] empty houses...\\n Could Evil Emperor Gheel really\\n have the power to wipe out a town..."
+  }
+ },
+ "bad": {}
+}

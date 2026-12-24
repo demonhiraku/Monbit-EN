@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw310_b177_bank_126",
+ "fingerprint": "a3e945616706233a",
+ "units": {
+  "u_a9bd23d4a58d": {
+   "old": "Now then, over there... onto that pedestal,\\nplease enshrine the Stone Idol.\\nI beg of you.",
+   "new": "So, there... on that pedestal,\\nplease set the Stone Idol.\\nI beg you.",
+   "round": 2
+  },
+  "u_90b7d505f59b": {
+   "old": "Oh, those ears, that tail...\\nThat gleam in your eyes, burning with justice...",
+   "new": "Those ears and tail...\\nThat gaze, burning with justice...",
+   "round": 2
+  },
+  "u_0d968b14fcef": {
+   "old": "Thank you so very much.\\nThank you so very much.\\n\\n{1E}Now the glory of the gods will once again pour down upon the land of Ausland,\\nand it will regain its beauty.\\n{1E}And the troubled hearts of the people, too,\\nwill regain their calm.\\n\\n{1E}Now, go outside\\nand see for yourself.\\nBehold Ausland reborn.",
+   "new": "Thank you so very much.\\nThank you so very much.\\n\\n{1E}Now the gods' glory will pour down on Ausland again,\\nand it will regain its beauty.\\n{1E}And the people's troubled hearts, too,\\nwill regain their calm.\\n\\n{1E}Now, go outside\\nand see for yourself.\\nBehold Ausland reborn.",
+   "round": 2
+  },
+  "u_1d160d36625a": {
+   "old": "Ah, how wonderful to see you safe and well.\\nOh... Do you have the Great Priest's Sword?\\n{1E}I see, so that is why you came to this shrine...\\nThen let us borrow the Stone Idol's power at once.\\n{1E}The Stone Idol of Ausland watches over the people's lives with love\\nand nurtures warm hearts.\\n{1E}May that power of love bestow the power of justice\\nupon the Great Priest's Sword.",
+   "new": "Good to see you safe and well.\\nOh... Do you have the Great Priest's Sword?\\n{1E}I see, so that's why you came here...\\nThen let's borrow the Stone Idol's power now.\\n{1E}The Stone Idol of Ausland guards people's lives with love\\nand nurtures warm hearts.\\n{1E}May that love give the power of justice\\nto the Great Priest's Sword.",
+   "round": 2
+  },
+  "u_1d745303a93a": {
+   "old": "Your father, the Great Priest,\\nwas a brave and daring man.\\nTruly, it is a bitter shame.\\n{1E}This Ausland, too,\\nhas been reduced to the state you see\\nall because of Gheel.\\n{1E}What is more, the guardian Stone Idol was taken,\\nthe people's hearts are in utter turmoil,\\nand everyone trembles with fear.\\n{1E}It was the work of the Spider, who nests in the caves\\nof the northern mountains,\\nthat stole the Stone Idol.\\n{1E}Somehow, the Stone Idol... Oh, oh?\\nD-don't tell me that what you hold there\\nis...?\\n{1E}Our guardian Stone Idol!\\nI could not be happier\\nthan this!\\n{1E}As expected of @M!\\nYou have a courage that rivals\\nyour father's.\\n{1E}Now then, over there... onto that pedestal,\\nplease enshrine the Stone Idol.\\nI beg of you.",
+   "new": "Your father, the Great Priest,\\nwas a brave, daring man.\\nIt's truly a bitter shame.\\n{1E}This Ausland, too,\\nis as you see it,\\nall due to Gheel.\\n{1E}Worse, the guardian Stone Idol was taken,\\nthe people's hearts are in chaos,\\nand all tremble in fear.\\n{1E}The Spider, nesting in caves\\nof the northern mountains,\\nstole the Idol.\\n{1E}Somehow, the Idol... Oh?\\nD-don't say what you hold there\\nis...?\\n{1E}Our guardian Stone Idol!\\nI could not be happier\\nthan this!\\n{1E}As expected of @M!\\nYour courage rivals\\nyour father's.\\n{1E}Now, there... on that pedestal,\\nplease enshrine the Idol.\\nI beg you.",
+   "round": 2
+  },
+  "u_398edd9c2517": {
+   "old": "Oh, those ears, that tail...\\nThose warm eyes, praising love...",
+   "new": "Oh, those ears, that tail...\\nWarm eyes praising love...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

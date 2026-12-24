@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw052_b035_bank_030",
+ "fingerprint": "5bffdc591da3a23b",
+ "units": {
+  "u_7bd4bee09e1c": {
+   "old": "@[10], is it?\\nThen here is the curse-breaking charm...",
+   "new": "@[10]? Then the curse-breaking charm...",
+   "round": 1
+  },
+  "u_57b183adcda1": {
+   "old": "@[10]'s curse has been broken.",
+   "new": "@[10]'s curse is lifted.",
+   "round": 1
+  },
+  "u_84bd13f60dc8": {
+   "old": "Welcome!\\nWe handle anything here.\\nWhat do you need?",
+   "new": "Welcome!\\nWe do it all here.\\nWhat do you need?",
+   "round": 1
+  },
+  "u_34ba4d88b1fe": {
+   "old": "@[10], huh?\\nSorry, but you don't have enough money.",
+   "new": "@[10], huh?\\nSorry, but you lack the money.",
+   "round": 1
+  },
+  "u_77cb86205ee1": {
+   "old": "Anything else you'd like to buy?",
+   "new": "Want to buy anything else?",
+   "round": 1
+  },
+  "u_adec5e220df3": {
+   "old": "@[10], right?\\nThank you very much.",
+   "new": "@[10], right?\\nMany thanks.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

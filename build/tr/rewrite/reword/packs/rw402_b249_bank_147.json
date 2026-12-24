@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw402_b249_bank_147",
+ "source_batch": "b249_bank_147",
+ "scene": "bank_147",
+ "names": "(none)",
+ "fingerprint": "9352352fe8292a10",
+ "rows": [
+  {
+   "unit_id": "u_d671c7b71f4b",
+   "class": "record",
+   "jp": "電光石火の一撃{1B}",
+   "jp_show": "電光石火の一撃",
+   "old_en": "A lightning-fast blow",
+   "constraints": "max_slot=14",
+   "fit": {
+    "src": "14",
+    "enc_bytes": "15",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "145",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=14"
+   }
+  }
+ ]
+}

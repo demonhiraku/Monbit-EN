@@ -1,0 +1,19 @@
+{
+ "batch_id": "b233_bank_025",
+ "ok": true,
+ "units": {
+  "u_fa180050782a": {
+   "faithful": "Strangely enough,\\na child's voice could be heard\\nfrom inside the rocky mountain.",
+   "final": "Strangely enough,\\na child's voice came\\nfrom inside the rocky mountain."
+  },
+  "u_8d5a94c00daa": {
+   "faithful": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nthey were pulled\\ninto the rocky mountain.",
+   "final": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nthey were pulled\\ninto the rocky mountain."
+  },
+  "u_b21393e7497d": {
+   "faithful": "@[11]\\nis wounded and has fallen.",
+   "final": "@[11]\\nis wounded and down."
+  }
+ },
+ "bad": {}
+}

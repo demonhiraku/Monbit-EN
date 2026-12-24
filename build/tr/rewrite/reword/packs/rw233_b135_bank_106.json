@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw233_b135_bank_106",
+ "source_batch": "b135_bank_106",
+ "scene": "bank_106",
+ "names": "(none)",
+ "fingerprint": "c1435c33b3973528",
+ "rows": [
+  {
+   "unit_id": "u_b558f93ae6ef",
+   "class": "dialogue",
+   "jp": "ぼくたち{1A}もう変な笛の音に\\n{1A}だまされたりしないもーん{1B}\\n{1A}ほら{1A}耳せんしてるんだよ{1B}",
+   "jp_show": "ぼくたち もう変な笛の音に\\n だまされたりしないもーん \\n ほら 耳せんしてるんだよ",
+   "old_en": "We won't fall for that weird flute sound anymore! \\n See, we've got earplugs in!",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "56",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_27b6f2535721",
+   "class": "dialogue",
+   "jp": "困った{1B}{1A}あーどうしよう…\\n{1A}うちの子が{1A}いなくなってしまった\\n{1A}いったい{1A}どこへ消えたのやら…",
+   "jp_show": "困った あーどうしよう…\\n うちの子が いなくなってしまった\\n いったい どこへ消えたのやら…",
+   "old_en": "Oh no, what do I do... \\n Our child has gone missing. \\n Where on earth did they disappear to...",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "61",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a32668d4875b",
+   "class": "dialogue",
+   "jp": "悪いやつを{1A}やっつけてくれて\\n{1A}どうも{1A}ありがとう{1B}\\n{1A}もう{1A}だいじょうぶだよね{1B}",
+   "jp_show": "悪いやつを やっつけてくれて\\n どうも ありがとう \\n もう だいじょうぶだよね",
+   "old_en": "Thank you for defeating the bad guys. \\n It's all right now, isn't it?",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "43",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fa121fa6f535",
+   "class": "dialogue",
+   "jp": "ひえーっ{1B}{1A}化け物の奴は\\n{1A}子供の心を奪って\\n{1A}邪悪の者にするつもりだったのか{1B}",
+   "jp_show": "ひえーっ 化け物の奴は\\n 子供の心を奪って\\n 邪悪の者にするつもりだったのか",
+   "old_en": "Yikes! So that monster \\n meant to steal the children's hearts \\n and turn them into the evil one?",
+   "constraints": "max_slot=50;lines<=3",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "61",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=50;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_e266d6aa1753",
+   "class": "dialogue",
+   "jp": "この村の{1A}南の山の方へ行ったか？\\n{1A}あそこにある{1A}岩の近くでな\\n{1A}子供の声が{1A}聞こえたのさ",
+   "jp_show": "この村の 南の山の方へ行ったか？\\n あそこにある 岩の近くでな\\n 子供の声が 聞こえたのさ",
+   "old_en": "Did they go to the mountain south of this village? \\n Right by the rocks there, \\n I heard a child's voice.",
+   "constraints": "max_slot=56;lines<=3",
+   "fit": {
+    "src": "56",
+    "enc_bytes": "67",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=56;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d9b60738cdcb",
+   "class": "dialogue",
+   "jp": "あたりに{1A}人影は無いのにだぜ{1B}\\n{1A}なんだか怖くなってさ\\n{1A}調",
+   "jp_show": "あたりに 人影は無いのにだぜ \\n なんだか怖くなってさ\\n 調",
+   "old_en": "Even though nobody was around, \\n it got kind of scary, so \\n I",
+   "constraints": "max_slot=35;lines<=3",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "39",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "160",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=35;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_356842adb4c3",
+   "class": "record",
+   "jp": "べもせずに{1A}逃げてきちまったよ",
+   "jp_show": "べもせずに 逃げてきちまったよ",
+   "old_en": "I ran off without even looking back.",
+   "constraints": "max_slot=16",
+   "fit": {
+    "src": "16",
+    "enc_bytes": "25",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=16"
+   }
+  }
+ ]
+}

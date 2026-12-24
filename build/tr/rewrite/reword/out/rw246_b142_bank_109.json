@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw246_b142_bank_109",
+ "fingerprint": "5c825177cfd312ca",
+ "units": {
+  "u_364e17b44f19": {
+   "old": "Far out to sea, east of this village,\\n lies Seidon's island.\\n{1E}They say a monster called Seidon\\n has lived there since long ago.\\n{1E}I hear it\\n snatches people and eats them...\\n How dreadful!",
+   "new": "Far east of this village at sea\\n lies Seidon's island.\\n{1E}They say a monster named Seidon\\n has lived there since long ago.\\n{1E}I hear it\\n grabs people and eats them...\\n How awful!",
+   "round": 2
+  },
+  "u_59fdf5900c8d": {
+   "old": "Oh, how awful! \\n There are earthquakes sometimes.",
+   "new": "Oh no! \\n Quakes hit sometimes.",
+   "round": 2
+  },
+  "u_bf9f9e9c0c80": {
+   "old": "The village crashed right into\\n Seidon's island!\\n \\n{1E}Everyone's\\n going to get eaten\\n by that Seidon! Waaah!",
+   "new": "The village crashed into\\n Seidon's island!\\n \\n{1E}Everyone\\n will be eaten\\n by Seidon! Waaah!",
+   "round": 2
+  },
+  "u_18b11f1f0d60": {
+   "old": "I'll give you a Dora Fruit,\\n so please open the door, okay?",
+   "new": "I'll hand you a Dora Fruit,\\n so open the door for me?",
+   "round": 2
+  },
+  "u_0049eee8651a": {
+   "old": "Uhoho! \\n I'm the village chief.\\n \\n{1E}Thanks to your coming,\\n the village was saved.\\n Thank you very much.\\n{1E}That aside,\\n the trouble is\\n that Onada has escaped.\\n{1E}He was a shady man, after all.\\n If something else happens\\n to the village, that would be trouble...\\n{1E}That would really\\n hurt my position as village chief...\\n My head aches, uhoho!",
+   "new": "Uhoho! \\n I'm the village chief.\\n \\n{1E}Your visit saved\\n the village.\\n Thank you so much.\\n{1E}That aside,\\n the trouble is\\n Onada has escaped.\\n{1E}He was a shady man.\\n If anything else happens\\n here, that's trouble...\\n{1E}That would hurt\\n my standing as chief...\\n My head aches, uhoho!",
+   "round": 2
+  },
+  "u_6050298dd733": {
+   "old": "I'm so happy! \\n The ice melted and it's warm now,\\n so I can play outside too!",
+   "new": "Glad! \\n Ice melted, it's warm,\\n I can play outside too!",
+   "round": 2
+  },
+  "u_d9b7bb6c9ef1": {
+   "old": "I'm the village chief.\\n \\n \\n{1E}We caught the shady man\\n and locked him in the underground cell.\\n \\n{1E}It seems that man\\n set the village adrift,\\n but he won't talk.\\n{1E}Uhoho!\\n But the problem is\\n getting the village back to its original land.\\n{1E}Just how\\n should we do that?\\n My head aches!",
+   "new": "I'm the village chief.\\n \\n \\n{1E}We caught ShadyGuy\\n and locked him in the underground cell.\\n \\n{1E}It seems he\\n set the village adrift,\\n but he won't talk.\\n{1E}Uhoho!\\n But the problem is\\n returning the village to its old land.\\n{1E}Just how\\n should we do that?\\n My head aches!",
+   "round": 2
+  },
+  "u_50ea85f295f0": {
+   "old": "Uhoho! \\n I'm the village chief.\\n \\n{1E}Oh, it's you!\\n How nostalgic.\\n Have you been well?\\n{1E}Thanks to you, the village\\n has had no trouble since,\\n and everyone lives in good health.",
+   "new": "Uhoho!\\n I'm the village chief.\\n \\n{1E}It's you!\\n So nostalgic.\\n Are you well?\\n{1E}Thanks to you, the village\\n has had no trouble since,\\n and all are well.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

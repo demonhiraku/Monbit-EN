@@ -1,0 +1,18 @@
+{
+ "batch_id": "b234_bank_026",
+ "scene": "bank_026",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_f8939e0395fd",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=20",
+   "jp": "＠Ｍは\\n戦いに{1A}敗れてしまった{1B}",
+   "jp_show": "@Mは\\n戦いに 敗れてしまった",
+   "legacy_len": 22
+  }
+ ]
+}

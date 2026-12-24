@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw103_b064_bank_050",
+ "fingerprint": "7e38921faec3ec37",
+ "units": {
+  "u_3f4fdb97e6ea": {
+   "old": "I want to go traveling too.\\nBut Mom would never allow it.\\nHow nice for you, big brother.",
+   "new": "I'd love to travel too.\\nBut Mom won't allow it.\\nLucky you, big brother.",
+   "round": 2
+  },
+  "u_9f057084dd72": {
+   "old": "I hear everyone in Torpono Town is doing well.\\nOh, I'm so glad.",
+   "new": "All in Torpono Town are well, I hear.\\nHow glad I am.",
+   "round": 2
+  },
+  "u_4bd446e04605": {
+   "old": "I've heard of an alchemist named Toby\\nwho can make powder that hardens lava.\\nYes, I've heard that story.\\n{1E}If I recall, they say someone like that\\nlives in Kabaro Village.\\nThat's what I heard...",
+   "new": "I've heard of an alchemist named Toby who\\nmakes powder that hardens lava.\\n{1E}I think such a person lives in Kabaro\\nVillage, or so I recall...",
+   "round": 2
+  },
+  "u_549acfd16770": {
+   "old": "Before Evil King Redda came,\\nit wasn't like this.\\nIt was a much more beautiful land.",
+   "new": "Before Evil King Redda came,\\nit wasn't so then.\\nThe land was fairer.",
+   "round": 2
+  },
+  "u_51cf1775051d": {
+   "old": "Young one, so you came to Sania Village.\\nGo northwest and you'll reach Golan Village.",
+   "new": "Lad, you came to Sania Village.\\nGolan Village is northwest.",
+   "round": 2
+  },
+  "u_486b1b56bf69": {
+   "old": "Young one, so you came to Sania Village.\\nThe shrine? Leave the village south,\\nthen head east.",
+   "new": "Young one, so you came to Sania Village.\\nGo south out of town, then east.",
+   "round": 2
+  },
+  "u_27ff5d95526b": {
+   "old": "Young one, so you came to Sania Village.\\nGolan Village lies northwest of here,\\nbut it's endlessly far away.\\n{1E}First, head east to Riska.\\nThat's this old man's advice.\\nTake it to heart, heh heh.",
+   "new": "Young one, welcome to Sania Village.\\nGolan Village is northwest of here,\\nendlessly far.\\n{1E}First, go east to Riska.\\nThat's an old man's tip.\\nTake it, heh heh.",
+   "round": 2
+  },
+  "u_421a7c8f0148": {
+   "old": "The people of Torpono Town to the west\\nare so pitiful.\\nSurrounded by fire, they must be so hot...\\n{1E}If the Stone Idol had watched over us,\\nthat fire would never have started.\\nWhere could the Stone Idol be?",
+   "new": "People in Torpono Town to the west\\nare so pitiful.\\nRinged by fire, they must be hot...\\n{1E}Had the Stone Idol watched,\\nthat fire would not have started.\\nWhere is the Idol?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

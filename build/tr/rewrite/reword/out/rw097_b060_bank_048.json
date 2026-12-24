@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw097_b060_bank_048",
+ "fingerprint": "51ac309338959b3d",
+ "units": {
+  "u_87574fd71f4d": {
+   "old": "This is the Talb village.\\n My name is Mokkoro.",
+   "new": "This is the Talb village.\\n I'm Mokkoro.",
+   "round": 1
+  },
+  "u_57e6f0e00179": {
+   "old": "Oh, Great Priest @M.\\n We've been waiting for you.\\n Well, was there medicine in the ruins?",
+   "new": "Great Priest @M, we've been waiting.\\n So, did the ruins hold medicine?",
+   "round": 2
+  },
+  "u_07775cdddc44": {
+   "old": "Hey, you.\\n Remember me? Come on, come on.\\n In the underground passage from Yourland...\\n{1E}\\nI was done for, so scared.\\n I quit traveling, you know.\\n Still going on? Take care.",
+   "new": "Hey, you.\\n Remember me? Come on.\\n The tunnel from Yourland...\\n{1E}\\nI was done for, so scared.\\n I quit traveling, you know.\\n Still going? Take care.",
+   "round": 2
+  },
+  "u_0b1da9a84f78": {
+   "old": "This is called @[11].\\n A thank-you from all of Mokkoro's villagers.\\n Please accept it.",
+   "new": "This is @[11].\\nA gift of thanks from every Mokkoro villager.\\nPlease take it.",
+   "round": 2
+  },
+  "u_af5d32f9b245": {
+   "old": ".........I see... B-but\\n surely the ruins north of Arji\\n hold medicine to cure the villagers...\\n{1E}\\nPlease, I beg you.\\n We can't search the ruins ourselves.\\n Great Priest @M, please, the medicine...",
+   "new": "...I see... B-but\\n the ruins north of Arji\\n must hold medicine to cure the villagers...\\n{1E}\\nPlease, I beg you.\\n We can't search the ruins.\\n Great Priest @M, get us the medicine...",
+   "round": 2
+  },
+  "u_7a9fa0526f8d": {
+   "old": "Great Priest @M, Great Priest @M.\\n Thanks to you, all the villagers\\n can move again.",
+   "new": "@M, @M.\\nThanks to you, all the villagers\\ncan move again now.",
+   "round": "fix"
+  },
+  "u_9f922dc1402b": {
+   "old": "O-oh, so that's @[11].\\n Ah, how can I thank the gods?\\n Great Priest @M, truly, thank you...",
+   "new": "O-oh, it's @[11].\\n Ah, how to thank the gods?\\n Great Priest @M, many thanks...",
+   "round": 2
+  },
+  "u_8c75efd3cf19": {
+   "old": "The villagers are all well again.\\n We must thank the gods...\\n We'll never forget Great Priest @M's kindness.",
+   "new": "All villagers recovered.\\n We must thank the gods...\\n We won't forget @M's care.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

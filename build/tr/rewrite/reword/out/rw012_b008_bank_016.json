@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw012_b008_bank_016",
+ "fingerprint": "d89775755d152e59",
+ "units": {
+  "u_7ee75d247b49": {
+   "old": "@[10]\\nA legendary Dragon Egg said to hatch\\nonly for the Great Priest of the Monbit.",
+   "new": "@[10]\\nA legendary Dragon Egg that only\\nthe Monbit Great Priest can hatch.",
+   "round": 1
+  },
+  "u_e2e32da6133e": {
+   "old": "@[10]\\nCow's milk, which also serves as\\nfood for the Baby Dragon.",
+   "new": "@[10]\\nCow's milk, also food for the Baby Dragon.",
+   "round": 1
+  },
+  "u_f627bf2fcb4a": {
+   "old": "@[10]\\nA mysterious lotus seed said to turn\\ninto a boat when thrown in a pond.",
+   "new": "@[10]\\nA curious lotus seed that becomes\\na boat when tossed into a pond.",
+   "round": 2
+  },
+  "u_82abd4cf4fd5": {
+   "old": "@[10]\\nA magic ring that instantly moves you\\nto any village or town you have visited.",
+   "new": "@[10]\\nA magic ring that instantly takes you\\nto any village or town you have seen.",
+   "round": 2
+  },
+  "u_d1e8d7074e10": {
+   "old": "@[10]\\nA guardian Stone Idol said since\\nancient times to protect the land and its people.",
+   "new": "@[10]\\nA guardian Stone Idol, long said to\\nprotect the land and those who live there.",
+   "round": 2
+  },
+  "u_2014393dec75": {
+   "old": "@[10]\\nA powder that numbs monsters and lowers\\ntheir attack. Effective on nearby enemies.",
+   "new": "@[10]\\nPowder that numbs monsters and lowers\\ntheir attack. Works on nearby foes.",
+   "round": 2
+  },
+  "u_29d98f03d98e": {
+   "old": "<@[10]> Costs MP @[11]\\nWhile in effect, this magic makes\\nenemies less likely to appear on your journey.",
+   "new": "@[10] Costs MP @[11]\\nWhile it lasts, this magic makes\\nenemies less likely to appear.",
+   "round": 2
+  },
+  "u_fc85094b9892": {
+   "old": "@[10]\\nA sacred tree nut that raises a dragon's\\npersonality and abilities when fed to it.",
+   "new": "@[10]\\nA sacred nut that boosts a dragon's\\npersonality and abilities if eaten.",
+   "round": 3
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,87 @@
+{
+ "batch_id": "b098_bank_072",
+ "ok": true,
+ "units": {
+  "u_7595990e4075": {
+   "faithful": "Thank goodness, we're back to the beautiful sea. Surely the folks in Tomus's village are pulling in their nets just like in the old days.",
+   "final": "Thank goodness, the sea is beautiful again.\\nThe folks in Tomus's village must be\\nhauling nets like in the old days."
+  },
+  "u_d43cc2d09d9b": {
+   "faithful": "With the sea this polluted, the folks in Tomus's village must be in trouble. That place is a fishing village, after all...",
+   "final": "With the sea this dirty, the folks in\\nTomus's village must be in trouble.\\nIt's a fishing village, after all..."
+  },
+  "u_d5cbf317143c": {
+   "faithful": "My husband was a warrior... but the evil ones, Gheel's underlings... Oh... how awful...\\n{1E}If only I were a man, I would surely avenge him... Oh, it's so frustrating.",
+   "final": "My husband was a warrior... but the\\nevil ones under Gheel... Oh... how awful...\\n{1E}If only I were a man, I'd surely\\naverage him... Oh, it's so frustrating."
+  },
+  "u_f3b347d813e4": {
+   "faithful": "Well? Aren't my earrings cute? Collecting earrings is my hobby. Oh, yes, do you know?\\n{1E}About the earrings that convey one's feelings... Long ago, the Monbit are said to have used them. I wonder if they really existed?",
+   "final": "Well? Aren't my earrings cute?\\nCollecting them is my hobby.\\nOh, yes, do you know?\\n{1E}About earrings that convey your feelings...\\nLong ago, the Monbit are said to have used them.\\nI wonder if they really existed?"
+  },
+  "u_64f62cf50aca": {
+   "faithful": "The seas and islands, you see, have had all sorts of monsters living there since long ago. So, when you cross the sea,",
+   "final": "The seas and islands have had all\\nsorts of monsters living there for ages.\\nSo when you cross the sea,"
+  },
+  "u_6a8a1f49ee0d": {
+   "faithful": "Everyone asked the Monbit, and crossed to the islands and continents while being protected by dragons, they say.",
+   "final": "Everyone asked the Monbit, and crossed\\nto the islands and continents\\nwith dragons protecting them, they say."
+  },
+  "u_7eb38952389b": {
+   "faithful": "But sometimes even the dragons couldn't protect them, and when that happened, everyone was wiped out, they say.\\n{1E}The sea is scary, isn't it.",
+   "final": "But sometimes even dragons couldn't\\nprotect them, and then everyone\\nwas wiped out, they say.\\n{1E}The sea sure is scary."
+  },
+  "u_d48035d8a055": {
+   "faithful": "The people who used to live in this house moved to the town of Porossa.\\n{1E}They said they were going to start some kind of business, a dishwashing shop or something. I wonder if they're doing well?",
+   "final": "The people who used to live here\\nmoved to the town of Porossa.\\n{1E}They said they'd start a business,\\na dishwashing shop or something.\\nI wonder if they're doing well?"
+  },
+  "u_bed75e9504eb": {
+   "faithful": "If you go south from the village and cross the sea, there's a village called Musk, they say.",
+   "final": "If you go south from the village\\nand cross the sea,\\nthere's a village called Musk, they say."
+  },
+  "u_c0f57de5ae1a": {
+   "faithful": "In that village, there's a scholar named Bun, they say. I wonder what on earth he's researching.",
+   "final": "In that village, there's a scholar\\nnamed Bun, they say.\\nI wonder what he's researching."
+  },
+  "u_0327efbf7ff4": {
+   "faithful": "Just east of Tomus's village, there's a village called Musk, they say. But there's a tall mountain in between.",
+   "final": "Just east of Tomus's village,\\nthere's a village called Musk, they say.\\nBut there's a tall mountain in between."
+  },
+  "u_d14e1eab1c7a": {
+   "faithful": "To get to the village of Musk, you have to cross the sea, they say.",
+   "final": "To get to the village of Musk,\\nyou have to cross the sea,\\nthey say."
+  },
+  "u_8c73bf19dd0c": {
+   "faithful": "There are all sorts of islands in the sea, they say. I wonder if they're all islands with monsters on them. No...\\n{1E}Surely there might even be a beautiful island where a lovely princess lives... I believe so.",
+   "final": "There are all sorts of islands in the sea,\\nthey say. Are they all monster islands?\\nNo...\\n{1E}Surely there's a beautiful island\\nwhere a lovely princess lives...\\nI believe so."
+  },
+  "u_b4064d76637b": {
+   "faithful": "Iron Bow\\nA ranged weapon effective against distant enemies.\\nAttack power rises by [13][16] points.",
+   "final": "Iron Bow\\nA ranged weapon good against distant foes.\\nAttack power rises by [13][16] points."
+  },
+  "u_d205083490aa": {
+   "faithful": "Wood Bowgun\\nA ranged weapon effective against distant enemies.\\nAttack power rises by [15][10] points.",
+   "final": "Wood Bowgun\\nA ranged weapon good against distant foes.\\nAttack power rises by [15][10] points."
+  },
+  "u_8c3f64d9c5d3": {
+   "faithful": "Sell one of them or throw it away, then please come back again.",
+   "final": "Sell or throw away one of them,\\nthen please come back again."
+  },
+  "u_f50d0b8ae471": {
+   "faithful": "If you're really set on traveling even across the sea, I won't say anything bad about it.",
+   "final": "If you're really set on traveling\\nacross the sea, I won't stop you."
+  },
+  "u_e6ff3643bb1b": {
+   "faithful": "Build up your strength well and get your equipment in order, then think about it.\\n{1E}There are cunning monsters out there. The monsters around here are tame. Few of them have strange powers.",
+   "final": "Build up your strength and get your\\nequipment in order, then think about it.\\n{1E}There are cunning monsters out there.\\nThe ones around here are tame.\\nFew of them have strange powers."
+  },
+  "u_07584fc93b73": {
+   "faithful": "What!\\nFound\\na staircase.",
+   "final": "What!\\nFound\\na staircase."
+  },
+  "u_b6d852dc9b28": {
+   "faithful": "@[12]\\nobtained\\n@[11].",
+   "final": "@[12]\\nobtained\\n@[11]."
+  }
+ },
+ "bad": {}
+}

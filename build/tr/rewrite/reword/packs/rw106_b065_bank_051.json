@@ -1,0 +1,156 @@
+{
+ "batch_id": "rw106_b065_bank_051",
+ "source_batch": "b065_bank_051",
+ "scene": "bank_051",
+ "names": "つるのロープ = Vine Rope; トビー = Toby; カバロ = Kabaro; モッコロ = Mokkoro; 大神官 = Great Priest; モンビット族 = Monbit; トイジン族 = Toijin",
+ "fingerprint": "18ed5e55fd0e1e7d",
+ "rows": [
+  {
+   "unit_id": "u_4289f1a9971f",
+   "class": "dialogue",
+   "jp": "あ{1A}いかん{1A}いかん{1B}\\n{1A}この温泉に入れるのは{1A}村の者か\\n{1A}モンビットの大神官様だけだぞ{1B}",
+   "jp_show": "あ いかん いかん \\n この温泉に入れるのは 村の者か\\n モンビットの大神官様だけだぞ",
+   "old_en": "Hey, hold on!\\n Only villagers or the Monbit Great Priest\\n can use this hot spring!",
+   "constraints": "max_slot=53;lines<=1",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "54",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_432dfcbfd56d",
+   "class": "dialogue",
+   "jp": "モンビットの大神官様ですね{1B}\\n{1A}トビーさんから{1A}聞いてます\\n{1A}どうぞ{1A}温泉をお使いください{1B}",
+   "jp_show": "モンビットの大神官様ですね \\n トビーさんから 聞いてます\\n どうぞ 温泉をお使いください",
+   "old_en": "The Monbit Great Priest, is it?\\n Toby told me about you.\\n Please, enjoy the hot spring.",
+   "constraints": "max_slot=54;lines<=1",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "61",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_9f6a0d3ee9eb",
+   "class": "dialogue",
+   "jp": "あ{1A}いかん{1A}いかん{1B}\\n{1A}この温泉には{1A}よそ者は入れんぞ\\n{1A}村の者の許しが{1A}なければな{1B}",
+   "jp_show": "あ いかん いかん \\n この温泉には よそ者は入れんぞ\\n 村の者の許しが なければな",
+   "old_en": "Hey, hold on!\\n Outsiders can't enter this hot spring\\n without a villager's say-so.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "56",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_84870c3b6138",
+   "class": "dialogue",
+   "jp": "やあ{1A}あんたも湯治かい？\\n{1A}いい湯だなーとくりゃってか{1B}",
+   "jp_show": "やあ あんたも湯治かい？\\n いい湯だなーとくりゃってか",
+   "old_en": "Hey, here for the hot spring cure too?\\n Nice hot water, huh?",
+   "constraints": "max_slot=31;lines<=1",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "40",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "140",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ced5bc7bf319",
+   "class": "dialogue",
+   "jp": "あら{1B}{1A}ここは混浴なのよ\\n{1A}まあ{1A}赤くなっちゃったりして…\\n{1A}うぶな方ね{1B}",
+   "jp_show": "あら ここは混浴なのよ\\n まあ 赤くなっちゃったりして…\\n うぶな方ね",
+   "old_en": "Oh my, this is a mixed bath.\\n Goodness, you're blushing...\\n How innocent you are.",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "54",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0a9b9dbb1245",
+   "class": "dialogue",
+   "jp": "ヒック{1A}温泉入って一杯\\n{1A}こいつあ{1A}やめらんねーな\\n{1A}ウイッ{1A}あー{1A}うんめえや{1B}\\n{1E}おや{1A}お連れさんたら{1A}ずいぶん\\n{1A}人間ばなれした{1A}顔してやんすね\\n{1A}まるで{1A}伝説の{1A}ドラゴン…\\n{1E}ウーイッ{1A}そんなはずねーか\\n{1A}少し{1A}飲みすぎちまったかな…\\n{1A}ヒック{1B}{1A}こりゃこりゃっと{1B}",
+   "jp_show": "ヒック 温泉入って一杯\\n こいつあ やめらんねーな\\n ウイッ あー うんめえや \\n{1E}おや お連れさんたら ずいぶん\\n 人間ばなれした 顔してやんすね\\n まるで 伝説の ドラゴン…\\n{1E}ウーイッ そんなはずねーか\\n 少し 飲みすぎちまったかな…\\n ヒック こりゃこりゃっと",
+   "old_en": "Hic! Hot spring and a drink,\\n can't beat this!\\n Whee! Ahh, that's the stuff!\\n{1E}Oh? Your friend there has a real\\n inhuman face, doesn't he?\\n Just like the legendary dragon...\\n{1E}Whee! Nah, can't be.\\n Guess I've had a bit too much...\\n Hic! There, there.",
+   "constraints": "max_slot=151;lines<=1",
+   "fit": {
+    "src": "151",
+    "enc_bytes": "165",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "11",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=151;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_eb801f37d501",
+   "class": "dialogue",
+   "jp": "あんた{1A}見たとこ若いのに\\n{1A}たいしたもんだね\\n{1A}おいら{1A}ソンケーしちゃうね{1B}",
+   "jp_show": "あんた 見たとこ若いのに\\n たいしたもんだね\\n おいら ソンケーしちゃうね",
+   "old_en": "You look young, but\\n you're really something.\\n I sure respect you.",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "42",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  }
+ ]
+}

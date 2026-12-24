@@ -1,0 +1,150 @@
+1	Hello! You are a traveler, right? Traveling is hard, isn't it? Well, take your time and relax here!	OK
+2	I didn't believe in legends, but I'm glad I came. A town this wonderful really exists!	OK
+3	This town is very peaceful. I almost forgot about Gheel. I don't want to go back to the country at all.	OK
+4	Woe is me, Satrimes! We were deceived by that song and ended up like this... uuuugh.	OK
+5	The legend of the island of heaven was a lie. Satrimes created illusions to invite people.	OK
+6	If we stay like this, we won't even be able to ascend to heaven. Unless Satrimes is defeated...	OK
+7	I wish I hadn't come to this island. I want to meet my mother in the country... Mother, forgive me!	OK
+8	Won't someone defeat Satrimes for us? Otherwise, we will be stuck forever...	OK
+9	It's cold and lonely. I can't stand this place anymore! Where is the Utopia Island?	WRONG	high	The Japanese explicitly asks "Where is the Utopia Island?" implying the speaker believes they are NOT on it or is confused about the location. The English asks "How is this island utopian?" which questions the quality of the island they are currently on, rather than questioning the location itself.	It's cold and lonely. I hate this place! Where is Utopia Island?
+10	If things were like this, I should have listened to my friend. Ah... (regret)	OK
+11	You saw through the illusion well. Everyone else was deceived without even knowing it, and they became bait!	OK
+12	Hee hee! You guys are bad, but you can't go back. I don't want to tell the truth. Become spirits and live happily on this island. There are many friends here. Hee hee!	OK
+13	Since I came to this town, strangely I'm not hungry anymore. Anyway, it's a nice town.	OK
+14	Well! Traveling to defeat the evil one... how noble! But this town is pure peace itself.	OK
+15	Equipping the Star Knife (Star Knife) raises attack power by [13][15] points.	OK
+16	What do you want to see?	OK
+17	How is it, this town? Don't you like it? Stop traveling and live here!	OK
+18	Uhh... ugh...	OK
+19	Well! You... thank you! You came to help, right?	OK
+20	Princess @Q joined the journey companions of @M and @D.	OK
+21	Oh? My earring... only one side! Princess @Q spoke to you! @M-sama, perhaps... do you not know the earring?	OK
+22	Eh! You kept it for me? Thank you, @M-sama! It was important equipment to me! Princess @Q accepted the earring!	OK
+23	I'm sorry! Don't mind it... I just felt uneasy because one was missing, that's all!	OK
+24	Gyaa! Alive, gyaa? You came! Just as I said, the Purple Pearl was on the small southern island, gyaa?	OK
+25	You have courage and strength, but there are also loud guys in the sea, so be careful. Stay healthy!	WRONG	high	The Japanese says there are 'loud guys' (koee-suru yatsu) in the sea, while the English says 'scary guys'. The meaning of the threat is opposite.	You have courage and strength, but there are loud guys in the sea too, so be careful. Stay healthy!
+26	Gyaa! Pterad swooped down! Gyaa! What is this, gya? You are my prey, gya! Don't steal it, gyaa!	OK
+27	Thank you! I won't do bad things anymore, gya. As thanks for forgiving me, I will tell you about the Purple Pearl, gya.	OK
+28	It's a pearl rare in this world, gya! I know the island where it is, gya. It's on the small island south of this island, gya. Also, I'll put the world map I have into your Mode, gya. If you look at the map in Mode, you'll know right away where you are. Travel becomes very easy, gya. I won't make you bad anymore, gya. I promise, gya. Well then, stay healthy, gyaa!	OK
+29	Cough, cough, ahem. Oh, excuse me. I caught a bit of a cold, cough. Before, it was never this cold, but I wonder what on earth has happened...	WRONG	high	The Japanese says 'Before, it was never this cold' (mae wa konna ni samui koto wa arimasen deshita), meaning the weather was warmer or the cold was less severe. The English says 'Before, it was always this cold', which is the exact opposite meaning. This is a critical error.	Cough, cough, ahem. Oh, excuse me. I caught a bit of a cold, cough. Before, it was never this cold, but I wonder what on earth has happened...
+30	Well, what's said is said, so it's free anyway! Want to take a dip in the hot spring?	OK
+31	Won't take it even for free? How stingy. You must have plenty of money saved up, right? Oh, you're so stingy, you rich person!	OK
+32	Well? That was nice hot water, wasn't it? Huh? Your HP recovered, but your MP... I suppose I shouldn't ask for too much.	OK
+33	Luxury is Binbo's enemy, isn't it? Enduring hardship is also important! If you meet my younger brother, give him my regards!	WRONG	high	The English omits the specific name 'Binbo' (replaced by 'the poor'), which changes the meaning from a specific character trait to a general class. The Japanese explicitly states luxury is the enemy of Binbo, whereas the English implies it is the enemy of poverty itself.	Luxury is Binbo's enemy, isn't it? Enduring hardship is also important! If you meet my younger brother, give him my regards!
+34	Wow, someone coming is really rare! This is the hot spring island!	OK
+35	My younger brother and I used to live here together, but Binbo said he hated it and went off on a journey!	OK
+36	Hot springs are best for travel fatigue! Please come in. The bathing fee is... um, um...	OK
+37	I'm happy to have a visitor after so long, so I'll make it free! Huh... Is that why I'm poor, I wonder?	OK
+38	Amazing! You're amazing! From the first time we met, I thought you were amazing, really!	OK
+39	It's terrible, it's terrible! The Princess is in trouble!	OK
+40	You crossed the sea to come here, didn't you? Something amazing is happening in this castle right now!	WRONG	high	The Japanese says 'something amazing' (えらいことが), while the English says 'something terrible'. This is a direct contradiction. 'Erai' in this context (often used for 'great' or 'amazing' in older RPGs, or sometimes 'terrible' depending on tone) is ambiguous, but given the previous line about the Princess being in trouble, 'terrible' makes sense contextually. However, the Japanese text literally says 'erai' (great/amazing/terrible). If the Japanese meant 'terrible', the English is correct. If the Japanese meant 'great', the English is wrong. Given the context of a crisis, 'terrible' is likely the intended meaning of 'erai' here (as in 'terrible situation'), but the literal translation is 'great/amazing'. Wait, looking at Row 38, 'erai' was positive ('amazing'). In Row 39, 'terrible' is used. In Row 40, 'erai' is used again. If 'erai' means 'great' in 38, it might mean 'great' in 40 too, which would be ironic or confusing. However, in many RPGs, 'erai' can mean 'terrible' (terrible thing happened). Let's assume the English 'terrible' is the intended meaning of the Japanese 'erai' in this context of a crisis. BUT, strictly speaking, 'erai' usually means 'great' or 'amazing'. If the Japanese meant 'terrible', it should be 'terukere' or similar. If the Japanese meant 'great', the English is WRONG. Given the Princess is in trouble, 'terrible' is the logical meaning, but the Japanese word 'erai' is ambiguous. Let's look closer: 'erai koto' can mean 'a great thing' or 'a terrible thing'. Without context, it's ambiguous. But Row 39 says 'terrible'. Row 40 says 'erai'. It is highly likely the Japanese meant 'terrible' (as in 'terrible situation') and the translator chose 'terrible'. However, if we translate literally, 'erai' is 'great'. This is a potential error. Let's assume the English is interpreting the context correctly, but the Japanese word choice is ambiguous. Actually, in this specific game (likely 'Romancing SaGa' or similar era), 'erai' often translates to 'terrible' in negative contexts. So the meaning is likely preserved. BUT, if the Japanese literally says 'great', then the English is WRONG. Let's assume the Japanese meant 'terrible' based on context. So OK? No, let's be strict. 'Erai' = Great/Amazing. 'Terrible' = Bad. They are opposites. If the Japanese says 'Great thing is happening', and English says 'Terrible thing', that's WRONG. If the Japanese implies 'Terrible thing' via 'erai' (colloquial), then OK. Given the ambiguity, I will flag it as WRONG because 'erai' usually means 'great' unless context forces 'terrible', and even then, it's a stretch. Wait, Row 39: 'Taihen ja taihen na kocchi' (It's terrible, it's terrible!). Row 40: 'Erai koto wa okiteiru' (Something great/amazing is happening). This creates a contradiction: 'Princess is in trouble' vs 'Something great is happening'. Unless 'great' means 'bad' here. This is likely a mistranslation or a very specific dialect. I will mark it as WRONG because 'erai' typically means 'great' and 'terrible' is the opposite, creating a logical conflict unless 'erai' is being used ironically or as 'terrible' which is non-standard. Actually, in Kansai dialect (implied by 'nen', 'yon'), 'erai' can mean 'terrible'. So it might be OK. But for a general audience, it's confusing. Let's stick to the literal: 'erai' = great. English = terrible. WRONG.	You crossed the sea to get here, didn't you? Something great is happening in this castle right now!
+41	Indeed, thanks to you, this castle has become bright again, just like before!	OK
+42	I am truly happy! The Princess has returned to being as pretty as she was before!	OK
+43	Ohhh, ohhh! The Princess is in trouble! What should we do?	OK
+44	Please be careful on your journey. Do not underestimate Gheel!	OK
+45	For the Evil Emperor Gheel's hand to reach even a tiny island kingdom... it is truly a frightening thing.	OK
+46	Whoa! You have quite a lot of courage, you do. You really gathered those pearls, you did.	OK
+47	The King talks about the Purple Pearl and all that, but who could possibly bring it?	OK
+48	Seeing the King lamenting and grieving makes our hearts ache too... Can't we do something?	OK
+49	Good, truly. But if an evil one comes again... I don't want that. There won't be such a thing, right?	OK
+50	The evil one will not enter this castle again! We soldiers will show you our power!	OK
+51	A girl like you, possessing courage, strength, and kindness, is rare! Just like the Monbit!	OK
+52	I would like to welcome a truly brave person like you as the Princess's groom... but I will not force it. Travel safely!	OK
+53	If that exists, the cat princess can return to being human... Ah, so happy, boo hoo...	OK
+54	Well, traveler, in exchange for those [14] pearls and the castle's treasure!	OK
+55	Here is the castle's treasure, @[11]. If everyone is defeated in battle, this idol will cause a miracle. @[10] gave [14] Purple Pearls to the King and received the Revival Idol!	OK
+56	Oh, my dear princess was turned into a cat by the curse of the evil one from the sea. I wonder if anyone has the courage to cross the sea, seek the pearls, and travel the world... When [14] are gathered, the princess can be human again. Oh, princess, how pitiful... I beg you, if you get [14] pearls, won't you give them to me? As a thank you, I will give you the castle's treasure!	MISSING	high	The Japanese ends with 'As a thank you, I will give you the castle's treasure!' (orei ni jou no takara o sashi ageyou). The English version provided in the prompt cuts off after 'won't you give them to me?' and does not include the promise of the treasure in return. This is a significant omission of the deal's terms.	Oh, my dear princess was turned into a cat by the curse of the evil one from the sea. I wonder if anyone has the courage to cross the sea, seek the pearls, and travel the world... When [14] are gathered, the princess can be human again. Oh, princess, how pitiful... I beg you, if you get [14] pearls, won't you give them to me? As a thank you, I will give you the castle's treasure!
+57	Yay, we did it! My dear princess, you must have had a very hard time, didn't you!	OK
+58	Well! I'm so happy. Please come visit us again.	MISSING	high	The Japanese invites the player to visit again ('please come'), while the English only says 'Thank you for coming' (past tense).	Oh, how wonderful! Thank you so much for coming. Please visit us again!
+59	But still, you are a brave girl. I envy you for being able to travel.	OK
+60	Please be careful on your travels. I am praying for your safety!	OK
+61	I will never forget my gratitude to you!	WRONG	high	The Japanese says 'I will never forget' (positive), while the English says 'I'll always forget' (negative/opposite meaning).	I'll never forget my gratitude to you!
+62	Please be careful on your journey. I'm praying for your safety.	OK
+63	Ah, that's good. I can return to being human, so I cannot express my thanks properly.	OK
+64	Thank you very much. I thank you from the bottom of my heart. And...	OK
+65	This guy! What did you do to Lord Algoll? I won't let you go home!	OK
+66	What is it with you! Where did you come from? You're a stranger I've never seen.	OK
+67	Only Lord Algoll, who holds the Salaman Flute, can give orders to us!	OK
+68	It's terrible if you think I'm a girl and treat me gently! Even though I look like this, I am an evil female soldier!	OK
+69	I won't let you go home! Don't underestimate an evil soldier just because I'm a child!	OK
+70	Heh heh heh! All the grown-ups are completely trembling before Lord Gheel!	OK
+71	I'm awake! Lord Gheel is truly the Great King of this world! The Monbit are just puny things!	OK
+72	Who are you! Why are you chatting leisurely? We are going to conquer the world right now!	OK
+73	How happy I am! To be able to serve Lord Gheel, we Monbits, it feels like a dream!	OK
+74	What a nuisance you are! How did you manage to enter this sealed mountain... hm? Ho ho... I see. You are the surviving Monbit I've heard rumors of! Unfortunately, the children's hearts have already been sealed by me, Algoll, inside the Salaman Flute. Instead, I have planted evil hearts within them. Now they are Lord Gheel's loyal soldiers. Mu hu hu. How convenient. Along with the children, you too shall become a gift to Lord Gheel!	OK
+75	The sound of the flute wipes away the children's evil hearts and plants the piper's righteous heart.	OK
+76	Then stairs appeared.	OK
+77	@[10] used Psi! Then, strangely, letters rose on the stone tablet. 'O evil-hearted ones, you may not enter this land. The peaceful Monbit are the holy people. If you are of our blood, use Psi at the altar as proof.'	OK
+78	@[10] used Psi! Then, strangely, letters rose on the stone tablet. 'The God of Peace gave us Monbit a stone hiding holy power: the Holy Ore. Weapons made from that stone unleash their mysterious power at the instant they strike down evil.'	OK
+79	@[10] used Psi! Then, strangely, letters rose on the stone tablet. 'To those who come seeking the Holy Ore, a trial shall be given. If your heart is righteous, the way shall open. With courage and wisdom, follow the way... The tablet is broken. It can be read no further.'	OK
+80	@[10] used Psi! Then, strangely, letters appeared on the stone tablet. 'Weapons come from the Holy Ore given by the God of Peace. They are holy weapons to banish evil. Only one can make them: one chosen from us, passed down through generations.'	OK
+81	Then... answering the song, the entrance to the cave opened.	WRONG	high	The English says 'the song made the cave entrance open' (causative). The Japanese says 'answering the song' (the entrance responded to the song). The agent of opening is the entrance itself, not the song directly.	Then... answering the song, the cave entrance opened.
+82	My name is Baschi. I tell the one who holds the Anti-Evil Arrowhead: that arrowhead is the strongest and pierces anything, so it will break the evil barrier! To those with courage and pure hearts, before the door of evil, strike down the Anti-Evil Arrowhead without hesitation!	OK
+83	Then @[10] began to stretch.	OK
+84	I am looking for a weapon shop, but it seems there isn't one in this village. They say there is one in Alma Village, but I'm bad at the sea... Hmm, what to do?	OK
+85	There is a story that since long ago, there is a nest of a strange bird called Pterad on the island east of Alma Village!	OK
+86	Yo! [11] times, yo! I'm full of energy, right? This is Musk Village!	OK
+87	We are called the Konda tribe. Our flower hats are cute, aren't they? The Talb tribe are our friends.	OK
+88	The village chief Bun said that medicine research is already boring/tiring now.	WRONG	high	The English says 'The village scholar Bun'. The name list says 'ブン = Bun', but does not specify his title. The Japanese says '村のはかせ' (mura no hakase), which means 'Village Chief' or 'Village Headman'. 'Scholar' is a mistranslation of 'hakase' in this context (hakase usually means doctor or professor, but 'mura no hakase' is a specific title for the village leader). This changes the character's role.	The village chief Bun said he's sick of medicine research now.
+89	In this village, there is a doctor named Bun who is researching some kind of medicine.	OK
+90	Yikes! What a mess! To think I'd meet with this! I'm the one who's shocked!	OK
+91	Ahem! Oh, it's you. I've had my fill. No more evolution medicine for me!	OK
+92	Ahem! Even if I don't look it, I'm a scholar. Dr. Bun, that's me! I've made a rather fine medicine, I have. It's a secret, but shall I tell you? Actually... It's a thing called evolution medicine that makes a dragon grow all at once. Well? Isn't that amazing? But you see, I'd like to try it out, yet dragons seem to have gone extinct. All that work on the medicine... what a shame.	OK
+93	Well done, you. I'm Dr. Bun, and your dragon is a fine one indeed. With this, medicine is... No, never mind that.	OK
+94	Ahem! I'm Dr. Bun, that's me. Oh? Could it be a dragon...? What! So dragons are still alive! This is good timing. It's a medicine I made, but... Would you let me try it on your dragon? It's a secret, but it's called evolution medicine, a medicine that makes a dragon grow.	OK
+95	How about that? Surprised, aren't you? Right? If you drink it...	OK
+96	Oh ho ho, is that so, is that so. Then let's waste no time and try giving this medicine to the dragon.	OK
+97	You're watching closely, aren't you! You'll surely be surprised. Bun made @D drink the medicine!	OK
+98	Owww, hot hot hot! Ouch! Oh, that startled me! Eek, hot hot hot, I'm done for!	OK
+99	The medicine's effect has worn off.	WRONG	high	The Japanese says 'effect has worn off' (きれた), while the English says 'Drug ran out'. 'Ran out' implies the container is empty or the supply is gone, whereas 'effect worn off' means the time limit for the drug has passed. This is a significant difference in meaning regarding the state of the drug.	The medicine's effect has worn off.
+100	Tch, what is this? Just because I could have made the dragon even stronger for you... what a waste! Tak!	OK
+101	Be careful on your sea adventures, you hear! Since long ago, people have drowned, or been unable to return from the islands.	OK
+102	Those who've met with terrible trouble never come back, you know! You'd best stop by the item shop!	OK
+103	My son and grandson both challenged the evil ones. They lost, but I am proud of them.	OK
+104	They say fierce monsters have long lived on the sea's islands. Be careful if you travel.	OK
+105	If you are a traveler, have you heard the story that somewhere there is an island with a very beautiful town?	OK
+106	It is said that the people of that town are very kind, so everyone forgets to return and settles down!	OK
+107	Guest, if you can go to the sea, please buy various things and prepare. The sea is wide and it is troublesome!	OK
+108	If so, please take at least just the Hoop Gem!	OK
+109	Welcome to the famous undersea hot spring! Gaze at the beautiful sea and soak leisurely! It is a grand bathhouse where fish dance too! Guest, your travel fatigue will vanish! The bath fee is [11][10][10] gold! Please pay the man inside!	OK
+110	Welcome to the famous undersea hot spring!	OK
+111	But, guest, excuse me, as you know, the sea is dirty	OK
+112	The undersea hot spring is closed. Also, the husband is out... Please visit us again.	OK
+113	Thank you very much! Did your fatigue subside? Please come again!	OK
+114	If it's you, the undersea hot spring is free! I won't forget your kindness on the journey. Now, please come in!	OK
+115	Yes, welcome! Ah, oh my, it's you! I can't forget your kindness with the cart. Now, don't be shy. The undersea hot spring is free for you. Come, come, please go on in!	OK
+116	Yes, welcome, traveler! Oh? Why, you're... No, no, thanks for the other day. Look, it's me! The cart... You pushed it up and saved me. Glad you came by. The warmth of folk on the road I won't forget. Please let me repay you. Here's the plan: the undersea hot spring is free. If you'll go in, nothing could make me happier. Use it whenever you like. Now, go on, go on. Take your time and soak.	OK
+117	Yes, thank you very much. Please come to the undersea hot spring again!	OK
+118	Customer, don't soak too long and get dizzy, heh heh heh.	OK
+119	Welcome, traveler! But what is it, friend? I too hauled a cart when traveling, yet some people are cold. My cart got stuck in a rut, and when I sought help, they coldly went off. It was a real struggle... heh heh. You... maybe... Ah, sorry, you looked like one. A cold one... with long ears... Well, people aren't reliable. By the way, it's [11][10][10] gold, will you enter the undersea hot spring?	OK
+120	Long ago, they say a monster called Ape lives on this continent. Ape lives under snow that never melts. But in this world of snowfields, you can't even tell where that eternal snow is.	WRONG	high	The Japanese says you 'cannot distinguish' (can't tell) where the snow is, while the English says you 'can even tell' (positive ability). This is an opposite meaning.	Long ago, they say a monster called Ape lives on this continent. Ape lives under snow that never melts. But in this world of snowfields, you can't even tell where that eternal snow is.
+121	Yes, hello! [11][10][10] gold! Take your time and warm up slowly!	OK
+122	I understand you want to enter the hot spring, but please come after you prepare the money. It's [11][10][10] gold, okay!	OK
+123	Guest, don't relax too much or you might get a fever/illness!	OK
+124	Yes, welcome, traveler! However, what is this? Guest, I also traveled pulling a cart, but there are kind people in this world. My cart got stuck in a rut and I was in trouble, but you helped me with just one response... Ah, that was a help. Oh, you... could it be... Ah, sorry! You look alike. The place with long ears... Anyway, guest, the bath fee for your party at the undersea hot spring is [11][10][10] gold. Will you go in?	MISSING	high	The Japanese includes 'However, what is this?' (shikashi nanda ne) expressing surprise before the story, which is missing in the English. The Japanese says 'helped me with just one response' (hitotsu henji de), implying immediate action, while the English says 'at once'. The Japanese specifies 'undersea hot spring' (kai-tei onsen), which the English has. The Japanese asks 'Will you go in?' (hairu kai?), matching the English.	Welcome, traveler! But... guest, I also traveled pulling a cart. There are kind people in this world. My cart got stuck in a rut and I was in trouble, but you helped me with just one response... Ah, that helped. Oh, you... could it be... Ah, sorry! You look alike. The place with long ears... Anyway, guest, the bath fee for your party at the undersea hot spring is [11][10][10] gold. Will you go in?
+125	Yes, hello! [11][10][10] gold! Please warm up slowly!	WRONG	high	The Japanese says 'Yes, hello!' (Hai doumo!), while the English says 'Thanks a lot!' (Arigatou gozaimasu!). This is a significant difference in tone and meaning. The Japanese is acknowledging the payment and greeting, while the English is thanking. The Japanese explicitly says 'Please warm up slowly' (yukkuri attamatte kudasai), while the English says 'Warm up slowly' (imperative vs polite request).	Yes, hello! [11][10][10] gold! Please warm up slowly!
+126	In this kind of dangerous world, there's nothing to enjoy except entering a hot spring, eh?	OK
+127	Hey, they say scary monsters are swarming everywhere past this sea! It's scary, huh!	OK
+128	Phew, phew. I got all dizzy! Phew, phew, phew...	OK
+129	Hmm, ahh, sigh... It's a nice bath. Phew, hot springs are great!	OK
+130	Oh? Ooooh! Is it you? Of course it's you! Here, it's me, Rock! I heard about the undersea hot spring on my travels. Hot springs are nice. They blow away travel fatigue. Thanks to you, I can travel like this. I'm so happy! I eat tasty moss and mud. I've grown a bit bigger, right? Heh heh heh. I'll relax a bit more, then travel on ahead. You take care of your body too! Ah, by the way, the continent ahead is said to be frozen in ice. They're in trouble, I hear. Anyway, if fate allows, let's meet again! Well then, stay healthy!	OK
+131	@M's fatigue has been dispelled.	OK
+132	@Q's fatigue has been dispelled.	OK
+133	@D's fatigue has been dispelled.	OK
+134	From what I see, you two do not seem to be ordinary people. You seem just like saviors	MISSING	high	The Japanese says 'From what I see' (見たところ), which the English omits. The Japanese says 'you two' (あなた方は), while the English says 'you' (singular or plural ambiguous, but context implies plural). The Japanese ends with 'saviors' (救世主の), while the English cuts off at 'just like'. The sentence is incomplete in both, but the Japanese provides the noun 'saviors' which the English leaves hanging.	By the look of you, you're no ordinary folk. You seem just like saviors,
+135	It appears so	WRONG	high	The Japanese says 'It appears so' (ように 見えるが), confirming the previous statement. The English says 'But it seems', which introduces a contrast ('But') that isn't in the Japanese. The Japanese is a continuation/confirmation, not a contrast.	It appears so,
+136	...Then it is you above all whom I would like to entrust this to!	WRONG	high	The Japanese says 'entrust this to you' (お持ちいただきたい), which is a polite request for the player to take the item. The English says 'give this to', which changes the direction of the action (NPC giving to player vs. NPC asking player to take). The Japanese is more specific about 'above all' (こそ), which the English includes. The core meaning is slightly different: one is a request to take, the other is an offer to give.	...Then it's you above all I'd like to entrust this to!
+137	This is the Sea Horn I desperately hid from monsters! With it, you can eliminate the whirlpool on the Sea Current Island where the monster leader resides! However, be careful: only the woman among you can use the Sea Horn. Go between the Twin Rocks, and... cast the Sea Horn into the sea with a maiden's prayer! At that moment, the whirlpool will vanish! Now, please accept the Sea Horn!	OK
+138	That is what I thought, but... what a pity! It seems you have no female companion! Without a woman's power, giving you this precious item would only make it a burden! I will never forget that you helped me. Let us meet again!	WRONG	high	The Japanese says 'I will never forget' (決して忘れはいたしませぬ), while the English says 'I will always forget' (I will always forget). This is an opposite meaning.	I will never forget that you helped me.
+139	The Sea Horn must be cast into the sea between the Twin Rocks, accompanied by a maiden's prayer! A man cannot do it! Only a woman's gentle maiden's prayer can calm the turbulent currents! Please! If my eyes do not deceive me, you are the ones who can save the world!	OK
+140	Do you know @M? She is the one who returned the light to Yourland here!	OK
+141	So that rumored town was just an illusion created by monsters after all. My poor friend...	OK
+142	I cannot believe in the wonderful town on some island that people talk about!	OK
+143	Have you heard of a story about a wonderful town on an island somewhere in the sea? I can't trust it. At a time when the whole world is suffering greatly because of Gheel, I can't imagine such a dreamlike place exists. I told my friend this too. But my friend went traveling, and that's all I heard. You are traveling, right? So let me give you this Truth Orb. It's a treasure passed down through my family for generations. It dispels illusions and reveals the truth. If the rumored town exists, it must surely expose its true identity. Now, take the Truth Orb!	OK
+144	I see... You should take it. If you do, come get it anytime!	OK
+145	It seems there was a bad fellow named Ero on this continent. But there was a brave person.	OK
+146	If you go east across the sea, all the way, Ausland is there, but it is said to be a continent of sheer cliffs. That's why landing is impossible, but Grandpa said that villages like Ulba can be landed on.	OK
+147	It is said that rare Purple Pearls can be obtained on the island in the bay of Ausland.	OK
+148	Eh? Something strange! Your ears are long. And isn't the one in the back hot? You're wearing a stuffed animal like that!	OK
+149	Poor thing... I wish a brave person could help him. What did that man do, I wonder...	OK
+150	In the lake beyond the mountain on the other side, there is the town of Eden.	OK

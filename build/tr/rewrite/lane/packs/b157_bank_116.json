@@ -1,0 +1,225 @@
+{
+ "batch_id": "b157_bank_116",
+ "scene": "bank_116",
+ "prev": [
+  {
+   "unit_id": "u_a13f1a6a8ab8",
+   "jp": "ね 聞いたぁ？\\n \\n \\n"
+  },
+  {
+   "unit_id": "u_3b6c37149af7",
+   "jp": "ガスタの村じゃ\\n 邪悪の化け物たちを\\n ブタにしちゃったんだって"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_b86d4097bd94",
+   "jp": "気に入りませんか？\\n また 気が向いたら 来てください\\n 半額にさせて いただきますよ"
+  },
+  {
+   "unit_id": "u_f06b2f557d7b",
+   "jp": "勇者の剣（ゆうしゃのけん）\\n装備すると 攻撃力が\\n[18][13]ポイントあがる"
+  }
+ ],
+ "names": "アメリランド = Amerirand; オンアダ = Onada; 竜のツメ = Dragon Claw (short: DrgnClaw); 勇者の剣 = Hero's Sword (short: HeroSW); 元気のコケ = Vigor Moss (short: Vigor); カヤバシー = Kayabashi; ガスタ = Gasta; リントン = Linton; ロールック = Rolook",
+ "rows": [
+  {
+   "unit_id": "u_7b2ad5c91536",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=80;lines<=6",
+   "jp": "東にある{1A}リントンの町は\\n{1A}全滅しちゃったそうよ\\n{1A}かわいそうに…\\n{1E}リントンの町から南にある\\n{1A}ガスタの村は\\n{1A}だいじょぶだったのかしら…？",
+   "jp_show": "東にある リントンの町は\\n 全滅しちゃったそうよ\\n かわいそうに…\\n{1E}リントンの町から南にある\\n ガスタの村は\\n だいじょぶだったのかしら…？",
+   "legacy_len": 131
+  },
+  {
+   "unit_id": "u_33d8d864be81",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=81;lines<=6",
+   "jp": "アメリランドの\\n{1A}ロールックの町には\\n{1A}洗い物屋が{1A}あるんだってな\\n{1E}汚れた{1A}落し物でも\\n{1A}洗ってみりゃ\\n{1A}案外{1A}高い物も{1A}あるのかもな{1B}",
+   "jp_show": "アメリランドの\\n ロールックの町には\\n 洗い物屋が あるんだってな\\n{1E}汚れた 落し物でも\\n 洗ってみりゃ\\n 案外 高い物も あるのかもな",
+   "legacy_len": 120
+  },
+  {
+   "unit_id": "u_f3b8880c62e5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=79;lines<=6",
+   "jp": "リントンの町の\\n{1A}カヤバシーという人は\\n{1A}地下室に居て{1A}難を逃れたってね\\n{1E}おいらも\\n{1A}やっぱし{1A}地下室を\\n{1A}作ろうかなぁ…{1A}うーん",
+   "jp_show": "リントンの町の\\n カヤバシーという人は\\n 地下室に居て 難を逃れたってね\\n{1E}おいらも\\n やっぱし 地下室を\\n 作ろうかなぁ… うーん",
+   "legacy_len": 122
+  },
+  {
+   "unit_id": "u_784fb2fee34f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=85;lines<=6",
+   "jp": "いざという時\\n{1A}隠れられるように\\n{1A}地下室でも{1A}作ろうかなあ？\\n{1E}前に{1A}リントンの町じゃ\\n{1A}地下室を{1A}作ってるって\\n{1A}聞いたことが{1A}あるけどな、",
+   "jp_show": "いざという時\\n 隠れられるように\\n 地下室でも 作ろうかなあ？\\n{1E}前に リントンの町じゃ\\n 地下室を 作ってるって\\n 聞いたことが あるけどな、",
+   "legacy_len": 126
+  },
+  {
+   "unit_id": "u_623afc95883c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=95;lines<=1",
+   "jp": "いやー{1A}よかった\\n{1A}おれは{1A}うれしいんだ{1B}\\n{1A}\\n{1E}最近は\\n{1A}村のみんなの顔が\\n{1A}明るくなってね\\n{1E}邪悪の者らに\\n{1A}負けちゃいけないって\\n{1A}そう思う者も{1A}増えてきたよ{1B}",
+   "jp_show": "いやー よかった\\n おれは うれしいんだ \\n \\n{1E}最近は\\n 村のみんなの顔が\\n 明るくなってね\\n{1E}邪悪の者らに\\n 負けちゃいけないって\\n そう思う者も 増えてきたよ",
+   "legacy_len": 131
+  },
+  {
+   "unit_id": "u_6bd6cc092c7e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=104;lines<=1",
+   "jp": "おれは{1A}恐しいよ{1B}\\n{1A}\\n{1A}\\n{1E}みんなの心が\\n{1A}どんどん{1A}すさんでいくようだ\\n{1A}やさしさも{1A}思いやりも無く…\\n{1E}まるで{1A}愛のかけらさえも\\n{1A}なくしちまったような\\n{1A}そんな者が{1A}増えてきているんだ",
+   "jp_show": "おれは 恐しいよ \\n \\n \\n{1E}みんなの心が\\n どんどん すさんでいくようだ\\n やさしさも 思いやりも無く…\\n{1E}まるで 愛のかけらさえも\\n なくしちまったような\\n そんな者が 増えてきているんだ",
+   "legacy_len": 177
+  },
+  {
+   "unit_id": "u_11d8192c706b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=7",
+   "jp": "チよゲ{1A}ざジぁ",
+   "jp_show": "チよゲ ざジぁ",
+   "legacy_len": 6
+  },
+  {
+   "unit_id": "u_b93d1fb81e1f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=49",
+   "jp": "竜のツメ（りゅうのつめ）\\n戦闘中使うと{1A}すこしの間だけ\\nすばやさが{1A}·12·倍にあがる",
+   "jp_show": "竜のツメ（りゅうのつめ）\\n戦闘中使うと すこしの間だけ\\nすばやさが [12]倍にあがる",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_b206d2562677",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "あなたには{1A}感謝してます\\n{1A}お礼に{1A}品物をおひとつ\\n{1A}半額で{1A}さしあげましょう{1B}",
+   "jp_show": "あなたには 感謝してます\\n お礼に 品物をおひとつ\\n 半額で さしあげましょう",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_9634b6185aa8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=1",
+   "jp": "さあ{1A}どれでも{1A}ひとつ\\n{1A}お選びください{1B}\\n{1A}",
+   "jp_show": "さあ どれでも ひとつ\\n お選びください \\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_09a41613a4b2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=174;lines<=1",
+   "jp": "はい{1A}いらっしゃい{1B}\\n{1A}うちは{1A}武器屋だよ\\n{1A}\\n{1E}おおーっ{1B}{1A}あ{1A}あなたは{1B}\\n{1A}\\n{1A}\\n{1E}私ですよ{1B}\\n{1A}ロールックの町で{1A}困っていた時\\n{1A}元気のコケを{1A}買ってもらった…\\n{1E}思い出して{1A}いただけましたか？\\n{1A}その節は{1A}助かりました\\n{1A}こうして{1A}家に帰ってこれました\\n{1E}そうだ{1B}\\n{1A}なにか{1A}お礼を\\n{1A}させて{1A}ください{1B}",
+   "jp_show": "はい いらっしゃい \\n うちは 武器屋だよ\\n \\n{1E}おおーっ あ あなたは \\n \\n \\n{1E}私ですよ \\n ロールックの町で 困っていた時\\n 元気のコケを 買ってもらった…\\n{1E}思い出して いただけましたか？\\n その節は 助かりました\\n こうして 家に帰ってこれました\\n{1E}そうだ \\n なにか お礼を\\n させて ください",
+   "legacy_len": 275
+  },
+  {
+   "unit_id": "u_8460de89d2fb",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=1",
+   "jp": "店の品物を{1A}半額にしましょう\\n{1A}さあ{1A}どれでも\\n{1A}ひとつ{1A}お選びください{1B}",
+   "jp_show": "店の品物を 半額にしましょう\\n さあ どれでも\\n ひとつ お選びください",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_e6f68e3d9bc8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=192;lines<=1",
+   "jp": "はい{1A}いらっしゃい{1B}\\n{1A}うちは{1A}武器屋だよ\\n{1A}\\n{1E}お客さんも{1A}旅人だね？\\n{1A}私も{1A}旅では\\n{1A}ひどい目に{1A}会いましたよ\\n{1E}オンアダという奴に\\n{1A}旅のお金を{1A}だまし取られてね\\n{1A}誰も{1A}助けては{1A}くれないし…\\n{1E}ま{1A}こんな世の中じゃ\\n{1A}他人に{1A}かまっちゃ\\n{1A}いられん{1A}でしょうけどね\\n{1E}つい{1A}この前\\n{1A}やっとのことで\\n{1A}こうして{1A}帰れたんですよ",
+   "jp_show": "はい いらっしゃい \\n うちは 武器屋だよ\\n \\n{1E}お客さんも 旅人だね？\\n 私も 旅では\\n ひどい目に 会いましたよ\\n{1E}オンアダという奴に\\n 旅のお金を だまし取られてね\\n 誰も 助けては くれないし…\\n{1E}ま こんな世の中じゃ\\n 他人に かまっちゃ\\n いられん でしょうけどね\\n{1E}つい この前\\n やっとのことで\\n こうして 帰れたんですよ",
+   "legacy_len": 291
+  },
+  {
+   "unit_id": "u_27fff137e747",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=36;lines<=3",
+   "jp": "あ{1A}すいませんね\\n{1A}長話{1A}しちゃって{1B}\\n{1A}どんな{1A}ご用でしょうか？",
+   "jp_show": "あ すいませんね\\n 長話 しちゃって \\n どんな ご用でしょうか？",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_3aae14e26c76",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=1",
+   "jp": "＠·10·ですね？\\n{1A}では{1A}半額で\\n{1A}＠·11·ゴールドです{1B}",
+   "jp_show": "@[10]ですね？\\n では 半額で\\n @[11]ゴールドです",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_122d77cfb020",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=3",
+   "jp": "どなたがこれを\\n{1A}お持ちになりますか？\\n{1A}",
+   "jp_show": "どなたがこれを\\n お持ちになりますか？\\n",
+   "legacy_len": 20
+  },
+  {
+   "unit_id": "u_817b0ce261d0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=41;lines<=1",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}これからの旅も\\n{1A}気をつけて{1A}いらしてください{1B}",
+   "jp_show": "ありがとう ございました \\n これからの旅も\\n 気をつけて いらしてください",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_ffc8cf126543",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=83;lines<=6",
+   "jp": "せっかく{1A}選んでいただいたのに\\n{1A}それ以上{1A}持てないようですね\\n{1A}\\n{1E}何か{1A}捨てるか{1A}売ってから\\n{1A}いらしては{1A}どうですか？\\n{1A}半額に{1A}いたしますよ",
+   "jp_show": "せっかく 選んでいただいたのに\\n それ以上 持てないようですね\\n \\n{1E}何か 捨てるか 売ってから\\n いらしては どうですか？\\n 半額に いたしますよ",
+   "legacy_len": 130
+  },
+  {
+   "unit_id": "u_145a3faaf02b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=24;lines<=3",
+   "jp": "うーん…\\n{1A}お金が{1A}足りないようですね\\n{1A}",
+   "jp_show": "うーん…\\n お金が 足りないようですね\\n",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_9ad31e66551e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "半額以下では{1A}ちょっと…\\n{1A}私も{1A}生活が\\n{1A}かかってい",
+   "jp_show": "半額以下では ちょっと…\\n 私も 生活が\\n かかってい",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_0ae1670cb0a3",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=5",
+   "jp": "ますもので",
+   "jp_show": "ますもので",
+   "legacy_len": 5
+  },
+  {
+   "unit_id": "u_ee7063a2f3fd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "どうでしょう\\n{1A}また{1A}お金を持って{1A}来られては？\\n{1A}半額にさせて{1A}いただきますよ",
+   "jp_show": "どうでしょう\\n また お金を持って 来られては？\\n 半額にさせて いただきますよ",
+   "legacy_len": 70
+  }
+ ]
+}

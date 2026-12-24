@@ -1,0 +1,69 @@
+{
+ "batch_id": "r046_b046_bank_035",
+ "names": "邪王エロー = Ero; 邪帝ギール = Gheel; ギャダ = Gyada; 進化のコケ = Evolution Moss (short: EvoMoss); 石像 = Stone Idol (short: Idol); エーデン = Eden; カバチ = Kabachi; 邪帝 = Evil Emperor; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_3174751e6f7e",
+   "class": "dialogue",
+   "jp": "エーデンの町で{1A}聞いた話だけど\\n{1A}進化のコケなる物が{1A}あってな\\n{1A}光に当たると{1A}よく光るそうだ\\n{1E}だが{1A}ギャダなる化け物に\\n{1A}石像を奪われ{1A}光が失せてはな…\\n{1A}ああ{1A}英雄は現れんのだろうか",
+   "jp_show": "エーデンの町で 聞いた話だけど\\n 進化のコケなる物が あってな\\n 光に当たると よく光るそうだ\\n{1E}だが ギャダなる化け物に\\n 石像を奪われ 光が失せてはな…\\n ああ 英雄は現れんのだろうか",
+   "en": "In Eden I heard of Evolution Moss,\\n which shines bright in light.\\n{1E}But Gyada stole the Stone Idol\\n and the light went out...\\n Ah, will a hero ever appear?"
+  },
+  {
+   "unit_id": "u_ac5917348557",
+   "class": "dialogue",
+   "jp": "ずっと西へいくと\\n{1A}カバチの村が{1A}あるのよ{1B}\\n{1A}占い師が{1A}住んでるんですって{1B}",
+   "jp_show": "ずっと西へいくと\\n カバチの村が あるのよ \\n 占い師が 住んでるんですって",
+   "en": "Keep going west and you'll\\n reach Kabachi Village.\\n A fortune-teller lives there, they say."
+  },
+  {
+   "unit_id": "u_be0a3c537b45",
+   "class": "dialogue",
+   "jp": "邪帝ギールには{1A}·15·人の邪王と\\n{1A}色々な魔法を使う部下がいるとか\\n{1A}気をつけて{1A}旅をすることですぞ",
+   "jp_show": "邪帝ギールには [15]人の邪王と\\n 色々な魔法を使う部下がいるとか\\n 気をつけて 旅をすることですぞ",
+   "en": "Evil Emperor Gheel has [15] Evil Kings\\n and underlings using many spells.\\n Take care as you travel."
+  },
+  {
+   "unit_id": "u_df688af957d7",
+   "class": "dialogue",
+   "jp": "石像を盗んだのは\\n{1A}邪帝エローの部下で\\n{1A}ギャダという{1A}怪物らしいぞ{1B}\\n{1E}その{1A}ギャダという奴は\\n{1A}電撃の魔法を使うとか……\\n{1A}邪悪の軍団は{1A}恐しいな",
+   "jp_show": "石像を盗んだのは\\n 邪帝エローの部下で\\n ギャダという 怪物らしいぞ \\n{1E}その ギャダという奴は\\n 電撃の魔法を使うとか……\\n 邪悪の軍団は 恐しいな",
+   "en": "A monster named Gyada stole\\n the Stone Idol; he serves\\n Evil Emperor Ero.\\n{1E}They say Gyada uses\\n lightning magic...\\n The evil army is terrifying."
+  },
+  {
+   "unit_id": "u_b2563a3beac0",
+   "class": "record",
+   "jp": "わーい{1B}{1A}うれしいよー{1B}\\n{1A}恐い夢を{1A}見なくなったんだよー",
+   "jp_show": "わーい うれしいよー \\n 恐い夢を 見なくなったんだよー",
+   "en": "Yay! I'm so glad!\\n No scary dreams anymore!"
+  },
+  {
+   "unit_id": "u_b8377c504aaf",
+   "class": "dialogue",
+   "jp": "わーん{1B}{1A}こわかったよー{1B}\\n{1A}コマ要塞に邪王がいて\\n{1A}にらんでる夢を{1A}見たんだよー{1B}",
+   "jp_show": "わーん こわかったよー \\n コマ要塞に邪王がいて\\n にらんでる夢を 見たんだよー",
+   "en": "Waaah, so scary!\\nI dreamt the Evil King glared at me\\nin Koma Fortress!"
+  },
+  {
+   "unit_id": "u_252485e2b406",
+   "class": "dialogue",
+   "jp": "わーん{1B}{1A}恐かったよー{1B}\\n{1A}石像を持った怪物が{1A}洞くつで\\n{1A}笑ってる夢を{1A}見たんだよぉー{1B}",
+   "jp_show": "わーん 恐かったよー \\n 石像を持った怪物が 洞くつで\\n 笑ってる夢を 見たんだよぉー",
+   "en": "Waaah! So scary!\\n I dreamed a monster with the Stone Idol\\n laughing in a cave!"
+  },
+  {
+   "unit_id": "u_f1901a3c89df",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}モンビット族の大神官様{1B}\\n{1A}全世界の人々が{1A}あなたの力を\\n{1A}まち望んでおります{1B}",
+   "jp_show": "おお モンビット族の大神官様 \\n 全世界の人々が あなたの力を\\n まち望んでおります",
+   "en": "Oh, Great Priest of the Monbit!\\n All the people of the world\\n await your power."
+  },
+  {
+   "unit_id": "u_b03d6c8652d7",
+   "class": "dialogue",
+   "jp": "俺は{1A}こう思うんだ\\n{1A}邪王エローが{1A}なぜ{1A}石像を盗み\\n{1A}光を奪ったのかってことをさ{1B}\\n{1E}邪王エローは{1A}きっと\\n{1A}光が{1A}苦手なんだからだと思うな\\n{1A}あいつの弱点は{1A}光だよ{1A}たぶん",
+   "jp_show": "俺は こう思うんだ\\n 邪王エローが なぜ 石像を盗み\\n 光を奪ったのかってことをさ \\n{1E}邪王エローは きっと\\n 光が 苦手なんだからだと思うな\\n あいつの弱点は 光だよ たぶん",
+   "en": "Here's what I think:\\n why did Evil King Ero steal the Stone Idol\\n and take the light?\\n{1E}I bet Evil King Ero\\n just can't stand light.\\n His weakness is light, I'd say."
+  }
+ ]
+}

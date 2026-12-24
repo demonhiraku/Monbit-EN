@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw234_b136_bank_107",
+ "fingerprint": "213bc729c372cc9d",
+ "units": {
+  "u_9cd986685dc1": {
+   "old": "They say there's a peaceful town on some island in this world, with no evil one.",
+   "new": "They say on some island in this world is a peaceful town with no evil one.",
+   "round": 1
+  },
+  "u_1e50e9774e7b": {
+   "old": "There's a tunnel linking the seas between Amerirand and Ausland, you know.",
+   "new": "There's a tunnel joining the seas between Amerirand and Ausland.",
+   "round": 1
+  },
+  "u_5976c53c00c2": {
+   "old": "They say there's a tool called Ice Bomber\\nthat shatters ice to pieces, I hear.",
+   "new": "They say a tool called Ice Bomber\\nshatters ice to pieces, I hear.",
+   "round": 1
+  },
+  "u_11b851a1b49c": {
+   "old": "Go around to the east of Ausland and you'll find Utal's village.\\nHe lives in a pumpkin house.",
+   "new": "East of Ausland lies Utal's village.\\nHe lives in a pumpkin house.",
+   "round": 1
+  },
+  "u_f8bc06d47926": {
+   "old": "The floating continent had a Bell of Peace.\\nWhen it rang out, it proved this world was at peace.\\n{1E}But since the Evil Emperor Gheel appeared,\\nthe Bell of Peace has fallen completely silent.",
+   "new": "The floating continent had a Bell of Peace.\\nWhen it rang out, it proved this world was at peace.\\n{1E}But since the Evil Emperor Gheel appeared,\\nthe Bell of Peace has fallen totally silent.",
+   "round": 1
+  },
+  "u_7a16eeeccd0d": {
+   "old": "Well? Did you see the floating continent?\\nIt floats in the sky over the sea to the southwest.",
+   "new": "Well? Did you see the floating continent?\\nIt's in the sky over the southwest sea.",
+   "round": 2
+  },
+  "u_8b66ada99944": {
+   "old": "Welcome to Ulba's village.\\nWe've got a telescope here,\\nyou know!",
+   "new": "Welcome to Ulba's village.\\nA telescope's here,\\nyou know!",
+   "round": 2
+  },
+  "u_122c2027c91e": {
+   "old": "The more its master, the Great Priest, acts with love, the stronger an ally the dragon becomes, right?",
+   "new": "The more its master, Great Priest, loves the dragon,\\nthe stronger an ally it is, right?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

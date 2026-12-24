@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw225_b130_bank_104",
+ "fingerprint": "4c9215eed80872f9",
+ "units": {
+  "u_453f4c2f6e00": {
+   "old": "In the western inlet of Amerirand,\\n there is Trek Village.\\n{1E}I hear that there lives a master named Daokan\\n who wields Ice Bomber with skill.",
+   "new": "In Amerirand's western inlet\\n lies Trek Village.\\n{1E}I hear a master named Daokan lives there,\\n skilled with Ice Bomber.",
+   "round": 1
+  },
+  "u_a330c46dbedf": {
+   "old": "Anything else\\nyou'd like to buy?\\n",
+   "new": "Anything else\\nto buy?\\n",
+   "round": 1
+  },
+  "u_833e99901af9": {
+   "old": "Because of the mountains of ice,\\n we can't get to Tara Village\\n in the north anymore...\\n{1E}Just where should we go\\n to get into the interior of Amerirand, I wonder?",
+   "new": "Ice mountains have blocked our way\\n to Tara Village in the north...\\n{1E}Where should we enter\\n Amerirand's interior, I wonder?",
+   "round": 2
+  },
+  "u_369c5639ee52": {
+   "old": "That until recently this was a frigid continent\\n surrounded by mountains of ice...\\n It's hard to believe.",
+   "new": "Not long ago this was a frigid land\\n ringed by ice peaks...\\n It's unreal.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw117_b070_bank_054",
+ "source_batch": "b070_bank_054",
+ "scene": "bank_054",
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; トモホン = Tomohon; ゴラン = Golan; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "5e17b1efc3295747",
+ "rows": [
+  {
+   "unit_id": "u_059facc77cbf",
+   "class": "dialogue",
+   "jp": "せっかく{1A}みんなで\\n{1A}橋をかけても{1A}そのたんびに\\n{1A}化け物が来て{1A}橋を壊しよる\\n{1E}よーし{1A}みんな{1B}\\n{1A}めげずにもう一度\\n{1A}村のために{1A}橋をかけよーぜ{1B}",
+   "jp_show": "せっかく みんなで\\n 橋をかけても そのたんびに\\n 化け物が来て 橋を壊しよる\\n{1E}よーし みんな \\n めげずにもう一度\\n 村のために 橋をかけよーぜ",
+   "old_en": "We all build a bridge,\\n and every time\\n the monster comes and breaks it.\\n{1E}All right, everyone,\\n don't give up! Let's build\\n the bridge for the village again!",
+   "constraints": "max_slot=85;lines<=6",
+   "fit": {
+    "src": "85",
+    "enc_bytes": "103",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "7",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=85;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_1f334aeda54d",
+   "class": "dialogue",
+   "jp": "ブヒ{1A}ブヒヒッ\\n{1A}何度{1A}橋をかけたって\\n{1A}俺様が{1A}ぶっこわしてやるぜ{1B}",
+   "jp_show": "ブヒ ブヒヒッ\\n 何度 橋をかけたって\\n 俺様が ぶっこわしてやるぜ",
+   "old_en": "Oink, oink-oink!\\n No matter how many bridges you build,\\n I'll smash 'em to bits!",
+   "constraints": "max_slot=40;lines<=1",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "55",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fcd853b546b9",
+   "class": "dialogue",
+   "jp": "ブヒヒッ{1A}なんだ？{1A}そりゃ…\\n{1A}とかげだか{1A}カエルだか\\n{1A}変なもん{1A}連れてやがるな{1B}",
+   "jp_show": "ブヒヒッ なんだ？ そりゃ…\\n とかげだか カエルだか\\n 変なもん 連れてやがるな",
+   "old_en": "Oink-oink, what's this? That's...\\n a lizard or a frog or something.\\n You're hauling around some weird thing.",
+   "constraints": "max_slot=45;lines<=1",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "71",
+    "overflow_bytes": "26",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=45;jp_lines=1"
+   }
+  }
+ ]
+}

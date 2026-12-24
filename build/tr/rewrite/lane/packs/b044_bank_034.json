@@ -1,0 +1,108 @@
+{
+ "batch_id": "b044_bank_034",
+ "scene": "bank_034",
+ "prev": [
+  {
+   "unit_id": "u_4c14780f6c8d",
+   "jp": "どれを\\n あずかりましょうか？"
+  },
+  {
+   "unit_id": "u_1a9c946ebd00",
+   "jp": "@[10]ですか\\n それは ちょっと\\n あずかれないですね"
+  }
+ ],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_9f5f9db38fea",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=3",
+   "jp": "＠·10·ですね{1B}\\n{1A}それで{1A}いいですか？\\n{1A}",
+   "jp_show": "@[10]ですね \\n それで いいですか？\\n",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_29288ec2edf3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=4",
+   "jp": "引きだす時に{1A}あずかり代として\\n{1A}·11··10·ゴールド{1A}いただきますが\\n{1A}いいですか？\\n{1A}",
+   "jp_show": "引きだす時に あずかり代として\\n [11][10]ゴールド いただきますが\\n いいですか？\\n",
+   "legacy_len": 64
+  },
+  {
+   "unit_id": "u_13a15665fa53",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "すいませんが{1A}蔵がいっぱいで\\n{1A}あずかれません{1B}\\n{1A}また{1A}ご利用ください{1B}",
+   "jp_show": "すいませんが 蔵がいっぱいで\\n あずかれません \\n また ご利用ください",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_c4e0332af78f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "うっ{1B}{1A}お客さん\\n{1A}悪いけど{1A}それは{1A}ちょっと…\\n{1A}また{1A}ご利用ください{1B}",
+   "jp_show": "うっ お客さん\\n 悪いけど それは ちょっと…\\n また ご利用ください",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_b952374b5fc2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=16;lines<=2",
+   "jp": "どれを\\n{1A}お返ししましょうか？",
+   "jp_show": "どれを\\n お返ししましょうか？",
+   "legacy_len": 16
+  },
+  {
+   "unit_id": "u_25e80dd2849d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=16;lines<=2",
+   "jp": "どなたがこれを\\n{1A}持つのかね？",
+   "jp_show": "どなたがこれを\\n 持つのかね？",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_5767a919835f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=2",
+   "jp": "＠·11·さんは持ち物が\\n{1A}いっぱいですね{1B}",
+   "jp_show": "@[11]さんは持ち物が\\n いっぱいですね",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_5a4602a5a349",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=1",
+   "jp": "では{1A}どうぞ{1B}{1A}あずかり代を\\n{1A}＠·12·ゴールドいただきました{1B}",
+   "jp_show": "では どうぞ あずかり代を\\n @[12]ゴールドいただきました",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_8af7e70737a3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=1",
+   "jp": "お客さん{1A}お金がたりない\\n{1A}ようですね{1B}",
+   "jp_show": "お客さん お金がたりない\\n ようですね",
+   "legacy_len": 33
+  },
+  {
+   "unit_id": "u_4bd6001e2986",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=17;lines<=1",
+   "jp": "あずかり屋さんて{1A}便利よね{1B}",
+   "jp_show": "あずかり屋さんて 便利よね",
+   "legacy_len": 21
+  }
+ ]
+}

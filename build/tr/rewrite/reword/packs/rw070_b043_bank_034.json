@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw070_b043_bank_034",
+ "source_batch": "b043_bank_034",
+ "scene": "bank_034",
+ "names": "銅の剣 = Copper Sword (short: CopSW); ハンマー = Hammer; フープの輪 = Hoop Ring; 皮の盾 = Leather Shield (short: HideSH); 石の斧 = Stone Axe (short: StneAX)",
+ "fingerprint": "2b4998f09803eede",
+ "rows": [
+  {
+   "unit_id": "u_be7abfef139f",
+   "class": "dialogue",
+   "jp": "お客さん{1A}そんなに\\n{1A}お金がありませんよ{1B}",
+   "jp_show": "お客さん そんなに\\n お金がありませんよ",
+   "old_en": "Customer, you don't have\\n that much money.",
+   "constraints": "max_slot=23;lines<=1",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "26",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4c14780f6c8d",
+   "class": "dialogue",
+   "jp": "どれを\\n{1A}あずかりましょうか？",
+   "jp_show": "どれを\\n あずかりましょうか？",
+   "old_en": "Which one\\n shall we store for you?",
+   "constraints": "max_slot=15;lines<=2",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "20",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_1a9c946ebd00",
+   "class": "dialogue",
+   "jp": "＠·10·ですか\\n{1A}それは{1A}ちょっと\\n{1A}あずかれないですね",
+   "jp_show": "@[10]ですか\\n それは ちょっと\\n あずかれないですね",
+   "old_en": "@[10], you say?\\n I'm afraid we\\n can't store that.",
+   "constraints": "max_slot=27;lines<=3",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "32",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=3"
+   }
+  }
+ ]
+}

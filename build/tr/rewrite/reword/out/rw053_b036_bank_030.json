@@ -1,0 +1,49 @@
+{
+ "batch_id": "rw053_b036_bank_030",
+ "fingerprint": "eb747e3e0b5b60aa",
+ "units": {
+  "u_8524840b217f": {
+   "old": "Trip Knife\\nWhen equipped, raises attack power\\nby [17] points.",
+   "new": "Trip Knife\\nEquipping it raises attack power\\nby [17] points.",
+   "round": 1
+  },
+  "u_b1577dfd927b": {
+   "old": "Want to see the others too?\\n",
+   "new": "Want to see the rest too?\\n",
+   "round": 1
+  },
+  "u_bd1d4e4eb803": {
+   "old": "Oh! Besides the Great Priest @M, there was another of the Monbit people...",
+   "new": "Oh! Besides Great Priest @M, there was another Monbit here...",
+   "round": 1
+  },
+  "u_abdc5d7b13af": {
+   "old": "Oh, I've been waiting for you! I just heard a terrible story from this traveler here.",
+   "new": "Oh, I've waited! I just heard a terrible tale from this traveler.",
+   "round": 1
+  },
+  "u_2f27a5851731": {
+   "old": "Traveler's Clothes\\nWhen equipped, raises defense power\\nby [16] points.",
+   "new": "Traveler's Clothes\\nWearing it adds [16] points\\nto defense power.",
+   "round": 2
+  },
+  "u_084a9edb3615": {
+   "old": "Great Priest @M of the Monbit\\nAll the people of the world now\\nhave no one to rely on but you.\\n{1E}Strike down the [15] Evil Kings\\nand be sure to stop the ambitions\\nof Evil Emperor Gheel.",
+   "new": "Monbit Great Priest @M\\nThe whole world now has\\nno one to lean on but you.\\n{1E}Beat the [15] Evil Kings\\nand surely stop Evil Emperor\\nGheel's ambitions.",
+   "round": 2
+  },
+  "u_f6f0b02367e5": {
+   "old": "The enemy of the Monbit people, no, of all the world's people: Evil Emperor Gheel. Be sure to defeat him.",
+   "new": "Foe of the Monbit, no, of all the world: Evil Emperor Gheel. Be sure to defeat him.",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_ba3ccdf65863": {
+   "old": "As you know, Evil Emperor Gheel and the [15] Evil Kings stole the world's peace, and the people",
+   "draft": "You know, Gheel and [15] Evil Kings took world peace from the people",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

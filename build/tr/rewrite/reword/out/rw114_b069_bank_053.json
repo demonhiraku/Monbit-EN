@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw114_b069_bank_053",
+ "fingerprint": "e3e25e5d6ee48c9d",
+ "units": {
+  "u_51dd7e7fff40": {
+   "old": "North of the Karialand continent, they say there's a land of pure water called Sealand.",
+   "new": "North of Karialand continent, they say, is a land of pure water called Sealand.",
+   "round": 1
+  },
+  "u_5a23611922a0": {
+   "old": "Did you know? The story that the Monbit Great Priest has gone on a journey...",
+   "new": "Did you know? They say the Monbit Great Priest has gone on a journey...",
+   "round": 1
+  },
+  "u_9ff2ed2c46a0": {
+   "old": "Hey, did you hear? They say the Monbits aren't wiped out yet!",
+   "new": "Hey, did you hear? They say the Monbits aren't gone yet!",
+   "round": 1
+  },
+  "u_275d22d792a3": {
+   "old": "Oh, @M! You came at just the right time. The lava-hardening powder is ready!",
+   "new": "Oh, @M! You came at a good time. The lava-hardening powder is ready!",
+   "round": 2
+  },
+  "u_854fb4d62a3f": {
+   "old": "Toby told me! You're the Great Priest, right, big brother? Wow, so amazing, so cool!",
+   "new": "Toby told me you're the Great Priest,\\nright, big bro?\\nWow, great, cool!",
+   "round": 2
+  },
+  "u_99effbf820d9": {
+   "old": "Uhon, have you been to Kabaro village? It's famous for its hot springs, they say. Uhon, hmm, hot springs really are...",
+   "new": "Uhon, been to Kabaro village?\\n Hot springs famous, I hear\\n Uhon, ah, hot springs sure...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

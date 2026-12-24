@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw328_b188_bank_148",
+ "source_batch": "b188_bank_148",
+ "scene": "bank_148",
+ "names": "モンビット族 = Monbit",
+ "fingerprint": "8cb1401224bb5b42",
+ "rows": [
+  {
+   "unit_id": "u_00f53f9f2fd1",
+   "class": "markerless-plain",
+   "jp": "モンビット族の\\n平和の神の{1A}神殿が\\n現われた",
+   "jp_show": "モンビット族の\\n平和の神の 神殿が\\n現われた",
+   "old_en": "The Monbit temple of the god of peace appeared.",
+   "constraints": "max_slot=30",
+   "fit": {
+    "src": "30",
+    "enc_bytes": "31",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=30"
+   }
+  },
+  {
+   "unit_id": "u_cc13d4949670",
+   "class": "markerless-plain",
+   "jp": "神殿より\\n平和の神の声が\\n聞こえてきた{1B}\\n",
+   "jp_show": "神殿より\\n平和の神の声が\\n聞こえてきた \\n",
+   "old_en": "From the temple, the voice of the god of peace rang out.\\n",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "36",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27"
+   }
+  },
+  {
+   "unit_id": "u_b1ef19575290",
+   "class": "markerless-plain",
+   "jp": "家の扉は{1A}閉まっているようだ\\n中にはいることは{1A}できない",
+   "jp_show": "家の扉は 閉まっているようだ\\n中にはいることは できない",
+   "old_en": "The house door seems to be closed.\\nYou can't go inside.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "35",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_f7d3900978db",
+   "class": "markerless-plain",
+   "jp": "なんと\\n＠·11·が\\nはえている",
+   "jp_show": "なんと\\n@[11]が\\nはえている",
+   "old_en": "What?!\\n@[11] is growing!",
+   "constraints": "max_slot=15",
+   "fit": {
+    "src": "15",
+    "enc_bytes": "17",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=15"
+   }
+  },
+  {
+   "unit_id": "u_3b0d352113c0",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\n砂漠に生きる生命の木から\\nやさしい波動を{1A}感じた\\n明日を生きる力が{1A}湧いてきた",
+   "jp_show": "@[10]は\\n念波を使った \\n \\n砂漠に生きる生命の木から\\nやさしい波動を 感じた\\n明日を生きる力が 湧いてきた",
+   "old_en": "@[10] used Psi.\\n \\nFrom the Tree of Life in the desert,\\na gentle wave was felt.\\nPower to live for tomorrow welled up.",
+   "constraints": "max_slot=72",
+   "fit": {
+    "src": "72",
+    "enc_bytes": "74",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=72"
+   }
+  }
+ ]
+}

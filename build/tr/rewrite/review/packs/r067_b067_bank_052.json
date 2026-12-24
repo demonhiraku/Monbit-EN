@@ -1,0 +1,160 @@
+{
+ "batch_id": "r067_b067_bank_052",
+ "names": "カリアランド = Karialand; ユーアランド = Yourland; バーマ = Bama; 邪帝ギール = Gheel; 邪王レッダ = Redda; フープの輪 = Hoop Ring; ミルク = Milk; アルジ = Arji; モッコロ = Mokkoro; コルボク族 = Kolbok; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_045118005075",
+   "class": "dialogue",
+   "jp": "ねえ{1A}おねえちゃん\\n{1A}おねえちゃんって{1A}もてるでしょう\\n{1A}だって{1A}とってもやさしそうだもん",
+   "jp_show": "ねえ おねえちゃん\\n おねえちゃんって もてるでしょう\\n だって とってもやさしそうだもん",
+   "en": "Hey, big sister.\\nYou're popular, right?\\nYou seem so kind, too."
+  },
+  {
+   "unit_id": "u_053e69d8c2af",
+   "class": "dialogue",
+   "jp": "やあ{1A}おにいちゃん{1B}\\n{1A}おにいちゃんに{1A}もらったミルク\\n{1A}とっても{1A}おいしかったよ{1B}",
+   "jp_show": "やあ おにいちゃん \\n おにいちゃんに もらったミルク\\n とっても おいしかったよ",
+   "en": "Hi, big brother.\\nThe Milk you gave me\\nwas so delicious!"
+  },
+  {
+   "unit_id": "u_62c3e68e2d00",
+   "class": "dialogue",
+   "jp": "おにいちゃん{1A}おにいちゃん{1B}\\n{1A}ボクさ{1A}お外でこれ拾ったんだ\\n{1A}何か字が{1A}書いてあるんだけど…\\n{1E}難しくて{1A}わかんないや\\n{1A}手紙みたいなんだけど…\\n{1A}おまじないみたいだし…",
+   "jp_show": "おにいちゃん おにいちゃん \\n ボクさ お外でこれ拾ったんだ\\n 何か字が 書いてあるんだけど…\\n{1E}難しくて わかんないや\\n 手紙みたいなんだけど…\\n おまじないみたいだし…",
+   "en": "Big brother, big brother!\\nI found this outside.\\nThere's writing on it, but...\\n{1E}It's too hard for me.\\nLooks like a letter...\\nand like a Charm..."
+  },
+  {
+   "unit_id": "u_150025be519d",
+   "class": "dialogue",
+   "jp": "おにいちゃん{1A}欲しかったら\\n{1A}ミルクと{1A}取りかえてあげるよ{1B}\\n{1A}",
+   "jp_show": "おにいちゃん 欲しかったら\\n ミルクと 取りかえてあげるよ \\n",
+   "en": "Big brother, want it?\\nI'll swap it for Milk."
+  },
+  {
+   "unit_id": "u_d1a05130f24d",
+   "class": "dialogue",
+   "jp": "はい{1A}じゃこれあげるね{1B}\\n{1A}ボクさ{1A}ミルク{1A}だい好きなんだ",
+   "jp_show": "はい じゃこれあげるね \\n ボクさ ミルク だい好きなんだ",
+   "en": "Okay, here you go.\\nI really love Milk."
+  },
+  {
+   "unit_id": "u_97d8b054891e",
+   "class": "markerless-plain",
+   "jp": "ングングングッ{1A}ぷわーっ",
+   "jp_show": "ングングングッ ぷわーっ",
+   "en": "Glug glug, pwa!"
+  },
+  {
+   "unit_id": "u_bcf778df7947",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n＠·11·を{1A}受けとった",
+   "jp_show": "@[10]は\\n@[11]を 受けとった",
+   "en": "@[10] received @[11]."
+  },
+  {
+   "unit_id": "u_bbde3cdfa24e",
+   "class": "dialogue",
+   "jp": "あーっ{1B}{1A}ズルっこいなー{1B}\\n{1A}おにいちゃん{1A}ミルクを\\n{1A}持ってないじゃないかーっ{1B}",
+   "jp_show": "あーっ ズルっこいなー \\n おにいちゃん ミルクを\\n 持ってないじゃないかーっ",
+   "en": "Aah! No fair!\\nBig brother, you don't\\nhave any Milk!"
+  },
+  {
+   "unit_id": "u_5d97eccc1a0a",
+   "class": "dialogue",
+   "jp": "ミルクを{1A}持ってきてくれたら\\n{1A}いつでも{1A}取りかえてあげるよ{1B}\\n{1A}ボクさ{1A}ミルク{1A}だい好きなんだ",
+   "jp_show": "ミルクを 持ってきてくれたら\\n いつでも 取りかえてあげるよ \\n ボクさ ミルク だい好きなんだ",
+   "en": "Bring me Milk and I'll trade\\nanytime. I really love Milk."
+  },
+  {
+   "unit_id": "u_780911016a2d",
+   "class": "dialogue",
+   "jp": "ちぇっ{1A}残念だなーっ\\n{1A}ボクさ{1A}ミルク{1A}だい好きなのに…",
+   "jp_show": "ちぇっ 残念だなーっ\\n ボクさ ミルク だい好きなのに…",
+   "en": "Cheh, too bad.\\nAnd I love milk so much..."
+  },
+  {
+   "unit_id": "u_391724f644be",
+   "class": "dialogue",
+   "jp": "あの邪帝ギールを\\n{1A}倒さないことには\\n{1A}とても{1A}平和は望めねえや{1B}",
+   "jp_show": "あの邪帝ギールを\\n 倒さないことには\\n とても 平和は望めねえや",
+   "en": "Unless we defeat Evil Emperor Gheel,\\npeace is hopeless."
+  },
+  {
+   "unit_id": "u_63133b0f8898",
+   "class": "dialogue",
+   "jp": "旅の人かい？{1A}見たかい\\n{1A}このカリアランドのありさまを{1B}\\n{1A}ひでえもんだろが…\\n{1E}あの邪帝ギールの部下\\n{1A}邪王レッダって奴が{1A}やって来て\\n{1A}こんな風にしちまったのさ{1B}",
+   "jp_show": "旅の人かい？ 見たかい\\n このカリアランドのありさまを \\n ひでえもんだろが…\\n{1E}あの邪帝ギールの部下\\n 邪王レッダって奴が やって来て\\n こんな風にしちまったのさ",
+   "en": "A traveler? Have you seen\\nwhat Karialand has come to?\\nIt's awful...\\n{1E}Evil King Redda, a servant\\nof Evil Emperor Gheel, came\\nand did all this."
+  },
+  {
+   "unit_id": "u_a8f3e08b976a",
+   "class": "dialogue",
+   "jp": "アルジの村に{1A}ようこそ{1A}旅の人{1B}\\n{1A}ここは{1A}コルボク族の住む村よ{1B}\\n{1A}",
+   "jp_show": "アルジの村に ようこそ 旅の人 \\n ここは コルボク族の住む村よ \\n",
+   "en": "Welcome to Arji Village, traveler.\\nThis is the Kolbok village."
+  },
+  {
+   "unit_id": "u_6873c2e018bc",
+   "class": "dialogue",
+   "jp": "フープの輪を{1A}知ってるかい？\\n{1A}それを使うと{1A}行ったことのある\\n{1A}町や村へ{1A}一瞬で帰れるぞ{1B}",
+   "jp_show": "フープの輪を 知ってるかい？\\n それを使うと 行ったことのある\\n 町や村へ 一瞬で帰れるぞ",
+   "en": "Know the Hoop Ring? Use it to\\nzip back to any town or\\nvillage you've visited."
+  },
+  {
+   "unit_id": "u_5ac263bd4704",
+   "class": "dialogue",
+   "jp": "暑いのー{1A}暑いのー\\n{1A}火山のおかげで\\n{1A}暑くて{1A}かなわんよ{1B}{1A}のう",
+   "jp_show": "暑いのー 暑いのー\\n 火山のおかげで\\n 暑くて かなわんよ のう",
+   "en": "Hot, so hot.\\nThe volcano makes it\\nunbearable, eh."
+  },
+  {
+   "unit_id": "u_96ec366253c1",
+   "class": "dialogue",
+   "jp": "北にある遺跡では{1A}その昔\\n{1A}モンビット族が{1A}人々のために\\n{1A}お薬を{1A}つくってたんですって",
+   "jp_show": "北にある遺跡では その昔\\n モンビット族が 人々のために\\n お薬を つくってたんですって",
+   "en": "In the northern ruins, the Monbit once\\nmade medicine for the people,\\nthey say."
+  },
+  {
+   "unit_id": "u_37e6dbc74e22",
+   "class": "dialogue",
+   "jp": "モッコロの村なら\\n{1A}北東にあるわ\\n{1A}でも{1A}邪悪の者が…",
+   "jp_show": "モッコロの村なら\\n 北東にあるわ\\n でも 邪悪の者が…",
+   "en": "Mokkoro Village is\\nto the northeast,\\nbut the evil one..."
+  },
+  {
+   "unit_id": "u_b2eecc400c56",
+   "class": "record",
+   "jp": "モッコロの村も\\n{1A}なんとか{1A}やってるらしいな\\n{1A}早く{1A}世界が平和になるといいが…",
+   "jp_show": "モッコロの村も\\n なんとか やってるらしいな\\n 早く 世界が平和になるといいが…",
+   "en": "Mokkoro Village too\\nsomehow copes, it seems.\\nHope for world peace soon."
+  },
+  {
+   "unit_id": "u_f79e053e880a",
+   "class": "dialogue",
+   "jp": "モッコロの村は\\n{1A}バーマという邪悪の者のために\\n{1A}ひどい目に{1A}あってるらしいぞ\\n{1E}バーマは{1A}村長さんを\\n{1A}自分のすむ洞くつへ\\n{1A}連れ去ってしまったらしいんだ\\n{1E}助けてやりたくても\\n{1A}とても{1A}わしらにはなぁ…\\n{1A}",
+   "jp_show": "モッコロの村は\\n バーマという邪悪の者のために\\n ひどい目に あってるらしいぞ\\n{1E}バーマは 村長さんを\\n 自分のすむ洞くつへ\\n 連れ去ってしまったらしいんだ\\n{1E}助けてやりたくても\\n とても わしらにはなぁ…\\n",
+   "en": "Mokkoro Village has suffered\\nbadly from an evil one named Bama.\\n{1E}Bama took the village chief\\nto the cave where he lives.\\n{1E}We'd love to help, but\\nit's beyond us..."
+  },
+  {
+   "unit_id": "u_f1f5e2dd716d",
+   "class": "dialogue",
+   "jp": "邪悪の者達の中には\\n{1A}遠くの方にいて\\n{1A}攻撃をしてくる者も{1A}おるとか\\n{1E}旅をされるなら{1A}遠くの敵に対して\\n{1A}より威力のある{1A}武器も\\n{1A}お持ちになった方が{1A}よろしかろう",
+   "jp_show": "邪悪の者達の中には\\n 遠くの方にいて\\n 攻撃をしてくる者も おるとか\\n{1E}旅をされるなら 遠くの敵に対して\\n より威力のある 武器も\\n お持ちになった方が よろしかろう",
+   "en": "Some evil ones attack\\nfrom far away, they say.\\n{1E}If you travel, you'd best carry\\na weapon with more power\\nagainst distant foes."
+  },
+  {
+   "unit_id": "u_701af3f619b1",
+   "class": "dialogue",
+   "jp": "ユーアランドから{1A}いらしたの？\\n{1A}まあ素敵{1B}{1A}聖なる光の輝ける国と\\n{1A}聞いてますわ{1B}",
+   "jp_show": "ユーアランドから いらしたの？\\n まあ素敵 聖なる光の輝ける国と\\n 聞いてますわ",
+   "en": "From Yourland? How lovely.\\nI hear it's a land of\\nshining holy light."
+  },
+  {
+   "unit_id": "u_ee83da95a9bf",
+   "class": "dialogue",
+   "jp": "北のどうくつにいる\\n{1A}バーマという奴は{1A}人を石に\\n{1A}できるんですって{1B}{1A}恐いわねえ",
+   "jp_show": "北のどうくつにいる\\n バーマという奴は 人を石に\\n できるんですって 恐いわねえ",
+   "en": "Bama in the northern cave\\ncan turn people to stone,\\nthey say. How scary."
+  }
+ ]
+}

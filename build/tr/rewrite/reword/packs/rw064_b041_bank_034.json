@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw064_b041_bank_034",
+ "source_batch": "b041_bank_034",
+ "scene": "bank_034",
+ "names": "ユーアランド = Yourland; 邪王エロー = Ero; 邪帝ギール = Gheel; 光のつゆ草 = Dewgrass; 進化のコケ = Evolution Moss (short: EvoMoss); 石像 = Stone Idol (short: Idol); エーデン = Eden; マール = Marl; トコス = Tokos; モンビット族 = Monbit",
+ "fingerprint": "988cbc06fa9df044",
+ "rows": [
+  {
+   "unit_id": "u_523499f0dd25",
+   "class": "dialogue",
+   "jp": "あのね\\n{1A}ちゃわんをもつのは\\n{1A}ひだりだから{1A}うんと{1A}にしだから\\n{1E}みぎのほうに\\n{1A}しゃべるいしが\\n{1A}いるんだって",
+   "jp_show": "あのね\\n ちゃわんをもつのは\\n ひだりだから うんと にしだから\\n{1E}みぎのほうに\\n しゃべるいしが\\n いるんだって",
+   "old_en": "You know,\\n you hold a bowl in your left hand,\\n so way off to the west\\n{1E}on the right side,\\n there's a talking stone,\\n they say.",
+   "constraints": "max_slot=57;lines<=6",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "79",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "170",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=6"
+   }
+  },
+  {
+   "unit_id": "u_57500849ef7b",
+   "class": "dialogue",
+   "jp": "ほっほ{1A}大漁じゃよ{1B}\\n{1A}光が戻って{1A}魚たちも\\n{1A}ピチピチはねて{1A}元気じゃて\\n{1E}ところで{1A}おまえさん\\n{1A}進化のコケってのを{1A}知っとるか？\\n{1A}こんな光の{1A}あふれる日にはの\\n{1E}岩に生えた{1A}進化のコケがな\\n{1A}輝きだすんじゃ{1B}{1A}トコスの村の\\n{1A}北の岩場あたりへ{1A}行ってごらん",
+   "jp_show": "ほっほ 大漁じゃよ \\n 光が戻って 魚たちも\\n ピチピチはねて 元気じゃて\\n{1E}ところで おまえさん\\n 進化のコケってのを 知っとるか？\\n こんな光の あふれる日にはの\\n{1E}岩に生えた 進化のコケがな\\n 輝きだすんじゃ トコスの村の\\n 北の岩場あたりへ 行ってごらん",
+   "old_en": "Ho ho, a big catch!\\n With the light back, the fish are lively and jumping.\\n{1E}By the way, do you know Evolution Moss?\\n On a day full of light like this,\\n{1E}Evolution Moss on rocks starts to shine.\\n Try the rocks north of Tokos village.",
+   "constraints": "max_slot=154;lines<=1",
+   "fit": {
+    "src": "154",
+    "enc_bytes": "157",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "13",
+    "pages": "3",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=154;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6c016e47cb6e",
+   "class": "dialogue",
+   "jp": "あたしね{1A}トコスの村から\\n{1A}来たのよね{1B}{1A}あのね{1A}知ってた？\\n{1A}トコスの村の{1A}北の山すそにね\\n{1E}へーんな{1A}牛が{1A}いるんだって{1B}\\n{1A}どう{1A}変なのかっていうと\\n{1A}あたしには{1A}わかんないけどね",
+   "jp_show": "あたしね トコスの村から\\n 来たのよね あのね 知ってた？\\n トコスの村の 北の山すそにね\\n{1E}へーんな 牛が いるんだって \\n どう 変なのかっていうと\\n あたしには わかんないけどね",
+   "old_en": "I'm from Tokos village. Hey, did you know?\\n At the foot of the mountain north of Tokos village,\\n{1E}there's a weird cow, they say.\\n How it's weird, well,\\n I don't know myself.",
+   "constraints": "max_slot=101;lines<=1",
+   "fit": {
+    "src": "101",
+    "enc_bytes": "119",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "8",
+    "pages": "2",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=101;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_12c96caca418",
+   "class": "dialogue",
+   "jp": "世界にはな{1A}まだたくさんの人がな\\n{1A}邪帝ギールのためにな\\n{1A}苦しんで{1A}おるのじゃろうな",
+   "jp_show": "世界にはな まだたくさんの人がな\\n 邪帝ギールのためにな\\n 苦しんで おるのじゃろうな",
+   "old_en": "Many people in this world\\n still suffer for the Evil Emperor Gheel, I suppose.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "50",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  }
+ ]
+}

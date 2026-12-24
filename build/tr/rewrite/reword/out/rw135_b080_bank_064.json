@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw135_b080_bank_064",
+ "fingerprint": "56cf1c609f626e3f",
+ "units": {
+  "u_4c7b3964979b": {
+   "old": "Hey, a rare guest, huh?\\n You sure came a long way to a hole like this.\\n We dig @[11] here.",
+   "new": "Hey, a rare guest!\\n You came far to a hole like this.\\n We dig @[11] here.",
+   "round": 1
+  },
+  "u_b76d0e0f0bcc": {
+   "old": "Well, since you came all this way,\\n want to take one @[11] with you?",
+   "new": "Since you came so far,\\n want to take one @[11]?",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw005_b121_bank_097",
+ "source_batch": "b121_bank_097",
+ "scene": "bank_097",
+ "names": "フープの玉 = Hoop Gem; ムラサキ真珠 = Purple Pearl (short: PurPearl); 白いリボン = White Ribbon (short: Ribbon); 翼のドレス = Winged Dress (short: Wing); 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "e85d3e56d4b12049",
+ "rows": [
+  {
+   "unit_id": "u_008b715e2dd9",
+   "class": "dialogue",
+   "jp": "わしの息子も{1A}孫もな\\n{1A}邪悪の者らに{1A}戦いを挑んだんじゃ\\n{1A}敗れたとはいえ{1A}わしの誇りじゃ",
+   "jp_show": "わしの息子も 孫もな\\n 邪悪の者らに 戦いを挑んだんじゃ\\n 敗れたとはいえ わしの誇りじゃ",
+   "old_en": "My son and grandson both took on the evil ones.\\nThey were defeated, but I am proud of them.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "60",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  }
+ ]
+}

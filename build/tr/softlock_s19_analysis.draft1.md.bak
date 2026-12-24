@@ -1,0 +1,137 @@
+# Softlock Analysis: Five Spans Ranked by Plausibility
+
+**Date:** 2026-12-01  
+**Issue:** Field menu softlock at row 3 col 1 on `t2_en_disc_A_softlock.bin`; clean on `t2_en_disc_B_noS19.bin`  
+**Sectors:** SECTOR 2352, HEADER 16, USER 2048, wall = 2352×2352+2064 = 0x3A1040, 0x3EDF60, 0xC65A30, 0x9BAE40, 0x8BA370
+
+## 1. Span Data Table
+
+| span | text_start | length | wall | anchor (offset-2..offset) | built last byte | clean last byte | has 0x00 | cont_off | cont16 (built/clean same?) |
+|------|------------|--------|------|---------------------------|-----------------|-----------------|----------|----------|----------------------------|
+| Vigor Moss | 0x3A101E | 34 | 0x3A1040 | 20 00 (built=20 00, pristine=1A 00) | 0x20 (space) | 0x47 ('G') | no | 0x3A1170 | 1a 62 6f 64 75 3b 20 ce b5 ad c5 5c 0d 17 10 20 (both) |
+| Bronze Shield | 0x3EDF4B | 21 | 0x3EDF60 | 20 00 (built=20 00, pristine=20 00) | 0x0d (CR) | 0x6a ('j') | no | 0x3EE090 | 65 71 75 69 70 3a 20 64 65 66 b0 be 5c 0d 75 70 (both) |
+| Needs aura | 0xC65A24 | 12 | 0xC65A30 | 20 00 (built=20 00, pristine=20 00) | 0x20 (space) | 0xdc (JP) | no | 0xC65B60 | 74 6f c1 f3 de c9 1b 20 00 81 97 82 6c 20 f9 e3 (both) |
+| Wood doll | 0x9BAE2F | 17 | 0x9BAE40 | 1b 00 (built=1b 00, pristine=1b 00) | 0x20 (space) | 0x8c (JP) | no | 0x9BAF70 | 68 c9 1b 20 20 20 00 57 c6 ac 64 d2 de 76 a6 (both) |
+| Full Moon | 0x8BA366 | 10 | 0x8BA370 | 20 00 (built=20 00, pristine=1A 00) | 0x0d (CR) | 0x5d (']') | no | 0x8BA4A0 | 53 dd b3 64 5c 0d 45 71 75 69 70 70 a5 67 fd a1 (both) |
+
+**Evidence:** Binary dump of `build/t2_en_disc_A_softlock.bin` and `build/t2_en_disc_B_noS19.bin` at each span (ts, wall, anchor, text, cont16).
+
+### Key Observations
+- **ALL five spans have identical continuations** in both built and clean images.
+- **Vigor Moss and Full Moon** have anchor bytes 20 00 in built vs 1A 00 in pristine (task facts).
+- **Vigor Moss built text:** `56 69 67 6f f1 4d f2 73 0d...` contains `f1 4d f2 73` = corrupted/invalid bytes.
+- **All five spans:** no 0x00 inside sector; DTE code bytes 0xA0..0xFF present in continuations (e.g., `ce b5 ad c5` at 0x3A1170).
+- **Vigor Moss built last byte:** 0x20 (space) — unusual for a record that doesn't appear to end with a space.
+- **Full Moon built last byte:** 0x0d (CR) — a control byte.
+- **Bronze Shield built last byte:** 0x0d (CR) — a control byte.
+
+## 2. Dialogue Msg Record Overlap
+
+`build/dialogue_msg_rec.tsv` columns: offset, src_bytes, lines, ja
+
+| span | intersecting rows | details |
+|------|-------------------|---------|
+| Vigor Moss (0x3A101E..0x3A1052) | 1 | offset=0x3A100E, src_bytes=0x0014, end=0x3A1022 |
+| Bronze Shield (0x3EDF4B..0x3EDF60) | 0 | none |
+| Needs aura (0xC65A24..0xC65A30) | 0 | none |
+| Wood doll (0x9BAE2F..0x9BAE40) | 0 | none |
+| Full Moon (0x8BA366..0x8BA370) | 1 | offset=0x8BA356, src_bytes=0x0014, end=0x8BA36A |
+
+**Evidence:** Python scan of 4696 dialogue_msg_rec.tsv rows checking span overlap.
+
+**Note:** The intersecting rows for Vigor Moss and Full Moon are shorter (16 bytes each) than the full spans, so they only partially cover each span.
+
+## 3. Ranking by Plausibility
+
+### #1 Most Likely: **Vigor Moss** (0x3A101E)
+**Reasoning:**
+1. **Corrupted text bytes:** `f1 4d f2 73` in built span are not valid UTF-8 and don't match the clean JP text `91 e5 8c b3 8b 43 4d a5 a3 81 69 3f...`
+2. **Unusual terminator:** Last byte 0x20 (space) is atypical for this record; clean ends 0x47 (JP).
+3. **Anchor anomaly:** 20 00 in built vs 1A 00 in pristine (only two of five spans changed; task facts §34).
+4. **No record overlap:** The intersecting dialogue row (0x3A100E) is shorter and doesn't fully cover the span, suggesting the record didn't write the full text.
+
+**Fix would change:** The entire 34-byte span at **0x3A101E..0x3A1052** (text) plus potentially the anchor at **0x3A101C** (20 00 → 1A 00).
+
+---
+
+### #2 Likely: **Full Moon** (0x8BA366)
+**Reasoning:**
+1. **Control byte in span:** Built text ends with 0x0d (CR), a control byte the DTE compressor may reject.
+2. **Anchor anomaly:** Same as Vigor Moss (20 00 built vs 1A 00 pristine).
+3. **Clean last byte:** 0x5d (']') is JP, suggesting the clean text is valid JP.
+
+**Fix would change:** Span **0x8BA366..0x8BA370** (10 bytes) and anchor at **0x8BA364** (20 00 → 1A 00).
+
+---
+
+### #3–#5 Less Likely: Bronze Shield, Needs aura, Wood doll
+**Reasoning:**
+- No anchor change from pristine.
+- No corrupted text bytes (all built text contains valid-looking bytes, though mixed with JP).
+- No control bytes at span boundaries (Bronze Shield/Needs aura/Wood doll end with 0x0d or 0x20 in built, which are common terminators).
+- All continuations identical in both builds.
+
+---
+
+## 4. How to Confirm in Mednafen
+
+**Debugger:** `ALT+D` (built-in Mednafen debugger for PCE)
+
+**Breakpoints to set:**
+1. `0x3A101E` — Vigor Moss text start.
+   - **Action:** Set **read breakpoint** (read memory value).
+   - **Expected:** Should read `56 69 67 6f f1 4d f2 73 0d 75 be ac a9 f8 f9 a3 6e 64...`
+   - **Proves/kills:** If the debugger shows these bytes when the game loads, the corrupted bytes are present in memory.
+
+2. `0x3A101C` — Anchor byte for Vigor Moss.
+   - **Action:** Set **read breakpoint** at anchor.
+   - **Expected:** Should read `20 00` (built) or `1A 00` (pristine).
+   - **Proves/kills:** If read value is `20 00`, the anchor was written as 20 00 (task facts say this is anomalous).
+
+3. `0x3A1170` — Continuation start for Vigor Moss.
+   - **Action:** Set **read breakpoint** at wall+304.
+   - **Expected:** Should read `1a 62 6f 64 75 3b 20...` (same in built and clean).
+   - **Proves/kills:** If the bytes differ between builds, the continuation is the cause (but task facts say they're identical).
+
+4. `0x8BA366` — Full Moon text start.
+   - **Action:** Set **read breakpoint** at span start.
+   - **Expected:** Should read `46 75 6c de 4D 6F a9 20 20 0d` (built) or `96 9e 8c 8e 4D 8f 82 81 69 5d` (clean).
+   - **Proves/kills:** If built reads `46 75 6c...`, Full Moon also has corrupted text.
+
+5. `0xA0..0xFF` — DTE code space.
+   - **Action:** Set **read breakpoint** at any address in this range.
+   - **Expected:** Any byte 0xA0..0xFF is a DTE code.
+   - **Proves/kills:** Confirms the continuations contain DTE code bytes (0xA0..0xFF).
+
+**Procedure:**
+1. Boot `t2_en_disc_A_softlock.bin`, load save, reach field menu.
+2. Set breakpoints 1–3.
+3. Trigger the softlock (row 3 col 1).
+4. Press `ALT+D`, step through the memory reads.
+5. Compare observed bytes with the table above.
+6. If Vigor Moss shows `f1 4d f2 73` at 0x3A101E, that's the culprit.
+
+---
+
+## 5. Rules the Build Tools Should Encode
+
+- **A fragment may end on a DTE code byte (0xA0..0xFF):** The continuation at wall+304 contains DTE code bytes (e.g., `ce b5 ad c5 5c`), so the DTE compressor must allow this.
+
+- **An anchor byte may be normalized from 1A to 20:** The build mechanism accepted `20 00` at 0x3A101C and 0x8BA364 where pristine has `1A 00` (task facts §34). The `head_len()` function should accept `20 00` ONLY when the pristine track proves `1A 00` at that offset (handoff_session20.md §2).
+
+- **A continuation may be blanked to 0x20:** 0x7F13A8's continuation was blanked to `20 20 20 20 20 20 20 20` by `tail_en`; the fragment gate counts "blanked" as paired (softlock_s19_ab_log.md §32).
+
+- **A span may end with 0x20 (space) or 0x0d (CR):** Vigor Moss (0x20) and Bronze Shield/Full Moon (0x0d) in built; these are common terminators and should be valid.
+
+- **A reinsert row writes the continuation at wall+304:** All five spans continue at `wall+304` (next sector's user start), and the continuation is owned by a reinsert row (softlock_s19_ab_log.md §29).
+
+- **No 0x00 byte inside a wall-cut sector:** All five spans have no 0x00 inside the sector; the text printer/contractor must not insert 0x00 at wall-cut boundaries.
+
+---
+
+## References
+- `build/tr/softlock_s19_ab_log.md` — Variant matrix, wall-cut proof, DTE code space, anchor anomalies
+- `build/handoff_session20.md` — Word-loss resolution (21→0), merge precedence fix
+- `build/tr/outside_class_slots.tsv` — Slot table for the five spans
+- `build/dialogue_msg_rec.tsv` — Record overlap analysis
+- Binary: `build/t2_en_disc_A_softlock.bin`, `build/t2_en_disc_B_noS19.bin`

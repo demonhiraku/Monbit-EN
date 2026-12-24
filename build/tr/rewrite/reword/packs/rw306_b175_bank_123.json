@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw306_b175_bank_123",
+ "source_batch": "b175_bank_123",
+ "scene": "bank_123",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; 進化のコケ = Evolution Moss (short: EvoMoss); ププ = Pupu; バスチ = Baschi; エナ = Ena; トレモ = Tremo; ウルバ = Ulba; モンビット族 = Monbit",
+ "fingerprint": "a867aa441cf50c1c",
+ "rows": [
+  {
+   "unit_id": "u_30b572bcc603",
+   "class": "fullscan-candidate",
+   "jp": "エナの{1A}歌声が聞こえてきた{1B}\\n{1A}\\n{1A}",
+   "jp_show": "エナの 歌声が聞こえてきた \\n \\n",
+   "old_en": "Ena's singing voice could be heard. \\n \\n",
+   "constraints": "max_slot=21",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "23",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21"
+   }
+  },
+  {
+   "unit_id": "u_5af20dc963df",
+   "class": "dialogue",
+   "jp": "あなたは\\n{1A}空飛ぶ竜を{1A}連れているのか{1B}？\\n{1A}では…{1A}モンビットの{1B}{1B}\\n{1E}おお{1B}{1A}世界の人々は{1A}この日を\\n{1A}どんなに夢に見\\n{1A}待ち望んだことでしょう{1B}{1B}",
+   "jp_show": "あなたは\\n 空飛ぶ竜を 連れているのか ？\\n では… モンビットの \\n{1E}おお 世界の人々は この日を\\n どんなに夢に見\\n 待ち望んだことでしょう",
+   "old_en": "Are you traveling with a flying dragon? \\n Then... the Monbit's \\n{1E}Oh, how the people of the world must have dreamed of this day and waited for it!",
+   "constraints": "max_slot=90;lines<=1",
+   "fit": {
+    "src": "90",
+    "enc_bytes": "91",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=90;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4fb5339ab6f3",
+   "class": "dialogue",
+   "jp": "トレモの村も{1A}もう…\\n{1A}風前の灯だよ\\n{1A}\\n{1E}今まで{1A}無事でいたのが\\n{1A}ふしぎなぐらいだ\\n{1A}なにしろ…\\n{1E}邪帝ギールは\\n{1A}すぐそこの{1A}西の海の島にある\\n{1A}塔に居るんだもんなあ",
+   "jp_show": "トレモの村も もう…\\n 風前の灯だよ\\n \\n{1E}今まで 無事でいたのが\\n ふしぎなぐらいだ\\n なにしろ…\\n{1E}邪帝ギールは\\n すぐそこの 西の海の島にある\\n 塔に居るんだもんなあ",
+   "old_en": "Tremo village is already... \\n a light before the wind. \\n \\n{1E}It's a wonder it's been safe this long. \\n After all... \\n{1E}Evil Emperor Gheel is in the tower on the island in the western sea, right over there.",
+   "constraints": "max_slot=102;lines<=9",
+   "fit": {
+    "src": "102",
+    "enc_bytes": "120",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=102;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_1c438225d297",
+   "class": "dialogue",
+   "jp": "この村に住む{1A}エナさんは\\n{1A}村の近くの家の{1A}兄弟の妹\\n{1A}バスチさんの{1A}血をひく者とか",
+   "jp_show": "この村に住む エナさんは\\n 村の近くの家の 兄弟の妹\\n バスチさんの 血をひく者とか",
+   "old_en": "Ena, who lives in this village, is the younger sister of the brothers in the house near the village, and they say she carries Baschi's blood.",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "88",
+    "overflow_bytes": "36",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_869ae3fb4de5",
+   "class": "dialogue",
+   "jp": "たいへん{1B}\\n{1A}ギールが{1A}浮遊大陸へ\\n{1A}渡ったとか{1B}？",
+   "jp_show": "たいへん \\n ギールが 浮遊大陸へ\\n 渡ったとか ？",
+   "old_en": "Oh no! \\n Gheel has crossed over to the floating continent, they say?",
+   "constraints": "max_slot=31;lines<=3",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "44",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "146",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5d786ff8463b",
+   "class": "dialogue",
+   "jp": "町には{1A}ププという\\n{1A}珍しい動物を{1A}飼っている人が\\n{1A}いるそうですねぅ",
+   "jp_show": "町には ププという\\n 珍しい動物を 飼っている人が\\n いるそうですねぅ",
+   "old_en": "In town, there's someone keeping a rare animal called Pupu, I hear.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "44",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_edf56a4dcddf",
+   "class": "dialogue",
+   "jp": "そうか{1A}ギールはやはり…\\n{1A}浮遊大陸までも{1A}その手に{1B}\\n{1A}なんということか{1A}なんという…",
+   "jp_show": "そうか ギールはやはり…\\n 浮遊大陸までも その手に \\n なんということか なんという…",
+   "old_en": "I see, so Gheel has, after all... \\n even the floating continent in his grasp. \\n What a thing, what a thing...",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "68",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_0e7880457319",
+   "class": "dialogue",
+   "jp": "町には{1A}珍しい技術を持つ\\n{1A}かじ屋さんが\\n{1A}いるんだそうだね",
+   "jp_show": "町には 珍しい技術を持つ\\n かじ屋さんが\\n いるんだそうだね",
+   "old_en": "In town, there's a blacksmith with rare skills, I hear.",
+   "constraints": "max_slot=36;lines<=3",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "37",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "126",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=3"
+   }
+  }
+ ]
+}

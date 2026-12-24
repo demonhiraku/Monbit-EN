@@ -1,0 +1,153 @@
+{
+ "batch_id": "r168_b168_bank_120",
+ "names": "カノジ = Kanoji; バニール = Banir; ベラン = Beran",
+ "rows": [
+  {
+   "unit_id": "u_8e553333bb5d",
+   "class": "dialogue",
+   "jp": "どうだい{1B}？\\n{1A}使ってみてやろうか？\\n{1A}",
+   "jp_show": "どうだい ？\\n 使ってみてやろうか？\\n",
+   "en": "How about it?\\n Shall I try using it?"
+  },
+  {
+   "unit_id": "u_aeafb6fed6e2",
+   "class": "dialogue",
+   "jp": "えへへっ\\n{1A}元気になったら\\n{1A}お小使い{1A}ちょうだい{1B}{1A}それ{1B}\\n男の子は{1A}＠·10·たちに\\n薬を{1A}ふりかけた{1B}\\nパラパラ{1A}パラ{1A}パラパラ",
+   "jp_show": "えへへっ\\n 元気になったら\\n お小使い ちょうだい それ \\n男の子は @[10]たちに\\n薬を ふりかけた \\nパラパラ パラ パラパラ",
+   "en": "Ehehe!\\n When you're better,\\n gimme some pocket money, okay?\\nThe boys sprinkled medicine on @[10] and the others.\\nSprinkle, sprinkle, sprinkle, sprinkle."
+  },
+  {
+   "unit_id": "u_0919d0661fcd",
+   "class": "markerless-plain",
+   "jp": "なんと…\\n＠·10·たちは\\nブタに{1A}なってしまった{1B}\\n",
+   "jp_show": "なんと…\\n@[10]たちは\\nブタに なってしまった \\n",
+   "en": "Oh no!\\n@[10] and co\\nare pigs now."
+  },
+  {
+   "unit_id": "u_31040e88bad0",
+   "class": "dialogue",
+   "jp": "ものすごい薬なのに…\\n{1A}あとで{1A}絶対にこうかいするぜ\\n{1A}",
+   "jp_show": "ものすごい薬なのに…\\n あとで 絶対にこうかいするぜ\\n",
+   "en": "It's amazing medicine...\\nYou'll regret it later."
+  },
+  {
+   "unit_id": "u_1e5124be6dc7",
+   "class": "markerless-plain",
+   "jp": "ブヒィ{1A}ブー",
+   "jp_show": "ブヒィ ブー",
+   "en": "Oink!"
+  },
+  {
+   "unit_id": "u_159b6c33b497",
+   "class": "markerless-plain",
+   "jp": "フッ{1A}フッ{1A}フゴ",
+   "jp_show": "フッ フッ フゴ",
+   "en": "Hf hf go"
+  },
+  {
+   "unit_id": "u_17a766155d5b",
+   "class": "markerless-plain",
+   "jp": "ブヒ{1A}ブヒッ",
+   "jp_show": "ブヒ ブヒッ",
+   "en": "Oink!"
+  },
+  {
+   "unit_id": "u_8359c637e27f",
+   "class": "markerless-plain",
+   "jp": "ブブブブ{1A}ブッ",
+   "jp_show": "ブブブブ ブッ",
+   "en": "Grunt!"
+  },
+  {
+   "unit_id": "u_f0f7313cbee5",
+   "class": "markerless-plain",
+   "jp": "クンクン{1A}ブヒッ？",
+   "jp_show": "クンクン ブヒッ？",
+   "en": "Sniff oink?"
+  },
+  {
+   "unit_id": "u_1111a3175689",
+   "class": "markerless-plain",
+   "jp": "ピギー{1A}ピーギー",
+   "jp_show": "ピギー ピーギー",
+   "en": "Piggy pig"
+  },
+  {
+   "unit_id": "u_c7e00a6a83f2",
+   "class": "markerless-plain",
+   "jp": "フゴッ{1A}フゴゴッ",
+   "jp_show": "フゴッ フゴゴッ",
+   "en": "Hng hngog"
+  },
+  {
+   "unit_id": "u_4e35db09c970",
+   "class": "markerless-plain",
+   "jp": "ブッ{1A}ブッフー",
+   "jp_show": "ブッ ブッフー",
+   "en": "Huff hff"
+  },
+  {
+   "unit_id": "u_d5c6e9aee0aa",
+   "class": "dialogue",
+   "jp": "わしの作った薬で\\n{1A}村を荒す{1A}邪悪の化け物どもは\\n{1A}みんな{1A}ブタにしてやったわい{1B}\\n{1E}ただ{1A}そこら中で\\n{1A}ブーブー{1A}ブーブー\\n{1A}うるさくて{1A}かなわんがね",
+   "jp_show": "わしの作った薬で\\n 村を荒す 邪悪の化け物どもは\\n みんな ブタにしてやったわい \\n{1E}ただ そこら中で\\n ブーブー ブーブー\\n うるさくて かなわんがね",
+   "en": "With the medicine I made,\\n I turned all the evil monsters\\n ravaging the village into pigs.\\n{1E}Only, they're oinking and oinking\\n all over the place,\\n and it's so noisy I can't stand it."
+  },
+  {
+   "unit_id": "u_032e26b30569",
+   "class": "dialogue",
+   "jp": "あなたたちには{1A}すまなかったが\\n{1A}おかげで{1A}実験は{1A}大成功{1B}\\n{1A}",
+   "jp_show": "あなたたちには すまなかったが\\n おかげで 実験は 大成功 \\n",
+   "en": "Sorry about what happened to you,\\n but thanks to you, the experiment was a huge success."
+  },
+  {
+   "unit_id": "u_0691fab046c2",
+   "class": "dialogue",
+   "jp": "村を荒す{1A}化け物どもは\\n{1A}みーんな{1A}ブタに\\n{1A}してやるつもりですわい{1B}",
+   "jp_show": "村を荒す 化け物どもは\\n みーんな ブタに\\n してやるつもりですわい",
+   "en": "I intend to turn all the monsters\\n ravaging the village\\n into pigs."
+  },
+  {
+   "unit_id": "u_f5e0374abf04",
+   "class": "dialogue",
+   "jp": "ほんとに{1A}すまんことでした{1B}\\n{1A}おわびに{1A}元気になる薬も\\n{1A}かけておきましたでな\\n{1E}うちの{1A}悪ガキは\\n{1A}よーく{1A}叱っときますでな{1B}\\n{1A}\\n{1E}おかげで{1A}実験は大成功{1B}\\n{1A}この薬で{1A}村を荒す化け物を\\n{1A}みんな{1A}ブタにしてやれます{1B}\\n{1E}いつか{1A}村に寄ってみてください\\n{1A}きっと{1A}ブタのたくさんいる\\n{1A}村に{1A}なっとるでしょう{1B}{1A}ははは",
+   "jp_show": "ほんとに すまんことでした \\n おわびに 元気になる薬も\\n かけておきましたでな\\n{1E}うちの 悪ガキは\\n よーく 叱っときますでな \\n \\n{1E}おかげで 実験は大成功 \\n この薬で 村を荒す化け物を\\n みんな ブタにしてやれます \\n{1E}いつか 村に寄ってみてください\\n きっと ブタのたくさんいる\\n 村に なっとるでしょう ははは",
+   "en": "Sorry, truly.\\nI also left\\nmedicine to cure you.\\n{1E}I'll scold my brat well.\\n{1E}Thanks to you, the experiment was a big success.\\nThis medicine turns all monsters\\nravaging the village into pigs.\\n{1E}Please visit the village one day.\\nIt'll surely be\\nfull of pigs by then. Hahaha."
+  },
+  {
+   "unit_id": "u_57c7b5301a08",
+   "class": "dialogue",
+   "jp": "な{1A}なんと{1A}なんと{1B}\\n{1A}あんたたちゃ\\n{1A}ブタに{1A}なっちまったのかい{1B}？\\n{1E}薬が{1A}ひとびん足らんと思ったが…\\n{1A}そうかい\\n{1A}うちの{1A}悪ガキが{1B}\\n{1E}そいつは{1A}悪いことをしましたな\\n{1A}すぐ{1A}元に戻しますからな\\n{1A}そのまま{1A}そのままですぞ…\\n{1E}す…すぐじゃ{1A}すぐ{1B}\\n{1A}この薬を{1A}かけてあげれば…\\n{1A}\\nカノジは{1A}＠·10·たちに\\n薬を{1A}ふりかけた{1B}\\nパラパラ{1A}パラ{1A}パラパラ",
+   "jp_show": "な なんと なんと \\n あんたたちゃ\\n ブタに なっちまったのかい ？\\n{1E}薬が ひとびん足らんと思ったが…\\n そうかい\\n うちの 悪ガキが \\n{1E}そいつは 悪いことをしましたな\\n すぐ 元に戻しますからな\\n そのまま そのままですぞ…\\n{1E}す…すぐじゃ すぐ \\n この薬を かけてあげれば…\\n \\nカノジは @[10]たちに\\n薬を ふりかけた \\nパラパラ パラ パラパラ",
+   "en": "Wh-what, what!\\n So you folks\\n have turned into pigs?\\n{1E}I thought I was one bottle short of medicine...\\n I see.\\n It was my little rascal.\\n{1E}He did a bad thing, that one.\\n I'll turn you back right away.\\n Just stay as you are, stay as you are...\\n{1E}R-right away, right away.\\n If I just sprinkle this medicine on you...\\n \\nKanoji sprinkled medicine on @[10] and the others.\\nSprinkle, sprinkle, sprinkle, sprinkle."
+  },
+  {
+   "unit_id": "u_ba2a67d46632",
+   "class": "markerless-plain",
+   "jp": "なんと…\\n＠·10·たちは\\n元の姿に{1A}戻った{1B}\\n",
+   "jp_show": "なんと…\\n@[10]たちは\\n元の姿に 戻った \\n",
+   "en": "Wow...\\n@[10] and the rest\\nare restored."
+  },
+  {
+   "unit_id": "u_8462396bbaf9",
+   "class": "dialogue",
+   "jp": "わしゃ{1A}カノジじゃが…\\n{1A}悪いな{1A}今は{1A}研究中でな\\n{1A}とても{1A}忙しいんじや{1B}\\n{1E}話など{1A}しておれんよ\\n{1A}すまんが{1A}出て行っておくれ{1B}\\n{1A}",
+   "jp_show": "わしゃ カノジじゃが…\\n 悪いな 今は 研究中でな\\n とても 忙しいんじや \\n{1E}話など しておれんよ\\n すまんが 出て行っておくれ \\n",
+   "en": "I'm Kanoji...\\n Sorry, but I'm in the middle of research\\n and very busy right now.\\n{1E}I can't talk or anything.\\n Sorry, but please leave."
+  },
+  {
+   "unit_id": "u_5479b02f66bb",
+   "class": "dialogue",
+   "jp": "ぬひょひょ\\n{1A}化け物どもでも\\n{1A}ブタになると{1A}かわいいもんよの",
+   "jp_show": "ぬひょひょ\\n 化け物どもでも\\n ブタになると かわいいもんよの",
+   "en": "Nuhyohyo!\\n Even monsters\\n are cute as pigs."
+  },
+  {
+   "unit_id": "u_50df4366d3fd",
+   "class": "dialogue",
+   "jp": "あやや…{1A}お助けを…\\n{1A}あちしは{1A}年寄りゆえ\\n{1A}喰っても{1A}まずいですえ…\\n{1E}なんじゃい{1A}旅の人かい\\n{1A}おどかさんでくりょ\\n{1A}寿命が{1A}ちぢまったわいな",
+   "jp_show": "あやや… お助けを…\\n あちしは 年寄りゆえ\\n 喰っても まずいですえ…\\n{1E}なんじゃい 旅の人かい\\n おどかさんでくりょ\\n 寿命が ちぢまったわいな",
+   "en": "Oh my... help me...\\n I'm old, so\\n I wouldn't taste good even if you ate me...\\n{1E}What's this, are you travelers?\\n Don't scare me like that.\\n You've shortened my lifespan!"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "batch_id": "b114_bank_089",
+ "scene": "bank_089",
+ "prev": [],
+ "next": [],
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_756c5b52a9c3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "言っちゃったものは{1A}もうタダでも\\n{1A}しょうがないのねん{1B}{1A}温泉入る？\\n{1A}",
+   "jp_show": "言っちゃったものは もうタダでも\\n しょうがないのねん 温泉入る？\\n",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_d84af3b35e93",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "タダでもイヤなんてガメツイのねん\\n{1A}よっぽど{1A}お金残してるんでしょ？\\n{1A}よ{1B}{1A}にくいよ{1A}このお金持ち{1B}",
+   "jp_show": "タダでもイヤなんてガメツイのねん\\n よっぽど お金残してるんでしょ？\\n よ にくいよ このお金持ち",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_20405cd455a7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "どう{1A}いいお湯だったでしょ？\\n{1A}え？{1A}ＨＰは回復したけどＭＰが…\\n{1A}ぜいたく言っちゃいけないのねん",
+   "jp_show": "どう いいお湯だったでしょ？\\n え？ ＨＰは回復したけどＭＰが…\\n ぜいたく言っちゃいけないのねん",
+   "legacy_len": 81
+  },
+  {
+   "unit_id": "u_58aeb72f3db4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "ぜいたくは{1A}ビンボーの敵なのねん\\n{1A}がまんすることも{1A}大切なのよん{1B}\\n{1A}弟に会ったら{1A}よろしくなのねん{1B}",
+   "jp_show": "ぜいたくは ビンボーの敵なのねん\\n がまんすることも 大切なのよん \\n 弟に会ったら よろしくなのねん",
+   "legacy_len": 84
+  },
+  {
+   "unit_id": "u_6838fdbfcd9a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "ひゃあ{1A}人が来るなんて\\n{1A}とっても{1A}お久しぶりなのねん{1B}\\n{1A}ここは{1A}温泉の島なのよん{1B}",
+   "jp_show": "ひゃあ 人が来るなんて\\n とっても お久しぶりなのねん \\n ここは 温泉の島なのよん",
+   "legacy_len": 79
+  },
+  {
+   "unit_id": "u_db8cffeddf55",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "弟と二人で{1A}住んでたんだけど\\n{1A}ビンボーは{1A}いやだと言って\\n{1A}旅に出ちゃったのねん{1B}",
+   "jp_show": "弟と二人で 住んでたんだけど\\n ビンボーは いやだと言って\\n 旅に出ちゃったのねん",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_9a7c71444a9e",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=1",
+   "jp": "旅の疲れには{1A}温泉が一番{1B}\\n{1A}ぜひ{1A}入ってくといいのねん\\n{1A}入浴料は…んーと{1A}んーと…",
+   "jp_show": "旅の疲れには 温泉が一番 \\n ぜひ 入ってくといいのねん\\n 入浴料は…んーと んーと…",
+   "legacy_len": 80
+  },
+  {
+   "unit_id": "u_fc31f2b487ca",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=1",
+   "jp": "久しぶりの人で{1A}うれしいから\\n{1A}タダにしちゃうのねん{1B}{1B}{1A}あれ…\\n{1A}だから{1A}ビンボーなのかしら？",
+   "jp_show": "久しぶりの人で うれしいから\\n タダにしちゃうのねん あれ…\\n だから ビンボーなのかしら？",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_582149049a11",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=13",
+   "jp": "なんと\\n＠·11·をみつけた",
+   "jp_show": "なんと\\n@[11]をみつけた",
+   "legacy_len": 12
+  }
+ ]
+}

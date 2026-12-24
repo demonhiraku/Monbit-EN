@@ -1,0 +1,97 @@
+{
+ "batch_id": "r124_b124_bank_100",
+ "names": "バンガー = Banger; 海神のツノ = Sea Horn (short: SeaHorn); キクージ = Kikuji",
+ "rows": [
+  {
+   "unit_id": "u_12266f233093",
+   "class": "dialogue",
+   "jp": "やっぱり{1B}{1A}私の目は確かでした{1B}\\n{1A}あなた方は{1A}きっといつの日にか\\n{1A}世界を{1A}救ってくださるはずです",
+   "jp_show": "やっぱり 私の目は確かでした \\n あなた方は きっといつの日にか\\n 世界を 救ってくださるはずです",
+   "en": "I knew my eyes weren't wrong. \\n Surely one day, you will save the world."
+  },
+  {
+   "unit_id": "u_9b065021cf1d",
+   "class": "dialogue",
+   "jp": "なによりも{1A}あなた方の持つ\\n{1A}その勇気{1A}その知恵{1A}そして…\\n{1A}愛の心が{1A}邪悪を滅ぼすのです{1B}\\n{1E}これからも{1A}仲間を愛する心\\n{1A}人々を愛する心{1A}世界を愛する心を\\n{1A}大切に{1A}旅を{1A}お続けください{1B}",
+   "jp_show": "なによりも あなた方の持つ\\n その勇気 その知恵 そして…\\n 愛の心が 邪悪を滅ぼすのです \\n{1E}これからも 仲間を愛する心\\n 人々を愛する心 世界を愛する心を\\n 大切に 旅を お続けください",
+   "en": "Above all, your courage, your wisdom, and... \\n your loving heart will destroy evil. \\n{1E}Keep on your journey, cherishing love for your \\n companions, for the people, and for the world."
+  },
+  {
+   "unit_id": "u_6f8eb67ec046",
+   "class": "dialogue",
+   "jp": "おお{1A}これはこれは{1B}\\n{1A}先だっては{1A}助かりました\\n{1A}海神のツノは{1A}役立ちましたかな？",
+   "jp_show": "おお これはこれは \\n 先だっては 助かりました\\n 海神のツノは 役立ちましたかな？",
+   "en": "Oh, my, my. \\n You helped me before. \\n Did the Sea Horn come in handy?"
+  },
+  {
+   "unit_id": "u_ca9fc67facd1",
+   "class": "dialogue",
+   "jp": "おお{1A}あなたでしたか{1B}\\n{1A}…ならば{1A}ぜひにでも\\n{1A}これを{1A}お持ちいただきたい{1B}",
+   "jp_show": "おお あなたでしたか \\n …ならば ぜひにでも\\n これを お持ちいただきたい",
+   "en": "Oh, it's you. \\n ...Then by all means, \\n please take this."
+  },
+  {
+   "unit_id": "u_e8b581802d2b",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}これはこれは\\n{1A}ありがとう{1A}ございました{1B}\\n{1A}やっと{1A}自由になれました{1B}",
+   "jp_show": "おお これはこれは\\n ありがとう ございました \\n やっと 自由になれました",
+   "en": "Oh, my, my. \\n Thank you so much. \\n I'm finally free."
+  },
+  {
+   "unit_id": "u_a827ea848613",
+   "class": "dialogue",
+   "jp": "私は{1A}キクージと申す者です\\n{1A}あのバンガーの{1A}呪いにより\\n{1A}閉じこめられていたのです",
+   "jp_show": "私は キクージと申す者です\\n あのバンガーの 呪いにより\\n 閉じこめられていたのです",
+   "en": "My name is Kikuji. \\n That Banger's curse kept me shut in here."
+  },
+  {
+   "unit_id": "u_c2f93563ab6d",
+   "class": "dialogue",
+   "jp": "見たところ{1A}あなた方は\\n{1A}ふつうの人では{1A}ないようだ\\n{1A}まるで救世主の",
+   "jp_show": "見たところ あなた方は\\n ふつうの人では ないようだ\\n まるで救世主の",
+   "en": "By the look of you,\\n you're no common folk.\\n You're like a savior"
+  },
+  {
+   "unit_id": "u_3ab0eb8f3675",
+   "class": "record",
+   "jp": "ように{1A}見えるが",
+   "jp_show": "ように 見えるが",
+   "en": "...to me."
+  },
+  {
+   "unit_id": "u_42076d4bbe98",
+   "class": "dialogue",
+   "jp": "…ならば{1A}あなたにこそ\\n{1A}これを{1A}お持ちいただきたい{1B}\\n{1A}",
+   "jp_show": "…ならば あなたにこそ\\n これを お持ちいただきたい \\n",
+   "en": "...Then it's you above all \\n I'd like to give this to. \\n"
+  },
+  {
+   "unit_id": "u_c544c5b81c58",
+   "class": "dialogue",
+   "jp": "これこそ{1A}化け物より\\n{1A}必死で隠し通しました\\n{1A}海神のツノで{1A}ございます{1B}\\n{1E}これを使えば{1A}化け物の親玉がいる\\n{1A}海流の島の渦を{1A}消せるのです{1B}\\n{1A}が{1A}しかし{1A}注意してください\\n{1E}海神のツノを{1A}使えるのは\\n{1A}そちらの女の方だけなのです{1B}\\n{1A}二子岩の間に行き{1A}そして…\\n{1E}乙女の祈りをもって\\n{1A}海神のツノを{1A}海へ投じるのです{1B}\\n{1A}その時{1A}渦は消え失せましょう{1B}\\n{1E}さあ{1A}海神のツノを\\n{1A}お受けとり{1A}ください{1B}\\n{1A}",
+   "jp_show": "これこそ 化け物より\\n 必死で隠し通しました\\n 海神のツノで ございます \\n{1E}これを使えば 化け物の親玉がいる\\n 海流の島の渦を 消せるのです \\n が しかし 注意してください\\n{1E}海神のツノを 使えるのは\\n そちらの女の方だけなのです \\n 二子岩の間に行き そして…\\n{1E}乙女の祈りをもって\\n 海神のツノを 海へ投じるのです \\n その時 渦は消え失せましょう \\n{1E}さあ 海神のツノを\\n お受けとり ください \\n",
+   "en": "This is the Sea Horn \\n I desperately kept hidden \\n from the monster. \\n{1E}With it, you can erase the whirlpool on the \\n current island where the monster's leader is. \\n But please, be careful. \\n{1E}Only the woman among you \\n can use the Sea Horn. \\n Go between the Twin Rocks, then... \\n{1E}With a maiden's prayer, \\n cast the Sea Horn into the sea. \\n Then the whirlpool will vanish. \\n{1E}Now, please take \\n the Sea Horn. \\n"
+  },
+  {
+   "unit_id": "u_2844dd002cfd",
+   "class": "dialogue",
+   "jp": "と{1A}思いましたのですが…残念だ{1B}\\n{1A}あなたには{1A}女性のお仲間が\\n{1A}いらっしゃらないようだ{1B}\\n{1E}女性の力が{1A}無いのであれば\\n{1A}あなたに{1A}この大事な物を渡しても\\n{1A}荷物となるだけであろう{1B}\\n{1E}お助けいただいたことは\\n{1A}私{1A}決して忘れは{1A}いたしませぬ\\n{1A}また{1A}お会いいたしましょう{1B}",
+   "jp_show": "と 思いましたのですが…残念だ \\n あなたには 女性のお仲間が\\n いらっしゃらないようだ \\n{1E}女性の力が 無いのであれば\\n あなたに この大事な物を渡しても\\n 荷物となるだけであろう \\n{1E}お助けいただいたことは\\n 私 決して忘れは いたしませぬ\\n また お会いいたしましょう",
+   "en": "...is what I thought, but... what a pity. \\n It seems you have no woman with you. \\n{1E}Without a woman's power, \\n this precious thing would only be \\n a burden to you. \\n{1E}I will never forget \\n that you helped me. \\n Let us meet again."
+  },
+  {
+   "unit_id": "u_463a0ba78cbe",
+   "class": "dialogue",
+   "jp": "そうですか…仕方ありません\\n{1A}ですが…私の目に{1A}くるいなくば\\n{1A}あなた達こそ{1A}救世主たる方々{1B}\\n{1E}いつか{1A}必ず{1A}この海神のツノが\\n{1A}お役に立ちましょう{1B}\\n{1A}いつでも{1A}取りに来てください{1B}",
+   "jp_show": "そうですか…仕方ありません\\n ですが…私の目に くるいなくば\\n あなた達こそ 救世主たる方々 \\n{1E}いつか 必ず この海神のツノが\\n お役に立ちましょう \\n いつでも 取りに来てください",
+   "en": "I see... It can't be helped. \\n But... if my eyes don't deceive me, \\n you are the saviors. \\n{1E}Someday, surely, this Sea Horn \\n will be of use to you. \\n Come get it anytime."
+  },
+  {
+   "unit_id": "u_1ce352568c7f",
+   "class": "dialogue",
+   "jp": "その海神のツノは{1A}必ず\\n{1A}二子岩の間にて{1A}乙女の祈りと共に\\n{1A}海へ投じるのですよ{1B}\\n{1E}男の方では{1A}いけません{1B}\\n{1A}女性の持つ{1A}やさしき乙女の祈りが\\n{1A}荒れた海流を{1A}静めるのです{1B}\\n{1E}お願いします{1B}\\n{1A}私の目に{1A}くるいがなければ\\n{1A}世界を救えるのは{1A}あなた達です{1B}",
+   "jp_show": "その海神のツノは 必ず\\n 二子岩の間にて 乙女の祈りと共に\\n 海へ投じるのですよ \\n{1E}男の方では いけません \\n 女性の持つ やさしき乙女の祈りが\\n 荒れた海流を 静めるのです \\n{1E}お願いします \\n 私の目に くるいがなければ\\n 世界を救えるのは あなた達です",
+   "en": "The Sea Horn must be cast into the sea \\n between the Twin Rocks, with a maiden's prayer. \\n{1E}A man cannot do it. \\n Only a woman's gentle maiden's prayer \\n can calm the raging currents. \\n{1E}Please. \\n If my eyes don't deceive me, \\n you are the ones to save the world."
+  }
+ ]
+}

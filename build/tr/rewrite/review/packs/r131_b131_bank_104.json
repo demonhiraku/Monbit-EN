@@ -1,0 +1,34 @@
+{
+ "batch_id": "r131_b131_bank_104",
+ "names": "強力ハンマー = Power Hammer (short: PwrHamr); ムラサキ真珠 = Purple Pearl (short: PurPearl); 星の髪飾り = Star Hairpin (short: Star Pin); 星の盾 = Star Shield (short: StarSH); 鋼鉄の鎧 = Steel Armor (short: SteelML)",
+ "rows": [
+  {
+   "unit_id": "u_643a27a7f60f",
+   "class": "markerless-plain",
+   "jp": "星の髪飾り（ほしのかみかざり）\\n装備すると{1A}防御力が\\n·12··10·ポイントあがる",
+   "jp_show": "星の髪飾り（ほしのかみかざり）\\n装備すると 防御力が\\n[12][10]ポイントあがる",
+   "en": "Star Hairpin\\nEquip: Defense +[12][10]"
+  },
+  {
+   "unit_id": "u_10e758daa500",
+   "class": "markerless-plain",
+   "jp": "星の盾（ほしのたて）\\n装備すると{1A}防御力が\\n·13··17·ポイントあがる",
+   "jp_show": "星の盾（ほしのたて）\\n装備すると 防御力が\\n[13][17]ポイントあがる",
+   "en": "Star Shield\\nEquip: Defense +[13][17]"
+  },
+  {
+   "unit_id": "u_ca9e7070f003",
+   "class": "markerless-plain",
+   "jp": "鋼鉄の鎧（はがねのよろい）\\n装備すると{1A}防御力が\\n·16··10·ポイントあがる",
+   "jp_show": "鋼鉄の鎧（はがねのよろい）\\n装備すると 防御力が\\n[16][10]ポイントあがる",
+   "en": "Steel Armor\\nEquip: Defense +[16][10]"
+  },
+  {
+   "unit_id": "u_1cfe087f3558",
+   "class": "dialogue",
+   "jp": "この先少し沖に出て{1A}南へ行くとね\\n{1A}昔{1A}ムラサキ真珠のとれた島がね\\n{1A}あるって{1B}{1A}今でもとれるのかな？",
+   "jp_show": "この先少し沖に出て 南へ行くとね\\n 昔 ムラサキ真珠のとれた島がね\\n あるって 今でもとれるのかな？",
+   "en": "Go a bit offshore from here and head south,\\nand there's an island where Purple Pearl was once found.\\nI wonder if they still find them there?"
+  }
+ ]
+}

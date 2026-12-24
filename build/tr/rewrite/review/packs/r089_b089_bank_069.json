@@ -1,0 +1,153 @@
+{
+ "batch_id": "r089_b089_bank_069",
+ "names": "カリアランド = Karialand; シーアランド = Sealand; ユーアランド = Yourland; 邪王バーブ = Baab; 邪帝ギール = Gheel; 石像 = Stone Idol (short: Idol); ビマール = Bimaal; ポロッサ = Porossa; トムス = Tomus; 邪王 = Evil King; モンビット族 = Monbit; ロシル族 = Rosil",
+ "rows": [
+  {
+   "unit_id": "u_56536877dca2",
+   "class": "dialogue",
+   "jp": "やあ{1B}{1A}ここは{1A}トムスの村さ{1B}\\n{1A}ぼくたちロシル族の{1A}村なんだよ\\n{1A}貝ガラの{1A}うちに住んでんだよっ",
+   "jp_show": "やあ ここは トムスの村さ \\n ぼくたちロシル族の 村なんだよ\\n 貝ガラの うちに住んでんだよっ",
+   "en": "Hey, this is Tomus Village.\\nIt's our Rosil village.\\nWe live in shell houses!"
+  },
+  {
+   "unit_id": "u_434389484f0f",
+   "class": "dialogue",
+   "jp": "うちら{1A}トムスの村は漁師の村だ\\n{1A}きれいな海は{1A}うちらの宝だで{1B}\\n{1A}このきれいな海を{1A}守らんとなあ{1B}",
+   "jp_show": "うちら トムスの村は漁師の村だ\\n きれいな海は うちらの宝だで \\n このきれいな海を 守らんとなあ",
+   "en": "Tomus Village is a fishing village.\\nThe pure sea is our treasure.\\nWe must save this pure sea."
+  },
+  {
+   "unit_id": "u_1620ae83159e",
+   "class": "dialogue",
+   "jp": "あんたも{1A}もう知っとろうが{1B}\\n{1A}あの{1A}邪王バーブがやられたってな\\n{1A}となると…{1A}守り神の石像が…\\n{1E}石像が{1A}ぶじほこらに安置されれば\\n{1A}水も海も{1A}きれいになるのだが…\\n{1A}神よ{1B}{1A}奇跡を{1B}{1A}我らに奇跡を{1B}",
+   "jp_show": "あんたも もう知っとろうが \\n あの 邪王バーブがやられたってな\\n となると… 守り神の石像が…\\n{1E}石像が ぶじほこらに安置されれば\\n 水も海も きれいになるのだが…\\n 神よ 奇跡を 我らに奇跡を",
+   "en": "You know by now, right?\\nEvil King Baab was slain.\\nSo... the guardian Idol...\\n{1E}If the Idol rests safe in its shrine,\\nwater and sea grow clean...\\nGod, give us a miracle, a miracle!"
+  },
+  {
+   "unit_id": "u_edb7d5a3e250",
+   "class": "dialogue",
+   "jp": "あんたも{1A}旅をしながら聞いたろ？\\n{1A}この海は{1A}すっかり汚れてしまって\\n{1A}死の海になってしまったことを…\\n{1E}\\nうちらあ{1A}漁師の村だでよ\\n{1A}こんなに{1A}困っちまうこたあねえ\\n{1A}邪王バーブのしわざらしいが…\\n{1E}\\nバーブを{1A}どうする力もねえし\\n{1A}守り神の石像を{1A}とり返すことも\\n{1A}うちらには{1A}できねえこんだ…",
+   "jp_show": "あんたも 旅をしながら聞いたろ？\\n この海は すっかり汚れてしまって\\n 死の海になってしまったことを…\\n{1E}\\nうちらあ 漁師の村だでよ\\n こんなに 困っちまうこたあねえ\\n 邪王バーブのしわざらしいが…\\n{1E}\\nバーブを どうする力もねえし\\n 守り神の石像を とり返すことも\\n うちらには できねえこんだ…",
+   "en": "You heard it on your travels, didn't you?\\nThis sea is completely polluted now,\\na sea of death...\\n{1E}\\nWe're a fishing village.\\nWe've never been in such trouble.\\nIt seems to be Evil King Baab's doing...\\n{1E}\\nWe've no power to deal with Baab,\\nand we can't even take back\\nthe guardian Stone Idol... not us...\\n{1E}\\nIf the sea doesn't get clean, all of us in Tomus Village will starve. We just don't know what to do..."
+  },
+  {
+   "unit_id": "u_7c7a5d9bb963",
+   "class": "dialogue",
+   "jp": "私たち{1A}朝早く起きて\\n{1A}みんなで{1A}あみを引くんですの\\n{1A}朝の海は{1A}とてもきもちいいのよー",
+   "jp_show": "私たち 朝早く起きて\\n みんなで あみを引くんですの\\n 朝の海は とてもきもちいいのよー",
+   "en": "We get up early in the morning\\nand all pull in the nets together.\\nThe morning sea feels so nice."
+  },
+  {
+   "unit_id": "u_c5aee2a8cfd9",
+   "class": "dialogue",
+   "jp": "久しぶりに{1A}村人みんなで\\n{1A}あみを引いたんですのよ{1B}\\n{1A}きれいな海は{1A}きもちいいわー{1B}",
+   "jp_show": "久しぶりに 村人みんなで\\n あみを引いたんですのよ \\n きれいな海は きもちいいわー",
+   "en": "For the first time in ages, all of us\\npulled in the nets together.\\nA clean sea feels so nice."
+  },
+  {
+   "unit_id": "u_b9c4abe5286b",
+   "class": "dialogue",
+   "jp": "そう{1A}そういえば{1A}その時\\n{1A}あみに{1A}古くて汚ないつぼが\\n{1A}ひっかかってしまったのよね\\n{1E}でも{1A}形がめずらしかったので\\n{1A}村長さんが{1A}持ってかえられたわ{1B}",
+   "jp_show": "そう そういえば その時\\n あみに 古くて汚ないつぼが\\n ひっかかってしまったのよね\\n{1E}でも 形がめずらしかったので\\n 村長さんが 持ってかえられたわ",
+   "en": "Yes, now I recall, back then\\nan old, dirty pot snagged in the net.\\n{1E}But its shape was so rare,\\nthe village chief took it home."
+  },
+  {
+   "unit_id": "u_8dc58415e0a4",
+   "class": "dialogue",
+   "jp": "昔は{1A}村人みんなで\\n{1A}あみを引いたものですの\\n{1A}そうしますとね{1A}時には…\\n{1E}潮に流されてきたのか\\n{1A}魚にまじって{1A}めずらしい物が\\n{1A}かかったりしたものですわ{1B}\\n{1E}でも{1A}この死の海では\\n{1A}あみを引くことも{1A}できません\\n{1A}海は{1A}きれいにならないのかしら…",
+   "jp_show": "昔は 村人みんなで\\n あみを引いたものですの\\n そうしますとね 時には…\\n{1E}潮に流されてきたのか\\n 魚にまじって めずらしい物が\\n かかったりしたものですわ \\n{1E}でも この死の海では\\n あみを引くことも できません\\n 海は きれいにならないのかしら…",
+   "en": "In the old days, all the villagers\\nused to pull in the nets together.\\nAnd sometimes...\\n{1E}Perhaps carried in by the tide,\\nunusual things got caught with the fish.\\n{1E}But in this sea of death,\\nwe can't even pull in the nets.\\nWill the sea ever be clean again..."
+  },
+  {
+   "unit_id": "u_c9e11b9daee8",
+   "class": "dialogue",
+   "jp": "すぐ西の半島には{1A}遺跡があってな\\n{1A}なんでも{1A}人々のために\\n{1A}平和を祈ってる人が{1A}いるそうだな",
+   "jp_show": "すぐ西の半島には 遺跡があってな\\n なんでも 人々のために\\n 平和を祈ってる人が いるそうだな",
+   "en": "On the peninsula just west of here are ruins.\\nI hear someone there prays for peace\\nfor the sake of the people."
+  },
+  {
+   "unit_id": "u_3a07ed55ca30",
+   "class": "dialogue",
+   "jp": "本当は{1A}モンビット族やドラゴンが\\n{1A}生きているんじゃないかって\\n{1A}思ってしまいますわ{1B}",
+   "jp_show": "本当は モンビット族やドラゴンが\\n 生きているんじゃないかって\\n 思ってしまいますわ",
+   "en": "I can't help thinking that maybe\\nthe Monbit and the dragons\\nare still alive."
+  },
+  {
+   "unit_id": "u_09caade8bf57",
+   "class": "dialogue",
+   "jp": "だって{1A}ユーアランドも\\n{1A}カリアランドも{1A}シーアランドでも\\n{1A}奇跡のように{1A}邪王が倒れて{1B}\\n{1E}きっと{1A}いつか邪悪の軍団が\\n{1A}ほろぼされる日が{1A}くるわよ{1B}\\n{1A}早く平和な世界になってほしいわ{1B}",
+   "jp_show": "だって ユーアランドも\\n カリアランドも シーアランドでも\\n 奇跡のように 邪王が倒れて \\n{1E}きっと いつか邪悪の軍団が\\n ほろぼされる日が くるわよ \\n 早く平和な世界になってほしいわ",
+   "en": "After all, in Yourland, Karialand,\\nand Sealand too, the Evil King fell\\nas if by a miracle.\\n{1E}Surely one day the army of the evil one\\nwill be destroyed.\\nI want peace in the world soon."
+  },
+  {
+   "unit_id": "u_bff1e2a5addf",
+   "class": "dialogue",
+   "jp": "耳の長い女の子を{1A}さがしてるの？\\n{1A}さあねえ{1A}昔いたモンビット族は\\n{1A}耳が長かったけどねえ…\\n{1E}モンビット族は{1A}ほろびてしまって\\n{1A}もういないと聞きますしねえ…\\n{1A}あら{1A}あなたも耳が長いのねえ",
+   "jp_show": "耳の長い女の子を さがしてるの？\\n さあねえ 昔いたモンビット族は\\n 耳が長かったけどねえ…\\n{1E}モンビット族は ほろびてしまって\\n もういないと聞きますしねえ…\\n あら あなたも耳が長いのねえ",
+   "en": "Seeking a long-eared girl?\\nHmm, who knows. The Monbit of old\\nhad long ears, though...\\n{1E}I hear the Monbit died out\\nand are gone now...\\nOh, your ears are long too."
+  },
+  {
+   "unit_id": "u_d9ba8a725016",
+   "class": "dialogue",
+   "jp": "へーっ{1B}{1A}旅をしてるのかい？\\n{1A}そんじゃさあ{1A}つりかごに\\n{1A}乗ったこと{1A}あんだろ？\\n{1E}いいなあー\\n{1A}おいらも{1A}山を越えて\\n{1A}西の国の方へ{1A}行ってみてえなー",
+   "jp_show": "へーっ 旅をしてるのかい？\\n そんじゃさあ つりかごに\\n 乗ったこと あんだろ？\\n{1E}いいなあー\\n おいらも 山を越えて\\n 西の国の方へ 行ってみてえなー",
+   "en": "Oh, you're traveling?\\nThen have you ridden\\na hanging basket?\\n{1E}Lucky you.\\nI want to cross the mountains\\nand see the west too."
+  },
+  {
+   "unit_id": "u_c87912a7019a",
+   "class": "dialogue",
+   "jp": "やあ{1B}{1A}君も旅をしているのかい？\\n{1A}ぼくも{1A}旅の途中なんだ\\n{1A}東の方から{1A}来たのさ{1B}",
+   "jp_show": "やあ 君も旅をしているのかい？\\n ぼくも 旅の途中なんだ\\n 東の方から 来たのさ",
+   "en": "Hey, are you traveling too?\\nI'm on a trip myself.\\nI came from the east."
+  },
+  {
+   "unit_id": "u_e3196a8be390",
+   "class": "dialogue",
+   "jp": "ふーん{1A}耳の長い女の子の話？\\n{1A}そうかぁ{1A}聞いたことないなぁ…\\n{1A}そうだ{1B}",
+   "jp_show": "ふーん 耳の長い女の子の話？\\n そうかぁ 聞いたことないなぁ…\\n そうだ",
+   "en": "Hmm, a girl with long ears?\\nI see... I've never heard of her...\\nOh, I know."
+  },
+  {
+   "unit_id": "u_69fe864c9203",
+   "class": "dialogue",
+   "jp": "ぼくもいっしょに{1A}探してやるよ{1B}\\n{1A}実は{1A}ひとりで旅をするのが{1A}少し\\n{1A}さびしいなって{1A}思ってたんだ",
+   "jp_show": "ぼくもいっしょに 探してやるよ \\n 実は ひとりで旅をするのが 少し\\n さびしいなって 思ってたんだ",
+   "en": "I'll search with you.\\nTruth is, I'd been thinking\\nthat traveling alone is a bit lonely."
+  },
+  {
+   "unit_id": "u_2159d852beb7",
+   "class": "dialogue",
+   "jp": "ねっ{1B}{1A}いいだろ？\\n{1A}えへへっ{1A}決ーめたっと{1B}\\n{1A}",
+   "jp_show": "ねっ いいだろ？\\n えへへっ 決ーめたっと \\n",
+   "en": "Right? That's fine, isn't it?\\nHeh heh, it's decided then."
+  },
+  {
+   "unit_id": "u_7330c2f3fce5",
+   "class": "markerless-plain",
+   "jp": "旅の少年が\\n＠Ｍと＠Ｄの\\n仲間に{1A}加わった",
+   "jp_show": "旅の少年が\\n@Mと@Dの\\n仲間に 加わった",
+   "en": "The boy traveler joined\\n@M and @D's group."
+  },
+  {
+   "unit_id": "u_cab0ddade361",
+   "class": "dialogue",
+   "jp": "えーとね{1A}ほ{1A}ほく{1A}ほく…‥そ{1B}\\n{1A}北西の方に{1A}ほこらがあるのよね\\n{1A}そこから{1A}ポロッサの町に入るのよ",
+   "jp_show": "えーとね ほ ほく ほく…‥そ \\n 北西の方に ほこらがあるのよね\\n そこから ポロッサの町に入るのよ",
+   "en": "Um... n-n-north... north...\\nA shrine's to the northwest.\\nFrom there you enter Porossa."
+  },
+  {
+   "unit_id": "u_d26a5d00e0f0",
+   "class": "dialogue",
+   "jp": "ビマールの町にゃ{1A}踊りのうまい\\n{1A}かわええ{1A}女の子がいるってな\\n{1A}一度{1A}見に行ってみてえもんだな",
+   "jp_show": "ビマールの町にゃ 踊りのうまい\\n かわええ 女の子がいるってな\\n 一度 見に行ってみてえもんだな",
+   "en": "In Bimaal, they say a cute girl\\ndances really well.\\nI'd like to see her once."
+  },
+  {
+   "unit_id": "u_4eec8034f26c",
+   "class": "dialogue",
+   "jp": "邪帝ギールの邪悪の軍団が\\n{1A}うようよいるというのに\\n{1A}旅をするなんて{1A}勇気があるのねえ",
+   "jp_show": "邪帝ギールの邪悪の軍団が\\n うようよいるというのに\\n 旅をするなんて 勇気があるのねえ",
+   "en": "Evil Emperor Gheel's army of the evil one\\nis swarming everywhere,\\nand you're traveling? You're brave."
+  }
+ ]
+}

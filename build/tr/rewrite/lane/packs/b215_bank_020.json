@@ -1,0 +1,54 @@
+{
+ "batch_id": "b215_bank_020",
+ "scene": "bank_020",
+ "prev": [],
+ "next": [],
+ "names": "アイスボンバ = Ice Bomber (short: IceBomb); マランゼ = Maranze; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_3ad66b1823ab",
+   "class": "markerless-plain",
+   "role": "inline-candidate",
+   "constraints": "max_slot=18",
+   "jp": "＠·10·は\\n念波を{1A}使った{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n念波を 使った \\n",
+   "legacy_len": 18
+  },
+  {
+   "unit_id": "u_d7341720c146",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=70",
+   "jp": "＠·10·は\\n立て札の\\n文字を{1A}読んだ{1B}\\n",
+   "jp_show": "@[10]は\\n立て札の\\n文字を 読んだ \\n",
+   "legacy_len": 29
+  },
+  {
+   "unit_id": "u_0ea954477d20",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "北{1A}マランゼの村\\n{1A}東{1A}モンビットの遺跡\\n{1A}南{1A}高山のため通行不可",
+   "jp_show": "北 マランゼの村\\n 東 モンビットの遺跡\\n 南 高山のため通行不可",
+   "legacy_len": 62
+  },
+  {
+   "unit_id": "u_4e05a1e75045",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=32",
+   "jp": "＠Ｓは\\nアイスボンバを{1A}氷山に打ちつけた{1B}\\nすると…",
+   "jp_show": "@Sは\\nアイスボンバを 氷山に打ちつけた \\nすると…",
+   "legacy_len": 44
+  },
+  {
+   "unit_id": "u_aabae63e2dd3",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=34",
+   "jp": "氷山は{1A}砕け散った{1B}\\n内陸へ通じる{1A}道は開かれた",
+   "jp_show": "氷山は 砕け散った \\n内陸へ通じる 道は開かれた",
+   "legacy_len": 51
+  }
+ ]
+}

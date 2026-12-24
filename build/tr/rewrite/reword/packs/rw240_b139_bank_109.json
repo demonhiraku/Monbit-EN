@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw240_b139_bank_109",
+ "source_batch": "b139_bank_109",
+ "scene": "bank_109",
+ "names": "アメリランド = Amerirand; 邪帝ギール = Gheel; オンアダ = Onada; セイドン = Seidon; ターラ = Tara",
+ "fingerprint": "2df0320b474fed05",
+ "rows": [
+  {
+   "unit_id": "u_db2b7f12c5c5",
+   "class": "dialogue",
+   "jp": "えれえこったよお{1B}\\n{1A}いったい{1A}何がどーしたってんだ？\\n{1A}\\n{1E}む{1A}村が…{1A}海へ流されちまった{1B}\\n{1A}どーしたらええんだよぉー",
+   "jp_show": "えれえこったよお \\n いったい 何がどーしたってんだ？\\n \\n{1E}む 村が… 海へ流されちまった \\n どーしたらええんだよぉー",
+   "old_en": "What a disaster!\\nWhat in the world happened?\\n \\n{1E}The village... the village got swept out to sea!\\nWhat are we supposed to do now?!",
+   "constraints": "max_slot=66;lines<=1",
+   "fit": {
+    "src": "66",
+    "enc_bytes": "82",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=66;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fedea564d6dc",
+   "class": "dialogue",
+   "jp": "私たちの村は\\n{1A}前は{1A}もっと北の方にあったのよ\\n{1A}それが{1A}流されてしまって…\\n{1E}でも{1A}住めば都よね{1B}\\n{1A}ここも{1A}けっこう\\n{1A}住みやすい{1A}いい土地だわ{1B}",
+   "jp_show": "私たちの村は\\n 前は もっと北の方にあったのよ\\n それが 流されてしまって…\\n{1E}でも 住めば都よね \\n ここも けっこう\\n 住みやすい いい土地だわ",
+   "old_en": "Our village used to be\\nmuch farther north.\\nBut it got swept away...\\n{1E}Still, home is wherever you make it.\\nThis place is actually\\nquite a nice, easy place to live.",
+   "constraints": "max_slot=87;lines<=1",
+   "fit": {
+    "src": "87",
+    "enc_bytes": "107",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "8",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=87;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fcb8b4e79543",
+   "class": "dialogue",
+   "jp": "や{1A}やだわー\\n{1A}ここは{1A}どこなのかしら？\\n{1A}変な{1A}お城も見えるし…恐いわ",
+   "jp_show": "や やだわー\\n ここは どこなのかしら？\\n 変な お城も見えるし…恐いわ",
+   "old_en": "Oh, no...\\nWhere in the world is this?\\nI can see a strange castle too... I'm scared.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "54",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_72c516a8ca38",
+   "class": "dialogue",
+   "jp": "いったい{1A}どうなってんの？\\n{1A}この村は{1A}呪われてるわ{1B}\\n{1A}ど{1A}どうしましょう…",
+   "jp_show": "いったい どうなってんの？\\n この村は 呪われてるわ \\n ど どうしましょう…",
+   "old_en": "What on earth is going on?\\nThis village is cursed.\\nWh-what should we do...",
+   "constraints": "max_slot=42;lines<=1",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "48",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2e4391a2e913",
+   "class": "dialogue",
+   "jp": "まったく{1A}やんなっちゃうわね\\n{1A}寒くて{1A}寒くて\\n{1A}まるで{1A}呪われているようだわ{1B}",
+   "jp_show": "まったく やんなっちゃうわね\\n 寒くて 寒くて\\n まるで 呪われているようだわ",
+   "old_en": "Honestly, I've had enough.\\nIt's so cold, so cold.\\nIt's as if we were cursed.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "49",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_b3009af23f90",
+   "class": "dialogue",
+   "jp": "やあ{1B}\\n{1A}セイドンに言って\\n{1A}村を{1A}救ってくれた人だったね",
+   "jp_show": "やあ \\n セイドンに言って\\n 村を 救ってくれた人だったね",
+   "old_en": "Hey there.\\nYou're the ones who told Seidon\\nand saved the village, aren't you?",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "52",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_eab2f5b7492e",
+   "class": "dialogue",
+   "jp": "あん時は\\n{1A}ほんとに{1A}ありがとう{1B}\\n{1A}また{1A}村に来てくれてうれしいな{1B}",
+   "jp_show": "あん時は\\n ほんとに ありがとう \\n また 村に来てくれてうれしいな",
+   "old_en": "Thank you so much\\nback then.\\nI'm glad you came to the village again.",
+   "constraints": "max_slot=38;lines<=1",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "43",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "122",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_8e68807fa231",
+   "class": "dialogue",
+   "jp": "すっごい{1B}{1A}すごいぜ{1B}\\n{1A}セイドンが{1A}村を助けてくれた{1B}\\n{1A}見かけによらず{1A}いい奴なんだなー",
+   "jp_show": "すっごい すごいぜ \\n セイドンが 村を助けてくれた \\n 見かけによらず いい奴なんだなー",
+   "old_en": "Amazing, just amazing!\\nSeidon saved the village.\\nHe's a good guy, despite how he looks!",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "62",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "147",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  }
+ ]
+}

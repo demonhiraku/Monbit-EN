@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw341_b197_bank_169",
+ "source_batch": "b197_bank_169",
+ "scene": "bank_169",
+ "names": "邪王バーブ = Baab; 邪王ビング = Bing; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; オーロラの鏡 = Aurora Mirror (short: Aurora); ランス = Reims; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "05caa35f46e6e8eb",
+ "rows": [
+  {
+   "unit_id": "u_0670de4e43f2",
+   "class": "markerless-plain",
+   "jp": "ビングは{1A}その瞳から\\n赤い光を放つと\\n＠·10·たちの目を{1A}射ぬいた",
+   "jp_show": "ビングは その瞳から\\n赤い光を放つと\\n@[10]たちの目を 射ぬいた",
+   "old_en": "Bing shot red light from those eyes\\nand pierced through the eyes of @[10] and the others.",
+   "constraints": "max_slot=39",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "60",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "162",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39"
+   }
+  },
+  {
+   "unit_id": "u_a87abeb4dc82",
+   "class": "dialogue",
+   "jp": "まあ{1A}よく来られました{1A}旅の方\\n{1A}私が{1A}城の主ビングですわ\\n{1A}",
+   "jp_show": "まあ よく来られました 旅の方\\n 私が 城の主ビングですわ\\n",
+   "old_en": "My, how good of you to come, traveler.\\n I am Bing, mistress of this castle.\\n",
+   "constraints": "max_slot=37;lines<=3",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "46",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_aba7f9d5b996",
+   "class": "dialogue",
+   "jp": "えっ{1B}？{1A}私が…{1A}邪王{1B}？\\n{1A}あら{1A}どこでそのような\\n{1A}根も葉もない{1A}うわさを…ほほ",
+   "jp_show": "えっ ？ 私が… 邪王 ？\\n あら どこでそのような\\n 根も葉もない うわさを…ほほ",
+   "old_en": "Eh? I... the Evil King?\\n Oh my, wherever did you hear\\n such baseless rumors... ho ho.",
+   "constraints": "max_slot=49;lines<=3",
+   "fit": {
+    "src": "49",
+    "enc_bytes": "58",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "157",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=49;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5a340fe4758d",
+   "class": "record",
+   "jp": "ほ",
+   "jp_show": "ほ",
+   "old_en": "Ho",
+   "constraints": "max_slot=1",
+   "fit": {
+    "src": "1",
+    "enc_bytes": "2",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "16",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=1"
+   }
+  }
+ ]
+}

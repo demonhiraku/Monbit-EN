@@ -1,0 +1,62 @@
+{
+ "batch_id": "r108_b108_bank_082",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 石像 = Stone Idol (short: Idol); モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_b41ee907d914",
+   "class": "dialogue",
+   "jp": "大神官の剣の力は\\n{1A}まことにすさまじく\\n{1A}邪悪を断ち切ると{1A}聞きます",
+   "jp_show": "大神官の剣の力は\\n まことにすさまじく\\n 邪悪を断ち切ると 聞きます",
+   "en": "The Great Priest's Sword's power is\\n truly tremendous, they say it\\n cuts through evil itself."
+  },
+  {
+   "unit_id": "u_74e9830c2150",
+   "class": "record",
+   "jp": "必ずや{1A}邪帝ギールを\\n{1A}倒すことが{1A}できましょう{1B}",
+   "jp_show": "必ずや 邪帝ギールを\\n 倒すことが できましょう",
+   "en": "Surely we can defeat\\n Evil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_fe727a989343",
+   "class": "dialogue",
+   "jp": "いやいや{1A}よく来られましたの\\n{1A}なるほど{1A}大神官の剣の力を\\n{1A}蘇えらすために…\\n{1E}カリアランドの石像は{1A}緑の守り神\\n{1A}母なる大地の恵みが{1A}その剣に\\n{1A}力を{1A}与えてくださいましょう\\n{1E}さあ{1A}どうぞ{1B}\\n{1A}石像の前に立ち{1A}大神官の剣を\\n{1A}天に{1A}かざすのです{1B}",
+   "jp_show": "いやいや よく来られましたの\\n なるほど 大神官の剣の力を\\n 蘇えらすために…\\n{1E}カリアランドの石像は 緑の守り神\\n 母なる大地の恵みが その剣に\\n 力を 与えてくださいましょう\\n{1E}さあ どうぞ \\n 石像の前に立ち 大神官の剣を\\n 天に かざすのです",
+   "en": "Oh my, how good of you to come.\\n I see, so you would revive the\\n power of the Great Priest's Sword...\\n{1E}The Stone Idol of Karialand is the\\n guardian of green. The bounty of\\n Mother Earth shall lend its power\\n to that sword.\\n{1E}Now then, please.\\n Stand before the Stone Idol and\\n raise the Great Priest's Sword\\n to the heavens."
+  },
+  {
+   "unit_id": "u_4a64257ab3a0",
+   "class": "dialogue",
+   "jp": "石像は{1A}それぞれの国の守り神\\n{1A}そこに住む人々に{1A}自然の恵みを\\n{1A}与えてくれるのですじゃ{1B}\\n{1E}大切な石像が{1A}二度と再び\\n{1A}奪われたりせぬよう{1A}わしも\\n{1A}気合いを入れて{1A}番をしますじゃ{1B}",
+   "jp_show": "石像は それぞれの国の守り神\\n そこに住む人々に 自然の恵みを\\n 与えてくれるのですじゃ \\n{1E}大切な石像が 二度と再び\\n 奪われたりせぬよう わしも\\n 気合いを入れて 番をしますじゃ",
+   "en": "Each Stone Idol guards its country,\\ngiving nature's bounty to the\\npeople there.\\n{1E}So our precious Stone Idols are\\nnever stolen again, I'll guard\\nthem with all my heart."
+  },
+  {
+   "unit_id": "u_fb61334ad555",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}人々を代表して{1A}お礼いたします\\n{1A}それにしても{1A}あなたは……\\n{1E}そうか{1B}{1A}モンビット族の方ですね\\n{1A}連れていられるのは{1A}ドラゴン{1B}？\\n{1A}す{1A}すごい{1B}{1A}皆に知らせ……\\n{1E}あ{1A}いや{1A}すいません…そうでした\\n{1A}邪悪の者に知られてはいけませんな\\n{1A}どうりで{1A}勇気も人一倍ですなあ\\n{1E}さあ{1B}{1A}外へ出て見てください{1B}\\n{1A}あなたの勇気と力が{1A}今{1A}こうして\\n{1A}緑の大地を{1A}よみがえらせました{1B}",
+   "jp_show": "ありがとう ございました \\n 人々を代表して お礼いたします\\n それにしても あなたは……\\n{1E}そうか モンビット族の方ですね\\n 連れていられるのは ドラゴン ？\\n す すごい 皆に知らせ……\\n{1E}あ いや すいません…そうでした\\n 邪悪の者に知られてはいけませんな\\n どうりで 勇気も人一倍ですなあ\\n{1E}さあ 外へ出て見てください \\n あなたの勇気と力が 今 こうして\\n 緑の大地を よみがえらせました",
+   "en": "Thank you so much.\\n On behalf of the people, I thank you.\\n And yet, you are......\\n{1E}I see, you're of the Monbit tribe.\\n And your companion is a dragon?\\n A-amazing! I must tell all......\\n{1E}Ah, no, sorry... that's right.\\n The evil one must not know.\\n No wonder your courage is twice\\n theirs.\\n{1E}Now go out and see.\\n Your courage and strength have now\\n revived the green land."
+  },
+  {
+   "unit_id": "u_c6481e901ed3",
+   "class": "dialogue",
+   "jp": "おお{1B}{1A}あなたがお持ちの物は…\\n{1A}まぎれもなく{1A}守り神の石像{1B}{1B}\\n{1A}なんと{1A}ありがたいことじゃ{1B}",
+   "jp_show": "おお あなたがお持ちの物は…\\n まぎれもなく 守り神の石像 \\n なんと ありがたいことじゃ",
+   "en": "Oh, what you hold is...\\n without a doubt the guardian's\\n Stone Idol. How blessed!"
+  },
+  {
+   "unit_id": "u_9d00e7a91ad0",
+   "class": "dialogue",
+   "jp": "お願いします{1B}{1A}さあ早く{1A}その…\\n{1A}その台座に{1A}石像をっ{1B}{1B}\\n{1A}大地に緑も復活するはずじゃっ{1B}",
+   "jp_show": "お願いします さあ早く その…\\n その台座に 石像をっ \\n 大地に緑も復活するはずじゃっ",
+   "en": "Please, hurry, now! Put the Stone Idol\\n on that pedestal... Green will return to the land!"
+  },
+  {
+   "unit_id": "u_720b1836e525",
+   "class": "dialogue",
+   "jp": "おお{1A}なんてことじゃ…どうしよう\\n{1A}カリアランドの守り神の石像が\\n{1A}恐しい溶岩の化け物に盗まれて…\\n{1E}おかげで{1A}木々は枯れ\\n{1A}地には{1A}溶岩が噴き出して\\n{1A}荒れ果てた大陸となってしまった{1B}",
+   "jp_show": "おお なんてことじゃ…どうしよう\\n カリアランドの守り神の石像が\\n 恐しい溶岩の化け物に盗まれて…\\n{1E}おかげで 木々は枯れ\\n 地には 溶岩が噴き出して\\n 荒れ果てた大陸となってしまった",
+   "en": "Oh, what a terrible thing...\\n what shall we do? The Stone Idol\\n of Karialand's guardian was stolen\\n by a fearsome lava monster...\\n{1E}Because of that, the trees withered,\\n lava gushed from the ground, and\\n the continent became desolate."
+  }
+ ]
+}

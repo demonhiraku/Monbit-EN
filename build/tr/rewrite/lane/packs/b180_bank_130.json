@@ -1,0 +1,225 @@
+{
+ "batch_id": "b180_bank_130",
+ "scene": "bank_130",
+ "prev": [
+  {
+   "unit_id": "u_793ec094ced7",
+   "jp": "ギールは ひどい奴じゃ\\n わしの従者たちを その呪いで\\n 小さな姿に変えて… うううっ…"
+  },
+  {
+   "unit_id": "u_463bbcb05f92",
+   "jp": "ギールの狙いは ここにある\\n 妖星ギールのかけら\\n 邪悪の源を秘めし イン石なのじゃ"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_1ea90a106293",
+   "jp": "世界に君臨し 支配するのは\\n 唯一 この私\\n 邪帝ギールなのだ ふふふ…"
+  },
+  {
+   "unit_id": "u_1bc8ce45ee1c",
+   "jp": "おまえたち 残念だったな\\n 戦うこともできず そこで\\n 朽ち果ててしまおうとは…"
+  }
+ ],
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 王家の証 = Royal Seal (short: RoySeal); ストーク = Stoke; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_56ee74f72502",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=56;lines<=3",
+   "jp": "奴めは{1A}イン石の力を利用し\\n{1A}更に{1A}更に{1A}その邪悪の力を\\n{1A}増大させるつもりなのですじゃ",
+   "jp_show": "奴めは イン石の力を利用し\\n 更に 更に その邪悪の力を\\n 増大させるつもりなのですじゃ",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_c5a36e21c862",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "ギールを追って{1A}来られた方じゃ\\n{1A}どうか{1A}その勇気と力にて\\n{1A}ギールを{1A}倒してくだされ{1B}",
+   "jp_show": "ギールを追って 来られた方じゃ\\n どうか その勇気と力にて\\n ギールを 倒してくだされ",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_345492f74707",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "奴を倒せば{1A}呪われた従者たちも\\n{1A}元の姿に戻れますのじゃ\\n{1A}そして{1A}なによりも",
+   "jp_show": "奴を倒せば 呪われた従者たちも\\n 元の姿に戻れますのじゃ\\n そして なによりも",
+   "legacy_len": 68
+  },
+  {
+   "unit_id": "u_c11fb538320d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=66;lines<=3",
+   "jp": "平和の鐘が{1A}再び平和の時を告げ\\n{1A}永遠の平和を願って{1A}世界中に\\n{1A}その音色を{1A}ひびかせましょう{1B}",
+   "jp_show": "平和の鐘が 再び平和の時を告げ\\n 永遠の平和を願って 世界中に\\n その音色を ひびかせましょう",
+   "legacy_len": 107
+  },
+  {
+   "unit_id": "u_659bf47c9be2",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=1",
+   "jp": "おお{1A}気がつかれて{1A}良かった{1B}\\n{1A}実は{1A}とても{1A}たいへんなことが…\\n{1A}",
+   "jp_show": "おお 気がつかれて 良かった \\n 実は とても たいへんなことが…\\n",
+   "legacy_len": 51
+  },
+  {
+   "unit_id": "u_de3034fda3f8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=55;lines<=3",
+   "jp": "とうとう{1A}この地下室も\\n{1A}邪帝ギールに{1A}見つかってしまい\\n{1A}わしも{1A}兵士も{1A}何もできずに…",
+   "jp_show": "とうとう この地下室も\\n 邪帝ギールに 見つかってしまい\\n わしも 兵士も 何もできずに…",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_32778b53285b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=61;lines<=3",
+   "jp": "邪帝ギールはイン石を{1A}奪うとすぐ\\n{1A}下界へと{1A}舞いおりて行きおって…\\n{1A}恐ろしいことに{1A}なってしまった",
+   "jp_show": "邪帝ギールはイン石を 奪うとすぐ\\n 下界へと 舞いおりて行きおって…\\n 恐ろしいことに なってしまった",
+   "legacy_len": 95
+  },
+  {
+   "unit_id": "u_0b37606138b1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=62;lines<=3",
+   "jp": "イン石に秘められた{1A}邪悪の源を\\n{1A}ギールが{1A}その体に{1A}浴びた時\\n{1A}それこそ{1A}奴は{1A}天下無敵に…{1B}",
+   "jp_show": "イン石に秘められた 邪悪の源を\\n ギールが その体に 浴びた時\\n それこそ 奴は 天下無敵に…",
+   "legacy_len": 96
+  },
+  {
+   "unit_id": "u_94b21804ea0c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "どうか{1A}どうか{1A}一刻も早く\\n{1A}下界へ戻り{1A}ギールを…{1B}\\n{1A}でないと{1A}世界は",
+   "jp_show": "どうか どうか 一刻も早く\\n 下界へ戻り ギールを… \\n でないと 世界は",
+   "legacy_len": 53
+  },
+  {
+   "unit_id": "u_d6956ca7169b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "混乱と恐怖の支配する\\n{1A}邪悪の魔界と{1A}化しましょうぞ\\n{1A}",
+   "jp_show": "混乱と恐怖の支配する\\n 邪悪の魔界と 化しましょうぞ\\n",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_88352bea9b52",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "かけがえのない{1A}この世界\\n{1A}決して{1A}ギールなんぞに\\n{1A}奪われては{1A}なりませぬ{1B}{1B}",
+   "jp_show": "かけがえのない この世界\\n 決して ギールなんぞに\\n 奪われては なりませぬ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_01aff7b414f3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "一度{1A}シーアランドの\\n{1A}ストークのほこらを\\n{1A}訪ねなさると{1A}よいじゃろう",
+   "jp_show": "一度 シーアランドの\\n ストークのほこらを\\n 訪ねなさると よいじゃろう",
+   "legacy_len": 60
+  },
+  {
+   "unit_id": "u_d7ab628c3d4a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "モンビット族に{1A}ゆかりの者が\\n{1A}いるはずゆえ{1A}助けも\\n{1A}あるやも{1A}知れ",
+   "jp_show": "モンビット族に ゆかりの者が\\n いるはずゆえ 助けも\\n あるやも 知れ",
+   "legacy_len": 61
+  },
+  {
+   "unit_id": "u_a12716e22d03",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=5",
+   "jp": "ませぬでの",
+   "jp_show": "ませぬでの",
+   "legacy_len": 5
+  },
+  {
+   "unit_id": "u_fe0ed2af8df1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "どうか{1A}どうか{1A}その力で\\n{1A}邪帝ギールの{1A}野望を\\n{1A}打ち砕いて{1A}くだされっ{1B}{1B}",
+   "jp_show": "どうか どうか その力で\\n 邪帝ギールの 野望を\\n 打ち砕いて くだされっ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_263f2ab5fe85",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=156;lines<=1",
+   "jp": "あ…{1A}そうじゃった{1B}\\n{1A}＠Ｍどの\\n{1A}\\n{1E}一度{1A}シーアランドの\\n{1A}ストークのほこらを\\n{1A}訪ねなさると{1A}よいじゃろう\\n{1E}モンビット族に{1A}ゆかりの者が\\n{1A}いるはずゆえ{1A}助けも\\n{1A}あるやも{1A}知れませぬでの\\n{1E}どうか{1A}どうか{1A}その力で\\n{1A}邪帝ギールの{1A}野望を\\n{1A}打ち砕いて{1A}くだされっ{1B}{1B}",
+   "jp_show": "あ… そうじゃった \\n @Mどの\\n \\n{1E}一度 シーアランドの\\n ストークのほこらを\\n 訪ねなさると よいじゃろう\\n{1E}モンビット族に ゆかりの者が\\n いるはずゆえ 助けも\\n あるやも 知れませぬでの\\n{1E}どうか どうか その力で\\n 邪帝ギールの 野望を\\n 打ち砕いて くだされっ",
+   "legacy_len": 209
+  },
+  {
+   "unit_id": "u_cfc07ae4175c",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=8",
+   "jp": "りヂゎヂ·16·ッ{1A}ッ",
+   "jp_show": "りヂゎヂ[16]ッ ッ",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_2162a3553496",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=133",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nここに{1A}湧き出たる泉は\\n復活の泉なり\\n魂となりし者{1A}よみがえるなり{1B}\\nまた{1A}傷つきし者\\n泉に{1A}浸るがよい\\nまたたく間に{1A}傷はいえよう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nここに 湧き出たる泉は\\n復活の泉なり\\n魂となりし者 よみがえるなり \\nまた 傷つきし者\\n泉に 浸るがよい\\nまたたく間に 傷はいえよう",
+   "legacy_len": 174
+  },
+  {
+   "unit_id": "u_b6972de99507",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=201",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n我ら{1A}モンビット族は\\n天空の{1A}浮遊城にて\\n平和の神に{1A}誓いをたてたり{1B}\\n平和の証として{1A}神は\\nドラゴンを{1A}使わすと共に\\n神なる剣を{1A}与え給うた\\nその剣こそ{1A}大神官の剣\\nあまねく邪悪を{1A}討ち滅ぼすほどの\\n威力をもつ{1A}神の宝剣なり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n我ら モンビット族は\\n天空の 浮遊城にて\\n平和の神に 誓いをたてたり \\n平和の証として 神は\\nドラゴンを 使わすと共に\\n神なる剣を 与え給うた\\nその剣こそ 大神官の剣\\nあまねく邪悪を 討ち滅ぼすほどの\\n威力をもつ 神の宝剣なり",
+   "legacy_len": 253
+  },
+  {
+   "unit_id": "u_6d34effe40ca",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=171",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n大神官の剣は{1A}その強大な威力がため\\n邪悪なる者の{1A}知ること無きよう\\n王の手により{1A}隠されたり\\nいざとなる時{1A}心正しき者よ{1B}\\n王家の証を持ちて{1A}シーアランドの\\nストークのほこらを{1A}訪ねるべし",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n大神官の剣は その強大な威力がため\\n邪悪なる者の 知ること無きよう\\n王の手により 隠されたり\\nいざとなる時 心正しき者よ \\n王家の証を持ちて シーアランドの\\nストークのほこらを 訪ねるべし",
+   "legacy_len": 212
+  },
+  {
+   "unit_id": "u_4a4e7c559276",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=1",
+   "jp": "わはは…{1A}わっははははは\\n{1A}約束通り{1A}王家の証は\\n{1A}くれてやる{1B}",
+   "jp_show": "わはは… わっははははは\\n 約束通り 王家の証は\\n くれてやる",
+   "legacy_len": 49
+  },
+  {
+   "unit_id": "u_b4098911c4c6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=1",
+   "jp": "だが{1A}そんなものは役にはたたん{1B}\\n{1A}なぜなら…\\n{1A}王は{1A}私だからだ{1B}",
+   "jp_show": "だが そんなものは役にはたたん \\n なぜなら…\\n 王は 私だからだ",
+   "legacy_len": 47
+  }
+ ]
+}

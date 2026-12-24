@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw050_b034_bank_030",
+ "fingerprint": "d0a2b080066e4176",
+ "units": {
+  "u_e4b4cb555333": {
+   "old": "Welcome to the hot spring inn.\\n A night is [13] gold. Will you stay?\\n",
+   "new": "Welcome to the hot spring inn.\\n A night costs [13] gold. Stay?\\n",
+   "round": 1
+  },
+  "u_a0000b389992": {
+   "old": "Oh dear.\\n You don't have enough money.",
+   "new": "Oh dear.\\n You lack the money.\\n",
+   "round": 1
+  },
+  "u_1602114679e0": {
+   "old": "Then\\n please relax and enjoy.",
+   "new": "Then\\n do relax and enjoy.\\n",
+   "round": 1
+  },
+  "u_8b87414828b0": {
+   "old": "Are you rested?\\n Then please continue your journey\\n in good spirits.",
+   "new": "Are you rested?\\n Then keep on your journey\\n in good spirits.\\n",
+   "round": 1
+  },
+  "u_41fa0505b539": {
+   "old": "With a Charm, you can return\\n here again. Is that all right?\\n",
+   "new": "A Charm lets you return\\n here again. Is that OK?\\n",
+   "round": 1
+  },
+  "u_3b16a4206fa7": {
+   "old": "The Charm of Revival costs\\n @[10] gold. Is that all right?",
+   "new": "Revival's Charm costs\\n @[10] gold. Is that OK?\\n",
+   "round": 1
+  },
+  "u_135ea4f85c34": {
+   "old": "The Charm to lift the curse costs\\n @[10] gold. Is that all right?",
+   "new": "The curse-lifting Charm costs\\n @[10] gold. All right?\\n",
+   "round": 1
+  },
+  "u_b2f5f1c592bf": {
+   "old": "Before I cast the Charm,\\n where shall I put\\n the mark of the Charm?",
+   "new": "Before I cast the Charm,\\n where do I put\\n the Charm's mark?\\n",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

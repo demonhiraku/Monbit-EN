@@ -1,0 +1,95 @@
+{
+ "batch_id": "b157_bank_116",
+ "ok": true,
+ "units": {
+  "u_7b2ad5c91536": {
+   "faithful": "I hear the town of Linton to the east was wiped out completely.\\n How terrible...\\n{1E}I wonder if Gasta village, south of Linton, was all right...?",
+   "final": "I hear Linton, to the east,\\n was wiped out completely.\\n How awful...\\n{1E}I wonder if Gasta village,\\n south of Linton,\\n was all right...?"
+  },
+  "u_33d8d864be81": {
+   "faithful": "In Rolook town in Amerirand,\\n they say there's a laundry shop.\\n{1E}If you wash some dirty lost items,\\n you might find\\n something surprisingly valuable, too.",
+   "final": "They say Rolook town in Amerirand\\n has a laundry shop.\\n{1E}Wash some dirty lost items,\\n and you might find\\n something surprisingly valuable."
+  },
+  "u_f3b8880c62e5": {
+   "faithful": "A person named Kayabashi in Linton town\\n was in the basement and escaped harm, they say.\\n{1E}Maybe I should\\n build a basement too... hmm.",
+   "final": "Kayabashi of Linton town\\n hid in the basement and escaped harm.\\n{1E}Maybe I should\\n build a basement too... hmm."
+  },
+  "u_784fb2fee34f": {
+   "faithful": "Maybe I should build a basement\\n so I can hide when trouble comes?\\n{1E}I heard before that in Linton town\\n they were building basements,\\n though.",
+   "final": "Maybe I should build a basement\\n to hide in when trouble comes?\\n{1E}I heard before that Linton town\\n was building basements,\\n though."
+  },
+  "u_623afc95883c": {
+   "faithful": "Oh, thank goodness.\\n I'm so glad.\\n \\n{1E}Lately\\n the faces of everyone in the village\\n have brightened up.\\n{1E}More and more people are starting to think\\n we mustn't lose to the evil one and his lot.",
+   "final": "Oh, thank goodness.\\n I'm so glad.\\n \\n{1E}Lately\\n everyone in the village\\n looks brighter.\\n{1E}More and more people think\\n we mustn't lose\\n to the evil one and his lot."
+  },
+  "u_6bd6cc092c7e": {
+   "faithful": "I'm afraid.\\n \\n \\n{1E}It seems everyone's hearts\\n are growing more and more desolate,\\n with no kindness or compassion...\\n{1E}More and more people are turning out\\n as if they've lost even\\n a single fragment of love.",
+   "final": "I'm afraid.\\n \\n \\n{1E}Everyone's hearts\\n seem to grow more desolate,\\n with no kindness or compassion...\\n{1E}More and more people\\n seem to have lost\\n even a fragment of love."
+  },
+  "u_11d8192c706b": {
+   "faithful": "Chiyoge zaji",
+   "final": "Chiyoge zaji"
+  },
+  "u_b93d1fb81e1f": {
+   "faithful": "Dragon Claw\\nUsed in battle, for a short time\\nit raises speed to [12] times.",
+   "final": "Dragon Claw\\nIn battle, briefly raises\\nspeed to [12] times."
+  },
+  "u_b206d2562677": {
+   "faithful": "I'm grateful to you.\\n As thanks, I'll let you have\\n one item at half price.",
+   "final": "I'm grateful to you.\\n As thanks, I'll give you\\n one item at half price."
+  },
+  "u_9634b6185aa8": {
+   "faithful": "Now, please choose\\n any one you like. \\n",
+   "final": "Now, please choose\\n any one you like. \\n"
+  },
+  "u_09a41613a4b2": {
+   "faithful": "Yes, welcome.\\n This is a weapon shop.\\n \\n{1E}Oh! Ah, it's you!\\n \\n \\n{1E}It's me!\\n When I was in trouble in Rolook town,\\n you bought Vigor Moss from me...\\n{1E}Do you remember?\\n You helped me so much then.\\n Thanks to that, I could come home like this.\\n{1E}That's right.\\n Please let me\\n thank you somehow.",
+   "final": "Yes, welcome.\\n This is a weapon shop.\\n \\n{1E}Oh! Ah, it's you!\\n \\n \\n{1E}It's me!\\n When I was in trouble in Rolook town,\\n you bought Vigor Moss from me...\\n{1E}Do you remember?\\n You helped me so much then.\\n Thanks to that, I could come home.\\n{1E}That's right.\\n Please let me\\n thank you somehow."
+  },
+  "u_8460de89d2fb": {
+   "faithful": "I'll make the shop's items half price.\\n Now, please choose\\n any one you like.",
+   "final": "I'll make the shop's items half price.\\n Now, please choose\\n any one you like."
+  },
+  "u_e6f68e3d9bc8": {
+   "faithful": "Yes, welcome.\\n This is a weapon shop.\\n \\n{1E}You're a traveler too, aren't you?\\n I also met with a terrible time\\n on my travels.\\n{1E}A fellow named Onada\\n swindled me out of my travel money,\\n and nobody would help me...\\n{1E}Well, in a world like this,\\n you can't expect others\\n to bother with you, I suppose.\\n{1E}Just the other day,\\n I finally managed\\n to get home like this.",
+   "final": "Yes, welcome.\\n This is a weapon shop.\\n \\n{1E}You're a traveler too, aren't you?\\n I met with a terrible time\\n on my travels too.\\n{1E}A fellow named Onada\\n swindled me out of my travel money,\\n and nobody would help me...\\n{1E}Well, in a world like this,\\n you can't expect others\\n to bother with you, I suppose.\\n{1E}Just the other day,\\n I finally managed\\n to get home like this."
+  },
+  "u_27fff137e747": {
+   "faithful": "Ah, sorry about that.\\n I went on and on.\\n What can I do for you?",
+   "final": "Ah, sorry about that.\\n I went on and on.\\n What can I do for you?"
+  },
+  "u_3aae14e26c76": {
+   "faithful": "@[10], right?\\n Then at half price,\\n it's @[11] gold.",
+   "final": "@[10], right?\\n Then at half price,\\n it's @[11] gold."
+  },
+  "u_122d77cfb020": {
+   "faithful": "Who will be\\n carrying this?\\n",
+   "final": "Who will be\\n carrying this?\\n"
+  },
+  "u_817b0ce261d0": {
+   "faithful": "Thank you very much.\\n Please be careful\\n on your travels ahead.",
+   "final": "Thank you very much.\\n Please be careful\\n on your travels ahead."
+  },
+  "u_ffc8cf126543": {
+   "faithful": "You went to the trouble of choosing it,\\n but it seems you can't carry any more.\\n \\n{1E}How about coming back after\\n throwing something away or selling it?\\n I'll make it half price.",
+   "final": "You went to the trouble of choosing it,\\n but it seems you can't carry any more.\\n \\n{1E}How about coming back after\\n throwing something away or selling it?\\n I'll make it half price."
+  },
+  "u_145a3faaf02b": {
+   "faithful": "Hmm...\\n It seems you don't have enough money.\\n",
+   "final": "Hmm...\\n It seems you don't have enough money.\\n"
+  },
+  "u_9ad31e66551e": {
+   "faithful": "Below half price is a bit...\\n I have my own living\\n to",
+   "final": "Below half price is a bit...\\n I have my own living\\n to"
+  },
+  "u_0ae1670cb0a3": {
+   "faithful": "keep up, you see.",
+   "final": "keep up, you see."
+  },
+  "u_ee7063a2f3fd": {
+   "faithful": "How about it?\\n Why not come back with some money?\\n I'll make it half price for you.",
+   "final": "How about it?\\n Why not come back with some money?\\n I'll make it half price for you."
+  }
+ },
+ "bad": {}
+}

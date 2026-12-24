@@ -1,0 +1,153 @@
+{
+ "batch_id": "r180_b180_bank_130",
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 王家の証 = Royal Seal (short: RoySeal); ストーク = Stoke; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_56ee74f72502",
+   "class": "dialogue",
+   "jp": "奴めは{1A}イン石の力を利用し\\n{1A}更に{1A}更に{1A}その邪悪の力を\\n{1A}増大させるつもりなのですじゃ",
+   "jp_show": "奴めは イン石の力を利用し\\n 更に 更に その邪悪の力を\\n 増大させるつもりなのですじゃ",
+   "en": "He means to use the In stone's power and swell its evil further, more and more!"
+  },
+  {
+   "unit_id": "u_c5a36e21c862",
+   "class": "dialogue",
+   "jp": "ギールを追って{1A}来られた方じゃ\\n{1A}どうか{1A}その勇気と力にて\\n{1A}ギールを{1A}倒してくだされ{1B}",
+   "jp_show": "ギールを追って 来られた方じゃ\\n どうか その勇気と力にて\\n ギールを 倒してくだされ",
+   "en": "You came chasing Gheel. Please, with your courage and strength, defeat Gheel!"
+  },
+  {
+   "unit_id": "u_345492f74707",
+   "class": "dialogue",
+   "jp": "奴を倒せば{1A}呪われた従者たちも\\n{1A}元の姿に戻れますのじゃ\\n{1A}そして{1A}なによりも",
+   "jp_show": "奴を倒せば 呪われた従者たちも\\n 元の姿に戻れますのじゃ\\n そして なによりも",
+   "en": "Beat him and the cursed servants regain true form.\\nAnd above all..."
+  },
+  {
+   "unit_id": "u_c11fb538320d",
+   "class": "dialogue",
+   "jp": "平和の鐘が{1A}再び平和の時を告げ\\n{1A}永遠の平和を願って{1A}世界中に\\n{1A}その音色を{1A}ひびかせましょう{1B}",
+   "jp_show": "平和の鐘が 再び平和の時を告げ\\n 永遠の平和を願って 世界中に\\n その音色を ひびかせましょう",
+   "en": "The bell of peace will announce a time of peace once more. Wishing for eternal peace, let its tone ring out across the world."
+  },
+  {
+   "unit_id": "u_659bf47c9be2",
+   "class": "dialogue",
+   "jp": "おお{1A}気がつかれて{1A}良かった{1B}\\n{1A}実は{1A}とても{1A}たいへんなことが…\\n{1A}",
+   "jp_show": "おお 気がつかれて 良かった \\n 実は とても たいへんなことが…\\n",
+   "en": "Oh, you're awake. Good. Actually, something awful has..."
+  },
+  {
+   "unit_id": "u_de3034fda3f8",
+   "class": "dialogue",
+   "jp": "とうとう{1A}この地下室も\\n{1A}邪帝ギールに{1A}見つかってしまい\\n{1A}わしも{1A}兵士も{1A}何もできずに…",
+   "jp_show": "とうとう この地下室も\\n 邪帝ギールに 見つかってしまい\\n わしも 兵士も 何もできずに…",
+   "en": "At last Evil Emperor Gheel has found this basement too. We soldiers can do nothing..."
+  },
+  {
+   "unit_id": "u_32778b53285b",
+   "class": "dialogue",
+   "jp": "邪帝ギールはイン石を{1A}奪うとすぐ\\n{1A}下界へと{1A}舞いおりて行きおって…\\n{1A}恐ろしいことに{1A}なってしまった",
+   "jp_show": "邪帝ギールはイン石を 奪うとすぐ\\n 下界へと 舞いおりて行きおって…\\n 恐ろしいことに なってしまった",
+   "en": "Evil Emperor Gheel took the In stone, swooped down to the lower world... and now it's awful."
+  },
+  {
+   "unit_id": "u_0b37606138b1",
+   "class": "dialogue",
+   "jp": "イン石に秘められた{1A}邪悪の源を\\n{1A}ギールが{1A}その体に{1A}浴びた時\\n{1A}それこそ{1A}奴は{1A}天下無敵に…{1B}",
+   "jp_show": "イン石に秘められた 邪悪の源を\\n ギールが その体に 浴びた時\\n それこそ 奴は 天下無敵に…",
+   "en": "When Gheel bathed his body in the source of evil hidden in the In stone, that is when he became invincible..."
+  },
+  {
+   "unit_id": "u_94b21804ea0c",
+   "class": "dialogue",
+   "jp": "どうか{1A}どうか{1A}一刻も早く\\n{1A}下界へ戻り{1A}ギールを…{1B}\\n{1A}でないと{1A}世界は",
+   "jp_show": "どうか どうか 一刻も早く\\n 下界へ戻り ギールを… \\n でないと 世界は",
+   "en": "Please, please hurry back to the lower world\\nand Gheel...\\nOr the world..."
+  },
+  {
+   "unit_id": "u_d6956ca7169b",
+   "class": "dialogue",
+   "jp": "混乱と恐怖の支配する\\n{1A}邪悪の魔界と{1A}化しましょうぞ\\n{1A}",
+   "jp_show": "混乱と恐怖の支配する\\n 邪悪の魔界と 化しましょうぞ\\n",
+   "en": "will become an evil demon world ruled by chaos and fear."
+  },
+  {
+   "unit_id": "u_88352bea9b52",
+   "class": "dialogue",
+   "jp": "かけがえのない{1A}この世界\\n{1A}決して{1A}ギールなんぞに\\n{1A}奪われては{1A}なりませぬ{1B}{1B}",
+   "jp_show": "かけがえのない この世界\\n 決して ギールなんぞに\\n 奪われては なりませぬ",
+   "en": "This irreplaceable world must never be taken by the likes of Gheel."
+  },
+  {
+   "unit_id": "u_01aff7b414f3",
+   "class": "dialogue",
+   "jp": "一度{1A}シーアランドの\\n{1A}ストークのほこらを\\n{1A}訪ねなさると{1A}よいじゃろう",
+   "jp_show": "一度 シーアランドの\\n ストークのほこらを\\n 訪ねなさると よいじゃろう",
+   "en": "You would do well to visit Stoke's shrine in Sealand."
+  },
+  {
+   "unit_id": "u_d7ab628c3d4a",
+   "class": "dialogue",
+   "jp": "モンビット族に{1A}ゆかりの者が\\n{1A}いるはずゆえ{1A}助けも\\n{1A}あるやも{1A}知れ",
+   "jp_show": "モンビット族に ゆかりの者が\\n いるはずゆえ 助けも\\n あるやも 知れ",
+   "en": "Someone tied to the Monbit tribe should be there; help may come."
+  },
+  {
+   "unit_id": "u_a12716e22d03",
+   "class": "record",
+   "jp": "ませぬでの",
+   "jp_show": "ませぬでの",
+   "en": "Perhaps."
+  },
+  {
+   "unit_id": "u_fe0ed2af8df1",
+   "class": "dialogue",
+   "jp": "どうか{1A}どうか{1A}その力で\\n{1A}邪帝ギールの{1A}野望を\\n{1A}打ち砕いて{1A}くだされっ{1B}{1B}",
+   "jp_show": "どうか どうか その力で\\n 邪帝ギールの 野望を\\n 打ち砕いて くだされっ",
+   "en": "Please, use that power to smash Evil Emperor Gheel's ambition!"
+  },
+  {
+   "unit_id": "u_263f2ab5fe85",
+   "class": "dialogue",
+   "jp": "あ…{1A}そうじゃった{1B}\\n{1A}＠Ｍどの\\n{1A}\\n{1E}一度{1A}シーアランドの\\n{1A}ストークのほこらを\\n{1A}訪ねなさると{1A}よいじゃろう\\n{1E}モンビット族に{1A}ゆかりの者が\\n{1A}いるはずゆえ{1A}助けも\\n{1A}あるやも{1A}知れませぬでの\\n{1E}どうか{1A}どうか{1A}その力で\\n{1A}邪帝ギールの{1A}野望を\\n{1A}打ち砕いて{1A}くだされっ{1B}{1B}",
+   "jp_show": "あ… そうじゃった \\n @Mどの\\n \\n{1E}一度 シーアランドの\\n ストークのほこらを\\n 訪ねなさると よいじゃろう\\n{1E}モンビット族に ゆかりの者が\\n いるはずゆえ 助けも\\n あるやも 知れませぬでの\\n{1E}どうか どうか その力で\\n 邪帝ギールの 野望を\\n 打ち砕いて くだされっ",
+   "en": "Ah... that's right. @M.\\n \\n{1E}You would do well to visit Stoke's shrine in Sealand.\\n{1E}Someone connected to the Monbit tribe should be there, so help may be found.\\n{1E}Please, with that power, smash Evil Emperor Gheel's ambition to pieces!"
+  },
+  {
+   "unit_id": "u_2162a3553496",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nここに{1A}湧き出たる泉は\\n復活の泉なり\\n魂となりし者{1A}よみがえるなり{1B}\\nまた{1A}傷つきし者\\n泉に{1A}浸るがよい\\nまたたく間に{1A}傷はいえよう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nここに 湧き出たる泉は\\n復活の泉なり\\n魂となりし者 よみがえるなり \\nまた 傷つきし者\\n泉に 浸るがよい\\nまたたく間に 傷はいえよう",
+   "en": "@[10] used Psi.\\n \\nThen, oddly, letters rose on the stone slab.\\n \\nThe spring here is the Spring of Revival.\\nThose turned to souls will revive.\\nThe wounded should soak in the spring.\\nWounds heal at once."
+  },
+  {
+   "unit_id": "u_b6972de99507",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n我ら{1A}モンビット族は\\n天空の{1A}浮遊城にて\\n平和の神に{1A}誓いをたてたり{1B}\\n平和の証として{1A}神は\\nドラゴンを{1A}使わすと共に\\n神なる剣を{1A}与え給うた\\nその剣こそ{1A}大神官の剣\\nあまねく邪悪を{1A}討ち滅ぼすほどの\\n威力をもつ{1A}神の宝剣なり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n我ら モンビット族は\\n天空の 浮遊城にて\\n平和の神に 誓いをたてたり \\n平和の証として 神は\\nドラゴンを 使わすと共に\\n神なる剣を 与え給うた\\nその剣こそ 大神官の剣\\nあまねく邪悪を 討ち滅ぼすほどの\\n威力をもつ 神の宝剣なり",
+   "en": "@[10] used Psi.\\n \\nThen, strangely, letters rose on the stone tablet.\\n \\nWe Monbit swore to the god of peace in the sky's floating castle.\\nAs proof of peace, the god sent a dragon and gave a divine sword.\\nThat sword is the Great Priest's Sword.\\nA divine treasure sword with power to strike down evil everywhere."
+  },
+  {
+   "unit_id": "u_6d34effe40ca",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n大神官の剣は{1A}その強大な威力がため\\n邪悪なる者の{1A}知ること無きよう\\n王の手により{1A}隠されたり\\nいざとなる時{1A}心正しき者よ{1B}\\n王家の証を持ちて{1A}シーアランドの\\nストークのほこらを{1A}訪ねるべし",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n大神官の剣は その強大な威力がため\\n邪悪なる者の 知ること無きよう\\n王の手により 隠されたり\\nいざとなる時 心正しき者よ \\n王家の証を持ちて シーアランドの\\nストークのほこらを 訪ねるべし",
+   "en": "@[10] used Psi.\\n \\nThen, oddly, letters rose on the stone tablet.\\n \\nThe Great Priest's Sword was so strong the king hid it, so the evil one would not know.\\nWhen the time comes, those of righteous heart, take the Royal Seal and visit Stoke's shrine in Sealand."
+  },
+  {
+   "unit_id": "u_4a4e7c559276",
+   "class": "dialogue",
+   "jp": "わはは…{1A}わっははははは\\n{1A}約束通り{1A}王家の証は\\n{1A}くれてやる{1B}",
+   "jp_show": "わはは… わっははははは\\n 約束通り 王家の証は\\n くれてやる",
+   "en": "Wahaha... wahahahahaha! As promised,\\nhere's the Royal Seal."
+  },
+  {
+   "unit_id": "u_b4098911c4c6",
+   "class": "dialogue",
+   "jp": "だが{1A}そんなものは役にはたたん{1B}\\n{1A}なぜなら…\\n{1A}王は{1A}私だからだ{1B}",
+   "jp_show": "だが そんなものは役にはたたん \\n なぜなら…\\n 王は 私だからだ",
+   "en": "But that thing is useless. Because... I am the king."
+  }
+ ]
+}

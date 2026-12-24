@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw285_b165_bank_119",
+ "fingerprint": "2592ee871ede5786",
+ "units": {
+  "u_3c78df45c0e4": {
+   "old": "Hello. \\n Welcome to Beran Village.\\n This is the Nast village.\\n",
+   "new": "Hello. \\n Welcome to Beran Village.\\n This is a Nast village.\\n",
+   "round": 1
+  },
+  "u_d832f47bfeef": {
+   "old": "Someone who defiles Evil Emperor Gheel's flame\\n has gotten in here!\\n{1E}Go away, go away!\\n Get out of the village!\\n",
+   "new": "Someone here is defiling Evil Emperor Gheel's flame!\\n{1E}Go away, go away!\\n Leave the village!\\n",
+   "round": 2
+  },
+  "u_525ca0a1793a": {
+   "old": "I\\n hate Evil Emperor Gheel so much! \\n Right? It's true!\\n",
+   "new": "I\\n really hate Evil Emperor Gheel! \\n Yes? It's true!",
+   "round": 2
+  },
+  "u_12266c233768": {
+   "old": "The one who deceived us\\n is the Spider, lurking in the cave\\n just over there.\\n{1E}The Spider\\n stole the guardian Stone Idol.\\n{1E}Unless we take back the Stone Idol\\n and cleanse the curse of evil,\\n this continent will stay in ruin.\\n",
+   "new": "The one who tricked us\\n is the Spider, lurking in the cave\\n right over there.\\n{1E}The Spider\\n stole the guardian Stone Idol.\\n{1E}Unless we take back the Stone Idol\\n and lift the evil curse,\\n this continent stays in ruin.",
+   "round": 2
+  },
+  "u_d876f8801e8a": {
+   "old": "There's an animal called Pupu\\n in town, right?\\n I bet it's cute.\\n",
+   "new": "A Pupu animal lives in town,\\n right? I bet it's cute.\\n",
+   "round": 2
+  },
+  "u_8fa2ad0f91a2": {
+   "old": "The Stone Idol's power\\n will make the continent as it once was...\\n Ohh, thank goodness... ohhh.\\n",
+   "new": "The Idol's power\\nwill restore the continent...\\nOhh, thank you... ohh",
+   "round": 2
+  },
+  "u_aa77407c63ce": {
+   "old": "I hear the town of Banir\\n has risen up from underground. \\n The continent will come alive again too.\\n",
+   "new": "Banir town emerged\\nfrom underground.\\nThe continent will buzz again.",
+   "round": 2
+  },
+  "u_1857cd1ccbe5": {
+   "old": "We\\n used to revere\\n Evil Emperor Gheel...\\n{1E}Ugh,\\n shiver, shiver, shiver!\\n What a fool I was!\\n",
+   "new": "We'd\\nrevered\\nEvil Emperor Gheel...\\n{1E}Ugh,\\nshiver, shiver, shiver!\\nI'm a fool!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

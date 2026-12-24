@@ -1,0 +1,27 @@
+{
+ "body": "7ba358dfcbd124531131dfd753063fc3fc3f1b44a0ddf7e6b3204f732b5a8f22",
+ "body_bytes": 60067728,
+ "modules": {
+  "build/tr/corpus_snapshot.py": "b8506807b65e77f8f55fbdecafab5520a6ec9f74d8d8067d8fa19a601458c585",
+  "build/tr_merge_all.py": "2f03f30899facb2cab73455ac13e1c60d733e13f152972c03ed3e672de5601c8",
+  "build/tr/fix_kind_drafts.py": "ee477ce79955258d915138f854b4392b8381988bd67f8f8aa3e11fc093695a88",
+  "build/empty_guard.py": "70a8d117149a05fa3efd67554a1f3a8b17b5c41c4505457d0a063ecd756be87c",
+  "build/rewrap_corpus.py": "3e45fec94bcb6936a38a73b832b1bbd376a86a9d0d2b43bf88553f780e8bc3a5",
+  "build/box_budget.py": "695a321e8258ad222a71a330aff4a7eeffa9fdd5a5b3b6e0084af8853198bb3a",
+  "build/prose_lint.py": "93140c772e7c2b2172ba656db70323a3fe0c1ff469c240525ba385bb60bb5f31",
+  "build/corpus_guard.py": "80db7a9d600c9e464919e8e84eafcdf14e49f52d1a2158fef5db7af7a3b338ac",
+  "build/markerless_guard.py": "701b1e137f5efb82b8ed1353c44ddcac7261268ec4c526dcdd59b61dd81f012d",
+  "build/placeholder_scan.py": "fbc98e567587b6d26fc4bda14650e9c315bf10671b46df1ea1a7e4bb7c45334c",
+  "build/preflight.py": "f26c505726ef5b72119d36fff05d0ffa8c4cb96998010c6cd9eaa719d94ea759",
+  "build/dte_fit.py": "3e100e2eef8b39157f4e609355520df9e82efc84bdf4734d45cc21b81078be14",
+  "build/fix_line_starts.py": "a06dc4ec7ebe1f0f5754658884f018d80ff424366b2a216a190e52bdbe3b3f0a",
+  "build/label_ascii_apply.py": "240887f040e2c62f0752f4e5baeb491a915c0edac874ff85178ff6f605c365ed",
+  "build/reinsert.py": "5dd36e3531d4307502dd5dc8c25557c1c3f85307f0fca01e40f9896953c14de1",
+  "build/short_record_apply.py": "ce318e502d55b1e651ea1e4accf75a8d24d2ce530e2438bd06304ebadcc46253",
+  "build/outside_class_apply.py": "189c326b8bcbac9ae3f17200a912645b55d95b81a97164c34d1e5c5d6d7e39bc",
+  "build/engine_syntax.py": "87a9401e1f4af9547daf2461bf48eff581978a8ab82291f5a6fd3f1a3ba07ac2",
+  "build/indent_patch.py": "17c85f75600af079183d7fd6025d8880d0201d3dd5f1cb2c7e238d8365e5a092",
+  "build/dte_patch.py": "51e30e3b750377b28e163ded381d18912c2b9ac88a75d2d91a2fa6a2e15da506",
+  "build/dte_gate.py": "66cd1ff7d1a32f755a8e943fb8df4e403ae5aea127c2855862f1efd2cf0f9e88"
+ }
+}

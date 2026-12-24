@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw157_b091_bank_070",
+ "fingerprint": "946386e4c69d4830",
+ "units": {
+  "u_6149f44d0e18": {
+   "old": "I see... Azes...\\n Since you are the Monbit's Great Priest,\\n you can make use of that ability too.",
+   "new": "I see... Azes...\\n As the Monbit's Great Priest,\\n you can make use of that ability too.",
+   "round": 1
+  },
+  "u_abc1df34e068": {
+   "old": "Each country has a Stone Idol of God,\\n and they protect our world.\\n \\n{1E}If the Stone Idol were taken again,\\n I could not face @M.\\n We will all keep protecting them.",
+   "new": "Each land has a Stone Idol of God,\\n and they guard our world.\\n \\n{1E}If one were taken again,\\n I couldn't face @M.\\n We'll all keep guarding them.",
+   "round": 2
+  },
+  "u_c64e829cb022": {
+   "old": "Oh, the aura surrounding you is\\n the same as the one I was told of, the same as Azes:\\n the aura of one who bears Shadow.",
+   "new": "Oh, your aura is just like\\n Azes's, as I was told: the aura\\n of one who bears Shadow.",
+   "round": 2
+  },
+  "u_2943b02754bd": {
+   "old": "Oh, that is indeed the Stone Idol!\\n Thank you so much.\\n Now then, please place the Stone Idol on the pedestal.",
+   "new": "Oh, that is the Stone Idol!\\n Thank you so much.\\n Now, set it on the pedestal.",
+   "round": 2
+  },
+  "u_6e4f570d075e": {
+   "old": "Thank you for saving the townspeople.\\n However, the water is still fouled.\\n{1E}Unless you defeat the Evil King Baab, recover the Stone Idol,\\n and enshrine it on this pedestal,\\n the Sea of Death will not be cleansed. \\n{1E}Please, with the wisdom of the Great Priest\\n and the power of the dragon that you hold,\\n obtain the Stone Idol.",
+   "new": "Thanks for saving the townspeople.\\n But the water remains fouled.\\n{1E}Beat Evil King Baab, recover the Stone Idol,\\n and enshrine it on this pedestal,\\n or the Sea of Death won't be cleansed.\\n{1E}Please use the Great Priest's wisdom\\n and your dragon's power to\\n obtain the Idol.",
+   "round": 2
+  },
+  "u_020f4a2fe09f": {
+   "old": "The Stone Idol of Sealand is the guardian of water.\\n The fouled water will be made pure,\\n and the Sea of Death will shine blue.\\n{1E}Now, go outside and see.\\n By the courage and strength of @M,\\n this world is now reborn.",
+   "new": "Sealand's Stone Idol guards water.\\n The fouled water will run pure,\\n and the Sea of Death shines blue.\\n{1E}Now, go out and see.\\n By @M's courage and power,\\n this world is reborn.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

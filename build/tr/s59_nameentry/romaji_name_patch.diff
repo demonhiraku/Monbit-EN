@@ -1,0 +1,44 @@
+--- build/romaji_name_patch.py	2026-12-13 23:50:46.393541700 -0500
++++ build/tr/s59_nameentry/romaji_name_patch.proposed.py	2026-12-14 12:22:46.834059000 -0500
+@@ -224,6 +224,29 @@
+     '5a1a1a1a1a 0a0b0c0d0e 1a1a1a1a1a'.replace(' ', ''))
+ assert len(TABLE_V1) == 90
+ 
++# --- A2. cell-id table (s59 NAME-ENTRY-1) -------------------------------------------------------
++# bank $85 $A35C = 90 bytes, one per grid cell, copied to $3899 by the accept routine ($A352). The
++# bank-$85 bytecode reads it three ways (measured, build/tr/s59_nameentry/name_entry_bugs.md):
++#   $3899 == $55 -> END (empty check $A279, then $A1F8)      $3899 == $4A -> susumu: inc $389A only
++#   $3899 == $59 -> BACK (dec $389A)                         $3899 == $FF -> the cursor SKIPS the cell
++#   anything else -> write $39CA (the code from $A3B6) into the name at $389A
++# The JP grid has no blank letter cells; ours has 8 (block 1/2 row 6 after Z/z) whose code is $1A, so
++# they were selectable and typed a space. Give them id $FF, as the JP gap cells 71-73/86-88 have.
++# The OK cell (idx 74) is the JP susumu ("advance the name cursor"): it never confirmed, which is
++# what an "OK" label promises. Its id becomes $55, the END id, so it runs END's own path.
++ID_TABLE = 0xA35C
++ID_PRISTINE = bytes(range(0x47)) + b'\xff' * 3 + bytes(range(0x4A, 0x56)) + b'\xff' * 3 + b'\x59'
++BLANK_CELLS = tuple(range(76, 80)) + tuple(range(81, 85))     # row 6: after Z (75) and after z (80)
++OK_CELL, END_ID = 74, 0x55
++ID_PATCHED = bytearray(ID_PRISTINE)
++for _i in BLANK_CELLS:
++    ID_PATCHED[_i] = 0xFF
++ID_PATCHED[OK_CELL] = END_ID
++ID_PATCHED = bytes(ID_PATCHED)
++assert len(ID_PRISTINE) == 90
++# every blank letter cell is one the patched code table types as $1A, except the Sp cell (70)
++assert all(TABLE_PATCHED[_i] == 0x1A for _i in BLANK_CELLS) and TABLE_PATCHED[70] == 0x1A
++
+ HELP = pathlib.Path(__file__).resolve().parent / 'helpers'
+ 
+ 
+@@ -415,6 +438,11 @@
+     w.put(base85 + TABLE, TABLE_PATCHED, f'code table ${TABLE:04X} (3 blocks x 5 per row, $1A = blank)',
+           accept=(TABLE_PRISTINE, TABLE_V1, TABLE_PATCHED))
+ 
++    # --- A2. cell-id table: blank cells unselectable, OK = END -------------------------------
++    print('\nA2. cell-id table ($A35C): 8 blank cells -> $FF, OK cell -> END id $55')
++    w.put(base85 + ID_TABLE, ID_PATCHED, f'cell-id table ${ID_TABLE:04X} (90 B)',
++          accept=(ID_PRISTINE, ID_PATCHED))
++
+     # --- B. grid labels ----------------------------------------------------------------------
+     print('\nB. grid labels (plane 2 of the label, banner and action tiles)')
+     blob = (HELP / 'romaji_labels_v2.bin').read_bytes()

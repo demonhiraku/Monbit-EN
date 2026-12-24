@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw289_b166_bank_119",
+ "fingerprint": "a1d233872c7e4016",
+ "units": {
+  "u_ea340303da66": {
+   "old": "Falcon Boomerang\\nWhen equipped, attack power rises by [14][10] points\\nagainst both far and near enemies.",
+   "new": "Falcon Boomerang\\nEquipped, attack power rises by [14][10] points\\nagainst both far and near enemies.",
+   "round": 1
+  },
+  "u_ec2705114ce3": {
+   "old": "Thorn Whip\\nWhen equipped, attack power rises by\\n[16][10] points.",
+   "new": "Thorn Whip\\nEquipped, attack power rises by\\n[16][10] points.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

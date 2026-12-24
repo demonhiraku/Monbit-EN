@@ -1,0 +1,160 @@
+{
+ "batch_id": "r051_b051_bank_038",
+ "names": "邪王エロー = Ero; 光のつゆ草 = Dewgrass; ミルク = Milk; ドイル = Doyle; マール = Marl; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_5f450613bcd5",
+   "class": "dialogue",
+   "jp": "おかげで{1A}この村も\\n{1A}みな{1A}平和に{1A}くらしてます{1B}",
+   "jp_show": "おかげで この村も\\n みな 平和に くらしてます",
+   "en": "Thanks to you, this village\\n lives in peace now."
+  },
+  {
+   "unit_id": "u_7a4406d2032a",
+   "class": "dialogue",
+   "jp": "邪王エローのやつ\\n{1A}光が戻ったら{1A}姿をくらましたぜ{1B}\\n{1A}あいつ{1A}きっと光が苦手なんだ{1B}",
+   "jp_show": "邪王エローのやつ\\n 光が戻ったら 姿をくらましたぜ \\n あいつ きっと光が苦手なんだ",
+   "en": "Evil King Ero vanished when the light\\n came back. He must be weak\\n against light."
+  },
+  {
+   "unit_id": "u_68427f3c03fe",
+   "class": "dialogue",
+   "jp": "ううっ\\n{1A}コ{1A}コマ要塞に{1A}やられた……\\n{1A}村が{1A}めちゃくちゃだ",
+   "jp_show": "ううっ\\n コ コマ要塞に やられた……\\n 村が めちゃくちゃだ",
+   "en": "Ugh...\\n The Koma Fortress got us...\\n The village is wrecked."
+  },
+  {
+   "unit_id": "u_ea5947247c4b",
+   "class": "dialogue",
+   "jp": "西の{1A}マールの村に行ったかい？\\n{1A}あそこにゃ{1A}モンビットの\\n{1A}遺跡があるんだってな{1B}",
+   "jp_show": "西の マールの村に行ったかい？\\n あそこにゃ モンビットの\\n 遺跡があるんだってな",
+   "en": "Been to Marl's village to the west?\\n I hear there's a Monbit\\n ruin over there."
+  },
+  {
+   "unit_id": "u_d68c5005d412",
+   "class": "dialogue",
+   "jp": "邪王エローは{1A}光に弱いんだ{1B}\\n{1A}だから光を奪ったんだな\\n{1A}だったら{1A}光のつゆ草が{1A}あれば…\\n{1E}おっと{1A}悪いな{1A}ひとり言だよ\\n{1A}光のつゆ草か？{1A}よくは知らんが\\n{1A}ハスの池のほとりに{1A}あるそうだ{1B}",
+   "jp_show": "邪王エローは 光に弱いんだ \\n だから光を奪ったんだな\\n だったら 光のつゆ草が あれば…\\n{1E}おっと 悪いな ひとり言だよ\\n 光のつゆ草か？ よくは知らんが\\n ハスの池のほとりに あるそうだ",
+   "en": "Evil King Ero is weak to light,\\nso he took it.\\nIf there's Dewgrass...\\n{1E}Oops, sorry, just thinking aloud.\\nDewgrass? I don't know much,\\nbut I hear it's by Lotus Pond."
+  },
+  {
+   "unit_id": "u_8c1985f04f02",
+   "class": "dialogue",
+   "jp": "くそう{1A}巨大なコマの要塞に…\\n{1A}あれが邪王エローの城だったのか{1B}\\n{1A}俺たちには{1A}とても歯がたたん{1B}",
+   "jp_show": "くそう 巨大なコマの要塞に…\\n あれが邪王エローの城だったのか \\n 俺たちには とても歯がたたん",
+   "en": "Damn that giant Koma Fortress...\\n So that was Evil King Ero's castle.\\n We don't stand a chance."
+  },
+  {
+   "unit_id": "u_c899849d1088",
+   "class": "dialogue",
+   "jp": "ここは{1A}ドイルの村です",
+   "jp_show": "ここは ドイルの村です",
+   "en": "This is Doyle village."
+  },
+  {
+   "unit_id": "u_9a7a8f14a883",
+   "class": "dialogue",
+   "jp": "ここは{1A}ドイルの村です\\n{1A}光に勇気づけられて\\n{1A}こうして{1A}復興できましたの",
+   "jp_show": "ここは ドイルの村です\\n 光に勇気づけられて\\n こうして 復興できましたの",
+   "en": "This is Doyle Village.\\n The light gave us hope,\\n so we rebuilt it."
+  },
+  {
+   "unit_id": "u_ffa4e31b7696",
+   "class": "dialogue",
+   "jp": "ここは{1A}ドイルの村…だったんです\\n{1A}邪王エローのために\\n{1A}こんな{1A}ひどいことに",
+   "jp_show": "ここは ドイルの村…だったんです\\n 邪王エローのために\\n こんな ひどいことに",
+   "en": "Doyle Village was here...\\nEvil King Ero caused\\nthis awful thing."
+  },
+  {
+   "unit_id": "u_024582c5150e",
+   "class": "dialogue",
+   "jp": "ンモ{1A}ンモモォー{1B}",
+   "jp_show": "ンモ ンモモォー",
+   "en": "Moo moo, mooo!"
+  },
+  {
+   "unit_id": "u_74e9fc48eb7a",
+   "class": "dialogue",
+   "jp": "モォー{1A}モォー{1B}\\n{1A}\\n{1A}",
+   "jp_show": "モォー モォー \\n \\n",
+   "en": "Moo, moo.\\n \\n"
+  },
+  {
+   "unit_id": "u_03224a77c3a6",
+   "class": "markerless-plain",
+   "jp": "なんと{1A}牛は\\nミルクを{1A}飲ませてくれた",
+   "jp_show": "なんと 牛は\\nミルクを 飲ませてくれた",
+   "en": "The cow amazingly\\n gave us Milk."
+  },
+  {
+   "unit_id": "u_2017199eaed1",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは{1A}ミルクを飲んだ{1B}\\nちょっぴり{1A}元気がでた",
+   "jp_show": "@Mは ミルクを飲んだ \\nちょっぴり 元気がでた",
+   "en": "@M drank the Milk.\\n Felt a bit better."
+  },
+  {
+   "unit_id": "u_4a5a844f68fa",
+   "class": "markerless-plain",
+   "jp": "＠Ｑは{1A}ミルクを飲んだ{1B}\\nちょっぴり{1A}元気がでた",
+   "jp_show": "@Qは ミルクを飲んだ \\nちょっぴり 元気がでた",
+   "en": "@Q drank the Milk.\\n Felt a bit better."
+  },
+  {
+   "unit_id": "u_0668e4ec842a",
+   "class": "markerless-plain",
+   "jp": "＠Ｄは{1A}ミルクを飲んだ{1B}\\nちょっぴり{1A}元気がでた",
+   "jp_show": "@Dは ミルクを飲んだ \\nちょっぴり 元気がでた",
+   "en": "@D drank the Milk.\\n Felt a bit better."
+  },
+  {
+   "unit_id": "u_6f886e759026",
+   "class": "dialogue",
+   "jp": "あーびっくりした{1B}\\n{1A}また{1A}エローが来たのかと\\n{1A}思っちゃったよ{1B}\\n{1E}邪王エローってさ\\n{1A}すげえ魔法を{1A}使ったんだよ\\n{1A}みんなで{1A}戦ったんだよ{1B}\\n{1E}それなのに{1A}全然{1A}平気なんだ{1B}\\n{1A}あんな魔法を使われちゃったら\\n{1A}誰が{1A}やっつけられるんだい？",
+   "jp_show": "あーびっくりした \\n また エローが来たのかと\\n 思っちゃったよ \\n{1E}邪王エローってさ\\n すげえ魔法を 使ったんだよ\\n みんなで 戦ったんだよ \\n{1E}それなのに 全然 平気なんだ \\n あんな魔法を使われちゃったら\\n 誰が やっつけられるんだい？",
+   "en": "Whoa, you scared me!\\n I thought the Evil King Ero\\n had come back!\\n{1E}You know, Ero used\\n amazing magic.\\n We all fought him.\\n{1E}Yet he was totally fine.\\n If he can use magic like that,\\n who could ever beat him?"
+  },
+  {
+   "unit_id": "u_26f281004a83",
+   "class": "dialogue",
+   "jp": "なんてことじゃ\\n{1A}村は{1A}めちゃくちゃじゃわい\\n{1A}牛も{1A}逃げちまったわい",
+   "jp_show": "なんてことじゃ\\n 村は めちゃくちゃじゃわい\\n 牛も 逃げちまったわい",
+   "en": "What a mess!\\n The village is ruined!\\n Even the cows ran off!"
+  },
+  {
+   "unit_id": "u_c23de7e3c1ef",
+   "class": "dialogue",
+   "jp": "いたたっ{1A}あいたたたっ{1B}\\n{1A}足を{1A}やられちまったい",
+   "jp_show": "いたたっ あいたたたっ \\n 足を やられちまったい",
+   "en": "Ow, ow, owww!\\n My leg's been hurt!"
+  },
+  {
+   "unit_id": "u_b9acf90af72f",
+   "class": "dialogue",
+   "jp": "ううっ{1A}コマ要塞に\\n{1A}家を{1A}壊されてしまった\\n{1A}",
+   "jp_show": "ううっ コマ要塞に\\n 家を 壊されてしまった\\n",
+   "en": "Ugh... The Koma Fortress\\n destroyed my house.\\n"
+  },
+  {
+   "unit_id": "u_af63eae1dedf",
+   "class": "dialogue",
+   "jp": "ハスの池って知ってるかい？\\n{1A}ここから西に行くと{1A}マールの村が\\n{1A}あるから{1A}そこで聞いてみなよ",
+   "jp_show": "ハスの池って知ってるかい？\\n ここから西に行くと マールの村が\\n あるから そこで聞いてみなよ",
+   "en": "Know Lotus Pond?\\n Go west from here to Marl's village\\n and ask around there."
+  },
+  {
+   "unit_id": "u_5729127110bd",
+   "class": "dialogue",
+   "jp": "これからは{1A}安心して\\n{1A}くらすことが{1A}できますわ\\n{1A}でも世界を思うと{1A}悲しくなります",
+   "jp_show": "これからは 安心して\\n くらすことが できますわ\\n でも世界を思うと 悲しくなります",
+   "en": "Now we can live\\n without worry.\\n But thinking of the world makes me sad."
+  },
+  {
+   "unit_id": "u_d76ceb91ff1a",
+   "class": "dialogue",
+   "jp": "みんなで{1A}頑張って\\n{1A}村を{1A}復興させたんですよ{1B}\\n{1A}お店も{1A}できたんですの{1B}",
+   "jp_show": "みんなで 頑張って\\n 村を 復興させたんですよ \\n お店も できたんですの",
+   "en": "We all worked hard\\n to rebuild the village.\\n We even got a shop now."
+  }
+ ]
+}

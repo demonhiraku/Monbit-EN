@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw196_b115_bank_090",
+ "source_batch": "b115_bank_090",
+ "scene": "bank_090",
+ "names": "邪帝ギール = Gheel; ナップル弾 = Napple Bomb (short: Napple); ムラサキ真珠 = Purple Pearl (short: PurPearl); モンビット族 = Monbit",
+ "fingerprint": "30cafe0f8e692723",
+ "rows": [
+  {
+   "unit_id": "u_6dc78194716a",
+   "class": "dialogue",
+   "jp": "えらい{1B}{1A}あんたはえらい{1B}\\n{1A}初めて{1A}会った時から\\n{1A}えらいと思ってましたよ{1B}{1A}ほんと",
+   "jp_show": "えらい あんたはえらい \\n 初めて 会った時から\\n えらいと思ってましたよ ほんと",
+   "old_en": "You're amazing, truly amazing. \\nFrom the first time we met, I knew \\nyou were something special, really.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "71",
+    "overflow_bytes": "24",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ebed6c50289c",
+   "class": "dialogue",
+   "jp": "たいへんじゃ{1A}たいへんなこっちゃ\\n{1A}お姫様が{1A}たいへんじゃあ{1B}\\n{1A}",
+   "jp_show": "たいへんじゃ たいへんなこっちゃ\\n お姫様が たいへんじゃあ \\n",
+   "old_en": "Oh no, oh no, what a mess! \\nThe Princess is in terrible trouble!",
+   "constraints": "max_slot=35;lines<=1",
+   "fit": {
+    "src": "35",
+    "enc_bytes": "42",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=35;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_87d30cc4c5ae",
+   "class": "dialogue",
+   "jp": "よく{1A}海を渡って来られましたな\\n{1A}このお城じゃ{1A}今\\n{1A}えらいことが{1A}おきてんですよ{1B}",
+   "jp_show": "よく 海を渡って来られましたな\\n このお城じゃ 今\\n えらいことが おきてんですよ",
+   "old_en": "You crossed the sea to get here, eh? \\nSomething terrible is happening \\nin this castle right now.",
+   "constraints": "max_slot=47;lines<=1",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "60",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_2f6f0b22b512",
+   "class": "dialogue",
+   "jp": "ほんと{1A}あなたのおかげで\\n{1A}このお城も{1A}以前のように\\n{1A}明るく{1A}なりましたわ{1B}",
+   "jp_show": "ほんと あなたのおかげで\\n このお城も 以前のように\\n 明るく なりましたわ",
+   "old_en": "Truly, thanks to you, \\nthis castle is bright again, \\njust like it used to be.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "46",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_d2d09fd0f8ff",
+   "class": "dialogue",
+   "jp": "おら{1A}まっこと{1A}うれしいだ{1B}\\n{1A}お姫様{1A}また{1A}前とおんなじによ\\n{1A}べっぴんさんに{1A}もどられてよお",
+   "jp_show": "おら まっこと うれしいだ \\n お姫様 また 前とおんなじによ\\n べっぴんさんに もどられてよお",
+   "old_en": "I'm just so happy, I am. \\nThe Princess is back to being \\nas pretty as she was before, she is.",
+   "constraints": "max_slot=51;lines<=3",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "59",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_01e4cc6c8411",
+   "class": "dialogue",
+   "jp": "おーん{1A}おーん\\n{1A}お姫様が{1A}てえへんだよお\\n{1A}どーすんべえよお",
+   "jp_show": "おーん おーん\\n お姫様が てえへんだよお\\n どーすんべえよお",
+   "old_en": "Ohhh, ohhh! \\nThe Princess is in terrible trouble! \\nWhat are we gonna do?!",
+   "constraints": "max_slot=33;lines<=3",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "50",
+    "overflow_bytes": "17",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_8517ebe1c3b3",
+   "class": "dialogue",
+   "jp": "くれぐれも{1A}お気をつけて\\n{1A}旅をなされませ\\n{1A}ギールを{1A}あなどりませぬように{1B}",
+   "jp_show": "くれぐれも お気をつけて\\n 旅をなされませ\\n ギールを あなどりませぬように",
+   "old_en": "Please take great care on your journey. \\nDo not underestimate Gheel.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "43",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ea7a4f1f6384",
+   "class": "dialogue",
+   "jp": "こんな{1A}ちっぽけな島の王国にまで\\n{1A}あの邪帝ギールの手が{1A}のびるとは\\n{1A}まったく{1A}恐しいことです",
+   "jp_show": "こんな ちっぽけな島の王国にまで\\n あの邪帝ギールの手が のびるとは\\n まったく 恐しいことです",
+   "old_en": "That the Evil Emperor Gheel's hand \\nshould reach even a tiny island kingdom... \\nIt is truly a fearsome thing.",
+   "constraints": "max_slot=55;lines<=3",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "71",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=3"
+   }
+  }
+ ]
+}

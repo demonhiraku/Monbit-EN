@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw240_b139_bank_109",
+ "fingerprint": "2df0320b474fed05",
+ "units": {
+  "u_db2b7f12c5c5": {
+   "old": "What a disaster!\\nWhat in the world happened?\\n \\n{1E}The village... the village got swept out to sea!\\nWhat are we supposed to do now?!",
+   "new": "What a mess!\\nWhat on earth happened?\\n \\n{1E}The village... it got swept out to sea!\\nWhat do we do now?!",
+   "round": 1
+  },
+  "u_2e4391a2e913": {
+   "old": "Honestly, I've had enough.\\nIt's so cold, so cold.\\nIt's as if we were cursed.",
+   "new": "Honestly, I've had it.\\nSo cold, so cold.\\nIt's like we're cursed.",
+   "round": 2
+  },
+  "u_72c516a8ca38": {
+   "old": "What on earth is going on?\\nThis village is cursed.\\nWh-what should we do...",
+   "new": "What's going on?\\nThis village is cursed.\\nWh-what do we do...",
+   "round": 2
+  },
+  "u_b3009af23f90": {
+   "old": "Hey there.\\nYou're the ones who told Seidon\\nand saved the village, aren't you?",
+   "new": "Hey.\\nYou told Seidon and\\nsaved the village, right?",
+   "round": 2
+  },
+  "u_fcb8b4e79543": {
+   "old": "Oh, no...\\nWhere in the world is this?\\nI can see a strange castle too... I'm scared.",
+   "new": "Oh no...\\nWhere am I?\\nThere's a weird castle too... I'm scared.",
+   "round": 2
+  },
+  "u_eab2f5b7492e": {
+   "old": "Thank you so much\\nback then.\\nI'm glad you came to the village again.",
+   "new": "Thanks so much\\nback then.\\nGlad you came back to the village.",
+   "round": 2
+  },
+  "u_8e68807fa231": {
+   "old": "Amazing, just amazing!\\nSeidon saved the village.\\nHe's a good guy, despite how he looks!",
+   "new": "Wow, so rad!\\nSeidon saved the village.\\nHe's a good guy despite his looks!",
+   "round": 2
+  },
+  "u_fedea564d6dc": {
+   "old": "Our village used to be\\nmuch farther north.\\nBut it got swept away...\\n{1E}Still, home is wherever you make it.\\nThis place is actually\\nquite a nice, easy place to live.",
+   "new": "Our village once lay\\nfar north.\\nThen it was swept away...\\n{1E}Still, home is what you make it.\\nThis is quite\\na nice, easy place to live.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

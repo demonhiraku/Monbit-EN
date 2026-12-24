@@ -1,0 +1,135 @@
+{
+ "batch_id": "rw282_b163_bank_119",
+ "source_batch": "b163_bank_119",
+ "scene": "bank_119",
+ "names": "聖なる原石 = Holy Ore; 聖炎の剣 = Sword of Holy Flame (short: FlameSW); バスチ = Baschi; タルク = Tark; モンビット族 = Monbit",
+ "fingerprint": "961ed5c74d595ff3",
+ "rows": [
+  {
+   "unit_id": "u_da0c19f8eabd",
+   "class": "dialogue",
+   "jp": "では{1A}前金で\\n{1A}·14··10··10··10··10·ゴールド{1A}いただきます\\n{1A}それと{1A}＠·11·を{1A}預ります",
+   "jp_show": "では 前金で\\n [14][10][10][10][10]ゴールド いただきます\\n それと @[11]を 預ります",
+   "old_en": "Then, as a down payment,\\n I'll take [14][10][10][10][10] gold.\\n And I'll hold on to @[11].",
+   "constraints": "max_slot=42;lines<=3",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "47",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_04e3bd44b9c4",
+   "class": "dialogue",
+   "jp": "お作りしますのに\\n{1A}お時間を{1A}いただきたいのですが\\n{1A}そうですねぇ…{1A}例えて言えば\\n{1E}もしも{1A}空を飛べるなら\\n{1A}世界を一周するぐらいの\\n{1A}お時間を…という感じですかね\\n{1E}それでは\\n{1A}できました頃に\\n{1A}また{1A}いらして下さいねっ{1B}",
+   "jp_show": "お作りしますのに\\n お時間を いただきたいのですが\\n そうですねぇ… 例えて言えば\\n{1E}もしも 空を飛べるなら\\n 世界を一周するぐらいの\\n お時間を…という感じですかね\\n{1E}それでは\\n できました頃に\\n また いらして下さいねっ",
+   "old_en": "I'll need some time\\n to make it, but\\n well... to put it in perspective,\\n{1E}if you could fly through the sky,\\n it would take about as long\\n as going around the world... I'd say.\\n{1E}Well then, come again\\n when it's ready, okay?",
+   "constraints": "max_slot=131;lines<=9",
+   "fit": {
+    "src": "131",
+    "enc_bytes": "140",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "9",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=131;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_44ead7600d0d",
+   "class": "dialogue",
+   "jp": "せっかく{1A}できましたのに\\n{1A}困りましたね…{1A}預りますから\\n{1A}また{1A}いらしたらいいでしょう",
+   "jp_show": "せっかく できましたのに\\n 困りましたね… 預りますから\\n また いらしたらいいでしょう",
+   "old_en": "I went to the trouble of making it,\\n but this is a problem... I'll keep it,\\n so just come again.",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "61",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_9ed0acd4965f",
+   "class": "dialogue",
+   "jp": "あっお客さん\\n{1A}ちょうど{1A}いい所に来ましたよ{1B}\\n{1A}",
+   "jp_show": "あっお客さん\\n ちょうど いい所に来ましたよ \\n",
+   "old_en": "Ah, customer!\\n You've come at just the right time.\\n",
+   "constraints": "max_slot=28;lines<=3",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "31",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "130",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3ff0cb70db14",
+   "class": "markerless-plain",
+   "jp": "＠·10·たちは\\n持ち物が{1A}いっぱいで\\nそれを{1A}受け取れない",
+   "jp_show": "@[10]たちは\\n持ち物が いっぱいで\\nそれを 受け取れない",
+   "old_en": "@[10] and the others\\nhave their hands full,\\nso they can't take it.",
+   "constraints": "max_slot=33",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "42",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33"
+   }
+  },
+  {
+   "unit_id": "u_277af7d7caa3",
+   "class": "dialogue",
+   "jp": "久しぶりの{1A}入魂の逸品です{1B}\\n{1A}きっと{1A}お役に立ちますよ\\n{1A}ありがとう{1A}ございました…である",
+   "jp_show": "久しぶりの 入魂の逸品です \\n きっと お役に立ちますよ\\n ありがとう ございました…である",
+   "old_en": "A masterpiece made with all my heart, the first in a long while.\\n It'll surely serve you well.\\n Thank you very much... indeed.",
+   "constraints": "max_slot=54;lines<=3",
+   "fit": {
+    "src": "54",
+    "enc_bytes": "79",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=54;jp_lines=3"
+   }
+  }
+ ]
+}

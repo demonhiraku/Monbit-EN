@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw104_b064_bank_050",
+ "source_batch": "b064_bank_050",
+ "scene": "bank_050",
+ "names": "カリアランド = Karialand; マグーダ = Maguda; 邪王レッダ = Redda; まねきの粉 = Lure Powder (short: LurePwd); 石像 = Stone Idol (short: Idol); トビー = Toby; ゴラン = Golan; カバロ = Kabaro; リスカ = Riska; サニア = Sania; トルポノ = Torpono; トイジン族 = Toijin",
+ "fingerprint": "1c54948e38aae47f",
+ "rows": [
+  {
+   "unit_id": "u_fb8ebd24cf80",
+   "class": "dialogue",
+   "jp": "邪王レッダの部下で\\n{1A}マグーダって奴{1A}知ってるかい？\\n{1A}そいつが{1A}石像を盗んだようだ{1B}\\n{1E}守り神の石像を{1A}とり戻して\\n{1A}安置しないと{1A}このままじゃ\\n{1A}カリアランドは{1A}溶岩の海だ{1B}",
+   "jp_show": "邪王レッダの部下で\\n マグーダって奴 知ってるかい？\\n そいつが 石像を盗んだようだ \\n{1E}守り神の石像を とり戻して\\n 安置しないと このままじゃ\\n カリアランドは 溶岩の海だ",
+   "old_en": "Do you know a fellow named Maguda,\\none of Evil King Redda's men?\\nIt seems he stole the Stone Idol.\\n{1E}If we don't get the guardian Stone Idol back\\nand enshrine it again, Karialand\\nwill become a sea of lava.",
+   "constraints": "max_slot=108;lines<=1",
+   "fit": {
+    "src": "108",
+    "enc_bytes": "138",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "10",
+    "pages": "4",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=108;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_0b718152a6db",
+   "class": "dialogue",
+   "jp": "西の洞くつの前は\\n{1A}すっごい谷に{1A}なってるんだ{1B}\\n{1A}ロープでも張らないと{1A}渡れないよ",
+   "jp_show": "西の洞くつの前は\\n すっごい谷に なってるんだ \\n ロープでも張らないと 渡れないよ",
+   "old_en": "In front of the western cave\\nis a huge valley.\\nYou can't cross without a rope or something.",
+   "constraints": "max_slot=48;lines<=3",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "60",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "159",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_81df031b3dce",
+   "class": "dialogue",
+   "jp": "いやー\\n{1A}世の中{1A}何がおこるかわからんぜ\\n{1A}レッダが{1A}たおされたんだとよ{1B}",
+   "jp_show": "いやー\\n 世の中 何がおこるかわからんぜ\\n レッダが たおされたんだとよ",
+   "old_en": "Well now,\\nyou never know what'll happen in this world.\\nThey say Redda has been defeated.",
+   "constraints": "max_slot=40;lines<=3",
+   "fit": {
+    "src": "40",
+    "enc_bytes": "58",
+    "overflow_bytes": "18",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=40;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_78ee00d844cb",
+   "class": "dialogue",
+   "jp": "東にいきゃ{1A}リスカの村だ\\n{1A}そこから南にゃ{1A}なんと{1A}あんた\\n{1A}邪王レッダの城だとよ{1B}",
+   "jp_show": "東にいきゃ リスカの村だ\\n そこから南にゃ なんと あんた\\n 邪王レッダの城だとよ",
+   "old_en": "Go east and you'll reach Riska Village.\\nFrom there, south, would you believe it,\\nis Evil King Redda's castle.",
+   "constraints": "max_slot=48;lines<=1",
+   "fit": {
+    "src": "48",
+    "enc_bytes": "73",
+    "overflow_bytes": "25",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "163",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=48;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_49684cac705f",
+   "class": "markerless-plain",
+   "jp": "体力を\\n·17··10·ポイント回復する{1A}薬のコケ",
+   "jp_show": "体力を\\n[17][10]ポイント回復する 薬のコケ",
+   "old_en": "Medicinal moss that restores\\n[17][10] points of stamina.",
+   "constraints": "max_slot=24",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "31",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "131",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24"
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "batch_id": "rw007_b005_bank_016",
+ "fingerprint": "cd54edda02c8358a",
+ "units": {
+  "u_be7e33cb9bbb": {
+   "old": "Ameri's seal, set in the ring of Monbit seals,\\nglows orange with the warmth of great nature.",
+   "new": "Ameri's seal, set in the ring of Monbit seals,\\nglows orange with great nature's warmth.",
+   "round": 1
+  },
+  "u_d49254abfead": {
+   "old": "By the power of Ameri's seal,\\n@D evolved into a Fire Dragon.\\n@D can now breathe flames.\\n@D's wounds healed.\\nPower surges through @D's body.",
+   "new": "By Ameri's seal's power,\\n@D evolved into a Fire Dragon.\\n@D can now breathe flames.\\n@D's wounds healed.\\nPower surges through @D's body.",
+   "round": 1
+  },
+  "u_80ee67600e4f": {
+   "old": "Orange light bursts from Ameri's seal,\\nwrapping @D in radiance.",
+   "new": "Orange light bursts from Ameri's seal,\\nand @D glows bright.",
+   "round": 2
+  },
+  "u_09643cdb0b3c": {
+   "old": "Set in the ring of Monbit seals, Aus's seal glows purple with the power of love that nurtures the people.",
+   "new": "Aus's seal, set in the Monbit seal ring,\\nglows purple with love that nurtures people.",
+   "round": 2
+  },
+  "u_8422925aa072": {
+   "old": "Purple light bursts from Aus's seal,\\nwrapping @D in radiance.",
+   "new": "Purple light bursts from Aus's seal,\\nand @D glows.",
+   "round": 3
+  },
+  "u_c7be4621c882": {
+   "old": "@[10]> MP cost @[11]\\n@[12] Lightning magic, about [12][10] points\\non an enemy [11] group",
+   "new": "@[10]> MP cost @[11]\\n@[12] Bolt magic, about [12][10] points\\non an enemy [11] group",
+   "round": 2
+  }
+ },
+ "unfit": {
+  "u_434d9a55d254": {
+   "old": "<@[10]> MP cost @[11]\\n@[12] Lightning magic, about [17][10] points\\nof damage to an enemy [11] group",
+   "draft": "<@[10]> MP cost @[11]\\n@[12] Lightning magic, about [17][10] points\\nof damage to an enemy [11] group",
+   "why": "missing/empty answer block",
+   "round": 2
+  },
+  "u_f4c27956af58": {
+   "old": "<@[10]> MP cost @[11]\\n@[12] Lightning magic: about [11][12][10] points\\non an enemy [11] group",
+   "draft": "<@[10]> MP cost @[11]\\n@[12] Lightning magic: about [11][12][10] points\\non an enemy [11] group",
+   "why": "missing/empty answer block",
+   "round": 2
+  }
+ }
+}

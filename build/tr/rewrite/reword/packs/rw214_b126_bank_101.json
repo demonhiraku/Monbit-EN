@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw214_b126_bank_101",
+ "source_batch": "b126_bank_101",
+ "scene": "bank_101",
+ "names": "ブーメラン = Boomerang (short: Bmrng); 月のベール = Moon Veil; 星のナイフ = Star Knife (short: StarKnife); 木のボーガン = Wood Bowgun (short: Wood Xbow)",
+ "fingerprint": "3a90c8b8a3279f71",
+ "rows": [
+  {
+   "unit_id": "u_9933dae2d0d4",
+   "class": "markerless-plain",
+   "jp": "木のボーガン（きのぼーがん）\\n遠い敵に対して有効な{1A}飛び道具\\n攻撃力が{1A}·15··10·ポイントあがる",
+   "jp_show": "木のボーガン（きのぼーがん）\\n遠い敵に対して有効な 飛び道具\\n攻撃力が [15][10]ポイントあがる",
+   "old_en": "Wood Bowgun\\nA projectile weapon good against far enemies.\\nAttack power rises by [15][10] points.",
+   "constraints": "max_slot=59",
+   "fit": {
+    "src": "59",
+    "enc_bytes": "63",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=59"
+   }
+  }
+ ]
+}

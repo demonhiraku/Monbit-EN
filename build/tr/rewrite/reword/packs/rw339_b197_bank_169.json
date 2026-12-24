@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw339_b197_bank_169",
+ "source_batch": "b197_bank_169",
+ "scene": "bank_169",
+ "names": "邪王バーブ = Baab; 邪王ビング = Bing; 邪王ブール = Buul; 邪王エロー = Ero; 邪帝ギール = Gheel; 邪王レッダ = Redda; オーロラの鏡 = Aurora Mirror (short: Aurora); ランス = Reims; 邪王 = Evil King; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "c3ce24d6ca942541",
+ "rows": [
+  {
+   "unit_id": "u_63a7c55b2015",
+   "class": "dialogue",
+   "jp": "邪帝ギール様{1B}{1A}このビングが\\n{1A}この者たちの{1A}魂をささげ\\n{1A}更なる忠誠を{1A}ちかいましょう{1B}",
+   "jp_show": "邪帝ギール様 このビングが\\n この者たちの 魂をささげ\\n 更なる忠誠を ちかいましょう",
+   "old_en": "Lord Evil Emperor Gheel, I, Bing, offer up these souls\\n and swear my further loyalty to you.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "61",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4836b64765f3",
+   "class": "markerless-plain",
+   "jp": "＠·10·たちは\\nビングの{1A}言うことに\\n従った",
+   "jp_show": "@[10]たちは\\nビングの 言うことに\\n従った",
+   "old_en": "@[10] and the others\\nobeyed Bing's words.",
+   "constraints": "max_slot=24",
+   "fit": {
+    "src": "24",
+    "enc_bytes": "26",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "144",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=24"
+   }
+  },
+  {
+   "unit_id": "u_2e3b3d7f10dc",
+   "class": "markerless-plain",
+   "jp": "モンビットの印の輪が\\n光り輝いた{1B}\\n{1A}\\nオースの印は{1A}みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "jp_show": "モンビットの印の輪が\\n光り輝いた \\n \\nオースの印は みちびかれ\\nモンビットの印の輪に\\nはめこまれた",
+   "old_en": "The ring of the Monbit seal\\nshone brightly.\\n \\nAus's seal was guided\\nand set into the ring of the Monbit seal.",
+   "constraints": "max_slot=58",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "69",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58"
+   }
+  },
+  {
+   "unit_id": "u_6a47cd803232",
+   "class": "markerless-plain",
+   "jp": "瞬間{1A}オーロラの鏡は{1A}白く輝き\\n赤い光を\\nさえぎった",
+   "jp_show": "瞬間 オーロラの鏡は 白く輝き\\n赤い光を\\nさえぎった",
+   "old_en": "In an instant, the Aurora Mirror shone white\\nand blocked\\nthe red light.",
+   "constraints": "max_slot=34",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "46",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "169",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=34"
+   }
+  },
+  {
+   "unit_id": "u_dac9dd2aafe0",
+   "class": "dialogue",
+   "jp": "ほほほ…\\n{1A}仕方のないことね\\n{1A}覚悟をして{1A}いただこうかしら{1B}",
+   "jp_show": "ほほほ…\\n 仕方のないことね\\n 覚悟をして いただこうかしら",
+   "old_en": "Ho ho ho...\\n So be it.\\n I suppose you'd best brace yourselves.",
+   "constraints": "max_slot=36;lines<=1",
+   "fit": {
+    "src": "36",
+    "enc_bytes": "40",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=36;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_4100444c2ec0",
+   "class": "dialogue",
+   "jp": "思えば{1A}エローもレッダも\\n{1A}バーブもブールも{1A}まったく\\n{1A}男たちときたら{1A}だらしのない…",
+   "jp_show": "思えば エローもレッダも\\n バーブもブールも まったく\\n 男たちときたら だらしのない…",
+   "old_en": "Come to think of it, Ero and Redda,\\n Baab and Buul too... really,\\n men are all such spineless creatures...",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "68",
+    "overflow_bytes": "21",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "184",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d0a351215d2f",
+   "class": "dialogue",
+   "jp": "モンビット族の大神官だとか\\n{1A}王女だとか言っても\\n{1A}このような{1A}子供らに…ほほほ…",
+   "jp_show": "モンビット族の大神官だとか\\n 王女だとか言っても\\n このような 子供らに…ほほほ…",
+   "old_en": "Great Priest of the Monbit, princess,\\n whatever you call them,\\n to think they'd be such children... ho ho ho...",
+   "constraints": "max_slot=52;lines<=3",
+   "fit": {
+    "src": "52",
+    "enc_bytes": "71",
+    "overflow_bytes": "19",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=52;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_21525fb2da18",
+   "class": "dialogue",
+   "jp": "ドラゴンとて{1A}先の大神官の方が\\n{1A}よほど立派に{1A}育てていたわ\\n{1A}でも{1A}我らの敵では{1A}なかったわ",
+   "jp_show": "ドラゴンとて 先の大神官の方が\\n よほど立派に 育てていたわ\\n でも 我らの敵では なかったわ",
+   "old_en": "Even the dragon, the former Great Priest\\n raised it far more splendidly.\\n But it was no match for us.",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "65",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  }
+ ]
+}

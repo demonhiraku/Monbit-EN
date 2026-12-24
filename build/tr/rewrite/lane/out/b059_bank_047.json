@@ -1,0 +1,23 @@
+{
+ "batch_id": "b059_bank_047",
+ "ok": true,
+ "units": {
+  "u_30ba0964cd62": {
+   "faithful": "This door seems to have been shut from the other side, and there's just no way to get through it...\\n{1E}Oh? If it's your companion, they're small, so couldn't they get through to the other side by the hole where the door is chipped?",
+   "final": "This door's been shut from the other side somehow, and we just can't get through...\\n{1E}Oh? If it's your companion, they're small, so couldn't they slip through the chipped hole in the door to the other side?"
+  },
+  "u_c43d0cee42d6": {
+   "faithful": "Hey, I'm so glad! Your companion opened it for us. Sorry, but I'm in a hurry... thanks!",
+   "final": "Hey, I'm so glad! Your companion opened it for us. Sorry, I'm in a hurry... thanks!"
+  },
+  "u_cfee99ae5e99": {
+   "faithful": "This door seems to have been shut from the other side, and there's just no way to get through it...\\n{1E}A while ago, a strange little stone came along and went right through the chipped hole in that door over there.\\n{1E}With a hole this small, there's no way we could ever get through, I'd say.",
+   "final": "This door's been shut from the other side somehow, and we just can't get through...\\n{1E}A while ago, some strange little stone came along and went right through the chipped hole in that door.\\n{1E}With a hole this small, there's no way we could ever get through."
+  },
+  "u_800ea314a7be": {
+   "faithful": "Are you traveling too? Sorry, but it looks like you can't go any further than here.\\n{1E}It seems the door has been shut from the other side, somehow. Only, the door is a little chipped...\\n{1E}With a hole this small, there's no way we could ever get through, I'd say.",
+   "final": "Are you traveling too? Sorry, but it looks like you can't go any further than here.\\n{1E}Seems the door's been shut from the other side. Only, the door is a little chipped...\\n{1E}With a hole this small, there's no way we could ever get through."
+  }
+ },
+ "bad": {}
+}

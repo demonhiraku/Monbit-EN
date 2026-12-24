@@ -1,0 +1,23 @@
+{
+ "batch_id": "b119_bank_095",
+ "ok": true,
+ "units": {
+  "u_3ed4c199af0a": {
+   "faithful": "@[10] sang Ena's song.",
+   "final": "@[10] sang Ena's song."
+  },
+  "u_a2619986047e": {
+   "faithful": "Then... in answer to the song, the cave entrance opened.",
+   "final": "Then... answering the song, the cave entrance opened."
+  },
+  "u_9ff99d349d21": {
+   "faithful": "@[10] used Psi.\\n\\nOn the stone tablet, letters left by Baschi were written.\\n@[10] read the stone tablet.\\n",
+   "final": "@[10] used Psi.\\n\\nOn the stone tablet were letters left by Baschi.\\n@[10] read the stone tablet.\\n"
+  },
+  "u_d8264bf3df9d": {
+   "faithful": "My name is Baschi.\\n I speak to the one who holds the Anti-Evil Arrowhead.\\n{1E}That arrowhead is the strongest of all,\\n and since it pierces anything,\\n it will also break through the evil barrier.\\n{1E}O one of courage and a righteous heart,\\n before the door of evil, without hesitation,\\n strike down with the Anti-Evil Arrowhead.",
+   "final": "My name is Baschi.\\n I speak to the one who holds the Anti-Evil Arrowhead.\\n{1E}That arrowhead is the strongest of all,\\n and since it pierces anything,\\n it will also break through the evil barrier.\\n{1E}O one of courage and a righteous heart,\\n before the door of evil, without hesitation,\\n strike down with the Anti-Evil Arrowhead."
+  }
+ },
+ "bad": {}
+}

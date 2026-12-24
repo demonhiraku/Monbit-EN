@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw019_b010_bank_016",
+ "source_batch": "b010_bank_016",
+ "scene": "bank_016",
+ "names": "ゴーザミック = Gozamic; ドーラの実 = Dora Fruit (short: DoraFruit); ガラス = Glass; ロールック = Rolook; モンビット族 = Monbit",
+ "fingerprint": "dfa4a2c4964228e8",
+ "rows": [
+  {
+   "unit_id": "u_03712962daa9",
+   "class": "markerless-plain",
+   "jp": "＠·10·（おーろらのかがみ）\\nマリネオ魔法に{1A}かかった仲間を\\n正気にもどす力を持つ{1A}聖なる鏡",
+   "jp_show": "@[10]（おーろらのかがみ）\\nマリネオ魔法に かかった仲間を\\n正気にもどす力を持つ 聖なる鏡",
+   "old_en": "@[10] (Aurora Mirror)\\nA holy mirror with the power to restore\\nsanity to a comrade hit by Marineo magic.",
+   "constraints": "max_slot=57",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "70",
+    "overflow_bytes": "13",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "154",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57"
+   }
+  },
+  {
+   "unit_id": "u_1db92e045322",
+   "class": "markerless-plain",
+   "jp": "＠·10·（ぼろいかさ）\\n穴のあいた{1A}ボロボロのカサ",
+   "jp_show": "@[10]（ぼろいかさ）\\n穴のあいた ボロボロのカサ",
+   "old_en": "@[10] (Tattered Umbrella)\\nA ragged umbrella with a hole in it.",
+   "constraints": "max_slot=27",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "43",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27"
+   }
+  },
+  {
+   "unit_id": "u_8a141635f9a6",
+   "class": "markerless-plain",
+   "jp": "＠·10·（せいなるげんせき）\\nモンビット族に伝わる{1A}神秘的な鉱石\\n武器に加工すると{1A}破邪の力が備わる",
+   "jp_show": "@[10]（せいなるげんせき）\\nモンビット族に伝わる 神秘的な鉱石\\n武器に加工すると 破邪の力が備わる",
+   "old_en": "@[10] (Holy Ore)\\nA mysterious ore handed down among the Monbit.\\nWorked into a weapon, it gains the power to banish evil.",
+   "constraints": "max_slot=66",
+   "fit": {
+    "src": "66",
+    "enc_bytes": "78",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "176",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=66"
+   }
+  }
+ ]
+}

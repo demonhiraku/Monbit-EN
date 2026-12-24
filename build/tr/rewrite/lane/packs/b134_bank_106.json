@@ -1,0 +1,225 @@
+{
+ "batch_id": "b134_bank_106",
+ "scene": "bank_106",
+ "prev": [
+  {
+   "unit_id": "u_d3e54c8e8e5b",
+   "jp": "わけがわからんようになっての\\n 気がつくと 子供が消えてるんじゃ\\n まったく 奇怪なことじゃて…\\n{1E}ん… やや この音は…\\n これじゃ この笛の音じゃ \\n これを聞くと か 体が……"
+  },
+  {
+   "unit_id": "u_c6e9957e5f9a",
+   "jp": "ふしぎな笛の音が 聞こえてきた \\nどうしたことか @[10]たちは\\n動くことが できなくなった"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_b558f93ae6ef",
+   "jp": "ぼくたち もう変な笛の音に\\n だまされたりしないもーん \\n ほら 耳せんしてるんだよ"
+  },
+  {
+   "unit_id": "u_c7c963dd810d",
+   "jp": "ありがとう \\n うちの子は 無事帰ってきました\\n ほんとうに ありがとう"
+  }
+ ],
+ "names": "カリアランド = Karialand; イムカ = Imuka; トーイ = Toi",
+ "rows": [
+  {
+   "unit_id": "u_fb186271cae7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "ハッ{1B}{1A}ど{1A}どうなったんじゃ？\\n{1A}体が動かず{1A}頭がボーッとしてたが\\n{1A}何がなんだか……お{1B}{1A}なんと…",
+   "jp_show": "ハッ ど どうなったんじゃ？\\n 体が動かず 頭がボーッとしてたが\\n 何がなんだか……お なんと…",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_04918331def4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=191;lines<=1",
+   "jp": "また{1A}子供が消えてしまったか{1B}\\n{1A}もう{1A}わしらには…まったく\\n{1A}どうしたらよいか…ああ…\\n{1E}え{1B}？\\n{1A}あなたは{1A}子供がどうなったのか\\n{1A}見ることが{1A}できたじゃと…{1B}\\n{1E}そ{1A}それでは{1A}どうじゃろう\\n{1A}子供たちを{1A}村へ連れ戻すことは\\n{1A}できんのじゃろうか？\\n{1E}お願いじゃ{1B}\\n{1A}行方を{1A}調べていただけんか？\\n{1A}村人を代表して{1A}たのみますじゃ{1B}",
+   "jp_show": "また 子供が消えてしまったか \\n もう わしらには…まったく\\n どうしたらよいか…ああ…\\n{1E}え ？\\n あなたは 子供がどうなったのか\\n 見ることが できたじゃと… \\n{1E}そ それでは どうじゃろう\\n 子供たちを 村へ連れ戻すことは\\n できんのじゃろうか？\\n{1E}お願いじゃ \\n 行方を 調べていただけんか？\\n 村人を代表して たのみますじゃ",
+   "legacy_len": 245
+  },
+  {
+   "unit_id": "u_18da40cfb41d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=7",
+   "jp": "ぁマ·1F·ぁ{1A}·18·ね",
+   "jp_show": "ぁマ[1F]ぁ [18]ね",
+   "legacy_len": 0
+  },
+  {
+   "unit_id": "u_c6d572bc6a03",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=58;lines<=3",
+   "jp": "へへ{1A}うちの子も帰ってきました\\n{1A}この前は{1A}ひどい事言っちまって\\n{1A}お恥かしいですや…すんませんね…",
+   "jp_show": "へへ うちの子も帰ってきました\\n この前は ひどい事言っちまって\\n お恥かしいですや…すんませんね…",
+   "legacy_len": 87
+  },
+  {
+   "unit_id": "u_4aeca4305925",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=45;lines<=3",
+   "jp": "なんだい{1A}あんたはのんきに旅して\\n{1A}わしらの村じゃ\\n{1A}たいへんな事が{1A}おきてるのに{1B}",
+   "jp_show": "なんだい あんたはのんきに旅して\\n わしらの村じゃ\\n たいへんな事が おきてるのに",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_492fd6de1509",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=98;lines<=1",
+   "jp": "それとも{1A}ナニかい？\\n{1A}あんた{1A}どうにかしてくれる力でも\\n{1A}持ってるつうのかよ？{1A}え？\\n{1E}人さまの事だと{1A}思いやがって{1B}\\n{1A}このご時勢に{1A}旅だとお\\n{1A}帰ってくれ{1B}{1A}帰れよお{1B}{1B}",
+   "jp_show": "それとも ナニかい？\\n あんた どうにかしてくれる力でも\\n 持ってるつうのかよ？ え？\\n{1E}人さまの事だと 思いやがって \\n このご時勢に 旅だとお\\n 帰ってくれ 帰れよお",
+   "legacy_len": 130
+  },
+  {
+   "unit_id": "u_9deda27394e8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=48;lines<=1",
+   "jp": "ぼくたち{1A}子供が\\n{1A}邪悪の者の手先にされるところを\\n{1A}助けてくれて{1A}ありがとう{1B}",
+   "jp_show": "ぼくたち 子供が\\n 邪悪の者の手先にされるところを\\n 助けてくれて ありがとう",
+   "legacy_len": 67
+  },
+  {
+   "unit_id": "u_2f6e9253dca0",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=21;lines<=2",
+   "jp": "ぼくたちを\\n{1A}助けてくれて{1A}ありがとう{1B}",
+   "jp_show": "ぼくたちを\\n 助けてくれて ありがとう",
+   "legacy_len": 24
+  },
+  {
+   "unit_id": "u_b571328fbb5c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "ぐすん{1A}ぐすん…\\n{1A}あのね{1A}お友だちがね{1A}みーんな\\n{1A}どっか{1A}いっちゃったの{1A}ぐすっ",
+   "jp_show": "ぐすん ぐすん…\\n あのね お友だちがね みーんな\\n どっか いっちゃったの ぐすっ",
+   "legacy_len": 55
+  },
+  {
+   "unit_id": "u_3f2dd30ee2c1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=43;lines<=3",
+   "jp": "あたしたちが\\n{1A}邪悪の者になってしまうだなんて\\n{1A}とんでもないところだったのね{1B}",
+   "jp_show": "あたしたちが\\n 邪悪の者になってしまうだなんて\\n とんでもないところだったのね",
+   "legacy_len": 66
+  },
+  {
+   "unit_id": "u_d6ca8e9a3d33",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "みんな{1A}どこへ\\n{1A}行っちゃったのかしら…？\\n{1A}つまんないなー",
+   "jp_show": "みんな どこへ\\n 行っちゃったのかしら…？\\n つまんないなー",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_5eee72d84e78",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=34;lines<=3",
+   "jp": "わーい{1B}{1A}わーい{1B}\\n{1A}よかったあ{1A}みーんなが\\n{1A}帰ってこれてさ{1B}{1B}",
+   "jp_show": "わーい わーい \\n よかったあ みーんなが\\n 帰ってこれてさ",
+   "legacy_len": 46
+  },
+  {
+   "unit_id": "u_ed24bf29a08d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=3",
+   "jp": "どうしちゃったのかな？\\n{1A}イムカちゃんも{1A}トーイちゃんも\\n{1A}みんな{1A}いなくなっちゃったよ",
+   "jp_show": "どうしちゃったのかな？\\n イムカちゃんも トーイちゃんも\\n みんな いなくなっちゃったよ",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_4ab103be369c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=39;lines<=3",
+   "jp": "海を東へ行くと\\n{1A}カリアランドという\\n{1A}大陸へ行けるそうですわね{1B}",
+   "jp_show": "海を東へ行くと\\n カリアランドという\\n 大陸へ行けるそうですわね",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_560d81d50bc5",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=100;lines<=6",
+   "jp": "長老さまが{1A}村の事件のことで\\n{1A}何か言ってましたけど…\\n{1A}会いませんでしたか？\\n{1E}ちょっと{1A}外へ出てみるとか言って\\n{1A}出かけたのですけど\\n{1A}外に{1A}いらっしゃると思いますわ",
+   "jp_show": "長老さまが 村の事件のことで\\n 何か言ってましたけど…\\n 会いませんでしたか？\\n{1E}ちょっと 外へ出てみるとか言って\\n 出かけたのですけど\\n 外に いらっしゃると思いますわ",
+   "legacy_len": 158
+  },
+  {
+   "unit_id": "u_01179aa881c6",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "おまえ様が{1A}うちの孫を\\n{1A}助けてくださったのじゃね\\n{1A}なんと{1A}勇気のある方じゃ{1B}",
+   "jp_show": "おまえ様が うちの孫を\\n 助けてくださったのじゃね\\n なんと 勇気のある方じゃ",
+   "legacy_len": 56
+  },
+  {
+   "unit_id": "u_68638a89d004",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=44;lines<=1",
+   "jp": "孫は{1A}とても元気で\\n{1A}今{1A}となりで遊んでますじゃ\\n{1A}ありがとう{1A}ございました{1B}",
+   "jp_show": "孫は とても元気で\\n 今 となりで遊んでますじゃ\\n ありがとう ございました",
+   "legacy_len": 65
+  },
+  {
+   "unit_id": "u_c97ec01e18d8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=37;lines<=1",
+   "jp": "どうしたことじゃ\\n{1A}どうしたことじゃ\\n{1A}孫が{1A}どこぞへ消えてしまった{1B}",
+   "jp_show": "どうしたことじゃ\\n どうしたことじゃ\\n 孫が どこぞへ消えてしまった",
+   "legacy_len": 47
+  },
+  {
+   "unit_id": "u_5b41bf66aa51",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "子供たちを{1A}化け物から\\n{1A}助けてくださった方ですね\\n{1A}なんと{1A}お礼を言ってよいか{1B}",
+   "jp_show": "子供たちを 化け物から\\n 助けてくださった方ですね\\n なんと お礼を言ってよいか",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_ca4c79591104",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=3",
+   "jp": "えーっ{1B}{1B}\\n{1A}うちの子が{1A}消えた{1B}？\\n{1A}うーん…バタッ{1B}",
+   "jp_show": "えーっ \\n うちの子が 消えた ？\\n うーん…バタッ",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_ca0db63b746b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "心配だわ{1A}うちの子ときたら\\n{1A}止めるのもきかずに\\n{1A}また{1A}外へ遊びに出てしまって…",
+   "jp_show": "心配だわ うちの子ときたら\\n 止めるのもきかずに\\n また 外へ遊びに出てしまって…",
+   "legacy_len": 76
+  },
+  {
+   "unit_id": "u_cbc8b8923a4d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "あたし{1A}いなくなっちゃって\\n{1A}おじいちゃん{1A}心配させちゃった\\n{1A}今度から{1A}気をつけなくちゃ{1B}",
+   "jp_show": "あたし いなくなっちゃって\\n おじいちゃん 心配させちゃった\\n 今度から 気をつけなくちゃ",
+   "legacy_len": 71
+  }
+ ]
+}

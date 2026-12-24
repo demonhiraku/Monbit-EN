@@ -1,0 +1,27 @@
+{
+ "batch_id": "rw013_b008_bank_016",
+ "fingerprint": "f802a14b1ba44278",
+ "units": {
+  "u_ed976fa8c93e": {
+   "old": "@[10]\\nA tool that keeps the Baby Dragon from\\ncrying longer than Milk does.",
+   "new": "@[10]\\nA tool that stops the Baby Dragon's\\ncrying longer than Milk.",
+   "round": 1
+  },
+  "u_f99cdda46f99": {
+   "old": "@[10]\\nA mysterious plant, the only one in the world.\\nWhen used, its vine stretches out fast.",
+   "new": "@[10]\\nThe world's only mysterious plant.\\nIts vine stretches fast when used.",
+   "round": 1
+  },
+  "u_0d0ad88b525f": {
+   "old": "@[10]\\nA scrap of paper on which the secret\\nof the cave where Bama is is written.",
+   "new": "@[10]\\nA paper scrap telling the secret of\\nBama's cave.",
+   "round": 1
+  },
+  "u_1167e7ab96b6": {
+   "old": "@[10]\\nA secret medicine handed down among\\nthe Monbit since ancient times.",
+   "new": "@[10]\\nA secret medicine long passed down\\namong the Monbit.",
+   "round": 1
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,189 @@
+{
+ "batch_id": "b086_bank_067",
+ "scene": "bank_067",
+ "prev": [
+  {
+   "unit_id": "u_8e1ff2fc06ef",
+   "jp": "いらっしゃい お若いの \\n うちは つけヒゲ屋さんだよ\\n ヒゲつけて もてようってのかい"
+  },
+  {
+   "unit_id": "u_3510f5df7462",
+   "jp": "ははは ひやかして ごめんよ\\n [11][10][10]ゴールドだけど つけるか？\\n"
+  }
+ ],
+ "next": [],
+ "names": "鉄の鎧 = Iron Armor (short: IronML); 鉄の剣 = Iron Sword (short: IronSW); 鋼鉄の斧 = Steel Axe (short: SteelAX); エミー = Amy; トムス = Tomus",
+ "rows": [
+  {
+   "unit_id": "u_6d20579ee88b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=3",
+   "jp": "はいよ{1A}お若いの{1A}つけてやるよ{1B}\\n{1A}ひゅーっ{1B}{1A}色男{1B}{1A}にあうよ{1B}\\n{1A}けっこう{1A}おとなに見えるぜ{1B}",
+   "jp_show": "はいよ お若いの つけてやるよ \\n ひゅーっ 色男 にあうよ \\n けっこう おとなに見えるぜ",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_991aaa7bb25b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=22;lines<=1",
+   "jp": "また{1A}用があったら{1A}来てくんな{1B}\\n{1A}\\n{1A}",
+   "jp_show": "また 用があったら 来てくんな \\n \\n",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_f7746ec7a2ac",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=1",
+   "jp": "だめだよ{1A}若いの{1B}\\n{1A}·11··10··10·ゴールド{1A}無いんだったら\\n{1A}お金持って{1A}また来てくんな",
+   "jp_show": "だめだよ 若いの \\n [11][10][10]ゴールド 無いんだったら\\n お金持って また来てくんな",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_14f594a01d37",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=29;lines<=1",
+   "jp": "へへ{1A}そうかい\\n{1A}また気がむいたら{1A}来てくんなよ{1B}\\n{1A}",
+   "jp_show": "へへ そうかい\\n また気がむいたら 来てくんなよ \\n",
+   "legacy_len": 37
+  },
+  {
+   "unit_id": "u_81489cc161a9",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "私は{1A}バニーガールのエミーよ{1B}\\n{1A}いつかは{1A}きっと{1A}世界一の\\n{1A}ダンサーになるのが{1A}夢なのよ{1B}",
+   "jp_show": "私は バニーガールのエミーよ \\n いつかは きっと 世界一の\\n ダンサーになるのが 夢なのよ",
+   "legacy_len": 70
+  },
+  {
+   "unit_id": "u_62d868537c75",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "まあ{1B}{1A}＠Ｍくん{1A}元気？\\n{1A}今ね{1A}ダンスの練習してたのよ{1B}\\n{1A}世界一のダンサーに{1A}なりたいの{1B}",
+   "jp_show": "まあ @Mくん 元気？\\n 今ね ダンスの練習してたのよ \\n 世界一のダンサーに なりたいの",
+   "legacy_len": 73
+  },
+  {
+   "unit_id": "u_f49ac1fb1c42",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=51;lines<=3",
+   "jp": "耳の長い女の子のことでしょ？\\n{1A}そう{1A}たしかトムスの村で\\n{1A}見たんじゃないかと{1A}思うわ{1B}",
+   "jp_show": "耳の長い女の子のことでしょ？\\n そう たしかトムスの村で\\n 見たんじゃないかと 思うわ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_c2e3454590ed",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "まあ{1B}{1A}＠Ｍくん{1A}元気？\\n{1A}耳の長い女の子だったら\\n{1A}たしかに{1A}トムスの村で見たわ{1B}",
+   "jp_show": "まあ @Mくん 元気？\\n 耳の長い女の子だったら\\n たしかに トムスの村で見たわ",
+   "legacy_len": 75
+  },
+  {
+   "unit_id": "u_3f59c9945aee",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=53;lines<=1",
+   "jp": "まぁ{1A}気がついたわね{1A}よかった{1B}\\n{1A}つけヒゲして{1A}お酒飲んだりして\\n{1A}だめじゃないの{1A}びっくりしたわ",
+   "jp_show": "まぁ 気がついたわね よかった \\n つけヒゲして お酒飲んだりして\\n だめじゃないの びっくりしたわ",
+   "legacy_len": 86
+  },
+  {
+   "unit_id": "u_9f294bc65b42",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=1",
+   "jp": "私は{1A}バニーガールのエミーよ{1B}\\n{1A}ここは{1A}私の家だから安心してね\\n{1A}なんで{1A}あんなことしたの？",
+   "jp_show": "私は バニーガールのエミーよ \\n ここは 私の家だから安心してね\\n なんで あんなことしたの？",
+   "legacy_len": 72
+  },
+  {
+   "unit_id": "u_0b790d0c7724",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=38;lines<=3",
+   "jp": "そう…{1A}あなたと同じ\\n{1A}耳の長い{1A}仲間がいるかと\\n{1A}思ったのね",
+   "jp_show": "そう… あなたと同じ\\n 耳の長い 仲間がいるかと\\n 思ったのね",
+   "legacy_len": 52
+  },
+  {
+   "unit_id": "u_d4d5fa5eafdd",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=35;lines<=3",
+   "jp": "ごめんね\\n{1A}この耳は{1A}飾りなのよ\\n{1A}あ{1A}でもね{1A}ちょっとまって…",
+   "jp_show": "ごめんね\\n この耳は 飾りなのよ\\n あ でもね ちょっとまって…",
+   "legacy_len": 50
+  },
+  {
+   "unit_id": "u_33159cff33b1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=57;lines<=3",
+   "jp": "うん{1A}そうそう{1A}たしか…\\n{1A}東の方の{1A}トムスの村へ行った時\\n{1A}耳の長い女の子を{1A}見かけたわ{1B}",
+   "jp_show": "うん そうそう たしか…\\n 東の方の トムスの村へ行った時\\n 耳の長い女の子を 見かけたわ",
+   "legacy_len": 86
+  },
+  {
+   "unit_id": "u_380a9bdeeada",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=47;lines<=3",
+   "jp": "もう{1A}あんなことしちゃだめよ\\n{1A}みんな{1A}心配してたんだから\\n{1A}気をつけて{1A}旅をするのよ",
+   "jp_show": "もう あんなことしちゃだめよ\\n みんな 心配してたんだから\\n 気をつけて 旅をするのよ",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_7b1b4a4772a1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=3",
+   "jp": "私は{1A}ダンスの練習をしてるの\\n{1A}だから{1A}家にいると思うわ\\n{1A}いつでも{1A}遊びに来てね{1B}",
+   "jp_show": "私は ダンスの練習をしてるの\\n だから 家にいると思うわ\\n いつでも 遊びに来てね",
+   "legacy_len": 63
+  },
+  {
+   "unit_id": "u_9ed839c38783",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=20",
+   "jp": "瞬時に移動できる{1A}魔法の輪",
+   "jp_show": "瞬時に移動できる 魔法の輪",
+   "legacy_len": 36
+  },
+  {
+   "unit_id": "u_177416dd243b",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=43",
+   "jp": "鋼鉄の斧（はがねのおの）\\n装備すると{1A}攻撃力が\\n·14··17·ポイントあがる",
+   "jp_show": "鋼鉄の斧（はがねのおの）\\n装備すると 攻撃力が\\n[14][17]ポイントあがる",
+   "legacy_len": 57
+  },
+  {
+   "unit_id": "u_a956706cba77",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "鉄の剣（てつのけん）\\n装備すると{1A}攻撃力が\\n·14··13·ポイントあがる",
+   "jp_show": "鉄の剣（てつのけん）\\n装備すると 攻撃力が\\n[14][13]ポイントあがる",
+   "legacy_len": 58
+  },
+  {
+   "unit_id": "u_f57a923a8479",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=41",
+   "jp": "鉄の鎧（てつのよろい）\\n装備すると{1A}防御力が\\n·14··15·ポイントあがる",
+   "jp_show": "鉄の鎧（てつのよろい）\\n装備すると 防御力が\\n[14][15]ポイントあがる",
+   "legacy_len": 51
+  }
+ ]
+}

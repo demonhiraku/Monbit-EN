@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw002_b002_bank_016",
+ "fingerprint": "d72557cb4228a6c2",
+ "units": {
+  "u_44d5a0a0003c": {
+   "old": "@[11] was lying there.",
+   "new": "@[11] lay there.",
+   "round": 1
+  },
+  "u_80b28f605595": {
+   "old": "@[12] can't be thrown away.",
+   "new": "@[12] can't be discarded.",
+   "round": 1
+  },
+  "u_a2c0e719eb7f": {
+   "old": "You've turned into a pig,\\nso you can't do anything.",
+   "new": "You're a pig now,\\nso you can do nothing.",
+   "round": 1
+  },
+  "u_6189dc822b0e": {
+   "old": "@[12]'s HP recovered by @[13].",
+   "new": "@[12]'s HP rose by @[13].",
+   "round": 1
+  },
+  "u_01884905d29c": {
+   "old": "@[12]'s MP recovered by @[13].",
+   "new": "@[12]'s MP rose by @[13].",
+   "round": 1
+  },
+  "u_ff47b0bf83b5": {
+   "old": "Threw @[12] from @[10]'s item bag.",
+   "new": "Threw @[12] out of @[10]'s bag.",
+   "round": 2
+  },
+  "u_25cd801ee0bd": {
+   "old": "@[12]'s poison is gone.",
+   "new": "@[12] is cured.",
+   "round": 2
+  },
+  "u_7eff326338ed": {
+   "old": "Can't use it now.",
+   "new": "Useless.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

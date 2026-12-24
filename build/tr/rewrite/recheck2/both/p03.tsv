@@ -1,0 +1,150 @@
+1	The treasure chest contained an egg and Father's Letter! @M obtained the egg and Father's Letter.	OK
+2	Welcome! This is a hot spring inn. Overnight stay: [13] Gold. Would you like to stay overnight?	OK
+3	This is a problem. I don't have enough money.	OK
+4	Now, please make yourself at home!	OK
+5	Are you feeling better now? Now, please continue your journey in high spirits!	OK
+6	Oh, @M-do you not feel such regret? Be resurrected by my spell!	WRONG	high	JP: Oh @M, what a pity. Be resurrected by my spell! EN: Oh, @M. What a shame.	Oh, @M. Be resurrected by my spell!
+7	If I cast a spell, I should be able to return here! Is that all right?	OK
+8	If you're going to perform a resurrection spell, @[10]gold—would that be alright?	OK
+9	If you're going to perform a spell to break the curse, it'll be @[10] gold—would that be alright?	OK
+10	Now then, before we cast the spell, where shall we place the sign of the spell?	OK
+11	I have indeed cast the save spell!	OK
+12	Hmm, the save spell isn't working.	OK
+13	Sorry, but it seems you don't have enough money for a spell. Why not come back again?	OK
+14	Now, let's cast a resurrection spell on @[10]!	OK
+15	It's @[10], I see. Well then, a spell to lift the curse...	OK
+16	The curse of @[10] has been lifted.	OK
+17	Welcome! We're a jack-of-all-trades. What can we do for you?	OK
+18	@[10] got it. Thanks a lot!	OK
+19	@[10] huh? Too bad—looks like you don't have enough money.	OK
+20	Is there anything else you want to buy?	OK
+21	Hmm, that's a shame, but it can't be helped.	WRONG	high	JP: The speaker expresses regret about a situation but acknowledges that it is unavoidable/inevitable. EN: The speaker expresses regret but claims they have the ability to change or fix the situation.	Hmm, sorry, but it can't be helped.
+22	Trip Knife: Equipping this increases Attack Power by [17] points.	OK
+23	Traveler's Clothes: Equipping these increases Defense by [16] points.	OK
+24	Want to see some others?	OK
+25	Oh! You're a Monbit! To think there were others besides the Great Priest @M-dono...	OK
+26	Great Priest of Monbit @M-dono: The people of the entire world now have no choice but to turn to you. [15] Defeat the Evil King and surely thwart the ambitions of the Evil Emperor Gheel!	OK
+27	The enemy of the Monbit—no, the enemy of all people in the world, the Evil Emperor Gheel! Please, defeat him!	OK
+28	Oh, I've been waiting for you! I've just heard a terrifying tale from this traveler.	OK
+29	As you know, world peace was seized by the Evil Emperor Gheel and [15] the Evil King, and the people	OK
+30	is trembling with anxiety and fear	OK
+31	Ero, one of the Evil Kings of that [15] people, has finally appeared here in Yourland, accompanied by an army of evil.	OK
+32	At this rate, the world will be conquered and turned into a demon realm of evil. So, actually...	OK
+33	There is something I must tell you. It was long ago, when you were still a young child, unable to even open your eyes...	OK
+34	The Great Priest of the Monbit race, defeated in his battle against the Evil Emperor Gheel—just as he was wounded and breathed his last—	OK
+35	They say they summoned the servant Lord Azes and entrusted him with the wish for peace—a wish that could not be fully protected.	OK
+36	Lord Azes, fleeing the legions of evil, you reached this village—far beyond the reach of the Evil Emperor Gheel.	OK
+37	He entrusted me with a young child and the mark of the Great Priest—the seal of Monbit—and told me this.	OK
+38	This child—the last of the Monbit, descendants of the Great Priest—the one who carries the hope for peace.	OK
+39	So that the wicked may not find out, I want you to raise them to be courageous—for soon, the time will come.	OK
+40	Tell this child everything, and have them visit the Northern Shrine bearing the mark of Monbit.	OK
+41	With those final words, Lord Azes set forth once more on his journey, without revealing his destination.	OK
+42	And now, you have grown into a youth of great wisdom and courage... Do you understand?	OK
+43	It is said that along with the Monbit, the dragons perished—and even their eggs were burned away by the evil ones...	OK
+44	Now that the legions of evil have pressed upon this continent of Yourland, we have no choice but to turn to you.	OK
+45	With your abilities, courage, and wisdom as a Great Priest, please save the people of the world.	OK
+46	The entrance to the Northern Shrine is a door that never opens, but that Monbit mark will surely beckon you inside.	OK
+47	The villagers all chipped in for this. It is not much, but please use it for your travel preparations.	OK
+48	Along your journey, the legions of evil—minions of the Evil Emperor Gheel—will surely seek to block your path. But if you listen closely to the people's stories and arm yourself with courage and wisdom, you will undoubtedly be able to close in on Gheel!	OK
+49	First, please listen to what the Elder has to say!	OK
+50	Just as there were spies within the village, the army of evil seems adept at exploiting the vulnerabilities of the human heart. You are still young, so please be extremely cautious on your journey!	OK
+51	I think you should listen to what the Elder has to say!	OK
+52	But the people of the world—someday, one day—will defeat the evil demons and reclaim the era of peace.	WRONG	high	JP: But the people of the world will someday, one day, defeat the evil demons and reclaim the era of peace. EN: But the world's people hoped someday they'd beat evil demons and win back peaceful times.	But the world's people will someday defeat the evil demons and reclaim peace.
+53	Believing that a great person would appear, I never lost the light of hope. And now…	OK
+54	Ta[18]da[19]da da	OK
+55	They say those ant monsters spit formic acid at you! There's no way we can fight them!	WRONG	high	JP: They say the ant monsters are about to spit formic acid! We can't stand up to them at all! EN: They say the ant monsters spit formic acid. We could always stand up to them.	We can't stand up to them!
+56	To defeat those evil ones, it'd be impossible without a dragon, right? But even if there were a dragon, it wouldn't matter if there weren't any Monbit who could control it... Ah, it's just hopeless...	OK
+57	I hear the town of Eden is quite lively. I hear there's even a bathhouse there!	WRONG	high	JP: The player is told that the town of Eden is lively and that it has a boarding house (or lodging house). EN: The player is told that the town of Eden is lively and that it has a storage shop.	Eden's town is lively, I hear, and it has a boarding house too.
+58	The town of Eden lies to the northeast of the village, but shifting sands have made it impossible to travel there and back.	OK
+59	Are you a companion of the hero who saved the village? After all, you have long ears.	OK
+60	You're the hero who stopped the quicksand, right? Yes, I remember you all too well!	OK
+61	Phew, thank goodness! The quicksand is gone! For a moment, I didn't know what was going to happen!	OK
+62	This is the village of Tokos.	OK
+63	The lights go out, the quicksand stirs up! Even the cows got spooked and stopped giving milk!	OK
+64	Damn it! I've been beaten by an evil monster! I'm just one step away from the village, but—	OK
+65	Kennoda	WRONG	high	JP: The Japanese text says 'It is Ken's' or 'Ken's [something].' EN: The English text says 'my leg'.	Kennoda
+66	Traveler! If you happen to have @[11], would you be willing to part with it?	OK
+67	I-I see... That's a shame. Am I to perish here too...! I wanted to see my wife one last time!	OK
+68	@[10] gave @[11] to the soldier.	OK
+69	Big brother, you look strong! I want to be a strong person, too!	OK
+70	It's pitch black outside—I'm scared!	OK
+71	When I grow up, I want to be a strong person's bride, just like Big Brother!	OK
+72	I heard the ant monsters have been defeated! And the ant tower's been destroyed too...!	OK
+73	Unless you defeat the ant monster in the tower to the east, the quicksand will never disappear.	OK
+74	I thought you were the village benefactor @M-san! But it turns out you're a girl. No, no, my apologies—your voice just sounded so familiar.	OK
+75	You are the village benefactor, Mr. M! You've grown even more robust!	OK
+76	Apparently, the Warrior's Cape that soldiers carry is resistant to formic acid!	OK
+77	My husband is a soldier. Once, when he was wounded in battle, a traveler came to his aid. He was a brave boy with long ears, just like you!	WRONG	high	JP: My master is a soldier; when he was previously wounded in battle, he was helped by a traveler, who was a brave boy with long ears just like you! EN: My husband is a soldier. A traveler saved him when he was wounded in battle before.	My husband is a soldier. A traveler saved him when he was wounded in battle. He was a brave boy with long ears, just like you!
+78	My husband is a soldier in this village. He has gone out to check on the situation outside, but I am worried about whether he will return safely.	OK
+79	Oh! Those long ears of yours! Hmm... I remember now.	OK
+80	I'll never forget how you helped me! Have a safe trip!	WRONG	high	JP: I will never forget that you helped me! Please travel safely! EN: I'll always forget that you saved me. Please travel safely.	I'll never forget your help! Travel safely!
+81	Feel free to come and get it anytime. It should be useful to you. I'll be waiting!	OK
+82	Welcome! We're a weapons and armor shop. What brings you in?	OK
+83	If it's @[10], I'll buy it for @[11] gold—is that okay?	OK
+84	Welcome! This is a hot spring inn. Overnight stay: @[10] Gold. Want to stay the night?	OK
+85	All right, @[10] Gold—here you go. Enjoy your meal!	OK
+86	Peace is what matters most! I hope the whole world returns to peace...	OK
+87	Once, when I journeyed along the foothills of the north, I saw a mysterious moss that shimmered in the light!	OK
+88	Once, when I journeyed along the foothills of the north, I saw moss shimmering in the light—what was that?	OK
+89	But now that the light is gone, trying to find it again is impossible! Will the light ever return?	OK
+90	Welcome! We're a tool shop. What can we help you with?	OK
+91	Doctor Grass: A useful medicinal herb capable of eliminating all poison, paralysis, and numbness in the body.	OK
+92	Numb Powder: A powder that numbs monsters and lowers their attack power—effective against nearby enemies.	OK
+93	Light is a precious treasure for people all over the world, and we're all being careful to make sure the Stone Idol isn't stolen!	WRONG	high	JP: Light is a precious treasure for people all over the world, and everyone is being careful to make sure the Stone Idol isn't stolen! EN: The light is a treasure to all the world. We all watch the Stone Idol so it's always stolen again.	The light is a treasure to all the world. We're all watching the Stone Idol to keep it safe.
+94	Someone... the Stone Idol... What!? You're at the shrine!? I don't know how to thank you!	OK
+95	You know, they say the bowl is on the left—way to the west—so there's a talking stone on the right side.	OK
+96	Ho ho, what a haul! The light's returned, and the fish are leaping about, full of energy! By the way, do you know about something called Evolution Moss? On days when light overflows like this, the Evolution Moss growing on the rocks begins to glow! Try heading over to the rocky area north of Tokos Village.	OK
+97	I come from Tokos Village! You know, did you hear? They say there's a weird cow at the foot of the mountain north of Tokos Village! As for what makes it weird... well, I don't really know.	OK
+98	There must still be so many people in the world suffering for Gheel, the Evil Emperor.	OK
+99	The light has returned. Now is the time—we may finally be able to defeat Ero, the Evil King of Darkness!	OK
+100	That's right! Further beyond Marl's village, by the shores of the Lotus Pond—the flowers blooming there... the benevolent light emanating from those Dewgrass flowers... that light might just be enough to defeat Ero!	OK
+101	Hey, look, look! It's my pet, Pupu! Isn't he cute?!	OK
+102	Our cow's milk is the best in the world!	OK
+103	Perhaps because the Evil King Ero has fallen, the evil ones seem to have grown considerably more subdued.	OK
+104	Apparently, the one who invaded this land of Yourland is a guy called the Evil King Ero!	OK
+105	I wrote about Big Brother in my diary! Wow, Big Brother is a hero, isn't he!	OK
+106	You know, I keep a diary! I just wrote that the light's come back and the town's become lively again.	OK
+107	The one causing people all over the world to suffer is that villain called the Evil Emperor Gheel, right? I'm too scared to go outside.	OK
+108	My grandpa's the smartest guy in town. He's out fishing right now!	OK
+109	Hey there! This town! I designed it! Come visit me every now and then!	OK
+110	Come visit me once in a while—though I've got nothing to offer.	OK
+111	Oh? You're back again? How wonderful! It's rare to have someone like you come visit this island.	OK
+112	Oh? How'd you manage to cross over to the island? It's been a while since I've spoken to someone. Look! I'll give you a Dora Fruit!	OK
+113	@[10] received @[11] and put it in the @[12] tool bag.	OK
+114	Come back again—I'll keep you!	OK
+115	Welcome! We're a gear shop. What brings you in?	OK
+116	Hoop Ring: A magical ring that allows you to instantly teleport to villages or towns you have visited.	OK
+117	Welcome! We're a weapons shop. What brings you here?	OK
+118	What do you want to see? <00?>	OK
+119	Equipping the Stone Axe increases Attack Power by [11][18] points.	OK
+120	Equipping the Hammer increases Attack Power by [12][12] points.	OK
+121	Equipping the Copper Sword increases Attack Power by [12][17] points.	OK
+122	This is a storage shed for items we've been entrusted with!	OK
+123	Hi there! Welcome! We're a storage service! How can we help you?	OK
+124	Do you have any other business with us?	OK
+125	What can I help you with?	WRONG	high	JP: The speaker is asking the player what they should take care of, look after, or manage. EN: The player is being asked what they intend to put into a storage space.	How can I help you?
+126	What shall I serve you?	WRONG	high	JP: The speaker is asking the player what they would like to be served (offered/presented). EN: The speaker is asking the player what they intend to leave behind with the speaker.	What can I get you?
+127	How much shall I hold for you?	OK
+128	I'm sorry, but we're fully booked and can't take any more!	OK
+129	All right, I've definitely got it!	OK
+130	Customer, you don't have enough money!	OK
+131	Sir, it looks like you can't carry any more money...	OK
+132	Here you go!	OK
+133	Sir, I don't have that much money!	OK
+134	Which one shall I take?	OK
+135	@[10]? I can't really take that on.	WRONG	high	JP: Is it @[10]? That is a bit [unfortunate/unlucky], isn't it? EN: @[10], you say? Sorry, we can't store that.	@[10]? I can't take that on.
+136	Sorry, we're fully booked and can't take any more! Please try again another time!	OK
+137	All right, here you go! I've received @[12] gold for the deposit!	OK
+138	It looks like you don't have enough money, sir!	OK
+139	Storage services are so convenient, aren't they!	OK
+140	I hear there's a lotus pond in the forest up north! I'd love to go visit, too.	OK
+141	My fishing-loving grandpa—maybe it's because the light has returned—is in a real great mood today!	OK
+142	If you go through the undersea tunnel way up north, you can get to Karialand.	OK
+143	A man on the road asked me too, but if it's about Evolution Moss, a knowledgeable old man might know.	OK
+144	I'm from Doyle Village. Doyle Village has also been rebuilt, just like this town, and the population has grown too!	OK
+145	Look at that! It's all grown up—ground floor[13] and basement floor[11]!	OK
+146	It's nice to be able to soak in a hot spring with peace of mind, isn't it?	OK
+147	I hear that the puppet fortress manipulated by the Evil King Ero is wreaking havoc here and there.	OK
+148	Ever heard of the Hoop Ring? If you get stuck while traveling, just use it—it'll take you right back to where you want to be!	OK
+149	This is the village of Randa. By the way, traveler... have you heard of the Hoop Ring? They say if you use it, you can return to a village or town in an instant!	OK
+150	The town of Eden seems to be as lively as ever, doesn't it? Peace really is a blessing, isn't it!	OK

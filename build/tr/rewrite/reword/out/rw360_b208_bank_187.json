@@ -1,0 +1,32 @@
+{
+ "batch_id": "rw360_b208_bank_187",
+ "fingerprint": "75d7239d2485fa49",
+ "units": {
+  "u_359cbbf73d6a": {
+   "old": "Sorry, you don't have enough money.",
+   "new": "Sorry, you're short on money.",
+   "round": 1
+  },
+  "u_78fe48661bf9": {
+   "old": "That will be @[10] gold.\\n Please relax and enjoy your stay.",
+   "new": "That's @[10] gold.\\n Please relax and enjoy.",
+   "round": 1
+  },
+  "u_59ea6bbdc26b": {
+   "old": "Well then, take care.\\n Please enjoy the rest of your journey.",
+   "new": "Well then, take care.\\n Keep traveling.",
+   "round": 1
+  },
+  "u_5227025db08d": {
+   "old": "Here you are. I've received the storage fee of\\n @[12]G.",
+   "new": "Here you go. I've taken the\\n @[12]G storage fee.",
+   "round": 2
+  },
+  "u_5e0e81ef924f": {
+   "old": "Zo[14]dine!{1E} Welcome to the hot spring inn.\\n A night costs @[10] gold. Stay?\\n",
+   "new": "Zo[14]dine!{1E} Welcome to the hot spring inn.\\n @[10] gold per night. Stay?\\n",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

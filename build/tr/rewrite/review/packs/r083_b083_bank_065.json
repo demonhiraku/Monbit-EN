@@ -1,0 +1,62 @@
+{
+ "batch_id": "r083_b083_bank_065",
+ "names": "シーアランド = Sealand",
+ "rows": [
+  {
+   "unit_id": "u_3310cafdc4a0",
+   "class": "record",
+   "jp": "はい{1A}おつかれさーん{1B}\\n{1A}西の小屋に{1A}つきましたよ\\n{1A}気をつけて{1A}おりてくださいな",
+   "jp_show": "はい おつかれさーん \\n 西の小屋に つきましたよ\\n 気をつけて おりてくださいな",
+   "en": "Nice work! \\n We're at the western hut.\\n Please get down carefully."
+  },
+  {
+   "unit_id": "u_d5acfb268465",
+   "class": "dialogue",
+   "jp": "はい{1A}それでは\\n{1A}つりかごの{1A}しゅっぱーつ{1B}{1B}",
+   "jp_show": "はい それでは\\n つりかごの しゅっぱーつ",
+   "en": "Right, here we go!\\n The hanging basket departs!"
+  },
+  {
+   "unit_id": "u_7255f510bd32",
+   "class": "dialogue",
+   "jp": "こちらは{1A}シーアランドの西側だ{1B}\\n{1A}気をつけて{1A}旅しなさいな\\n{1A}お客さん{1B}",
+   "jp_show": "こちらは シーアランドの西側だ \\n 気をつけて 旅しなさいな\\n お客さん",
+   "en": "This is the west side of Sealand. \\n Travel carefully, customer."
+  },
+  {
+   "unit_id": "u_5c0f733dab94",
+   "class": "dialogue",
+   "jp": "はい{1A}お客さん{1A}いらっしゃい{1B}\\n{1A}代金は·11··10·ゴールド{1B}{1A}のるかね？",
+   "jp_show": "はい お客さん いらっしゃい \\n 代金は[11][10]ゴールド のるかね？",
+   "en": "Welcome, customer. \\n The fare is [11][10] gold. Riding?"
+  },
+  {
+   "unit_id": "u_c1b0ef13be37",
+   "class": "dialogue",
+   "jp": "では{1A}お客さん{1A}つりかごにどうぞ\\n{1A}お代は{1A}たったの·11··10·ゴールドだ\\n{1A}つりかごの{1A}しゅっぱーつ{1B}",
+   "jp_show": "では お客さん つりかごにどうぞ\\n お代は たったの[11][10]ゴールドだ\\n つりかごの しゅっぱーつ",
+   "en": "Step into the hanging basket, customer.\\n The fare is only [11][10] gold.\\n The hanging basket departs!"
+  },
+  {
+   "unit_id": "u_6cc5b85d9044",
+   "class": "dialogue",
+   "jp": "お客さん{1B}{1A}困るねー\\n{1A}わしも{1A}商売なんだからね{1B}\\n{1A}お金を持って{1A}また来なさいな{1B}",
+   "jp_show": "お客さん 困るねー\\n わしも 商売なんだからね \\n お金を持って また来なさいな",
+   "en": "Customer, that's a problem...\\n I'm a merchant here. \\n Come back with money."
+  },
+  {
+   "unit_id": "u_ea215d66c1f7",
+   "class": "dialogue",
+   "jp": "あ{1A}そうかね\\n{1A}それじゃ{1A}またのりたいときに\\n{1A}来てくださいな{1B}",
+   "jp_show": "あ そうかね\\n それじゃ またのりたいときに\\n 来てくださいな",
+   "en": "Oh, I see.\\n Come back when you want to ride again."
+  },
+  {
+   "unit_id": "u_2c2221d5449b",
+   "class": "dialogue",
+   "jp": "はい{1A}お客さん{1A}ついたよお\\n{1A}シーアランドの東側だよ{1B}\\n{1A}気をつけて{1A}おりてくださいよ",
+   "jp_show": "はい お客さん ついたよお\\n シーアランドの東側だよ \\n 気をつけて おりてくださいよ",
+   "en": "Yes, customer, we're here!\\n East Sealand it is. \\n Please get down carefully."
+  }
+ ]
+}

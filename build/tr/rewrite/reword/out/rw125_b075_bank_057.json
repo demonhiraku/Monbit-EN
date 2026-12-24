@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw125_b075_bank_057",
+ "fingerprint": "af62c7f060f0227a",
+ "units": {
+  "u_57215ba4169c": {
+   "old": "I am Taury, the village chief\\nof Mokkoro Village.\\nThanks to you, I am saved.",
+   "new": "I am Taury, chief of\\nMokkoro Village.\\nThanks to you, I am saved.",
+   "round": 1
+  },
+  "u_5a7786b650a0": {
+   "old": "Um... by the way, you...\\ncould it be that\\nyou are one of the Monbit?",
+   "new": "Um... by the way, you...\\ncould you be\\none of the Monbit?",
+   "round": 1
+  },
+  "u_67d728971a1a": {
+   "old": "What! Just as I thought.\\nThis is a joyful thing.\\nI must give thanks to God...",
+   "new": "What! Just as I thought.\\nThis is joyful.\\nI must thank God...",
+   "round": 1
+  },
+  "u_f5a97b02a6dc": {
+   "old": "Actually, to save the people of Mokkoro Village,\\nwe need the Monbit medicine.\\nI hear it is in the ruins...",
+   "new": "Actually, to save Mokkoro's people,\\nwe need Monbit medicine.\\nI hear it's in the ruins...",
+   "round": 1
+  },
+  "u_07b4eb672fcf": {
+   "old": "However, only the Monbit can enter\\nthe Monbit ruins.\\nSo I have a request to make of you.",
+   "new": "However, only the Monbit can enter\\nthe Monbit ruins.\\nSo I ask this of you.",
+   "round": 1
+  },
+  "u_a538a4512959": {
+   "old": "Oh my, what a terrible time I've had.\\nBama's curse turned me\\ninto a Stone Idol.",
+   "new": "Oh my, what a terrible time!\\nBama's curse made me\\na Stone Idol.",
+   "round": 2
+  },
+  "u_221a88765146": {
+   "old": "You too, Suha... shall I have Barma here freeze you, Suha, so you can't move? Or, Suha...\\n{1E}\\nturn you into a Stone Idol like that one, Suha, Suha? There, Suha... like this! Suha!",
+   "new": "You too, Suha... shall Barma here stop you moving, Suha? Or, Suha...\\n{1E}\\nmake you a Stone Idol like that one, Suha, Suha? There, Suha... so! Suha!",
+   "round": 2
+  },
+  "u_a87db12fe7eb": {
+   "old": "Wha-wha-what? Evil King Suha...\\nHow dare you, Suha...\\ncome in here, Suha!",
+   "new": "Wh-what? Evil King Suha!\\nHow dare ya, Suha\\ncome in, Suha!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

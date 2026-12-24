@@ -1,0 +1,146 @@
+1	Oh my... Why am I in a place like this?	OK
+2	Fu-nya... What happened?	WRONG	low	Our English changes 'What happened?' (past/result) to 'What's going on?' (present/ongoing).	Fu-nya... What happened?
+3	Lord Gheel	OK
+4	Kyaa!! A heretic is here!	OK
+5	@[10] used Spirit Water.	OK
+6	Hello! Welcome to Beran's village. This is the Nast village.	MISSING	high	The sentence 'This is the Nast village' is gone.	Hello. Welcome to Beran Village, the home of the Nast.
+7	To the cave near the village, several volunteers went. But no one... uuuu my master also did not return. Uuuuuu...	OK
+8	Oh! You are...! ?	OK
+9	Ah, you saved me. To be able to meet a sane person... These Beran villagers have been completely captivated by the evil flames and have lost their minds. The evil flames cannot be extinguished unless Spirit Water is poured on them. I have heard that Spirit Water is a treasure passed down in Linton's town. Even if the town is destroyed, surely someone is hiding underground with the Spirit Water... If you have the courage and power to come all the way here... Please! Obtain the Spirit Water in Linton's town and extinguish the evil flames! Return the Beran villagers to sanity!	OK
+10	In Banir's town, they say there is a skillful craftsman who makes holy weapons.	OK
+11	Because you saved the village, I will never forget it forever. Please stay well!	OK
+12	Well, I am in trouble... Well then, please stop by without forgetting. I will hand it to you at that time!	MISSING	high	Our English removes the specific instruction to 'not forget' to stop by and the specific action of 'handing it over' at that time.	Oh dear... Please don't forget to stop by. I'll give it to you then!
+13	Welcome to Gasta's village!	OK
+14	…… …… … It seems that no one understands the pig's words!	OK
+15	My father is called Kanoji.	OK
+16	It is said.	OK
+17	I'm sorry! You pig travelers, please ask my father. I cannot heal it... [panic]	WRONG	high	Our English changes 'I cannot heal it' to 'I can't cure you'. The Japanese '治せないよ' (taesenai yo) is ambiguous as to whether it refers to the travelers themselves or a specific injury/condition, but the reference assumes an object ('it'). Our English assumes the travelers are the ones being cured.	Sorry, pig travelers! Ask my dad. I can't heal it... [panic]
+18	Well, as for the journey! You came all the way to a place like this... All the way to the west, Beran's village is there. But... I don't know if it is safe, since even this village is like this.	OK
+19	Shining Shield When equipped, defense power increases by [16][18] points.	OK
+20	It was good, the men returned safely and smiles returned to the women's faces, and the village will also become lively.	WRONG	low	Our English changes 'will also become lively' (future/potential) to 'is lively once more' (present). It also adds 'Good, good...' as a repetition not present in the Japanese.	Good. The men returned safely, the women are smiling again, and the village will be lively.
+21	Oon oon oon you... you--!! Oon oon oon oon	OK
+22	Thank you very much. Thanks to you, Reims's village is already all right!	OK
+23	That my person was able to return was thanks to you. I feel that it is you who will give hope to this world of despair someday.	OK
+24	My father defeated Evil King Bing! You should also show respect!	OK
+25	The children are completely delighted. I apologize for my rudeness. I understand very well that my person does not have that much power.	WRONG	high	Our English changes 'children' (plural) to 'child' (singular). Our English changes 'my person' (referring to the speaker's own person/self) to 'my husband'.	The children are overjoyed too. I'm sorry for being rude. I know my own power isn't that great.
+26	Sorry... I ended up looking like a child, didn't I? I am grateful to you.	WRONG	high	Our English changes the meaning of 'looking like a child' (the speaker's appearance/behavior) to 'showing off' (an action). It also changes the target of the action from the speaker's own behavior to an action performed 'in front of' a child. The reference translation of 'grateful to you' is completely missing.	Sorry... I ended up looking like a kid. I'm grateful to you.
+27	Daddy! Daddy... come back— Daddy! !	OK
+28	I end up acting spoiled toward my father! Ehehe	OK
+29	The shop owner also went out to fight, so the armor shop and the道具 shop are not running the shops now.	OK
+30	Hero's Armor When equipped, defense power increases by [18][13] points.	OK
+31	Near the Evil King Bing's castle, in Reims's village, they must be troubled. After all, it is that the men have headed toward the castle and have not returned...	OK
+32	Traveler! Have you heard? They say a song praising the hero is flowing through the town! ? That hero, isn't it someone from the Monbit tribe or a dragon...? The villagers are also gossiping about it. If that is the case, how much will the people rejoice and be filled with energy!	OK
+33	It's a [10]..[19], wings-having dragons are flying around, you know.	WRONG	high	Our English changes the tense from present continuous ('are flying') to past tense ('flew'). It also adds 'Long ago' which is not in the Japanese (the Japanese uses 'mukashaa na' which is a colloquial/dialectal way of saying 'back in the day' or 'long ago', but the reference treats it as a descriptor of the scene).	Long ago, winged dragons flew all around.
+34	Moo! <00?>	OK
+35	You have come often. This is Tark's village. We are called the Kokko.	OK
+36	I have heard stories about Baschi-san. They say he lived near Tremo's village in the south a long time ago.	OK
+37	It seems they live nearby as siblings.	WRONG	high	Our English changes 'siblings' to 'brothers' and 'It seems' to 'They say'.	They live nearby as siblings.
+38	Yo! Yo! It's me, me! Did you forget?	OK
+39	I will give you this rare item that I obtained at a travel destination, so please receive it.	OK
+40	Do you want to discard something?	OK
+41	What will you discard?	OK
+42	Is @[12] okay?	OK
+43	@[10] discarded @[12] and received @[11]	OK
+44	Do you discard other items?	OK
+45	Sun Sword. When equipped, attack power increases by [11][10][15] points.	OK
+46	@[10] remembered Ena's song.	OK
+47	You are that...! Please do your best! We have no choice but to rely on you.	OK
+48	Are the immortals and the people of the floating continent safe!? I am very worried!	WRONG	high	Our English uses 'sage' instead of 'immortals'.	Are the immortals and the people of the floating continent safe? I'm so worried.
+49	@[10] gave Pupu to Ena!	OK
+50	Ah, thank you!! You understood my favorite animal well.	WRONG	high	Our English turns a statement ('You understood/knew it well') into a question ('How did you know?').	Oh, thanks! You guessed my favorite animal well.
+51	O kind and courageous, righteous person, I would like to give thanks for having received Pupu... but I can do nothing but sing a song. It is a song conveyed by Baschi. However, I cannot sing in front of people. I am forbidden by Baschi. Therefore... I will sing for Pupu to hear. Let's sing in a loud voice! Now, please stay outside.	WRONG	high	The reference says 'having received Pupu' (implying the player received Pupu), whereas our English says 'you gave me Pupu'. The reference says 'conveyed by Baschi', our English says 'passed down from Baschi'. The reference says 'stay outside', our English says 'go outside'.	O gentle, brave, righteous one, I want to thank you for giving me Pupu... All I can do is sing. It's a song from Baschi. But I can't sing before others. Baschi forbids it. So... I'll sing it for Pupu. Let's sing out loud. Now, please stay outside.
+52	I am Ena, one who inherits Baschi's blood. It is true that Baschi sealed the Anti-Evil Arrowhead. In the cave to the east. And I am the only one who has been told the method to break that seal in some form. However, I cannot teach it. Because if the Anti-Evil Arrowhead were to pass to a person with an evil heart, it would become a terrible thing. However, your eyes are the eyes of a righteous person without any cloudiness. You also seem to have courage. But I cannot tell you the method of the seal directly. It is forbidden by Baschi. I cannot tell any human being. That is why I love kind animals that do not possess good or evil.	OK
+53	Did something good happen? Ena-san has recently started to sing songs even in front of people.	OK
+54	I heard that Ena-san has [12] older brothers. I want an older brother too.	OK
+55	It is said that on the west side of Sealand, there is a hidden village associated with the Monbit tribe.	WRONG	low	Our English changes 'associated with the Monbit tribe' to 'Monbit village'. The Japanese implies a village with a connection to the tribe, not necessarily a village belonging to them or named after them.	I heard there's a hidden village linked to the Monbits west of Sealand.
+56	We are those who carry the blood of the bow-making master of the old days, Baschi. I am the older brother, Nakka. Our younger sister, Ena, loves animals. Ena often used to sing songs to the animals. It was some mysterious song, wasn't it?	MISSING	low	Our English says 'his brother' while the reference says 'older brother'. Our English changes the final question 'wasn't it?' into an exclamation 'What a strange song it was.'	
+57	Strange... It is extremely mysterious... What is this basement?	OK
+58	I heard that there is a town of Banir here, so I came, but...	OK
+59	Only if the world is peaceful is it that everyone can live brightly and vibrantly; I am merely praying that a day of peace will arrive as soon as possible.	WRONG	high	Our English changes 'as soon as possible' to 'even one day sooner'.	I can only pray that peace will come as soon as possible.
+60	Oh, this is @M-sama! You are most welcome. As you can see, the Stone Idol of the guardian deity is watching over the people of Ausland today as well. This too is all thanks to @M-sama. Thank you very much!	OK
+61	Oh, this is @Q-sama! You are most welcome. As you can see, the Stone Idol of the guardian deity is watching over the people of Ausland today as well. This too is all thanks to @Q-sama. Thank you very much!	OK
+62	As expected, it is the son of the Great Priest, Lord @M!	OK
+63	Moreover, the Stone Idol of the guardian deity was stolen, and people's hearts are in turmoil and turmoil, and everyone is trembling in anxiety.	OK
+64	At the entrance of the tower, a barrier is being cast by the power of evil!	OK
+65	@S used @[11].	OK
+66	Broke the barrier of evil.	OK
+67	@[10]さん! @[10]さん!	OK
+68	Are you okay? Please wake up quickly! Something terrible... @[10]-san! Ah, thank goodness you woke up.	OK
+69	Please ride freely!	OK
+70	Mu! Who are you!	WRONG	low	Our English changes 'Who are you!' to 'who goes there?'. The Japanese 'なに者だ' (Nani mono da) specifically asks for the identity of the person (Who are you), whereas 'who goes there' is a general inquiry about presence.	Who goes there!
+71	I am sorry... My power was not enough... The Evil Stone was stolen... I am sorry. Ugh... *shobon*...	WRONG	low	Our English translates '邪イン石' as 'Evil In Stone' instead of 'Evil Stone'. Our English translates 'ショボン' as 'I'm so ashamed' instead of the onomatopoeia 'shobon'.	I'm sorry... My power wasn't enough... The Evil Stone was stolen. I'm so sorry. Ugh... *shobon*...
+72	You who came in pursuit of Gheel, please, by that courage and power of yours, defeat Gheel!	OK
+73	This irreplaceable world must never be stolen by someone like Gheel!!	OK
+74	It would be good to visit the shrine of Stoke of Sealand once.	OK
+75	Ah... that's right! @M-dono, it would be good if you were to visit the shrine of Stoke of Sealand once. Because there should be someone related to the Monbit tribe, there may or may not be help, so please, please, with that power, shatter the ambition of the Evil Emperor Gheel!!	MISSING	low	Our English changes 'help may or may not be found' (あるやも知れませぬ) to 'help may be found'. It also simplifies 'shatter' to 'smash... to pieces'.	
+76	But such a thing is of no use! Because... the King is me!	OK
+77	The evil one's preemptive attack!	OK
+78	@[11]'s attack!	OK
+79	Fufufu... If you all can pursue me, then you may pursue me!	OK
+80	Fufufufufu... Well then, shall we leave the story at about this much? I am also a busy person, you see.	MISSING	low	Our English leaves out the reason 'I am also a busy person'.	Fu fu fu fu fu... Let's end the talk here. I'm quite busy, you see.
+81	Because I played with you all, my plan has been delayed a little.	OK
+82	To be able to meet you like this, we feel honored. It is that there is a person who has protected the shrine for many years, for many decades!	WRONG	high	Our English changes the meaning of the second sentence. The Japanese says 'there is a person who has protected the shrine' (かいがあると いうものです), whereas our English says 'it was worth it' (it was worth the effort/time).	We are honored to meet you. It seems there is someone who has protected this shrine for many years, even decades!
+83	Great Priest@M-sama! Princess@Q-sama! And Dragon@D! You have come well along the path of hardship. O God, God of Monbit, let there be a blessing upon these people--!!	OK
+84	@M-sama! Princess @Q-sama! From Gheel, the Royal Seal has been taken back, so please come to this shrine.	WRONG	high	Our English changes the action from a completed task ('has been taken back') to a command/request for the player to do it ('take back'). The reference implies the seal is already recovered; our English implies the player must go get it.	@M, Princess @Q! The Royal Seal was taken back from Gheel. Please come to this shrine.
+85	Oh, you are...! It is Great Priest@M, isn't it? You are the spitting image of my father! To think that Princess@Q is also here...! Furthermore, it is good that you were able to raise the dragon this far, truly good! There were things you endured, you must have suffered... O God, Monbit, the God of Peace, bestow blessings upon these people—!!	WRONG	high	The reference says 'spitting image of my father', but our English says 'just like your brother'. The Japanese 'お父様' (Otousama) means 'father'. Our English also changes 'God of the Monbit' (adding 'the') and 'bless' (instead of 'bestow blessings').	Oh, you are... Great Priest @M, I see. You look just like my father! And Princess @Q is with you too... and you have raised the dragon this far. Good, truly good. You must have endured much... O God, Monbit, God of Peace, bless these people—
+86	Oh!? That is... is that not the Royal Seal!	OK
+87	The holy sword was sealed in this underground cave, but... actually... we also cannot open it.	OK
+88	To break the seal, the Royal Seal is necessary. However... that is...	OK
+89	Lord @M! Somehow take back the Royal Seal and remove the seal of the underground.	OK
+90	Yo!	OK
+91	Great Priest @M-sama and also Princess @Q-sama, it is a relief that you are safe. The people of the whole world have been spending anxious days wondering if the arrival of peace is today or tomorrow. Now, the only ones who can save the world are the two of you who are of the Monbit tribe and the power of the dragon!	OK
+92	Then, when you come again, I shall hand you @[11]!	OK
+93	@[10] received @[11]!	OK
+94	@[12] put @[11] into @[10]'s tool bag.	OK
+95	What, that is a regrettable thing! Well then, when you come again, let us hand over the Light Staff!	OK
+96	This is... Great Priest @M-sama! You resemble my father so much, you are safe! What, Princess @Q-sama is also together, this cannot be called anything but a miracle...! For Princess @Q-sama, there is an item entrusted from the King, this Light Staff! I have heard that the holy radiance of the Light Staff is something that gives a great blow to evil ones. In order to protect your body as well, please hold this Light Staff!	WRONG	high	The reference says 'resemble my father', but our English says 'look so much like your brother'. The reference says 'gives a great blow to evil ones' (plural), while our English says 'strikes the evil one' (singular).	This is... Great Priest @M! You look so much like my father. So you were safe after all. Wh-what, Princess @Q is with you too? If this isn't a miracle, what is... For Princess @Q, I have what the King entrusted to me. It is this Light Staff. I hear its holy radiance strikes evil ones a great blow. To protect yourself too, please take it.
+97	This is... Great Priest @[10]! You have come! It is only because of @[10]'s heart of love that the dragon grew to that extent. It is only because of @[10]'s wisdom that the dragon's power exists. I believe that you will surely defeat Evil Emperor Gheel and destroy the evil!	OK
+98	This is... Great Priest @[10]様, you have come often!	WRONG	high	Our English changes 'you have come often' to 'welcome'.	Great Priest @[10], you've come often!
+99	If you look at the dragon again, it is said that the actions of @[10] during the journey will also be understood.	WRONG	high	Our English changes 'it is said that' (hearsay/rumor) to a direct statement of ability ('I can see'). It also changes 'will also be understood' to 'did'.	Looking at the dragon again will reveal @[10]'s actions during the journey.
+100	It seems that @[10] has accumulated hearts of love as many times as @[11] during this journey.	OK
+101	Please receive this @[11]!	OK
+102	@[10] received @[11]	OK
+103	@[12] received @[11]	OK
+104	It cannot be helped. I will give it to you the next time you come here!	OK
+105	@S held up @[11] high.	OK
+106	Or do you want the mark of Yua that I possess? Kukukuku. In any case...	OK
+107	@[10] obtained the mark of Yua.	OK
+108	Phew, so that was the case... Even so, you Ero, it is a careless thing... Fufufufu	WRONG	low	Our English changes 'careless' to 'pathetic'.	Still, that Ero, how careless...
+109	Fufufu... How is it? Can you break through that and approach me?	WRONG	high	Our English changes 'break through that' to 'defeat them'. The Japanese 'それを打ち破り' refers to breaking through a specific object/barrier ('that'), whereas 'them' implies a group of enemies. Our English also changes 'approach' to 'close in on'.	Fufufu... How about it? Can you break through that and reach me?
+110	If it were not for the fact that you will be defeated by my army of evil...	OK
+111	@[10]! Please let me say thank you too! Thank you very much! !	OK
+112	Lord @M! Princess @Q spoke to me!	WRONG	high	Our English changes the recipient of the action from 'me' (the player) to 'you' (@M). The Japanese '話しかけてきた' implies the Princess initiated the conversation with the person being addressed by the narrator (the player).	@M! Princess @Q is talking to me!
+113	@M-sama, my house is in Alma's village. Alma's village is far to the east of Shea's shrine. @M-sama! If I do not want to be in Alma's village, I won't enter the water!	WRONG	high	Our English says 'far west' while the Japanese says 'far east' (ずっと東). Our English says 'I cannot enter the water until I have done what I must' while the Japanese says 'If I do not want to be in Alma's village, I won't enter the water!' (The Japanese expresses a conditional desire/refusal rather than a requirement of a task).	@M, my house is in Alma village, far east of Shea's shrine. @M, if I don't want to be in Alma's village, I won't enter the water!
+114	@[10]'s HP has been restored!	OK
+115	@[10]'s HP was restored	OK
+116	YoP became @[11]! MP became @[12]!	WRONG	high	Our English uses 'HP' instead of 'YoP'.	YoP became @[11]. MP became @[12].
+117	Evil Emperor Gheel, look at that! Now, let us offer the soul of this foolish person to Lord Gheel!	MISSING	low	Our English changes 'let us offer' (plural/group) to 'I offer' (singular). It also changes 'this foolish person' to 'this fool'.	
+118	Monbit's ring of marks shone brightly! Shea's mark was guided and fitted into Monbit's ring of marks.	OK
+119	@[10] obtained the mark of Shea.	OK
+120	@[10] can do nothing!	OK
+121	Princess @Q cannot use @[11].	OK
+122	@M raised @[11] high into the sky! Then...	OK
+123	Come! Enter my temple!	OK
+124	What! The house was a monster!	OK
+125	I felt the presence of a person inside the house! However, I cannot enter inside.	OK
+126	That cannot be used here!	OK
+127	To summon, the aura is not enough!	OK
+128	The evil army was lying in ambush!	OK
+129	From here on is Toosan!	WRONG	high	Our English changes the statement into a prohibition ('cannot pass') and removes the name 'Toosan'. The Japanese is a declaration of territory/ownership ('From here on is Toosan!').	From here on is Toosan!
+130	The army of evil was lying in ambush!	OK
+131	Orya! Take this too! !	MISSING	low	Our English drops the word 'too' (これでも).	Hraaah! Take this too!
+132	Every single one of them is a useless bunch!	OK
+133	@[10] obtained Ameri's mark.	OK
+134	It is quite something. The survivor of the Monbit tribe... It is me! It is Gheel.	OK
+135	That you all have grown this much is truly something.	OK
+136	Even the princess of the Monbit tribe was together, I was a little surprised!	OK
+137	Even so, that Buul is a huge idiot!	OK
+138	Well, do as you please! I am looking forward to the day you all come to my castle!	OK
+139	What! The door is locked! It is impossible to go out.	OK
+140	@[10] used psychic waves! What! The Stone Idol had a switch!	OK
+141	Do you press the switch?	OK
+142	Hey! It's me. It's Onada!	OK
+143	Slip your feet. You're going to fall. Hey, I'm begging you. Lend me a hand. Help me! Hey! Hey! Ha, hurry, hurry, help me... my hand, my hand is...	WRONG	high	The Japanese is an imperative/command ('Slip your feet' / 'Give me a hand'), whereas our English treats it as a statement of current action ('I slipped and fell') and a request. The Japanese '足を すべらしちまってよ' is a warning/command to the other person to watch their footing, not a description of the speaker's own action. The reference translation 'Slip your feet' is also a bit awkward, but our English changes the subject from 'you' to 'I'.	Watch your step! You're gonna fall! Please! Give me a hand! Help me! Come on! Hurry, hurry! Help me... my hand... my hand...
+144	Will you save Onada?	OK
+145	Ah-re!	OK
+146	No, such a... ah, ahhh! Hand, hand... Hyaaah! Remember this! !	WRONG	high	Our English changes 'Remember this!' to 'You'll pay for this!' and interprets 'せっしょうな' (cruel/heartless) as 'How cruel' instead of 'such a...'.	No, such a cruel... A-aaah! My hand... my hand... Hyaaah! Remember this!

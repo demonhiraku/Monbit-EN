@@ -1,0 +1,90 @@
+{
+ "batch_id": "r174_b174_bank_122",
+ "names": "オンアダ = Onada; 幸運の玉 = Lucky Orb (short: LuckyOrb); 魔法の玉 = Magic Orb (short: MagicOrb); 鋼鉄ボーガン = Steel Bowgun (short: StlXbow); 太陽の剣 = Sun Sword (short: SunSW); 風チャクラム = Wind Chakram (short: WindChk); バニール = Banir",
+ "rows": [
+  {
+   "unit_id": "u_df0b322010e2",
+   "class": "dialogue",
+   "jp": "幸運の玉は{1A}魔法の玉さね\\n{1A}戦いの時に{1A}きっと\\n{1A}幸運が{1A}つきまといますぜ{1B}",
+   "jp_show": "幸運の玉は 魔法の玉さね\\n 戦いの時に きっと\\n 幸運が つきまといますぜ",
+   "en": "The Lucky Orb is a magic orb.\\nIn battle, luck will surely\\nbe with you."
+  },
+  {
+   "unit_id": "u_582aa30615ec",
+   "class": "dialogue",
+   "jp": "そいつを{1A}知っている者は皆\\n{1A}法をぬいて{1A}魔の玉と\\n{1A}呼んでやすがね…{1A}へへへ",
+   "jp_show": "そいつを 知っている者は皆\\n 法をぬいて 魔の玉と\\n 呼んでやすがね… へへへ",
+   "en": "All who know it won't say magic.\\n They call it the cursed orb...\\n heh heh."
+  },
+  {
+   "unit_id": "u_4e550f35a1a6",
+   "class": "dialogue",
+   "jp": "縁があったら\\n{1A}また{1A}会いやしょう{1B}{1A}ただし…\\n{1A}あんたが{1A}無事だったらね{1A}へへへ",
+   "jp_show": "縁があったら\\n また 会いやしょう ただし…\\n あんたが 無事だったらね へへへ",
+   "en": "If fated, we'll meet again.\\n But only if you live.\\n Heh heh heh."
+  },
+  {
+   "unit_id": "u_26dc0b331396",
+   "class": "dialogue",
+   "jp": "おら{1A}さっきまちがえたべ\\n{1A}ええ人なら·11·回{1A}悪い奴には·13·回\\n{1A}牛は{1A}鳴くんじゃったよ{1A}ははは",
+   "jp_show": "おら さっきまちがえたべ\\n ええ人なら[11]回 悪い奴には[13]回\\n 牛は 鳴くんじゃったよ ははは",
+   "en": "I got it wrong before, I did.\\n For a good person it moos [11] times, for a bad one [13] times.\\n That's how my cow moos, ha ha ha."
+  },
+  {
+   "unit_id": "u_112ac3318530",
+   "class": "dialogue",
+   "jp": "そういや{1A}この前な\\n{1A}オンアダという者が{1A}来たときにゃ\\n{1A}·13·回鳴きおったべな{1B}",
+   "jp_show": "そういや この前な\\n オンアダという者が 来たときにゃ\\n [13]回鳴きおったべな",
+   "en": "Come to think of it, a while back,\\n when a fellow named Onada came by,\\n it mooed [13] times, it did."
+  },
+  {
+   "unit_id": "u_d9be1106e1c5",
+   "class": "dialogue",
+   "jp": "おらとこの牛は\\n{1A}ええ人なら·11·回{1A}悪い奴には·13·回\\n{1A}鳴くんじゃよ{1A}ははは\\n{1E}そういや{1A}この前な\\n{1A}オンアダという者が{1A}来たときにゃ\\n{1A}·13·回鳴きおったべな{1B}",
+   "jp_show": "おらとこの牛は\\n ええ人なら[11]回 悪い奴には[13]回\\n 鳴くんじゃよ ははは\\n{1E}そういや この前な\\n オンアダという者が 来たときにゃ\\n [13]回鳴きおったべな",
+   "en": "My cow here\\n moos [11] times for a good person and [13] times for a bad one.\\n Ha ha ha.\\n{1E}Come to think of it, a while back,\\n when a fellow named Onada came by,\\n it mooed [13] times, it did."
+  },
+  {
+   "unit_id": "u_28d9fa094fc8",
+   "class": "dialogue",
+   "jp": "おらとこの牛は\\n{1A}かしこい{1A}牛だでよ\\n{1A}なにしろ{1A}あんた\\n{1E}悪い奴が来んと{1A}·11·回鳴いての\\n{1A}ええ人が来んと{1A}·13·回鳴くんじゃよ\\n{1A}かしこいべ{1B}？{1A}ははは",
+   "jp_show": "おらとこの牛は\\n かしこい 牛だでよ\\n なにしろ あんた\\n{1E}悪い奴が来んと [11]回鳴いての\\n ええ人が来んと [13]回鳴くんじゃよ\\n かしこいべ ？ ははは",
+   "en": "My cow here\\n is a clever cow, it is.\\n After all, a bad one coming\\n{1E}gets [11] moos, a good one coming gets [13] moos.\\n Clever, eh? Ha ha ha."
+  },
+  {
+   "unit_id": "u_331e81f4b9fe",
+   "class": "dialogue",
+   "jp": "バニールの町の名が\\n{1A}＠Ｍの町と{1A}呼ばれるように\\n{1A}なったそうだね\\n{1E}＠Ｍの町か…\\n{1A}うーん{1A}いい名前じゃないかな…\\n{1A}勇者を{1A}想像させるじゃないか{1B}",
+   "jp_show": "バニールの町の名が\\n @Mの町と 呼ばれるように\\n なったそうだね\\n{1E}@Mの町か…\\n うーん いい名前じゃないかな…\\n 勇者を 想像させるじゃないか",
+   "en": "I hear the town of Banir\\n is now called the town of @M.\\n{1E}The town of @M, huh...\\n Hmm, that's a nice name...\\n It makes you think of a hero."
+  },
+  {
+   "unit_id": "u_2e5f45d006c9",
+   "class": "dialogue",
+   "jp": "バニールの町へは{1A}行ったかね？\\n{1A}立派に{1A}復興したそうだよ\\n{1A}\\n{1E}なんでも{1A}町には\\n{1A}聖なる武器を作る\\n{1A}職人さんが{1A}いるそうだね",
+   "jp_show": "バニールの町へは 行ったかね？\\n 立派に 復興したそうだよ\\n \\n{1E}なんでも 町には\\n 聖なる武器を作る\\n 職人さんが いるそうだね",
+   "en": "Have you been to the town of Banir?\\n I hear it's been splendidly rebuilt.\\n \\n{1E}I hear there's a craftsman in town\\n who makes sacred weapons."
+  },
+  {
+   "unit_id": "u_1b304289c4b9",
+   "class": "record",
+   "jp": "風チャクラム（かぜちゃくらむ）\\n装備すると遠・近どちらの敵に対しても\\n攻撃力が·11··11··10·ポイントあがる",
+   "jp_show": "風チャクラム（かぜちゃくらむ）\\n装備すると遠・近どちらの敵に対しても\\n攻撃力が[11][11][10]ポイントあがる",
+   "en": "Wind Chakram\\nEquip: Attack +[11][11][10] vs.\\nboth far and near enemies."
+  },
+  {
+   "unit_id": "u_0eaff696f586",
+   "class": "record",
+   "jp": "鋼鉄ボーガン（はがねぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·18··15·ポイントあがる",
+   "jp_show": "鋼鉄ボーガン（はがねぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[18][15]ポイントあがる",
+   "en": "Steel Bowgun\\nEquip: Attack +[18][15] against\\nboth far and near enemies."
+  },
+  {
+   "unit_id": "u_232a7eb97aa1",
+   "class": "markerless-plain",
+   "jp": "太陽の剣（たいようのけん）\\n装備すると{1A}攻撃力が\\n·11··10··15·ポイントあがる",
+   "jp_show": "太陽の剣（たいようのけん）\\n装備すると 攻撃力が\\n[11][10][15]ポイントあがる",
+   "en": "Sun Sword\\nEquip: Attack +[11][10][15]"
+  }
+ ]
+}

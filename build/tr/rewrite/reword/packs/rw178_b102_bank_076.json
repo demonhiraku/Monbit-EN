@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw178_b102_bank_076",
+ "source_batch": "b102_bank_076",
+ "scene": "bank_076",
+ "names": "邪王ブール = Buul; クグツーバ = Kugutuba; 石像 = Stone Idol (short: Idol)",
+ "fingerprint": "400157c228b9a9f1",
+ "rows": [
+  {
+   "unit_id": "u_8574cc11b705",
+   "class": "markerless-plain",
+   "jp": "ゐロゾぃ{1A}ぉロゾぃ{1B}ぉロゾぃ？ぉロゾ·12·ブゾ",
+   "jp_show": "ゐロゾぃ ぉロゾぃ ぉロゾぃ？ぉロゾ[12]ブゾ",
+   "old_en": "Irozoi orozoi orozoi? Orozoi[12]buzo",
+   "constraints": "max_slot=21",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "30",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21"
+   }
+  },
+  {
+   "unit_id": "u_9aa4c7517d2a",
+   "class": "dialogue",
+   "jp": "ゆ{1A}許せぬ{1B}\\n{1A}\\n{1A}\\n{1E}おまえらなどに\\n{1A}石像を{1A}渡して\\n{1A}なるものかっ{1B}{1B}\\n{1E}だんじて\\n{1A}生きては\\n{1A}ここを{1A}出さんぞ{1B}{1B}\\n{1E}思い知れ{1B}\\n{1A}この{1A}クグツーバの力をっ{1B}{1B}\\n{1A}",
+   "jp_show": "ゆ 許せぬ \\n \\n \\n{1E}おまえらなどに\\n 石像を 渡して\\n なるものかっ \\n{1E}だんじて\\n 生きては\\n ここを 出さんぞ \\n{1E}思い知れ \\n この クグツーバの力をっ \\n",
+   "old_en": "Un... Unforgivable! \\n \\n \\n{1E}As if I'd hand the Stone Idol over to the likes of you! \\n{1E}I swear it: you won't leave here alive! \\n{1E}Now know the power of this Kugutuba! \\n",
+   "constraints": "max_slot=96;lines<=1",
+   "fit": {
+    "src": "96",
+    "enc_bytes": "107",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "7",
+    "pages": "4",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=96;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_60ed4f5ee2de",
+   "class": "record",
+   "jp": "素早さが＠·11·になった{1B}\\n知恵が＠·12·になった{1B}",
+   "jp_show": "素早さが@[11]になった \\n知恵が@[12]になった",
+   "old_en": "Agility became @[11]. \\nWisdom became @[12].",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "29",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  }
+ ]
+}

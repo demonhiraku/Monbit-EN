@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw112_b068_bank_053",
+ "source_batch": "b068_bank_053",
+ "scene": "bank_053",
+ "names": "カリアランド = Karialand; 邪帝ギール = Gheel; 邪王レッダ = Redda; ハレツキノコ = Burst Shroom (short: BurstShroom); 石像 = Stone Idol (short: Idol); トビー = Toby; リスカ = Riska; トルポノ = Torpono; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "8c5e126a519d2998",
+ "rows": [
+  {
+   "unit_id": "u_37124a592ee1",
+   "class": "dialogue",
+   "jp": "どうです\\n{1A}トルポノの町も\\n{1A}なかなかの町に{1A}なったでしょう{1B}",
+   "jp_show": "どうです\\n トルポノの町も\\n なかなかの町に なったでしょう",
+   "old_en": "How about it? Torpono Town has become quite a town, hasn't it?",
+   "constraints": "max_slot=33;lines<=1",
+   "fit": {
+    "src": "33",
+    "enc_bytes": "42",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=33;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_756e7becf696",
+   "class": "dialogue",
+   "jp": "火に囲まれて{1A}危いところでした{1B}\\n{1A}元の町のように{1A}復興させるには\\n{1A}まだ時間が{1A}かかるでしょうな",
+   "jp_show": "火に囲まれて 危いところでした \\n 元の町のように 復興させるには\\n まだ時間が かかるでしょうな",
+   "old_en": "We were in danger, surrounded by fire. It will still take time to rebuild it like the original town.",
+   "constraints": "max_slot=58;lines<=1",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "66",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_ea326e3806d7",
+   "class": "dialogue",
+   "jp": "石像のほこらより{1A}もっと東に\\n{1A}リスカの村が{1A}あるそうね",
+   "jp_show": "石像のほこらより もっと東に\\n リスカの村が あるそうね",
+   "old_en": "I hear Riska Village is farther east than the Stone Idol shrine.",
+   "constraints": "max_slot=32;lines<=2",
+   "fit": {
+    "src": "32",
+    "enc_bytes": "41",
+    "overflow_bytes": "9",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "148",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=32;jp_lines=2"
+   }
+  },
+  {
+   "unit_id": "u_0b273d9ed27e",
+   "class": "dialogue",
+   "jp": "どーでい{1B}\\n{1A}前より{1A}ずっと立派な家が\\n{1A}建ち並んだぜ{1B}{1A}へん{1B}",
+   "jp_show": "どーでい \\n 前より ずっと立派な家が\\n 建ち並んだぜ へん",
+   "old_en": "How's that? Much finer houses have been built in a row than before, huh.",
+   "constraints": "max_slot=38;lines<=3",
+   "fit": {
+    "src": "38",
+    "enc_bytes": "46",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=38;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_dd6b82eb2115",
+   "class": "dialogue",
+   "jp": "なんてこったい{1B}\\n{1A}家が燃えちまったぜ\\n{1A}建て直しが{1A}てーへんだ{1A}こりゃ{1B}",
+   "jp_show": "なんてこったい \\n 家が燃えちまったぜ\\n 建て直しが てーへんだ こりゃ",
+   "old_en": "What a mess! My house burned down. Rebuilding it is a real pain, this is.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "47",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c2a4ce9c55ba",
+   "class": "dialogue",
+   "jp": "あなたが石像を…{1B}{1A}助かったわ{1B}\\n",
+   "jp_show": "あなたが石像を… 助かったわ \\n",
+   "old_en": "You got the Stone Idol... Thank goodness.",
+   "constraints": "max_slot=21;lines<=3",
+   "fit": {
+    "src": "21",
+    "enc_bytes": "25",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "151",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=21;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_c712f0affe3a",
+   "class": "record",
+   "jp": "あと少し遅かったら{1A}町の人は皆\\n{1A}焼かれてしまうところでした{1B}",
+   "jp_show": "あと少し遅かったら 町の人は皆\\n 焼かれてしまうところでした",
+   "old_en": "If you had been a little later, everyone in town would have been burned.",
+   "constraints": "max_slot=37",
+   "fit": {
+    "src": "37",
+    "enc_bytes": "43",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "164",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=37"
+   }
+  },
+  {
+   "unit_id": "u_029eca0782bf",
+   "class": "dialogue",
+   "jp": "ぼく{1A}信じられないな…\\n{1A}邪帝ギールが\\n{1A}ドラゴンより{1A}強いだなんてさ{1B}",
+   "jp_show": "ぼく 信じられないな…\\n 邪帝ギールが\\n ドラゴンより 強いだなんてさ",
+   "old_en": "I can't believe it... that Evil Emperor Gheel is stronger than a dragon.",
+   "constraints": "max_slot=41;lines<=1",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "46",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=41;jp_lines=1"
+   }
+  }
+ ]
+}

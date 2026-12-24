@@ -1,0 +1,63 @@
+{
+ "batch_id": "b190_bank_154",
+ "ok": true,
+ "units": {
+  "u_5998a2dc3c25": {
+   "faithful": "What?! \\nThe door is locked. \\nWe can't get out.",
+   "final": "What?! \\nThe door is locked. \\nWe can't get out."
+  },
+  "u_995c982edfae": {
+   "faithful": "@[10] used Psi. \\n \\nWhat?! \\nThe Stone Idol had a switch. \\n",
+   "final": "@[10] used Psi. \\n \\nWhat?! \\nThe Stone Idol had a switch. \\n"
+  },
+  "u_d2b9ff620f3f": {
+   "faithful": "Press the switch? \\n \\n",
+   "final": "Press the switch? \\n \\n"
+  },
+  "u_f6a03144740a": {
+   "faithful": "@[10] pressed \\nthe Stone Idol's \\nswitch.",
+   "final": "@[10] pressed \\nthe Stone Idol's \\nswitch."
+  },
+  "u_8e3c145018bf": {
+   "faithful": "Then... \\nA staircase appeared.",
+   "final": "Then... \\nA staircase appeared."
+  },
+  "u_70a07af9ea47": {
+   "faithful": "@[10] stopped \\npressing \\nthe Stone Idol's switch.",
+   "final": "@[10] stopped \\npressing \\nthe Stone Idol's switch."
+  },
+  "u_9c467e07c45c": {
+   "faithful": "@[10] \\nstarted to move.",
+   "final": "@[10] \\nstarted to move."
+  },
+  "u_8011021de679": {
+   "faithful": "H-hey! \\nIt's me, Onada!",
+   "final": "H-hey! \\nIt's me, Onada!"
+  },
+  "u_3f736fd8a416": {
+   "faithful": "I slipped and fell!\\nI'm gonna fall!\\n \\n{1E}P-please!\\nGive me a hand!\\nHelp me, come on!\\n{1E}Hurry, hurry!\\nHelp me... my hand... my hand...\\n",
+   "final": "I slipped and fell!\\nI'm gonna fall!\\n \\n{1E}P-please!\\nGive me a hand!\\nHelp me, come on!\\n{1E}Hurry, hurry!\\nHelp me... my hand... my hand...\\n"
+  },
+  "u_d1b81343dd95": {
+   "faithful": "Help Onada? \\n \\n",
+   "final": "Help Onada? \\n \\n"
+  },
+  "u_983f683395af": {
+   "faithful": "Th-thank you! \\nMy hand... my hand...\\nAh... aah... aaaaaah!",
+   "final": "Th-thank you! \\nMy hand... my hand...\\nAh... aah... aaaaaah!"
+  },
+  "u_c44b1a98d8b7": {
+   "faithful": "Aaaah! \\n \\n",
+   "final": "Aaaah! \\n \\n"
+  },
+  "u_4899381258a1": {
+   "faithful": "N-no!\\nHow cruel... A-aaah!\\nMy hand... my hand...\\n{1E}Hyaaah! \\n \\n \\n{1E}You'll pay for this! \\n \\n",
+   "final": "N-no!\\nHow cruel... A-aaah!\\nMy hand... my hand...\\n{1E}Hyaaah! \\n \\n \\n{1E}You'll pay for this! \\n \\n"
+  },
+  "u_0fd8ba8fc0e6": {
+   "faithful": "Onada ran out of strength \\nand fell.",
+   "final": "Onada ran out of strength \\nand fell."
+  }
+ },
+ "bad": {}
+}

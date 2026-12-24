@@ -1,0 +1,72 @@
+{
+ "batch_id": "rw347_b200_bank_172",
+ "source_batch": "b200_bank_172",
+ "scene": "bank_172",
+ "names": "デムンガ = Demunga; オンアダ = Onada; 王家の証 = Royal Seal (short: RoySeal); モンビット族 = Monbit",
+ "fingerprint": "c7b3e74475511e94",
+ "rows": [
+  {
+   "unit_id": "u_caeabd897b1c",
+   "class": "dialogue",
+   "jp": "その王家の証を\\n{1A}冥土のみやげとして\\n{1A}私と{1A}最後の戦いをするのだ{1B}",
+   "jp_show": "その王家の証を\\n 冥土のみやげとして\\n 私と 最後の戦いをするのだ",
+   "old_en": "Take that Royal Seal as a souvenir for the afterlife\\n and fight your final battle with me.",
+   "constraints": "max_slot=43;lines<=1",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "57",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=43;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5d4d08b43d58",
+   "class": "dialogue",
+   "jp": "ふふふふ…\\n{1A}さあ{1B}\\n{1A}えんりょせず{1A}取るがよい{1B}",
+   "jp_show": "ふふふふ…\\n さあ \\n えんりょせず 取るがよい",
+   "old_en": "Heh heh heh heh...\\n Now then,\\n don't hold back, take it.",
+   "constraints": "max_slot=27;lines<=1",
+   "fit": {
+    "src": "27",
+    "enc_bytes": "37",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=27;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_fe0ba9e33722",
+   "class": "markerless-plain",
+   "jp": "なんと\\n台の上には\\n＠·11·が{1A}置いてあった",
+   "jp_show": "なんと\\n台の上には\\n@[11]が 置いてあった",
+   "old_en": "What!\\nOn the pedestal,\\n@[11] was placed.",
+   "constraints": "max_slot=25",
+   "fit": {
+    "src": "25",
+    "enc_bytes": "27",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=25"
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "batch_id": "r240_b240_bank_092",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_54eac5109314",
+   "class": "markerless-plain",
+   "jp": "宝箱には\\n＠·11·ゴールドが{1A}入っていた",
+   "jp_show": "宝箱には\\n@[11]ゴールドが 入っていた",
+   "en": "The chest held @[11] gold."
+  },
+  {
+   "unit_id": "u_5a5d0fa51fd1",
+   "class": "markerless-plain",
+   "jp": "宝箱には\\n＠·11·が{1A}入っていた",
+   "jp_show": "宝箱には\\n@[11]が 入っていた",
+   "en": "The chest held @[11]."
+  }
+ ]
+}

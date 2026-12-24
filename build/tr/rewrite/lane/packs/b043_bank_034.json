@@ -1,0 +1,225 @@
+{
+ "batch_id": "b043_bank_034",
+ "scene": "bank_034",
+ "prev": [
+  {
+   "unit_id": "u_29d51ebcdcdb",
+   "jp": "皮の盾（かわのたて）\\n装備すると 防御力が\\n[19]ポイントあがる"
+  },
+  {
+   "unit_id": "u_b9868a2507e6",
+   "jp": "フープの輪（ふーぷのわ）\\n行ったことのある 村や町へ\\n瞬時に移動できる 魔法の輪"
+  }
+ ],
+ "next": [
+  {
+   "unit_id": "u_9f5f9db38fea",
+   "jp": "@[10]ですね \\n それで いいですか？\\n"
+  },
+  {
+   "unit_id": "u_29288ec2edf3",
+   "jp": "引きだす時に あずかり代として\\n [11][10]ゴールド いただきますが\\n いいですか？\\n"
+  }
+ ],
+ "names": "銅の剣 = Copper Sword (short: CopSW); ハンマー = Hammer; フープの輪 = Hoop Ring; 皮の盾 = Leather Shield (short: HideSH); 石の斧 = Stone Axe (short: StneAX)",
+ "rows": [
+  {
+   "unit_id": "u_f7cd5faedab8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=32;lines<=3",
+   "jp": "いらっしゃい{1B}\\n{1A}うちは武器屋だよ\\n{1A}どんな用事かね？",
+   "jp_show": "いらっしゃい \\n うちは武器屋だよ\\n どんな用事かね？",
+   "legacy_len": 48
+  },
+  {
+   "unit_id": "u_5620b8d40a17",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=15",
+   "jp": "何をみたいのかね？\\n{1A}\\n{1A}<00?>",
+   "jp_show": "何をみたいのかね？\\n \\n <00?>",
+   "legacy_len": 12
+  },
+  {
+   "unit_id": "u_7cb5982d702d",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "石の斧（いしのおの）\\n装備すると{1A}攻撃力が\\n·11··18·ポイントあがる",
+   "jp_show": "石の斧（いしのおの）\\n装備すると 攻撃力が\\n[11][18]ポイントあがる",
+   "legacy_len": 31
+  },
+  {
+   "unit_id": "u_658efa8c4b9f",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=38",
+   "jp": "ハンマー（はんまー）\\n装備すると{1A}攻撃力が\\n·12··12·ポイントあがる",
+   "jp_show": "ハンマー（はんまー）\\n装備すると 攻撃力が\\n[12][12]ポイントあがる",
+   "legacy_len": 28
+  },
+  {
+   "unit_id": "u_6a5297e9199a",
+   "class": "markerless-plain",
+   "role": "record",
+   "constraints": "max_slot=40",
+   "jp": "銅の剣（どうのけん）\\n装備すると{1A}攻撃力が\\n·12··17·ポイントあがる",
+   "jp_show": "銅の剣（どうのけん）\\n装備すると 攻撃力が\\n[12][17]ポイントあがる",
+   "legacy_len": 34
+  },
+  {
+   "unit_id": "u_022c3a179c2c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=2",
+   "jp": "ここは{1A}あずかった品物を置く\\n{1A}物置なのさ{1B}",
+   "jp_show": "ここは あずかった品物を置く\\n 物置なのさ",
+   "legacy_len": 40
+  },
+  {
+   "unit_id": "u_49e607a887e4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=40;lines<=1",
+   "jp": "やあ{1A}いらっしゃい{1B}\\n{1A}うちは{1A}あずかり屋です{1B}\\n{1A}どんな{1A}ご用でしょうか？",
+   "jp_show": "やあ いらっしゃい \\n うちは あずかり屋です \\n どんな ご用でしょうか？",
+   "legacy_len": 54
+  },
+  {
+   "unit_id": "u_7cb4b58808cc",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=1",
+   "jp": "ほかに{1A}ご利用は{1A}ございますか？",
+   "jp_show": "ほかに ご利用は ございますか？",
+   "legacy_len": 23
+  },
+  {
+   "unit_id": "u_da8b010d0fca",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=14;lines<=1",
+   "jp": "何を{1A}あずかりましょうか？",
+   "jp_show": "何を あずかりましょうか？",
+   "legacy_len": 11
+  },
+  {
+   "unit_id": "u_b79c9f0b2fc3",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=13;lines<=1",
+   "jp": "何を{1A}お出ししょうか？",
+   "jp_show": "何を お出ししょうか？",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_c4836cf3f8cf",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=2",
+   "jp": "ありがとう{1A}ございました{1B}\\n{1A}また{1A}ご利用ください{1B}",
+   "jp_show": "ありがとう ございました \\n また ご利用ください",
+   "legacy_len": 45
+  },
+  {
+   "unit_id": "u_08361a3468d4",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=15;lines<=2",
+   "jp": "いくら\\n{1A}あずかりましょうか？",
+   "jp_show": "いくら\\n あずかりましょうか？",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_5f16e388c4c8",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=25;lines<=2",
+   "jp": "すいませんが{1A}蔵がいっぱいで\\n{1A}あずかれません{1B}",
+   "jp_show": "すいませんが 蔵がいっぱいで\\n あずかれません",
+   "legacy_len": 39
+  },
+  {
+   "unit_id": "u_c9a3535b2ea7",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=16;lines<=1",
+   "jp": "では{1A}確かに{1A}あずかりました{1B}",
+   "jp_show": "では 確かに あずかりました",
+   "legacy_len": 22
+  },
+  {
+   "unit_id": "u_4b4de34a1e3a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=18;lines<=1",
+   "jp": "お客さん\\n{1A}お金がたりませんよ{1B}",
+   "jp_show": "お客さん\\n お金がたりませんよ",
+   "legacy_len": 17
+  },
+  {
+   "unit_id": "u_dd73a4224166",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=42;lines<=3",
+   "jp": "お金は{1A}ただいま\\n{1A}＠·10·ゴールドありますが\\n{1A}いくら{1A}おひき出ししましょうか？",
+   "jp_show": "お金は ただいま\\n @[10]ゴールドありますが\\n いくら おひき出ししましょうか？",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_05bd0173b72a",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=31;lines<=2",
+   "jp": "お客さん{1A}それ以上\\n{1A}お金は{1A}持てないようですが…",
+   "jp_show": "お客さん それ以上\\n お金は 持てないようですが…",
+   "legacy_len": 35
+  },
+  {
+   "unit_id": "u_96ede7176f75",
+   "class": "record",
+   "role": "legacy-corpus",
+   "constraints": "max_slot=7",
+   "jp": "では{1A}どうぞ{1B}",
+   "jp_show": "では どうぞ",
+   "legacy_len": 5
+  },
+  {
+   "unit_id": "u_be7abfef139f",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=23;lines<=1",
+   "jp": "お客さん{1A}そんなに\\n{1A}お金がありませんよ{1B}",
+   "jp_show": "お客さん そんなに\\n お金がありませんよ",
+   "legacy_len": 32
+  },
+  {
+   "unit_id": "u_65689a6c8162",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=25;lines<=1",
+   "jp": "＠·10·ゴールドですね{1B}\\n{1A}それで{1A}いいですか？\\n{1A}",
+   "jp_show": "@[10]ゴールドですね \\n それで いいですか？\\n",
+   "legacy_len": 26
+  },
+  {
+   "unit_id": "u_4c14780f6c8d",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=15;lines<=2",
+   "jp": "どれを\\n{1A}あずかりましょうか？",
+   "jp_show": "どれを\\n あずかりましょうか？",
+   "legacy_len": 14
+  },
+  {
+   "unit_id": "u_1a9c946ebd00",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=27;lines<=3",
+   "jp": "＠·10·ですか\\n{1A}それは{1A}ちょっと\\n{1A}あずかれないですね",
+   "jp_show": "@[10]ですか\\n それは ちょっと\\n あずかれないですね",
+   "legacy_len": 46
+  }
+ ]
+}

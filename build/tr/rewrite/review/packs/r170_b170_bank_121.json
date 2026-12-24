@@ -1,0 +1,160 @@
+{
+ "batch_id": "r170_b170_bank_121",
+ "names": "邪王ビング = Bing; 石像 = Stone Idol (short: Idol); バニール = Banir; ランス = Reims; 邪王 = Evil King",
+ "rows": [
+  {
+   "unit_id": "u_a08fae985583",
+   "class": "dialogue",
+   "jp": "よかったのう\\n{1A}男たちが{1A}無事帰って来て\\n{1A}\\n{1E}女たちの顔にも{1A}笑顔が戻って\\n{1A}村も{1A}活気づきますわい\\n{1A}",
+   "jp_show": "よかったのう\\n 男たちが 無事帰って来て\\n \\n{1E}女たちの顔にも 笑顔が戻って\\n 村も 活気づきますわい\\n",
+   "en": "Good, good...\\n The men came home safe.\\n \\n{1E}The women are smiling again,\\n and the village is lively once more."
+  },
+  {
+   "unit_id": "u_eeb732fe50ae",
+   "class": "dialogue",
+   "jp": "やはり{1A}あの湖の城には\\n{1A}魔女が{1A}住んでおるんじゃ…\\n{1A}\\n{1E}昔より{1A}魔女は\\n{1A}男たちの心を奪い\\n{1A}人形のように{1A}操るというが\\n{1E}村の男たちも{1A}みんな\\n{1A}ああ…なんて\\n{1A}なんて{1A}悲しいことじゃろう",
+   "jp_show": "やはり あの湖の城には\\n 魔女が 住んでおるんじゃ…\\n \\n{1E}昔より 魔女は\\n 男たちの心を奪い\\n 人形のように 操るというが\\n{1E}村の男たちも みんな\\n ああ…なんて\\n なんて 悲しいことじゃろう",
+   "en": "So a witch really lives\\n in that lake castle...\\n \\n{1E}Witches have always stolen men's hearts\\n and worked them like puppets, they say.\\n{1E}All the village men too...\\n Oh... how\\n how sad this is."
+  },
+  {
+   "unit_id": "u_7c98eb2f4954",
+   "class": "dialogue",
+   "jp": "すいませんけど\\n{1A}ごえんりょしてね\\n{1A}ねえ{1A}あなたぁん{1B}",
+   "jp_show": "すいませんけど\\n ごえんりょしてね\\n ねえ あなたぁん",
+   "en": "Sorry, but\\n please hold off on that.\\n Come on, dear."
+  },
+  {
+   "unit_id": "u_93ed44882aa7",
+   "class": "dialogue",
+   "jp": "おーん{1A}おんおん\\n{1A}あなた…{1A}あなたーっ{1B}{1B}\\n{1A}おーん{1A}おんおんおん",
+   "jp_show": "おーん おんおん\\n あなた… あなたーっ \\n おーん おんおんおん",
+   "en": "Ohh, oh oh\\n Dear... deaaar!\\n Ohh, oh oh oh"
+  },
+  {
+   "unit_id": "u_ab95670c0cdb",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました\\n{1A}おかげで{1A}ランスの村は\\n{1A}もう{1A}大丈夫ですわ{1B}",
+   "jp_show": "ありがとう ございました\\n おかげで ランスの村は\\n もう 大丈夫ですわ",
+   "en": "Thank you so much.\\n Thanks to you, Reims village\\n is safe now."
+  },
+  {
+   "unit_id": "u_28d12a0b4778",
+   "class": "dialogue",
+   "jp": "旅の方{1A}せっかく\\n{1A}ランスの村へ{1A}いらしたのに\\n{1A}村は…{1A}村は…{1A}ううう\\n{1E}男たちは\\n{1A}邪悪の城へ{1A}戦いに出たまま\\n{1A}ついに未だ…{1A}うっううう",
+   "jp_show": "旅の方 せっかく\\n ランスの村へ いらしたのに\\n 村は… 村は… ううう\\n{1E}男たちは\\n 邪悪の城へ 戦いに出たまま\\n ついに未だ… うっううう",
+   "en": "Traveler, you came all this way\\n to Reims village, and yet\\n the village... the village... uuu.\\n{1E}The men marched off to fight\\n at the castle of evil, and still\\n they have not... uu uuu."
+  },
+  {
+   "unit_id": "u_0b864d8bf40d",
+   "class": "dialogue",
+   "jp": "へへへ{1A}悪いね\\n{1A}久しぶりに{1A}女房に会えたもんでね\\n{1A}出てって{1A}もらえるかね{1B}？",
+   "jp_show": "へへへ 悪いね\\n 久しぶりに 女房に会えたもんでね\\n 出てって もらえるかね ？",
+   "en": "Heh heh, sorry.\\n I haven't seen my wife in ages.\\n Could you leave us be?"
+  },
+  {
+   "unit_id": "u_4e01a37f9e34",
+   "class": "dialogue",
+   "jp": "バニールの町の名が\\n{1A}＠Ｍの町に{1A}変ったってな\\n{1A}その名こそは…\\n{1E}隠されているようだが\\n{1A}あなたのことでは…{1A}ないのかね？\\n{1A}おれは{1A}そう思うがな、",
+   "jp_show": "バニールの町の名が\\n @Mの町に 変ったってな\\n その名こそは…\\n{1E}隠されているようだが\\n あなたのことでは… ないのかね？\\n おれは そう思うがな、",
+   "en": "I hear Banir town's now\\n named @M town.\\n That name is...\\n{1E}hidden, I think, but\\n isn't it... about you?\\n That's my guess, though."
+  },
+  {
+   "unit_id": "u_dfc821daa16e",
+   "class": "dialogue",
+   "jp": "バニールの町が{1A}復興したらしいな\\n{1A}なんと{1A}地中に\\n{1A}埋れていたんだそうだぜ",
+   "jp_show": "バニールの町が 復興したらしいな\\n なんと 地中に\\n 埋れていたんだそうだぜ",
+   "en": "Banir town has been rebuilt, I hear.\\n They say it was buried\\n underground, of all things."
+  },
+  {
+   "unit_id": "u_41466b19bcaa",
+   "class": "dialogue",
+   "jp": "うちの人が\\n{1A}帰って来れたのは\\n{1A}あなたさまの{1A}おかげ\\n{1E}あなたさまこそが{1A}いつの日か\\n{1A}この絶望の世界に{1A}希望を\\n{1A}与えてくださるような{1A}気がします",
+   "jp_show": "うちの人が\\n 帰って来れたのは\\n あなたさまの おかげ\\n{1E}あなたさまこそが いつの日か\\n この絶望の世界に 希望を\\n 与えてくださるような 気がします",
+   "en": "It's thanks to you\\n that my husband came home.\\n{1E}I feel you're the one who will someday\\n bring hope to\\n this world of despair."
+  },
+  {
+   "unit_id": "u_3f52e7e98670",
+   "class": "dialogue",
+   "jp": "石像のほこらは\\n{1A}東の湖に\\n{1A}ありますわ…ああ…\\n{1E}これ以上{1A}とても旅の方と\\n{1A}お話する気には\\n{1A}なれません…{1A}ああ…",
+   "jp_show": "石像のほこらは\\n 東の湖に\\n ありますわ…ああ…\\n{1E}これ以上 とても旅の方と\\n お話する気には\\n なれません… ああ…",
+   "en": "The shrine of the Stone Idol\\n is at the lake\\n to the east... ahh...\\n{1E}I can't bring myself\\n to talk with a traveler\\n any more than this... ahh..."
+  },
+  {
+   "unit_id": "u_a2a7afc74c7f",
+   "class": "dialogue",
+   "jp": "ぼくの父ちゃんが\\n{1A}邪王ビングを{1A}倒したんだぞ{1B}\\n{1A}おまえも{1A}ソンケーしろよ{1B}",
+   "jp_show": "ぼくの父ちゃんが\\n 邪王ビングを 倒したんだぞ \\n おまえも ソンケーしろよ",
+   "en": "My dad beat\\n Evil King Bing!\\n Show him some respect!"
+  },
+  {
+   "unit_id": "u_443cb5ef2ac1",
+   "class": "dialogue",
+   "jp": "くそー{1B}{1A}くそ{1A}くっそー{1B}\\n{1A}うちの父ちゃんの仇\\n{1A}城の魔物は{1A}ぼくが倒すぞっ{1B}",
+   "jp_show": "くそー くそ くっそー \\n うちの父ちゃんの仇\\n 城の魔物は ぼくが倒すぞっ",
+   "en": "Damn, damn, damn!\\nI'll avenge my dad!\\nI'll slay castle monsters!"
+  },
+  {
+   "unit_id": "u_e8cb3802b342",
+   "class": "dialogue",
+   "jp": "子供も{1A}すっかりよろこんで\\n{1A}失礼を申し上げて{1A}すいません\\n{1A}\\n{1E}うちの人に\\n{1A}それほどの力が{1A}無いことは\\n{1A}私には{1A}よくわかってますわ",
+   "jp_show": "子供も すっかりよろこんで\\n 失礼を申し上げて すいません\\n \\n{1E}うちの人に\\n それほどの力が 無いことは\\n 私には よくわかってますわ",
+   "en": "The child is overjoyed too.\\n I'm sorry for being rude.\\n \\n{1E}I know very well\\n that my husband\\n has no such power."
+  },
+  {
+   "unit_id": "u_71026305c845",
+   "class": "dialogue",
+   "jp": "うちの人も{1A}他の村人と共に\\n{1A}あの{1A}いまわしい城へ…\\n{1A}残された子供が{1A}ふびんで…ううう",
+   "jp_show": "うちの人も 他の村人と共に\\n あの いまわしい城へ…\\n 残された子供が ふびんで…ううう",
+   "en": "My husband went with the other villagers\\n to that dreadful castle...\\n The child left behind is so pitiful... uuu."
+  },
+  {
+   "unit_id": "u_0b28b296b4bc",
+   "class": "dialogue",
+   "jp": "あなたのおかげで\\n{1A}我らは{1A}目が覚めました\\n{1A}この後は…",
+   "jp_show": "あなたのおかげで\\n 我らは 目が覚めました\\n この後は…",
+   "en": "Thanks to you,\\n our eyes are open now.\\n From now on..."
+  },
+  {
+   "unit_id": "u_a7912e9a23e6",
+   "class": "record",
+   "jp": "心を強くもち\\n{1A}決して{1A}邪悪に見入られぬよう\\n{1A}力を合せて{1A}村を守ってみせます{1B}",
+   "jp_show": "心を強くもち\\n 決して 邪悪に見入られぬよう\\n 力を合せて 村を守ってみせます",
+   "en": "With strong hearts,\\n evil won't enchant us;\\n we'll guard the village together."
+  },
+  {
+   "unit_id": "u_7e97e38deabb",
+   "class": "dialogue",
+   "jp": "悪いな…\\n{1A}つい{1A}子供に見栄はっちまってね\\n{1A}あなたには{1A}感謝してますぜ",
+   "jp_show": "悪いな…\\n つい 子供に見栄はっちまってね\\n あなたには 感謝してますぜ",
+   "en": "Sorry about that...\\n I just had to show off in front of my kid.\\n I'm grateful to you, truly."
+  },
+  {
+   "unit_id": "u_827d207f9493",
+   "class": "dialogue",
+   "jp": "うれしいなっ{1B}{1A}うれしいなっ{1B}\\n{1A}おとうたんが\\n{1A}帰ってきて{1A}うれしいなっ{1B}",
+   "jp_show": "うれしいなっ うれしいなっ \\n おとうたんが\\n 帰ってきて うれしいなっ",
+   "en": "I'm so happy, so happy!\\n Daddy\\n is home, I'm so happy!"
+  },
+  {
+   "unit_id": "u_7a84505e3201",
+   "class": "dialogue",
+   "jp": "おとうたーん{1B}\\n{1A}おとうたん…{1A}帰ってきてー\\n{1A}おとうたーん{1B}{1B}",
+   "jp_show": "おとうたーん \\n おとうたん… 帰ってきてー\\n おとうたーん",
+   "en": "Daaaddy\\n Daddy... come baaack\\n Daaaddy"
+  },
+  {
+   "unit_id": "u_ad31d25a601d",
+   "class": "dialogue",
+   "jp": "私たち{1A}結婚するんです{1B}\\n{1A}何もかも{1A}旅の方のおかげ\\n{1A}ありがとう{1A}ございます",
+   "jp_show": "私たち 結婚するんです \\n 何もかも 旅の方のおかげ\\n ありがとう ございます",
+   "en": "We're getting married.\\n It's all thanks to you, traveler.\\n Many thanks."
+  },
+  {
+   "unit_id": "u_7536b5f26a40",
+   "class": "dialogue",
+   "jp": "私の大事な{1A}あの人\\n{1A}結婚の約束を{1A}していたのに…\\n{1A}戦いに行くなんて{1B}\\n{1E}帰ってきて\\n{1A}きっと帰ってきて{1B}\\n{1A}私は{1A}信じて待ちます",
+   "jp_show": "私の大事な あの人\\n 結婚の約束を していたのに…\\n 戦いに行くなんて \\n{1E}帰ってきて\\n きっと帰ってきて \\n 私は 信じて待ちます",
+   "en": "My dear beloved\\n had promised to marry me...\\n then he went to fight.\\n{1E}Come back,\\n you'll surely come back.\\n I'll trust and wait."
+  }
+ ]
+}

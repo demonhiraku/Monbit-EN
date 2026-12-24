@@ -1,0 +1,160 @@
+{
+ "batch_id": "r071_b071_bank_054",
+ "names": "邪帝ギール = Gheel; ドーラの実 = Dora Fruit (short: DoraFruit); ナーナ = Naana; トモホン = Tomohon; ヤンプ = Yamp; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_71fd41ad1478",
+   "class": "dialogue",
+   "jp": "ブキーッ{1B}{1A}なんだ{1A}そいつは…\\n{1A}なまいきに{1A}ツノを生やしてよ{1B}\\n{1A}おーしっ{1A}俺様と勝負しろいっ{1B}",
+   "jp_show": "ブキーッ なんだ そいつは…\\n なまいきに ツノを生やしてよ \\n おーしっ 俺様と勝負しろいっ",
+   "en": "Bwee! What's that...? Growing horns so cheekily! All right, fight me!"
+  },
+  {
+   "unit_id": "u_35086d0d6fe3",
+   "class": "dialogue",
+   "jp": "せっ者{1A}トモホンと申す者\\n{1A}先の戦いで{1A}ギールに敗れましてな\\n{1A}いわば落武者ですわい{1A}ハハハ\\n{1E}え{1B}？{1A}おぬし·11·人で毒の島へ…\\n{1A}それは大変なことで{1A}ありますぞ{1B}\\n{1A}途中{1A}どんな化物に出会うやら\\n{1E}しかし{1A}ドラゴンのためとあれば\\n{1A}門を開けねば{1A}なりませんな\\n{1A}うーむ…\\n{1E}どれ{1A}せっ者お手伝いいたそう{1B}\\n{1A}なーに{1A}困った時はおたがいさま\\n{1A}では{1A}まいりますか…ハハハハ",
+   "jp_show": "せっ者 トモホンと申す者\\n 先の戦いで ギールに敗れましてな\\n いわば落武者ですわい ハハハ\\n{1E}え ？ おぬし[11]人で毒の島へ…\\n それは大変なことで ありますぞ \\n 途中 どんな化物に出会うやら\\n{1E}しかし ドラゴンのためとあれば\\n 門を開けねば なりませんな\\n うーむ…\\n{1E}どれ せっ者お手伝いいたそう \\n なーに 困った時はおたがいさま\\n では まいりますか…ハハハハ",
+   "en": "I am Tomohon, a humble one.\\n Gheel beat me in the last battle.\\n A defeated warrior, so to speak. Ha ha ha.\\n{1E}Eh? You're going to the Poison Island [11] alone...\\n That's a terrible thing, it is.\\n Who knows what monsters you'll meet on the way.\\n{1E}But if it's for the dragon's sake,\\n I suppose I must open the gate.\\n Hmm...\\n{1E}Well then, this humble one will lend a hand.\\n We help each other in times of trouble.\\n Shall we be off, then... Ha ha ha ha."
+  },
+  {
+   "unit_id": "u_fbe65ff2b1b4",
+   "class": "markerless-plain",
+   "jp": "トモホンが\\n＠Ｍの\\n仲間に{1A}加わった",
+   "jp_show": "トモホンが\\n@Mの\\n仲間に 加わった",
+   "en": "Tomohon\\njoined\\n@M's party."
+  },
+  {
+   "unit_id": "u_7b2fb9578042",
+   "class": "dialogue",
+   "jp": "門の外は{1A}邪悪な者がうろついてる\\n{1A}悪いが{1A}村を守るため\\n{1A}門を開けることは{1A}できんのだ{1B}",
+   "jp_show": "門の外は 邪悪な者がうろついてる\\n 悪いが 村を守るため\\n 門を開けることは できんのだ",
+   "en": "An evil one roams outside the gate.\\n Sorry, but to guard the village,\\n I can't open it."
+  },
+  {
+   "unit_id": "u_12090666dc7b",
+   "class": "dialogue",
+   "jp": "頼むぜ{1A}モンビットさん{1B}\\n{1A}ドラゴンに{1A}ドーラの実を\\n{1A}いっぱい{1A}食べさせてね{1B}\\n{1E}そして{1A}もっともっと\\n{1A}大きくて{1A}強いドラゴンに育てて\\n{1A}悪いギール達を{1A}やっつけてね{1B}",
+   "jp_show": "頼むぜ モンビットさん \\n ドラゴンに ドーラの実を\\n いっぱい 食べさせてね \\n{1E}そして もっともっと\\n 大きくて 強いドラゴンに育てて\\n 悪いギール達を やっつけてね",
+   "en": "Please, Monbit!\\n Feed the dragon lots of Dora Fruit!\\n{1E}And raise it into a bigger, stronger dragon,\\n and beat bad Gheel and his lot!"
+  },
+  {
+   "unit_id": "u_8f0cbb2cbfb5",
+   "class": "dialogue",
+   "jp": "えーっ{1B}{1A}かわいそうに\\n{1A}ドラゴンは{1A}やっぱ病気だったの？\\n{1A}早く{1A}治してあげてね",
+   "jp_show": "えーっ かわいそうに\\n ドラゴンは やっぱ病気だったの？\\n 早く 治してあげてね",
+   "en": "Oh no, poor thing!\\n So the dragon really was sick?\\n Please cure it soon!"
+  },
+  {
+   "unit_id": "u_4d0a943c48b2",
+   "class": "dialogue",
+   "jp": "あれ{1A}あれ{1B}{1A}ドラゴン連れてる{1B}",
+   "jp_show": "あれ あれ ドラゴン連れてる",
+   "en": "Hey, you brought a dragon!"
+  },
+  {
+   "unit_id": "u_31648cd1a6f6",
+   "class": "record",
+   "jp": "す{1A}すっげーなー{1B}\\n{1A}けどさ{1A}なんだか変だよ…",
+   "jp_show": "す すっげーなー \\n けどさ なんだか変だよ…",
+   "en": "Wow, that's wild!\\n But it feels odd..."
+  },
+  {
+   "unit_id": "u_b9ac7f632efe",
+   "class": "dialogue",
+   "jp": "ほら{1A}ほら{1A}ドラゴンたら\\n{1A}ちょっと{1A}元気が無いみたいだよ\\n{1A}病気じゃないのかい？",
+   "jp_show": "ほら ほら ドラゴンたら\\n ちょっと 元気が無いみたいだよ\\n 病気じゃないのかい？",
+   "en": "Look, look, the dragon\\n seems a bit low on energy.\\n Isn't it sick?"
+  },
+  {
+   "unit_id": "u_28e4378b8bed",
+   "class": "dialogue",
+   "jp": "ぼくらの村の村長さんは\\n{1A}とっても物知りなんだよ\\n{1A}ぼくも{1A}もっと勉強しなきゃ",
+   "jp_show": "ぼくらの村の村長さんは\\n とっても物知りなんだよ\\n ぼくも もっと勉強しなきゃ",
+   "en": "Our village chief is\\n very knowledgeable.\\n I need to study more too."
+  },
+  {
+   "unit_id": "u_dc9b1e6efcc8",
+   "class": "dialogue",
+   "jp": "おっと{1B}{1A}こいつあ{1A}病気だぜ{1B}\\n{1A}こんな所にいちゃ{1A}いけないや\\n{1A}村長さんの家に{1A}つれて行こう{1B}",
+   "jp_show": "おっと こいつあ 病気だぜ \\n こんな所にいちゃ いけないや\\n 村長さんの家に つれて行こう",
+   "en": "Whoa, this one's sick!\\n It can't stay in a place like this.\\n Let's take it to the chief's house."
+  },
+  {
+   "unit_id": "u_d9784548d501",
+   "class": "dialogue",
+   "jp": "旅をするのも{1A}楽じゃないよな\\n{1A}まして{1A}世界がこんなありさまじゃ\\n{1A}何が起きることやら……",
+   "jp_show": "旅をするのも 楽じゃないよな\\n まして 世界がこんなありさまじゃ\\n 何が起きることやら……",
+   "en": "Travel isn't easy, huh?\\nWith the world as it is,\\nwho knows what's to come..."
+  },
+  {
+   "unit_id": "u_b57b42d47cf3",
+   "class": "dialogue",
+   "jp": "やあ{1B}{1A}旅をしてるのかね？\\n{1A}勇気があるんだなあ\\n{1A}どうだね{1A}外のようすは…",
+   "jp_show": "やあ 旅をしてるのかね？\\n 勇気があるんだなあ\\n どうだね 外のようすは…",
+   "en": "Hi, are you traveling?\\n You're brave.\\n So, what's it like out there...?"
+  },
+  {
+   "unit_id": "u_a6ac3a0c1aae",
+   "class": "dialogue",
+   "jp": "村の北{1A}毒の沼の島より\\n{1A}さらに川沿いを{1A}東へ行けば\\n{1A}ヤンプの村が{1A}ありますわ{1B}",
+   "jp_show": "村の北 毒の沼の島より\\n さらに川沿いを 東へ行けば\\n ヤンプの村が ありますわ",
+   "en": "North of the village, past the Poison Swamp Island,\\n go further east along the river,\\n and you'll find Yamp's village."
+  },
+  {
+   "unit_id": "u_075b12711f3d",
+   "class": "dialogue",
+   "jp": "えへへ…{1A}ここだけの話だけど\\n{1A}谷向こうにいる{1A}ナーナちゃんて\\n{1A}とても{1A}かわいいんだ\\n{1E}あれ…？{1A}で{1A}でも{1A}君も\\n{1A}すっごく{1A}かわいいんだね\\n{1A}まいったな{1A}ドキドキドキ…",
+   "jp_show": "えへへ… ここだけの話だけど\\n 谷向こうにいる ナーナちゃんて\\n とても かわいいんだ\\n{1E}あれ…？ で でも 君も\\n すっごく かわいいんだね\\n まいったな ドキドキドキ…",
+   "en": "Heh heh... Just between us,\\n Naana across the valley\\n is really cute.\\n{1E}Huh...? B-but you're\\n super cute too!\\n Oh no, my heart's racing..."
+  },
+  {
+   "unit_id": "u_e7d01ab18291",
+   "class": "dialogue",
+   "jp": "ゲゲッ…{1A}ナーナちゃんが\\n{1A}君のことを{1A}王子さまだって{1B}？\\n{1A}んなバカなー{1A}ぐっすん{1B}",
+   "jp_show": "ゲゲッ… ナーナちゃんが\\n 君のことを 王子さまだって ？\\n んなバカなー ぐっすん",
+   "en": "Gah... Naana says\\n you're a prince?\\n No way, no way... snif."
+  },
+  {
+   "unit_id": "u_0271aed26f6f",
+   "class": "dialogue",
+   "jp": "えへへ…{1A}ここだけの話だけど\\n{1A}谷向こうにいる{1A}ナーナちゃんて\\n{1A}とても{1A}かわいいんだ\\n{1E}だからって{1A}会いに行くのは\\n{1A}やめといた方が{1A}いーぜ{1B}\\n{1A}\\n{1E}おいらみたいに{1A}カッコよくたって\\n{1A}ふられちゃうんだからね\\n{1A}君じゃ{1A}ぜーんぜん無理だよっ{1B}",
+   "jp_show": "えへへ… ここだけの話だけど\\n 谷向こうにいる ナーナちゃんて\\n とても かわいいんだ\\n{1E}だからって 会いに行くのは\\n やめといた方が いーぜ \\n \\n{1E}おいらみたいに カッコよくたって\\n ふられちゃうんだからね\\n 君じゃ ぜーんぜん無理だよっ",
+   "en": "Heh heh... Just between us,\\n Naana across the valley\\n is really cute.\\n{1E}But even so, you'd better\\n not go to see her.\\n \\n{1E}Even a cool guy like me\\n gets turned down, you know.\\n You could never manage it!"
+  },
+  {
+   "unit_id": "u_19f66ce4aa54",
+   "class": "dialogue",
+   "jp": "この世界を征服しようとしてる\\n{1A}邪帝ギールって{1A}どんな奴だろ？\\n{1A}きっと{1A}ママよりも恐いんだろうな",
+   "jp_show": "この世界を征服しようとしてる\\n 邪帝ギールって どんな奴だろ？\\n きっと ママよりも恐いんだろうな",
+   "en": "What kind of guy is Gheel, the Evil Emperor\\n who's trying to conquer this world?\\n He must be scarier than Mom."
+  },
+  {
+   "unit_id": "u_5ed2365d3af1",
+   "class": "dialogue",
+   "jp": "うちの子ったら{1A}いくら言っても\\n{1A}ギールごっこなんて{1A}するんですの\\n{1A}今も{1A}叱ったばかりですのよ{1B}",
+   "jp_show": "うちの子ったら いくら言っても\\n ギールごっこなんて するんですの\\n 今も 叱ったばかりですのよ",
+   "en": "My child, whatever I say,\\n plays at being Gheel.\\n I just scolded him for it again."
+  },
+  {
+   "unit_id": "u_dc9343203449",
+   "class": "dialogue",
+   "jp": "えがったー{1B}{1A}ふんとによ\\n{1A}橋が{1A}かかったで\\n{1A}村の行き来が{1A}できるでよー{1B}",
+   "jp_show": "えがったー ふんとによ\\n 橋が かかったで\\n 村の行き来が できるでよー",
+   "en": "Yay! Really and truly,\\n the bridge is built.\\n Now we can go back and forth to the village!"
+  },
+  {
+   "unit_id": "u_783f91bcdf1d",
+   "class": "dialogue",
+   "jp": "困っちまったよ\\n{1A}火山の噴火の時によお\\n{1A}おっきな地割れが{1A}できてよ\\n{1E}おかげで{1A}うちらの村は\\n{1A}南北まっぷたつよ{1B}\\n{1A}どーすんべな{1A}まったくよお",
+   "jp_show": "困っちまったよ\\n 火山の噴火の時によお\\n おっきな地割れが できてよ\\n{1E}おかげで うちらの村は\\n 南北まっぷたつよ \\n どーすんべな まったくよお",
+   "en": "We're in a fix.\\n When the volcano erupted,\\n a huge crack opened up.\\n{1E}Thanks to that, our village is\\n split clean in two, north and south.\\n What are we to do, honestly."
+  },
+  {
+   "unit_id": "u_bc3f954e798e",
+   "class": "dialogue",
+   "jp": "私の名は{1A}ナーナです\\n{1A}ああ{1A}夢の王子さまにそっくりの\\n{1A}＠Ｍさまが{1A}忘れられないわ…",
+   "jp_show": "私の名は ナーナです\\n ああ 夢の王子さまにそっくりの\\n @Mさまが 忘れられないわ…",
+   "en": "My name is Naana.\\n Ah, I can't forget @M, who looks\\n just like the prince of my dreams..."
+  }
+ ]
+}

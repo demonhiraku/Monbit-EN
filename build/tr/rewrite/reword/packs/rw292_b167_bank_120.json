@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw292_b167_bank_120",
+ "source_batch": "b167_bank_120",
+ "scene": "bank_120",
+ "names": "邪帝ギール = Gheel; カノジ = Kanoji; バニール = Banir; ガスタ = Gasta; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "dae50fcabe00889d",
+ "rows": [
+  {
+   "unit_id": "u_68dbcddf178d",
+   "class": "dialogue",
+   "jp": "うちの父ちゃんは{1A}薬剤師でさ\\n{1A}すっげえ薬を{1A}作ったんだ\\n{1A}元気になる薬なんだぜ{1B}",
+   "jp_show": "うちの父ちゃんは 薬剤師でさ\\n すっげえ薬を 作ったんだ\\n 元気になる薬なんだぜ",
+   "old_en": "My dad is a pharmacist, you know.\\n He made an amazing medicine.\\n It's a medicine that makes you feel better.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "70",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "180",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  }
+ ]
+}

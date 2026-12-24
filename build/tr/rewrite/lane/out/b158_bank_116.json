@@ -1,0 +1,19 @@
+{
+ "batch_id": "b158_bank_116",
+ "ok": true,
+ "units": {
+  "u_b86d4097bd94": {
+   "faithful": "You don't like it? Please come again when you feel like it. I'll let you have it for half price.",
+   "final": "Not to your liking? Come back when you feel like it, and I'll let you have it for half price."
+  },
+  "u_f06b2f557d7b": {
+   "faithful": "Hero's Sword\\nWhen equipped, attack power goes up by [18][13] points.",
+   "final": "Hero's Sword\\nWhen equipped, attack power\\nrises by [18][13] points."
+  },
+  "u_b25855f67d3f": {
+   "faithful": "Falcon Boomerang\\nWhen equipped, attack power goes up by [17][15] points against both distant and close enemies.",
+   "final": "Falcon Boomerang\\nWhen equipped, attack power rises by [17][15] points against both distant and close enemies."
+  }
+ },
+ "bad": {}
+}

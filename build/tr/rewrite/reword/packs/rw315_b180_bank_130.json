@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw315_b180_bank_130",
+ "source_batch": "b180_bank_130",
+ "scene": "bank_130",
+ "names": "シーアランド = Sealand; 邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 王家の証 = Royal Seal (short: RoySeal); ストーク = Stoke; モンビット族 = Monbit",
+ "fingerprint": "8f48fadfe3803c61",
+ "rows": [
+  {
+   "unit_id": "u_d6956ca7169b",
+   "class": "dialogue",
+   "jp": "混乱と恐怖の支配する\\n{1A}邪悪の魔界と{1A}化しましょうぞ\\n{1A}",
+   "jp_show": "混乱と恐怖の支配する\\n 邪悪の魔界と 化しましょうぞ\\n",
+   "old_en": "Let us turn it into an evil demon world ruled by chaos and fear.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "41",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_d7ab628c3d4a",
+   "class": "dialogue",
+   "jp": "モンビット族に{1A}ゆかりの者が\\n{1A}いるはずゆえ{1A}助けも\\n{1A}あるやも{1A}知れ",
+   "jp_show": "モンビット族に ゆかりの者が\\n いるはずゆえ 助けも\\n あるやも 知れ",
+   "old_en": "Someone connected to the Monbit tribe should be there, so help may be found.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "47",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_a12716e22d03",
+   "class": "record",
+   "jp": "ませぬでの",
+   "jp_show": "ませぬでの",
+   "old_en": "...so it may be.",
+   "constraints": "max_slot=5",
+   "fit": {
+    "src": "5",
+    "enc_bytes": "9",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "89",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=5"
+   }
+  },
+  {
+   "unit_id": "u_fe0ed2af8df1",
+   "class": "dialogue",
+   "jp": "どうか{1A}どうか{1A}その力で\\n{1A}邪帝ギールの{1A}野望を\\n{1A}打ち砕いて{1A}くだされっ{1B}{1B}",
+   "jp_show": "どうか どうか その力で\\n 邪帝ギールの 野望を\\n 打ち砕いて くだされっ",
+   "old_en": "Please, with that power, smash Evil Emperor Gheel's ambition to pieces!",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "47",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_cfc07ae4175c",
+   "class": "markerless-plain",
+   "jp": "りヂゎヂ·16·ッ{1A}ッ",
+   "jp_show": "りヂゎヂ[16]ッ ッ",
+   "old_en": "rijiwaji[16]t t",
+   "constraints": "max_slot=8",
+   "fit": {
+    "src": "8",
+    "enc_bytes": "11",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "74",
+    "lines": "1",
+    "pages": "1",
+    "max_lines_page": "1",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=8"
+   }
+  },
+  {
+   "unit_id": "u_2162a3553496",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\nここに{1A}湧き出たる泉は\\n復活の泉なり\\n魂となりし者{1A}よみがえるなり{1B}\\nまた{1A}傷つきし者\\n泉に{1A}浸るがよい\\nまたたく間に{1A}傷はいえよう",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\nここに 湧き出たる泉は\\n復活の泉なり\\n魂となりし者 よみがえるなり \\nまた 傷つきし者\\n泉に 浸るがよい\\nまたたく間に 傷はいえよう",
+   "old_en": "@[10] used Psi.\\n \\nThen, strangely, letters rose on the stone tablet.\\n \\nThis spring that wells forth is the Spring of Revival.\\nThose who became souls shall be revived.\\nAnd those who are wounded, bathe in the spring.\\nIn an instant, your wounds will heal.",
+   "constraints": "max_slot=133",
+   "fit": {
+    "src": "133",
+    "enc_bytes": "162",
+    "overflow_bytes": "29",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "11",
+    "pages": "3",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=133"
+   }
+  },
+  {
+   "unit_id": "u_b6972de99507",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n我ら{1A}モンビット族は\\n天空の{1A}浮遊城にて\\n平和の神に{1A}誓いをたてたり{1B}\\n平和の証として{1A}神は\\nドラゴンを{1A}使わすと共に\\n神なる剣を{1A}与え給うた\\nその剣こそ{1A}大神官の剣\\nあまねく邪悪を{1A}討ち滅ぼすほどの\\n威力をもつ{1A}神の宝剣なり",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n我ら モンビット族は\\n天空の 浮遊城にて\\n平和の神に 誓いをたてたり \\n平和の証として 神は\\nドラゴンを 使わすと共に\\n神なる剣を 与え給うた\\nその剣こそ 大神官の剣\\nあまねく邪悪を 討ち滅ぼすほどの\\n威力をもつ 神の宝剣なり",
+   "old_en": "@[10] used Psi.\\n \\nThen, strangely, letters rose on the stone tablet.\\n \\nWe, the Monbit tribe, in the floating castle in the sky, swore an oath to the god of peace.\\nAs proof of peace, the god sent a dragon and gave a divine sword.\\nThat sword is the Great Priest's Sword.\\nA divine treasure sword with power to strike down evil everywhere.",
+   "constraints": "max_slot=201",
+   "fit": {
+    "src": "201",
+    "enc_bytes": "215",
+    "overflow_bytes": "14",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "182",
+    "lines": "16",
+    "pages": "4",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=201"
+   }
+  },
+  {
+   "unit_id": "u_6d34effe40ca",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n念波を使った{1B}\\n{1A}\\nすると{1A}ふしぎなことに\\n石板に{1A}文字がうき出てきた{1B}\\n{1A}\\n大神官の剣は{1A}その強大な威力がため\\n邪悪なる者の{1A}知ること無きよう\\n王の手により{1A}隠されたり\\nいざとなる時{1A}心正しき者よ{1B}\\n王家の証を持ちて{1A}シーアランドの\\nストークのほこらを{1A}訪ねるべし",
+   "jp_show": "@[10]は\\n念波を使った \\n \\nすると ふしぎなことに\\n石板に 文字がうき出てきた \\n \\n大神官の剣は その強大な威力がため\\n邪悪なる者の 知ること無きよう\\n王の手により 隠されたり\\nいざとなる時 心正しき者よ \\n王家の証を持ちて シーアランドの\\nストークのほこらを 訪ねるべし",
+   "old_en": "@[10] used Psi.\\n \\nThen, strangely, letters rose on the stone tablet.\\n \\nBecause the Great Priest's Sword's power is so great, it was hidden by the king's hand so the evil one would not know of it.\\nWhen the time comes, those of righteous heart, take the Royal Seal and visit Stoke's shrine in Sealand.",
+   "constraints": "max_slot=171",
+   "fit": {
+    "src": "171",
+    "enc_bytes": "194",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "12",
+    "pages": "3",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=171"
+   }
+  }
+ ]
+}

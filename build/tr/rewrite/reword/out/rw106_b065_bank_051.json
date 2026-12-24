@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw106_b065_bank_051",
+ "fingerprint": "18ed5e55fd0e1e7d",
+ "units": {
+  "u_4289f1a9971f": {
+   "old": "Hey, hold on!\\n Only villagers or the Monbit Great Priest\\n can use this hot spring!",
+   "new": "Hold on!\\n Only villagers or the Monbit Great Priest\\n may enter this hot spring!",
+   "round": 1
+  },
+  "u_9f6a0d3ee9eb": {
+   "old": "Hey, hold on!\\n Outsiders can't enter this hot spring\\n without a villager's say-so.",
+   "new": "Hold on!\\n Outsiders can't use this hot spring\\n without a villager's say-so.",
+   "round": 1
+  },
+  "u_ced5bc7bf319": {
+   "old": "Oh my, this is a mixed bath.\\n Goodness, you're blushing...\\n How innocent you are.",
+   "new": "Oh, a mixed bath here.\\n My, you're blushing...\\n How innocent.",
+   "round": 2
+  },
+  "u_eb801f37d501": {
+   "old": "You look young, but\\n you're really something.\\n I sure respect you.",
+   "new": "Young as you seem,\\n you're quite something.\\n I sure respect you.",
+   "round": 2
+  },
+  "u_0a9b9dbb1245": {
+   "old": "Hic! Hot spring and a drink,\\n can't beat this!\\n Whee! Ahh, that's the stuff!\\n{1E}Oh? Your friend there has a real\\n inhuman face, doesn't he?\\n Just like the legendary dragon...\\n{1E}Whee! Nah, can't be.\\n Guess I've had a bit too much...\\n Hic! There, there.",
+   "new": "Hic! Hot spring and a drink,\\n can't beat it!\\n Whee! Ah, so good!\\n{1E}Oh? Your friend has a real\\n inhuman face, doesn't he?\\n Just like the legendary dragon...\\n{1E}Whee! Nah, no way.\\n Guess I drank too much...\\n Hic! Easy now.",
+   "round": 2
+  },
+  "u_432dfcbfd56d": {
+   "old": "The Monbit Great Priest, is it?\\n Toby told me about you.\\n Please, enjoy the hot spring.",
+   "new": "Monbit Great Priest, right?\\nToby let me know.\\nPlease use the hot spring.",
+   "round": 2
+  },
+  "u_84870c3b6138": {
+   "old": "Hey, here for the hot spring cure too?\\n Nice hot water, huh?",
+   "new": "Hi, you here for a cure too?\\n Nice hot spa, eh?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

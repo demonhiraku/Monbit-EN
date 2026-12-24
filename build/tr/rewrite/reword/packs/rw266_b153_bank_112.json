@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw266_b153_bank_112",
+ "source_batch": "b153_bank_112",
+ "scene": "bank_112",
+ "names": "アメリランド = Amerirand; 雪男 = Ape; 石像 = Stone Idol (short: Idol); エルパ = Elpa; ロールック = Rolook; 大神官 = Great Priest; モンビット族 = Monbit",
+ "fingerprint": "e0bdef97c11e1c6a",
+ "rows": [
+  {
+   "unit_id": "u_6e073946c5fa",
+   "class": "dialogue",
+   "jp": "なんでも\\n{1A}ロールックの町の\\n{1A}氷の封印が{1A}とけたそうだね{1B}",
+   "jp_show": "なんでも\\n ロールックの町の\\n 氷の封印が とけたそうだね",
+   "old_en": "I hear the ice seal on Rolook has somehow been broken.",
+   "constraints": "max_slot=34;lines<=3",
+   "fit": {
+    "src": "34",
+    "enc_bytes": "35",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "166",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=34;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_5e8c36260e77",
+   "class": "dialogue",
+   "jp": "良くない時には\\n{1A}悪いことが\\n{1A}重なるものじゃ…\\n{1E}村の宝である\\n{1A}大神官様のマントが\\n{1A}盗まれてしまったのじゃよ\\n{1E}気付いた者の話では\\n{1A}どうやら\\n{1A}雪男の奴の{1A}しわざらしいんじゃ",
+   "jp_show": "良くない時には\\n 悪いことが\\n 重なるものじゃ…\\n{1E}村の宝である\\n 大神官様のマントが\\n 盗まれてしまったのじゃよ\\n{1E}気付いた者の話では\\n どうやら\\n 雪男の奴の しわざらしいんじゃ",
+   "old_en": "When times are bad, bad things pile up...\\n{1E}The village treasure, the Great Priest's mantle, has been stolen.\\n{1E}According to the one who noticed, it seems it was that Ape's doing.",
+   "constraints": "max_slot=110;lines<=9",
+   "fit": {
+    "src": "110",
+    "enc_bytes": "117",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "175",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=110;jp_lines=9"
+   }
+  },
+  {
+   "unit_id": "u_fc9bd911c719",
+   "class": "dialogue",
+   "jp": "ようこそ{1A}旅のお方\\n{1A}このような所まで\\n{1A}よく{1A}いらっしゃいました\\n{1E}氷も雪も溶けて\\n{1A}昔のように{1A}くらしやすくなり\\n{1A}村の者も{1A}大よろこびです\\n{1E}いったい{1A}どなたが\\n{1A}邪悪の者より\\n{1A}大陸を{1A}救ってくださったのやら\\n{1E}まさか{1A}あなた方が…\\n{1A}\\n{1A}\\n{1E}いやいや{1A}無理でしょうな\\n{1A}昔{1A}あれだけの軍隊が戦って\\n{1A}邪悪の軍団に{1A}敗れたのですから\\n{1E}まだまだ\\n{1A}邪悪の者は{1A}そこここに\\n{1A}出没するようです\\n{1E}気をつけて\\n{1A}旅を{1A}なさることですな",
+   "jp_show": "ようこそ 旅のお方\\n このような所まで\\n よく いらっしゃいました\\n{1E}氷も雪も溶けて\\n 昔のように くらしやすくなり\\n 村の者も 大よろこびです\\n{1E}いったい どなたが\\n 邪悪の者より\\n 大陸を 救ってくださったのやら\\n{1E}まさか あなた方が…\\n \\n \\n{1E}いやいや 無理でしょうな\\n 昔 あれだけの軍隊が戦って\\n 邪悪の軍団に 敗れたのですから\\n{1E}まだまだ\\n 邪悪の者は そこここに\\n 出没するようです\\n{1E}気をつけて\\n 旅を なさることですな",
+   "old_en": "Welcome, traveler. How good of you to come all the way out here.\\n{1E}The ice and snow have melted, and life is easy again, as in the old days. The villagers are overjoyed.\\n{1E}Just who saved the continent from the evil one?\\n{1E}Surely you aren't the ones...\\n{1E}No, no, that can't be. Long ago, a whole army fought and was defeated by the evil one's forces.\\n{1E}It seems the evil one still appears here and there.\\n{1E}Do be careful on your journey.",
+   "constraints": "max_slot=255;lines<=20",
+   "fit": {
+    "src": "255",
+    "enc_bytes": "270",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "20",
+    "pages": "7",
+    "max_lines_page": "5",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=255;jp_lines=20"
+   }
+  },
+  {
+   "unit_id": "u_5a1bc8c54bfe",
+   "class": "dialogue",
+   "jp": "ようこそ{1A}旅のお方\\n{1A}このような所まで\\n{1A}よく{1A}いらっしゃいました\\n{1E}私が{1A}このエルパの村の\\n{1A}村長で{1A}ございます\\n{1A}\\n{1E}邪悪の者の{1A}なせる業か\\n{1A}すっかり{1A}雪と氷に閉ざされた\\n{1A}大陸となって{1A}しまいました\\n{1E}なだれの\\n{1A}おきやすい所も{1A}ございます\\n{1A}\\n{1E}念のため\\n{1A}立て札を立てて{1A}ありますが\\n{1A}\\n{1E}つい最近も\\n{1A}どこぞの旅の方が\\n{1A}なだれにあったとか{1A}聞きました\\n{1E}あなた方は\\n{1A}そんな{1A}まぬけではないでしょうが\\n{1A}気をつけてくださいよ",
+   "jp_show": "ようこそ 旅のお方\\n このような所まで\\n よく いらっしゃいました\\n{1E}私が このエルパの村の\\n 村長で ございます\\n \\n{1E}邪悪の者の なせる業か\\n すっかり 雪と氷に閉ざされた\\n 大陸となって しまいました\\n{1E}なだれの\\n おきやすい所も ございます\\n \\n{1E}念のため\\n 立て札を立てて ありますが\\n \\n{1E}つい最近も\\n どこぞの旅の方が\\n なだれにあったとか 聞きました\\n{1E}あなた方は\\n そんな まぬけではないでしょうが\\n 気をつけてくださいよ",
+   "old_en": "Welcome, traveler. How good of you to come all the way out here.\\n{1E}I am the village chief of Elpa village.\\n{1E}Perhaps it is the evil one's doing, but the continent is now completely shut in by snow and ice.\\n{1E}There are also places where avalanches are likely.\\n{1E}Just to be safe, we have put up signposts, but\\n{1E}I heard that even quite recently, some traveler was caught in an avalanche.\\n{1E}You don't look like such fools, but please be careful.",
+   "constraints": "max_slot=248;lines<=21",
+   "fit": {
+    "src": "248",
+    "enc_bytes": "281",
+    "overflow_bytes": "33",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "20",
+    "pages": "7",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=248;jp_lines=21"
+   }
+  },
+  {
+   "unit_id": "u_27f0730846fa",
+   "class": "dialogue",
+   "jp": "ようこそ{1A}旅のお方\\n{1A}このような所まで\\n{1A}よく{1A}いらっし",
+   "jp_show": "ようこそ 旅のお方\\n このような所まで\\n よく いらっし",
+   "old_en": "Welcome, traveler. How good of you to come all the way out here.",
+   "constraints": "max_slot=31;lines<=3",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "39",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=31;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_81c624b2a507",
+   "class": "dialogue",
+   "jp": "私が{1A}このエルパの村の\\n{1A}村長で{1A}ございます\\n{1A}\\n{1E}邪悪の者の{1A}なせる業か\\n{1A}すっかり{1A}雪と氷に閉ざされた\\n{1A}大陸となって{1A}しまいました\\n{1E}なだれの\\n{1A}おきやすい所も{1A}ございます\\n{1A}\\n{1E}念のため\\n{1A}立て札を立てて{1A}ありますが\\n{1A}お気をつけ{1A}ください",
+   "jp_show": "私が このエルパの村の\\n 村長で ございます\\n \\n{1E}邪悪の者の なせる業か\\n すっかり 雪と氷に閉ざされた\\n 大陸となって しまいました\\n{1E}なだれの\\n おきやすい所も ございます\\n \\n{1E}念のため\\n 立て札を立てて ありますが\\n お気をつけ ください",
+   "old_en": "I am the village chief of Elpa village.\\n{1E}Perhaps it is the evil one's doing, but the continent is now completely shut in by snow and ice.\\n{1E}There are also places where avalanches are likely.\\n{1E}Just to be safe, we have put up signposts, but please be careful.",
+   "constraints": "max_slot=143;lines<=12",
+   "fit": {
+    "src": "143",
+    "enc_bytes": "166",
+    "overflow_bytes": "23",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "12",
+    "pages": "4",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=143;jp_lines=12"
+   }
+  },
+  {
+   "unit_id": "u_f96c83e1897c",
+   "class": "dialogue",
+   "jp": "このように\\n{1A}大陸が{1A}復活しましたのは\\n{1A}石像様の{1A}お力によるもの",
+   "jp_show": "このように\\n 大陸が 復活しましたのは\\n 石像様の お力によるもの",
+   "old_en": "The continent was revived like this by the power of the Stone Idol.",
+   "constraints": "max_slot=41;lines<=3",
+   "fit": {
+    "src": "41",
+    "enc_bytes": "42",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "178",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=41;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_75fc8a45a1ac",
+   "class": "dialogue",
+   "jp": "そのお姿は\\n{1A}モンビット族のお方で\\n{1A}ございましょうよ{1B}",
+   "jp_show": "そのお姿は\\n モンビット族のお方で\\n ございましょうよ",
+   "old_en": "Judging by your looks, you must be of the Monbit tribe.",
+   "constraints": "max_slot=31;lines<=3",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "36",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=31;jp_lines=3"
+   }
+  }
+ ]
+}

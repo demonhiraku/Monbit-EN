@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw274_b158_bank_116",
+ "fingerprint": "91ce32775148b745",
+ "units": {
+  "u_b25855f67d3f": {
+   "old": "Falcon Boomerang\\nWhen equipped, attack power rises by [17][15] points against both distant and close enemies.",
+   "new": "Falcon Boomerang\\nWhen equipped, attack power rises by [17][15] points against both far and near enemies.",
+   "round": 1
+  },
+  "u_b86d4097bd94": {
+   "old": "Not to your liking? Come back when you feel like it, and I'll let you have it for half price.",
+   "new": "Not to your liking? Come back when you feel like it, and I'll halve the price.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

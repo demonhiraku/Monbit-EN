@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw302_b173_bank_122",
+ "fingerprint": "e4df7cfd7050e498",
+ "units": {
+  "u_b44908398c99": {
+   "old": "Baschi is the legendary bowmaker said to have made the Anti-Evil Arrowhead.",
+   "new": "Baschi is the legendary bowmaker who made the Anti-Evil Arrowhead.",
+   "round": 1
+  },
+  "u_01cee1652f07": {
+   "old": "Hey, traveler. In @M, there's a cute animal called Pupu, I hear.",
+   "new": "Hey, traveler. I hear @M has a cute animal called Pupu.",
+   "round": 1
+  },
+  "u_df404fca6ad6": {
+   "old": "Hey, traveler. In Banir, there's a cute animal called Pupu, I hear.",
+   "new": "Hey, traveler. I hear Banir has a cute animal called Pupu.",
+   "round": 1
+  },
+  "u_feec8e4febb7": {
+   "old": "Look, this is a magic orb called the Lucky Orb. Come on, take it in your hands.",
+   "new": "Look, this magic orb is called the Lucky Orb. Come on, take it in your hands.",
+   "round": 1
+  },
+  "u_c2d5cbdf6a85": {
+   "old": "It's Onada, it is. Well, well, what a coincidence. You look well, don't you?",
+   "new": "It's Onada, it is. Well, small world. You look well, eh?",
+   "round": 2
+  },
+  "u_6e839c2b6098": {
+   "old": "Tch, can't be helped. I went out of my way to give you something nice to make up for it, and yet...",
+   "new": "Tch, what a shame. I meant to give you a nice gift as an apology...",
+   "round": 2
+  },
+  "u_9de6620f32ca": {
+   "old": "The descendants of legendary Baschi live in Tremo Village...",
+   "new": "Legend says Baschi's kin of Tremo Village...",
+   "round": 2
+  },
+  "u_0ec84f33470f": {
+   "old": "Last time I did you wrong, didn't I? It's not much to say sorry, but still.",
+   "new": "Last time I was bad, huh?\\nSorry's not much,\\nso take it.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

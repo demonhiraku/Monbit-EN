@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw257_b148_bank_111",
+ "fingerprint": "d6bd797ef0efb8ed",
+ "units": {
+  "u_e5b9cd6ccad1": {
+   "old": "Is it all right for [11] people to be\\nwhere the evil one is wandering about?",
+   "new": "Is it safe for [11] people to be\\nwhere the evil one wanders about?",
+   "round": 1
+  },
+  "u_d995dd43194a": {
+   "old": "He doesn't show his face in town,\\nbut I hope he's doing well.",
+   "new": "He never shows his face in town,\\nbut I hope he's well.",
+   "round": 1
+  },
+  "u_bcb26f70ff62": {
+   "old": "Y-you... surely you aren't\\nbringing a dragon along?",
+   "new": "Y-you... surely you're not\\nbringing a dragon?",
+   "round": 1
+  },
+  "u_c6a66dd5d3ce": {
+   "old": "I'm astonished.\\nI thought there were no dragons left in this world.\\n{1E}And to think you've raised one this far...\\n{1E}Why, you're one of the Monbit, aren't you?\\n{1E}How wonderful, how wonderful.\\nTo think I'd see a Monbit and a dragon again.\\n{1E}Ah... it was worth living this long after all.",
+   "new": "I'm astonished.\\nI thought no dragons remained in this world.\\n{1E}And to think you've raised one this far...\\n{1E}Why, you're one of the Monbit, aren't you?\\n{1E}How wonderful, how wonderful.\\nTo see a Monbit and a dragon again.\\n{1E}Ah... it was worth living this long after all.",
+   "round": 1
+  },
+  "u_fe3bad080067": {
+   "old": "I've lived to this age, but I've never seen a dragon.\\n{1E}That said, there can't be any in this day and age, so it's a regret I'll carry.",
+   "new": "I've lived to this age, but never seen a dragon.\\n{1E}That said, there can't be any nowadays, so it's a regret I'll carry.",
+   "round": 1
+  },
+  "u_9d298c1ed702": {
+   "old": "Try going to the east.\\nThere's an underground passage that leads to Ausland.",
+   "new": "Try going east.\\nThere's an underground passage leading to Ausland.",
+   "round": 1
+  },
+  "u_a905ce0b6664": {
+   "old": "Somehow I just can't believe it.\\nBut you know...\\n{1E}I always have strange dreams.\\n{1E}There's a monster in the flower garden, and it says it's going to eat me up.\\n{1E}I get scared and snap awake.\\nThanks to that, I have insomnia.",
+   "new": "I just can't believe it.\\nBut you know...\\n{1E}I always have odd dreams.\\n{1E}A monster is in the flower garden, saying it'll eat me up.\\n{1E}I get scared and snap awake.\\nSo now I have insomnia.",
+   "round": 2
+  },
+  "u_14132a9ac1ec": {
+   "old": "I had such a strange dream.\\nA person of the legendary Monbit appeared in it.\\n{1E}And then, you know,\\nthe monster in the flower garden that always shows up in my dreams...\\n{1E}was beaten for me.\\nHe was so cool.\\n{1E}Thanks to that, I can sleep soundly without being tormented by nightmares.\\nOh...?\\n{1E}You... you were in my dream...\\n{1E}No way.\\nBut you look so much alike.",
+   "new": "I had a very strange dream.\\nA legendary Monbit appeared.\\n{1E}And then, you know,\\nthe monster in the flower garden that's always in my dreams...\\n{1E}was beaten for me.\\nHe was so cool.\\n{1E}Now I can sleep soundly, free of nightmares.\\nOh...?\\n{1E}You... you were in my dream...\\n{1E}No way.\\nBut you look so alike.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

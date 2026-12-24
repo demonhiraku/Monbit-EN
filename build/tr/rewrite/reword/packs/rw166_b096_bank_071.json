@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw166_b096_bank_071",
+ "source_batch": "b096_bank_071",
+ "scene": "bank_071",
+ "names": "邪王バーブ = Baab; 鋼鉄の盾 = Steel Shield (short: SteelSH); ベナマスの盾 = Venamas Shield (short: Venamas); 木のボーガン = Wood Bowgun (short: Wood Xbow); セイドン = Seidon",
+ "fingerprint": "d5147745223405f3",
+ "rows": [
+  {
+   "unit_id": "u_d5d321af4793",
+   "class": "dialogue",
+   "jp": "うちの{1A}お父ちゃん\\n{1A}新商売とかいうて{1A}はじめたけど\\n{1A}あんなんで{1A}もうかんのやろか？",
+   "jp_show": "うちの お父ちゃん\\n 新商売とかいうて はじめたけど\\n あんなんで もうかんのやろか？",
+   "old_en": "My dad started up what he calls a new business,\\n but I wonder if it'll even make any money?",
+   "constraints": "max_slot=47;lines<=3",
+   "fit": {
+    "src": "47",
+    "enc_bytes": "57",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "172",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=47;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_6c0a9b915741",
+   "class": "dialogue",
+   "jp": "よかったわあ{1B}{1A}池のセイドンの子\\n{1A}水がきれいになったんで\\n{1A}海へ帰ることが{1A}できたのよ{1B}",
+   "jp_show": "よかったわあ 池のセイドンの子\\n 水がきれいになったんで\\n 海へ帰ることが できたのよ",
+   "old_en": "Thank goodness! The baby Seidon in the pond\\n can go back to the sea now that the water's clean.",
+   "constraints": "max_slot=50;lines<=1",
+   "fit": {
+    "src": "50",
+    "enc_bytes": "61",
+    "overflow_bytes": "11",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=50;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_7bf35b8b577e",
+   "class": "dialogue",
+   "jp": "かわいそうにね{1A}池のセイドンの子\\n{1A}早くお母さんに{1A}会いたいだろうに\\n{1A}川も海も{1A}汚れててはねえ…",
+   "jp_show": "かわいそうにね 池のセイドンの子\\n 早くお母さんに 会いたいだろうに\\n 川も海も 汚れててはねえ…",
+   "old_en": "Poor baby Seidon in the pond.\\n It must be longing to see its mother soon.\\n But with the river and the sea both polluted...",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "80",
+    "overflow_bytes": "22",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_79204e49e521",
+   "class": "dialogue",
+   "jp": "邪王バーブを{1A}倒されるとは…{1B}\\n{1A}あなたは{1A}なんと強い方だ{1B}\\n{1A}私たちは{1A}しあわせ者です{1B}",
+   "jp_show": "邪王バーブを 倒されるとは… \\n あなたは なんと強い方だ \\n 私たちは しあわせ者です",
+   "old_en": "To think you defeated Evil King Baab...\\n How strong you must be.\\n We are truly fortunate.",
+   "constraints": "max_slot=53;lines<=3",
+   "fit": {
+    "src": "53",
+    "enc_bytes": "58",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "179",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=53;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_ab6fb2c8df50",
+   "class": "dialogue",
+   "jp": "邪王バーブは{1A}毒を武器に\\n{1A}成り上がったと聞いています\\n{1A}その毒には{1A}気をつけてください{1B}",
+   "jp_show": "邪王バーブは 毒を武器に\\n 成り上がったと聞いています\\n その毒には 気をつけてください",
+   "old_en": "I hear Evil King Baab rose to power\\n using poison as a weapon.\\n Watch out for that poison.",
+   "constraints": "max_slot=55;lines<=1",
+   "fit": {
+    "src": "55",
+    "enc_bytes": "59",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "156",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=55;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_794f41068172",
+   "class": "dialogue",
+   "jp": "ここです{1B}\\n{1A}それでは{1A}気をつけて",
+   "jp_show": "ここです \\n それでは 気をつけて",
+   "old_en": "Here it is.\\n Now then, take care.",
+   "constraints": "max_slot=18;lines<=1",
+   "fit": {
+    "src": "18",
+    "enc_bytes": "19",
+    "overflow_bytes": "1",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "134",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=18;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_e4290d78ae11",
+   "class": "dialogue",
+   "jp": "悪いが{1A}長老さまのいいつけでな\\n{1A}許可のない者は\\n{1A}\\n{1E}ひみつのぬけ道を\\n{1A}おしえるわけには{1A}いかないのだ\\n{1A}とくに{1A}よその者はな{1B}",
+   "jp_show": "悪いが 長老さまのいいつけでな\\n 許可のない者は\\n \\n{1E}ひみつのぬけ道を\\n おしえるわけには いかないのだ\\n とくに よその者はな",
+   "old_en": "Sorry, but it's the elder's orders.\\n Those without permission\\n \\n{1E}cannot be told about the secret passage.\\n Especially not outsiders.",
+   "constraints": "max_slot=74;lines<=1",
+   "fit": {
+    "src": "74",
+    "enc_bytes": "82",
+    "overflow_bytes": "8",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=74;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_5aad5acfb839",
+   "class": "record",
+   "jp": "木のボーガン（きのぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が·15··10·ポイントあがる",
+   "jp_show": "木のボーガン（きのぼーがん）\\n装備すると遠・近どちらの敵に\\n対しても攻撃力が[15][10]ポイントあがる",
+   "old_en": "Wood Bowgun\\nWhen equipped, attack power rises by [15][10] points\\nagainst both distant and close enemies.",
+   "constraints": "max_slot=60",
+   "fit": {
+    "src": "60",
+    "enc_bytes": "66",
+    "overflow_bytes": "6",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "177",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=60"
+   }
+  }
+ ]
+}

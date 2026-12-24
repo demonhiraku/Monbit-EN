@@ -1,0 +1,20 @@
+{
+ "batch_id": "r193_b193_bank_156",
+ "names": "邪帝ギール = Gheel; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_5f62e425b228",
+   "class": "dialogue",
+   "jp": "グモモモッ\\n{1A}やっと{1A}来おったかい\\n{1A}モンビット族の{1A}生き残りよ{1B}",
+   "jp_show": "グモモモッ\\n やっと 来おったかい\\n モンビット族の 生き残りよ",
+   "en": "Gumomomo! So you came at last,\\n last Monbit survivor!"
+  },
+  {
+   "unit_id": "u_f6165fb038b9",
+   "class": "dialogue",
+   "jp": "邪帝ギール様に\\n{1A}まだ{1A}さからおうとするなど\\n{1A}グモモモ{1A}愚かな奴よ\\n{1E}おまえらも{1A}グモモ\\n{1A}そこらの{1A}ガイコツの\\n{1A}仲間入りだわ{1B}{1A}グモモモーッ{1B}",
+   "jp_show": "邪帝ギール様に\\n まだ さからおうとするなど\\n グモモモ 愚かな奴よ\\n{1E}おまえらも グモモ\\n そこらの ガイコツの\\n 仲間入りだわ グモモモーッ",
+   "en": "Defying Lord Gheel, Evil Emperor, still?\\nGumomomo, what a fool!\\n{1E}You'll join those skeletons too, gumomo!\\nGumomomomo!"
+  }
+ ]
+}

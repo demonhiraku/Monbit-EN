@@ -1,0 +1,47 @@
+{
+ "batch_id": "b188_bank_148",
+ "ok": true,
+ "units": {
+  "u_1cdaebd6126d": {
+   "faithful": "The princess @Q cannot use @[11].",
+   "final": "Princess @Q can't use @[11]."
+  },
+  "u_7a7177908fce": {
+   "faithful": "@M raised @[11] high into the sky.\\nThen...",
+   "final": "@M held @[11] high in the sky.\\nThen..."
+  },
+  "u_00f53f9f2fd1": {
+   "faithful": "The temple of the god of peace of the Monbit appeared.",
+   "final": "The Monbit temple of the god of peace appeared."
+  },
+  "u_cc13d4949670": {
+   "faithful": "From the temple, the voice of the god of peace could be heard.\\n",
+   "final": "From the temple, the voice of the god of peace rang out.\\n"
+  },
+  "u_b780275ea329": {
+   "faithful": "Come now, come! You may enter my temple.\\n",
+   "final": "Come, come! Enter my temple.\\n"
+  },
+  "u_b1ef19575290": {
+   "faithful": "The door of the house seems to be closed.\\nYou cannot go inside.",
+   "final": "The house door seems to be closed.\\nYou can't go inside."
+  },
+  "u_f94825968730": {
+   "faithful": "What?!\\nThe house was a monster!\\n",
+   "final": "What?!\\nThe house was a monster!\\n"
+  },
+  "u_f7d3900978db": {
+   "faithful": "What?!\\n@[11] is growing!",
+   "final": "What?!\\n@[11] is growing!"
+  },
+  "u_aaea21198635": {
+   "faithful": "I sensed a human presence inside the house.\\nHowever, I cannot go inside.",
+   "final": "I sensed someone inside the house.\\nBut I can't go in."
+  },
+  "u_3b0d352113c0": {
+   "faithful": "@[10] used Psi.\\n \\nFrom the Tree of Life that lives in the desert,\\na gentle wave was felt.\\nPower to live for tomorrow welled up.",
+   "final": "@[10] used Psi.\\n \\nFrom the Tree of Life in the desert,\\na gentle wave was felt.\\nPower to live for tomorrow welled up."
+  }
+ },
+ "bad": {}
+}

@@ -1,0 +1,111 @@
+{
+ "batch_id": "r056_b056_bank_043",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 石像 = Stone Idol (short: Idol)",
+ "rows": [
+  {
+   "unit_id": "u_f94a12e990ec",
+   "class": "record",
+   "jp": "大神官の剣を{1A}持つ者の求めに応じ\\n{1A}平和の神は{1A}その姿を現わすとか…\\n{1A}",
+   "jp_show": "大神官の剣を 持つ者の求めに応じ\\n 平和の神は その姿を現わすとか…\\n",
+   "en": "They say the God of Peace answers whoever\\nholds the Great Priest's Sword..."
+  },
+  {
+   "unit_id": "u_7c4ea9ef2ed2",
+   "class": "dialogue",
+   "jp": "どうか{1A}一刻も早く\\n{1A}神の栄光を受け{1A}その力をもって\\n{1A}邪帝ギールを{1A}倒してくだされ{1B}",
+   "jp_show": "どうか 一刻も早く\\n 神の栄光を受け その力をもって\\n 邪帝ギールを 倒してくだされ",
+   "en": "Please, take God's glory at once and use its power to defeat Evil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_7b7711c30e63",
+   "class": "dialogue",
+   "jp": "おお{1A}よくいらっしゃった{1B}\\n{1A}なんと{1A}大神官の剣を\\n{1A}手に入れられましたか{1B}\\n{1E}大神官の剣は{1A}·15·つの大陸にある\\n{1A}守り神の石像の{1A}お力により\\n{1A}剣としての力が{1A}目覚めるとか…\\n{1E}ユーアランドの石像は{1A}光の守り神\\n{1A}石像の前にて{1A}大神官の剣に\\n{1A}天の恵みたる光を{1A}お受けなされ{1B}",
+   "jp_show": "おお よくいらっしゃった \\n なんと 大神官の剣を\\n 手に入れられましたか \\n{1E}大神官の剣は [15]つの大陸にある\\n 守り神の石像の お力により\\n 剣としての力が 目覚めるとか…\\n{1E}ユーアランドの石像は 光の守り神\\n 石像の前にて 大神官の剣に\\n 天の恵みたる光を お受けなされ",
+   "en": "Oh, welcome! \\n My, you've got the Great Priest's Sword? \\n{1E}They say its power wakes through the guardian Stone Idols on the [15] continents...\\n{1E}Yourland's Stone Idol guards the light. Before the Stone Idol, receive heaven's blessed light on the Great Priest's Sword."
+  },
+  {
+   "unit_id": "u_505b737a51e4",
+   "class": "dialogue",
+   "jp": "石像は{1A}それぞれの国の守り神\\n{1A}ましてや{1A}我が石像は\\n{1A}全世界を照らす{1A}光の守り神じゃ\\n{1E}再び{1A}奪われたりせぬよう\\n{1A}皆と協力し{1A}しっかりと\\n{1A}石像を{1A}守りますぞ{1B}",
+   "jp_show": "石像は それぞれの国の守り神\\n ましてや 我が石像は\\n 全世界を照らす 光の守り神じゃ\\n{1E}再び 奪われたりせぬよう\\n 皆と協力し しっかりと\\n 石像を 守りますぞ",
+   "en": "Each Stone Idol guards its land. Mine is the guardian of light for the whole world.\\n{1E}So it won't be taken again, I'll team up with everyone and guard it well."
+  },
+  {
+   "unit_id": "u_043a1b9489e5",
+   "class": "dialogue",
+   "jp": "不安に{1A}おののいていた人々も\\n{1A}勇気を{1A}とり戻したはずですじゃ{1B}\\n{1A}壊された{1A}町や村も復興します\\n{1E}さあ{1B}ご覧ください{1B}\\n{1A}あなたの{1A}勇気と力のおかげで\\n{1A}光輝く{1A}この世界を{1B}",
+   "jp_show": "不安に おののいていた人々も\\n 勇気を とり戻したはずですじゃ \\n 壊された 町や村も復興します\\n{1E}さあ ご覧ください \\n あなたの 勇気と力のおかげで\\n 光輝く この世界を",
+   "en": "The people who trembled in fear must have found their courage again. The ruined towns and villages will be rebuilt.\\n{1E}Now look. Thanks to your courage and strength, this world shines with light."
+  },
+  {
+   "unit_id": "u_c64d14e8b73b",
+   "class": "dialogue",
+   "jp": "おおっ{1B}{1A}それは守り神の石像{1B}\\n{1A}なんとありがたいことじゃ{1B}\\n{1A}ささ{1A}どうぞ台座に安置を{1B}",
+   "jp_show": "おおっ それは守り神の石像 \\n なんとありがたいことじゃ \\n ささ どうぞ台座に安置を",
+   "en": "Oh! It's a guardian Stone Idol! How wonderful. Please place it on the pedestal."
+  },
+  {
+   "unit_id": "u_c767f85d9087",
+   "class": "dialogue",
+   "jp": "おお{1A}なんてことじゃ{1A}おお…\\n{1A}全世界の光を守ってくださる\\n{1A}大切な{1A}神の石像を奪われるとは\\n{1E}石像を{1A}台座に安置せんことには\\n{1A}光は戻らんのじゃ{1B}\\n{1A}どうすれば{1A}いいんじゃ{1A}おお…",
+   "jp_show": "おお なんてことじゃ おお…\\n 全世界の光を守ってくださる\\n 大切な 神の石像を奪われるとは\\n{1E}石像を 台座に安置せんことには\\n 光は戻らんのじゃ \\n どうすれば いいんじゃ おお…",
+   "en": "Oh, what a terrible thing, oh... To have the precious Stone Idol of God, protector of the whole world's light, stolen from us...\\n{1E}Unless the Stone Idol is set on the pedestal, the light won't return. What can we do? Oh..."
+  },
+  {
+   "unit_id": "u_d8597b4465fc",
+   "class": "markerless-plain",
+   "jp": "＠Ｓは\\n石像を安置した",
+   "jp_show": "@Sは\\n石像を安置した",
+   "en": "@S set the\\nStone Idol."
+  },
+  {
+   "unit_id": "u_b4ed1a3828f8",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました\\n{1A}今{1A}闇は去り{1A}世界に再び\\n{1A}光が{1A}あふれるでしょう{1B}\\n{1E}人々も{1A}勇気をとり戻し\\n{1A}村や町も{1A}復興できましょう\\n{1A}さあ{1A}外をご覧ください{1B}{1B}",
+   "jp_show": "ありがとう ございました\\n 今 闇は去り 世界に再び\\n 光が あふれるでしょう \\n{1E}人々も 勇気をとり戻し\\n 村や町も 復興できましょう\\n さあ 外をご覧ください",
+   "en": "Thank you so much. The darkness is gone and light fills the world again.\\n{1E}People will regain courage, and towns and villages can be rebuilt. Now look out."
+  },
+  {
+   "unit_id": "u_6ae15987b102",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n大神官の剣を{1A}天高くかざした{1B}\\n{1A}",
+   "jp_show": "@Mは\\n大神官の剣を 天高くかざした \\n",
+   "en": "@M held the Great Priest's Sword up high."
+  },
+  {
+   "unit_id": "u_3efcba82117c",
+   "class": "markerless-plain",
+   "jp": "大神官の剣は{1A}守り神の石像から\\n聖なる力を{1A}吹きこまれた{1B}\\n{1A}",
+   "jp_show": "大神官の剣は 守り神の石像から\\n聖なる力を 吹きこまれた \\n",
+   "en": "The Stone Idol gave its sacred\\npower to the Great Priest's Sword."
+  },
+  {
+   "unit_id": "u_f5954b9d4859",
+   "class": "markerless-plain",
+   "jp": "しかし{1A}＠Ｍは\\n死んでいる",
+   "jp_show": "しかし @Mは\\n死んでいる",
+   "en": "However, @M is dead."
+  },
+  {
+   "unit_id": "u_71a7a7cae222",
+   "class": "markerless-plain",
+   "jp": "＠Ｑが{1A}大神官の剣を\\n使う事はできない",
+   "jp_show": "@Qが 大神官の剣を\\n使う事はできない",
+   "en": "@Q cannot use the Great Priest's Sword."
+  },
+  {
+   "unit_id": "u_a235989fe476",
+   "class": "markerless-plain",
+   "jp": "今{1A}大神官の剣に\\n·15·つの石像の力を受け\\n神聖なる剣として{1A}生命を宿した",
+   "jp_show": "今 大神官の剣に\\n[15]つの石像の力を受け\\n神聖なる剣として 生命を宿した",
+   "en": "The Great Priest's Sword now holds the [15] Idols' power, a living holy sword."
+  },
+  {
+   "unit_id": "u_2e08edf7a978",
+   "class": "markerless-plain",
+   "jp": "大神官の剣は{1A}神の栄光に輝いた{1B}\\n{1A}\\n{1A}",
+   "jp_show": "大神官の剣は 神の栄光に輝いた \\n \\n",
+   "en": "God's glory lit the Great Priest's Sword. \\n \\n"
+  }
+ ]
+}

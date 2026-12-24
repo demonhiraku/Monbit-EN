@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw186_b108_bank_082",
+ "fingerprint": "6dced0a94276c8b3",
+ "units": {
+  "u_74e9830c2150": {
+   "old": "Surely we can defeat\\n the Evil Emperor Gheel.",
+   "new": "Surely we can defeat\\n Evil Emperor Gheel.",
+   "round": 1
+  },
+  "u_4a64257ab3a0": {
+   "old": "Each Stone Idol is the guardian\\n deity of its country, granting\\n nature's bounty to the people there.\\n{1E}So our precious Stone Idols are\\n never stolen again, I too will\\n stand guard with all my heart.",
+   "new": "Each Stone Idol guards its country,\\ngiving nature's bounty to the\\npeople there.\\n{1E}So our precious Stone Idols are\\nnever stolen again, I'll guard\\nthem with all my heart.",
+   "round": 2
+  },
+  "u_9d00e7a91ad0": {
+   "old": "Please, come now, quickly, that...\\n put the Stone Idol on that pedestal!\\n Green should return to the land!",
+   "new": "Please, hurry, now! Put the Stone Idol\\n on that pedestal... Green will return to the land!",
+   "round": 2
+  },
+  "u_720b1836e525": {
+   "old": "Oh, what a terrible thing...\\n what shall we do? The Stone Idol\\n of Karialand's guardian was stolen\\n by a fearsome lava monster...\\n{1E}Because of that, the trees withered,\\n lava gushed from the ground, and\\n the continent became desolate.",
+   "new": "Oh no...what can we do?\\nKarialand's guardian\\nStone Idol was stolen by a\\nfearsome lava monster...\\n{1E}So trees withered; lava\\ngushed from the ground and\\nthe land grew barren.",
+   "round": 2
+  },
+  "u_fb61334ad555": {
+   "old": "Thank you very much.\\n On behalf of the people, I thank you.\\n And yet, you are......\\n{1E}I see, you are of the Monbit tribe.\\n And the one with you is a dragon?\\n A-amazing! I must tell everyone......\\n{1E}Ah, no, forgive me... that's right.\\n The evil one must not know.\\n No wonder your courage is twice\\n that of others.\\n{1E}Now, go outside and see.\\n Your courage and strength have now\\n brought the green land back to life.",
+   "new": "Thank you so much.\\n On behalf of the people, I thank you.\\n And yet, you are......\\n{1E}I see, you're of the Monbit tribe.\\n And your companion is a dragon?\\n A-amazing! I must tell all......\\n{1E}Ah, no, sorry... that's right.\\n The evil one must not know.\\n No wonder your courage is twice\\n theirs.\\n{1E}Now go out and see.\\n Your courage and strength have now\\n revived the green land.",
+   "round": 2
+  },
+  "u_fe727a989343": {
+   "old": "Oh my, how good of you to come.\\n I see, so you would revive the\\n power of the Great Priest's Sword...\\n{1E}The Stone Idol of Karialand is the\\n guardian of green. The bounty of\\n Mother Earth shall lend its power\\n to that sword.\\n{1E}Now then, please.\\n Stand before the Stone Idol and\\n raise the Great Priest's Sword\\n to the heavens.",
+   "new": "My, how good of you to come.\\nI see: to restore\\nGreat Priest's Sword's power...\\n{1E}Karialand's Stone Idol is the green\\nguardian. Mother Earth's bounty shall grant that sword power.\\n{1E}Now, stand before the Idol\\nand raise PriestSW\\nskyward.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

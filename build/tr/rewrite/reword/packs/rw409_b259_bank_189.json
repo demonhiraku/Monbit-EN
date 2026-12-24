@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw409_b259_bank_189",
+ "source_batch": "b259_bank_189",
+ "scene": "bank_189",
+ "names": "(none)",
+ "fingerprint": "07b1192a63c1e8e9",
+ "rows": [
+  {
+   "unit_id": "u_1c76d0f0a463",
+   "class": "record",
+   "jp": "攻撃力が＠·11·になった{1B}\\n防御力が＠·12·になった{1B}",
+   "jp_show": "攻撃力が@[11]になった \\n防御力が@[12]になった",
+   "old_en": "Attack power is now @[11]. \\nDefense power is now @[12].",
+   "constraints": "max_slot=31",
+   "fit": {
+    "src": "31",
+    "enc_bytes": "35",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=31"
+   }
+  }
+ ]
+}

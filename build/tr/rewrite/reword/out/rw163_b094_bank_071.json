@@ -1,0 +1,42 @@
+{
+ "batch_id": "rw163_b094_bank_071",
+ "fingerprint": "671b3647f82ad641",
+ "units": {
+  "u_e04e3e556abd": {
+   "old": "As expected of the one the old man at the shrine\\n let into town. Thank you.\\n You really saved everyone.\\n{1E}But... Evil King Baab is said to be strong.\\n They say he has a terrible poison.\\n I wonder if you'll be all right?",
+   "new": "The shrine old man let you into town, so\\n thanks for saving everyone.\\n{1E}But... Evil King Baab is said to be strong\\n and to have a terrible poison.\\n Will you be okay?",
+   "round": 2
+  },
+  "u_ed5bbcf11b09": {
+   "old": "Doesn't that mean you're the one\\n with the power to defeat Brakeel?\\n Hurry and save the townspeople!",
+   "new": "So you can beat Brakeel, right?\\n Hurry and help the townspeople!",
+   "round": 2
+  },
+  "u_727b32033159": {
+   "old": "Oh, welcome, welcome.\\n I heard from the old man at the shrine.\\n So you're the one who defeated Brakeel.",
+   "new": "Welcome, welcome.\\nThe shrine elder told me.\\nSo you beat Brakeel.",
+   "round": 2
+  },
+  "u_d04c270cc901": {
+   "old": "So you've made it to Porossa town.\\n Did the old man at the shrine let you in?\\n That means, maybe...",
+   "new": "So you reached Porossa town.\\n Did the shrine old man let you in?\\n Then maybe...",
+   "round": 2
+  },
+  "u_f9601a5102c6": {
+   "old": "Oh, you've done it.\\n As expected of @M,\\n the Monbit Great Priest.\\n{1E}Thank you very much.\\n Now, if we place the Stone Idol in the shrine,\\n the rivers and the sea will surely become clean.",
+   "new": "Oh, you did it!\\n Worthy of @M,\\n the Monbit Great Priest.\\n{1E}Thank you.\\n Place the Stone Idol in the shrine,\\n and the rivers and sea will surely be clean.",
+   "round": 2
+  },
+  "u_b5cc528d8a2d": {
+   "old": "We will never forget you.\\n I think the countries across the sea\\n are all suffering too.\\n{1E}It will be a hard journey, but\\n for the people's sake, lend them\\n the power of the Monbit.\\n{1E}Your courage and strength, and\\n above all, love, are what will\\n make the dragon grow even stronger.",
+   "new": "We won't forget you.\\n I think the lands across the sea\\n are suffering too.\\n{1E}It's a hard trip, but for the\\n people's sake, lend them\\n the Monbit's power.\\n{1E}Your courage and strength, and\\n above all love, will make\\n the dragon grow more.",
+   "round": 2
+  },
+  "u_c459b580e8bd": {
+   "old": "If we place the Stone Idol in the shrine,\\n surely the rivers and seas of the world\\n will become clean.",
+   "new": "Enshrine the Idol;\\nthe world's rivers and seas\\nwill surely be clean.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

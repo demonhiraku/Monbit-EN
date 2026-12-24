@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw015_b009_bank_016",
+ "fingerprint": "e48ece0d50fde8ea",
+ "units": {
+  "u_663ed8ba20b1": {
+   "old": "@[10] (Napalm Bomb)\\nThrow it and it bursts, dealing damage.",
+   "new": "@[10] (Napalm Bomb)\\nThrow it and it bursts to deal damage.",
+   "round": 1
+  },
+  "u_95a1ccaca2c4": {
+   "old": "@[10] (Magic Fruit)\\nA magic fruit that fully restores MP when eaten. You can carry only [11].",
+   "new": "@[10] (Magic Fruit)\\nA magic fruit that restores all MP when eaten. You can carry only [11].",
+   "round": 1
+  },
+  "u_72bf4f1e5323": {
+   "old": "@[10] (Purple Pearl)\\nA beautiful pearl hidden somewhere on an island. Only [14] exist in all the world.",
+   "new": "@[10] (Purple Pearl)\\nA lovely pearl hidden on an island. Only [14] exist in the world.",
+   "round": 2
+  },
+  "u_52f5155358c4": {
+   "old": "@[10] (Dirty Pot)\\nA slightly grimy pot that looks old.",
+   "new": "@[10] (Dirty Pot)\\nAn old, grimy pot.",
+   "round": 2
+  },
+  "u_4cc82adf3958": {
+   "old": "@[10] (Royal Crest)\\nA crest handed down for generations in the Monbit royal family.",
+   "new": "@[10] (Royal Crest)\\nA crest long held by Monbit royalty.",
+   "round": 2
+  },
+  "u_4149cc7b137f": {
+   "old": "@[10] (Dirty Stone)\\nA slightly grimy, rough lump of stone.",
+   "new": "@[10] (Dirty Stone)\\nA grimy, rough rock.",
+   "round": 3
+  },
+  "u_252adcb0463e": {
+   "old": "@[10] (Fupu Orb)\\nA magic orb that moves you instantly to any village or town you have visited.",
+   "new": "@[10] Fupu Orb\\nMagic Orb warps you at once to visited towns/villages.",
+   "round": 2
+  },
+  "u_a6b995af5d1a": {
+   "old": "@[10] (Diamond)\\nA beautiful, shining, precious gem.",
+   "new": "@[10] Diamond\\nFair, shiny, dear gem.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw192_b112_bank_086",
+ "fingerprint": "a8a0ece0aa7bc16b",
+ "units": {
+  "u_37b56bd2de0a": {
+   "old": "Star Knife\\nWhen equipped, attack power rises\\nby [13][15] points.",
+   "new": "Star Knife\\nEquipped, it raises attack power\\nby [13][15] points.",
+   "round": 1
+  },
+  "u_0c77f30be718": {
+   "old": "How do you like this town?\\n Don't you find it pleasing?\\n Give up traveling and live here.",
+   "new": "How's this town?\\n Don't you like it?\\n Quit traveling and live here.",
+   "round": 2
+  },
+  "u_34c767cccb85": {
+   "old": "What do you wish to see?",
+   "new": "Whatcha want to see?",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

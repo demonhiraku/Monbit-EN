@@ -1,0 +1,93 @@
+{
+ "batch_id": "rw241_b139_bank_109",
+ "source_batch": "b139_bank_109",
+ "scene": "bank_109",
+ "names": "アメリランド = Amerirand; 邪帝ギール = Gheel; オンアダ = Onada; セイドン = Seidon; ターラ = Tara",
+ "fingerprint": "3c7880004a1026fd",
+ "rows": [
+  {
+   "unit_id": "u_803579a74a77",
+   "class": "dialogue",
+   "jp": "ちっきしょう{1B}{1B}\\n{1A}ぼくたちを{1A}こんな目に会わせたの\\n{1A}きっと{1A}邪帝ギールだぜ{1B}\\n{1E}きったねえこと{1A}するなー{1B}\\n{1A}ぼくたち{1A}何をしたってんだよ{1B}\\n{1A}くやしいなあ…{1A}力があればなあ{1B}",
+   "jp_show": "ちっきしょう \\n ぼくたちを こんな目に会わせたの\\n きっと 邪帝ギールだぜ \\n{1E}きったねえこと するなー \\n ぼくたち 何をしたってんだよ \\n くやしいなあ… 力があればなあ",
+   "old_en": "Damn it!\\nThe one who did this to us\\nmust be Evil Emperor Gheel.\\n{1E}What a dirty trick!\\nWhat did we ever do?!\\nSo frustrating... if only I had power...",
+   "constraints": "max_slot=97;lines<=1",
+   "fit": {
+    "src": "97",
+    "enc_bytes": "99",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=97;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_843fb383a892",
+   "class": "dialogue",
+   "jp": "やあ{1B}\\n{1A}どしたの？{1A}どこか探してるの？\\n{1A}",
+   "jp_show": "やあ \\n どしたの？ どこか探してるの？\\n",
+   "old_en": "Hey.\\nWhat's up? Looking for something?",
+   "constraints": "max_slot=23;lines<=3",
+   "fit": {
+    "src": "23",
+    "enc_bytes": "26",
+    "overflow_bytes": "3",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "161",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=23;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3b368e599b8d",
+   "class": "dialogue",
+   "jp": "ああ{1A}勇者の婆ちゃんの\\n{1A}孫娘さんの{1A}おうちかい？\\n{1A}\\n{1E}だったら\\n{1A}井戸のそばにある\\n{1A}おうちが{1A}そうだよ{1B}",
+   "jp_show": "ああ 勇者の婆ちゃんの\\n 孫娘さんの おうちかい？\\n \\n{1E}だったら\\n 井戸のそばにある\\n おうちが そうだよ",
+   "old_en": "Oh, you mean the house of\\nthe hero's old granny's granddaughter?\\n \\n{1E}If so,\\nthe house beside the well\\nis the one.",
+   "constraints": "max_slot=62;lines<=1",
+   "fit": {
+    "src": "62",
+    "enc_bytes": "72",
+    "overflow_bytes": "10",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "173",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=62;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_875892dc01d2",
+   "class": "dialogue",
+   "jp": "うーん\\n{1A}どこに{1A}行っちまったのか…\\n{1A}\\n{1E}知ってるだろ？\\n{1A}あの{1A}オンアダとかいう野郎\\n{1A}\\n{1E}どこに{1A}消えたか\\n{1A}すっかり{1A}見なくなっちまった\\n{1A}\\n{1E}どこぞで{1A}悪いことでも\\n{1A}してなきゃ{1A}いいが…\\n{1A}\\n{1E}ずるがしこそうな{1A}奴だったからな\\n{1A}あんたらも{1A}オンアダに会ったら\\n{1A}気をつけた方が{1A}いいぜ{1B}",
+   "jp_show": "うーん\\n どこに 行っちまったのか…\\n \\n{1E}知ってるだろ？\\n あの オンアダとかいう野郎\\n \\n{1E}どこに 消えたか\\n すっかり 見なくなっちまった\\n \\n{1E}どこぞで 悪いことでも\\n してなきゃ いいが…\\n \\n{1E}ずるがしこそうな 奴だったからな\\n あんたらも オンアダに会ったら\\n 気をつけた方が いいぜ",
+   "old_en": "Hmm...\\nWhere did he go off to...\\n \\n{1E}You know him, right?\\nThat fellow called Onada.\\n \\n{1E}Where he vanished to,\\nI've stopped seeing him altogether.\\n \\n{1E}I hope he isn't up to\\nsome mischief somewhere...\\n \\n{1E}He was a sly one, that guy.\\nIf you run into Onada,\\nyou'd better watch your backs.",
+   "constraints": "max_slot=163;lines<=1",
+   "fit": {
+    "src": "163",
+    "enc_bytes": "183",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "174",
+    "lines": "13",
+    "pages": "6",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=163;jp_lines=1"
+   }
+  }
+ ]
+}

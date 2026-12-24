@@ -1,0 +1,62 @@
+{
+ "batch_id": "r135_b135_bank_106",
+ "names": "(none)",
+ "rows": [
+  {
+   "unit_id": "u_b558f93ae6ef",
+   "class": "dialogue",
+   "jp": "ぼくたち{1A}もう変な笛の音に\\n{1A}だまされたりしないもーん{1B}\\n{1A}ほら{1A}耳せんしてるんだよ{1B}",
+   "jp_show": "ぼくたち もう変な笛の音に\\n だまされたりしないもーん \\n ほら 耳せんしてるんだよ",
+   "en": "We won't fall for that weird flute sound anymore! \\n See, we've got earplugs in!"
+  },
+  {
+   "unit_id": "u_c7c963dd810d",
+   "class": "dialogue",
+   "jp": "ありがとう{1B}\\n{1A}うちの子は{1A}無事帰ってきました\\n{1A}ほんとうに{1A}ありがとう{1B}",
+   "jp_show": "ありがとう \\n うちの子は 無事帰ってきました\\n ほんとうに ありがとう",
+   "en": "Thank you. \\n Our child came home safe. \\n Thank you so very much."
+  },
+  {
+   "unit_id": "u_27b6f2535721",
+   "class": "dialogue",
+   "jp": "困った{1B}{1A}あーどうしよう…\\n{1A}うちの子が{1A}いなくなってしまった\\n{1A}いったい{1A}どこへ消えたのやら…",
+   "jp_show": "困った あーどうしよう…\\n うちの子が いなくなってしまった\\n いったい どこへ消えたのやら…",
+   "en": "Oh no, what do I do... \\n My child has gone missing. \\n Where did they vanish to..."
+  },
+  {
+   "unit_id": "u_a32668d4875b",
+   "class": "dialogue",
+   "jp": "悪いやつを{1A}やっつけてくれて\\n{1A}どうも{1A}ありがとう{1B}\\n{1A}もう{1A}だいじょうぶだよね{1B}",
+   "jp_show": "悪いやつを やっつけてくれて\\n どうも ありがとう \\n もう だいじょうぶだよね",
+   "en": "Thanks for beating the bad guys. \\n It's all right now, isn't it?"
+  },
+  {
+   "unit_id": "u_fa121fa6f535",
+   "class": "dialogue",
+   "jp": "ひえーっ{1B}{1A}化け物の奴は\\n{1A}子供の心を奪って\\n{1A}邪悪の者にするつもりだったのか{1B}",
+   "jp_show": "ひえーっ 化け物の奴は\\n 子供の心を奪って\\n 邪悪の者にするつもりだったのか",
+   "en": "Yikes! So that monster \\n meant to steal the children's hearts \\n and turn them into evil ones?"
+  },
+  {
+   "unit_id": "u_e266d6aa1753",
+   "class": "dialogue",
+   "jp": "この村の{1A}南の山の方へ行ったか？\\n{1A}あそこにある{1A}岩の近くでな\\n{1A}子供の声が{1A}聞こえたのさ",
+   "jp_show": "この村の 南の山の方へ行ったか？\\n あそこにある 岩の近くでな\\n 子供の声が 聞こえたのさ",
+   "en": "Did they go to the south mountain here?\\nBy those rocks,\\nI heard a child's voice."
+  },
+  {
+   "unit_id": "u_d9b60738cdcb",
+   "class": "dialogue",
+   "jp": "あたりに{1A}人影は無いのにだぜ{1B}\\n{1A}なんだか怖くなってさ\\n{1A}調",
+   "jp_show": "あたりに 人影は無いのにだぜ \\n なんだか怖くなってさ\\n 調",
+   "en": "Nobody was around, \\n yet it got kind of scary, so \\n I"
+  },
+  {
+   "unit_id": "u_356842adb4c3",
+   "class": "record",
+   "jp": "べもせずに{1A}逃げてきちまったよ",
+   "jp_show": "べもせずに 逃げてきちまったよ",
+   "en": "ran off without looking."
+  }
+ ]
+}

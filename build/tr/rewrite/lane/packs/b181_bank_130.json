@@ -1,0 +1,72 @@
+{
+ "batch_id": "b181_bank_130",
+ "scene": "bank_130",
+ "prev": [
+  {
+   "unit_id": "u_4a4e7c559276",
+   "jp": "わはは… わっははははは\\n 約束通り 王家の証は\\n くれてやる"
+  },
+  {
+   "unit_id": "u_b4098911c4c6",
+   "jp": "だが そんなものは役にはたたん \\n なぜなら…\\n 王は 私だからだ"
+  }
+ ],
+ "next": [],
+ "names": "邪帝ギール = Gheel; 王家の証 = Royal Seal (short: RoySeal)",
+ "rows": [
+  {
+   "unit_id": "u_1ea90a106293",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=49;lines<=1",
+   "jp": "世界に君臨し{1A}支配するのは\\n{1A}唯一{1A}この私\\n{1A}邪帝ギールなのだ{1B}{1A}ふふふ…",
+   "jp_show": "世界に君臨し 支配するのは\\n 唯一 この私\\n 邪帝ギールなのだ ふふふ…",
+   "legacy_len": 74
+  },
+  {
+   "unit_id": "u_1bc8ce45ee1c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=46;lines<=3",
+   "jp": "おまえたち{1A}残念だったな\\n{1A}戦うこともできず{1A}そこで\\n{1A}朽ち果ててしまおうとは…",
+   "jp_show": "おまえたち 残念だったな\\n 戦うこともできず そこで\\n 朽ち果ててしまおうとは…",
+   "legacy_len": 71
+  },
+  {
+   "unit_id": "u_1fd28d3d7b7b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=52;lines<=3",
+   "jp": "なあに{1A}心配することはない\\n{1A}楽に{1A}眠らせてやろう\\n{1A}永遠にな…{1A}はは…はははははは…",
+   "jp_show": "なあに 心配することはない\\n 楽に 眠らせてやろう\\n 永遠にな… はは…はははははは…",
+   "legacy_len": 59
+  },
+  {
+   "unit_id": "u_79531418faf1",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "あっ{1B}{1A}こっこりゃひどい{1B}\\n{1A}みんな{1A}毒ガスに…\\n{1A}",
+   "jp_show": "あっ こっこりゃひどい \\n みんな 毒ガスに…\\n",
+   "legacy_len": 42
+  },
+  {
+   "unit_id": "u_158ed97d270c",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=28;lines<=3",
+   "jp": "＠·10·さん{1B}{1A}＠·10·さん{1B}\\n{1A}しっかりしてください{1B}\\n{1A}",
+   "jp_show": "@[10]さん @[10]さん \\n しっかりしてください \\n",
+   "legacy_len": 27
+  },
+  {
+   "unit_id": "u_d77a0906820b",
+   "class": "dialogue",
+   "role": "record",
+   "constraints": "max_slot=116;lines<=1",
+   "jp": "お？{1A}まだ{1A}息がある…\\n{1A}おーい{1A}みんな来てくれー{1B}\\n{1A}\\n{1E}みんなで{1A}＠·10·さんたちを\\n{1A}浮遊仙人様の所へ\\n{1A}お運びするんだっ{1B}\\n{1E}よーし…\\n{1A}せーのっ{1B}\\n{1A}\\n{1E}ワッセ{1A}ワッセ\\n{1A}ワッセ{1A}ワッセ{1A}ワッセ…\\n{1A}",
+   "jp_show": "お？ まだ 息がある…\\n おーい みんな来てくれー \\n \\n{1E}みんなで @[10]さんたちを\\n 浮遊仙人様の所へ\\n お運びするんだっ \\n{1E}よーし…\\n せーのっ \\n \\n{1E}ワッセ ワッセ\\n ワッセ ワッセ ワッセ…\\n",
+   "legacy_len": 153
+  }
+ ]
+}

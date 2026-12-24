@@ -1,0 +1,177 @@
+{
+ "batch_id": "rw231_b134_bank_106",
+ "source_batch": "b134_bank_106",
+ "scene": "bank_106",
+ "names": "カリアランド = Karialand; イムカ = Imuka; トーイ = Toi",
+ "fingerprint": "9f34a0cb17cf56be",
+ "rows": [
+  {
+   "unit_id": "u_fb186271cae7",
+   "class": "dialogue",
+   "jp": "ハッ{1B}{1A}ど{1A}どうなったんじゃ？\\n{1A}体が動かず{1A}頭がボーッとしてたが\\n{1A}何がなんだか……お{1B}{1A}なんと…",
+   "jp_show": "ハッ ど どうなったんじゃ？\\n 体が動かず 頭がボーッとしてたが\\n 何がなんだか……お なんと…",
+   "old_en": "Huh? Wh-what happened?\\nMy body wouldn't move and my head was fuzzy,\\nand I couldn't make sense of anything... Oh, my...",
+   "constraints": "max_slot=57;lines<=3",
+   "fit": {
+    "src": "57",
+    "enc_bytes": "87",
+    "overflow_bytes": "30",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "188",
+    "lines": "6",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=57;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_04918331def4",
+   "class": "dialogue",
+   "jp": "また{1A}子供が消えてしまったか{1B}\\n{1A}もう{1A}わしらには…まったく\\n{1A}どうしたらよいか…ああ…\\n{1E}え{1B}？\\n{1A}あなたは{1A}子供がどうなったのか\\n{1A}見ることが{1A}できたじゃと…{1B}\\n{1E}そ{1A}それでは{1A}どうじゃろう\\n{1A}子供たちを{1A}村へ連れ戻すことは\\n{1A}できんのじゃろうか？\\n{1E}お願いじゃ{1B}\\n{1A}行方を{1A}調べていただけんか？\\n{1A}村人を代表して{1A}たのみますじゃ{1B}",
+   "jp_show": "また 子供が消えてしまったか \\n もう わしらには…まったく\\n どうしたらよいか…ああ…\\n{1E}え ？\\n あなたは 子供がどうなったのか\\n 見ることが できたじゃと… \\n{1E}そ それでは どうじゃろう\\n 子供たちを 村へ連れ戻すことは\\n できんのじゃろうか？\\n{1E}お願いじゃ \\n 行方を 調べていただけんか？\\n 村人を代表して たのみますじゃ",
+   "old_en": "Another child has vanished? We... we truly\\ndon't know what to do... ahh...\\n{1E}Eh? You say you could see what became\\nof the children...?\\n{1E}Th-then, do you think you could bring\\nthe children back to the village?\\n{1E}Please, I beg you. Could you look into\\nwhere they went? I ask on behalf of\\nthe whole village.",
+   "constraints": "max_slot=191;lines<=1",
+   "fit": {
+    "src": "191",
+    "enc_bytes": "196",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "183",
+    "lines": "14",
+    "pages": "5",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=191;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_c6d572bc6a03",
+   "class": "dialogue",
+   "jp": "へへ{1A}うちの子も帰ってきました\\n{1A}この前は{1A}ひどい事言っちまって\\n{1A}お恥かしいですや…すんませんね…",
+   "jp_show": "へへ うちの子も帰ってきました\\n この前は ひどい事言っちまって\\n お恥かしいですや…すんませんね…",
+   "old_en": "Heh heh, my child came home too.\\nI said some awful things before...\\nI'm so ashamed. Sorry about that...",
+   "constraints": "max_slot=58;lines<=3",
+   "fit": {
+    "src": "58",
+    "enc_bytes": "70",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=58;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4aeca4305925",
+   "class": "dialogue",
+   "jp": "なんだい{1A}あんたはのんきに旅して\\n{1A}わしらの村じゃ\\n{1A}たいへんな事が{1A}おきてるのに{1B}",
+   "jp_show": "なんだい あんたはのんきに旅して\\n わしらの村じゃ\\n たいへんな事が おきてるのに",
+   "old_en": "What's this? You, off on a carefree trip\\nwhile something terrible is happening\\nin our village?",
+   "constraints": "max_slot=45;lines<=3",
+   "fit": {
+    "src": "45",
+    "enc_bytes": "61",
+    "overflow_bytes": "16",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "167",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=45;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_b571328fbb5c",
+   "class": "dialogue",
+   "jp": "ぐすん{1A}ぐすん…\\n{1A}あのね{1A}お友だちがね{1A}みーんな\\n{1A}どっか{1A}いっちゃったの{1A}ぐすっ",
+   "jp_show": "ぐすん ぐすん…\\n あのね お友だちがね みーんな\\n どっか いっちゃったの ぐすっ",
+   "old_en": "Sniffle, sniffle...\\nYou know, all my friends went\\nsomewhere... sniffle.",
+   "constraints": "max_slot=44;lines<=3",
+   "fit": {
+    "src": "44",
+    "enc_bytes": "49",
+    "overflow_bytes": "5",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "165",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=44;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_3f2dd30ee2c1",
+   "class": "dialogue",
+   "jp": "あたしたちが\\n{1A}邪悪の者になってしまうだなんて\\n{1A}とんでもないところだったのね{1B}",
+   "jp_show": "あたしたちが\\n 邪悪の者になってしまうだなんて\\n とんでもないところだったのね",
+   "old_en": "To think we would have become\\nthe evil one... What a terrible\\nplace that was.",
+   "constraints": "max_slot=43;lines<=3",
+   "fit": {
+    "src": "43",
+    "enc_bytes": "47",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "150",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=43;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_4ab103be369c",
+   "class": "dialogue",
+   "jp": "海を東へ行くと\\n{1A}カリアランドという\\n{1A}大陸へ行けるそうですわね{1B}",
+   "jp_show": "海を東へ行くと\\n カリアランドという\\n 大陸へ行けるそうですわね",
+   "old_en": "If you go east across the sea,\\nthey say you can reach\\na continent called Karialand.",
+   "constraints": "max_slot=39;lines<=3",
+   "fit": {
+    "src": "39",
+    "enc_bytes": "51",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "171",
+    "lines": "4",
+    "pages": "2",
+    "max_lines_page": "2",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=39;jp_lines=3"
+   }
+  },
+  {
+   "unit_id": "u_560d81d50bc5",
+   "class": "dialogue",
+   "jp": "長老さまが{1A}村の事件のことで\\n{1A}何か言ってましたけど…\\n{1A}会いませんでしたか？\\n{1E}ちょっと{1A}外へ出てみるとか言って\\n{1A}出かけたのですけど\\n{1A}外に{1A}いらっしゃると思いますわ",
+   "jp_show": "長老さまが 村の事件のことで\\n 何か言ってましたけど…\\n 会いませんでしたか？\\n{1E}ちょっと 外へ出てみるとか言って\\n 出かけたのですけど\\n 外に いらっしゃると思いますわ",
+   "old_en": "The elder was saying something about\\nthe village incident... Did you not meet him?\\n{1E}He said he was going to step outside\\nfor a bit and went out, so I think\\nhe's out there.",
+   "constraints": "max_slot=100;lines<=6",
+   "fit": {
+    "src": "100",
+    "enc_bytes": "115",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "8",
+    "pages": "3",
+    "max_lines_page": "4",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=100;jp_lines=6"
+   }
+  }
+ ]
+}

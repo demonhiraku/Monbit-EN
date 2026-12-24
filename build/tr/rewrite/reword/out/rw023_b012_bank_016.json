@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw023_b012_bank_016",
+ "fingerprint": "201aad1d04c3a0b4",
+ "units": {
+  "u_9bd208e18246": {
+   "old": "Lets you hear the princess's heart.",
+   "new": "Hear the princess's mind.",
+   "round": 2
+  },
+  "u_ab58a1508816": {
+   "old": "@[14]Damages all enemies.",
+   "new": "@[14]Damage all foes",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

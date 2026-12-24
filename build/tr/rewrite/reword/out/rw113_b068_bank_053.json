@@ -1,0 +1,17 @@
+{
+ "batch_id": "rw113_b068_bank_053",
+ "fingerprint": "2bee90a29556e18b",
+ "units": {
+  "u_010ec9bd9e6e": {
+   "old": "Huh? You've got a dragon with you? Wow, it looks pretty strong.",
+   "new": "Huh? You brought a dragon? Wow, it looks quite strong.",
+   "round": 1
+  },
+  "u_48546407bb27": {
+   "old": "Kyahaha! What's that you've got with you? A dragon? No way! It can't be that tiny!",
+   "new": "Kyahaha! What've you got? A dragon? No way! It can't be that tiny!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw390_b233_bank_025",
+ "fingerprint": "c50a12a98d4d1d69",
+ "units": {
+  "u_8d5a94c00daa": {
+   "old": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nthey were pulled\\ninto the rocky mountain.",
+   "new": "@[10] used\\nPsi.\\n \\nThen, oddly enough,\\nthey were pulled\\ninto the rocky mountain.",
+   "round": 1
+  },
+  "u_b21393e7497d": {
+   "old": "@[11]\\nis wounded and down.",
+   "new": "@[11]\\nis hurt and down.",
+   "round": 1
+  },
+  "u_fa180050782a": {
+   "old": "Strangely enough,\\na child's voice came\\nfrom inside the rocky mountain.",
+   "new": "Oddly, a child's voice\\ncame from inside a\\nrocky peak.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

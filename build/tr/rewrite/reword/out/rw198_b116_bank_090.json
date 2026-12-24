@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw198_b116_bank_090",
+ "fingerprint": "5f81956365b68354",
+ "units": {
+  "u_8d7991fc150f": {
+   "old": "Here, this is the castle's treasure, @[11].\\n\\n{1E}\\nIf everyone should ever be defeated in battle, this idol will work a miracle.\\n@[10] handed [14] Purple Pearls to the King.\\nAnd received the Revival Idol.",
+   "new": "Here, this is the castle's treasure, @[11].\\n\\n{1E}\\nIf everyone should be defeated in battle, this idol will work a miracle.\\n@[10] gave [14] Purple Pearls to the King.\\nAnd got the Revival Idol.",
+   "round": 1
+  },
+  "u_17213ce4af5d": {
+   "old": "Even so, you're a brave girl. I envy you for being able to travel.",
+   "new": "Even so, you're a brave girl. I envy your travels.",
+   "round": 1
+  },
+  "u_28fc4bd33a99": {
+   "old": "Please be careful and continue your journey. I'm praying for your safety.",
+   "new": "Please be careful on your journey. I'm praying for your safety.",
+   "round": 1
+  },
+  "u_4ecfd6d7d8da": {
+   "old": "Now then, traveler, I'll trade the castle's treasure for those [14] pearls.",
+   "new": "Traveler, I'll swap the castle's treasure for those [14] pearls.",
+   "round": 2
+  },
+  "u_bd248c51d0ee": {
+   "old": "Oh, how wonderful! Thank you so much for coming.",
+   "new": "How lovely! Thanks so much for coming.",
+   "round": 2
+  },
+  "u_8ff619b21435": {
+   "old": "Please be very careful on your journey. I'm praying for your safety.",
+   "new": "Do be very careful on your trip. I pray you stay safe.",
+   "round": 2
+  },
+  "u_bd39f797e185": {
+   "old": "We... we did it! Princess, my dear princess, it must have been so hard for you.",
+   "new": "We... we did it!\\nMy dear princess,\\nYou must have had it so tough.",
+   "round": 2
+  },
+  "u_dc0e3fd01173": {
+   "old": "With that, the princess who became a cat can be human again... Ah, I'm so happy, boo hoo hoo...",
+   "new": "That lets the cat princess\\nbe human again...\\nAh, so happy, boo hoo...",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

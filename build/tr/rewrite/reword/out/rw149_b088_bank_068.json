@@ -1,0 +1,37 @@
+{
+ "batch_id": "rw149_b088_bank_068",
+ "fingerprint": "602f33c4f22581ad",
+ "units": {
+  "u_f56824d7560f": {
+   "old": "Detaska",
+   "new": "Detask",
+   "round": 1
+  },
+  "u_3324fd92a925": {
+   "old": "I wish I could go with you from here,\\n but my strength is spent...\\n I'd only slow you down.",
+   "new": "I wish I could go with you from here,\\n but my strength is gone...\\n I'd just be a burden.",
+   "round": 2
+  },
+  "u_dc03170f1c88": {
+   "old": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nletters rose on the stone tablet.\\n \\nPeace is the joy of the world's people.\\nTo guard peace\\nis the duty of us Monbit.\\nIf any threaten peace,\\nborrow the power of our great friend\\nfrom God: the dragon.\\nWith the Great Priest's power, the dragon's might,\\nand the people's prayers for peace,\\nthe evil one shall be struck down.",
+   "new": "@[10] used\\nPsi.\\n \\nThen, oddly,\\nletters rose on the stone tablet.\\n \\nPeace is the world's joy.\\nTo guard peace\\nis our Monbit duty.\\nIf any threaten peace,\\nborrow the power of our great friend\\nfrom God: the dragon.\\nWith the Great Priest's power, the dragon's might,\\nand the people's prayers for peace,\\nthe evil one shall be struck down.",
+   "round": 2
+  },
+  "u_1a8202e8a6d6": {
+   "old": "Only the Great Priest's courage and wisdom,\\n and the dragon's power,\\n can strike down Evil Emperor Gheel.",
+   "new": "Great Priest's courage and wisdom,\\ndragon's power,\\ncan beat Evil Emperor Gheel.",
+   "round": 2
+  },
+  "u_27fbe33319e3": {
+   "old": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nletters rose on the stone tablet.\\n \\nTo seal evil, the Monbit's god\\nbestowed [15] sacred treasures on this world.\\nThe chosen Great Priest can find them...\\nThe [15] sacred treasures sealed in the world.\\nOnly with them are you the true Great Priest.\\nWith divine power, destroy evil.",
+   "new": "@[10] used\\nPsi.\\nThen, oddly,\\nletters rose on the stone slab.\\nTo seal evil, Monbit's god\\ngave the world [15] holy treasures.\\nThe chosen Great Priest can find them...\\nThe [15] sacred treasures sealed in the world.\\nOnly with them are you the true Great Priest.\\nBy divine power, banish evil.",
+   "round": 2
+  },
+  "u_0c4c6fc14aa9": {
+   "old": "@[10] used\\nPsi.\\n \\nThen, strangely enough,\\nletters rose on the stone tablet.\\n \\nWhen the dragon takes light at the seal of [13] kinds,\\nit becomes a water dragon and crosses the great sea.\\nFor us, crossing the great sea is easy.\\nKnow that evil's seeds lie in the ocean too.\\nThe Monbit also begin with the ocean,\\nand ensuring safety is their duty too.",
+   "new": "@[10] used\\nPsi.\\nOddly,\\nletters rose on a tablet.\\nAs [13] kinds' seal lights a dragon,\\nit becomes a water dragon crossing the great sea.\\nWe too cross the sea easily.\\nKnow evil's seeds lie in the sea too.\\nMonbit too begin with the sea,\\nSafekeeping is their duty too.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

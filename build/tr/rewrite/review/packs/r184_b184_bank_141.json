@@ -1,0 +1,160 @@
+{
+ "batch_id": "r184_b184_bank_141",
+ "names": "邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 光の杖 = Light Staff (short: LiteRD); 王家の証 = Royal Seal (short: RoySeal); 大神官 = Great Priest; モンビット族 = Monbit",
+ "rows": [
+  {
+   "unit_id": "u_81ba8a20beba",
+   "class": "dialogue",
+   "jp": "王家の証を{1A}お持ちであれば\\n{1A}モンビットが神より{1A}授かりし\\n{1A}宝剣の封印も{1A}とけましょう{1B}\\n{1E}宝剣こそは{1A}伝説の大神官の剣{1B}\\n{1A}その威力をもって\\n{1A}邪帝ギールを{1A}打ち倒されよ{1B}",
+   "jp_show": "王家の証を お持ちであれば\\n モンビットが神より 授かりし\\n 宝剣の封印も とけましょう \\n{1E}宝剣こそは 伝説の大神官の剣 \\n その威力をもって\\n 邪帝ギールを 打ち倒されよ",
+   "en": "With the Royal Seal, the seal on the sword God gave the Monbit breaks.\\n{1E}That sword is the legendary Great Priest's Sword.\\nUse its power to strike down Evil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_8951b2342855",
+   "class": "dialogue",
+   "jp": "さあ{1A}この階段を降り\\n{1A}大神官の剣の{1A}封印を\\n{1A}王家の証にて{1A}とかれるのです{1B}",
+   "jp_show": "さあ この階段を降り\\n 大神官の剣の 封印を\\n 王家の証にて とかれるのです",
+   "en": "Now go down these stairs and break the seal on the Great Priest's Sword with the Royal Seal."
+  },
+  {
+   "unit_id": "u_1524ff93cec5",
+   "class": "dialogue",
+   "jp": "さて{1A}このほこらこそは\\n{1A}モンビットが神より{1A}授かりし\\n{1A}宝剣を{1A}納めたる場所です",
+   "jp_show": "さて このほこらこそは\\n モンビットが神より 授かりし\\n 宝剣を 納めたる場所です",
+   "en": "Well, this shrine keeps the treasured sword God granted the Monbit."
+  },
+  {
+   "unit_id": "u_1a4e28efd5aa",
+   "class": "dialogue",
+   "jp": "ギールが{1A}進攻してきた折\\n{1A}王の{1A}ご命令を受けて\\n{1A}私らで{1A}守って参りました",
+   "jp_show": "ギールが 進攻してきた折\\n 王の ご命令を受けて\\n 私らで 守って参りました",
+   "en": "When Gheel attacked, we obeyed the King and have guarded it ever since."
+  },
+  {
+   "unit_id": "u_d59c783257cd",
+   "class": "dialogue",
+   "jp": "宝剣は{1A}この地下の洞くつに\\n{1A}封印したのですが…実は…\\n{1A}私らにも{1A}開くことができません",
+   "jp_show": "宝剣は この地下の洞くつに\\n 封印したのですが…実は…\\n 私らにも 開くことができません",
+   "en": "We sealed the treasured sword in the cave below, but... in truth... even we cannot open it."
+  },
+  {
+   "unit_id": "u_3ca7902e45f2",
+   "class": "dialogue",
+   "jp": "封印をとくには\\n{1A}王家の証が{1A}必要なのです\\n{1A}しかし…{1A}それは…",
+   "jp_show": "封印をとくには\\n 王家の証が 必要なのです\\n しかし… それは…",
+   "en": "To break the seal, you need the Royal Seal.\\nBut... it is..."
+  },
+  {
+   "unit_id": "u_703b2ca229bd",
+   "class": "dialogue",
+   "jp": "城より{1A}持ち出すことができず\\n{1A}あの{1A}邪帝ギールめに\\n{1A}持ち去られて{1A}しまったのです",
+   "jp_show": "城より 持ち出すことができず\\n あの 邪帝ギールめに\\n 持ち去られて しまったのです",
+   "en": "It couldn't leave the castle, and that fiend Evil Emperor Gheel took it away."
+  },
+  {
+   "unit_id": "u_2b9b44a31751",
+   "class": "dialogue",
+   "jp": "ギールめは{1A}単に飾りの印とでも\\n{1A}思っているのでしょうが\\n{1A}地下の封印を{1A}とく鍵なのです{1B}",
+   "jp_show": "ギールめは 単に飾りの印とでも\\n 思っているのでしょうが\\n 地下の封印を とく鍵なのです",
+   "en": "Gheel likely thinks it is just a decorative mark, but it is the key to the seal below."
+  },
+  {
+   "unit_id": "u_8c3ed70ecc8e",
+   "class": "dialogue",
+   "jp": "＠Ｍ様{1B}\\n{1A}王家の証を{1A}なんとか取り返し\\n{1A}地下の封印を{1A}とかれ",
+   "jp_show": "@M様 \\n 王家の証を なんとか取り返し\\n 地下の封印を とかれ",
+   "en": "@M, somehow recover the Royal Seal and break the seal below."
+  },
+  {
+   "unit_id": "u_b07af9b2e7cf",
+   "class": "record",
+   "jp": "よ{1B}",
+   "jp_show": "よ",
+   "en": "!"
+  },
+  {
+   "unit_id": "u_4cd1eb049342",
+   "class": "dialogue",
+   "jp": "そして{1A}宝剣を握り\\n{1A}邪悪の軍団を{1A}その威力で\\n{1A}打ち滅ぼされよ{1B}\\n{1E}その宝剣こそが\\n{1A}伝説の{1A}大神官の剣なのです{1B}\\n{1A}",
+   "jp_show": "そして 宝剣を握り\\n 邪悪の軍団を その威力で\\n 打ち滅ぼされよ \\n{1E}その宝剣こそが\\n 伝説の 大神官の剣なのです \\n",
+   "en": "Then take the treasured sword and use its power to crush the evil army.\\n{1E}That sword is the legendary Great Priest's Sword."
+  },
+  {
+   "unit_id": "u_c0bbfe9ec5e7",
+   "class": "dialogue",
+   "jp": "大神官＠Ｍ様\\n{1A}そして{1A}王女＠Ｑ様\\n{1A}ご無事で{1A}なによりです\\n{1E}世界中の民が{1A}平和の訪れは\\n{1A}今日か明日かと\\n{1A}不安な毎日を{1A}過していましょう\\n{1E}今{1A}世界を救うことができるのは\\n{1A}モンビット族たる{1A}お二人と\\n{1A}ドラゴンの力だけです{1B}",
+   "jp_show": "大神官@M様\\n そして 王女@Q様\\n ご無事で なによりです\\n{1E}世界中の民が 平和の訪れは\\n 今日か明日かと\\n 不安な毎日を 過していましょう\\n{1E}今 世界を救うことができるのは\\n モンビット族たる お二人と\\n ドラゴンの力だけです",
+   "en": "Great Priest @M, and Princess @Q, I am glad you are safe.\\n{1E}All the world's people live each day in unease, wondering if peace will come today or tomorrow.\\n{1E}Now only you two, of the Monbit, and the dragon's power can save the world."
+  },
+  {
+   "unit_id": "u_5acba7fb90c6",
+   "class": "dialogue",
+   "jp": "では{1A}また{1A}来られた時に\\n{1A}＠·11·を{1A}お渡ししましょう{1B}\\n{1A}",
+   "jp_show": "では また 来られた時に\\n @[11]を お渡ししましょう \\n",
+   "en": "Then, when you come again, I will give you @[11]."
+  },
+  {
+   "unit_id": "u_5b632530d97b",
+   "class": "markerless-plain",
+   "jp": "＠·10·は\\n＠·11·を{1A}受け取った{1B}\\n{1A}",
+   "jp_show": "@[10]は\\n@[11]を 受け取った \\n",
+   "en": "@[10] received @[11]."
+  },
+  {
+   "unit_id": "u_fa2601b3b77c",
+   "class": "markerless-plain",
+   "jp": "＠·12·が\\n＠·11·を\\n＠·10·の道具袋に入れた",
+   "jp_show": "@[12]が\\n@[11]を\\n@[10]の道具袋に入れた",
+   "en": "@[12] put @[11] into @[10]'s item bag."
+  },
+  {
+   "unit_id": "u_307061dc70a4",
+   "class": "markerless-plain",
+   "jp": "＠·10·様は{1A}もう物が持てない\\nようなので{1A}代わりに\\n＠·12·様にお渡しします",
+   "jp_show": "@[10]様は もう物が持てない\\nようなので 代わりに\\n@[12]様にお渡しします",
+   "en": "@[10] can't carry things now, so I'll give it to @[12] instead."
+  },
+  {
+   "unit_id": "u_9f9ae090bf20",
+   "class": "dialogue",
+   "jp": "なんと{1A}それは残念なこと{1B}\\n{1A}では{1A}また{1A}来られた時に\\n{1A}光の杖を{1A}お渡ししましょう{1B}",
+   "jp_show": "なんと それは残念なこと \\n では また 来られた時に\\n 光の杖を お渡ししましょう",
+   "en": "What a pity.\\nThen, when you come again, I will give you the Light Staff."
+  },
+  {
+   "unit_id": "u_68a12f59e38f",
+   "class": "dialogue",
+   "jp": "大神官＠Ｍ様\\n{1A}どうか{1A}あなた様の知恵と勇気\\n{1A}そして{1A}ドラゴンの力をもって\\n{1E}王女＠Ｑ様を守り\\n{1A}必ずや{1A}邪帝ギールの野望を\\n{1A}打ち破ってください{1B}",
+   "jp_show": "大神官@M様\\n どうか あなた様の知恵と勇気\\n そして ドラゴンの力をもって\\n{1E}王女@Q様を守り\\n 必ずや 邪帝ギールの野望を\\n 打ち破ってください",
+   "en": "Great Priest @M, with your wisdom, courage and the dragon's power,\\n{1E}protect Princess @Q and surely defeat Evil Emperor Gheel's ambition."
+  },
+  {
+   "unit_id": "u_6db8ccc363fe",
+   "class": "dialogue",
+   "jp": "これは…大神官＠Ｍ様{1B}\\n{1A}お父様に{1A}よう似てらっしゃる\\n{1A}ご無事で{1A}いらしたんですね{1B}\\n{1E}なっなんと{1A}王女＠Ｑ様も\\n{1A}ごいっしょとは\\n{1A}これを{1A}奇跡と言わずして…{1B}\\n{1E}王女＠Ｑ様には\\n{1A}王より預りし{1A}品がございます\\n{1A}この{1A}光の杖でございます{1B}\\n{1E}光の杖の{1A}聖なる輝きは\\n{1A}邪悪の者に{1A}大いなる打撃を\\n{1A}与えるものと{1A}聞いております\\n{1E}お身を{1A}お守りいただくためにも\\n{1A}この光の杖を\\n{1A}お持ちください{1B}",
+   "jp_show": "これは…大神官@M様 \\n お父様に よう似てらっしゃる\\n ご無事で いらしたんですね \\n{1E}なっなんと 王女@Q様も\\n ごいっしょとは\\n これを 奇跡と言わずして… \\n{1E}王女@Q様には\\n 王より預りし 品がございます\\n この 光の杖でございます \\n{1E}光の杖の 聖なる輝きは\\n 邪悪の者に 大いなる打撃を\\n 与えるものと 聞いております\\n{1E}お身を お守りいただくためにも\\n この光の杖を\\n お持ちください",
+   "en": "This is... Great Priest @M.\\nYou look so much like your father.\\nSo you were safe after all.\\n{1E}Wh-what, Princess @Q is with you too?\\nIf this isn't a miracle, what is...\\n{1E}For Princess @Q, I have what the King entrusted to me.\\nIt is this Light Staff.\\n{1E}I hear its holy radiance strikes the evil one a great blow.\\n{1E}To protect yourself too, please take it."
+  },
+  {
+   "unit_id": "u_b5bc8b5e55dc",
+   "class": "dialogue",
+   "jp": "これは{1A}これは…\\n{1A}大神官＠·10·様\\n{1A}よく{1A}来られました{1B}\\n{1E}＠·10·様の{1A}愛の心あらばこそ\\n{1A}ドラゴンも{1A}そこまで\\n{1A}育ったのでしょう\\n{1E}ドラゴンの力は\\n{1A}＠·10·様の{1A}知恵あってこそ\\n{1A}生きるもの\\n{1E}必ず{1A}邪帝ギールを倒し\\n{1A}邪悪を{1A}滅ぼしてくださると\\n{1A}信じております{1B}",
+   "jp_show": "これは これは…\\n 大神官@[10]様\\n よく 来られました \\n{1E}@[10]様の 愛の心あらばこそ\\n ドラゴンも そこまで\\n 育ったのでしょう\\n{1E}ドラゴンの力は\\n @[10]様の 知恵あってこそ\\n 生きるもの\\n{1E}必ず 邪帝ギールを倒し\\n 邪悪を 滅ぼしてくださると\\n 信じております",
+   "en": "Oh, oh...\\nGreat Priest @[10],\\nwelcome.\\n{1E}It must be @[10]'s loving heart that let the dragon grow so far.\\n{1E}The dragon's power lives only through @[10]'s wisdom.\\n{1E}I believe you will surely defeat the Evil Emperor Gheel and destroy evil."
+  },
+  {
+   "unit_id": "u_e1d6bebb74ab",
+   "class": "dialogue",
+   "jp": "＠·10·様が{1A}必ず\\n{1A}邪帝ギールを{1A}倒されると\\n{1A}信じております{1B}",
+   "jp_show": "@[10]様が 必ず\\n 邪帝ギールを 倒されると\\n 信じております",
+   "en": "I believe @[10] will surely defeat Evil Emperor Gheel."
+  },
+  {
+   "unit_id": "u_e70ec6c3be72",
+   "class": "dialogue",
+   "jp": "これは{1A}これは…\\n{1A}大神官＠·10·様\\n{1A}よく{1A}来られました{1B}",
+   "jp_show": "これは これは…\\n 大神官@[10]様\\n よく 来られました",
+   "en": "Oh, oh...\\nGreat Priest @[10],\\nwelcome."
+  }
+ ]
+}

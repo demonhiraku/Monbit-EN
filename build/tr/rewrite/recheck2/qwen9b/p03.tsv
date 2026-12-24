@@ -1,0 +1,150 @@
+1	The treasure chest contained an egg and Father's Letter! @M obtained the egg and Father's Letter.	OK
+2	Welcome! This is a hot spring inn. Staying overnight costs [13] gold. Shall we stay?	OK
+3	It's a bother, isn't it? You don't have enough money.	OK
+4	In that case, please take your time and enjoy yourself!	OK
+5	Have you recovered your fatigue? Then please continue your journey in good health!	OK
+6	Oh, @M-dono. What a pity it was! I will revive you with my spell!	MISSING	high	The Japanese explicitly states the speaker will perform the revival ('I will revive you'), whereas the English only expresses regret ('What a shame') and omits the action of revival.	Oh, @M-dono. What a pity! I will revive you with my spell!
+7	If you cast the spell, you will be able to return here again! Is that okay?	OK
+8	If you wish to cast the Revival spell, it costs @[10] gold. Is that okay?	OK
+9	If you want to cast a charm, @[10] gold is good, isn't it?	OK
+10	Well, before casting the charm, where shall I mark the charm's sign?	OK
+11	Indeed, I have surely cast the charm of saving!	OK
+12	Hmm, the charm of saving is not working.	OK
+13	Sorry, but it seems you don't have enough money to cast the charm. Please come again.	OK
+14	Then let's cast the charm of revival on @[10]!	OK
+15	It is @[10], right? Then, the charm for when cursed...	OK
+16	@[10]'s curse has been lifted.	OK
+17	Welcome! This is a general store. What business do you have?	OK
+18	It's @[10], isn't it? Thank you very much!	OK
+19	Is it @[10]? Unfortunately, it seems you don't have enough money.	OK
+20	Is there anything else you want to buy?	OK
+21	Hmm, unfortunately, there's nothing we can do about it.	OK
+22	Trip Knife: If equipped, attack power increases by [17] points.	OK
+23	Traveler's Clothes: If equipped, defense power increases by [16] points.	OK
+24	Shall we look at the other items too?	OK
+25	Oh! You are a Monbit! I didn't expect you to be here besides the Great Priest @M...	WRONG	high	The Japanese says 'You are a Monbit' (identity). The English says 'there was another of the Monbit people' (existence of another person). The Japanese implies the player IS Monbit; the English implies someone else is.	Oh! You are a Monbit! I didn't expect you to be here besides the Great Priest @M...
+26	The Great Priest @M of the Monbit: the people of the whole world now have no one to rely on but you. Strike down the [15] Evil Kings and surely stop the ambitions of Evil Emperor Gheel!	OK
+27	Enemy of the Monbit people, no, enemy of all the people of the world: Evil Emperor Gheel! Surely defeat him!	OK
+28	Oh, I've been waiting for you! Just now, I heard a scary story from this traveler here.	OK
+29	As you know, the world's peace has been stolen by Evil Emperor Gheel and the [15] Evil Kings, and the people...	OK
+30	...are trembling in fear and dread.	OK
+31	One of those [15] Evil Kings, Ero, has finally appeared in Yourland accompanied by a legion of evil.	OK
+32	If this continues, the world will be conquered and turned into an evil demon realm. So, the truth is...	OK
+33	There is something that must be revealed. It was long ago, when you were still a young child who could not even open your eyes...	OK
+34	The Great Priest of the Monbit people, defeated in battle against the Evil Emperor Gheel, was wounded and breathed his last at that time.	OK
+35	He called his attendant Azes, could not protect him, and entrusted him with his wish for peace.	WRONG	high	The Japanese says he 'could not protect' the attendant (implying failure to save him), whereas the English says he 'could not protect' the 'wish for peace'. The object of 'could not protect' is shifted from the person (Azes) to the abstract wish.	he called for his attendant Azes, whom he could not protect, and entrusted him with his wish for peace.
+36	Azes escaped the evil legion and, having reached this village far from the Evil Emperor Gheel's reach, arrived here.	OK
+37	He entrusted to me one small child and the proof of the Great Priest, the Monbit seal, and told me this:	OK
+38	This child is of the Great Priest's blood, the last one of the Monbit people, the one who carries on the hope for peace.	OK
+39	I want you to raise him among the brave so that he is not seen by the evil ones. Soon, the time will truly come.	MISSING	high	The Japanese explicitly states the instruction is to raise him 'among the brave' (勇気ある者に). The English omits this specific instruction on who should raise the child.	Raise him among the brave so the evil ones do not see him. Soon the true time will come.
+40	Tell this child everything, and have him take the Monbit seal to the northern shrine.	OK
+41	If I say no more, Azes left without telling where he was going, and set out on a journey.	OK
+42	And now you have grown into a youth possessing great wisdom and courage... do you understand?	OK
+43	They say the dragons perished along with the Monbit people, and even their eggs were burned by the evil ones...	OK
+44	Now that the army of evil has pressed upon this continent of Yourland, there is no one else to rely on but you.	OK
+45	Please save the people of the world with your ability as a Great Priest, your courage, and your wisdom.	OK
+46	The entrance to the northern shrine is a door that does not open, but that seal of the Monbit will surely invite you in.	OK
+47	This was contributed by the whole village. It is little, but please use it for your journey.	OK
+48	On the road ahead, the Evil Emperor Gheel's servants, the evil army, will surely try to block your path. However, if you listen well to the people and act with courage and wisdom, you will surely be able to approach Gheel!	OK
+49	First, please listen to the elder's words!	OK
+50	The evil army seems good at exploiting gaps in people's hearts, like there was a spy in the village. You are still young, so please be very careful on your journey!	OK
+51	I think it's better to listen to the elder's words!	OK
+52	But someday, the people of the world will defeat the evil demons and restore the time of peace.	WRONG	high	The Japanese states the event will happen ('will defeat'), whereas the English uses 'hoped' (past tense), implying it might not happen or is just a wish.	But someday, the people of the world will defeat the evil demons and restore the time of peace.
+53	Trusting that a great one would appear, they did not lose the light of hope. And now...	OK
+54	Ta[18]da[19]da	OK
+55	They say the ant monsters spit formic acid! We can't stand up to them!	WRONG	high	The Japanese says 'cannot stand up to them' (unable to fight), while the English says 'could always stand up to them' (able to fight). This is a direct contradiction.	They say the ant monsters spit formic acid! We can't stand up to them!
+56	To defeat the evil ones, you need a dragon. But even if there is a dragon, if there is no Monbit who can control it, it's useless. Ah, it's despair...	OK
+57	They say Eden's town is lively, and there is also an azukariya (bean shop) there!	WRONG	high	The Japanese specifies the shop is an 'azukariya' (bean shop), while the English says 'storage shop'.	Eden's town is lively, I hear, and it has a bean shop too.
+58	Eden's town is to the northeast of the village, but due to the quicksand, travel has become impossible.	OK
+59	Are you a companion of the hero who saved our village? After all, your ears are long.	OK
+60	You are the hero who stopped the quicksand, right? Yes, I remember you too!	OK
+61	Ah, that's a relief, the quicksand is gone! For a moment I thought, 'What will become of us!'	OK
+62	This is Tokos' village.	OK
+63	The light goes out, the quicksand appears! The cows were surprised and stopped producing milk!	OK
+64	Ugh, damn! I was defeated by an evil monster! I was almost at the village, but I can't move.	OK
+65	Leg	OK
+66	Traveler! If you have @[11], could you give it to me?	OK
+67	I-is that so... Too bad. So I'll die here... I wanted to see my wife once more!	OK
+68	@[10] gave @[11] to the soldier.	OK
+69	Big brother, you seem strong! I want to become a strong person too!	OK
+70	Outside is pitch black and scary!	OK
+71	When I'm grown, I want to be a strong man's wife, just like you, big brother!	OK
+72	I hear the ant monsters were exterminated! And the Ant Tower was destroyed too...!	OK
+73	Unless you defeat the ant monster in the east tower, the quicksand will not disappear.	OK
+74	If you think you are the village's benefactor, @M-san! It was a girl, wasn't it? No, no, I apologize. Your ears looked similar, that's why.	WRONG	high	The Japanese is a confused, stuttering apology where the speaker admits they thought the player was a girl (or misidentified the gender entirely) because the ears looked alike, whereas the English presents a clear, confident statement that the player is a girl and the speaker is apologizing for thinking they were a boy. The Japanese implies the speaker made a mistake about the gender based on ears, while the English implies the speaker thought the player was a boy but they are a girl.	You're the village's benefactor, @M! I thought you were a boy, but you're a girl. Forgive me; your ears looked so alike.
+75	You are the village's benefactor, Mr./Ms. @M! You have become even more robust!	OK
+76	It seems the Warrior's Cape that soldiers carry is strong against ant formic acid!	OK
+77	My master is a soldier. When I was wounded in a battle in the past, a traveler helped me. You were like that, a brave boy with long ears!	MISSING	high	The Japanese says the speaker (female) was wounded and saved by a traveler, and addresses the player as a 'brave boy with long ears'. The English says 'My husband is a soldier' (changing 'master' to 'husband') and completely omits the backstory about the speaker being wounded and saved, as well as the direct address to the player.	My master is a soldier. When I was wounded in battle, a traveler saved me. You were like that, a brave boy with long ears!
+78	My master is a soldier in this village. He went out to see what is happening outside, but I am worried if he will return safely.	NAME	low	The Japanese says 'master' (shujin), while the English says 'husband'. The Japanese says he went out to 'see the outside situation' (no specific reason given other than looking), while the English says 'look around'. The meaning is largely equivalent otherwise.	My master is a soldier here. He went out to see the outside, but I worry about his safe return.
+79	Yay! Your long ears! Hmm... I remember.	OK
+80	I will never forget that you saved me! Please travel carefully!	WRONG	high	The Japanese says 'I will never forget' (positive affirmation of memory), but the English says 'I'll always forget' (negative, implying they will lose the memory). This is a direct contradiction in meaning.	I'll never forget that you saved me! Please travel safely!
+81	Please come back and take it anytime; it should be useful to you. I'll be waiting!	OK
+82	Welcome! This is a shop for weapons and armor. What business do you have?	OK
+83	If it is @[10], I will buy it for @[11] gold. Is that okay?	MISSING	high	The Japanese specifies a condition: 'If it is @[10]' (@[10]なら), implying the player must have that specific item. The English omits this condition, making it sound like a flat offer of payment regardless of what the player holds.	If you have @[10], I'll buy it for @[11] gold. Is that okay?
+84	Welcome! This is a hot spring inn. A night's stay is @[10] gold. Will you stay?	OK
+85	Then I will take @[10] gold. Please take your time and enjoy!	OK
+86	Peace is the best thing! It would be good if the whole world returned to peace...	OK
+87	When I traveled to the foot of the northern mountains before, there was a time I saw a strange moss that shone with light!	OK
+88	Once, when traveling the foot of the northern mountains, I saw moss that shone with light. What was that?	OK
+89	But now that there is no light, searching for it again is impossible! Will the light return?	OK
+90	Welcome! We are a tool shop. What business do you have?	OK
+91	Doctor Grass: A convenient medicinal herb that can eliminate all poison, paralysis, and numbness within the body.	OK
+92	Numb Powder: A powder that numbs monsters and lowers their attack power; effective against nearby enemies.	OK
+93	The light is a precious treasure to everyone in the world. Also, so that the Stone Idol is not stolen, everyone is watching out!	WRONG	high	The English says 'so it's always stolen again' (implying it happens repeatedly or is inevitable), whereas the Japanese says 'so that it is not stolen' (a preventative measure). The English implies the theft happens; the Japanese implies they are trying to stop it.	The light is a treasure to all the world. We all watch the Stone Idol so it won't be stolen!
+94	Someone took the Stone Idol... Eh?! You, in the shrine?! What should I say as thanks?	MISSING	high	The Japanese ends with a question about what to say as thanks (likely because the player found it), while the English cuts this off abruptly after the surprise.	Someone took the Stone Idol... Eh?! You, in the shrine?! What should I say as thanks?
+95	By the way, since you hold a bowl in your left hand, you are facing west, so on the right side there is a talking stone, they say.	UNCLEAR	high	The Japanese explains the logic: holding the bowl in the left means the player is facing West, so the talking stone is on the Right. The English says 'way off to the west on the right side', which is confusing and mixes the direction of the player with the location of the stone without the explanatory logic.	You hold the bowl in your left hand, so you're facing west. They say there's a talking stone on the right!
+96	Ho ho, a great catch! With the light returned, the fish are lively and jumping. By the way, do you know about Evolution Moss? On days full of light, the Evolution Moss growing on rocks starts to shine! Go to the rock area north of Tokos village.	OK
+97	I came from Tokos village! By the way, did you know? They say there's a strange cow at the northern foot of the mountain in Tokos village! As for how it's strange, I don't know.	OK
+98	In this world, many people are still suffering for the sake of the Evil Emperor Gheel.	OK
+99	Now that the light has returned, perhaps we can now defeat the Evil King Ero of darkness!	OK
+100	That's right! The flower blooming on the shore of the Lotus Pond, further ahead from Marl's village... The blessed light of the Dewgrass flower may surely be able to defeat Ero!	OK
+101	Hey, look, look! My pet Pupu! Isn't it cute?	OK
+102	Our cow's Milk is the best in the world!	OK
+103	Perhaps because the Evil King Ero fell, the evil ones have become quite a bit more docile.	OK
+104	The one who attacked this country of Yourland seems to be a fellow called the Evil King Ero!	OK
+105	I wrote about you, big brother, in my diary! You're amazing, you're a hero, right?	OK
+106	I keep a diary! I just wrote that the light has returned and the town has become lively again.	OK
+107	The one tormenting people all over the world is a villain called the Evil Emperor Gheel, right? I'm scared, so I can't go outside.	OK
+108	My grandpa is the one who knows the most in town. He's gone fishing right now!	OK
+109	How do you like it? This town was designed by me! Come visit sometimes!	OK
+110	Come by sometime. There's nothing here, though.	OK
+111	Oh? You've come again? That makes me happy. You're about the only one who comes to visit this island.	OK
+112	Oh? You managed to cross to the island well. It's been a long time since I talked with a person. Here, I'll give you a Dora Fruit!	OK
+113	@[10] received @[11] and put it into @[12]'s tool bag.	OK
+114	Come again! I'll prepare it for you!	WRONG	high	The Japanese says 'Come again! I'll prepare it for you!' (implying the item is ready or will be made). The English says 'Come back. I'll save you some.' which implies a physical portion of food or a limited quantity being reserved, changing the meaning from 'I will make/prepare it' to 'I will keep some aside'.	Come again! I'll prepare it for you!
+115	Welcome! This is an armor shop. What business do you have?	OK
+116	Hoop Ring (Hoop no wa): A magic ring that allows instantaneous travel to villages and towns you have visited.	OK
+117	Welcome! This is a weapon shop. What business do you have?	OK
+118	What do you wish to see?	OK
+119	Stone Axe (Ishi no ono): When equipped, attack power increases by [11][18] points.	OK
+120	Hammer (Hammaa): When equipped, attack power increases by [12][12] points.	OK
+121	Equipping the Copper Sword increases attack power by [12][17] points.	OK
+122	This is a storage room where we place items entrusted to us!	OK
+123	Hello, welcome! We are a storage shop! What is your request?	OK
+124	Is there anything else you would like to use?	OK
+125	What shall we store?	OK
+126	What shall you bring out?	OK
+127	How much shall we store?	WRONG	high	WRONG. The Japanese 'いくら あずかりましょうか' literally means 'How much [cost] shall we charge for storing?' or 'How much [fee] for storage?'. The English 'How much shall we store for you?' implies quantity (volume/weight) rather than price. This changes the meaning from a price inquiry to a quantity inquiry.	How much is the storage fee?
+128	Excuse me, the storehouse is full, so we cannot accept it!	OK
+129	Then, indeed, we have accepted it!	OK
+130	Customer, you don't have enough money!	OK
+131	Customer, it seems you cannot hold any more money...	OK
+132	Then, please do so!	OK
+133	Customer, you don't have that much money!	OK
+134	Which one shall we store?	OK
+135	Is it @[10]? That one cannot be stored a little bit (is not eligible for storage).	OK
+136	Excuse me, the storehouse is full so we cannot store it. Please use us again!	OK
+137	Then, please! We received @[12] gold as a deposit fee!	OK
+138	Customer, it seems you don't have enough money!	OK
+139	Storage shops are so convenient, aren't they!	OK
+140	They say there is a lotus pond inside the forest to the north! I'd like to go play there too.	OK
+141	That old man who likes fishing is in a very good mood today! Maybe because the light has returned.	OK
+142	If you go through the undersea tunnel located all the way to the north, you can reach Karialand.	OK
+143	I was asked by a traveler too, but regarding the Evolution Moss, the knowledgeable old man might know.	OK
+144	I came from Doyle village. Doyle village has also been rebuilt like this town, and the number of people has increased!	OK
+145	How is it? You've grown quite capable, haven't you? It's the [13]rd floor above and the [11]th floor below!	OK
+146	Rest assured, you can bathe in the hot spring; that's a wonderful thing, isn't it~	OK
+147	It seems that the fortress of spinning tops controlled by Evil King Ero is rampaging everywhere.	OK
+148	Do you know about the Hoop Ring? If you get into trouble while traveling, use it. It will take you back to the place you desire!	OK
+149	This is Randa's village. By the way, traveler... Do you know the Hoop Ring? If you use it, you can return to a village or town in an instant!	OK
+150	Eden town seems to be as lively as ever. Peace is truly a blessing!	OK

@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw212_b125_bank_101",
+ "fingerprint": "93eb5de27e9ae91f",
+ "units": {
+  "u_97af52c57ccd": {
+   "old": "Do you know @M?\\nThat person brought the light\\nback to Yourland here, you know.",
+   "new": "Do you know @M?\\nShe brought the light back\\nto Yourland here, you know.",
+   "round": 1
+  },
+  "u_77d4b969d063": {
+   "old": "I just can't believe in some\\nwonderful town on an island\\nthat people talk about.",
+   "new": "I can't believe in some\\nwonderful town on an island\\npeople talk about.",
+   "round": 1
+  },
+  "u_ab20f6b234b1": {
+   "old": "I see... You should take it.\\nIf you decide to, come get it\\nanytime.",
+   "new": "I see... You should take it.\\nIf you do, come get it\\nanytime.",
+   "round": 1
+  },
+  "u_56c3227ce9a8": {
+   "old": "So that rumored town was just\\nan illusion made by monsters.\\nMy friend... poor guy...",
+   "new": "So that rumored town was just\\nmonsters' illusion after all.\\nMy poor friend...",
+   "round": 2
+  },
+  "u_d830788fd33b": {
+   "old": "On the island in Ausland's bay,\\nthey say rare Purple Pearls\\ncan sometimes be found.",
+   "new": "In Ausland's bay, the island\\ncan yield rare Purple Pearls,\\nthey say.",
+   "round": 2
+  },
+  "u_53097e787281": {
+   "old": "On this continent there was\\na bad fellow called Ero.\\nBut there was a brave person.",
+   "new": "This continent had\\na bad fellow, Ero.\\nYet a brave person lived.",
+   "round": 2
+  },
+  "u_393b7a349781": {
+   "old": "Go east across the sea, on and on,\\nand there's Ausland, but they say\\nit's a continent of sheer cliffs.\\n{1E}\\nSo you can't land there,\\nbut my grandpa said you can\\nland at places like Ulba village.",
+   "new": "Go east over the sea, on and on,\\nand there's Ausland, they say,\\nbut it's a sheer-cliff continent.\\n{1E}\\nSo you can't land,\\nbut Grandpa said you can\\nland by Ulba village and such.",
+   "round": 2
+  },
+  "u_6d6b0da35837": {
+   "old": "Have you heard the story of a\\nwonderful town on an island\\nsomewhere in the sea?\\n{1E}I just can't believe it.\\nWith the whole world suffering\\nbecause of Gheel right now,\\n{1E}I can't think such a dreamlike\\nplace could exist.\\nI told my friend that too.\\n{1E}But my friend set out on a journey,\\nand that was the last I heard.\\nHey, you're traveling, aren't you?\\n{1E}Then I'll give you this Truth Orb.\\nIt's a treasure passed down in my\\nfamily for generations.\\nIt dispels illusions and reveals truth.\\n{1E}If that rumored town exists,\\nit should expose its true nature.\\nCome on, take the Truth Orb.",
+   "new": "Heard of a wondrous town on\\nan island somewhere at sea?\\n{1E}I can't trust it.\\nWith the whole world suffering\\nfrom Gheel now,\\n{1E}I doubt a dreamlike place\\nlike that exists.\\nI told my friend so.\\n{1E}But my friend went traveling,\\nand that's all I heard.\\nYou're traveling, right?\\n{1E}So take this Truth Orb.\\nIt's an heirloom passed on\\nin my family for generations.\\nIt dispels illusions and reveals truth.\\n{1E}If the rumored town exists,\\nit must expose its identity.\\nNow take the Truth Orb.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

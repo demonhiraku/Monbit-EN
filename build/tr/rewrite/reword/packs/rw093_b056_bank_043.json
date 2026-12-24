@@ -1,0 +1,114 @@
+{
+ "batch_id": "rw093_b056_bank_043",
+ "source_batch": "b056_bank_043",
+ "scene": "bank_043",
+ "names": "ユーアランド = Yourland; 邪帝ギール = Gheel; 大神官の剣 = Great Priest's Sword (short: PriestSW); 石像 = Stone Idol (short: Idol)",
+ "fingerprint": "a6856cea1ffd1794",
+ "rows": [
+  {
+   "unit_id": "u_b4ed1a3828f8",
+   "class": "dialogue",
+   "jp": "ありがとう{1A}ございました\\n{1A}今{1A}闇は去り{1A}世界に再び\\n{1A}光が{1A}あふれるでしょう{1B}\\n{1E}人々も{1A}勇気をとり戻し\\n{1A}村や町も{1A}復興できましょう\\n{1A}さあ{1A}外をご覧ください{1B}{1B}",
+   "jp_show": "ありがとう ございました\\n 今 闇は去り 世界に再び\\n 光が あふれるでしょう \\n{1E}人々も 勇気をとり戻し\\n 村や町も 復興できましょう\\n さあ 外をご覧ください",
+   "old_en": "Thank you so much. Now the darkness is gone, and light will fill the world again.\\n{1E}The people will regain their courage, and the villages and towns can be rebuilt. Now, look outside.",
+   "constraints": "max_slot=101;lines<=1",
+   "fit": {
+    "src": "101",
+    "enc_bytes": "116",
+    "overflow_bytes": "15",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "186",
+    "lines": "7",
+    "pages": "2",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=101;jp_lines=1"
+   }
+  },
+  {
+   "unit_id": "u_6ae15987b102",
+   "class": "markerless-plain",
+   "jp": "＠Ｍは\\n大神官の剣を{1A}天高くかざした{1B}\\n{1A}",
+   "jp_show": "@Mは\\n大神官の剣を 天高くかざした \\n",
+   "old_en": "@M raised the Great Priest's Sword high into the sky.",
+   "constraints": "max_slot=29",
+   "fit": {
+    "src": "29",
+    "enc_bytes": "36",
+    "overflow_bytes": "7",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "187",
+    "lines": "3",
+    "pages": "1",
+    "max_lines_page": "3",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=29"
+   }
+  },
+  {
+   "unit_id": "u_3efcba82117c",
+   "class": "markerless-plain",
+   "jp": "大神官の剣は{1A}守り神の石像から\\n聖なる力を{1A}吹きこまれた{1B}\\n{1A}",
+   "jp_show": "大神官の剣は 守り神の石像から\\n聖なる力を 吹きこまれた \\n",
+   "old_en": "The Great Priest's Sword was filled with sacred power from the guardian Stone Idol.",
+   "constraints": "max_slot=42",
+   "fit": {
+    "src": "42",
+    "enc_bytes": "54",
+    "overflow_bytes": "12",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "4",
+    "pages": "1",
+    "max_lines_page": "4",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=42"
+   }
+  },
+  {
+   "unit_id": "u_a235989fe476",
+   "class": "markerless-plain",
+   "jp": "今{1A}大神官の剣に\\n·15·つの石像の力を受け\\n神聖なる剣として{1A}生命を宿した",
+   "jp_show": "今 大神官の剣に\\n[15]つの石像の力を受け\\n神聖なる剣として 生命を宿した",
+   "old_en": "Now the Great Priest's Sword has received the power of the [15] Stone Idols and gained life as a sacred sword.",
+   "constraints": "max_slot=51",
+   "fit": {
+    "src": "51",
+    "enc_bytes": "71",
+    "overflow_bytes": "20",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "181",
+    "lines": "5",
+    "pages": "1",
+    "max_lines_page": "5",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=51"
+   }
+  },
+  {
+   "unit_id": "u_2e08edf7a978",
+   "class": "markerless-plain",
+   "jp": "大神官の剣は{1A}神の栄光に輝いた{1B}\\n{1A}\\n{1A}",
+   "jp_show": "大神官の剣は 神の栄光に輝いた \\n \\n",
+   "old_en": "The Great Priest's Sword shone with God's glory. \\n \\n",
+   "constraints": "max_slot=28",
+   "fit": {
+    "src": "28",
+    "enc_bytes": "32",
+    "overflow_bytes": "4",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "168",
+    "lines": "2",
+    "pages": "1",
+    "max_lines_page": "2",
+    "reloc_eligible": "False",
+    "constraint": "max_slot=28"
+   }
+  }
+ ]
+}

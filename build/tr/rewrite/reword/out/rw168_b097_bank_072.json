@@ -1,0 +1,47 @@
+{
+ "batch_id": "rw168_b097_bank_072",
+ "fingerprint": "5a0ab0eb5a6d492b",
+ "units": {
+  "u_edb09e89000c": {
+   "old": "@M, of course the Princess too,\\nas one of the Monbit, has\\nvarious powers.",
+   "new": "@M, the Princess too, as one of\\nthe Monbit, has various powers.",
+   "round": 1
+  },
+  "u_10def7976b93": {
+   "old": "But to this old granny's eyes,\\nshe's still just a child.\\nPlease, @M...",
+   "new": "But to this old granny, she's\\nstill just a child.\\nPlease, @M...",
+   "round": 1
+  },
+  "u_ca4145aa748b": {
+   "old": "The old granny spoke to them.",
+   "new": "The old woman called to them.",
+   "round": 2
+  },
+  "u_61eaf2bcd3a7": {
+   "old": "That power is precisely because\\nhe is a fine Great Priest...",
+   "new": "That power is what makes\\na fine Great Priest...",
+   "round": 2
+  },
+  "u_bd35279f4ec4": {
+   "old": "A dragon, too, will become a very\\nstrong and reliable friend.\\nDo not forget love.\\n{1E}With a loving heart, you can believe\\nin each other, courage fills you,\\nand your power shines forth.\\n{1E}And a heart of love is what will\\nstrike down an evil heart.\\nPlease, please, Gheel...",
+   "new": "A dragon, too, becomes a very\\nstrong, reliable friend.\\nDon't forget love.\\n{1E}With a loving heart, you trust\\neach other, courage swells,\\nand your power shines.\\n{1E}A heart of love is what will\\ncrush an evil heart.\\nPlease, please, Gheel...",
+   "round": 2
+  },
+  "u_f9bb7db21b9f": {
+   "old": "I'll say no more. Never forget a heart of love.\\nEncourage one another, help one another,\\nand journey on.",
+   "new": "I'll say no more. Keep love close,\\nencourage and help each other,\\ntravel on.",
+   "round": 2
+  },
+  "u_77f0ab1eaeee": {
+   "old": "Oh my, oh my, you're one of\\nthe Monbit people, aren't you?\\n{1E}My, the Princess is with you too.\\nThis old granny was so worried.\\nI feared Gheel's men had taken you...\\n{1E}Is that so? That Great Priest...\\nNow that you mention it, you look\\njust like him. Th-thank goodness...\\nboo hoo hoo...\\nPrincess @Q spoke to her.\\n{1E}Granny, I'm going on a journey.\\nIf it's @M, I'm sure he'll defeat\\nEvil Emperor Gheel.\\n{1E}I too am a princess of the Monbit.\\nTogether with @M, I'm sure we can\\nbring back peace.\\n{1E}Then I'll go inside and get my things\\nready for the journey.\\nPlease wait for me there.",
+   "new": "Oh my, you're a Monbit,\\naren't you?\\n{1E}My, the Princess is with you too.\\nThis old granny worried so.\\nI feared Gheel's men took you...\\n{1E}So that's the Great Priest...\\nNow you say so, you look\\njust like him. Th-thank goodness...\\nboo hoo...\\nPrincess @Q said to her.\\n{1E}Granny, I'll go on a journey.\\nWith @M, he'll surely defeat\\nEvil Emperor Gheel.\\n{1E}I'm a Monbit princess too.\\nWith @M, we can surely\\nbring back peace.\\n{1E}Then I'll go in and get ready\\nfor the journey.\\nPlease wait for me there.",
+   "round": 2
+  },
+  "u_53938e417996": {
+   "old": "Oh, how good that you returned safely.\\nNever forget a heart of love. Believe in\\none another, help one another, and journey on.",
+   "new": "Good, you're back safe!\\nAlways keep love, trust and aid\\neach other, and journey on.",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

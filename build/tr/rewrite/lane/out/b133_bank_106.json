@@ -1,0 +1,95 @@
+{
+ "batch_id": "b133_bank_106",
+ "ok": true,
+ "units": {
+  "u_d6e605e6a64e": {
+   "faithful": "From now on, I'll do a proper job of listening to what my mom and the others say.",
+   "final": "From now on, I'll listen to what my mom and the others say."
+  },
+  "u_8f0b6524f015": {
+   "faithful": "My mom and the others say it's dangerous, so I mustn't go outside. But I want to play outside, you know.",
+   "final": "Mom and the others say it's dangerous, so I can't go out. But I want to play outside!"
+  },
+  "u_3ed0256424d7": {
+   "faithful": "Thank you so much for saving the children. Now we can let them play outside without worry.",
+   "final": "Thank you for saving the children. Now they can play outside in peace."
+  },
+  "u_dcc0a83dbac6": {
+   "faithful": "Oh no! I was keeping watch, and the children have gone again!",
+   "final": "Oh no! I was on watch, and the kids are gone again!"
+  },
+  "u_7b85a14c33e0": {
+   "faithful": "Lately, strange as it is, the children keep disappearing. I'm keeping watch like this, but...",
+   "final": "Lately, strange as it sounds, children keep vanishing. I'm keeping watch like this, but..."
+  },
+  "u_122ea0c30914": {
+   "faithful": "To think that a monster was living so close to the village... What a terrible thing!",
+   "final": "To think a monster lived so near the village... How awful!"
+  },
+  "u_0061bf7b22fd": {
+   "faithful": "A traveler in the village was saying something strange. I wonder if it has anything to do with the incident?",
+   "final": "A traveler in the village said something odd. Could it be related to this?"
+  },
+  "u_6d9467bb792e": {
+   "faithful": "This village is Utal Village. We are the Gifuru. We live in pumpkin houses.",
+   "final": "This is Utal Village. We are the Gifuru. We live in pumpkin houses."
+  },
+  "u_f3eb30db1661": {
+   "faithful": "This village is Utal Village. We are the Gifuru. We live in pumpkin houses.\\n{1E}Right now, a strange incident is happening in the village. Children are disappearing.",
+   "final": "This is Utal Village. We are the Gifuru. We live in pumpkin houses.\\n{1E}Right now, something strange is happening here. Children are disappearing."
+  },
+  "u_03551a420396": {
+   "faithful": "Please, I'm worried about the children. Would you look into where they've gone? I beg of you.",
+   "final": "Please, I'm so worried about the children. Will you find where they went? I beg you."
+  },
+  "u_1ba9cb939492": {
+   "faithful": "The children of the village will surely never forget, even when they grow up, that you saved them.",
+   "final": "The village children will never forget, even grown up, that you saved them."
+  },
+  "u_2c2d97ec8def": {
+   "faithful": "These are all the children who disappeared... Oh, thank goodness, thank goodness. Now, hurry inside.",
+   "final": "These are all the missing children... Oh, thank goodness! Now hurry inside."
+  },
+  "u_b23be5747129": {
+   "faithful": "A monster called Algoll... So that was it. How can I ever thank you enough...\\n{1E}Yes, please take this. It is the treasure handed down in our village, Revival Sand. And...\\n{1E}That dreadful @[11], I will take responsibility and keep it safe for you.",
+   "final": "A monster called Algoll... So that was it. How can I ever thank you...\\n{1E}Yes, take this. It's our village treasure, Revival Sand. And...\\n{1E}That dreadful @[11], I'll take responsibility and hold it for you."
+  },
+  "u_f9e84e40e3c7": {
+   "faithful": "@[10] handed over @[11].",
+   "final": "@[10] handed over @[11]."
+  },
+  "u_db2c50c2fc4b": {
+   "faithful": "@[10] took @[11] from @[12]'s tool bag and handed it over.",
+   "final": "@[10] took @[11] from @[12]'s tool bag and handed it over."
+  },
+  "u_e8f7e8aa7f0c": {
+   "faithful": "@[12] handed over @[11].",
+   "final": "@[12] handed over @[11]."
+  },
+  "u_5e6060ddfa6c": {
+   "faithful": "If one of your companions ever breathes their last, please use that Revival Sand. Thank you so much.",
+   "final": "If a companion ever falls, please use that Revival Sand. Thank you so much."
+  },
+  "u_ae4a878a2beb": {
+   "faithful": "I am the village elder. Have you heard about the incident from the villagers?",
+   "final": "I'm the village elder. Have the villagers told you about the incident?"
+  },
+  "u_8eacc9f06aac": {
+   "faithful": "It is a truly mysterious affair. From somewhere, the sound of a flute is heard...",
+   "final": "What a strange affair. From somewhere, a flute's sound comes..."
+  },
+  "u_26c323e8ff37": {
+   "faithful": "Then our heads went all fuzzy...",
+   "final": "Then our heads went all fuzzy..."
+  },
+  "u_d3e54c8e8e5b": {
+   "faithful": "We lose all sense of what's going on, and when we come to, the child is gone. Truly a bizarre thing...\\n{1E}Hm... Oh, this sound... That's it, this flute's sound! When you hear it, your, your body...",
+   "final": "We lose all sense of things, and when we come to, the child is gone. Truly bizarre...\\n{1E}Hm... Oh, this sound... That's it, this flute! When you hear it, your, your body..."
+  },
+  "u_c6e9957e5f9a": {
+   "faithful": "A mysterious flute sound came drifting in. For some reason, @[10] and the others could no longer move.",
+   "final": "A mysterious flute sound came drifting in. For some reason, @[10] and the others could no longer move."
+  }
+ },
+ "bad": {}
+}

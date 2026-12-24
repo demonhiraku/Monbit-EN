@@ -1,0 +1,22 @@
+{
+ "batch_id": "rw117_b070_bank_054",
+ "fingerprint": "5e17b1efc3295747",
+ "units": {
+  "u_1f334aeda54d": {
+   "old": "Oink, oink-oink!\\n No matter how many bridges you build,\\n I'll smash 'em to bits!",
+   "new": "Oink, oink!\\nKeep building bridges,\\nI'll smash 'em all!",
+   "round": 2
+  },
+  "u_fcd853b546b9": {
+   "old": "Oink-oink, what's this? That's...\\n a lizard or a frog or something.\\n You're hauling around some weird thing.",
+   "new": "Oink! What's that? A lizard\\n or frog? You've brought\\n an odd thing.",
+   "round": 2
+  },
+  "u_059facc77cbf": {
+   "old": "We all build a bridge,\\n and every time\\n the monster comes and breaks it.\\n{1E}All right, everyone,\\n don't give up! Let's build\\n the bridge for the village again!",
+   "new": "Each time we build a bridge,\\na monster comes to break it.\\n{1E}Come on, everyone, don't give up!\\nLet's rebuild it for the village!",
+   "round": 2
+  }
+ },
+ "unfit": {}
+}

@@ -1,0 +1,30 @@
+{
+ "batch_id": "rw006_b134_bank_106",
+ "source_batch": "b134_bank_106",
+ "scene": "bank_106",
+ "names": "カリアランド = Karialand; イムカ = Imuka; トーイ = Toi",
+ "fingerprint": "3407f241cafad5cd",
+ "rows": [
+  {
+   "unit_id": "u_01179aa881c6",
+   "class": "dialogue",
+   "jp": "おまえ様が{1A}うちの孫を\\n{1A}助けてくださったのじゃね\\n{1A}なんと{1A}勇気のある方じゃ{1B}",
+   "jp_show": "おまえ様が うちの孫を\\n 助けてくださったのじゃね\\n なんと 勇気のある方じゃ",
+   "old_en": "So you're the one who saved\\nmy grandchild.\\nWhat a brave person you are.",
+   "constraints": "max_slot=46;lines<=3",
+   "fit": {
+    "src": "46",
+    "enc_bytes": "48",
+    "overflow_bytes": "2",
+    "overflow_px": "0",
+    "overflow_lines": "0",
+    "px_max": "185",
+    "lines": "5",
+    "pages": "2",
+    "max_lines_page": "3",
+    "reloc_eligible": "True",
+    "constraint": "max_slot=46;jp_lines=3"
+   }
+  }
+ ]
+}
