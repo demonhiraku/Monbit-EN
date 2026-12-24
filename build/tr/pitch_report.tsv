@@ -1,0 +1,17 @@
+stream	index	at	ptr	arg	s3522	x_px	text	jp	width	room	span	verdict	arg_needed
+0x0A3215	0	0x0A3216	$90E6	6	3	12	       	[e182][f181]@[8140]	21	60	84	ok/last	3
+0x0A4510	0	0x0A4511	$A1FC	3	3	12	Fight	[90ed][82a4]	36	24	48	ok	4
+0x0A4510	1	0x0A4516	$A202	3	15	60	Mag	[8296]@	24	24	48	ok	3
+0x0A4510	2	0x0A451B	$A21B	3	27	108	Def 	[9668][8ce4]	26	24	48	ok/last	4
+0x0A4515	0	0x0A4516	$A202	3	3	12	Mag	[8296]@	24	24	48	ok	3
+0x0A4515	1	0x0A451B	$A21B	3	15	60	Def 	[9668][8ce4]	26	24	48	ok/last	4
+0x0A451A	0	0x0A451B	$A21B	3	3	12	Def 	[9668][8ce4]	26	24	48	ok/last	4
+0x0A4532	0	0x0A4533	$A212	4	3	12	Shadow  	[8965][82cc][90ed][8e6d]	54	36	60	tight/last	6
+0x0A4572	0	0x0A4573	$A206	3	3	12	Flee  	[93a6][82b0][82e9]	35	24	48	ok/last	4
+0x0B6AAB	0	0x0B6AAC	$D93E	6	3	12	6[e3]	6[e3]	20	60	84	ok/last	3
+0x0B6AB7	0	0x0B6AB8	$D949	6	3	12	[15]	[15]	12	60	84	ok/last	2
+0x15265F	0	0x152660	$7FC8	50	3	12	[f0ff]	[f0ff]	12	588	612	ok/last	2
+0x15CA77	0	0x15CA78	$A241	3	3	12	[fe91]cd[e6]	[fe91]cd[e6]	40	24	48	tight/last	5
+0xC5806C	0	0xC5806D	$A21C	4	3	12	ef 	h[8ce4]	18	36	60	ok/last	3
+0xC580AC	0	0xC580AD	$A210	3	3	12	m	[ef]	8	24	48	ok/last	2
+0x21B3001	0	0x21B3002	$185A	130	3	12	[8b5e][10]+[d8a1]xr+[c389]F[1c][833e][a272]	[8b5e][10]+[d8a1]xr+[c389]F[1c][833e][a272]	122	1548	1572	ok/last	12

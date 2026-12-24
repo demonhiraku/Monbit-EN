@@ -1,0 +1,10 @@
+# Observed pump draws — state, bank, CPU pointer, note.
+# Every line is a measurement already recorded in build/tr/ (qa_states_s26.md, the
+# session-26 handoff, or the report named in the note). The tool does not guess a
+# bank: a paused state's MPR is whatever the last swap left.
+state	bank	ptr	note
+build/scratch/qa_s26_junk_msg.ggs	0x85	$B176	chest box 4, JP — qa_states_s26.md: "source bank $85, physical 0x10B176"
+build/scratch/qa_s26_chest_egg.ggs	0x85	$B0FF	chest box 1, EN — qa_states_s26.md
+build/scratch/qa_s26_chest_egg2.ggs	0x85	$B12E	chest later box, EN — qa_states_s26.md
+build/scratch/qa_s26_dmg_bad.ggs	0x85	$B865	battle damage line — qa_states_s26.md: "pump $79/$7A = $B865 (bank $83)"
+build/scratch/qa_s26_battle_open.ggs	0x86	$CF99	battle opening (multi-draw) — qa_states_s26.md: "physical 0x10CF99"

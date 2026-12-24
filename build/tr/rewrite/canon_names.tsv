@@ -1,0 +1,635 @@
+entity_id	kind	jp_forms	en	short_en	meaning	role_note	surfaces	budget	source	legacy_variants	forbidden_variants	units	mentions	status	note
+place.alma	place	アルマ	Alma		Alma	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Alma	Aruma	10	26	frozen	frozen place name / tile glyph canon
+place.arji	place	アルジ	Arji		Arji	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Arji	Alji	2	3	frozen	frozen place name / tile glyph canon
+place.banir	place	バニール	Banir		Banir	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Banir,Baneer,Banier	Baneer|Banier|Vanir	18	30	frozen	frozen place name / tile glyph canon
+place.beran	place	ベラン	Beran		Beran	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Beran,Belan,Bellan	Belan|Bellan	7	24	frozen	frozen place name / tile glyph canon
+place.bimaal	place	ビマール	Bimaal		Bimaal	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Bimaal	Bimar|Bimarl	5	7	frozen	frozen place name / tile glyph canon
+place.dale	place	デール	Dale		Dale	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Dale	Dael|Dell	3	10	frozen	frozen place name / tile glyph canon
+place.doyle	place	ドイル	Doyle		Doyle	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Doyle,Doil	Doil	11	15	frozen	frozen place name / tile glyph canon
+place.eden	place	エーデン	Eden		Eden	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Eden	Edan|Eaden	18	22	frozen	frozen place name / tile glyph canon
+place.elpa	place	エルパ	Elpa		Elpa	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Elpa	Erpa	6	23	frozen	frozen place name / tile glyph canon
+place.gasta	place	ガスタ	Gasta		Gasta	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Gasta	Gaster|Gasuta|Kasta|Casta	6	7	frozen	frozen place name / tile glyph canon
+place.golan	place	ゴラン	Golan		Golan	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Golan	Gollan	4	5	frozen	frozen place name / tile glyph canon
+place.kabachi	place	カバチ	Kabachi		Kabachi	place name	banner;dialogue	banner:7 cells	tile_labels_canon.tsv (frozen)	Kabachi	Kabati|Kavachi|Obachi	6	7	frozen	seven-cell long name; NAME-1 widened 0x50 descriptor
+place.kabaro	place	カバロ	Kabaro		Kabaro	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Kabaro	Kavaro|Kabarou|Obalo|Obarlo|Obaro	7	11	frozen	frozen place name / tile glyph canon
+place.kaple	place	カプル	Kaple		Kaple	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Kaple	Caple|Kapuru|Kuple|Wopuru|Popul|Opul	4	4	frozen	frozen place name / tile glyph canon
+place.linton	place	リントン	Linton		Linton	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Linton	Lynton	7	27	frozen	frozen place name / tile glyph canon
+place.maranze	place	マランゼ	Maranze		Maranze	place name	banner;dialogue	banner:7 cells	tile_labels_canon.tsv (frozen)	Maranze,Malanze,Malanse	Malanze|Malanse	9	15	frozen	seven-cell long name; NAME-1 widened 0x50 descriptor
+place.marl	place	マール	Marl		Marl	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Marl	Mahrl|Mall	5	6	frozen	frozen place name / tile glyph canon
+place.mokkoro	place	モッコロ	Mokkoro		Mokkoro	place name	banner;dialogue	banner:7 cells	tile_labels_canon.tsv (frozen)	Mokkoro	Mokoro|Moccoro|Mockolo|Mokkor|Mokoko	11	15	frozen	seven-cell long name; NAME-1 widened 0x50 descriptor
+place.musk	place	ムスク	Musk		Musk	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Musk	Musc|Musku	4	4	frozen	frozen place name / tile glyph canon
+place.noor	place	ノール	Noor		Noor	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Noor		4	5	frozen	frozen place name / tile glyph canon
+place.norton	place	ノートン	Norton		Norton	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Norton	Norten	3	6	frozen	frozen place name / tile glyph canon
+place.oga	place	オーガ	Oga		Oga	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Oga	Auga|Ougar|Oka|Ooka	3	9	frozen	frozen place name / tile glyph canon
+place.penon	place	ペノン	Penon		Penon	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Penon	Pennon|Penonn	3	3	frozen	frozen place name / tile glyph canon
+place.porossa	place	ポロッサ	Porossa		Porossa	place name	banner;dialogue	banner:7 cells	tile_labels_canon.tsv (frozen)	Porossa	Porosa|Polossa	9	21	frozen	seven-cell long name; NAME-1 widened 0x50 descriptor
+place.randa	place	ランダ	Randa		Randa	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Randa	Landa	2	3	frozen	frozen place name / tile glyph canon
+place.reims	place	ランス	Reims		Reims	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Reims	Lance|Rance|Lans|Lanth|Rans|Lansa	10	22	frozen	frozen place name / tile glyph canon
+place.riska	place	リスカ	Riska		Riska	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Riska	Liska|Risuka|Lisso|Riso	5	6	frozen	frozen place name / tile glyph canon
+place.rolook	place	ロールック	Rolook		Rolook	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Rolook	Roruk|Roluk|Rollook|Loruk|Roruck|Rallock|Roluck|Rolock	12	29	frozen	frozen place name / tile glyph canon
+place.sania	place	サニア	Sania		Sania	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Sania	Sanya	4	5	frozen	frozen place name / tile glyph canon
+place.selina	place	セリナ	Selina		Selina	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Selina	Serina	3	3	frozen	frozen place name / tile glyph canon
+place.stoke	place	ストーク	Stoke		shrine in Sealand (ストークのほこら)	place	dialogue		JP scan (units.tsv) + legacy EN corpus	Stoke:3		4	10	approved-legacy	consistent legacy Stoke
+place.talia	place	タリア	Talia		Talia	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Talia	Taria|Thalia	3	7	frozen	frozen place name / tile glyph canon
+place.tara	place	ターラ	Tara		Tara	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Tara	Tarla|Tarah	13	20	frozen	frozen place name / tile glyph canon
+place.tark	place	タルク	Tark		Tark	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Tark	Taluk|Tarku|Talc|Taruk	4	4	frozen	frozen place name / tile glyph canon
+place.tokos	place	トコス	Tokos		Tokos	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Tokos,Tocos	Tocos	7	12	frozen	frozen place name / tile glyph canon
+place.tomus	place	トムス	Tomus		Tomus	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Tomus	Toms|Tomusu	10	10	frozen	frozen place name / tile glyph canon
+place.torpono	place	トルポノ	Torpono		Torpono	place name	banner;dialogue	banner:7 cells	tile_labels_canon.tsv (frozen)	Torpono	Toropono|Torpno|Trupono	7	13	frozen	seven-cell long name; NAME-1 widened 0x50 descriptor
+place.trek	place	トレーク	Trek		Trek	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Trek	Trake|Treat|Trekku|Torek	5	7	frozen	frozen place name / tile glyph canon
+place.tremo	place	トレモ	Tremo		Tremo	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Tremo	Turemo	6	16	frozen	frozen place name / tile glyph canon
+place.ulba	place	ウルバ	Ulba		Ulba	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Ulba	Uruba|Urba	4	7	frozen	frozen place name / tile glyph canon
+place.utal	place	ウタル	Utal		Utal	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Utal	Utaru	3	4	frozen	frozen place name / tile glyph canon
+place.yamp	place	ヤンプ	Yamp		Yamp	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Yamp	Yanpu|Yampf	2	2	frozen	frozen place name / tile glyph canon
+place.zelus	place	ゼルス	Zelus		Zelus	place name	banner;dialogue	banner:6 cells	tile_labels_canon.tsv (frozen)	Zelus	Zels|Zerusu|Zelth	2	2	frozen	frozen place name / tile glyph canon
+country.amerirand	country	アメリランド	Amerirand		Amerirand	country name	place-field;dialogue	field:6 cells	tile_labels_canon.tsv (frozen)	Amerirand	Ameriland	23	59	frozen	six-cell place-name field frozen name
+country.ausland	country	オースランド	Ausland		Ausland	country name	place-field;dialogue	field:6 cells	tile_labels_canon.tsv (frozen)	Ausland	Austland|Ousland|Othland|Oosland|Oasland|Oathland|Amerirand	24	77	frozen	six-cell place-name field frozen name
+country.fuyuu	country	フユウ	Fuyuu		Fuyuu	country name	place-field;dialogue	field:6 cells	tile_labels_canon.tsv (frozen)	Fuyuu		0	0	frozen	six-cell place-name field frozen name
+country.karialand	country	カリアランド	Karialand		Karialand	country name	place-field;dialogue	field:6 cells	tile_labels_canon.tsv (frozen)	Karialand	Orialand|Olialand|Oria Land|Folialand|Oreland|Amerirand	33	64	frozen	six-cell place-name field frozen name
+country.sealand	country	シーアランド	Sealand		Sealand	country name	place-field;dialogue	field:6 cells	tile_labels_canon.tsv (frozen)	Sealand,Seerland	Seerland|Amerirand|Karialand|Youaland|Yourland|Seaerland|Shealand|Sheerland|Shea Land|Sea Land	23	40	frozen	six-cell place-name field frozen name
+country.yourland	country	ユーアランド	Yourland		Yourland	country name	place-field;dialogue	field:6 cells	tile_labels_canon.tsv (frozen)	Yourland,Youaland,Yuarand,Yurland	Youaland|Yuarand|Yurland|Amerirand|Ameriland|Karialand|Sealand|Seerland|Yuarland|Yua Land	18	37	frozen	six-cell place-name field frozen name
+person.amy	person	エミー	Amy		bunny-girl dancer	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Amy		3	3	approved-legacy	consistent legacy Amy (3 units)
+person.azes	person	アゼス	Azes		Azes, attendant of the Great Priest	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Azes		16	23	approved-legacy	consistent legacy Azes (13 tokens / 16 units)
+person.baschi	person	バスチ	Baschi		Baschi	person	dialogue		name_normalize.NAMES	Baschi	Basti|Bastee|Basuchi	18	45	approved-legacy	
+person.bun	person	ブン	Bun		scholar of Kaple researching medicine	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Bun		7	13	approved-legacy	consistent legacy Bun (6 tokens / 7 units)
+person.daokan	person	ダオカン	Daokan		Daokan	person	dialogue		name_normalize.NAMES	Daokan	Daoon	5	9	approved-legacy	
+person.ena	person	エナ	Ena		Baschi's descendant, sister of Nakka and Haara	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Ena		12	26	approved-legacy	consistent legacy Ena (9 tokens / 12 units)
+person.haara	person	ハーラ	Haara		Baschi's younger brother (bowmaking line)	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Haara		3	9	approved-legacy	consistent legacy Haara
+person.hanakashi	person	ハナカシ	Hanakashi		Hanakashi	person	dialogue		name_normalize.NAMES	Hanakashi	Hanaoshi|Hanashi	5	8	approved-legacy	
+person.imuka	person	イムカ	Imuka		village child	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Imuka		1	1	approved-legacy	legacy Imuka (1 unit)
+person.jinta	person	ジンタ	Jinta		blacksmith	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Jinta		6	21	approved-legacy	consistent legacy Jinta (6 units)
+person.kanoji	person	カノジ	Kanoji		Kanoji	person	dialogue		name_normalize.NAMES	Kanoji	Onoji|Onozi	5	9	approved-legacy	
+person.kayabashi	person	カヤバシー	Kayabashi		Kayabashi	person	dialogue		name_normalize.NAMES	Kayabashi	Oyabashi|Oyabashy	3	10	approved-legacy	
+person.kikuji	person	キクージ	Kikuji		Kikuji	person	dialogue		name_normalize.NAMES	Kikuji	Gakuji|Gakuuji	4	5	approved-legacy	
+person.naana	person	ナーナ	Naana		village girl across the valley	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Naana:3,Nana:3	Nana	7	12	approved-user	legacy floats between Naana and Nana (3/3); propose Naana (closer to ナーナ)
+person.nakka	person	ナッカ	Nakka		Nakka	person	dialogue		name_normalize.NAMES	Nakka	Naoo	3	9	approved-legacy	
+person.rock	person	石男のロック|岩男のロック|岩男ロック	Rock		the stone man (now rock man)	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Rock		6	30	approved-legacy	consistent legacy Rock (4 tokens / 9 units)
+person.seidon	person	セイドン	Seidon		giant sea creature (parent) that saved a village	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Seidon:16,Seidon's:5		25	49	approved-legacy	consistent legacy Seidon
+person.taury	person	タウリー	Taury		village chief of Mokkoro	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Taury:4,Tauri:1	Tauri	7	9	approved-user	legacy mostly Taury, one Tauri; propose Taury
+person.toby	person	トビー	Toby		alchemist of the Monbit	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Toby		16	95	approved-legacy	consistent legacy Toby (12 tokens / 16 units)
+person.toi	person	トーイ	Toi		village child	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Toi		1	1	approved-legacy	legacy Toi (1 unit)
+person.tomohon	person	トモホン	Tomohon		ronin, once beaten by Gheel; joins the party	person	dialogue		JP scan (units.tsv) + legacy EN corpus	Tomohon		6	86	approved-legacy	consistent legacy Tomohon (6 units)
+tribe.gifuru	tribe	ギフル族	Gifuru		the Gifuru tribe (Utal village, pumpkin houses)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Gifuru:1		2	3	approved-legacy	legacy Gifuru (single mention)
+tribe.kokko	tribe	コッコ族	Kokko		the Kokko tribe (beaked, Tark village)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Kokko		3	7	approved-legacy	consistent legacy Kokko
+tribe.kokuru	tribe	コクル族	Kokuru		the Kokuru tribe (Yamp village)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Kokuru		1	1	approved-legacy	legacy Kokuru (single mention)
+tribe.kolbok	tribe	コルボク族	Kolbok		the Kolbok tribe (Arji village)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Kolbok		1	1	approved-legacy	legacy Kolbok (single mention)
+tribe.konda	tribe	コンダ族	Konda		the Konda tribe (Penon village)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Conda:1,Konda:2	Conda	3	3	approved-user	legacy splits Conda / Konda; propose Konda
+tribe.kumara	tribe	クマラ族	Kumara		the Kumara tribe (Selina village)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Kuma:1,Kumara:1	Kuma	2	2	approved-user	legacy splits Kuma / Kumara; propose Kumara (full name)
+tribe.monbit	tribe	モンビット族|モンビット	Monbit		the Monbit tribe / people	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Monbit:178		214	408	approved-legacy	the user: Monbit is fine; tile label Monbit Seal
+tribe.nast	tribe	ナスト族	Nast		the Nast tribe (Beran village)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Nast		1	1	approved-legacy	legacy Nast (single mention)
+tribe.nos	tribe	ノス族	Nos		the Nos tribe (Elpa; clay snow huts)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Nos:4		4	6	approved-legacy	consistent legacy Nos
+tribe.poko	tribe	ポコ族	Poko		the Poko tribe (Kaple, Zelus; hole homes)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Poko		3	3	approved-legacy	consistent legacy Poko
+tribe.poppo	tribe	ポッポ族	Poppo		the Poppo tribe (tree homes)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Poppo		1	1	approved-legacy	legacy Poppo (single mention)
+tribe.rosil	tribe	ロシル族	Rosil		the Rosil tribe (Alma, Tomus)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Rosil		2	2	approved-legacy	consistent legacy Rosil
+tribe.talb	tribe	タルブ族	Talb		the Talb tribe (Riska, Mokkoro)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Tarubu:1,Talb:1,Tarbes:1	Tarubu|Tarbes	3	3	approved-user	legacy three ways (Tarubu/Talb/Tarbes); propose Talb
+tribe.toijin	tribe	トイジン族	Toijin		the Toijin tribe (Kabaro, Sania; 湯治 = hot-spring people?)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Toyjin:1,Toijin:1	Toyjin	2	2	approved-user	legacy splits Toyjin / Toijin; カバロ is the hot-spring village, so 湯治人 (spa-goers) is plausible: either Toijin or a meaning name such as Bathers
+tribe.tonte	tribe	トンテ族	Tonte		the Tonte tribe (Noor village)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Tonte		1	1	approved-legacy	legacy Tonte (single mention)
+tribe.tosk	tribe	トスク族|トスク	Tosk		the Tosk tribe	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Tosk:4		4	6	approved-legacy	consistent legacy Tosk
+tribe.trop	tribe	トロプ族	Trop		the Trop tribe (Talia village)	tribe	dialogue		JP scan (units.tsv) + legacy EN corpus	Trop		1	1	approved-legacy	legacy Trop (single mention)
+title.evil_emperor	title	邪帝	Evil Emperor		title of Gheel	title	dialogue		JP scan (units.tsv) + legacy EN corpus	Evil Emperor		1	2	approved-legacy	legacy everywhere; appears in 131 units
+title.evil_king	title	邪王	Evil King		title of the five evil kings	title	dialogue		JP scan (units.tsv) + legacy EN corpus	Evil King		31	45	approved-legacy	legacy everywhere; appears in 125 units
+title.great_priest	title	大神官	Great Priest		leader of the Monbit; the hero's father	title	dialogue		JP scan (units.tsv) + legacy EN corpus	Great Priest		108	219	approved-legacy	legacy everywhere; appears in 134 units
+creature.baby_dragon	creature	ベビードラゴン	Baby Dragon		first dragon form	creature	dialogue		JP scan (units.tsv) + legacy EN corpus	Baby Dragon		6	12	approved-legacy	legacy Baby Dragon
+creature.child_dragon	creature	チャイルドドラゴン	Child Dragon		second dragon form (Karia's mark)	creature	dialogue		JP scan (units.tsv) + legacy EN corpus	Child Dragon		4	4	approved-legacy	legacy Child Dragon
+creature.fire_dragon	creature	ファイヤードラゴン	Fire Dragon		dragon form (fire)	creature	dialogue		JP scan (units.tsv) + legacy EN corpus	Fire Dragon		4	4	approved-legacy	legacy Fire Dragon
+creature.sea_dragon	creature	シードラゴン	Sea Dragon		dragon form (sea)	creature	dialogue		JP scan (units.tsv) + legacy EN corpus	Sea Dragon		3	3	approved-legacy	legacy Sea Dragon
+creature.sky_dragon	creature	スカイドラゴン	Sky Dragon		final dragon form (Aus's seal)	creature	dialogue		JP scan (units.tsv) + legacy EN corpus	Sky Dragon		2	2	approved-legacy	legacy Sky Dragon
+item.angel_arrow	item	天使の矢	Angel Arrow	AngelAro	Angel Arrow	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.anti_evil_arrowhead	item	破邪の矢じり	Anti-Evil Arrowhead	BaneTip	Anti-Evil Arrowhead	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL	Anti-Evil Arrowhead	evil-banishing arrowhead|Evil-Banishing Arrowhead|evilbreaking arrowhead|Evilbreaking Arrowhead|Evil-Breaking Arrowhead|evil-breaking arrowhead	11	185	approved-legacy	full name from description
+item.aurora_mirror	item	オーロラの鏡	Aurora Mirror	Aurora	Aurora Mirror	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			12	179	approved-legacy	full name from description
+item.awakening_pollen	item	目覚めの花粉	Awakening Pollen	Pollen	Awakening Pollen	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.bane_cape	item	覇邪のマント	Bane Cape	Bane Cape	Bane Cape	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.big_vigor_moss	item	大元気のコケ	Big Vigor Moss	BigMoss	Big Vigor Moss	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	176	approved-legacy	full name from description
+item.boomerang	item	ブーメラン	Boomerang	Bmrng	Boomerang	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	161	approved-legacy	full name from description
+item.brave_helm	item	勇気の兜	Brave Helm	BraveH	Brave Helm	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.broken_kettle	item	壊れたヤカン	Broken Kettle	Kettle	Broken Kettle	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.burst_shroom	item	ハレツキノコ	Burst Shroom	BurstShroom	Burst Shroom	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	162	approved-legacy	full name from description
+item.call_rod	item	招きの杖	Call Rod	Call Rod	Call Rod	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.chakram	item	チャクラム	Chakram	Chakram	Chakram	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			2	158	approved-legacy	
+item.champion_s_iron_mask	item	覇者の鉄仮面	Champion's Iron Mask	LordsMk	Champion's Iron Mask	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.charm_earring	item	魅惑の耳飾り	Charm Earring	CharmEar	Charm Earring	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.copper_armor	item	銅の鎧	Copper Armor	CopML	Copper Armor	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.copper_shield	item	銅の盾	Copper Shield	CopSH	Copper Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	161	approved-legacy	full name from description
+item.copper_sword	item	銅の剣	Copper Sword	CopSW	Copper Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	161	approved-legacy	full name from description
+item.crescent_shield	item	三日月の盾	Crescent Shield	CrescentS	Crescent Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.crown_of_light	item	光の王冠	Crown of Light	SunCrown	Crown of Light	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.crushed_pot	item	つぶれた鍋	Crushed Pot	Crushed	Crushed Pot	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.crystal_crown	item	水晶の王冠	Crystal Crown	Ice Crown	Crystal Crown	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.crystal_knife	item	水晶のナイフ	Crystal Knife	Crystal	Crystal Knife	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	159	approved-legacy	full name from description
+item.danda_ring	item	ダンダの輪	Danda Ring	Danda	Danda Ring	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			4	175	approved-legacy	full name from description
+item.dark_armor	item	暗黒の鎧	Dark Armor	DarkML	Dark Armor	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.dewgrass	item	光のつゆ草	Dewgrass	Dewgrass	Dewgrass	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			9	173	approved-legacy	
+item.diamond	item	ダイヤ	Diamond	Diamnd	Diamond	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.dirk	item	短剣	Dirk	Dirk	Dirk	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			2	160	approved-legacy	
+item.dirty_dress	item	汚れたドレス	Dirty Dress	Dirty	Dirty Dress	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	161	approved-legacy	full name from description
+item.dirty_gem	item	汚れた宝石	Dirty Gem	DirtyGem	Dirty Gem	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.dirty_jar	item	汚れた壷	Dirty Jar	DirtyJar	Dirty Jar	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.dirty_rock	item	汚れた石	Dirty Rock	DirtRock	Dirty Rock	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.doctor_grass	item	ドクトリ草	Doctor Grass	Doctgrass	Doctor Grass	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	186	approved-legacy	full name from description
+item.dora_fruit	item	ドーラの実	Dora Fruit	DoraFruit	Dora Fruit	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			12	175	approved-legacy	full name from description
+item.dragon_claw	item	竜のツメ	Dragon Claw	DrgnClaw	Dragon Claw	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.dragon_egg	item	ドラゴンの卵	Dragon Egg	DragonEgg	Dragon Egg	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			8	164	approved-legacy	full name from description
+item.dragon_fang	item	竜のキバ	Dragon Fang	DrgnFang	Dragon Fang	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.dragon_nuts	item	ドラゴナッツ	Dragon Nuts	DragNuts	Dragon Nuts	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.dragon_scale	item	竜のウロコ	Dragon Scale	Scale	Dragon Scale	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.drashin_herb	item	ドラシンの草	Drashin Herb	Drashin	Drashin Herb	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			11	173	approved-legacy	full name from description
+item.dream_rod	item	幻夢の杖	Dream Rod	DreamRod	Dream Rod	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.evolution_moss	item	進化のコケ	Evolution Moss	EvoMoss	Evolution Moss	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			13	184	approved-legacy	full name from description
+item.falcon_boomerang	item	隼ブーメラン	Falcon Boomerang	Falcon	Falcon Boomerang	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	159	approved-legacy	full name from description
+item.falcon_cape	item	隼のマント	Falcon Cape	FalconCP	Falcon Cape	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.father_s_letter	item	父の手紙	Father's Letter	Dad Note	Father's Letter	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	158	approved-legacy	full name from description
+item.flower_necklace	item	花の首飾り	Flower Necklace	Flower	Flower Necklace	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.full_moon_shield	item	満月の盾	Full Moon Shield	FullMoon	Full Moon Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.fur_cape	item	毛皮のマント	Fur Cape	Fur Cape	Fur Cape	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			2	313	approved-legacy	
+item.glass	item	ガラス	Glass	Glass	Glass	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.gold_jar	item	金の壷	Gold Jar	GldJar	Gold Jar	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.golden_armor	item	黄金の鎧	Golden Armor	GoldML	Golden Armor	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.great_hammer	item	オオハンマー	Great Hammer	BigHamr	Great Hammer	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.great_priest_s_armor	item	大神官の鎧	Great Priest's Armor	PriestML	Great Priest's Armor	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.great_priest_s_cape	item	大神官マント	Great Priest's Cape	PrstCape	Great Priest's Cape	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.great_priest_s_helm	item	大神官の兜	Great Priest's Helm	PriestHL	Great Priest's Helm	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.great_priest_s_shield	item	大神官の盾	Great Priest's Shield	PriestSH	Great Priest's Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.great_priest_s_sword	item	大神官の剣	Great Priest's Sword	PriestSW	Great Priest's Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			23	212	approved-legacy	full name from description
+item.hammer	item	ハンマー	Hammer	Hammer	Hammer	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			3	160	approved-legacy	
+item.haze_cape	item	陽炎のマント	Haze Cape	Haze Cape	Haze Cape	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.heal_rod	item	回復の杖	Heal Rod	Heal Rod	Heal Rod	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.hero_s_armor	item	勇者の鎧	Hero's Armor	HeroML	Hero's Armor	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.hero_s_shield	item	勇者の盾	Hero's Shield	HeroSH	Hero's Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.hero_s_sword	item	勇者の剣	Hero's Sword	HeroSW	Hero's Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.holy_fire_lamp	item	神火のランプ	Holy Fire Lamp	Holy Lamp	Holy Fire Lamp	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			9	172	approved-legacy	full name from description
+item.holy_ore	item	聖なる原石	Holy Ore	Holy Ore	Holy Ore	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			7	170	approved-legacy	full name from description
+item.hoop_gem	item	フープの玉	Hoop Gem	Hoop Gem	Hoop Gem	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			6	165	approved-legacy	full name from description
+item.hoop_ring	item	フープの輪	Hoop Ring	Hoop Ring	Hoop Ring	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			6	171	approved-legacy	full name from description
+item.ice_bomber	item	アイスボンバ	Ice Bomber	IceBomb	Ice Bomber	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			6	166	approved-legacy	full name from description
+item.ice_tent	item	氷のテント	Ice Tent	Ice Tent	Ice Tent	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			6	164	approved-legacy	full name from description
+item.invincible_sword	item	無敵の剣	Invincible Sword	UnbeatSW	Invincible Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.iron_armor	item	鉄の鎧	Iron Armor	IronML	Iron Armor	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.iron_axe	item	鉄の斧	Iron Axe	IronAX	Iron Axe	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	161	approved-legacy	full name from description
+item.iron_bow	item	鉄の弓	Iron Bow	IronBW	Iron Bow	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	160	approved-legacy	full name from description
+item.iron_bowgun	item	鉄のボーガン	Iron Bowgun	Iron Xbow	Iron Bowgun	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	161	approved-legacy	full name from description
+item.iron_helmet	item	鉄の兜	Iron Helmet	IronHL	Iron Helmet	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.iron_mask	item	鉄仮面	Iron Mask	IronMk	Iron Mask	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.iron_shield	item	鉄の盾	Iron Shield	IronSH	Iron Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	160	approved-legacy	full name from description
+item.iron_sword	item	鉄の剣	Iron Sword	IronSW	Iron Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.jail_key	item	牢屋のカギ	Jail Key	Jail Key	Jail Key	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.jewel_sword	item	宝石の剣	Jewel Sword	JewelSW	Jewel Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.kyura_s_cape	item	キュラマント	Kyura's Cape	Kyura	Kyura's Cape	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.laughing_shield	item	笑いの盾	Laughing Shield	LaughSH	Laughing Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.leather_armor	item	皮の鎧	Leather Armor	HideML	Leather Armor	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	160	approved-legacy	full name from description
+item.leather_helm	item	皮の兜	Leather Helm	HideHL	Leather Helm	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	162	approved-legacy	full name from description
+item.leather_shield	item	皮の盾	Leather Shield	HideSH	Leather Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.leather_whip	item	皮のムチ	Leather Whip	HideWH	Leather Whip	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.legendary_sword	item	伝説の剣	Legendary Sword	LegendSW	Legendary Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.light_earring	item	光の耳飾り	Light Earring	LiteArr	Light Earring	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.light_robe	item	光のローブ	Light Robe	LiteRb	Light Robe	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.light_shield	item	光の盾	Light Shield	LiteSH	Light Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.light_staff	item	光の杖	Light Staff	LiteRD	Light Staff	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	162	approved-legacy	full name from description
+item.lotus_seed	item	ハス舟の種|蓮舟の種	Lotus Seed	LotusSd	Lotus Seed	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			4	159	approved-legacy	full name from description
+item.love_staff	item	愛の杖	Love Staff	LoveRD	Love Staff	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.lucky_orb	item	幸運の玉	Lucky Orb	LuckyOrb	Lucky Orb	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			4	158	approved-legacy	full name from description
+item.lure_powder	item	まねきの粉	Lure Powder	LurePwd	Lure Powder	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	162	approved-legacy	full name from description
+item.magic_dice	item	魔法のダイス	Magic Dice	Magic Dice	Magic Dice	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.magic_orb	item	魔法の玉	Magic Orb	MagicOrb	Magic Orb	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			6	9	approved-legacy	full name from description
+item.magic_robe	item	魔法のローブ	Magic Robe	MagicRb	Magic Robe	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.magnet_stone	item	磁力の石	Magnet Stone	Magnet	Magnet Stone	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			7	163	approved-legacy	full name from description
+item.magnifying_glass	item	虫めがね	Magnifying Glass	Magnify	Magnifying Glass	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.mahon_fruit	item	マホンの実	Mahon Fruit	Mahon	Mahon Fruit	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.megaro_shield	item	メガロの盾	Megaro Shield	MegaroSH	Megaro Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	160	approved-legacy	full name from description
+item.megaro_sword	item	メガロの剣	Megaro Sword	MegaroSW	Megaro Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.metal_bolt	item	金具	Metal Bolt	Bolt	Metal Bolt	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	162	approved-legacy	full name from description
+item.meteor_sword	item	流星の剣	Meteor Sword	MeteorSW	Meteor Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.meteor_whip	item	流星のムチ	Meteor Whip	M.Whip	Meteor Whip	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.milk	item	ミルク	Milk	Milk	Milk	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			22	184	approved-legacy	full name from description
+item.mirage_sword	item	幻の剣	Mirage Sword	Mirage	Mirage Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.mist_robe	item	霧のローブ	Mist Robe	Mist Robe	Mist Robe	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			5	166	approved-legacy	
+item.moon_veil	item	月のベール	Moon Veil	Moon Veil	Moon Veil	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			3	159	approved-legacy	
+item.moonlight_shield	item	月光の盾	Moonlight Shield	MoonSH	Moonlight Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.mud_figure	item	泥人形	Mud Figure	MudFig	Mud Figure	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			4	306	approved-legacy	full name from description
+item.napple_bomb	item	ナップル弾	Napple Bomb	Napple	Napple Bomb	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			5	238	approved-legacy	full name from description
+item.numb_powder	item	シビレの粉	Numb Powder	NumbPwd	Numb Powder	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	172	approved-legacy	full name from description
+item.odd_mask	item	変なお面	Odd Mask	Odd Mask	Odd Mask	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.old_umbrella	item	ぼろい傘	Old Umbrella	OldUmbrl	Old Umbrella	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.pacifier	item	おしゃぶり	Pacifier	Pacifier	Pacifier	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	159	approved-legacy	full name from description
+item.phantom_earring	item	幻想の耳飾り	Phantom Earring	Phantom	Phantom Earring	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.power_armor	item	剛力の鎧	Power Armor	PowerML	Power Armor	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.power_hammer	item	強力ハンマー	Power Hammer	PwrHamr	Power Hammer	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.pretty_dress	item	美しいドレス	Pretty Dress	Pretty	Pretty Dress	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			5	167	approved-legacy	full name from description
+item.princess_s_earring	item	王女の耳飾り	Princess's Earring	Earring	Princess's Earring	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.pupu	item	ププ	Pupu	Pupu	Pupu	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			21	188	approved-legacy	full name from description
+item.purple_pearl	item	ムラサキ真珠	Purple Pearl	PurPearl	Purple Pearl	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			11	166	approved-legacy	full name from description
+item.raiga_s_mask	item	ライガの仮面	Raiga's Mask	Raiga	Raiga's Mask	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.revival_idol	item	復活の像	Revival Idol	RevIdol	Revival Idol	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	232	approved-legacy	full name from description
+item.revival_sand	item	復活の星砂	Revival Sand	RevivSand	Revival Sand	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.royal_seal	item	王家の証	Royal Seal	RoySeal	Royal Seal	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			13	169	approved-legacy	full name from description
+item.ruin_medicine	item	遺跡の薬	Ruin Medicine	Ruin Med	Ruin Medicine	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.salaman_flute	item	サラマンの笛	Salaman Flute	Salaman	Salaman Flute	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	162	approved-legacy	full name from description
+item.scrap_of_paper	item	紙キレ	Scrap of Paper	Paper	Scrap of Paper	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.sea_horn	item	海神のツノ	Sea Horn	SeaHorn	Sea Horn	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			6	168	approved-legacy	full name from description
+item.shard_1	item	かけら１	Shard 1	Shard 1	Shard 1	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.shard_2	item	かけら２	Shard 2	Shard 2	Shard 2	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.shard_3	item	かけら３	Shard 3	Shard 3	Shard 3	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.shard_4	item	かけら４	Shard 4	Shard 4	Shard 4	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.shard_5	item	かけら５	Shard 5	Shard 5	Shard 5	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.shield_of_justice	item	正義の盾	Shield of Justice	JustSH	Shield of Justice	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.shining_shield	item	輝きの盾	Shining Shield	ShineSH	Shining Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.silk_robe	item	きぬのローブ	Silk Robe	Silk Robe	Silk Robe	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			2	158	approved-legacy	
+item.soft_powder	item	やわらか粉	Soft Powder	SoftPwd	Soft Powder	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			8	168	approved-legacy	full name from description
+item.spirit_water	item	精霊の水	Spirit Water	SpritWtr	Spirit Water	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			6	171	approved-legacy	full name from description
+item.star_hairpin	item	星の髪飾り	Star Hairpin	Star Pin	Star Hairpin	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.star_knife	item	星のナイフ	Star Knife	StarKnife	Star Knife	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	160	approved-legacy	full name from description
+item.star_shield	item	星の盾	Star Shield	StarSH	Star Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	159	approved-legacy	full name from description
+item.steel_armor	item	鋼鉄の鎧	Steel Armor	SteelML	Steel Armor	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.steel_axe	item	鋼鉄の斧	Steel Axe	SteelAX	Steel Axe	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	163	approved-legacy	full name from description
+item.steel_bowgun	item	鋼鉄ボーガン	Steel Bowgun	StlXbow	Steel Bowgun	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.steel_shield	item	鋼鉄の盾	Steel Shield	SteelSH	Steel Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.steel_sword	item	鋼鉄の剣	Steel Sword	SteelSW	Steel Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	162	approved-legacy	full name from description
+item.stone_axe	item	石の斧	Stone Axe	StneAX	Stone Axe	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	160	approved-legacy	full name from description
+item.stone_idol	item	石像	Stone Idol	Idol	Stone Idol	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			103	388	approved-legacy	full name from description
+item.sturdy_cloak	item	丈夫なマント	Sturdy Cloak	SCloak	Sturdy Cloak	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	159	approved-legacy	full name from description
+item.sturdy_clothes	item	丈夫な服	Sturdy Clothes	SClothes	Sturdy Clothes	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.sun_sword	item	太陽の剣	Sun Sword	SunSW	Sun Sword	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.super_vigor_moss	item	超元気のコケ	Super Vigor Moss	VigorMoss	Super Vigor Moss	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	165	approved-legacy	full name from description
+item.sword_of_holy_flame	item	聖炎の剣	Sword of Holy Flame	FlameSW	Sword of Holy Flame	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.thorn_whip	item	トゲのムチ	Thorn Whip	ThornWhip	Thorn Whip	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	159	approved-legacy	full name from description
+item.thunder_shield	item	雷鳴の盾	Thunder Shield	ThndrSH	Thunder Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.trapped_jar	item	捕われのツボ	Trapped Jar	Trapped	Trapped Jar	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			5	169	approved-legacy	full name from description
+item.traveler_s_clothes	item	旅人の服	Traveler's Clothes	Traveler	Traveler's Clothes	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.trip_cape	item	旅のマント	Trip Cape	Trip Cape	Trip Cape	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			2	158	approved-legacy	
+item.trip_hat	item	旅の帽子	Trip Hat	Trip Hat	Trip Hat	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			1	156	approved-legacy	
+item.trip_knife	item	旅のナイフ	Trip Knife	Trip Knife	Trip Knife	item	item-menu;dialogue	menu:table entry bytes	item_names_patch.NAMES			2	158	approved-legacy	
+item.truth_orb	item	真実の玉	Truth Orb	TrueOrb	Truth Orb	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			6	171	approved-legacy	full name from description
+item.venamas_shield	item	ベナマスの盾	Venamas Shield	Venamas	Venamas Shield	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.vigor_moss	item	元気のコケ	Vigor Moss	Vigor	Vigor Moss	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			6	173	approved-legacy	full name from description
+item.vine_rope	item	つるのロープ	Vine Rope	Vine Rope	Vine Rope	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	159	approved-legacy	full name from description
+item.warrior_s_cape	item	戦士のマント	Warrior's Cape	WarCape	Warrior's Cape	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.white_ribbon	item	白いリボン	White Ribbon	Ribbon	White Ribbon	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	158	approved-legacy	full name from description
+item.wind_chakram	item	風チャクラム	Wind Chakram	WindChk	Wind Chakram	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	157	approved-legacy	full name from description
+item.winged_dress	item	翼のドレス	Winged Dress	Wing	Winged Dress	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	159	approved-legacy	full name from description
+item.winning_ticket	item	当たり券	Winning Ticket	WinTix	Winning Ticket	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			4	161	approved-legacy	full name from description
+item.wisdom_helm	item	ちえの兜	Wisdom Helm	WisHL	Wisdom Helm	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			1	156	approved-legacy	full name from description
+item.wood_bowgun	item	木のボーガン	Wood Bowgun	Wood Xbow	Wood Bowgun	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			4	159	approved-legacy	full name from description
+item.wood_doll	item	木の人形	Wood Doll	WoodDoll	Wood Doll	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			3	305	approved-legacy	full name from description
+item.wooden_bow	item	木の弓	Wooden Bow	WoodBW	Wooden Bow	item	item-menu;desc-line1;dialogue	menu:table entry bytes	item_names_patch.NAMES + desc_names.FULL			2	160	approved-legacy	full name from description
+spell.ail	spell	エール	Ail	Ail	Ail	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 30
+spell.aizun	spell	アイズン	Aizun	Aizun	Aizun	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 66
+spell.arba	spell	アーバ	Arba	Arba	Arba	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 47
+spell.badite	spell	バドタイト	Badite	Badite	Badite	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 42
+spell.banbrt	spell	バンブリト	Banbrt	Banbrt	Banbrt	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 46
+spell.barima	spell	バリアーマ	Barima	Barima	Barima	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 35
+spell.danda	spell	ダンダ	Danda	Danda	Danda	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			2	157	approved-legacy	spell id 20
+spell.defazu	spell	デファズウ	Defazu	Defazu	Defazu	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 10
+spell.defmas	spell	デフマス	Defmas	Defmas	Defmas	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 39
+spell.defres	spell	デフレス	Defres	Defres	Defres	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 18
+spell.deltas	spell	デルタスカ	Deltas	Deltas	Deltas	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	312	approved-legacy	spell id 7, 22
+spell.desmor	spell	デスモロ	Desmor	Desmor	Desmor	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 37
+spell.detask	spell	デタスカ	Detaska	Detask	Detask	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv	Detaska,short:Detask	Detaso	5	165	approved-legacy	spell id 21; dialogue name Detaska, grid short form Detask (6 chars)
+spell.devolt	spell	デボルタ	Devolt	Devolt	Devolt	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 2
+spell.drazga	spell	ドラズーガ	Drazga	Drazga	Drazga	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			2	157	approved-legacy	spell id 58
+spell.elarba	spell	エルアーバ	Elarba	Elarba	Elarba	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 49
+spell.fazu	spell	ファズウ	Fazu	Fazu	Fazu	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 9
+spell.fazuga	spell	ファズウガ	Fazuga	Fazuga	Fazuga	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 11
+spell.fuarba	spell	フアーバ	Fuarba	Fuarba	Fuarba	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 48
+spell.fuzuma	spell	フズーマ	Fuzuma	Fuzuma	Fuzuma	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 36
+spell.gaibrn	spell	ガイバーン	Gaibrn	Gaibrn	Gaibrn	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 56
+spell.gernin	spell	ゲルニン	Gernin	Gernin	Gernin	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 38
+spell.gibma	spell	ギブマ	Gibma	Gibma	Gibma	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 31
+spell.hibrit	spell	ヒブリト	Hibrit	Hibrit	Hibrit	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 44
+spell.hoop	spell	フープ	Hoop	Hoop	Hoop	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			4	161	approved-legacy	spell id 8
+spell.iabrit	spell	イアブリト	Iabrit	Iabrit	Iabrit	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 45
+spell.ias	spell	イアス	Ias	Ias	Ias	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 4
+spell.inval	spell	インバル	Inval	Inval	Inval	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 17
+spell.jaspal	spell	ジャスパル	Jaspal	Jaspal	Jaspal	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 63
+spell.jazuga	spell	ジャズーガ	Jazuga	Jazuga	Jazuga	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 62
+spell.magbel	spell	マジベラ	Magbel	Magbel	Magbel	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 32
+spell.magian	spell	マジアン	Magian	Magian	Magian	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 27
+spell.magmag	spell	マグマグラ	Magmag	Magmag	Magmag	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 53
+spell.magpas	spell	マガパサ	Magpas	Magpas	Magpas	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 64
+spell.masura	spell	マスーラ	Masura	Masura	Masura	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			2	157	approved-legacy	spell id 60
+spell.mattak	spell	マタック	Mattak	Mattak	Mattak	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 33
+spell.melzod	spell	メルズード	Melzod	Melzod	Melzod	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			2	157	approved-legacy	spell id 43
+spell.mzonic	spell	マゾニック	Mzonic	Mzonic	Mzonic	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 50
+spell.pozuan	spell	ポズアン	Pozuan	Pozuan	Pozuan	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 28
+spell.pribel	spell	プリベイル	Pribel	Pribel	Pribel	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 14
+spell.prisma	spell	プリズマ	Prisma	Prisma	Prisma	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 65
+spell.raiber	spell	ライバー	Raiber	Raiber	Raiber	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 54
+spell.raibrn	spell	ライバーン	Raibrn	Raibrn	Raibrn	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 55
+spell.rebals	spell	リバルス	Rebals	Rebals	Rebals	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 26
+spell.rebarl	spell	リバール	Rebarl	Rebarl	Rebarl	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 25
+spell.reveil	spell	リベイル	Reveil	Reveil	Reveil	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 13
+spell.revoa	spell	レボア	Revoa	Revoa	Revoa	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 40
+spell.revoga	spell	レボアーガ	Revoga	Revoga	Revoga	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 41
+spell.shabon	spell	シャボーン	Shabon	Shabon	Shabon	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 34
+spell.simabu	spell	サイマブウ	Simabu	Simabu	Simabu	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			2	157	approved-legacy	spell id 52
+spell.skazen	spell	スカゼン	Skazen	Skazen	Skazen	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 23
+spell.sonic	spell	ソニック	Sonic	Sonic	Sonic	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 59
+spell.spakrn	spell	スパクロン	Spakrn	Spakrn	Spakrn	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 57
+spell.spal	spell	スパル	Spal	Spal	Spal	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 15
+spell.spals	spell	スパルス	Spals	Spals	Spals	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 16
+spell.spazan	spell	スパルザン	Spazan	Spazan	Spazan	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 19
+spell.stonga	spell	ストンガ	Stonga	Stonga	Stonga	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 67
+spell.suma	spell	スーマ	Suma	Suma	Suma	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 51
+spell.tarbel	spell	タリベラ	Tarbel	Tarbel	Tarbel	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 29
+spell.tas	spell	タス	Tas	Tas	Tas	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 5
+spell.taska	spell	タスカ	Taska	Taska	Taska	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 6
+spell.taszen	spell	タスカゼン	Taszen	Taszen	Taszen	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 24
+spell.tobara	spell	トバーラ	Tobara	Tobara	Tobara	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 61
+spell.veil	spell	ベイル	Veil	Veil	Veil	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 12
+spell.volgan	spell	デボルガン	Volgan	Volgan	Volgan	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 3
+spell.volta	spell	ボルタ	Volta	Volta	Volta	spell	spell-grid;dialogue;battle	grid:6 chars	spell_names.tsv			1	156	approved-legacy	spell id 1
+enemy.1_eye_zerin	enemy	一つ目ゼリン	1-Eye Zerin	1-Eye Zerin	1-Eye Zerin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.1_horn_rat	enemy	一角ネズミ	1-Horn Rat	1-Horn Rat	1-Horn Rat	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.2_eye_zerin	enemy	二つ目ゼリン	2-Eye Zerin	2-Eye Zerin	2-Eye Zerin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.3_eye_zerin	enemy	三つ目ゼリン	3-Eye Zerin	3-Eye Zerin	3-Eye Zerin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.aboon	enemy	アブーン	Aboon	Aboon	Aboon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.aigoal	enemy	アイゴール	Aigoal	Aigoal	Aigoal	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.aigome	enemy	アイゴーム	Aigome	Aigome	Aigome	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.algoll	enemy	アルゴール	Algoll	Algoll	Algoll	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			7	13	approved-legacy	src=canon
+enemy.ameba	enemy	アメバ	Ameba	Ameba	Ameba	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.angomic	enemy	アンゴミック	Angomic	Angomic	Angomic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.ant	enemy	アント	Ant	Ant	Ant	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.ant_boss	enemy	アントボス	Ant Boss	Ant Boss	Ant Boss	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.ape	enemy	雪男	Snowman	Snowman	Snowman	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			12	20	approved-user	src=fit:Snowman (the user kept Ape 2026-12-13)
+enemy.arlaji	enemy	アールラジ	Arlaji	Arlaji	Arlaji	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	9	approved-legacy	src=drafted
+enemy.armamic	enemy	アーマミック	Armamic	Armamic	Armamic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.aushilder	enemy	アウシルダー	Aushilder	Aushilder	Aushilder	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.awagani	enemy	アワガーニ	Awagani	Awagani	Awagani	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.baab	enemy	邪王バーブ|バーブ	Baab	Baab	Baab	enemy (邪王 of the evil kings)	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			28	57	approved-legacy	src=canon
+enemy.babymic	enemy	ベビーミック	Babymic	Babymic	Babymic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.bakuda	enemy	バクーダ	Bakuda	Bakuda	Bakuda	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			2	4	approved-legacy	src=drafted
+enemy.bakun	enemy	バクーン	Bakun	Bakun	Bakun	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			4	14	approved-legacy	src=canon
+enemy.bama	enemy	バーマ	Bama	Bama	Bama	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			10	15	approved-legacy	src=corpus
+enemy.banger	enemy	バンガー	Banger	Banger	Banger	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv	Banger	Banker|Bunker	4	5	approved-legacy	src=canon
+enemy.bat_fish	enemy	コウモリウオ	Bat Fish	Bat Fish	Bat Fish	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.batata	enemy	バタタ	Batata	Batata	Batata	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.bateren	enemy	バテーレン	Bateren	Bateren	Bateren	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.bateropro	enemy	バテロプロ	Bateropro	Bateropro	Bateropro	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.batziga	enemy	バットジーガ	Batziga	Batziga	Batziga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.bazak	enemy	バザック	Bazak	Bazak	Bazak	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.bdragon	enemy	オオドラゲ	Big Drage	Big Drage	Big Drage	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-user	src=s60 the user
+enemy.beast	enemy	ビースト	Beast	Beast	Beast	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.belamic	enemy	ベラミック	Belamic	Belamic	Belamic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.belarola	enemy	ベラローラ	Belarola	Belarola	Belarola	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.bell_fly	enemy	ベルバエ	Bell Fly	Bell Fly	Bell Fly	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.berkgome	enemy	ベルクゴーム	Berkgome	Berkgome	Berkgome	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.beron	enemy	ベベロン	Beberon	Beberon	Beberon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-user	src=fit:Beberon; name shortened to fit the record
+enemy.beron_2	enemy	ベロン	Beron	Beron	Beron	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.big_ameba	enemy	ビックアメバ	Big Ameba	Big Ameba	Big Ameba	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.bing	enemy	邪王ビング|ビング	Bing	Bing	Bing	enemy (邪王 of the evil kings)	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			28	49	approved-legacy	src=canon
+enemy.bistroida	enemy	ビストロイダ	Bistroida	Bistroida	Bistroida	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.blkdrg	enemy	邪黒竜	Black Dragon	Black Dragon	Black Dragon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			5	6	approved-user	src=s60 the user
+enemy.blockun	enemy	ブロックン	Blockun	Blockun	Blockun	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.boar	enemy	ツノシシ	Horn Boar	Horn Boar	Horn Boar	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-user	src=fit:Horn Boar; name shortened to fit the record
+enemy.bomic	enemy	ボミック	Bomic	Bomic	Bomic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.boode	enemy	ブーデ	Boode	Boode	Boode	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.boodelian	enemy	ブーデリアン	Boodelian	Boodelian	Boodelian	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.bookon	enemy	ブーコン	Bookon	Bookon	Bookon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.bow_kamasu	enemy	ユミカマス	Bow Kamasu	Bow Kamasu	Bow Kamasu	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	8	approved-legacy	src=drafted
+enemy.bowl	enemy	ボウル	Bowl	Bowl	Bowl	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.brakeel	enemy	ブラキール	Brakeel	Brakeel	Brakeel	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv	Brakeel	Buragirl|Bragirl|Bragal|Braga Girl|Bragall	14	25	approved-legacy	src=canon
+enemy.briar	enemy	イバラ	Briar	Briar	Briar	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.bronze_djinn	enemy	ブロンズ魔神	Bronze Djinn	Bronze Djinn	Bronze Djinn	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.bukabu	enemy	ブカブ	Bukabu	Bukabu	Bukabu	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.burnerhair	enemy	バーナーヘア	Burnerhair	Burnerhair	Burnerhair	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.buul	enemy	邪王ブール|ブール	Buul	Buul	Buul	enemy (邪王 of the evil kings)	enemy-table;battle;dialogue	record:table width	enemy_names.tsv	Buul:21,Boole:3	Boole	32	46	approved-legacy	src=canon
+enemy.caw_crow	enemy	鳴きカラス	Cawing Crow	Cawing Crow	Cawing Crow	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-user	src=fit:Cawing Crow (s59, 47 B record); name shortened to fit the record
+enemy.clauvon	enemy	クラウボン	Clauvon	Clauvon	Clauvon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	7	approved-legacy	src=drafted
+enemy.clay_imp	enemy	ドグウ魔	Clay Imp	Clay Imp	Clay Imp	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-user	src=s60 the user
+enemy.cloud	enemy	クラウド	Cloud	Cloud	Cloud	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.cobra_hand	enemy	コブラハンド	Cobra Hand	Cobra Hand	Cobra Hand	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.collabon	enemy	コラーボン	Collabon	Collabon	Collabon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.collag	enemy	コラーグ	Collag	Collag	Collag	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.combo	enemy	コンボ	Combo	Combo	Combo	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.cozmon	enemy	コズモン	Cozmon	Cozmon	Cozmon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.crow_mage	enemy	カラス魔道	Crow Mage	Crow Mage	Crow Mage	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.dakoda	enemy	ダコダ魔人	Dakoda Djinn	Dakoda Djinn	Dakoda Djinn	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-user	src=fit:Dakoda Djinn (s59, 59 B record); name shortened to fit the record
+enemy.dakos	enemy	ダコス魔人	Dakos Djinn	Dakos Djinn	Dakos Djinn	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-user	src=fit:Dakos Djinn (s59, kept parallel with Dakoda); name shortened to fit the record
+enemy.dam_mage	enemy	ダム魔道	Dam Mage	Dam Mage	Dam Mage	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.dark_knight	enemy	ダークナイト	Dark Knight	Dark Knight	Dark Knight	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.dem_mage	enemy	デム魔道	Dem Mage	Dem Mage	Dem Mage	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.demunga	enemy	デムンガ	Demunga	Demunga	Demunga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv	Demunga	Denka|Donka	5	5	approved-legacy	src=canon
+enemy.desarian	enemy	デザリアン	Desarian	Desarian	Desarian	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.dobyun	enemy	ドビューン	Dobyun	Dobyun	Dobyun	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.dodon	enemy	ドードン	Dodon	Dodon	Dodon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.dogu_djinn	enemy	ドグウ魔神	Dogu Djinn	Dogu Djinn	Dogu Djinn	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.domgome	enemy	ドムゴーム	Domgome	Domgome	Domgome	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.domoragome	enemy	ドモラゴーム	Domoragome	Domoragome	Domoragome	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.dondo	enemy	ドンド	Dondo	Dondo	Dondo	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.egg_boss	enemy	エッグボス	Egg Boss	Egg Boss	Egg Boss	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.eggman	enemy	エッグマン	Eggman	Eggman	Eggman	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			2	9	approved-legacy	src=drafted
+enemy.ero	enemy	邪王エロー|エロー	Ero	Ero	Ero	enemy (邪王 of the evil kings)	enemy-table;battle;dialogue	record:table width	enemy_names.tsv	Ero:28,Elow:4	Elow	41	67	approved-user	src=corpus
+enemy.eyedongo	enemy	目ドンゴ	Eye Dongo	Eye Dongo	Eye Dongo	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-user	src=s60 the user
+enemy.fang_bat	enemy	キバコウモリ	Fang Bat	Fang Bat	Fang Bat	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.fire_ant	enemy	火炎アント	Fire Ant	Fire Ant	Fire Ant	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.fire_shroom	enemy	火炎キノコ	Fire Shroom	Fire Shroom	Fire Shroom	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.fireon	enemy	ファイアン	Fireon	Fireon	Fireon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.fish_snail	enemy	ウオツムリ	Fish Snail	Fish Snail	Fish Snail	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.flabo	enemy	フラボー	Flabo	Flabo	Flabo	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.flybo	enemy	フライボー	Flybo	Flybo	Flybo	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.flykeel	enemy	フライキール	Flykeel	Flykeel	Flykeel	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.flymon	enemy	フライモン	Flymon	Flymon	Flymon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.footbalm	enemy	フットバーム	Footbalm	Footbalm	Footbalm	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.footwork	enemy	フットワーク	Footwork	Footwork	Footwork	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.freezehair	enemy	フリ−ズヘア	Freezehair	Freezehair	Freezehair	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.funba	enemy	フンバ	Funba	Funba	Funba	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.galdamic	enemy	ガルダミック	Galdamic	Galdamic	Galdamic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.galghost	enemy	ガルゴースト	Galghost	Galghost	Galghost	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.galghoul	enemy	ガルグール	Galghoul	Galghoul	Galghoul	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.galjaja	enemy	ガルジャジャ	Galjaja	Galjaja	Galjaja	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.galmic	enemy	ガルミック	Galmic	Galmic	Galmic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.ganikong	enemy	ガーニコング	Ganikong	Ganikong	Ganikong	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.garamic	enemy	ガラミック	Garamic	Garamic	Garamic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.gas_vine	enemy	ガスカズラ	Gas Vine	Gas Vine	Gas Vine	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.gegerogger	enemy	ゲゲロッガー	Gegerogger	Gegerogger	Gegerogger	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.gezelif	enemy	ゲーゼリフ	Gezelif	Gezelif	Gezelif	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.gheel	enemy	邪帝ギール|ギール	Gheel	Gheel	Gheel	enemy (邪帝 of the evil kings)	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			232	460	approved-legacy	src=canon
+enemy.ghostmic	enemy	ゴースミック	Ghostmic	Ghostmic	Ghostmic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.gigas	enemy	ギーガス	Gigas	Gigas	Gigas	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.gochin	enemy	ゴーチン	Gochin	Gochin	Gochin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.gogan	enemy	ゴーガン	Gogan	Gogan	Gogan	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.gokeel	enemy	ゴキール	Gokeel	Gokeel	Gokeel	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.golmon	enemy	ゴルモン	Golmon	Golmon	Golmon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	9	approved-legacy	src=drafted
+enemy.gomic	enemy	ゴーミック	Gomic	Gomic	Gomic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.gozamic	enemy	ゴーザミック	Gozamic	Gozamic	Gozamic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv	Gozamic,Gozzamic	Gozzamic|Gouzamick|Goza Mick	12	14	approved-legacy	src=canon
+enemy.gramic	enemy	グラミック	Gramic	Gramic	Gramic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.great_boar	enemy	オオツノシシ	Great Boar	Great Boar	Great Boar	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			3	4	approved-legacy	src=canon
+enemy.grigoal	enemy	グリゴール	Grigoal	Grigoal	Grigoal	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.gritack	enemy	グリタック	Gritack	Gritack	Gritack	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.grub	enemy	グラブ	Grub	Grub	Grub	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.gruflower	enemy	グルフラワー	Gruflower	Gruflower	Gruflower	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.gyada	enemy	ギャダ	Gyada	Gyada	Gyada	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			7	13	approved-legacy	src=canon
+enemy.hell_bat	enemy	ヘルコウモリ	Hell Bat	Hell Bat	Hell Bat	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.hell_beetle	enemy	ヘルビートル	Hell Beetle	Hell Beetle	Hell Beetle	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.hell_bowgun	enemy	ヘルボーガン	Hell Bowgun	Hell Bowgun	Hell Bowgun	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.hell_coffin	enemy	地獄のひつぎ	Hell Coffin	Hell Coffin	Hell Coffin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.hell_sword	enemy	ヘルソード	Hell Sword	Hell Sword	Hell Sword	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.hellmaster	enemy	ヘルマスター	Hellmaster	Hellmaster	Hellmaster	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.hellshilder	enemy	ヘルシルダー	Hellshilder	Hellshilder	Hellshilder	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.hoggoth	enemy	ホグゴース	Hoggoth	Hoggoth	Hoggoth	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.hoho	enemy	ホッホー	Hoho	Hoho	Hoho	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.honey	enemy	ハニハニ	Honey	Honey	Honey	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-user	src=s60 the user
+enemy.honimp	enemy	ハニ魔	Honey Imp	Honey Imp	Honey Imp	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-user	src=s60 the user
+enemy.horn_crab	enemy	ツノガーニ	Horn Crab	Horn Crab	Horn Crab	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.horn_rat	enemy	ツノネズミ	Horn Rat	Horn Rat	Horn Rat	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.ice_ameba	enemy	アイスアメバ	Ice Ameba	Ice Ameba	Ice Ameba	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.ice_bird	enemy	アイスバード	Ice Bird	Ice Bird	Ice Bird	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.ice_gome	enemy	アイスゴーム	Ice Gome	Ice Gome	Ice Gome	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.ice_skull	enemy	アイスドクロ	Ice Skull	Ice Skull	Ice Skull	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.icebak	enemy	アイスバク	Icebak	Icebak	Icebak	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			6	15	approved-legacy	src=canon
+enemy.iceron	enemy	アイスロン	Iceron	Iceron	Iceron	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	12	approved-legacy	src=drafted
+enemy.inshilder	enemy	インシルダー	Inshilder	Inshilder	Inshilder	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.iron_fin	enemy	テツギョ	Iron Fin	Iron Fin	Iron Fin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-user	src=s60 the user
+enemy.ironback	enemy	テツカメ	Iron Turtle	Iron Turtle	Iron Turtle	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-user	src=s60 the user
+enemy.isotacle	enemy	イソタクル	Isotacle	Isotacle	Isotacle	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.jaboode	enemy	ジャブーデ	Jaboode	Jaboode	Jaboode	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.jaja	enemy	ジャジャ	Jaja	Jaja	Jaja	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.jakabo	enemy	ジャカボ	Jakabo	Jakabo	Jakabo	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.jauny	enemy	ジャウニー	Jauny	Jauny	Jauny	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.jenimon	enemy	ジェニモン	Jenimon	Jenimon	Jenimon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.jeron	enemy	ジェロン	Jeron	Jeron	Jeron	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.jimin	enemy	ジーミン	Jimin	Jimin	Jimin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.jiran	enemy	ジーラン	Jiran	Jiran	Jiran	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.jog	enemy	ジョーグ	Jog	Jog	Jog	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.jura_mage	enemy	ジュラ魔道	Jura Mage	Jura Mage	Jura Mage	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.juramic	enemy	ジュラミック	Juramic	Juramic	Juramic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.kahmen	enemy	カーメン	Kahmen	Kahmen	Kahmen	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.kamacutter	enemy	カマカッター	Kama Cutter	Kama Cutter	Kama Cutter	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-user	src=fit:Scythecutter; name shortened to fit the record
+enemy.kamazagon	enemy	カマザーゴン	Kamazagon	Kamazagon	Kamazagon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.kasa	enemy	カサカサ	Kasakasa	Kasakasa	Kasakasa	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	8	approved-user	src=fit:Kasakasa; name shortened to fit the record
+enemy.kaugau	enemy	カウガウ	Kaugau	Kaugau	Kaugau	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			2	7	approved-legacy	src=drafted
+enemy.kibaboogon	enemy	キバブーゴン	Kibaboogon	Kibaboogon	Kibaboogon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.kibania	enemy	キバニア	Kibania	Kibania	Kibania	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.kibaroida	enemy	キバロイダ	Kibaroida	Kibaroida	Kibaroida	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.kill_bowgun	enemy	キルボーガン	Kill Bowgun	Kill Bowgun	Kill Bowgun	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.kill_sword	enemy	キルソード	Kill Sword	Kill Sword	Kill Sword	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.killer_zoga	enemy	キラーゾウガ	Killer Zoga	Killer Zoga	Killer Zoga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.killermic	enemy	キラーミック	Killermic	Killermic	Killermic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.kugutuba	enemy	クグツーバ	Kugutuba	Kugutuba	Kugutuba	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			6	15	approved-legacy	src=canon
+enemy.kurogoal	enemy	クロゴール	Kurogoal	Kurogoal	Kurogoal	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.kurumet	enemy	クルメット	Kurumet	Kurumet	Kurumet	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.kuwanigan	enemy	クワニガン	Kuwanigan	Kuwanigan	Kuwanigan	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.kuwanigas	enemy	クワニガス	Kuwanigas	Kuwanigas	Kuwanigas	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.leechpipe	enemy	ヒルパイプ	Leechpipe	Leechpipe	Leechpipe	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	7	approved-legacy	src=drafted
+enemy.mad_hopper	enemy	マッドホッパ	Mad Hopper	Mad Hopper	Mad Hopper	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.magamic	enemy	マーガミック	Magamic	Magamic	Magamic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.magas	enemy	マーガス	Magas	Magas	Magas	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.magburn	enemy	マグバーン	Magburn	Magburn	Magburn	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.magman	enemy	マグマーン	Magman	Magman	Magman	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.maguda	enemy	マグーダ	Maguda	Maguda	Maguda	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			6	7	approved-legacy	src=canon
+enemy.majiro	enemy	マジーロ	Majiro	Majiro	Majiro	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.mandrilla	enemy	マンドリラ	Mandrilla	Mandrilla	Mandrilla	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.mazelif	enemy	マーゼリフ	Mazelif	Mazelif	Mazelif	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.medanica	enemy	メダニカ	Medanica	Medanica	Medanica	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.mega_bird	enemy	メガバード	Mega Bird	Mega Bird	Mega Bird	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.mega_demunga	enemy	メガデムンガ	Mega Demunga	Mega Demunga	Mega Demunga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv	Mega Demunga	Mechadonka|Mekademonka	4	4	approved-legacy	src=canon
+enemy.mega_ice	enemy	メガアイス	Mega Ice	Mega Ice	Mega Ice	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.megatonhair	enemy	メガトンヘア	Megatonhair	Megatonhair	Megatonhair	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.mic_eye	enemy	ミックアイ	Mic Eye	Mic Eye	Mic Eye	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.mic_mage	enemy	ミック魔道	Mic Mage	Mic Mage	Mic Mage	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	8	approved-legacy	src=drafted
+enemy.mickle_eye	enemy	ミックルアイ	Mickle Eye	Mickle Eye	Mickle Eye	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.mimikong	enemy	ミミコング	Mimikong	Mimikong	Mimikong	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.minobe	enemy	ミノベエ	Minobe	Minobe	Minobe	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.mong	enemy	モング	Mong	Mong	Mong	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.mongo	enemy	モンゴー	Mongo	Mongo	Mongo	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.monton	enemy	モントン	Monton	Monton	Monton	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.moragome	enemy	モラゴーム	Moragome	Moragome	Moragome	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.mothergon	enemy	マザーゴン	Mothergon	Mothergon	Mothergon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.mud_mole	enemy	ドロモグラ	Mud Mole	Mud Mole	Mud Mole	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.mumiga	enemy	マミーガ	Mumiga	Mumiga	Mumiga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.musakanba	enemy	ムサカンバ	Musakanba	Musakanba	Musakanba	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.muscledoga	enemy	マッスルドガ	Muscledoga	Muscledoga	Muscledoga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.myuda	enemy	ミューダ	Myuda	Myuda	Myuda	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.myumong	enemy	ミューモング	Myumong	Myumong	Myumong	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.needrage	enemy	ニードラゲ	Needrage	Needrage	Needrage	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.neogogan	enemy	ネオゴーガン	Neogogan	Neogogan	Neogogan	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.nichirin	enemy	ニチリン	Nichirin	Nichirin	Nichirin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	18	approved-legacy	src=drafted
+enemy.nida	enemy	ニーダ	Nida	Nida	Nida	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.nodkin	enemy	イネムリキン	Nodkin	Nodkin	Nodkin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	15	approved-legacy	src=drafted
+enemy.nokojog	enemy	ノコジョーグ	Nokojog	Nokojog	Nokojog	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.numera	enemy	ヌーメラ	Numera	Numera	Numera	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.onada	enemy	オンアダ	Onada	Onada	Onada	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			26	120	approved-legacy	src=canon
+enemy.ozmon	enemy	オズモン	Ozmon	Ozmon	Ozmon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.paoballoon	enemy	パオバルーン	Paoballoon	Paoballoon	Paoballoon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	9	approved-legacy	src=drafted
+enemy.papuking	enemy	パプー王	King Papu	King Papu	King Papu	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	10	approved-user	src=s60 the user
+enemy.para_aboon	enemy	パラアブーン	Para Aboon	Para Aboon	Para Aboon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.para_liz	enemy	パラトカゲ	Para-Lizard	Para-Lizard	Para-Lizard	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-user	src=s60 the user
+enemy.paradakuda	enemy	パラダクーダ	Paradakuda	Paradakuda	Paradakuda	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.paraniga	enemy	パラニーガ	Paraniga	Paraniga	Paraniga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.parasmog	enemy	パラスモッグ	Parasmog	Parasmog	Parasmog	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.pepper	enemy	ピーマン	Pepperman	Pepperman	Pepperman	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-user	src=fit:Pepperman; name shortened to fit the record
+enemy.pineman	enemy	パインマン	Pineman	Pineman	Pineman	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.plush	enemy	プラッシュ	Plush	Plush	Plush	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.poterola	enemy	ポテローラ	Poterola	Poterola	Poterola	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.pressdon	enemy	プレスドン	Pressdon	Pressdon	Pressdon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	9	approved-legacy	src=drafted
+enemy.pterad	enemy	プテラード	Pterad	Pterad	Pterad	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			10	13	approved-legacy	src=canon
+enemy.puppeteer	enemy	あやつり師	Puppeteer	Puppeteer	Puppeteer	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted s59 (gate audit: shipped Japanese)
+enemy.pyun	enemy	ピューン	Pyun	Pyun	Pyun	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.quinant	enemy	クインアント	Quinant	Quinant	Quinant	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			4	4	approved-legacy	src=canon
+enemy.rago_djinn	enemy	ラゴー魔人	Rago Djinn	Rago Djinn	Rago Djinn	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.raibamic	enemy	ライバミック	Raibamic	Raibamic	Raibamic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.raigodon	enemy	ライゴードン	Raigodon	Raigodon	Raigodon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.raimos	enemy	ライモス	Raimos	Raimos	Raimos	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.redda	enemy	邪王レッダ|レッダ	Redda	Redda	Redda	enemy (邪王 of the evil kings)	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			31	49	approved-legacy	src=canon
+enemy.rhinos	enemy	ライノス	Rhinos	Rhinos	Rhinos	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.rockron	enemy	ロックロン	Rockron	Rockron	Rockron	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.rocky	enemy	岩ドクロ	Rock Skull	Rock Skull	Rock Skull	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-user	src=s60 the user
+enemy.roggarian	enemy	ロッガリアン	Roggarian	Roggarian	Roggarian	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.rogger	enemy	ロッガー	Rogger	Rogger	Rogger	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.ropros	enemy	ロプロース	Ropros	Ropros	Ropros	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.sabodevil	enemy	サボデビル	Sabodevil	Sabodevil	Sabodevil	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.saboteron	enemy	サボテロン	Saboteron	Saboteron	Saboteron	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.satan_bird	enemy	サタンバード	Satan Bird	Satan Bird	Satan Bird	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.satan_doga	enemy	サタンドーガ	Satan Doga	Satan Doga	Satan Doga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.satrimes	enemy	サトリメス	Satrimes	Satrimes	Satrimes	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			10	11	approved-legacy	src=canon
+enemy.scorpian	enemy	サソリアン	Sasorian	Sasorian	Sasorian	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=s86c dedupe (was Scorpian)
+enemy.scorpian_2	enemy	スコーピアン	Scorpian	Scorpian	Scorpian	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.sea_rogga	enemy	ウミロッガ	Sea Rogga	Sea Rogga	Sea Rogga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.sea_zerin	enemy	ウミゼリン	Sea Zerin	Sea Zerin	Sea Zerin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.seabosla	enemy	シーボスラ	Seabosla	Seabosla	Seabosla	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.seadagon	enemy	シーダゴン	Seadagon	Seadagon	Seadagon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	7	approved-legacy	src=drafted
+enemy.seaguys	enemy	シーガイズ	Seaguys	Seaguys	Seaguys	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.shadow	enemy	影の戦士	Shadow	Shadow	Shadow	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			14	253	approved-legacy	src=canon
+enemy.shadyguy	enemy	怪しい男	Shady Man	Shady Man	Shady Man	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			5	13	approved-user	src=s60 the user
+enemy.shakuto	enemy	シャクト	Shakuto	Shakuto	Shakuto	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.sheeba	enemy	シーバ	Sheeba	Sheeba	Sheeba	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv	Sheeba	Shiiba|Seeba	9	9	approved-legacy	src=canon
+enemy.sheeramic	enemy	シーラミック	Sheeramic	Sheeramic	Sheeramic	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			12	20	approved-legacy	src=canon
+enemy.sherberon	enemy	シャーベロン	Sherberon	Sherberon	Sherberon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	9	approved-legacy	src=drafted
+enemy.shilder	enemy	シルダー	Shilder	Shilder	Shilder	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.shimagani	enemy	シマガーニ	Shimagani	Shimagani	Shimagani	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.shimarogga	enemy	シマロッガ	Shimarogga	Shimarogga	Shimarogga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.shpiga	enemy	シュピーガ	Shpiga	Shpiga	Shpiga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.skaboo	enemy	スカブー	Skaboo	Skaboo	Skaboo	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.skullghoul	enemy	スカルグール	Skullghoul	Skullghoul	Skullghoul	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.smoke	enemy	スモーク	Smoke	Smoke	Smoke	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.snail	enemy	マイマイ	Snail	Snail	Snail	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted
+enemy.snega	enemy	スネ−ガ	Snega	Snega	Snega	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted s59 (missed: not in table)
+enemy.snessie	enemy	スネーシー	Snessie	Snessie	Snessie	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.snowball	enemy	スノーボール	Snowball	Snowball	Snowball	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.spameran	enemy	スパメラン	Spameran	Spameran	Spameran	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.spear_ant	enemy	ヤリアント	Spear Ant	Spear Ant	Spear Ant	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.spearzol	enemy	スピアゾル	Spearzol	Spearzol	Spearzol	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.spider	enemy	クモ魔道	Spider Mage	Spider Mage	Spider Mage	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			10	37	approved-user	src=fit:Spider Mage; name shortened to fit the record
+enemy.spiger	enemy	スパイガー	Spiger	Spiger	Spiger	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.spot_shroom	enemy	マダラキノコ	Spot Shroom	Spot Shroom	Spot Shroom	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.springer	enemy	スプリンガー	Springer	Springer	Springer	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	1	approved-legacy	src=drafted
+enemy.spy	enemy	スパイの男	Spy	Spy	Spy	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			3	4	approved-legacy	src=drafted
+enemy.star_hit	enemy	スターヒット	Star Hit	Star Hit	Star Hit	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.tore	enemy	トレトレ	Toretore	Toretore	Toretore	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-user	src=fit:Toretore; name shortened to fit the record
+enemy.totem	enemy	トーテム	Totem	Totem	Totem	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.trash	enemy	トラッシュ	Trash	Trash	Trash	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.tsububu	enemy	ツブブ	Tsububu	Tsububu	Tsububu	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	10	approved-legacy	src=drafted
+enemy.tusker	enemy	キバゾウ	Fang Tusk	Fang Tusk	Fang Tusk	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-user	src=fit:Fang Tusk; name shortened to fit the record
+enemy.uhoho	enemy	ウホホ	Uhoho	Uhoho	Uhoho	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			5	17	approved-legacy	src=drafted
+enemy.upapa	enemy	ウパパ	Upapa	Upapa	Upapa	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	5	approved-legacy	src=drafted
+enemy.uparupa	enemy	ウパルパ	Uparupa	Uparupa	Uparupa	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.urchin	enemy	イワウニ	Rock Urchin	Rock Urchin	Rock Urchin	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-user	src=fit:Rock Urchin; name shortened to fit the record
+enemy.volball	enemy	ボルボール	Volball	Volball	Volball	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.volbodon	enemy	ボルボードン	Volbodon	Volbodon	Volbodon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.volsmog	enemy	ボルスモッグ	Volsmog	Volsmog	Volsmog	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.wings	enemy	ハネハネ	Wings	Wings	Wings	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-user	src=s60 the user
+enemy.wrap_shroom	enemy	ラップキノコ	Wrap Shroom	Wrap Shroom	Wrap Shroom	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	2	approved-legacy	src=drafted
+enemy.yurem	enemy	ユーレム	Yurem	Yurem	Yurem	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	6	approved-legacy	src=drafted
+enemy.zagon	enemy	ザーゴン	Zagon	Zagon	Zagon	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	10	approved-legacy	src=drafted
+enemy.zeke_mage	enemy	ジーク魔道	Zeke Mage	Zeke Mage	Zeke Mage	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.zezeo	enemy	ゼゼォ	Zezeo	Zezeo	Zezeo	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	8	approved-legacy	src=drafted
+enemy.zoga	enemy	ゾウガ	Zoga	Zoga	Zoga	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	4	approved-legacy	src=drafted
+enemy.zolghoul	enemy	ゾルグール	Zolghoul	Zolghoul	Zolghoul	enemy	enemy-table;battle;dialogue	record:table width	enemy_names.tsv			1	3	approved-legacy	src=drafted

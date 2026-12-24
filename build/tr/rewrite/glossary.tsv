@@ -1,0 +1,172 @@
+key	kind	jp	en	scope	evidence	status
+menu_talk	ui-label	はなす	Talk	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+menu_esp	ui-label	ねんぱ	Psi	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+menu_magic	ui-label	まほう	Magic	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+menu_fly	ui-label	とぶ	Fly	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+menu_leave	ui-label	おりる	Leave	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+menu_items	ui-label	どうぐ	Items	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+menu_stats	ui-label	つよさ	Stats	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+menu_equip	ui-label	そうび	Equip	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+menu_mode	ui-label	モード	Mode	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+menu_seal	ui-label	モンビットの印	Monbit Seal	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+seal_look	ui-label	みる	See	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+item_use	ui-label	つかう	Use	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+store_deposit	ui-label	あずける	Store	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+money_gold	ui-label	おかね	Gold	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+item_use2	ui-label	つかう	Use	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+shop_buy	ui-label	ものをかう	Buy	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+shop_sell	ui-label	ものをうる	Sell	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+item_look	ui-label	ものをみる	Look	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+item_dispel	ui-label	のろい	Curse	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+item_grow	ui-label	そだつ	Grow	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+item_take	ui-label	とる	Take	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+item_items	ui-label		Item	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+item_give	ui-label	わたす	Give	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+item_drop	ui-label	すてる	Drop	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+stat_attack	ui-label		ATK	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+stat_defence	ui-label		DEF	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+stat_speed	ui-label		SPD	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_bite	ui-label		Bite	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+course1	ui-label		Crs1	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+course2	ui-label		Crs2	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+course3	ui-label		Crs3	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+course4	ui-label		Crs4	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+course5	ui-label		Crs5	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_kick	ui-label		Kick	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_lick	ui-label		Lick	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_fear	ui-label		Fear	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_multi3	ui-label		 3-Hit	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_multi2	ui-label		 2-Stage	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attr_guts	ui-label		Guts	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attr_luck	ui-label		Luck	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attr_love	ui-label		Love	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_horn	ui-label		Horn	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_claw	ui-label		Claw	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_punch	ui-label		Punch	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_guard	ui-label		Guard	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attr_valor	ui-label		Valor	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attr_sense	ui-label		Sense	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attr_wisdom	ui-label		Wisdom	menu-label-art	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+magic_revive	ui-label		Raise	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+class_shadow	ui-label		 SHADOW:	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_tail	ui-label		Tail	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+attack_multi3b	ui-label		 3-Stage	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+magic_charm	ui-label		Save	menu-label-ascii	build/tr/menu_labels.tsv/field-menu/save/shop composer block	frozen
+title_start	ui-label	ＳＴＡＲＴ	START	tile-label-title	build/labels_patch.py/title/menu	frozen
+title_continue	ui-label	ＣＯＮＴＩＮＵＥ	CONTINUE	tile-label-title	build/labels_patch.py/title/menu	frozen
+prompt_yesno	ui-label	はい　　　いいえ	YES        NO 	tile-label-title	build/labels_patch.py/confirmation prompt	frozen
+status_label_1	ui-label	ちえ:	WIS:	tile-label-status	build/status_labels_patch.py/status panel labels	frozen
+status_label_2	ui-label	せいめいか:	VIT:	tile-label-status	build/status_labels_patch.py/status panel labels	frozen
+status_label_3	ui-label	ちから:	STR:	tile-label-status	build/status_labels_patch.py/status panel labels	frozen
+status_label_4	ui-label	すばやさ:	SPD:	tile-label-status	build/status_labels_patch.py/status panel labels	frozen
+status_label_5	ui-label	こうげきか:	ATK:	tile-label-status	build/status_labels_patch.py/status panel labels	frozen
+status_label_6	ui-label	ぼうぎょか:	DEF:	tile-label-status	build/status_labels_patch.py/status panel labels	frozen
+status_label_7	ui-label	さいだいHP:	MAX HP:	tile-label-status	build/status_labels_patch.py/status panel labels	frozen
+status_label_8	ui-label	さいだいMP:	MAX MP:	tile-label-status	build/status_labels_patch.py/status panel labels	frozen
+status_level	ui-label	レベル	Lvl	tile-label-status	build/status_labels_patch.py/status panel level row	frozen
+term.psi	term	念波	Psi	recurring term	frozen label menu_esp; legacy 217 Psi / 4 psychic / 2 none	frozen
+term.charm	term	まじない	Charm	recurring term	legacy spell:294 / charm:3 / magic:1	approved-legacy
+term.exp	term	経験	EXP	recurring term	legacy exp:97 / xp:8; EXP is the genre standard	approved-legacy
+term.damage	term	ダメージ	damage	recurring term	legacy 98 rows, lowercase in sentence context	approved-legacy
+term.appeared	term	現れた	appeared	recurring term	legacy appear:76	approved-legacy
+term.stance	term	かまえ	stance	recurring term	legacy stance:33 / readies:1	approved-legacy
+term.strikes_first	term	先制攻撃	strikes first	recurring term	legacy 75 rows	approved-legacy
+term.used_magic	term	魔法を\n使った	used magic	recurring term	legacy used:76	approved-legacy
+term.physical_attack	term	物理攻撃	physical attack	recurring term	battle wording (verify against JP rows before Phase 3)	proposed
+term.level	term	レベル	Level	recurring term	common menu/level-up term	approved-legacy
+term.gold	term	ゴールド	Gold	recurring term	currency, legacy gold	approved-legacy
+term.hovercar	term	浮遊車	Hovercar	recurring term	legacy drift floating car / hovercar; propose Hovercar	approved-user
+term.spring_of_revival	term	復活の泉	Spring of Revival	recurring term	legacy Spring of Revival	approved-legacy
+term.aus_s_seal	term	オースの印	Aus's seal	recurring term	legacy drift Aus's mark / Aus's seal; propose seal	approved-user
+term.evil_ones	term	邪悪の者	evil ones	recurring term	legacy evil ones / the evil ones	approved-legacy
+tpl_001	template	@は\n@を\n手に入れた{1B}	@[10] obtained\n@[11]![1B]	battle/system message template	155/309 rows share the top shape	proposed
+tpl_002	template	@が\n@を\n@の道具袋に入れた{1B}	@[10] put\n@[11] into\n@[12]'s bag[1B]	battle/system message template	159/160 rows share the top shape	proposed
+tpl_003	template	@の{1A}攻撃{1B}	@[10]'s attack!	battle/system message template	75/150 rows share the top shape	proposed:tie
+tpl_004	template	@の\nNがきえた{1B}	@[10]'s barrier\ngone[1B]	battle/system message template	75/150 rows share the top shape	proposed:tie
+tpl_005	template	@は\nN毒を{1A}はいた{1B}	@[10] spat numb\nvenom[1B]	battle/system message template	75/150 rows share the top shape	proposed:tie
+tpl_006	template	{1E}何をみたいのかね？\n{1A}\n	What do you want?	battle/system message template	82/85 rows share the top shape	proposed
+tpl_007	template	{1E}ほかのも\n{1A}見てみるかい？\n	Want to see the others?	battle/system message template	49/84 rows share the top shape	proposed
+tpl_008	template	@は\n魔法を{1A}封じられている{1B}	@[10] has been\nsealed from magic[1B]	battle/system message template	75/76 rows share the top shape	proposed
+tpl_009	template	電光石火の一撃{1B}	Flash strike[1B]	battle/system message template	74/75 rows share the top shape	proposed
+tpl_010	template	@に\nふりかかっていた\n効力が消えた{1B}	Effect on @[11]\nfaded.[1B]	battle/system message template	71/75 rows share the top shape	proposed
+tpl_011	template	@は\n傷つき{1A}息たえた{1B}	@[11] died.[1B]	battle/system message template	74/75 rows share the top shape	proposed
+tpl_012	template	@達は\n戦いに{1A}勝った{1B}\n@Ｇを{1A}得た{1B}	@M's party won!\nGained @[11]G[1B]	battle/system message template	73/75 rows share the top shape	proposed
+tpl_013	template	攻撃力が@になった{1B}\n防御力が@になった{1B}	ATK is now @[11][1B]\nDEF is now @[12]	battle/system message template	41/75 rows share the top shape	proposed
+tpl_014	template	@は\n毒を{1A}はいた{1B}	@[10]\nspit venom[1B]	battle/system message template	74/75 rows share the top shape	proposed
+tpl_015	template	@は\n@を{1A}かばった{1B}	@D shielded\n@[11].	battle/system message template	55/75 rows share the top shape	proposed
+tpl_016	template	それは\nここでは{1A}使えない{1B}	Cannot use that here.[1B]	battle/system message template	72/74 rows share the top shape	proposed
+tpl_017	template	{1E}悪いけど@は\n{1A}買い取ることはできないね{1B}\n	Sorry, I can't buy\n@[10] from you.	battle/system message template	60/66 rows share the top shape	proposed
+tpl_018	template	{1E}ほかに\n{1A}買うものがあるかい？\n	Anything else to buy?	battle/system message template	50/66 rows share the top shape	proposed
+tpl_019	template	{1E}どれを売って\n{1A}くれるのかね？\n	Which will you sell?	battle/system message template	65/66 rows share the top shape	proposed
+tpl_020	template	{1E}ほかに何か\n{1A}売ってくれるかね？\n	Anything else\nyou'll sell me?	battle/system message template	65/66 rows share the top shape	proposed
+tpl_021	template	{1E}どうもありがとう{1B}\n{1A}\n	Thanks	battle/system message template	61/63 rows share the top shape	proposed
+tpl_022	template	{1E}うーん{1A}残念だけど\n{1A}しかたがないね\n	Too bad. Can't be helped.	battle/system message template	25/62 rows share the top shape	proposed:tie
+tpl_023	template	{1E}@なら{1A}買値は\n{1A}@Nだけどいいかね\n	@[10] costs\n@[11] gold. Is that okay?	battle/system message template	18/62 rows share the top shape	proposed:tie
+tpl_024	template	{1E}疲れは{1A}とれましたか？\n{1A}では{1A}元気に\n{1A}旅を{1A}続けてくださいね	Feeling rested now?\nThen travel on, and\ntake care!	battle/system message template	41/43 rows share the top shape	proposed
+tpl_025	template	{1E}いらっしゃい{1B}{1A}温泉宿屋です\n{1A}泊りは@N{1A}泊りますか？\n	Welcome! Hot spring inn.\n@[10] gold a night. Will you\nstay?	battle/system message template	19/42 rows share the top shape	proposed:tie
+tpl_026	template	{1E}では@N\n{1A}いただきます\n{1A}ごゆっくり{1A}どうぞ	Then @[10] gold,\nplease.\nRelax and enjoy.	battle/system message template	9/42 rows share the top shape	proposed:tie
+tpl_027	template	{1E}おお{1A}@どの\n{1A}ご無念で{1A}ございましたなぁ\n{1A}我がまじないにて{1A}復活なされ	Oh, Lord @M. What a\nshame. By my spell, be\nrevived.	battle/system message template	28/30 rows share the top shape	proposed
+tpl_028	template	{1E}復活させる人は\n{1A}いないようじゃの	There seems to be no one\nto revive.	battle/system message template	29/30 rows share the top shape	proposed
+tpl_029	template	{1E}まじないをすれば{1A}再び{1A}ここへ\n{1A}戻れましょう{1B}{1A}よいかな？\n	Cast the spell to return\nhere again.\nIs that fine?	battle/system message template	11/29 rows share the top shape	proposed:tie
+tpl_030	template	{1E}確かに{1A}Nのまじないは\n{1A}いたしましたぞ	Yes, the save spell has been\ncast.	battle/system message template	28/29 rows share the top shape	proposed
+tpl_031	template	{1E}うーむ{1A}Nのまじないが\n{1A}効きません	Hmm, save spell won't work.	battle/system message template	28/29 rows share the top shape	proposed
+tpl_032	template	{1E}@が{1A}Nを上げるには\n{1A}あと{1A}@の経験を\n{1A}積み重ねて{1A}ゆくことじゃ	To level up, @[10]{1A}\n{1A}must {1A}gain @[11] more XP\n{1A}to {1A}proceed.	battle/system message template	5/24 rows share the top shape	proposed:tie
+tpl_033	template	{1E}いらっしゃい{1B}\n{1A}うちは武器屋だよ\n{1A}どんな用事かね	Welcome! We sell weapons.\nWhat do you need?	battle/system message template	17/23 rows share the top shape	proposed
+tpl_034	template	{1E}いらっしゃい{1B}\n{1A}うちは防具屋だよ\n{1A}どんな用事かね	Welcome.\nThis is an armor shop.\nWhat do you need?	battle/system message template	18/22 rows share the top shape	proposed
+tpl_035	template	Nは\n戦いの{1A}かまえをとった{1B}	Quinant took\na battle stance.[1B]	battle/system message template	7/15 rows share the top shape	proposed:tie
+tpl_036	template	{1E}……{1A}……{1A}…\n{1A}\n{1A}\n誰も{1A}Nのことばは\nわからないようだ{1B}\n	...... ...... ...\nNo one seems\nto understand pig speech.	battle/system message template	10/11 rows share the top shape	proposed
+tpl_037	template	しかし{1A}@は\n持ち物がいっぱいで\n@を受けとる事ができない	But @[10]'s bag is\nfull, can't take\n@[11].[1B]	battle/system message template	7/10 rows share the top shape	proposed
+tpl_038	template	{1E}邪悪の炎は{1A}永遠なりー\n{1A}N{1B}{1A}N{1B}\n{1A}Nさまあ…·81·	Evil flame is eternal!\nWoorah! Woolalah!\nDear Gheel...	battle/system message template	6/8 rows share the top shape	proposed
+tpl_039	template	@は\n@Nの\nNを{1A}受けた{1B}	@M took\n@[11] damage[1B]	battle/system message template	2/6 rows share the top shape	proposed:tie
+tpl_040	template	@は\nNの印を\n手に入れた{1B}	@M got the Monbit\nmark.[1B]	battle/system message template	1/6 rows share the top shape	proposed:tie
+tpl_041	template	{1E}@が{1A}Nを上げるには\n{1A}あと{1A}@の経験値を\n{1A}積み重ねて{1A}ゆくことじゃ	@[10] needs @[11] more\nEXP to level up. Keep piling\nit on, that's the way.	battle/system message template	4/5 rows share the top shape	proposed
+tpl_042	template	Nの印	Yua's Seal	battle/system message template	2/5 rows share the top shape	proposed:tie
+tpl_043	template	銅の剣（どうのけん）\n装備すると{1A}攻撃力が\n·12··17·Nあがる	Copper Sword. Equip to\nraise +27 attack	battle/system message template	4/5 rows share the top shape	proposed
+tpl_044	template	今{1A}大神官の剣に\n·15·つの石像の力を受け\n神聖なる剣として{1A}生命を宿した{1B}	Now the Great Priest's\nsword holds the power of [15]\nstatues.	battle/system message template	4/5 rows share the top shape	proposed
+tpl_045	template	大神官の剣は{1A}神の栄光に輝いた{1B}\n{1A}\n{1A}	The sword shone\nwith divine glory.[1B]	battle/system message template	4/5 rows share the top shape	proposed
+tpl_046	template	{1E}では{1A}確かに{1A}あずかりました	Certainly. I have it.	battle/system message template	2/4 rows share the top shape	proposed:tie
+tpl_047	template	{1E}はい{1A}おおきに{1B}\n{1A}で{1A}何を洗ってさしあげまひょ？\n	Yes, thank you. So, what\nshall I wash for you?	battle/system message template	2/4 rows share the top shape	proposed:tie
+tpl_048	template	{1E}そうでっか\n{1A}ほな{1A}また用があったら\n{1A}来たってやあ	Is that so?\nThen come again if needed.	battle/system message template	2/4 rows share the top shape	proposed:tie
+tpl_049	template	皮の鎧（かわのよろい）\n装備すると{1A}防御力が\n·12··10·Nあがる	Leather Armor\nEquip to raise defense by\n[12][10].	battle/system message template	3/4 rows share the top shape	proposed
+tpl_050	template	石の斧（いしのおの）\n装備すると{1A}攻撃力が\n·11··18·Nあがる	Stone Axe\nEquip: Atk +[11][18]	battle/system message template	3/4 rows share the top shape	proposed
+tpl_051	template	@の傷が{1A}いえた{1B}\n@の体に\n力が{1A}みなぎった{1B}	@[11]'s wounds\nhealed[1B] @[11]\nfilled with power	battle/system message template	1/4 rows share the top shape	proposed:tie
+tpl_052	template	{1E}ならば{1A}覚悟はよいかな…\n{1A}いでよ{1B}{1A}我が分身\n{1A}影の戦士よっ{1B}	If so, are you ready... Come\nforth, my other self Shadow\nWarrior!	battle/system message template	1/3 rows share the top shape	proposed:tie
+tpl_053	template	{1E}そうでっか{1A}また利用したってや{1B}\n{1A}おおきに{1A}ありがとう{1B}\n	Is that so? Use us again.\nThank you very much.	battle/system message template	2/3 rows share the top shape	proposed
+tpl_054	template	{1E}北{1A}Nの村\n{1A}東{1A}Nの遺跡\n{1A}南{1A}高山のため通行不·89·	N: Maranze Village\nE: Monbit Ruins\nS: High mountains, no way	battle/system message template	2/3 rows share the top shape	proposed
+tpl_055	template	邪王Nは\n戦いの{1A}かまえをとった{1B}	Redda took a battle\nstance.[1B]	battle/system message template	2/3 rows share the top shape	proposed
+tpl_056	template	皮の盾（かわのたて）\n装備すると{1A}防御力が\n·19·Nあがる	Leather Shield\nEquip: Def +[19]	battle/system message template	2/3 rows share the top shape	proposed
+tpl_057	template	N（はんまー）\n装備すると{1A}攻撃力が\n·12··12·Nあがる	Hammer\nEquip: Atk +[12][12]	battle/system message template	2/3 rows share the top shape	proposed
+tpl_058	template	@は\n力が{1A}·11·つ上った{1B}	@M power +[11][1B]	battle/system message template	2/3 rows share the top shape	proposed
+tpl_059	template	@は\nすばやさが{1A}·11·つ上った{1B}	@M's speed rose by [11].[1B]	battle/system message template	1/3 rows share the top shape	proposed:tie
+tpl_060	template	鉄の弓（てつのゆみ）\n装備すると遠・近どちらの敵に\n対しても攻撃力が·13··16·Nあがる	Iron Bow\nEquip to boost Atk by\n[13][16] vs near or far foes.	battle/system message template	2/3 rows share the top shape	proposed
+tpl_061	template	鉄の兜（てつのかぶと）\n装備すると{1A}防御力が\n·11··12·Nあがる	Iron Helmet\nEquip to boost Def by\n[11][12] points.	battle/system message template	2/3 rows share the top shape	proposed
+tpl_062	template	@は\n息を吹きかえした{1B}	@M came to![1B]	battle/system message template	2/3 rows share the top shape	proposed
+tpl_063	template	@の{1A}ＭＰが回復した{1B}	@M's\nMP has recovered.[1B]	battle/system message template	1/3 rows share the top shape	proposed:tie
+tpl_064	template	{1E}なだれ注意{1B}\n{1A}大声を出すな{1B}\n{1A}{1A}{1A}−Nの村・村長·81·	Beware avalanches\ndon't shout\n-Elpa village/chief-	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_065	template	{1E}この町には{1A}世界で{1A}ただ一店\n{1A}あずかり屋さんが{1A}あるのよ	This town has the world's\nonly storage shop.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_066	template	{1E}旅のおじさんに{1A}聞いたんだけど\n{1A}しゃべる石が{1A}いるんだってね{1B}\n{1A}変なの	I asked a traveler. They\nsay a talking stone exists?\nWeird.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_067	template	{1E}お客さん\n{1A}お金がたりませんよ	Not enough money.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_068	template	{1E}お客さん{1A}そんなに\n{1A}お金がありませんよ	You don't have that much\nmoney.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_069	template	{1E}すいませんが{1A}蔵がいっぱいで\n{1A}あずかれません{1B}\n{1A}また{1A}ご利用ください	Sorry, the storehouse is\nfull. I can't hold it. Please\ncome again.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_070	template	{1E}お客さん{1A}お金がたりない\n{1A}ようですね	Customer, you lack\nenough money.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_071	template	{1E}では{1A}Nにお乗り下さい{1B}\n{1A}頼みましたぞ{1A}@どの	Please step on the tap. I'm\ncounting on you @M	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_072	template	{1E}洗い物は{1A}なんでも{1A}·11··10·N\n{1A}お客はん{1B}{1A}なんぞ洗いまっか？\n	Wash [11][10] gold, any\nitem. Customer,\nwant a wash?	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_073	template	{1E}おおきに{1B}{1A}ところで\n{1A}他に{1A}洗うもんは{1A}ありまっか？\n	By the way,\nis there anything else to\nwash?	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_074	template	{1E}@でっか？\n{1A}ほな{1A}急いで洗ってきますよって\n{1A}そこで{1A}待っとってや	@[11]-11-Big?\nI'll hurry up and wash it.\nWait there.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_075	template	{1E}あたしたちは\n{1A}N様のために{1A}戦うのよ{1B}\n{1A}あんたは{1A}帰さないわっ{1B}	We fight for Lord Gheel! You\nwon't leave!	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_076	template	{1E}けちなのである\n{1A}そうやって{1A}一生持ってれば\n{1A}いいのである{1A}ぷいっ	I'm stingy. Keep it your\nwhole life. That's fine. Pui!	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_077	template	{1E}@様が{1A}必ず\n{1A}邪帝Nを{1A}倒されると\n{1A}信じております	I believe @[10] will\ndefeat Evil Emperor Gheel.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_078	template	{1E}邪王Nが{1A}倒れたせいか\n{1A}邪悪の者どもも\n{1A}だいぶ{1A}おとなしくなったよう	Since Evil King Ero fell, the\nevil ones seem quieter.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_079	template	{1E}すいませんが{1A}蔵がいっぱいで\n{1A}あずかれません	Sorry, storage is\nfull. Can't hold it.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_080	template	{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね	Sell or discard something,\nthen come again.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_081	template	{1E}そうか{1A}残念だなぁ…\n{1A}また外にでも出て\n{1A}思い出したら{1A}来てくれ	I see. Too bad... Go out\nagain; come back if you\nrecall.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_082	template	{1E}@さんは\n{1A}持ち物がいっぱいだね\n	@[11], your\n{1A}pack is full.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_083	template	{1E}や{1B}{1A}その耳{1A}その尻尾{1B}\n{1A}愛をたたえし{1A}温かきその瞳は…{1B}\n	Oh! Those ears, tail! Those\nwarm eyes full of love...	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_084	template	{1E}お客さん{1A}それ以上\n{1A}お金は{1A}持てないようですが·81·	Customer, I can't hold more\nmoney.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_085	template	{1E}おお{1A}あなたは{1B}\n{1A}\n	Oh, you are..	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_086	template	ぁぁ（確認したら、どれかのキ−を押してください。）ぁ	When done, press a key.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_087	template	Nが{1A}話しかけてきた{1B}\n{1A}\n{1A}	Tomohon spoke.[1B]	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_088	template	鋼鉄の盾（はがねのたて）\n装備すると{1A}防御力が\n·13··15·Nあがる	Steel Shield (hagane).\nEquip: +35 defense	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_089	template	しかし{1A}@は\n望遠鏡の{1A}料金が無かったので\n見ることが{1A}できなかった{1B}	But @[10] had no\nfee for the telescope, so he\ncould not see.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_090	template	@の{1A}傷がいえた{1B}\n@の体に\n力が{1A}みなぎった{1B}	@M's wound healed.[1B]\nPower fills @M's body.	battle/system message template	1/2 rows share the top shape	proposed:tie
+tpl_091	template	Nは{1A}その瞳から\n赤い光を放つと\n@たちの目を{1A}射ぬいた{1B}	Bing shot red light\nfrom its eyes,\npiercing @[10]'s group.	battle/system message template	1/2 rows share the top shape	proposed:tie

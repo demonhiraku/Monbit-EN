@@ -1,0 +1,5471 @@
+offset	src_bytes	en
+0x12A239	17	@D was ridden up
+0x12A2B1	28	@[10] could not give @[11] to @[12]
+0x12A2CE	20	@[10] gave @[11] to @[12]
+0x12A2E3	32	@[12] took @[11] from @[10]'s bag
+0x12A304	26	@[10] put @[11] in @[12]'s tool bag
+0x12A336	31	@[12]'s bag is full; no more tools
+0x12A393	22	What... @[11] was cursed
+0x12B547	19	@[10] used @[11]'s magic
+0x12B586	11	@[10] revived
+0x12B5C3	44	@M forgot magic from head shock
+0x12C8F8	14	@[10] read @[11]
+0x12C907	14	@[10] used @[11]
+0x12C998	42	{1E}My lord @M{1B}
+0x12C9C3	46	{1E}Cough... I am here beside you
+0x12CC9D	12	@[12] revived
+0x12CCB9	44	@[10] forgot use from head shock
+0x135B22	34	{1E}Goo ho ho{1B}Nothing{1A}Goo ho ho ho
+0x135D32	39	{1E}Buh hee{1A}Buh he...Lost{1A}Defeated Deer
+0x135D5A	48	{1E}This{1A}Fools{1A}Not trifled with{1A}Barb...Defeated Bragar
+0x135D9A	49	{1E}Gu{1A}Gu ho{1B}\n{1A}You have such power{1A}\nDefeated Argol
+0x135DDA	114	{1E}This{1A}What...{1A}I am Evil King of Kings{1A}That is...{1E}Emperor Geel...{1A}Boor...{1A}Regretful...{1E}Guh{1A}Guh{1B}Defeated Evil king Boor
+0x136861	38	{1E}Nasty one{1A}Show you{1A}My true power
+0x136CA8	18	@M Forgave Pterad
+0x136CD5	48	{1E}Ba{1A}Buh{1B}That{1A}Dream{1A}Must be dream{1B}Defeated Bacu
+0x136D54	80	{1E}Gyar{1B}\n{1A}...{1A}Ugh{1A}Uuuu\n{1E}You{1A}Such...{1B}\n{1A}Ugh...so...angry{1B}\nDefeated Evil King Bing
+0x1376F3	67	{1E}I\n{1A}Changed form\n{1A}So be ready\n{1E}Now\n{1A}One step above\n{1A}Not enough{1A}\n{1A}Go{1A}Hah
+0x15A10D	10	@[10]'s{1A}Attack
+0x15A141	18	Evil's{1A}First attack
+0x15A171	14	@[11]\n@[12]
+0x15A180	14	@[10]{1A}Fled
+0x15A18F	12	@[10]{1A}Fled
+0x15A1AF	15	@[10]\n@[11]{1A}
+0x15A1D2	12	No{1A}Opponent
+0x15A1DF	20	@[10]\n@[11]\n
+0x15A1F4	17	@[11]{1A}No effect
+0x15A206	24	@[11]{1A}Power vanished
+0x15A230	20	@M{1A}Defeated in battle
+0x15A268	10	@[11]{1A}Defeated
+0x15A273	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x15A292	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x15A2AF	20	@[12]{1A}Gained exp
+0x15A2C4	18	@[11]\n{1A}@[12]
+0x15A443	28	@[11]{1B}\n@[12]
+0x15A460	15	@[11]{1A}Learned magic
+0x15A470	25	@[11]{1A}HP\n@[12]
+0x15A48A	18	@[11]{1A}HP\n
+0x15A49D	25	@[11]{1A}MP\n@[12]
+0x15A4B7	18	@[11]{1A}MP\n
+0x15A4D8	13	@[11]{1A}Set barrier
+0x15A4E6	14	@[10]{1A}Bubble gone
+0x15A528	21	@[10]{1A}Can attack now
+0x15A53E	18	@[11]{1A}Attack blocked
+0x15A551	22	@[10]{1A}Can use magic now
+0x15A568	18	@[11]{1A}Magic blocked
+0x15A57B	16	@[10]{1A}Can move now
+0x15A5AC	15	@[10]\n@[11]{1A}
+0x15A5BC	15	@[10]\n@[11]{1A}
+0x15A5CC	15	@[10]\n@[11]{1A}
+0x15A5EF	14	@[11]{1A}Blind
+0x15A5FE	14	@[10]\n{1A}Watching{1B}
+0x15A60D	14	@[10]\n{1A}Preparing{1B}
+0x15A659	13	@[11]\n{1A}Poisoned{1B}
+0x15A6B2	14	@[10]\ncovered you
+0x15A6D6	16	@[10]\nrammed you
+0x15A6F8	13	@[10]{1A}vacuumed
+0x15A706	15	@[10]\npoisoned you
+0x15A725	18	@[10]\nthrew a bomb
+0x15A738	16	@[10]\nthrew ice
+0x15A75A	16	@[11]\nhead spun
+0x15A77C	18	@[10]\nthrew a grenade
+0x15A78F	12	@[10]{1A}split
+0x15A820	14	@[11]is{1A}cursed
+0x15A82F	20	@[10]is{1A}attack sealed{1A}
+0x15A844	20	@[10]is{1A}magic sealed{1A}
+0x15A859	20	@[10]is{1A}action sealed{1A}
+0x15A8C1	15	@[10]moved{1A}toward@[11]
+0x15A8E2	10	@[11]'s{1A}attack
+0x15A8ED	18	@[11]'s{1A}overhang fell{1A}
+0x15A900	16	@[11]was{1A}paralyzed{1A}
+0x15A923	13	@[10]'s{1A}@[11]attack
+0x15A931	16	@D shouted{1A}loudly
+0x15A942	15	@D licked{1A}@[11]
+0x15A952	16	@D defended{1A}@[11]
+0x15A973	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x15A989	20	@[10]weakened{1A}@[11]'s magic
+0x15A99E	22	@[11]deflected{1A}@[10]'s attack
+0x15A9B5	22	@[10]deflected{1A}@[11]'s magic
+0x15A9CC	14	@[10]is{1A}confused
+0x15A9DB	20	@[11]was{1A}blown into sky
+0x15AA33	21	@M was{1A}blown into sky
+0x16CD12	10	@[10]'s{1A}Attack
+0x16CD46	18	Evil's{1A}First attack
+0x16CD76	14	@[11]\n@[12]
+0x16CD85	14	@[10]{1A}Fled
+0x16CD94	12	@[10]{1A}Fled
+0x16CDB4	15	@[10]\n@[11]{1A}
+0x16CDD7	12	No{1A}Opponent
+0x16CDE4	20	@[10]\n@[11]\n
+0x16CDF9	17	@[11]{1A}No effect
+0x16CE0B	24	@[11]{1A}Power vanished
+0x16CE35	20	@M{1A}Defeated in battle
+0x16CE6D	10	@[11]{1A}Defeated
+0x16CE78	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x16CE97	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x16CEB4	20	@[12]{1A}Gained exp
+0x16CEC9	18	@[11]\n{1A}@[12]
+0x16CEDC	27	HP became@[11]{1B}MP became@[12]
+0x16CF18	28	@[11]{1B}\n@[12]
+0x16CF35	15	@[11]{1A}Learned magic
+0x16CF45	25	@[11]{1A}HP\n@[12]
+0x16CF5F	18	@[11]{1A}HP\n
+0x16CF72	25	@[11]{1A}MP\n@[12]
+0x16CF8C	18	@[11]{1A}MP\n
+0x16CFAD	13	@[11]{1A}Set barrier
+0x16CFBB	14	@[10]{1A}Bubble gone
+0x16CFFD	21	@[10]{1A}Can attack now
+0x16D013	18	@[11]{1A}Attack blocked
+0x16D026	22	@[10]{1A}Can use magic now
+0x16D03D	18	@[11]{1A}Magic blocked
+0x16D050	16	@[10]{1A}Can move now
+0x16D081	15	@[10]\n@[11]{1A}
+0x16D091	15	@[10]\n@[11]{1A}
+0x16D0A1	15	@[10]\n@[11]{1A}
+0x16D0C4	14	@[11]{1A}Blind
+0x16D0D3	14	@[10]\n{1A}Watching{1B}
+0x16D0E2	14	@[10]\n{1A}Preparing{1B}
+0x16D12E	13	@[11]\n{1A}Poisoned{1B}
+0x16D187	14	@[10]\ncovered you
+0x16D1AB	16	@[10]\nrammed you
+0x16D1CD	13	@[10]{1A}vacuumed
+0x16D1DB	15	@[10]\npoisoned you
+0x16D1FA	18	@[10]\nthrew a bomb
+0x16D20D	16	@[10]\nthrew ice
+0x16D381	18	@[10]\nthrew a grenade
+0x16D394	12	@[10]{1A}split
+0x16D425	14	@[11]is{1A}cursed
+0x16D434	20	@[10]is{1A}attack sealed{1A}
+0x16D449	20	@[10]is{1A}magic sealed{1A}
+0x16D45E	20	@[10]is{1A}action sealed{1A}
+0x16D4C6	15	@[10]moved{1A}toward@[11]
+0x16D4E7	10	@[11]'s{1A}attack
+0x16D4F2	18	@[11]'s{1A}overhang fell{1A}
+0x16D505	16	@[11]was{1A}paralyzed{1A}
+0x16D528	13	@[10]'s{1A}@[11]attack
+0x16D536	16	@D shouted{1A}loudly
+0x16D547	15	@D licked{1A}@[11]
+0x16D557	16	@D defended{1A}@[11]
+0x16D578	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x16D58E	20	@[10]weakened{1A}@[11]'s magic
+0x16D5A3	22	@[11]deflected{1A}@[10]'s attack
+0x16D5BA	22	@[10]deflected{1A}@[11]'s magic
+0x16D5D1	14	@[10]is{1A}confused
+0x16D5E0	20	@[11]was{1A}blown into sky
+0x16D638	21	@M was{1A}blown into sky
+0x17E440	10	@[10]'s{1A}Attack
+0x17E474	18	Evil's{1A}First attack
+0x17E4A4	14	@[11]\n@[12]
+0x17E4B3	14	@[10]{1A}Fled
+0x17E4C2	12	@[10]{1A}Fled
+0x17E4E2	15	@[10]\n@[11]{1A}
+0x17E505	12	No{1A}Opponent
+0x17E512	20	@[10]\n@[11]\n
+0x17E527	17	@[11]{1A}No effect
+0x17E539	24	@[11]{1A}Power vanished
+0x17E563	20	@M{1A}Defeated in battle
+0x17E59B	10	@[11]{1A}Defeated
+0x17E712	20	@[12]{1A}Gained exp
+0x17E727	18	@[11]\n{1A}@[12]
+0x17E73A	27	HP became@[11]{1B}MP became@[12]
+0x17E776	28	@[11]{1B}\n@[12]
+0x17E793	15	@[11]{1A}Learned magic
+0x17E7A3	25	@[11]{1A}HP\n@[12]
+0x17E7BD	18	@[11]{1A}HP\n
+0x17E7D0	25	@[11]{1A}MP\n@[12]
+0x17E7EA	18	@[11]{1A}MP\n
+0x17E80B	13	@[11]{1A}Set barrier
+0x17E819	14	@[10]{1A}Bubble gone
+0x17E85B	21	@[10]{1A}Can attack now
+0x17E871	18	@[11]{1A}Attack blocked
+0x17E884	22	@[10]{1A}Can use magic now
+0x17E89B	18	@[11]{1A}Magic blocked
+0x17E8AE	16	@[10]{1A}Can move now
+0x17E8DF	15	@[10]\n@[11]{1A}
+0x17E8EF	15	@[10]\n@[11]{1A}
+0x17E8FF	15	@[10]\n@[11]{1A}
+0x17E922	14	@[11]{1A}Blind
+0x17E931	14	@[10]\n{1A}Watching{1B}
+0x17E940	14	@[10]\n{1A}Preparing{1B}
+0x17E98C	13	@[11]\n{1A}Poisoned{1B}
+0x17E9E5	14	@[10]\ncovered you
+0x17EA09	16	@[10]\nrammed you
+0x17EA2B	13	@[10]{1A}vacuumed
+0x17EA39	15	@[10]\npoisoned you
+0x17EA58	18	@[10]\nthrew a bomb
+0x17EA6B	16	@[10]\nthrew ice
+0x17EA8D	16	@[11]\nhead spun
+0x17EAAF	18	@[10]\nthrew a grenade
+0x17EAC2	12	@[10]{1A}split
+0x17EB53	14	@[11]is{1A}cursed
+0x17EB62	20	@[10]is{1A}attack sealed{1A}
+0x17EB77	20	@[10]is{1A}magic sealed{1A}
+0x17EB8C	20	@[10]is{1A}action sealed{1A}
+0x17EBF4	15	@[10]moved{1A}toward@[11]
+0x17EC15	10	@[11]'s{1A}attack
+0x17EC20	18	@[11]'s{1A}overhang fell{1A}
+0x17EC33	16	@[11]was{1A}paralyzed{1A}
+0x17EC56	13	@[10]'s{1A}@[11]attack
+0x17EC64	16	@D shouted{1A}loudly
+0x17EC75	15	@D licked{1A}@[11]
+0x17EC85	16	@D defended{1A}@[11]
+0x17ECA6	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x17ECBC	20	@[10]weakened{1A}@[11]'s magic
+0x17ECD1	22	@[11]deflected{1A}@[10]'s attack
+0x17ECE8	22	@[10]deflected{1A}@[11]'s magic
+0x17ECFF	14	@[10]is{1A}confused
+0x17ED0E	20	@[11]was{1A}blown into sky
+0x17ED66	21	@M was{1A}blown into sky
+0x186BDD	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x186BF8	18	@[12]gained{1A}@[11]
+0x18E8AA	10	@[10]'s{1A}Attack
+0x18E8DE	18	Evil's{1A}First attack
+0x18E90E	14	@[11]\n@[12]
+0x18E91D	14	@[10]{1A}Fled
+0x18E92C	12	@[10]{1A}Fled
+0x18E94C	15	@[10]\n@[11]{1A}
+0x18E96F	12	No{1A}Opponent
+0x18E97C	20	@[10]\n@[11]\n
+0x18E991	17	@[11]{1A}No effect
+0x18E9A3	24	@[11]{1A}Power vanished
+0x18E9CD	20	@M{1A}Defeated in battle
+0x18EA05	10	@[11]{1A}Defeated
+0x18EA10	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x18EA2F	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x18EA4C	20	@[12]{1A}Gained exp
+0x18EA61	18	@[11]\n{1A}@[12]
+0x18EA74	27	HP became@[11]{1B}MP became@[12]
+0x18EAB0	28	@[11]{1B}\n@[12]
+0x18EACD	15	@[11]{1A}Learned magic
+0x18EADD	25	@[11]{1A}HP\n@[12]
+0x18EAF7	18	@[11]{1A}HP\n
+0x18EB0A	25	@[11]{1A}MP\n@[12]
+0x18EB24	18	@[11]{1A}MP\n
+0x18EB45	13	@[11]{1A}Set barrier
+0x18EB53	14	@[10]{1A}Bubble gone
+0x18EB95	21	@[10]{1A}Can attack now
+0x18EBAB	18	@[11]{1A}Attack blocked
+0x18EBBE	22	@[10]{1A}Can use magic now
+0x18EBD5	18	@[11]{1A}Magic blocked
+0x18EBE8	16	@[10]{1A}Can move now
+0x18EC19	15	@[10]\n@[11]{1A}
+0x18EC29	15	@[10]\n@[11]{1A}
+0x18EC39	15	@[10]\n@[11]{1A}
+0x18EC5C	14	@[11]{1A}Blind
+0x18EC6B	14	@[10]\n{1A}Watching{1B}
+0x18EC7A	14	@[10]\n{1A}Preparing{1B}
+0x18ECC6	13	@[11]\n{1A}Poisoned{1B}
+0x18ED1F	14	@[10]\ncovered you
+0x18ED43	16	@[10]\nrammed you
+0x18ED65	13	@[10]{1A}vacuumed
+0x18ED73	15	@[10]\npoisoned you
+0x18ED92	18	@[10]\nthrew a bomb
+0x18EDA5	16	@[10]\nthrew ice
+0x18EDC7	16	@[11]\nhead spun
+0x18EDE9	18	@[10]\nthrew a grenade
+0x18EDFC	12	@[10]{1A}split
+0x18EE8D	14	@[11]is{1A}cursed
+0x18EE9C	20	@[10]is{1A}attack sealed{1A}
+0x18EEB1	20	@[10]is{1A}magic sealed{1A}
+0x18EEC6	20	@[10]is{1A}action sealed{1A}
+0x18EF2E	15	@[10]moved{1A}toward@[11]
+0x18EF4F	10	@[11]'s{1A}attack
+0x18EF5A	18	@[11]'s{1A}overhang fell{1A}
+0x18EF6D	16	@[11]was{1A}paralyzed{1A}
+0x18EF90	13	@[10]'s{1A}@[11]attack
+0x18EF9E	16	@D shouted{1A}loudly
+0x18EFAF	15	@D licked{1A}@[11]
+0x18EFBF	16	@D defended{1A}@[11]
+0x18EFE0	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x18EFF6	20	@[10]weakened{1A}@[11]'s magic
+0x18F00B	22	@[11]deflected{1A}@[10]'s attack
+0x18F178	20	@[11]was{1A}blown into sky
+0x18F1D0	21	@M was{1A}blown into sky
+0x199E5F	62	{1E}Goo{1A}Pee\n{1A}Soo{1A}Pee{1A}Zuzu\n{1A}Goo{1A}Goo{1B}\nStrange\n{1A}This rock snores\n{1A}Sleeping
+0x199E9E	15	@M used{1A}@[11]
+0x1A404B	10	@[10]'s{1A}Attack
+0x1A407F	18	Evil's{1A}First attack
+0x1A40AF	14	@[11]\n@[12]
+0x1A40BE	14	@[10]{1A}Fled
+0x1A40CD	12	@[10]{1A}Fled
+0x1A40ED	15	@[10]\n@[11]{1A}
+0x1A4110	12	No{1A}Opponent
+0x1A411D	20	@[10]\n@[11]\n
+0x1A4132	17	@[11]{1A}No effect
+0x1A4144	24	@[11]{1A}Power vanished
+0x1A416E	20	@M{1A}Defeated in battle
+0x1A41A6	10	@[11]{1A}Defeated
+0x1A41B1	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x1A41D0	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x1A41ED	20	@[12]{1A}Gained exp
+0x1A4202	18	@[11]\n{1A}@[12]
+0x1A4215	27	HP became@[11]{1B}MP became@[12]
+0x1A4251	28	@[11]{1B}\n@[12]
+0x1A426E	15	@[11]{1A}Learned magic
+0x1A427E	25	@[11]{1A}HP\n@[12]
+0x1A4298	18	@[11]{1A}HP\n
+0x1A42AB	25	@[11]{1A}MP\n@[12]
+0x1A42C5	18	@[11]{1A}MP\n
+0x1A42E6	13	@[11]{1A}Set barrier
+0x1A42F4	14	@[10]{1A}Bubble gone
+0x1A4336	21	@[10]{1A}Can attack now
+0x1A434C	18	@[11]{1A}Attack blocked
+0x1A435F	22	@[10]{1A}Can use magic now
+0x1A4376	18	@[11]{1A}Magic blocked
+0x1A4389	16	@[10]{1A}Can move now
+0x1A43BA	15	@[10]\n@[11]{1A}
+0x1A43CA	15	@[10]\n@[11]{1A}
+0x1A43DA	15	@[10]\n@[11]{1A}
+0x1A43FD	14	@[11]{1A}Blind
+0x1A440C	14	@[10]\n{1A}Watching{1B}
+0x1A4597	13	@[11]\n{1A}Poisoned{1B}
+0x1A45F0	14	@[10]\ncovered you
+0x1A4614	16	@[10]\nrammed you
+0x1A4636	13	@[10]{1A}vacuumed
+0x1A4644	15	@[10]\npoisoned you
+0x1A4663	18	@[10]\nthrew a bomb
+0x1A4676	16	@[10]\nthrew ice
+0x1A4698	16	@[11]\nhead spun
+0x1A46BA	18	@[10]\nthrew a grenade
+0x1A46CD	12	@[10]{1A}split
+0x1A475E	14	@[11]is{1A}cursed
+0x1A476D	20	@[10]is{1A}attack sealed{1A}
+0x1A4782	20	@[10]is{1A}magic sealed{1A}
+0x1A4797	20	@[10]is{1A}action sealed{1A}
+0x1A47FF	15	@[10]moved{1A}toward@[11]
+0x1A4820	10	@[11]'s{1A}attack
+0x1A482B	18	@[11]'s{1A}overhang fell{1A}
+0x1A483E	16	@[11]was{1A}paralyzed{1A}
+0x1A4861	13	@[10]'s{1A}@[11]attack
+0x1A486F	16	@D shouted{1A}loudly
+0x1A4880	15	@D licked{1A}@[11]
+0x1A4890	16	@D defended{1A}@[11]
+0x1A48B1	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x1A48C7	20	@[10]weakened{1A}@[11]'s magic
+0x1A48DC	22	@[11]deflected{1A}@[10]'s attack
+0x1A48F3	22	@[10]deflected{1A}@[11]'s magic
+0x1A490A	14	@[10]is{1A}confused
+0x1A4919	20	@[11]was{1A}blown into sky
+0x1A4971	21	@M was{1A}blown into sky
+0x1AB8C3	17	But{1A}@Q is dead
+0x1B259C	10	@[10]'s{1A}Attack
+0x1B25D0	18	Evil's{1A}First attack
+0x1B2600	14	@[11]\n@[12]
+0x1B260F	14	@[10]{1A}Fled
+0x1B261E	12	@[10]{1A}Fled
+0x1B263E	15	@[10]\n@[11]{1A}
+0x1B2661	12	No{1A}Opponent
+0x1B266E	20	@[10]\n@[11]\n
+0x1B2683	17	@[11]{1A}No effect
+0x1B2695	24	@[11]{1A}Power vanished
+0x1B26BF	20	@M{1A}Defeated in battle
+0x1B26F7	10	@[11]{1A}Defeated
+0x1B2702	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x1B2721	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x1B273E	20	@[12]{1A}Gained exp
+0x1B2753	18	@[11]\n{1A}@[12]
+0x1B2766	27	HP became@[11]{1B}MP became@[12]
+0x1B27A2	28	@[11]{1B}\n@[12]
+0x1B27BF	15	@[11]{1A}Learned magic
+0x1B27CF	25	@[11]{1A}HP\n@[12]
+0x1B27E9	18	@[11]{1A}HP\n
+0x1B27FC	25	@[11]{1A}MP\n@[12]
+0x1B2816	18	@[11]{1A}MP\n
+0x1B2837	13	@[11]{1A}Set barrier
+0x1B2845	14	@[10]{1A}Bubble gone
+0x1B2887	21	@[10]{1A}Can attack now
+0x1B289D	18	@[11]{1A}Attack blocked
+0x1B28B0	22	@[10]{1A}Can use magic now
+0x1B28C7	18	@[11]{1A}Magic blocked
+0x1B28DA	16	@[10]{1A}Can move now
+0x1B290B	15	@[10]\n@[11]{1A}
+0x1B291B	15	@[10]\n@[11]{1A}
+0x1B292B	15	@[10]\n@[11]{1A}
+0x1B294E	14	@[11]{1A}Blind
+0x1B295D	14	@[10]\n{1A}Watching{1B}
+0x1B296C	14	@[10]\n{1A}Preparing{1B}
+0x1B29B8	13	@[11]\n{1A}Poisoned{1B}
+0x1B2B41	14	@[10]\ncovered you
+0x1B2B65	16	@[10]\nrammed you
+0x1B2B87	13	@[10]{1A}vacuumed
+0x1B2B95	15	@[10]\npoisoned you
+0x1B2BB4	18	@[10]\nthrew a bomb
+0x1B2BC7	16	@[10]\nthrew ice
+0x1B2BE9	16	@[11]\nhead spun
+0x1B2C0B	18	@[10]\nthrew a grenade
+0x1B2C1E	12	@[10]{1A}split
+0x1B2CAF	14	@[11]is{1A}cursed
+0x1B2CBE	20	@[10]is{1A}attack sealed{1A}
+0x1B2CD3	20	@[10]is{1A}magic sealed{1A}
+0x1B2CE8	20	@[10]is{1A}action sealed{1A}
+0x1B2D50	15	@[10]moved{1A}toward@[11]
+0x1B2D71	10	@[11]'s{1A}attack
+0x1B2D7C	18	@[11]'s{1A}overhang fell{1A}
+0x1B2D8F	16	@[11]was{1A}paralyzed{1A}
+0x1B2DB2	13	@[10]'s{1A}@[11]attack
+0x1B2DC0	16	@D shouted{1A}loudly
+0x1B2DD1	15	@D licked{1A}@[11]
+0x1B2DE1	16	@D defended{1A}@[11]
+0x1B2E02	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x1B2E18	20	@[10]weakened{1A}@[11]'s magic
+0x1B2E2D	22	@[11]deflected{1A}@[10]'s attack
+0x1B2E44	22	@[10]deflected{1A}@[11]'s magic
+0x1B2E5B	14	@[10]is{1A}confused
+0x1B2E6A	20	@[11]was{1A}blown into sky
+0x1B2EC2	21	@M was{1A}blown into sky
+0x1BED5C	26	@Q took{1A}@[11]points damage
+0x1BED77	26	@D took{1A}@[11]points damage
+0x1C8327	10	@[10]'s{1A}Attack
+0x1C835B	18	Evil's{1A}First attack
+0x1C838B	14	@[11]\n@[12]
+0x1C839A	14	@[10]{1A}Fled
+0x1C83A9	12	@[10]{1A}Fled
+0x1C83C9	15	@[10]\n@[11]{1A}
+0x1C83EC	12	No{1A}Opponent
+0x1C83F9	20	@[10]\n@[11]\n
+0x1C840E	17	@[11]{1A}No effect
+0x1C8420	24	@[11]{1A}Power vanished
+0x1C844A	20	@M{1A}Defeated in battle
+0x1C8482	10	@[11]{1A}Defeated
+0x1C848D	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x1C84AC	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x1C84C9	20	@[12]{1A}Gained exp
+0x1C84DE	18	@[11]\n{1A}@[12]
+0x1C84F1	27	HP became@[11]{1B}MP became@[12]
+0x1C852D	28	@[11]{1B}\n@[12]
+0x1C854A	15	@[11]{1A}Learned magic
+0x1C855A	25	@[11]{1A}HP\n@[12]
+0x1C8574	18	@[11]{1A}HP\n
+0x1C8587	25	@[11]{1A}MP\n@[12]
+0x1C85A1	18	@[11]{1A}MP\n
+0x1C85C2	13	@[11]{1A}Set barrier
+0x1C85D0	14	@[10]{1A}Bubble gone
+0x1C8612	21	@[10]{1A}Can attack now
+0x1C8628	18	@[11]{1A}Attack blocked
+0x1C863B	22	@[10]{1A}Can use magic now
+0x1C8652	18	@[11]{1A}Magic blocked
+0x1C8665	16	@[10]{1A}Can move now
+0x1C8696	15	@[10]\n@[11]{1A}
+0x1C86A6	15	@[10]\n@[11]{1A}
+0x1C86B6	15	@[10]\n@[11]{1A}
+0x1C86D9	14	@[11]{1A}Blind
+0x1C8873	13	@[11]\n{1A}Poisoned{1B}
+0x1C88CC	14	@[10]\ncovered you
+0x1C88F0	16	@[10]\nrammed you
+0x1C8912	13	@[10]{1A}vacuumed
+0x1C8920	15	@[10]\npoisoned you
+0x1C893F	18	@[10]\nthrew a bomb
+0x1C8952	16	@[10]\nthrew ice
+0x1C8974	16	@[11]\nhead spun
+0x1C8996	18	@[10]\nthrew a grenade
+0x1C89A9	12	@[10]{1A}split
+0x1C8A3A	14	@[11]is{1A}cursed
+0x1C8A49	20	@[10]is{1A}attack sealed{1A}
+0x1C8A5E	20	@[10]is{1A}magic sealed{1A}
+0x1C8A73	20	@[10]is{1A}action sealed{1A}
+0x1C8ADB	15	@[10]moved{1A}toward@[11]
+0x1C8AFC	10	@[11]'s{1A}attack
+0x1C8B07	18	@[11]'s{1A}overhang fell{1A}
+0x1C8B1A	16	@[11]was{1A}paralyzed{1A}
+0x1C8B3D	13	@[10]'s{1A}@[11]attack
+0x1C8B4B	16	@D shouted{1A}loudly
+0x1C8B5C	15	@D licked{1A}@[11]
+0x1C8B6C	16	@D defended{1A}@[11]
+0x1C8B8D	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x1C8BA3	20	@[10]weakened{1A}@[11]'s magic
+0x1C8BB8	22	@[11]deflected{1A}@[10]'s attack
+0x1C8BCF	22	@[10]deflected{1A}@[11]'s magic
+0x1C8BE6	14	@[10]is{1A}confused
+0x1C8BF5	20	@[11]was{1A}blown into sky
+0x1C8C4D	21	@M was{1A}blown into sky
+0x1DB507	10	@[10]'s{1A}Attack
+0x1DB53B	18	Evil's{1A}First attack
+0x1DB56B	14	@[11]\n@[12]
+0x1DB57A	14	@[10]{1A}Fled
+0x1DB589	12	@[10]{1A}Fled
+0x1DB5A9	15	@[10]\n@[11]{1A}
+0x1DB5CC	12	No{1A}Opponent
+0x1DB5D9	20	@[10]\n@[11]\n
+0x1DB5EE	17	@[11]{1A}No effect
+0x1DB600	24	@[11]{1A}Power vanished
+0x1DB792	10	@[11]{1A}Defeated
+0x1DB79D	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x1DB7BC	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x1DB7D9	20	@[12]{1A}Gained exp
+0x1DB7EE	18	@[11]\n{1A}@[12]
+0x1DB801	27	HP became@[11]{1B}MP became@[12]
+0x1DB83D	28	@[11]{1B}\n@[12]
+0x1DB85A	15	@[11]{1A}Learned magic
+0x1DB86A	25	@[11]{1A}HP\n@[12]
+0x1DB884	18	@[11]{1A}HP\n
+0x1DB897	25	@[11]{1A}MP\n@[12]
+0x1DB8B1	18	@[11]{1A}MP\n
+0x1DB8D2	13	@[11]{1A}Set barrier
+0x1DB8E0	14	@[10]{1A}Bubble gone
+0x1DB922	21	@[10]{1A}Can attack now
+0x1DB938	18	@[11]{1A}Attack blocked
+0x1DB94B	22	@[10]{1A}Can use magic now
+0x1DB962	18	@[11]{1A}Magic blocked
+0x1DB975	16	@[10]{1A}Can move now
+0x1DB9A6	15	@[10]\n@[11]{1A}
+0x1DB9B6	15	@[10]\n@[11]{1A}
+0x1DB9C6	15	@[10]\n@[11]{1A}
+0x1DB9E9	14	@[11]{1A}Blind
+0x1DB9F8	14	@[10]\n{1A}Watching{1B}
+0x1DBA07	14	@[10]\n{1A}Preparing{1B}
+0x1DBA53	13	@[11]\n{1A}Poisoned{1B}
+0x1DBAAC	14	@[10]\ncovered you
+0x1DBAD0	16	@[10]\nrammed you
+0x1DBAF2	13	@[10]{1A}vacuumed
+0x1DBB00	15	@[10]\npoisoned you
+0x1DBB1F	18	@[10]\nthrew a bomb
+0x1DBB32	16	@[10]\nthrew ice
+0x1DBB54	16	@[11]\nhead spun
+0x1DBB76	18	@[10]\nthrew a grenade
+0x1DBB89	12	@[10]{1A}split
+0x1DBC1A	14	@[11]is{1A}cursed
+0x1DBC29	20	@[10]is{1A}attack sealed{1A}
+0x1DBC3E	20	@[10]is{1A}magic sealed{1A}
+0x1DBC53	20	@[10]is{1A}action sealed{1A}
+0x1DBCBB	15	@[10]moved{1A}toward@[11]
+0x1DBCDC	10	@[11]'s{1A}attack
+0x1DBCE7	18	@[11]'s{1A}overhang fell{1A}
+0x1DBCFA	16	@[11]was{1A}paralyzed{1A}
+0x1DBD1D	13	@[10]'s{1A}@[11]attack
+0x1DBD2B	16	@D shouted{1A}loudly
+0x1DBD3C	15	@D licked{1A}@[11]
+0x1DBD4C	16	@D defended{1A}@[11]
+0x1DBD6D	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x1DBD83	20	@[10]weakened{1A}@[11]'s magic
+0x1DBD98	22	@[11]deflected{1A}@[10]'s attack
+0x1DBDAF	22	@[10]deflected{1A}@[11]'s magic
+0x1DBDC6	14	@[10]is{1A}confused
+0x1DBDD5	20	@[11]was{1A}blown into sky
+0x1DBE2D	21	@M was{1A}blown into sky
+0x1ED1BD	10	@[10]'s{1A}Attack
+0x1ED1F1	18	Evil's{1A}First attack
+0x1ED221	14	@[11]\n@[12]
+0x1ED230	14	@[10]{1A}Fled
+0x1ED23F	12	@[10]{1A}Fled
+0x1ED25F	15	@[10]\n@[11]{1A}
+0x1ED282	12	No{1A}Opponent
+0x1ED28F	20	@[10]\n@[11]\n
+0x1ED2A4	17	@[11]{1A}No effect
+0x1ED2B6	24	@[11]{1A}Power vanished
+0x1ED448	10	@[11]{1A}Defeated
+0x1ED453	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x1ED472	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x1ED48F	20	@[12]{1A}Gained exp
+0x1ED4A4	18	@[11]\n{1A}@[12]
+0x1ED4B7	27	HP became@[11]{1B}MP became@[12]
+0x1ED4F3	28	@[11]{1B}\n@[12]
+0x1ED510	15	@[11]{1A}Learned magic
+0x1ED520	25	@[11]{1A}HP\n@[12]
+0x1ED53A	18	@[11]{1A}HP\n
+0x1ED54D	25	@[11]{1A}MP\n@[12]
+0x1ED567	18	@[11]{1A}MP\n
+0x1ED588	13	@[11]{1A}Set barrier
+0x1ED596	14	@[10]{1A}Bubble gone
+0x1ED5D8	21	@[10]{1A}Can attack now
+0x1ED5EE	18	@[11]{1A}Attack blocked
+0x1ED601	22	@[10]{1A}Can use magic now
+0x1ED618	18	@[11]{1A}Magic blocked
+0x1ED62B	16	@[10]{1A}Can move now
+0x1ED65C	15	@[10]\n@[11]{1A}
+0x1ED66C	15	@[10]\n@[11]{1A}
+0x1ED67C	15	@[10]\n@[11]{1A}
+0x1ED69F	14	@[11]{1A}Blind
+0x1ED6AE	14	@[10]\n{1A}Watching{1B}
+0x1ED6BD	14	@[10]\n{1A}Preparing{1B}
+0x1ED709	13	@[11]\n{1A}Poisoned{1B}
+0x1ED762	14	@[10]\ncovered you
+0x1ED786	16	@[10]\nrammed you
+0x1ED7A8	13	@[10]{1A}vacuumed
+0x1ED7B6	15	@[10]\npoisoned you
+0x1ED7D5	18	@[10]\nthrew a bomb
+0x1ED7E8	16	@[10]\nthrew ice
+0x1ED80A	16	@[11]\nhead spun
+0x1ED82C	18	@[10]\nthrew a grenade
+0x1ED83F	12	@[10]{1A}split
+0x1ED8D0	14	@[11]is{1A}cursed
+0x1ED8DF	20	@[10]is{1A}attack sealed{1A}
+0x1ED8F4	20	@[10]is{1A}magic sealed{1A}
+0x1ED909	20	@[10]is{1A}action sealed{1A}
+0x1ED971	15	@[10]moved{1A}toward@[11]
+0x1ED992	10	@[11]'s{1A}attack
+0x1ED99D	18	@[11]'s{1A}overhang fell{1A}
+0x1ED9B0	16	@[11]was{1A}paralyzed{1A}
+0x1ED9D3	13	@[10]'s{1A}@[11]attack
+0x1ED9E1	16	@D shouted{1A}loudly
+0x1ED9F2	15	@D licked{1A}@[11]
+0x1EDA02	16	@D defended{1A}@[11]
+0x1EDA23	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x1EDA39	20	@[10]weakened{1A}@[11]'s magic
+0x1EDA4E	22	@[11]deflected{1A}@[10]'s attack
+0x1EDA65	22	@[10]deflected{1A}@[11]'s magic
+0x1EDA7C	14	@[10]is{1A}confused
+0x1EDA8B	20	@[11]was{1A}blown into sky
+0x1EDAE3	21	@M was{1A}blown into sky
+0x1F5085	15	What a found{1A}@[11]
+0x1F5095	18	@[10]gained{1A}@[11]
+0x1F50A8	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x1F50C3	18	@[12]gained{1A}@[11]
+0x1FC038	10	@[10]'s{1A}Attack
+0x1FC06C	18	Evil's{1A}First attack
+0x1FC09C	14	@[11]\n@[12]
+0x1FC0AB	14	@[10]{1A}Fled
+0x1FC0BA	12	@[10]{1A}Fled
+0x1FC0DA	15	@[10]\n@[11]{1A}
+0x1FC0FD	12	No{1A}Opponent
+0x1FC10A	20	@[10]\n@[11]\n
+0x1FC11F	17	@[11]{1A}No effect
+0x1FC131	24	@[11]{1A}Power vanished
+0x1FC15B	20	@M{1A}Defeated in battle
+0x1FC193	10	@[11]{1A}Defeated
+0x1FC19E	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x1FC31F	18	@[11]\n{1A}@[12]
+0x1FC332	27	HP became@[11]{1B}MP became@[12]
+0x1FC36E	28	@[11]{1B}\n@[12]
+0x1FC38B	15	@[11]{1A}Learned magic
+0x1FC39B	25	@[11]{1A}HP\n@[12]
+0x1FC3B5	18	@[11]{1A}HP\n
+0x1FC3C8	25	@[11]{1A}MP\n@[12]
+0x1FC3E2	18	@[11]{1A}MP\n
+0x1FC403	13	@[11]{1A}Set barrier
+0x1FC411	14	@[10]{1A}Bubble gone
+0x1FC453	21	@[10]{1A}Can attack now
+0x1FC469	18	@[11]{1A}Attack blocked
+0x1FC47C	22	@[10]{1A}Can use magic now
+0x1FC493	18	@[11]{1A}Magic blocked
+0x1FC4A6	16	@[10]{1A}Can move now
+0x1FC4D7	15	@[10]\n@[11]{1A}
+0x1FC4E7	15	@[10]\n@[11]{1A}
+0x1FC4F7	15	@[10]\n@[11]{1A}
+0x1FC51A	14	@[11]{1A}Blind
+0x1FC529	14	@[10]\n{1A}Watching{1B}
+0x1FC538	14	@[10]\n{1A}Preparing{1B}
+0x1FC584	13	@[11]\n{1A}Poisoned{1B}
+0x1FC5DD	14	@[10]\ncovered you
+0x1FC601	16	@[10]\nrammed you
+0x1FC623	13	@[10]{1A}vacuumed
+0x1FC631	15	@[10]\npoisoned you
+0x1FC650	18	@[10]\nthrew a bomb
+0x1FC663	16	@[10]\nthrew ice
+0x1FC685	16	@[11]\nhead spun
+0x1FC6A7	18	@[10]\nthrew a grenade
+0x1FC6BA	12	@[10]{1A}split
+0x1FC74B	14	@[11]is{1A}cursed
+0x1FC75A	20	@[10]is{1A}attack sealed{1A}
+0x1FC76F	20	@[10]is{1A}magic sealed{1A}
+0x1FC784	20	@[10]is{1A}action sealed{1A}
+0x1FC7EC	15	@[10]moved{1A}toward@[11]
+0x1FC80D	10	@[11]'s{1A}attack
+0x1FC818	18	@[11]'s{1A}overhang fell{1A}
+0x1FC82B	16	@[11]was{1A}paralyzed{1A}
+0x1FC84E	13	@[10]'s{1A}@[11]attack
+0x1FC85C	16	@D shouted{1A}loudly
+0x1FC86D	15	@D licked{1A}@[11]
+0x1FC87D	16	@D defended{1A}@[11]
+0x1FC89E	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x1FC8B4	20	@[10]weakened{1A}@[11]'s magic
+0x1FC8C9	22	@[11]deflected{1A}@[10]'s attack
+0x1FC8E0	22	@[10]deflected{1A}@[11]'s magic
+0x1FC8F7	14	@[10]is{1A}confused
+0x1FC906	20	@[11]was{1A}blown into sky
+0x1FC95E	21	@M was{1A}blown into sky
+0x207047	14	What a{1A}found{1A}@[11]
+0x2071B4	18	@[12]gained{1A}@[11]
+0x20E1B8	10	@[10]'s{1A}Attack
+0x20E1EC	18	Evil's{1A}First attack
+0x20E21C	14	@[11]\n@[12]
+0x20E22B	14	@[10]{1A}Fled
+0x20E23A	12	@[10]{1A}Fled
+0x20E25A	15	@[10]\n@[11]{1A}
+0x20E27D	12	No{1A}Opponent
+0x20E28A	20	@[10]\n@[11]\n
+0x20E29F	17	@[11]{1A}No effect
+0x20E2B1	24	@[11]{1A}Power vanished
+0x20E2DB	20	@M{1A}Defeated in battle
+0x20E313	10	@[11]{1A}Defeated
+0x20E31E	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x20E33D	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x20E35A	20	@[12]{1A}Gained exp
+0x20E36F	18	@[11]\n{1A}@[12]
+0x20E382	27	HP became@[11]{1B}MP became@[12]
+0x20E3BE	28	@[11]{1B}\n@[12]
+0x20E3DB	15	@[11]{1A}Learned magic
+0x20E3EB	25	@[11]{1A}HP\n@[12]
+0x20E405	18	@[11]{1A}HP\n
+0x20E418	25	@[11]{1A}MP\n@[12]
+0x20E432	18	@[11]{1A}MP\n
+0x20E453	13	@[11]{1A}Set barrier
+0x20E461	14	@[10]{1A}Bubble gone
+0x20E4A3	21	@[10]{1A}Can attack now
+0x20E4B9	18	@[11]{1A}Attack blocked
+0x20E4CC	22	@[10]{1A}Can use magic now
+0x20E4E3	18	@[11]{1A}Magic blocked
+0x20E4F6	16	@[10]{1A}Can move now
+0x20E527	15	@[10]\n@[11]{1A}
+0x20E537	15	@[10]\n@[11]{1A}
+0x20E547	15	@[10]\n@[11]{1A}
+0x20E56A	14	@[11]{1A}Blind
+0x20E579	14	@[10]\n{1A}Watching{1B}
+0x20E588	14	@[10]\n{1A}Preparing{1B}
+0x20E5D4	13	@[11]\n{1A}Poisoned{1B}
+0x20E62D	14	@[10]\ncovered you
+0x20E651	16	@[10]\nrammed you
+0x20E673	13	@[10]{1A}vacuumed
+0x20E681	15	@[10]\npoisoned you
+0x20E6A0	18	@[10]\nthrew a bomb
+0x20E6B3	16	@[10]\nthrew ice
+0x20E6D5	16	@[11]\nhead spun
+0x20E6F7	18	@[10]\nthrew a grenade
+0x20E70A	12	@[10]{1A}split
+0x20E79B	14	@[11]is{1A}cursed
+0x20E7AA	20	@[10]is{1A}attack sealed{1A}
+0x20E96C	15	@[10]moved{1A}toward@[11]
+0x20E98D	10	@[11]'s{1A}attack
+0x20E998	18	@[11]'s{1A}overhang fell{1A}
+0x20E9AB	16	@[11]was{1A}paralyzed{1A}
+0x20E9CE	13	@[10]'s{1A}@[11]attack
+0x20E9DC	16	@D shouted{1A}loudly
+0x20E9ED	15	@D licked{1A}@[11]
+0x20E9FD	16	@D defended{1A}@[11]
+0x20EA1E	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x20EA34	20	@[10]weakened{1A}@[11]'s magic
+0x20EA49	22	@[11]deflected{1A}@[10]'s attack
+0x20EA60	22	@[10]deflected{1A}@[11]'s magic
+0x20EA77	14	@[10]is{1A}confused
+0x20EA86	20	@[11]was{1A}blown into sky
+0x20EADE	21	@M was{1A}blown into sky
+0x21AB23	14	What a{1A}found{1A}@[11]
+0x21AB32	18	@[10]gained{1A}@[11]
+0x21AB45	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x21AB60	18	@[12]gained{1A}@[11]
+0x223EF5	10	@[10]'s{1A}Attack
+0x223F29	18	Evil's{1A}First attack
+0x223F59	14	@[11]\n@[12]
+0x223F68	14	@[10]{1A}Fled
+0x223F77	12	@[10]{1A}Fled
+0x223F97	15	@[10]\n@[11]{1A}
+0x223FBA	12	No{1A}Opponent
+0x223FC7	20	@[10]\n@[11]\n
+0x223FDC	17	@[11]{1A}No effect
+0x223FEE	24	@[11]{1A}Power vanished
+0x224018	20	@M{1A}Defeated in battle
+0x224050	10	@[11]{1A}Defeated
+0x22405B	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x22407A	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x224097	20	@[12]{1A}Gained exp
+0x2240AC	18	@[11]\n{1A}@[12]
+0x2240BF	27	HP became@[11]{1B}MP became@[12]
+0x2240FB	28	@[11]{1B}\n@[12]
+0x224118	15	@[11]{1A}Learned magic
+0x224128	25	@[11]{1A}HP\n@[12]
+0x224142	18	@[11]{1A}HP\n
+0x224155	25	@[11]{1A}MP\n@[12]
+0x22416F	18	@[11]{1A}MP\n
+0x224190	13	@[11]{1A}Set barrier
+0x22419E	14	@[10]{1A}Bubble gone
+0x2241E0	21	@[10]{1A}Can attack now
+0x2241F6	18	@[11]{1A}Attack blocked
+0x224209	22	@[10]{1A}Can use magic now
+0x224220	18	@[11]{1A}Magic blocked
+0x224233	16	@[10]{1A}Can move now
+0x224264	15	@[10]\n@[11]{1A}
+0x224274	15	@[10]\n@[11]{1A}
+0x224284	15	@[10]\n@[11]{1A}
+0x2242A7	14	@[11]{1A}Blind
+0x2242B6	14	@[10]\n{1A}Watching{1B}
+0x2242C5	14	@[10]\n{1A}Preparing{1B}
+0x224311	13	@[11]\n{1A}Poisoned{1B}
+0x22436A	14	@[10]\ncovered you
+0x22438E	16	@[10]\nrammed you
+0x2243B0	13	@[10]{1A}vacuumed
+0x2243BE	15	@[10]\npoisoned you
+0x2243DD	18	@[10]\nthrew a bomb
+0x2243F0	16	@[10]\nthrew ice
+0x224412	16	@[11]\nhead spun
+0x224434	18	@[10]\nthrew a grenade
+0x224447	12	@[10]{1A}split
+0x2244D8	14	@[11]is{1A}cursed
+0x224641	20	@[10]is{1A}action sealed{1A}
+0x2246A9	15	@[10]moved{1A}toward@[11]
+0x2246CA	10	@[11]'s{1A}attack
+0x2246D5	18	@[11]'s{1A}overhang fell{1A}
+0x2246E8	16	@[11]was{1A}paralyzed{1A}
+0x22470B	13	@[10]'s{1A}@[11]attack
+0x224719	16	@D shouted{1A}loudly
+0x22472A	15	@D licked{1A}@[11]
+0x22473A	16	@D defended{1A}@[11]
+0x22475B	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x224771	20	@[10]weakened{1A}@[11]'s magic
+0x224786	22	@[11]deflected{1A}@[10]'s attack
+0x22479D	22	@[10]deflected{1A}@[11]'s magic
+0x2247B4	14	@[10]is{1A}confused
+0x2247C3	20	@[11]was{1A}blown into sky
+0x22481B	21	@M was{1A}blown into sky
+0x231B1F	24	@M gained{1A}Monbit mark
+0x23267A	22	{1E}Cursed people{1A}seem{1A}none
+0x2332B7	105	{1E}Monbit Great Priest{1A}@M-do{1A}All people{1A}now{1A}rely on you{1A}no other choice{1E  [wide 63 - cut 37]
+0x233321	22	@M gained{1A}@[10]gold
+0x233A33	113	{1E}Along journey{1A}Evil Emperor Gheel's minions{1A}evil army{1A}will{1A}block your way{1  [wide 68 - cut 42]
+0x233AC0	97	{1E}Even in village{1A}spies exist{1A}evil army{1A}good at{1A}piercing hearts{1A}seems{1E}  [wide 62 - cut 36]
+0x2372B4	10	@[10]'s{1A}Attack
+0x2372E8	18	Evil's{1A}First attack
+0x237318	14	@[11]\n@[12]
+0x237327	14	@[10]{1A}Fled
+0x237336	12	@[10]{1A}Fled
+0x237356	15	@[10]\n@[11]{1A}
+0x237379	12	No{1A}Opponent
+0x237386	20	@[10]\n@[11]\n
+0x23739B	17	@[11]{1A}No effect
+0x2373AD	24	@[11]{1A}Power vanished
+0x2373D7	20	@M{1A}Defeated in battle
+0x23740F	10	@[11]{1A}Defeated
+0x237586	20	@[12]{1A}Gained exp
+0x23759B	18	@[11]\n{1A}@[12]
+0x2375AE	27	HP became@[11]{1B}MP became@[12]
+0x2375EA	28	@[11]{1B}\n@[12]
+0x237607	15	@[11]{1A}Learned magic
+0x237617	25	@[11]{1A}HP\n@[12]
+0x237631	18	@[11]{1A}HP\n
+0x237644	25	@[11]{1A}MP\n@[12]
+0x23765E	18	@[11]{1A}MP\n
+0x23767F	13	@[11]{1A}Set barrier
+0x23768D	14	@[10]{1A}Bubble gone
+0x2376CF	21	@[10]{1A}Can attack now
+0x2376E5	18	@[11]{1A}Attack blocked
+0x2376F8	22	@[10]{1A}Can use magic now
+0x23770F	18	@[11]{1A}Magic blocked
+0x237722	16	@[10]{1A}Can move now
+0x237753	15	@[10]\n@[11]{1A}
+0x237763	15	@[10]\n@[11]{1A}
+0x237773	15	@[10]\n@[11]{1A}
+0x237796	14	@[11]{1A}Blind
+0x2377A5	14	@[10]\n{1A}Watching{1B}
+0x2377B4	14	@[10]\n{1A}Preparing{1B}
+0x237800	13	@[11]\n{1A}Poisoned{1B}
+0x237859	14	@[10]\ncovered you
+0x23787D	16	@[10]\nrammed you
+0x23789F	13	@[10]{1A}vacuumed
+0x2378AD	15	@[10]\npoisoned you
+0x2378CC	18	@[10]\nthrew a bomb
+0x2378DF	16	@[10]\nthrew ice
+0x237901	16	@[11]\nhead spun
+0x237923	18	@[10]\nthrew a grenade
+0x237936	12	@[10]{1A}split
+0x2379C7	14	@[11]is{1A}cursed
+0x2379D6	20	@[10]is{1A}attack sealed{1A}
+0x2379EB	20	@[10]is{1A}magic sealed{1A}
+0x237A00	20	@[10]is{1A}action sealed{1A}
+0x237A68	15	@[10]moved{1A}toward@[11]
+0x237A89	10	@[11]'s{1A}attack
+0x237A94	18	@[11]'s{1A}overhang fell{1A}
+0x237AA7	16	@[11]was{1A}paralyzed{1A}
+0x237ACA	13	@[10]'s{1A}@[11]attack
+0x237AD8	16	@D shouted{1A}loudly
+0x237AE9	15	@D licked{1A}@[11]
+0x237AF9	16	@D defended{1A}@[11]
+0x237B1A	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x237B30	20	@[10]weakened{1A}@[11]'s magic
+0x237B45	22	@[11]deflected{1A}@[10]'s attack
+0x237B5C	22	@[10]deflected{1A}@[11]'s magic
+0x237B73	14	@[10]is{1A}confused
+0x237B82	20	@[11]was{1A}blown into sky
+0x237BDA	21	@M was{1A}blown into sky
+0x268EBA	22	{1E}Cursed people{1A}seem{1A}none
+0x26954B	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x2755CD	52	{1E}Look{1B}{1A}We've all\n{1A}rebuilt the town\n{1A}How lively it is
+0x283747	22	{1E}Cursed people{1A}seem{1A}none
+0x28F66E	22	{1E}Cursed people{1A}seem{1A}none
+0x2A122C	104	{1E}You can control a dragon...{1A}You're the Monbit guy, right{1B}{1A}Please, raise a  [wide 70 - cut 44]
+0x2A1295	109	{1E}Before, an old fortune-teller{1A}said a dragon would be born{1A}in the ruins{1B}{1A}He  [wide 126 - cut 100]
+0x2AC488	18	The chest held @[11]
+0x2AC49B	18	@[10]gained{1A}@[11]
+0x2AC4AE	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x2AC4C9	18	@[12]gained{1A}@[11]
+0x2AFBF9	22	{1E}Cursed people{1A}seem{1A}none
+0x2BE68F	112	112{1E}Elow is weak to light{1B}\n{1A}So he stole it\n{1A}Maybe the dew of light\n{1E}Oops, rambling
+0x2DD244	22	{1E}Cursed people{1A}seem{1A}none
+0x307CDC	14	What a{1A}found{1A}@[11]
+0x307CEB	18	@[10]gained{1A}@[11]
+0x307CFE	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x307D19	18	@[12]gained{1A}@[11]
+0x31A4ED	102	{1E}Thank you{1A}Darkness gone{1A}Light fills the world{1E}People brave again{1A}villages   [wide 46 - cut 20]
+0x32CB10	18	@[10]gained{1A}@[11]
+0x32CB23	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x32CB3E	18	@[12]gained{1A}@[11]
+0x32CB97	18	@[10]gained{1A}@[11]
+0x32CBAA	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x32CBC5	18	@[12]gained{1A}@[11]
+0x32CC22	22	@[10]has\nreceived @[11] gold
+0x330E3C	18	@[10]gained{1A}@[11]
+0x330E4F	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x330E6A	18	@[12]gained{1A}@[11]
+0x33164E	18	@[10]gained{1A}@[11]
+0x331661	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x33167C	18	@[12]gained{1A}@[11]
+0x3316D6	18	@[10]gained{1A}@[11]
+0x3316E9	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x331704	18	@[12]gained{1A}@[11]
+0x33175E	18	@[10]gained{1A}@[11]
+0x331771	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x33178C	18	@[12]gained{1A}@[11]
+0x3317E6	18	@[10]gained{1A}@[11]
+0x3317F9	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x331814	18	@[12]gained{1A}@[11]
+0x3329FE	10	@[10]'s{1A}Attack
+0x332A32	18	Evil's{1A}First attack
+0x332A62	14	@[11]\n@[12]
+0x332A71	14	@[10]{1A}Fled
+0x332A80	12	@[10]{1A}Fled
+0x332AA0	15	@[10]\n@[11]{1A}
+0x332AC3	12	No{1A}Opponent
+0x332AD0	20	@[10]\n@[11]\n
+0x332AE5	17	@[11]{1A}No effect
+0x332AF7	24	@[11]{1A}Power vanished
+0x332B21	20	@M{1A}Defeated in battle
+0x332B59	10	@[11]{1A}Defeated
+0x332B64	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x332B83	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x332BA0	20	@[12]{1A}Gained exp
+0x332BB5	18	@[11]\n{1A}@[12]
+0x332BC8	27	HP became@[11]{1B}MP became@[12]
+0x332C04	28	@[11]{1B}\n@[12]
+0x332C21	15	@[11]{1A}Learned magic
+0x332D8E	25	@[11]{1A}MP\n@[12]
+0x332DA8	18	@[11]{1A}MP\n
+0x332DC9	13	@[11]{1A}Set barrier
+0x332DD7	14	@[10]{1A}Bubble gone
+0x332E19	21	@[10]{1A}Can attack now
+0x332E2F	18	@[11]{1A}Attack blocked
+0x332E42	22	@[10]{1A}Can use magic now
+0x332E59	18	@[11]{1A}Magic blocked
+0x332E6C	16	@[10]{1A}Can move now
+0x332E9D	15	@[10]\n@[11]{1A}
+0x332EAD	15	@[10]\n@[11]{1A}
+0x332EBD	15	@[10]\n@[11]{1A}
+0x332EE0	14	@[11]{1A}Blind
+0x332EEF	14	@[10]\n{1A}Watching{1B}
+0x332EFE	14	@[10]\n{1A}Preparing{1B}
+0x332F4A	13	@[11]\n{1A}Poisoned{1B}
+0x332FA3	14	@[10]\ncovered you
+0x332FC7	16	@[10]\nrammed you
+0x332FE9	13	@[10]{1A}vacuumed
+0x332FF7	15	@[10]\npoisoned you
+0x333016	18	@[10]\nthrew a bomb
+0x333029	16	@[10]\nthrew ice
+0x33304B	16	@[11]\nhead spun
+0x33306D	18	@[10]\nthrew a grenade
+0x333080	12	@[10]{1A}split
+0x333111	14	@[11]is{1A}cursed
+0x333120	20	@[10]is{1A}attack sealed{1A}
+0x333135	20	@[10]is{1A}magic sealed{1A}
+0x33314A	20	@[10]is{1A}action sealed{1A}
+0x3331B2	15	@[10]moved{1A}toward@[11]
+0x3331D3	10	@[11]'s{1A}attack
+0x3331DE	18	@[11]'s{1A}overhang fell{1A}
+0x3331F1	16	@[11]was{1A}paralyzed{1A}
+0x333214	13	@[10]'s{1A}@[11]attack
+0x333222	16	@D shouted{1A}loudly
+0x333233	15	@D licked{1A}@[11]
+0x333243	16	@D defended{1A}@[11]
+0x333264	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x33327A	20	@[10]weakened{1A}@[11]'s magic
+0x33328F	22	@[11]deflected{1A}@[10]'s attack
+0x3332A6	22	@[10]deflected{1A}@[11]'s magic
+0x3332BD	14	@[10]is{1A}confused
+0x3332CC	20	@[11]was{1A}blown into sky
+0x333324	21	@M was{1A}blown into sky
+0x3448F3	22	@[10]has\nreceived @[11] gold
+0x344DC5	18	The chest held @[11]
+0x344DD8	18	@[10]gained{1A}@[11]
+0x344DEB	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x344E06	18	@[12]gained{1A}@[11]
+0x34538A	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x3453A5	18	@[12]gained{1A}@[11]
+0x34552C	18	The chest held @[11]
+0x34553F	18	@[10]gained{1A}@[11]
+0x345552	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x34556D	18	@[12]gained{1A}@[11]
+0x345819	18	The chest held @[11]
+0x34582C	18	@[10]gained{1A}@[11]
+0x34583F	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x34585A	18	@[12]gained{1A}@[11]
+0x345B51	18	The chest held @[11]
+0x345CC2	18	@[12]gained{1A}@[11]
+0x34661B	10	@[10]'s{1A}Attack
+0x34664F	18	Evil's{1A}First attack
+0x34667F	14	@[11]\n@[12]
+0x34668E	14	@[10]{1A}Fled
+0x34669D	12	@[10]{1A}Fled
+0x3466BD	15	@[10]\n@[11]{1A}
+0x3466E0	12	No{1A}Opponent
+0x3466ED	20	@[10]\n@[11]\n
+0x346702	17	@[11]{1A}No effect
+0x346714	24	@[11]{1A}Power vanished
+0x34673E	20	@M{1A}Defeated in battle
+0x346776	10	@[11]{1A}Defeated
+0x346781	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x3467A0	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x3467BD	20	@[12]{1A}Gained exp
+0x3467D2	18	@[11]\n{1A}@[12]
+0x3467E5	27	HP became@[11]{1B}MP became@[12]
+0x346821	28	@[11]{1B}\n@[12]
+0x34683E	15	@[11]{1A}Learned magic
+0x34684E	25	@[11]{1A}HP\n@[12]
+0x346868	18	@[11]{1A}HP\n
+0x34687B	25	@[11]{1A}MP\n@[12]
+0x346895	18	@[11]{1A}MP\n
+0x3468B6	13	@[11]{1A}Set barrier
+0x3468C4	14	@[10]{1A}Bubble gone
+0x346906	21	@[10]{1A}Can attack now
+0x34691C	18	@[11]{1A}Attack blocked
+0x34692F	22	@[10]{1A}Can use magic now
+0x346946	18	@[11]{1A}Magic blocked
+0x346959	16	@[10]{1A}Can move now
+0x34698A	15	@[10]\n@[11]{1A}
+0x34699A	15	@[10]\n@[11]{1A}
+0x3469AA	15	@[10]\n@[11]{1A}
+0x3469CD	14	@[11]{1A}Blind
+0x3469DC	14	@[10]\n{1A}Watching{1B}
+0x3469EB	14	@[10]\n{1A}Preparing{1B}
+0x346A37	13	@[11]\n{1A}Poisoned{1B}
+0x346A90	14	@[10]\ncovered you
+0x346AB4	16	@[10]\nrammed you
+0x346AD6	13	@[10]{1A}vacuumed
+0x346AE4	15	@[10]\npoisoned you
+0x346B03	18	@[10]\nthrew a bomb
+0x346B16	16	@[10]\nthrew ice
+0x346B38	16	@[11]\nhead spun
+0x346B5A	18	@[10]\nthrew a grenade
+0x346B6D	12	@[10]{1A}split
+0x346BFE	14	@[11]is{1A}cursed
+0x346C0D	20	@[10]is{1A}attack sealed{1A}
+0x346C22	20	@[10]is{1A}magic sealed{1A}
+0x346C37	20	@[10]is{1A}action sealed{1A}
+0x346C9F	15	@[10]moved{1A}toward@[11]
+0x346CC0	10	@[11]'s{1A}attack
+0x346CCB	18	@[11]'s{1A}overhang fell{1A}
+0x346CDE	16	@[11]was{1A}paralyzed{1A}
+0x346D01	13	@[10]'s{1A}@[11]attack
+0x346D0F	16	@D shouted{1A}loudly
+0x346D20	15	@D licked{1A}@[11]
+0x346D30	16	@D defended{1A}@[11]
+0x346D51	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x346D67	20	@[10]weakened{1A}@[11]'s magic
+0x346D7C	22	@[11]deflected{1A}@[10]'s attack
+0x346D93	22	@[10]deflected{1A}@[11]'s magic
+0x346DAA	14	@[10]is{1A}confused
+0x346DB9	20	@[11]was{1A}blown into sky
+0x346F41	21	@M was{1A}blown into sky
+0x3575E7	22	@[10]has\nreceived @[11] gold
+0x35760E	18	The chest held @[11]
+0x357621	18	@[10]gained{1A}@[11]
+0x357634	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x35764F	18	@[12]gained{1A}@[11]
+0x357695	18	The chest held @[11]
+0x3576A8	18	@[10]gained{1A}@[11]
+0x3576BB	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x3576D6	18	@[12]gained{1A}@[11]
+0x35771C	18	The chest held @[11]
+0x35772F	18	@[10]gained{1A}@[11]
+0x357742	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x35775D	18	@[12]gained{1A}@[11]
+0x357BD3	18	The chest held @[11]
+0x357BE6	18	@[10]gained{1A}@[11]
+0x357BF9	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x357C14	18	@[12]gained{1A}@[11]
+0x35BD96	10	@[10]'s{1A}Attack
+0x35BDCA	18	Evil's{1A}First attack
+0x35BDFA	14	@[11]\n@[12]
+0x35BE09	14	@[10]{1A}Fled
+0x35BE18	12	@[10]{1A}Fled
+0x35BE38	15	@[10]\n@[11]{1A}
+0x35BE5B	12	No{1A}Opponent
+0x35BE68	20	@[10]\n@[11]\n
+0x35BE7D	17	@[11]{1A}No effect
+0x35BE8F	24	@[11]{1A}Power vanished
+0x35BEB9	20	@M{1A}Defeated in battle
+0x35BEF1	10	@[11]{1A}Defeated
+0x35BEFC	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x35BF1B	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x35BF38	20	@[12]{1A}Gained exp
+0x35BF4D	18	@[11]\n{1A}@[12]
+0x35BF60	27	HP became@[11]{1B}MP became@[12]
+0x35BF9C	28	@[11]{1B}\n@[12]
+0x35BFB9	15	@[11]{1A}Learned magic
+0x35BFC9	25	@[11]{1A}HP\n@[12]
+0x35BFE3	18	@[11]{1A}HP\n
+0x35BFF6	25	@[11]{1A}MP\n@[12]
+0x35C010	18	@[11]{1A}MP\n
+0x35C031	13	@[11]{1A}Set barrier
+0x35C03F	14	@[10]{1A}Bubble gone
+0x35C081	21	@[10]{1A}Can attack now
+0x35C097	18	@[11]{1A}Attack blocked
+0x35C0AA	22	@[10]{1A}Can use magic now
+0x35C0C1	18	@[11]{1A}Magic blocked
+0x35C0D4	16	@[10]{1A}Can move now
+0x35C105	15	@[10]\n@[11]{1A}
+0x35C115	15	@[10]\n@[11]{1A}
+0x35C125	15	@[10]\n@[11]{1A}
+0x35C148	14	@[11]{1A}Blind
+0x35C157	14	@[10]\n{1A}Watching{1B}
+0x35C166	14	@[10]\n{1A}Preparing{1B}
+0x35C1B2	13	@[11]\n{1A}Poisoned{1B}
+0x35C33B	14	@[10]\ncovered you
+0x35C35F	16	@[10]\nrammed you
+0x35C381	13	@[10]{1A}vacuumed
+0x35C38F	15	@[10]\npoisoned you
+0x35C3AE	18	@[10]\nthrew a bomb
+0x35C3C1	16	@[10]\nthrew ice
+0x35C3E3	16	@[11]\nhead spun
+0x35C405	18	@[10]\nthrew a grenade
+0x35C418	12	@[10]{1A}split
+0x35C4A9	14	@[11]is{1A}cursed
+0x35C4B8	20	@[10]is{1A}attack sealed{1A}
+0x35C4CD	20	@[10]is{1A}magic sealed{1A}
+0x35C4E2	20	@[10]is{1A}action sealed{1A}
+0x35C54A	15	@[10]moved{1A}toward@[11]
+0x35C56B	10	@[11]'s{1A}attack
+0x35C576	18	@[11]'s{1A}overhang fell{1A}
+0x35C589	16	@[11]was{1A}paralyzed{1A}
+0x35C5AC	13	@[10]'s{1A}@[11]attack
+0x35C5BA	16	@D shouted{1A}loudly
+0x35C5CB	15	@D licked{1A}@[11]
+0x35C5DB	16	@D defended{1A}@[11]
+0x35C5FC	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x35C612	20	@[10]weakened{1A}@[11]'s magic
+0x35C627	22	@[11]deflected{1A}@[10]'s attack
+0x35C63E	22	@[10]deflected{1A}@[11]'s magic
+0x35C655	14	@[10]is{1A}confused
+0x35C664	20	@[11]was{1A}blown into sky
+0x35C6BC	21	@M was{1A}blown into sky
+0x3762C3	101	101{1E}Hey, you\n{1A}Remember the underground\n{1E}I quit traveling\n{1A}You continue?
+0x37D99C	114	114{1E}I see...but\n{1A}A cure lies north of Arji\n{1E}We can't search\n{1A}Lord @M, please
+0x37DA0F	55	55{1E}Villagers are well\n{1A}Thank the gods\n{1A}We won't forget @M
+0x37DAE1	19	@M has\nreceived\n@[11]
+0x37DE8B	90	{1E}You saved us,\n{1A}didn't you{1B}\n{1A}Our village{1B}{1A}Thank you\n{1E}But more fe    [wide 31 - cut 5]
+0x3901E9	41	{1E}You saved\n{1A}Oria Land{1B}\n{1A}Thank you
+0x390A62	22	{1E}Cursed people{1A}seem{1A}none
+0x3A0A75	109	{1E}Reda's subordinate\n{1A}Maguda stole the statues\n{1E}Return the guardian statues\n  [wide 27 - cut 1])
+0x3AD839	115	{1E}Oh dear\n{1A}Toby, the alchemist,\n{1A}was taken west\n{1E}He tried to make\n{1A}po  [8 lines - cut 2])
+0x3AD8AD	54	54{1E}Oh no\n{1A}Only villagers\n{1A}or the Monbit priest
+0x3AD8E4	55	55{1E}The Monbit priest\n{1A}Toby told us\n{1A}Use the hot springs
+0x3AD99D	152	{1E}Hic{1A}I drank too much in the spring{1B}\n{1A}I can't stop{1A}\n{1A}Ugh{1A}Ah{1A}  [w  [wide 33 - cut 7])
+0x3B55CA	22	{1E}Cursed people{1A}seem{1A}none
+0x3C6C2F	97	{1E}Are you a traveler?{1A}Have you seen{1B}\n{1A}the state of Amerirand?{1B}\n{1A}It's te  [over 5 - cut 5])
+0x3DC128	22	{1E}Cursed people{1A}seem{1A}none
+0x3E54EF	95	{1E}Please, Mr. Monbit{1B}\n{1A}Feed the dragon many{1A}Dora fruits{1B}\n{1E}And raise it{  [wide 74 - cut 48])
+0x3EE364	103	{1E}Seaerland is{1A}a very clean country{1A}\n{1A}but it's all dirty now...{1B}\n{1E}It mu  [wide 73 - cut 47])
+0x3EECA5	101	{1E}I'm glad the medicine was found{1B}\n{1A}I'll stay here{1A}\n{1A}\n{1E}I think you hav  [over 9 - cut 9])
+0x3EFD7A	10	@[10]'s{1A}Attack
+0x3EFDAE	18	Evil's{1A}First attack
+0x3EFDDE	14	@[11]\n@[12]
+0x3EFDED	14	@[10]{1A}Fled
+0x3EFDFC	12	@[10]{1A}Fled
+0x3EFE1C	15	@[10]\n@[11]{1A}
+0x3EFE3F	12	No{1A}Opponent
+0x3EFE4C	20	@[10]\n@[11]\n
+0x3EFE61	17	@[11]{1A}No effect
+0x3EFE73	24	@[11]{1A}Power vanished
+0x3EFE9D	20	@M{1A}Defeated in battle
+0x3EFED5	10	@[11]{1A}Defeated
+0x3EFEE0	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x3EFEFF	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x3EFF1C	20	@[12]{1A}Gained exp
+0x3EFF31	18	@[11]\n{1A}@[12]
+0x3EFF44	27	HP became@[11]{1B}MP became@[12]
+0x3EFF80	28	@[11]{1B}\n@[12]
+0x3EFF9D	15	@[11]{1A}Learned magic
+0x3EFFAD	25	@[11]{1A}HP\n@[12]
+0x3EFFC7	18	@[11]{1A}HP\n
+0x3EFFDA	25	@[11]{1A}MP\n@[12]
+0x3EFFF4	18	@[11]{1A}MP\n
+0x3F0015	13	@[11]{1A}Set barrier
+0x3F0023	14	@[10]{1A}Bubble gone
+0x3F0065	21	@[10]{1A}Can attack now
+0x3F007B	18	@[11]{1A}Attack blocked
+0x3F008E	22	@[10]{1A}Can use magic now
+0x3F00A5	18	@[11]{1A}Magic blocked
+0x3F00B8	16	@[10]{1A}Can move now
+0x3F00E9	15	@[10]\n@[11]{1A}
+0x3F00F9	15	@[10]\n@[11]{1A}
+0x3F0109	15	@[10]\n@[11]{1A}
+0x3F012C	14	@[11]{1A}Blind
+0x3F013B	14	@[10]\n{1A}Watching{1B}
+0x3F014A	14	@[10]\n{1A}Preparing{1B}
+0x3F0196	13	@[11]\n{1A}Poisoned{1B}
+0x3F01EF	14	@[10]\ncovered you
+0x3F0213	16	@[10]\nrammed you
+0x3F0235	13	@[10]{1A}vacuumed
+0x3F0243	15	@[10]\npoisoned you
+0x3F0262	18	@[10]\nthrew a bomb
+0x3F0275	16	@[10]\nthrew ice
+0x3F0297	16	@[11]\nhead spun
+0x3F02B9	18	@[10]\nthrew a grenade
+0x3F02CC	12	@[10]{1A}split
+0x3F035D	14	@[11]is{1A}cursed
+0x3F036C	20	@[10]is{1A}attack sealed{1A}
+0x3F0381	20	@[10]is{1A}magic sealed{1A}
+0x3F0396	20	@[10]is{1A}action sealed{1A}
+0x3F03FE	15	@[10]moved{1A}toward@[11]
+0x3F056D	16	@[11]was{1A}paralyzed{1A}
+0x3F0590	13	@[10]'s{1A}@[11]attack
+0x3F059E	16	@D shouted{1A}loudly
+0x3F05AF	15	@D licked{1A}@[11]
+0x3F05BF	16	@D defended{1A}@[11]
+0x3F05E0	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x3F05F6	20	@[10]weakened{1A}@[11]'s magic
+0x3F060B	22	@[11]deflected{1A}@[10]'s attack
+0x3F0622	22	@[10]deflected{1A}@[11]'s magic
+0x3F0639	14	@[10]is{1A}confused
+0x3F0648	20	@[11]was{1A}blown into sky
+0x3F06A0	21	@M was{1A}blown into sky
+0x3FC190	18	@[10]gained{1A}@[11]
+0x3FC1C1	18	@[12]gained{1A}@[11]
+0x3FC27B	18	@[10]gained{1A}@[11]
+0x3FC28E	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x3FC2A9	18	@[12]gained{1A}@[11]
+0x4093A1	18	The chest held @[11]
+0x4093B4	18	@[10]gained{1A}@[11]
+0x4093C7	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x4093E2	18	@[12]gained{1A}@[11]
+0x420774	10	@[10]'s{1A}Attack
+0x4207A8	18	Evil's{1A}First attack
+0x420926	12	@[10]{1A}Fled
+0x420946	15	@[10]\n@[11]{1A}
+0x420969	12	No{1A}Opponent
+0x420976	20	@[10]\n@[11]\n
+0x42098B	17	@[11]{1A}No effect
+0x42099D	24	@[11]{1A}Power vanished
+0x4209C7	20	@M{1A}Defeated in battle
+0x4209FF	10	@[11]{1A}Defeated
+0x420A0A	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x420A29	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x420A46	20	@[12]{1A}Gained exp
+0x420A5B	18	@[11]\n{1A}@[12]
+0x420A6E	27	HP became@[11]{1B}MP became@[12]
+0x420AAA	28	@[11]{1B}\n@[12]
+0x420AC7	15	@[11]{1A}Learned magic
+0x420AD7	25	@[11]{1A}HP\n@[12]
+0x420AF1	18	@[11]{1A}HP\n
+0x420B04	25	@[11]{1A}MP\n@[12]
+0x420B1E	18	@[11]{1A}MP\n
+0x420B3F	13	@[11]{1A}Set barrier
+0x420B4D	14	@[10]{1A}Bubble gone
+0x420B8F	21	@[10]{1A}Can attack now
+0x420BA5	18	@[11]{1A}Attack blocked
+0x420BB8	22	@[10]{1A}Can use magic now
+0x420BCF	18	@[11]{1A}Magic blocked
+0x420BE2	16	@[10]{1A}Can move now
+0x420C13	15	@[10]\n@[11]{1A}
+0x420C23	15	@[10]\n@[11]{1A}
+0x420C33	15	@[10]\n@[11]{1A}
+0x420C56	14	@[11]{1A}Blind
+0x420C65	14	@[10]\n{1A}Watching{1B}
+0x420C74	14	@[10]\n{1A}Preparing{1B}
+0x420CC0	13	@[11]\n{1A}Poisoned{1B}
+0x420D19	14	@[10]\ncovered you
+0x420D3D	16	@[10]\nrammed you
+0x420D5F	13	@[10]{1A}vacuumed
+0x420D6D	15	@[10]\npoisoned you
+0x420D8C	18	@[10]\nthrew a bomb
+0x420D9F	16	@[10]\nthrew ice
+0x420DC1	16	@[11]\nhead spun
+0x420DE3	18	@[10]\nthrew a grenade
+0x420DF6	12	@[10]{1A}split
+0x420E87	14	@[11]is{1A}cursed
+0x420E96	20	@[10]is{1A}attack sealed{1A}
+0x420EAB	20	@[10]is{1A}magic sealed{1A}
+0x420EC0	20	@[10]is{1A}action sealed{1A}
+0x420F28	15	@[10]moved{1A}toward@[11]
+0x420F49	10	@[11]'s{1A}attack
+0x420F54	18	@[11]'s{1A}overhang fell{1A}
+0x420F67	16	@[11]was{1A}paralyzed{1A}
+0x420F8A	13	@[10]'s{1A}@[11]attack
+0x420F98	16	@D shouted{1A}loudly
+0x420FA9	15	@D licked{1A}@[11]
+0x420FB9	16	@D defended{1A}@[11]
+0x420FDA	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x420FF0	20	@[10]weakened{1A}@[11]'s magic
+0x421005	22	@[11]deflected{1A}@[10]'s attack
+0x42101C	22	@[10]deflected{1A}@[11]'s magic
+0x421033	14	@[10]is{1A}confused
+0x421042	20	@[11]was{1A}blown into sky
+0x42109A	21	@M was{1A}blown into sky
+0x42DF06	18	The chest held @[11]
+0x42DF19	18	@[10]gained{1A}@[11]
+0x42DF2C	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x42DF47	18	@[12]gained{1A}@[11]
+0x432235	18	The chest held @[11]
+0x432248	18	@[10]gained{1A}@[11]
+0x43225B	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x432276	18	@[12]gained{1A}@[11]
+0x4322BC	18	The chest held @[11]
+0x4322CF	18	@[10]gained{1A}@[11]
+0x4322E2	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x4322FD	18	@[12]gained{1A}@[11]
+0x432C1E	23	{1E}Oh{1A}Oh stop{1B}\n{1A}Help me
+0x432C46	18	The chest held @[11]
+0x432C59	18	@[10]gained{1A}@[11]
+0x432C6C	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x432C87	18	@[12]gained{1A}@[11]
+0x432CCD	18	The chest held @[11]
+0x432CE0	18	@[10]gained{1A}@[11]
+0x432CF3	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x432D0E	18	@[12]gained{1A}@[11]
+0x4355BD	10	@[10]'s{1A}Attack
+0x4355F1	18	Evil's{1A}First attack
+0x435621	14	@[11]\n@[12]
+0x435630	14	@[10]{1A}Fled
+0x43563F	12	@[10]{1A}Fled
+0x43565F	15	@[10]\n@[11]{1A}
+0x435682	12	No{1A}Opponent
+0x43568F	20	@[10]\n@[11]\n
+0x4356A4	17	@[11]{1A}No effect
+0x4356B6	24	@[11]{1A}Power vanished
+0x4356E0	20	@M{1A}Defeated in battle
+0x435718	10	@[11]{1A}Defeated
+0x435723	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x435742	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x43575F	20	@[12]{1A}Gained exp
+0x435774	18	@[11]\n{1A}@[12]
+0x435787	27	HP became@[11]{1B}MP became@[12]
+0x4357C3	28	@[11]{1B}\n@[12]
+0x4357E0	15	@[11]{1A}Learned magic
+0x4357F0	25	@[11]{1A}HP\n@[12]
+0x43580A	18	@[11]{1A}HP\n
+0x43581D	25	@[11]{1A}MP\n@[12]
+0x435837	18	@[11]{1A}MP\n
+0x435858	13	@[11]{1A}Set barrier
+0x435866	14	@[10]{1A}Bubble gone
+0x4358A8	21	@[10]{1A}Can attack now
+0x4358BE	18	@[11]{1A}Attack blocked
+0x4358D1	22	@[10]{1A}Can use magic now
+0x4358E8	18	@[11]{1A}Magic blocked
+0x4358FB	16	@[10]{1A}Can move now
+0x43592C	15	@[10]\n@[11]{1A}
+0x43593C	15	@[10]\n@[11]{1A}
+0x43594C	15	@[10]\n@[11]{1A}
+0x43596F	14	@[11]{1A}Blind
+0x43597E	14	@[10]\n{1A}Watching{1B}
+0x43598D	14	@[10]\n{1A}Preparing{1B}
+0x4359D9	13	@[11]\n{1A}Poisoned{1B}
+0x435A32	14	@[10]\ncovered you
+0x435A56	16	@[10]\nrammed you
+0x435A78	13	@[10]{1A}vacuumed
+0x435A86	15	@[10]\npoisoned you
+0x435AA5	18	@[10]\nthrew a bomb
+0x435AB8	16	@[10]\nthrew ice
+0x435ADA	16	@[11]\nhead spun
+0x435AFC	18	@[10]\nthrew a grenade
+0x435B0F	12	@[10]{1A}split
+0x435BA0	14	@[11]is{1A}cursed
+0x435BAF	20	@[10]is{1A}attack sealed{1A}
+0x435D71	15	@[10]moved{1A}toward@[11]
+0x435D92	10	@[11]'s{1A}attack
+0x435D9D	18	@[11]'s{1A}overhang fell{1A}
+0x435DB0	16	@[11]was{1A}paralyzed{1A}
+0x435DD3	13	@[10]'s{1A}@[11]attack
+0x435DE1	16	@D shouted{1A}loudly
+0x435DF2	15	@D licked{1A}@[11]
+0x435E02	16	@D defended{1A}@[11]
+0x435E23	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x435E39	20	@[10]weakened{1A}@[11]'s magic
+0x435E4E	22	@[11]deflected{1A}@[10]'s attack
+0x435E65	22	@[10]deflected{1A}@[11]'s magic
+0x435E7C	14	@[10]is{1A}confused
+0x435E8B	20	@[11]was{1A}blown into sky
+0x435EE3	21	@M was{1A}blown into sky
+0x440F15	18	The chest held @[11]
+0x440F28	18	@[10]gained{1A}@[11]
+0x440F3B	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x440F56	18	@[12]gained{1A}@[11]
+0x440F9C	18	The chest held @[11]
+0x440FAF	18	@[10]gained{1A}@[11]
+0x440FC2	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x440FDD	18	@[12]gained{1A}@[11]
+0x4463D1	18	The chest held @[11]
+0x4463E4	18	@[10]gained{1A}@[11]
+0x4463F7	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x446412	18	@[12]gained{1A}@[11]
+0x446458	18	The chest held @[11]
+0x44646B	18	@[10]gained{1A}@[11]
+0x44647E	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x446499	18	@[12]gained{1A}@[11]
+0x448127	10	@[10]'s{1A}Attack
+0x44815B	18	Evil's{1A}First attack
+0x44818B	14	@[11]\n@[12]
+0x44819A	14	@[10]{1A}Fled
+0x4481A9	12	@[10]{1A}Fled
+0x44831C	12	No{1A}Opponent
+0x448329	20	@[10]\n@[11]\n
+0x44833E	17	@[11]{1A}No effect
+0x448350	24	@[11]{1A}Power vanished
+0x44837A	20	@M{1A}Defeated in battle
+0x4483B2	10	@[11]{1A}Defeated
+0x4483BD	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x4483DC	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x4483F9	20	@[12]{1A}Gained exp
+0x44840E	18	@[11]\n{1A}@[12]
+0x448421	27	HP became@[11]{1B}MP became@[12]
+0x44845D	28	@[11]{1B}\n@[12]
+0x44847A	15	@[11]{1A}Learned magic
+0x44848A	25	@[11]{1A}HP\n@[12]
+0x4484A4	18	@[11]{1A}HP\n
+0x4484B7	25	@[11]{1A}MP\n@[12]
+0x4484D1	18	@[11]{1A}MP\n
+0x4484F2	13	@[11]{1A}Set barrier
+0x448500	14	@[10]{1A}Bubble gone
+0x448542	21	@[10]{1A}Can attack now
+0x448558	18	@[11]{1A}Attack blocked
+0x44856B	22	@[10]{1A}Can use magic now
+0x448582	18	@[11]{1A}Magic blocked
+0x448595	16	@[10]{1A}Can move now
+0x4485C6	15	@[10]\n@[11]{1A}
+0x4485D6	15	@[10]\n@[11]{1A}
+0x4485E6	15	@[10]\n@[11]{1A}
+0x448609	14	@[11]{1A}Blind
+0x448618	14	@[10]\n{1A}Watching{1B}
+0x448627	14	@[10]\n{1A}Preparing{1B}
+0x448673	13	@[11]\n{1A}Poisoned{1B}
+0x4486CC	14	@[10]\ncovered you
+0x4486F0	16	@[10]\nrammed you
+0x448712	13	@[10]{1A}vacuumed
+0x448720	15	@[10]\npoisoned you
+0x44873F	18	@[10]\nthrew a bomb
+0x448752	16	@[10]\nthrew ice
+0x448774	16	@[11]\nhead spun
+0x448796	18	@[10]\nthrew a grenade
+0x4487A9	12	@[10]{1A}split
+0x44883A	14	@[11]is{1A}cursed
+0x448849	20	@[10]is{1A}attack sealed{1A}
+0x44885E	20	@[10]is{1A}magic sealed{1A}
+0x448873	20	@[10]is{1A}action sealed{1A}
+0x4488DB	15	@[10]moved{1A}toward@[11]
+0x4488FC	10	@[11]'s{1A}attack
+0x448907	18	@[11]'s{1A}overhang fell{1A}
+0x44891A	16	@[11]was{1A}paralyzed{1A}
+0x44893D	13	@[10]'s{1A}@[11]attack
+0x44894B	16	@D shouted{1A}loudly
+0x44895C	15	@D licked{1A}@[11]
+0x44896C	16	@D defended{1A}@[11]
+0x44898D	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x4489A3	20	@[10]weakened{1A}@[11]'s magic
+0x4489B8	22	@[11]deflected{1A}@[10]'s attack
+0x4489CF	22	@[10]deflected{1A}@[11]'s magic
+0x4489E6	14	@[10]is{1A}confused
+0x4489F5	20	@[11]was{1A}blown into sky
+0x448A4D	21	@M was{1A}blown into sky
+0x453B64	18	@[10]gained{1A}@[11]
+0x453B77	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x453B92	18	@[12]gained{1A}@[11]
+0x453BD8	18	The chest held @[11]
+0x453BEB	18	@[10]gained{1A}@[11]
+0x453BFE	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x453C19	18	@[12]gained{1A}@[11]
+0x45A24C	18	The chest held @[11]
+0x45A25F	18	@[10]gained{1A}@[11]
+0x45A272	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x45A28D	18	@[12]gained{1A}@[11]
+0x45A63D	18	The chest held @[11]
+0x45A650	18	@[10]gained{1A}@[11]
+0x45A663	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x45A67E	18	@[12]gained{1A}@[11]
+0x45A6C4	18	The chest held @[11]
+0x45A6D7	18	@[10]gained{1A}@[11]
+0x45A6EA	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x45A705	18	@[12]gained{1A}@[11]
+0x45B292	18	Evil's{1A}First attack
+0x45B2C2	14	@[11]\n@[12]
+0x45B2D1	14	@[10]{1A}Fled
+0x45B2E0	12	@[10]{1A}Fled
+0x45B300	15	@[10]\n@[11]{1A}
+0x45B323	12	No{1A}Opponent
+0x45B330	20	@[10]\n@[11]\n
+0x45B345	17	@[11]{1A}No effect
+0x45B357	24	@[11]{1A}Power vanished
+0x45B381	20	@M{1A}Defeated in battle
+0x45B3B9	10	@[11]{1A}Defeated
+0x45B3C4	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x45B3E3	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x45B400	20	@[12]{1A}Gained exp
+0x45B415	18	@[11]\n{1A}@[12]
+0x45B428	27	HP became@[11]{1B}MP became@[12]
+0x45B464	28	@[11]{1B}\n@[12]
+0x45B481	15	@[11]{1A}Learned magic
+0x45B491	25	@[11]{1A}HP\n@[12]
+0x45B4AB	18	@[11]{1A}HP\n
+0x45B4BE	25	@[11]{1A}MP\n@[12]
+0x45B4D8	18	@[11]{1A}MP\n
+0x45B4F9	13	@[11]{1A}Set barrier
+0x45B507	14	@[10]{1A}Bubble gone
+0x45B549	21	@[10]{1A}Can attack now
+0x45B55F	18	@[11]{1A}Attack blocked
+0x45B572	22	@[10]{1A}Can use magic now
+0x45B589	18	@[11]{1A}Magic blocked
+0x45B59C	16	@[10]{1A}Can move now
+0x45B5CD	15	@[10]\n@[11]{1A}
+0x45B5DD	15	@[10]\n@[11]{1A}
+0x45B5ED	15	@[10]\n@[11]{1A}
+0x45B610	14	@[11]{1A}Blind
+0x45B61F	14	@[10]\n{1A}Watching{1B}
+0x45B62E	14	@[10]\n{1A}Preparing{1B}
+0x45B67A	13	@[11]\n{1A}Poisoned{1B}
+0x45B6D3	14	@[10]\ncovered you
+0x45B6F7	16	@[10]\nrammed you
+0x45B719	13	@[10]{1A}vacuumed
+0x45B727	15	@[10]\npoisoned you
+0x45B746	18	@[10]\nthrew a bomb
+0x45B759	16	@[10]\nthrew ice
+0x45B77B	16	@[11]\nhead spun
+0x45B79D	18	@[10]\nthrew a grenade
+0x45B7B0	12	@[10]{1A}split
+0x45B841	14	@[11]is{1A}cursed
+0x45B850	20	@[10]is{1A}attack sealed{1A}
+0x45B865	20	@[10]is{1A}magic sealed{1A}
+0x45B87A	20	@[10]is{1A}action sealed{1A}
+0x45B8E2	15	@[10]moved{1A}toward@[11]
+0x45B903	10	@[11]'s{1A}attack
+0x45B90E	18	@[11]'s{1A}overhang fell{1A}
+0x45B921	16	@[11]was{1A}paralyzed{1A}
+0x45B944	13	@[10]'s{1A}@[11]attack
+0x45B952	16	@D shouted{1A}loudly
+0x45B963	15	@D licked{1A}@[11]
+0x45B973	16	@D defended{1A}@[11]
+0x45B994	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x45B9AA	20	@[10]weakened{1A}@[11]'s magic
+0x45B9BF	22	@[11]deflected{1A}@[10]'s attack
+0x45B9D6	22	@[10]deflected{1A}@[11]'s magic
+0x45B9ED	14	@[10]is{1A}confused
+0x45B9FC	20	@[11]was{1A}blown into sky
+0x45BB84	21	@M was{1A}blown into sky
+0x464C80	18	The chest held @[11]
+0x464C93	18	@[10]gained{1A}@[11]
+0x464CA6	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x464CC1	18	@[12]gained{1A}@[11]
+0x4690BE	10	@[10]'s{1A}Attack
+0x4690F2	18	Evil's{1A}First attack
+0x469122	14	@[11]\n@[12]
+0x469131	14	@[10]{1A}Fled
+0x469140	12	@[10]{1A}Fled
+0x469160	15	@[10]\n@[11]{1A}
+0x469183	12	No{1A}Opponent
+0x469190	20	@[10]\n@[11]\n
+0x4691A5	17	@[11]{1A}No effect
+0x4691B7	24	@[11]{1A}Power vanished
+0x4691E1	20	@M{1A}Defeated in battle
+0x469219	10	@[11]{1A}Defeated
+0x469224	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x469243	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x469260	20	@[12]{1A}Gained exp
+0x469275	18	@[11]\n{1A}@[12]
+0x469288	27	HP became@[11]{1B}MP became@[12]
+0x4692C4	28	@[11]{1B}\n@[12]
+0x4692E1	15	@[11]{1A}Learned magic
+0x4692F1	25	@[11]{1A}HP\n@[12]
+0x46930B	18	@[11]{1A}HP\n
+0x46931E	25	@[11]{1A}MP\n@[12]
+0x469338	18	@[11]{1A}MP\n
+0x469359	13	@[11]{1A}Set barrier
+0x469367	14	@[10]{1A}Bubble gone
+0x4693A9	21	@[10]{1A}Can attack now
+0x4693BF	18	@[11]{1A}Attack blocked
+0x4693D2	22	@[10]{1A}Can use magic now
+0x4693E9	18	@[11]{1A}Magic blocked
+0x4693FC	16	@[10]{1A}Can move now
+0x46942D	15	@[10]\n@[11]{1A}
+0x46943D	15	@[10]\n@[11]{1A}
+0x46944D	15	@[10]\n@[11]{1A}
+0x469470	14	@[11]{1A}Blind
+0x46947F	14	@[10]\n{1A}Watching{1B}
+0x46948E	14	@[10]\n{1A}Preparing{1B}
+0x4694DA	13	@[11]\n{1A}Poisoned{1B}
+0x469533	14	@[10]\ncovered you
+0x469557	16	@[10]\nrammed you
+0x469579	13	@[10]{1A}vacuumed
+0x469587	15	@[10]\npoisoned you
+0x4695A6	18	@[10]\nthrew a bomb
+0x4695B9	16	@[10]\nthrew ice
+0x4695DB	16	@[11]\nhead spun
+0x4695FD	18	@[10]\nthrew a grenade
+0x469610	12	@[10]{1A}split
+0x4696A1	14	@[11]is{1A}cursed
+0x46980A	20	@[10]is{1A}action sealed{1A}
+0x469872	15	@[10]moved{1A}toward@[11]
+0x469893	10	@[11]'s{1A}attack
+0x46989E	18	@[11]'s{1A}overhang fell{1A}
+0x4698B1	16	@[11]was{1A}paralyzed{1A}
+0x4698D4	13	@[10]'s{1A}@[11]attack
+0x4698E2	16	@D shouted{1A}loudly
+0x4698F3	15	@D licked{1A}@[11]
+0x469903	16	@D defended{1A}@[11]
+0x469924	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x46993A	20	@[10]weakened{1A}@[11]'s magic
+0x46994F	22	@[11]deflected{1A}@[10]'s attack
+0x469966	22	@[10]deflected{1A}@[11]'s magic
+0x46997D	14	@[10]is{1A}confused
+0x46998C	20	@[11]was{1A}blown into sky
+0x4699E4	21	@M was{1A}blown into sky
+0x49C559	91	{1E}Water's dirty{1B}\n{1A}Statue of S  [over 27 - cut 27]
+0x4A4518	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x4AE44D	18	@[10]gained{1A}@[11]
+0x4AE4A4	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x4AE4BF	18	@[12]gained{1A}@[11]
+0x4E646B	187	@[10] used a mind wave.\nLetters rose from the\nstone. Monbit's god gave\n{1E}@[15] relics to seal evil.
+0x4EA6D2	10	@[10]'s{1A}Attack
+0x4EA706	18	Evil's{1A}First attack
+0x4EA736	14	@[11]\n@[12]
+0x4EA745	14	@[10]{1A}Fled
+0x4EA754	12	@[10]{1A}Fled
+0x4EA774	15	@[10]\n@[11]{1A}
+0x4EA797	12	No{1A}Opponent
+0x4EA7A4	20	@[10]\n@[11]\n
+0x4EA7B9	17	@[11]{1A}No effect
+0x4EA7CB	24	@[11]{1A}Power vanished
+0x4EA7F5	20	@M{1A}Defeated in battle
+0x4EA82D	10	@[11]{1A}Defeated
+0x4EA838	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x4EA857	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x4EA874	20	@[12]{1A}Gained exp
+0x4EA889	18	@[11]\n{1A}@[12]
+0x4EA89C	27	HP became@[11]{1B}MP became@[12]
+0x4EA8D8	28	@[11]{1B}\n@[12]
+0x4EA8F5	15	@[11]{1A}Learned magic
+0x4EA905	25	@[11]{1A}HP\n@[12]
+0x4EA91F	18	@[11]{1A}HP\n
+0x4EA932	25	@[11]{1A}MP\n@[12]
+0x4EA94C	18	@[11]{1A}MP\n
+0x4EA96D	13	@[11]{1A}Set barrier
+0x4EA97B	14	@[10]{1A}Bubble gone
+0x4EA9BD	21	@[10]{1A}Can attack now
+0x4EAB2D	18	@[11]{1A}Magic blocked
+0x4EAB40	16	@[10]{1A}Can move now
+0x4EAB71	15	@[10]\n@[11]{1A}
+0x4EAB81	15	@[10]\n@[11]{1A}
+0x4EAB91	15	@[10]\n@[11]{1A}
+0x4EABB4	14	@[11]{1A}Blind
+0x4EABC3	14	@[10]\n{1A}Watching{1B}
+0x4EABD2	14	@[10]\n{1A}Preparing{1B}
+0x4EAC1E	13	@[11]\n{1A}Poisoned{1B}
+0x4EAC77	14	@[10]\ncovered you
+0x4EAC9B	16	@[10]\nrammed you
+0x4EACBD	13	@[10]{1A}vacuumed
+0x4EACCB	15	@[10]\npoisoned you
+0x4EACEA	18	@[10]\nthrew a bomb
+0x4EACFD	16	@[10]\nthrew ice
+0x4EAD1F	16	@[11]\nhead spun
+0x4EAD41	18	@[10]\nthrew a grenade
+0x4EAD54	12	@[10]{1A}split
+0x4EADE5	14	@[11]is{1A}cursed
+0x4EADF4	20	@[10]is{1A}attack sealed{1A}
+0x4EAE09	20	@[10]is{1A}magic sealed{1A}
+0x4EAE1E	20	@[10]is{1A}action sealed{1A}
+0x4EAE86	15	@[10]moved{1A}toward@[11]
+0x4EAEA7	10	@[11]'s{1A}attack
+0x4EAEB2	18	@[11]'s{1A}overhang fell{1A}
+0x4EAEC5	16	@[11]was{1A}paralyzed{1A}
+0x4EAEE8	13	@[10]'s{1A}@[11]attack
+0x4EAEF6	16	@D shouted{1A}loudly
+0x4EAF07	15	@D licked{1A}@[11]
+0x4EAF17	16	@D defended{1A}@[11]
+0x4EAF38	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x4EAF4E	20	@[10]weakened{1A}@[11]'s magic
+0x4EAF63	22	@[11]deflected{1A}@[10]'s attack
+0x4EAF7A	22	@[10]deflected{1A}@[11]'s magic
+0x4EAF91	14	@[10]is{1A}confused
+0x4EAFA0	20	@[11]was{1A}blown into sky
+0x4EAFF8	21	@M was{1A}blown into sky
+0x4FECF0	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x4FED0B	18	@[12]gained{1A}@[11]
+0x50B20B	117	{1E}Seaerland's statue is{1A}guardian of water{1A}\n{1A}Dirty water will{1A}become clear{1  [wide 40 - cut 14]
+0x527918	18	The chest held @[11]
+0x52792B	18	@[10]gained{1A}@[11]
+0x52793E	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x527959	18	@[12]gained{1A}@[11]
+0x52799F	18	The chest held @[11]
+0x5279B2	18	@[10]gained{1A}@[11]
+0x5279C5	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5279E0	18	@[12]gained{1A}@[11]
+0x527A3D	22	@[10]has\nreceived @[11] gold
+0x52FB93	14	What a{1A}found{1A}@[11]
+0x52FBA2	18	@[10]gained{1A}@[11]
+0x52FBB5	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x52FBD0	18	@[12]gained{1A}@[11]
+0x52FCCE	134	{1E}Walking slow{1A}dangerous{1B}\n{1A}Don't you know?{1B}\n{1E}Pteradon monsters{1A}come   [wide 32 - cut 6]
+0x53A616	18	The chest held @[11]
+0x53A629	18	@[10]gained{1A}@[11]
+0x53A63C	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x53A657	18	@[12]gained{1A}@[11]
+0x53A69D	18	The chest held @[11]
+0x53A6B0	18	@[10]gained{1A}@[11]
+0x53A6C3	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x54500A	18	The chest held @[11]
+0x54501D	18	@[10]gained{1A}@[11]
+0x545030	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x54504B	18	@[12]gained{1A}@[11]
+0x545091	18	The chest held @[11]
+0x5450A4	18	@[10]gained{1A}@[11]
+0x5450B7	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5450D2	18	@[12]gained{1A}@[11]
+0x545AC6	18	The chest held @[11]
+0x545AD9	18	@[10]gained{1A}@[11]
+0x545AEC	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x545B07	18	@[12]gained{1A}@[11]
+0x545C77	18	The chest held @[11]
+0x545C8A	18	@[10]gained{1A}@[11]
+0x545C9D	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x545CB8	18	@[12]gained{1A}@[11]
+0x548868	10	@[10]'s{1A}Attack
+0x54889C	18	Evil's{1A}First attack
+0x5488CC	14	@[11]\n@[12]
+0x5488DB	14	@[10]{1A}Fled
+0x5488EA	12	@[10]{1A}Fled
+0x54890A	15	@[10]\n@[11]{1A}
+0x54892D	12	No{1A}Opponent
+0x54893A	20	@[10]\n@[11]\n
+0x54894F	17	@[11]{1A}No effect
+0x548961	24	@[11]{1A}Power vanished
+0x54898B	20	@M{1A}Defeated in battle
+0x5489C3	10	@[11]{1A}Defeated
+0x5489CE	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x5489ED	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x548A0A	20	@[12]{1A}Gained exp
+0x548A1F	18	@[11]\n{1A}@[12]
+0x548A32	27	HP became@[11]{1B}MP became@[12]
+0x548A6E	28	@[11]{1B}\n@[12]
+0x548A8B	15	@[11]{1A}Learned magic
+0x548A9B	25	@[11]{1A}HP\n@[12]
+0x548AB5	18	@[11]{1A}HP\n
+0x548AC8	25	@[11]{1A}MP\n@[12]
+0x548AE2	18	@[11]{1A}MP\n
+0x548B03	13	@[11]{1A}Set barrier
+0x548B11	14	@[10]{1A}Bubble gone
+0x548B53	21	@[10]{1A}Can attack now
+0x548B69	18	@[11]{1A}Attack blocked
+0x548B7C	22	@[10]{1A}Can use magic now
+0x548B93	18	@[11]{1A}Magic blocked
+0x548BA6	16	@[10]{1A}Can move now
+0x548BD7	15	@[10]\n@[11]{1A}
+0x548BE7	15	@[10]\n@[11]{1A}
+0x548BF7	15	@[10]\n@[11]{1A}
+0x548C1A	14	@[11]{1A}Blind
+0x548C29	14	@[10]\n{1A}Watching{1B}
+0x548C38	14	@[10]\n{1A}Preparing{1B}
+0x548C84	13	@[11]\n{1A}Poisoned{1B}
+0x548E0D	14	@[10]\ncovered you
+0x548E31	16	@[10]\nrammed you
+0x548E53	13	@[10]{1A}vacuumed
+0x548E61	15	@[10]\npoisoned you
+0x548E80	18	@[10]\nthrew a bomb
+0x548E93	16	@[10]\nthrew ice
+0x548EB5	16	@[11]\nhead spun
+0x548ED7	18	@[10]\nthrew a grenade
+0x548EEA	12	@[10]{1A}split
+0x548F7B	14	@[11]is{1A}cursed
+0x548F8A	20	@[10]is{1A}attack sealed{1A}
+0x548F9F	20	@[10]is{1A}magic sealed{1A}
+0x548FB4	20	@[10]is{1A}action sealed{1A}
+0x54901C	15	@[10]moved{1A}toward@[11]
+0x54903D	10	@[11]'s{1A}attack
+0x549048	18	@[11]'s{1A}overhang fell{1A}
+0x54905B	16	@[11]was{1A}paralyzed{1A}
+0x54907E	13	@[10]'s{1A}@[11]attack
+0x54908C	16	@D shouted{1A}loudly
+0x54909D	15	@D licked{1A}@[11]
+0x5490AD	16	@D defended{1A}@[11]
+0x5490CE	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x5490E4	20	@[10]weakened{1A}@[11]'s magic
+0x5490F9	22	@[11]deflected{1A}@[10]'s attack
+0x549110	22	@[10]deflected{1A}@[11]'s magic
+0x549127	14	@[10]is{1A}confused
+0x549136	20	@[11]was{1A}blown into sky
+0x54918E	21	@M was{1A}blown into sky
+0x559A6A	18	The chest held @[11]
+0x559A7D	18	@[10]gained{1A}@[11]
+0x559A90	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x559AAB	18	@[12]gained{1A}@[11]
+0x559AF1	18	The chest held @[11]
+0x559B04	18	@[10]gained{1A}@[11]
+0x559B17	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x559B32	18	@[12]gained{1A}@[11]
+0x559B78	18	The chest held @[11]
+0x559B8B	18	@[10]gained{1A}@[11]
+0x559B9E	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x559BB9	18	@[12]gained{1A}@[11]
+0x55BA6A	10	@[10]'s{1A}Attack
+0x55BA9E	18	Evil's{1A}First attack
+0x55BACE	14	@[11]\n@[12]
+0x55BADD	14	@[10]{1A}Fled
+0x55BAEC	12	@[10]{1A}Fled
+0x55BB0C	15	@[10]\n@[11]{1A}
+0x55BB2F	12	No{1A}Opponent
+0x55BB3C	20	@[10]\n@[11]\n
+0x55BB51	17	@[11]{1A}No effect
+0x55BB63	24	@[11]{1A}Power vanished
+0x55BB8D	20	@M{1A}Defeated in battle
+0x55BBC5	10	@[11]{1A}Defeated
+0x55BD3C	20	@[12]{1A}Gained exp
+0x55BD51	18	@[11]\n{1A}@[12]
+0x55BD64	27	HP became@[11]{1B}MP became@[12]
+0x55BDA0	28	@[11]{1B}\n@[12]
+0x55BDBD	15	@[11]{1A}Learned magic
+0x55BDCD	25	@[11]{1A}HP\n@[12]
+0x55BDE7	18	@[11]{1A}HP\n
+0x55BDFA	25	@[11]{1A}MP\n@[12]
+0x55BE14	18	@[11]{1A}MP\n
+0x55BE35	13	@[11]{1A}Set barrier
+0x55BE43	14	@[10]{1A}Bubble gone
+0x55BE85	21	@[10]{1A}Can attack now
+0x55BE9B	18	@[11]{1A}Attack blocked
+0x55BEAE	22	@[10]{1A}Can use magic now
+0x55BEC5	18	@[11]{1A}Magic blocked
+0x55BED8	16	@[10]{1A}Can move now
+0x55BF09	15	@[10]\n@[11]{1A}
+0x55BF19	15	@[10]\n@[11]{1A}
+0x55BF29	15	@[10]\n@[11]{1A}
+0x55BF4C	14	@[11]{1A}Blind
+0x55BF5B	14	@[10]\n{1A}Watching{1B}
+0x55BF6A	14	@[10]\n{1A}Preparing{1B}
+0x55BFB6	13	@[11]\n{1A}Poisoned{1B}
+0x55C00F	14	@[10]\ncovered you
+0x55C033	16	@[10]\nrammed you
+0x55C055	13	@[10]{1A}vacuumed
+0x55C063	15	@[10]\npoisoned you
+0x55C082	18	@[10]\nthrew a bomb
+0x55C095	16	@[10]\nthrew ice
+0x55C0B7	16	@[11]\nhead spun
+0x55C0D9	18	@[10]\nthrew a grenade
+0x55C0EC	12	@[10]{1A}split
+0x55C17D	14	@[11]is{1A}cursed
+0x55C18C	20	@[10]is{1A}attack sealed{1A}
+0x55C1A1	20	@[10]is{1A}magic sealed{1A}
+0x55C1B6	20	@[10]is{1A}action sealed{1A}
+0x55C21E	15	@[10]moved{1A}toward@[11]
+0x55C23F	10	@[11]'s{1A}attack
+0x55C24A	18	@[11]'s{1A}overhang fell{1A}
+0x55C25D	16	@[11]was{1A}paralyzed{1A}
+0x55C280	13	@[10]'s{1A}@[11]attack
+0x55C28E	16	@D shouted{1A}loudly
+0x55C29F	15	@D licked{1A}@[11]
+0x55C2AF	16	@D defended{1A}@[11]
+0x55C2D0	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x55C2E6	20	@[10]weakened{1A}@[11]'s magic
+0x55C2FB	22	@[11]deflected{1A}@[10]'s attack
+0x55C312	22	@[10]deflected{1A}@[11]'s magic
+0x55C329	14	@[10]is{1A}confused
+0x55C338	20	@[11]was{1A}blown into sky
+0x55C390	21	@M was{1A}blown into sky
+0x57CB1F	18	The chest held @[11]
+0x57CB32	18	@[10]gained{1A}@[11]
+0x57CB45	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x57CB60	18	@[12]gained{1A}@[11]
+0x57CCE7	18	The chest held @[11]
+0x57CCFA	18	@[10]gained{1A}@[11]
+0x57CD0D	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x57CD28	18	@[12]gained{1A}@[11]
+0x57D6AA	18	The chest held @[11]
+0x57D6BD	18	@[10]gained{1A}@[11]
+0x57D6D0	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x57D6EB	18	@[12]gained{1A}@[11]
+0x57D731	18	The chest held @[11]
+0x57D744	18	@[10]gained{1A}@[11]
+0x57D757	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x57D772	18	@[12]gained{1A}@[11]
+0x57D7B8	18	The chest held @[11]
+0x57D7CB	18	@[10]gained{1A}@[11]
+0x57D7DE	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x57D7F9	18	@[12]gained{1A}@[11]
+0x57D83F	18	The chest held @[11]
+0x57D852	18	@[10]gained{1A}@[11]
+0x57D865	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x57D880	18	@[12]gained{1A}@[11]
+0x5805B2	10	@[10]'s{1A}Attack
+0x5805E6	18	Evil's{1A}First attack
+0x580616	14	@[11]\n@[12]
+0x580625	14	@[10]{1A}Fled
+0x580634	12	@[10]{1A}Fled
+0x580654	15	@[10]\n@[11]{1A}
+0x580677	12	No{1A}Opponent
+0x580684	20	@[10]\n@[11]\n
+0x580699	17	@[11]{1A}No effect
+0x5806AB	24	@[11]{1A}Power vanished
+0x5806D5	20	@M{1A}Defeated in battle
+0x58070D	10	@[11]{1A}Defeated
+0x580718	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x580737	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x580754	20	@[12]{1A}Gained exp
+0x580769	18	@[11]\n{1A}@[12]
+0x58077C	27	HP became@[11]{1B}MP became@[12]
+0x580915	25	@[11]{1A}HP\n@[12]
+0x58092F	18	@[11]{1A}HP\n
+0x580942	25	@[11]{1A}MP\n@[12]
+0x58095C	18	@[11]{1A}MP\n
+0x58097D	13	@[11]{1A}Set barrier
+0x58098B	14	@[10]{1A}Bubble gone
+0x5809CD	21	@[10]{1A}Can attack now
+0x5809E3	18	@[11]{1A}Attack blocked
+0x5809F6	22	@[10]{1A}Can use magic now
+0x580A0D	18	@[11]{1A}Magic blocked
+0x580A20	16	@[10]{1A}Can move now
+0x580A51	15	@[10]\n@[11]{1A}
+0x580A61	15	@[10]\n@[11]{1A}
+0x580A71	15	@[10]\n@[11]{1A}
+0x580A94	14	@[11]{1A}Blind
+0x580AA3	14	@[10]\n{1A}Watching{1B}
+0x580AB2	14	@[10]\n{1A}Preparing{1B}
+0x580AFE	13	@[11]\n{1A}Poisoned{1B}
+0x580B57	14	@[10]\ncovered you
+0x580B7B	16	@[10]\nrammed you
+0x580B9D	13	@[10]{1A}vacuumed
+0x580BAB	15	@[10]\npoisoned you
+0x580BCA	18	@[10]\nthrew a bomb
+0x580BDD	16	@[10]\nthrew ice
+0x580BFF	16	@[11]\nhead spun
+0x580C21	18	@[10]\nthrew a grenade
+0x580C34	12	@[10]{1A}split
+0x580CC5	14	@[11]is{1A}cursed
+0x580CD4	20	@[10]is{1A}attack sealed{1A}
+0x580CE9	20	@[10]is{1A}magic sealed{1A}
+0x580CFE	20	@[10]is{1A}action sealed{1A}
+0x580D66	15	@[10]moved{1A}toward@[11]
+0x580D87	10	@[11]'s{1A}attack
+0x580D92	18	@[11]'s{1A}overhang fell{1A}
+0x580DA5	16	@[11]was{1A}paralyzed{1A}
+0x580DC8	13	@[10]'s{1A}@[11]attack
+0x580DD6	16	@D shouted{1A}loudly
+0x580DE7	15	@D licked{1A}@[11]
+0x580DF7	16	@D defended{1A}@[11]
+0x580E18	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x580E2E	20	@[10]weakened{1A}@[11]'s magic
+0x580E43	22	@[11]deflected{1A}@[10]'s attack
+0x580E5A	22	@[10]deflected{1A}@[11]'s magic
+0x580E71	14	@[10]is{1A}confused
+0x580E80	20	@[11]was{1A}blown into sky
+0x580ED8	21	@M was{1A}blown into sky
+0x59027F	144	{1E}This{1A}is{1A}\n{1A}One who saved my life{1B}\n{1A}\n{1E}Grateful{1A}\n{1A}\n{1E}Saved  [wide 39 - cut 13]
+0x5910C2	10	@[10]'s{1A}Attack
+0x5910F6	18	Evil's{1A}First attack
+0x591126	14	@[11]\n@[12]
+0x591135	14	@[10]{1A}Fled
+0x591144	12	@[10]{1A}Fled
+0x591164	15	@[10]\n@[11]{1A}
+0x591187	12	No{1A}Opponent
+0x591194	20	@[10]\n@[11]\n
+0x5911A9	17	@[11]{1A}No effect
+0x5911BB	24	@[11]{1A}Power vanished
+0x5911E5	20	@M{1A}Defeated in battle
+0x59121D	10	@[11]{1A}Defeated
+0x591394	20	@[12]{1A}Gained exp
+0x5913A9	18	@[11]\n{1A}@[12]
+0x5913BC	27	HP became@[11]{1B}MP became@[12]
+0x5913F8	28	@[11]{1B}\n@[12]
+0x591415	15	@[11]{1A}Learned magic
+0x591425	25	@[11]{1A}HP\n@[12]
+0x59143F	18	@[11]{1A}HP\n
+0x591452	25	@[11]{1A}MP\n@[12]
+0x59146C	18	@[11]{1A}MP\n
+0x59148D	13	@[11]{1A}Set barrier
+0x59149B	14	@[10]{1A}Bubble gone
+0x5914DD	21	@[10]{1A}Can attack now
+0x5914F3	18	@[11]{1A}Attack blocked
+0x591506	22	@[10]{1A}Can use magic now
+0x59151D	18	@[11]{1A}Magic blocked
+0x591530	16	@[10]{1A}Can move now
+0x591561	15	@[10]\n@[11]{1A}
+0x591571	15	@[10]\n@[11]{1A}
+0x591581	15	@[10]\n@[11]{1A}
+0x5915A4	14	@[11]{1A}Blind
+0x5915B3	14	@[10]\n{1A}Watching{1B}
+0x5915C2	14	@[10]\n{1A}Preparing{1B}
+0x59160E	13	@[11]\n{1A}Poisoned{1B}
+0x591667	14	@[10]\ncovered you
+0x59168B	16	@[10]\nrammed you
+0x5916AD	13	@[10]{1A}vacuumed
+0x5916BB	15	@[10]\npoisoned you
+0x5916DA	18	@[10]\nthrew a bomb
+0x5916ED	16	@[10]\nthrew ice
+0x59170F	16	@[11]\nhead spun
+0x591731	18	@[10]\nthrew a grenade
+0x591744	12	@[10]{1A}split
+0x5917D5	14	@[11]is{1A}cursed
+0x5917E4	20	@[10]is{1A}attack sealed{1A}
+0x5917F9	20	@[10]is{1A}magic sealed{1A}
+0x59180E	20	@[10]is{1A}action sealed{1A}
+0x591876	15	@[10]moved{1A}toward@[11]
+0x591897	10	@[11]'s{1A}attack
+0x5918A2	18	@[11]'s{1A}overhang fell{1A}
+0x5918B5	16	@[11]was{1A}paralyzed{1A}
+0x5918D8	13	@[10]'s{1A}@[11]attack
+0x5918E6	16	@D shouted{1A}loudly
+0x5918F7	15	@D licked{1A}@[11]
+0x591907	16	@D defended{1A}@[11]
+0x591928	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x59193E	20	@[10]weakened{1A}@[11]'s magic
+0x591953	22	@[11]deflected{1A}@[10]'s attack
+0x59196A	22	@[10]deflected{1A}@[11]'s magic
+0x591981	14	@[10]is{1A}confused
+0x591990	20	@[11]was{1A}blown into sky
+0x5919E8	21	@M was{1A}blown into sky
+0x5A5795	17	@D\nbreathed again
+0x5A57E7	18	The chest held @[11]
+0x5A57FA	18	@[10]gained{1A}@[11]
+0x5A580D	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5A5828	18	@[12]gained{1A}@[11]
+0x5A586E	18	The chest held @[11]
+0x5A5881	18	@[10]gained{1A}@[11]
+0x5A5894	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5A58AF	18	@[12]gained{1A}@[11]
+0x5A5B91	18	The chest held @[11]
+0x5A5BA4	18	@[10]gained{1A}@[11]
+0x5A5BB7	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5A5BD2	18	@[12]gained{1A}@[11]
+0x5A5FD2	18	The chest held @[11]
+0x5A5FE5	18	@[10]gained{1A}@[11]
+0x5A5FF8	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5A6013	18	@[12]gained{1A}@[11]
+0x5A6070	22	@[10]has\nreceived @[11] gold
+0x5A62BD	22	@[10]has\nreceived @[11] gold
+0x5A647F	18	The chest held @[11]
+0x5A6492	18	@[10]gained{1A}@[11]
+0x5A64A5	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5A64C0	18	@[12]gained{1A}@[11]
+0x5A85A8	10	@[10]'s{1A}Attack
+0x5A85DC	18	Evil's{1A}First attack
+0x5A860C	14	@[11]\n@[12]
+0x5A861B	14	@[10]{1A}Fled
+0x5A862A	12	@[10]{1A}Fled
+0x5A864A	15	@[10]\n@[11]{1A}
+0x5A866D	12	No{1A}Opponent
+0x5A867A	20	@[10]\n@[11]\n
+0x5A868F	17	@[11]{1A}No effect
+0x5A86A1	24	@[11]{1A}Power vanished
+0x5A86CB	20	@M{1A}Defeated in battle
+0x5A8703	10	@[11]{1A}Defeated
+0x5A870E	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x5A872D	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x5A874A	20	@[12]{1A}Gained exp
+0x5A875F	18	@[11]\n{1A}@[12]
+0x5A8772	27	HP became@[11]{1B}MP became@[12]
+0x5A87AE	28	@[11]{1B}\n@[12]
+0x5A87CB	15	@[11]{1A}Learned magic
+0x5A87DB	25	@[11]{1A}HP\n@[12]
+0x5A87F5	18	@[11]{1A}HP\n
+0x5A8808	25	@[11]{1A}MP\n@[12]
+0x5A8822	18	@[11]{1A}MP\n
+0x5A8843	13	@[11]{1A}Set barrier
+0x5A8851	14	@[10]{1A}Bubble gone
+0x5A8893	21	@[10]{1A}Can attack now
+0x5A88A9	18	@[11]{1A}Attack blocked
+0x5A88BC	22	@[10]{1A}Can use magic now
+0x5A88D3	18	@[11]{1A}Magic blocked
+0x5A88E6	16	@[10]{1A}Can move now
+0x5A8917	15	@[10]\n@[11]{1A}
+0x5A8927	15	@[10]\n@[11]{1A}
+0x5A8937	15	@[10]\n@[11]{1A}
+0x5A895A	14	@[11]{1A}Blind
+0x5A8969	14	@[10]\n{1A}Watching{1B}
+0x5A8978	14	@[10]\n{1A}Preparing{1B}
+0x5A89C4	13	@[11]\n{1A}Poisoned{1B}
+0x5A8A1D	14	@[10]\ncovered you
+0x5A8A41	16	@[10]\nrammed you
+0x5A8A63	13	@[10]{1A}vacuumed
+0x5A8A71	15	@[10]\npoisoned you
+0x5A8A90	18	@[10]\nthrew a bomb
+0x5A8AA3	16	@[10]\nthrew ice
+0x5A8AC5	16	@[11]\nhead spun
+0x5A8CBB	14	@[11]is{1A}cursed
+0x5A8CCA	20	@[10]is{1A}attack sealed{1A}
+0x5A8CDF	20	@[10]is{1A}magic sealed{1A}
+0x5A8CF4	20	@[10]is{1A}action sealed{1A}
+0x5A8D5C	15	@[10]moved{1A}toward@[11]
+0x5A8D7D	10	@[11]'s{1A}attack
+0x5A8D88	18	@[11]'s{1A}overhang fell{1A}
+0x5A8D9B	16	@[11]was{1A}paralyzed{1A}
+0x5A8DBE	13	@[10]'s{1A}@[11]attack
+0x5A8DCC	16	@D shouted{1A}loudly
+0x5A8DDD	15	@D licked{1A}@[11]
+0x5A8DED	16	@D defended{1A}@[11]
+0x5A8E0E	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x5A8E24	20	@[10]weakened{1A}@[11]'s magic
+0x5A8E39	22	@[11]deflected{1A}@[10]'s attack
+0x5A8E50	22	@[10]deflected{1A}@[11]'s magic
+0x5A8E67	14	@[10]is{1A}confused
+0x5A8E76	20	@[11]was{1A}blown into sky
+0x5A8ECE	21	@M was{1A}blown into sky
+0x5B3380	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5B339B	18	@[12]gained{1A}@[11]
+0x5B33FA	85	{1E}I'll do{1A}no more bad things{1B}\n{1A}Really{1A}shy snowman{1A}\n{1A}\n{1E}Under eter  [wide 27 - cut 1]
+0x5B497D	10	@[10]'s{1A}Attack
+0x5B49B1	18	Evil's{1A}First attack
+0x5B49E1	14	@[11]\n@[12]
+0x5B49F0	14	@[10]{1A}Fled
+0x5B49FF	12	@[10]{1A}Fled
+0x5B4A1F	15	@[10]\n@[11]{1A}
+0x5B4A42	12	No{1A}Opponent
+0x5B4A4F	20	@[10]\n@[11]\n
+0x5B4A64	17	@[11]{1A}No effect
+0x5B4A76	24	@[11]{1A}Power vanished
+0x5B4AA0	20	@M{1A}Defeated in battle
+0x5B4AD8	10	@[11]{1A}Defeated
+0x5B4AE3	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x5B4B02	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x5B4B1F	20	@[12]{1A}Gained exp
+0x5B4B34	18	@[11]\n{1A}@[12]
+0x5B4B47	27	HP became@[11]{1B}MP became@[12]
+0x5B4B83	28	@[11]{1B}\n@[12]
+0x5B4BA0	15	@[11]{1A}Learned magic
+0x5B4BB0	25	@[11]{1A}HP\n@[12]
+0x5B4BCA	18	@[11]{1A}HP\n
+0x5B4D48	13	@[11]{1A}Set barrier
+0x5B4D56	14	@[10]{1A}Bubble gone
+0x5B4D98	21	@[10]{1A}Can attack now
+0x5B4DAE	18	@[11]{1A}Attack blocked
+0x5B4DC1	22	@[10]{1A}Can use magic now
+0x5B4DD8	18	@[11]{1A}Magic blocked
+0x5B4DEB	16	@[10]{1A}Can move now
+0x5B4E1C	15	@[10]\n@[11]{1A}
+0x5B4E2C	15	@[10]\n@[11]{1A}
+0x5B4E3C	15	@[10]\n@[11]{1A}
+0x5B4E5F	14	@[11]{1A}Blind
+0x5B4E6E	14	@[10]\n{1A}Watching{1B}
+0x5B4E7D	14	@[10]\n{1A}Preparing{1B}
+0x5B4EC9	13	@[11]\n{1A}Poisoned{1B}
+0x5B4F22	14	@[10]\ncovered you
+0x5B4F46	16	@[10]\nrammed you
+0x5B4F68	13	@[10]{1A}vacuumed
+0x5B4F76	15	@[10]\npoisoned you
+0x5B4F95	18	@[10]\nthrew a bomb
+0x5B4FA8	16	@[10]\nthrew ice
+0x5B4FCA	16	@[11]\nhead spun
+0x5B4FEC	18	@[10]\nthrew a grenade
+0x5B4FFF	12	@[10]{1A}split
+0x5B5090	14	@[11]is{1A}cursed
+0x5B509F	20	@[10]is{1A}attack sealed{1A}
+0x5B50B4	20	@[10]is{1A}magic sealed{1A}
+0x5B50C9	20	@[10]is{1A}action sealed{1A}
+0x5B5131	15	@[10]moved{1A}toward@[11]
+0x5B5152	10	@[11]'s{1A}attack
+0x5B515D	18	@[11]'s{1A}overhang fell{1A}
+0x5B5170	16	@[11]was{1A}paralyzed{1A}
+0x5B5193	13	@[10]'s{1A}@[11]attack
+0x5B51A1	16	@D shouted{1A}loudly
+0x5B51B2	15	@D licked{1A}@[11]
+0x5B51C2	16	@D defended{1A}@[11]
+0x5B51E3	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x5B51F9	20	@[10]weakened{1A}@[11]'s magic
+0x5B520E	22	@[11]deflected{1A}@[10]'s attack
+0x5B5225	22	@[10]deflected{1A}@[11]'s magic
+0x5B523C	14	@[10]is{1A}confused
+0x5B524B	20	@[11]was{1A}blown into sky
+0x5B52A3	21	@M was{1A}blown into sky
+0x5C2792	186	{1E}What{1A}\nRusty spear{1A}\n{1A}\n{1E}Phew{1B}{1A}Feeling good{1A}\n{1A}Saved{1B}\n{1A}  [wide 29 - cut 3]
+0x5D475F	18	The chest held @[11]
+0x5D4772	18	@[10]gained{1A}@[11]
+0x5D4785	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5D47A0	18	@[12]gained{1A}@[11]
+0x5D9EE1	10	@[10]'s{1A}Attack
+0x5D9F15	18	Evil's{1A}First attack
+0x5D9F45	14	@[11]\n@[12]
+0x5D9F54	14	@[10]{1A}Fled
+0x5D9F63	12	@[10]{1A}Fled
+0x5D9F83	15	@[10]\n@[11]{1A}
+0x5D9FA6	12	No{1A}Opponent
+0x5D9FB3	20	@[10]\n@[11]\n
+0x5D9FC8	17	@[11]{1A}No effect
+0x5D9FDA	24	@[11]{1A}Power vanished
+0x5DA004	20	@M{1A}Defeated in battle
+0x5DA03C	10	@[11]{1A}Defeated
+0x5DA047	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x5DA066	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x5DA083	20	@[12]{1A}Gained exp
+0x5DA098	18	@[11]\n{1A}@[12]
+0x5DA0AB	27	HP became@[11]{1B}MP became@[12]
+0x5DA0E7	28	@[11]{1B}\n@[12]
+0x5DA25E	18	@[11]{1A}HP\n
+0x5DA271	25	@[11]{1A}MP\n@[12]
+0x5DA28B	18	@[11]{1A}MP\n
+0x5DA2AC	13	@[11]{1A}Set barrier
+0x5DA2BA	14	@[10]{1A}Bubble gone
+0x5DA2FC	21	@[10]{1A}Can attack now
+0x5DA312	18	@[11]{1A}Attack blocked
+0x5DA325	22	@[10]{1A}Can use magic now
+0x5DA33C	18	@[11]{1A}Magic blocked
+0x5DA34F	16	@[10]{1A}Can move now
+0x5DA380	15	@[10]\n@[11]{1A}
+0x5DA390	15	@[10]\n@[11]{1A}
+0x5DA3A0	15	@[10]\n@[11]{1A}
+0x5DA3C3	14	@[11]{1A}Blind
+0x5DA3D2	14	@[10]\n{1A}Watching{1B}
+0x5DA3E1	14	@[10]\n{1A}Preparing{1B}
+0x5DA42D	13	@[11]\n{1A}Poisoned{1B}
+0x5DA486	14	@[10]\ncovered you
+0x5DA4AA	16	@[10]\nrammed you
+0x5DA4CC	13	@[10]{1A}vacuumed
+0x5DA4DA	15	@[10]\npoisoned you
+0x5DA4F9	18	@[10]\nthrew a bomb
+0x5DA50C	16	@[10]\nthrew ice
+0x5DA52E	16	@[11]\nhead spun
+0x5DA550	18	@[10]\nthrew a grenade
+0x5DA563	12	@[10]{1A}split
+0x5DA5F4	14	@[11]is{1A}cursed
+0x5DA603	20	@[10]is{1A}attack sealed{1A}
+0x5DA618	20	@[10]is{1A}magic sealed{1A}
+0x5DA62D	20	@[10]is{1A}action sealed{1A}
+0x5DA695	15	@[10]moved{1A}toward@[11]
+0x5DA6B6	10	@[11]'s{1A}attack
+0x5DA6C1	18	@[11]'s{1A}overhang fell{1A}
+0x5DA6D4	16	@[11]was{1A}paralyzed{1A}
+0x5DA6F7	13	@[10]'s{1A}@[11]attack
+0x5DA705	16	@D shouted{1A}loudly
+0x5DA716	15	@D licked{1A}@[11]
+0x5DA726	16	@D defended{1A}@[11]
+0x5DA747	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x5DA75D	20	@[10]weakened{1A}@[11]'s magic
+0x5DA772	22	@[11]deflected{1A}@[10]'s attack
+0x5DA789	22	@[10]deflected{1A}@[11]'s magic
+0x5DA7A0	14	@[10]is{1A}confused
+0x5DA7AF	20	@[11]was{1A}blown into sky
+0x5DA807	21	@M was{1A}blown into sky
+0x5F9665	18	The chest held @[11]
+0x5F9678	18	@[10]gained{1A}@[11]
+0x5F968B	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5F96A6	18	@[12]gained{1A}@[11]
+0x5F96EC	13	Found\n@[11]
+0x5F96FA	18	@[10]gained{1A}@[11]
+0x5F970D	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5F9728	18	@[12]gained{1A}@[11]
+0x5FE685	18	The chest held @[11]
+0x5FE698	18	@[10]gained{1A}@[11]
+0x5FE6AB	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5FE6C6	18	@[12]gained{1A}@[11]
+0x5FE70C	18	The chest held @[11]
+0x5FE71F	18	@[10]gained{1A}@[11]
+0x5FE732	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5FE74D	18	@[12]gained{1A}@[11]
+0x5FE793	18	The chest held @[11]
+0x5FE7A6	18	@[10]gained{1A}@[11]
+0x5FE7B9	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5FE7D4	18	@[12]gained{1A}@[11]
+0x5FEA03	18	The chest held @[11]
+0x5FEA16	18	@[10]gained{1A}@[11]
+0x5FEA29	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5FEA44	18	@[12]gained{1A}@[11]
+0x5FEA8A	18	The chest held @[11]
+0x5FEA9D	18	@[10]gained{1A}@[11]
+0x5FEAB0	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x5FEACB	18	@[12]gained{1A}@[11]
+0x5FFBB1	10	@[10]'s{1A}Attack
+0x5FFBE5	18	Evil's{1A}First attack
+0x5FFC15	14	@[11]\n@[12]
+0x5FFC24	14	@[10]{1A}Fled
+0x5FFC33	12	@[10]{1A}Fled
+0x5FFC53	15	@[10]\n@[11]{1A}
+0x5FFC76	12	No{1A}Opponent
+0x5FFC83	20	@[10]\n@[11]\n
+0x5FFC98	17	@[11]{1A}No effect
+0x5FFCAA	24	@[11]{1A}Power vanished
+0x5FFCD4	20	@M{1A}Defeated in battle
+0x5FFD0C	10	@[11]{1A}Defeated
+0x5FFD17	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x5FFD36	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x5FFD53	20	@[12]{1A}Gained exp
+0x5FFD68	18	@[11]\n{1A}@[12]
+0x5FFD7B	27	HP became@[11]{1B}MP became@[12]
+0x5FFDB7	28	@[11]{1B}\n@[12]
+0x5FFDD4	15	@[11]{1A}Learned magic
+0x5FFDE4	25	@[11]{1A}HP\n@[12]
+0x5FFDFE	18	@[11]{1A}HP\n
+0x5FFE11	25	@[11]{1A}MP\n@[12]
+0x5FFE2B	18	@[11]{1A}MP\n
+0x5FFE4C	13	@[11]{1A}Set barrier
+0x5FFE5A	14	@[10]{1A}Bubble gone
+0x5FFE9C	21	@[10]{1A}Can attack now
+0x5FFEB2	18	@[11]{1A}Attack blocked
+0x5FFEC5	22	@[10]{1A}Can use magic now
+0x5FFEDC	18	@[11]{1A}Magic blocked
+0x5FFEEF	16	@[10]{1A}Can move now
+0x5FFF20	15	@[10]\n@[11]{1A}
+0x5FFF30	15	@[10]\n@[11]{1A}
+0x5FFF40	15	@[10]\n@[11]{1A}
+0x6000B1	14	@[10]\n{1A}Preparing{1B}
+0x6000FD	13	@[11]\n{1A}Poisoned{1B}
+0x600156	14	@[10]\ncovered you
+0x60017A	16	@[10]\nrammed you
+0x60019C	13	@[10]{1A}vacuumed
+0x6001AA	15	@[10]\npoisoned you
+0x6001C9	18	@[10]\nthrew a bomb
+0x6001DC	16	@[10]\nthrew ice
+0x6001FE	16	@[11]\nhead spun
+0x600220	18	@[10]\nthrew a grenade
+0x600233	12	@[10]{1A}split
+0x6002C4	14	@[11]is{1A}cursed
+0x6002D3	20	@[10]is{1A}attack sealed{1A}
+0x6002E8	20	@[10]is{1A}magic sealed{1A}
+0x6002FD	20	@[10]is{1A}action sealed{1A}
+0x600365	15	@[10]moved{1A}toward@[11]
+0x600386	10	@[11]'s{1A}attack
+0x600391	18	@[11]'s{1A}overhang fell{1A}
+0x6003A4	16	@[11]was{1A}paralyzed{1A}
+0x6003C7	13	@[10]'s{1A}@[11]attack
+0x6003D5	16	@D shouted{1A}loudly
+0x6003E6	15	@D licked{1A}@[11]
+0x6003F6	16	@D defended{1A}@[11]
+0x600417	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x60042D	20	@[10]weakened{1A}@[11]'s magic
+0x600442	22	@[11]deflected{1A}@[10]'s attack
+0x600459	22	@[10]deflected{1A}@[11]'s magic
+0x600470	14	@[10]is{1A}confused
+0x60047F	20	@[11]was{1A}blown into sky
+0x6004D7	21	@M was{1A}blown into sky
+0x610BFF	122	{1E}Well{1A}\nYou came{1A}\nall the way{1A}\nto this island{1A}\n{1A}\n{1E}We're from{1A}\  [wide 31 - cut 5]
+0x630C4B	18	The chest held @[11]
+0x630DBC	18	@[12]gained{1A}@[11]
+0x630E02	18	The chest held @[11]
+0x630E15	18	@[10]gained{1A}@[11]
+0x630E28	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x630E43	18	@[12]gained{1A}@[11]
+0x63B7CF	10	@[10]'s{1A}Attack
+0x63B803	18	Evil's{1A}First attack
+0x63B833	14	@[11]\n@[12]
+0x63B842	14	@[10]{1A}Fled
+0x63B851	12	@[10]{1A}Fled
+0x63B871	15	@[10]\n@[11]{1A}
+0x63B894	12	No{1A}Opponent
+0x63B8A1	20	@[10]\n@[11]\n
+0x63B8B6	17	@[11]{1A}No effect
+0x63B8C8	24	@[11]{1A}Power vanished
+0x63B8F2	20	@M{1A}Defeated in battle
+0x63B92A	10	@[11]{1A}Defeated
+0x63B935	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x63B954	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x63B971	20	@[12]{1A}Gained exp
+0x63B986	18	@[11]\n{1A}@[12]
+0x63B999	27	HP became@[11]{1B}MP became@[12]
+0x63B9D5	28	@[11]{1B}\n@[12]
+0x63B9F2	15	@[11]{1A}Learned magic
+0x63BA02	25	@[11]{1A}HP\n@[12]
+0x63BA1C	18	@[11]{1A}HP\n
+0x63BA2F	25	@[11]{1A}MP\n@[12]
+0x63BA49	18	@[11]{1A}MP\n
+0x63BA6A	13	@[11]{1A}Set barrier
+0x63BA78	14	@[10]{1A}Bubble gone
+0x63BABA	21	@[10]{1A}Can attack now
+0x63BAD0	18	@[11]{1A}Attack blocked
+0x63BC3D	16	@[10]{1A}Can move now
+0x63BC6E	15	@[10]\n@[11]{1A}
+0x63BC7E	15	@[10]\n@[11]{1A}
+0x63BC8E	15	@[10]\n@[11]{1A}
+0x63BCB1	14	@[11]{1A}Blind
+0x63BCC0	14	@[10]\n{1A}Watching{1B}
+0x63BCCF	14	@[10]\n{1A}Preparing{1B}
+0x63BD1B	13	@[11]\n{1A}Poisoned{1B}
+0x63BD74	14	@[10]\ncovered you
+0x63BD98	16	@[10]\nrammed you
+0x63BDBA	13	@[10]{1A}vacuumed
+0x63BDC8	15	@[10]\npoisoned you
+0x63BDE7	18	@[10]\nthrew a bomb
+0x63BDFA	16	@[10]\nthrew ice
+0x63BE1C	16	@[11]\nhead spun
+0x63BE3E	18	@[10]\nthrew a grenade
+0x63BE51	12	@[10]{1A}split
+0x63BEE2	14	@[11]is{1A}cursed
+0x63BEF1	20	@[10]is{1A}attack sealed{1A}
+0x63BF06	20	@[10]is{1A}magic sealed{1A}
+0x63BF1B	20	@[10]is{1A}action sealed{1A}
+0x63BF83	15	@[10]moved{1A}toward@[11]
+0x63BFA4	10	@[11]'s{1A}attack
+0x63BFAF	18	@[11]'s{1A}overhang fell{1A}
+0x63BFC2	16	@[11]was{1A}paralyzed{1A}
+0x63BFE5	13	@[10]'s{1A}@[11]attack
+0x63BFF3	16	@D shouted{1A}loudly
+0x63C004	15	@D licked{1A}@[11]
+0x63C014	16	@D defended{1A}@[11]
+0x63C035	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x63C04B	20	@[10]weakened{1A}@[11]'s magic
+0x63C060	22	@[11]deflected{1A}@[10]'s attack
+0x63C077	22	@[10]deflected{1A}@[11]'s magic
+0x63C08E	14	@[10]is{1A}confused
+0x63C09D	20	@[11]was{1A}blown into sky
+0x63C0F5	21	@M was{1A}blown into sky
+0x642FB1	80	{1E}Gyah{1B}{1A}\nGyah{1B}\n{1A}\n{1A}\n{1E}Pteradon{1A}\n{1A}descended{1B}\n{1A}\n{1A}\n{  [over 1 - cut 1]
+0x64890D	10	@[10]'s{1A}Attack
+0x648941	18	Evil's{1A}First attack
+0x648971	14	@[11]\n@[12]
+0x648980	14	@[10]{1A}Fled
+0x64898F	12	@[10]{1A}Fled
+0x6489AF	15	@[10]\n@[11]{1A}
+0x6489D2	12	No{1A}Opponent
+0x6489DF	20	@[10]\n@[11]\n
+0x6489F4	17	@[11]{1A}No effect
+0x648A06	24	@[11]{1A}Power vanished
+0x648A30	20	@M{1A}Defeated in battle
+0x648A68	10	@[11]{1A}Defeated
+0x648A73	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x648A92	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x648AAF	20	@[12]{1A}Gained exp
+0x648AC4	18	@[11]\n{1A}@[12]
+0x648AD7	27	HP became@[11]{1B}MP became@[12]
+0x648B13	28	@[11]{1B}\n@[12]
+0x648B30	15	@[11]{1A}Learned magic
+0x648B40	25	@[11]{1A}HP\n@[12]
+0x648B5A	18	@[11]{1A}HP\n
+0x648B6D	25	@[11]{1A}MP\n@[12]
+0x648B87	18	@[11]{1A}MP\n
+0x648BA8	13	@[11]{1A}Set barrier
+0x648BB6	14	@[10]{1A}Bubble gone
+0x648BF8	21	@[10]{1A}Can attack now
+0x648C0E	18	@[11]{1A}Attack blocked
+0x648C21	22	@[10]{1A}Can use magic now
+0x648C38	18	@[11]{1A}Magic blocked
+0x648C4B	16	@[10]{1A}Can move now
+0x648C7C	15	@[10]\n@[11]{1A}
+0x648C8C	15	@[10]\n@[11]{1A}
+0x648C9C	15	@[10]\n@[11]{1A}
+0x648CBF	14	@[11]{1A}Blind
+0x648CCE	14	@[10]\n{1A}Watching{1B}
+0x648CDD	14	@[10]\n{1A}Preparing{1B}
+0x648D29	13	@[11]\n{1A}Poisoned{1B}
+0x648D82	14	@[10]\ncovered you
+0x648DA6	16	@[10]\nrammed you
+0x648DC8	13	@[10]{1A}vacuumed
+0x648DD6	15	@[10]\npoisoned you
+0x648DF5	18	@[10]\nthrew a bomb
+0x648E08	16	@[10]\nthrew ice
+0x648E2A	16	@[11]\nhead spun
+0x648F8F	12	@[10]{1A}split
+0x649020	14	@[11]is{1A}cursed
+0x64902F	20	@[10]is{1A}attack sealed{1A}
+0x649044	20	@[10]is{1A}magic sealed{1A}
+0x649059	20	@[10]is{1A}action sealed{1A}
+0x6490C1	15	@[10]moved{1A}toward@[11]
+0x6490E2	10	@[11]'s{1A}attack
+0x6490ED	18	@[11]'s{1A}overhang fell{1A}
+0x649100	16	@[11]was{1A}paralyzed{1A}
+0x649123	13	@[10]'s{1A}@[11]attack
+0x649131	16	@D shouted{1A}loudly
+0x649142	15	@D licked{1A}@[11]
+0x649152	16	@D defended{1A}@[11]
+0x649173	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x649189	20	@[10]weakened{1A}@[11]'s magic
+0x64919E	22	@[11]deflected{1A}@[10]'s attack
+0x6491B5	22	@[10]deflected{1A}@[11]'s magic
+0x6491CC	14	@[10]is{1A}confused
+0x6491DB	20	@[11]was{1A}blown into sky
+0x649233	21	@M was{1A}blown into sky
+0x658A01	18	The chest held @[11]
+0x658A14	18	@[10]gained{1A}@[11]
+0x658A27	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x658A42	18	@[12]gained{1A}@[11]
+0x658A88	18	The chest held @[11]
+0x658A9B	18	@[10]gained{1A}@[11]
+0x658AAE	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x658AC9	18	@[12]gained{1A}@[11]
+0x66787E	13	Found\n@[11]
+0x66788C	18	@[10]gained{1A}@[11]
+0x66789F	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x6678BA	18	@[12]gained{1A}@[11]
+0x67A164	18	The chest held @[11]
+0x67A177	18	@[10]gained{1A}@[11]
+0x67A18A	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x67A1A5	18	@[12]gained{1A}@[11]
+0x67A1EB	18	The chest held @[11]
+0x67A1FE	18	@[10]gained{1A}@[11]
+0x67A211	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x67A22C	18	@[12]gained{1A}@[11]
+0x67EB95	14	What a{1A}found{1A}@[11]
+0x67EBA4	18	@[10]gained{1A}@[11]
+0x67EBB7	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x67EBD2	18	@[12]gained{1A}@[11]
+0x691069	18	The chest held @[11]
+0x69107C	18	@[10]gained{1A}@[11]
+0x69108F	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x6910AA	18	@[12]gained{1A}@[11]
+0x691235	18	The chest held @[11]
+0x691248	18	@[10]gained{1A}@[11]
+0x69125B	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x691276	18	@[12]gained{1A}@[11]
+0x692D5C	10	@[10]'s{1A}Attack
+0x692D90	18	Evil's{1A}First attack
+0x692DC0	14	@[11]\n@[12]
+0x692DCF	14	@[10]{1A}Fled
+0x692DDE	12	@[10]{1A}Fled
+0x692DFE	15	@[10]\n@[11]{1A}
+0x692E21	12	No{1A}Opponent
+0x692E2E	20	@[10]\n@[11]\n
+0x692E43	17	@[11]{1A}No effect
+0x692E55	24	@[11]{1A}Power vanished
+0x692E7F	20	@M{1A}Defeated in battle
+0x692EB7	10	@[11]{1A}Defeated
+0x692EC2	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x692EE1	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x692EFE	20	@[12]{1A}Gained exp
+0x692F13	18	@[11]\n{1A}@[12]
+0x692F26	27	HP became@[11]{1B}MP became@[12]
+0x6930BF	25	@[11]{1A}HP\n@[12]
+0x6930D9	18	@[11]{1A}HP\n
+0x6930EC	25	@[11]{1A}MP\n@[12]
+0x693106	18	@[11]{1A}MP\n
+0x693127	13	@[11]{1A}Set barrier
+0x693135	14	@[10]{1A}Bubble gone
+0x693177	21	@[10]{1A}Can attack now
+0x69318D	18	@[11]{1A}Attack blocked
+0x6931A0	22	@[10]{1A}Can use magic now
+0x6931B7	18	@[11]{1A}Magic blocked
+0x6931CA	16	@[10]{1A}Can move now
+0x6931FB	15	@[10]\n@[11]{1A}
+0x69320B	15	@[10]\n@[11]{1A}
+0x69321B	15	@[10]\n@[11]{1A}
+0x69323E	14	@[11]{1A}Blind
+0x69324D	14	@[10]\n{1A}Watching{1B}
+0x69325C	14	@[10]\n{1A}Preparing{1B}
+0x6932A8	13	@[11]\n{1A}Poisoned{1B}
+0x693301	14	@[10]\ncovered you
+0x693325	16	@[10]\nrammed you
+0x693347	13	@[10]{1A}vacuumed
+0x693355	15	@[10]\npoisoned you
+0x693374	18	@[10]\nthrew a bomb
+0x693387	16	@[10]\nthrew ice
+0x6933A9	16	@[11]\nhead spun
+0x6933CB	18	@[10]\nthrew a grenade
+0x6933DE	12	@[10]{1A}split
+0x69346F	14	@[11]is{1A}cursed
+0x69347E	20	@[10]is{1A}attack sealed{1A}
+0x693493	20	@[10]is{1A}magic sealed{1A}
+0x6934A8	20	@[10]is{1A}action sealed{1A}
+0x693510	15	@[10]moved{1A}toward@[11]
+0x693531	10	@[11]'s{1A}attack
+0x69353C	18	@[11]'s{1A}overhang fell{1A}
+0x69354F	16	@[11]was{1A}paralyzed{1A}
+0x693572	13	@[10]'s{1A}@[11]attack
+0x693580	16	@D shouted{1A}loudly
+0x693591	15	@D licked{1A}@[11]
+0x6935A1	16	@D defended{1A}@[11]
+0x6935C2	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x6935D8	20	@[10]weakened{1A}@[11]'s magic
+0x6935ED	22	@[11]deflected{1A}@[10]'s attack
+0x693604	22	@[10]deflected{1A}@[11]'s magic
+0x69361B	14	@[10]is{1A}confused
+0x69362A	20	@[11]was{1A}blown into sky
+0x693682	21	@M was{1A}blown into sky
+0x69ED2C	18	The chest held @[11]
+0x69ED3F	18	@[10]gained{1A}@[11]
+0x69ED52	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x69ED6D	18	@[12]gained{1A}@[11]
+0x6A3E09	22	@[10]has\nreceived @[11] gold
+0x6A3E44	18	@[10]gained{1A}@[11]
+0x6A3E57	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x6A3E72	18	@[12]gained{1A}@[11]
+0x6A3EB8	18	The chest held @[11]
+0x6A3ECB	18	@[10]gained{1A}@[11]
+0x6A3EDE	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x6A3EF9	18	@[12]gained{1A}@[11]
+0x6A3F3F	18	The chest held @[11]
+0x6A3F52	18	@[10]gained{1A}@[11]
+0x6A3F65	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x6A3F80	18	@[12]gained{1A}@[11]
+0x6A877D	10	@[10]'s{1A}Attack
+0x6A87B1	18	Evil's{1A}First attack
+0x6A87E1	14	@[11]\n@[12]
+0x6A87F0	14	@[10]{1A}Fled
+0x6A87FF	12	@[10]{1A}Fled
+0x6A881F	15	@[10]\n@[11]{1A}
+0x6A8842	12	No{1A}Opponent
+0x6A884F	20	@[10]\n@[11]\n
+0x6A8864	17	@[11]{1A}No effect
+0x6A8876	24	@[11]{1A}Power vanished
+0x6A88A0	20	@M{1A}Defeated in battle
+0x6A88D8	10	@[11]{1A}Defeated
+0x6A88E3	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x6A8902	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x6A891F	20	@[12]{1A}Gained exp
+0x6A8934	18	@[11]\n{1A}@[12]
+0x6A8947	27	HP became@[11]{1B}MP became@[12]
+0x6A8983	28	@[11]{1B}\n@[12]
+0x6A89A0	15	@[11]{1A}Learned magic
+0x6A89B0	25	@[11]{1A}HP\n@[12]
+0x6A89CA	18	@[11]{1A}HP\n
+0x6A89DD	25	@[11]{1A}MP\n@[12]
+0x6A89F7	18	@[11]{1A}MP\n
+0x6A8A18	13	@[11]{1A}Set barrier
+0x6A8A26	14	@[10]{1A}Bubble gone
+0x6A8A68	21	@[10]{1A}Can attack now
+0x6A8A7E	18	@[11]{1A}Attack blocked
+0x6A8A91	22	@[10]{1A}Can use magic now
+0x6A8AA8	18	@[11]{1A}Magic blocked
+0x6A8ABB	16	@[10]{1A}Can move now
+0x6A8AEC	15	@[10]\n@[11]{1A}
+0x6A8AFC	15	@[10]\n@[11]{1A}
+0x6A8B0C	15	@[10]\n@[11]{1A}
+0x6A8B2F	14	@[11]{1A}Blind
+0x6A8B3E	14	@[10]\n{1A}Watching{1B}
+0x6A8B4D	14	@[10]\n{1A}Preparing{1B}
+0x6A8B99	13	@[11]\n{1A}Poisoned{1B}
+0x6A8BF2	14	@[10]\ncovered you
+0x6A8C16	16	@[10]\nrammed you
+0x6A8C38	13	@[10]{1A}vacuumed
+0x6A8C46	15	@[10]\npoisoned you
+0x6A8C65	18	@[10]\nthrew a bomb
+0x6A8C78	16	@[10]\nthrew ice
+0x6A8DEC	18	@[10]\nthrew a grenade
+0x6A8DFF	12	@[10]{1A}split
+0x6A8E90	14	@[11]is{1A}cursed
+0x6A8E9F	20	@[10]is{1A}attack sealed{1A}
+0x6A8EB4	20	@[10]is{1A}magic sealed{1A}
+0x6A8EC9	20	@[10]is{1A}action sealed{1A}
+0x6A8F31	15	@[10]moved{1A}toward@[11]
+0x6A8F52	10	@[11]'s{1A}attack
+0x6A8F5D	18	@[11]'s{1A}overhang fell{1A}
+0x6A8F70	16	@[11]was{1A}paralyzed{1A}
+0x6A8F93	13	@[10]'s{1A}@[11]attack
+0x6A8FA1	16	@D shouted{1A}loudly
+0x6A8FB2	15	@D licked{1A}@[11]
+0x6A8FC2	16	@D defended{1A}@[11]
+0x6A8FE3	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x6A8FF9	20	@[10]weakened{1A}@[11]'s magic
+0x6A900E	22	@[11]deflected{1A}@[10]'s attack
+0x6A9025	22	@[10]deflected{1A}@[11]'s magic
+0x6A903C	14	@[10]is{1A}confused
+0x6A904B	20	@[11]was{1A}blown into sky
+0x6A90A3	21	@M was{1A}blown into sky
+0x6B11F7	41	{1E}We fight\n{1A}for Gheel{1B}\n{1A}You won't\n{1A}go back
+0x6B12B6	41	{1E}We fight\n{1A}for Gheel{1B}\n{1A}You won't\n{1A}go back
+0x6B14C3	18	The chest held @[11]
+0x6B14D6	18	@[10]gained{1A}@[11]
+0x6B14E9	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x6B1504	18	@[12]gained{1A}@[11]
+0x6B6383	10	@[10]'s{1A}Attack
+0x6B63B7	18	Evil's{1A}First attack
+0x6B63E7	14	@[11]\n@[12]
+0x6B63F6	14	@[10]{1A}Fled
+0x6B6405	12	@[10]{1A}Fled
+0x6B6425	15	@[10]\n@[11]{1A}
+0x6B6448	12	No{1A}Opponent
+0x6B6455	20	@[10]\n@[11]\n
+0x6B646A	17	@[11]{1A}No effect
+0x6B647C	24	@[11]{1A}Power vanished
+0x6B64A6	20	@M{1A}Defeated in battle
+0x6B64DE	10	@[11]{1A}Defeated
+0x6B64E9	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x6B6508	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x6B6525	20	@[12]{1A}Gained exp
+0x6B653A	18	@[11]\n{1A}@[12]
+0x6B654D	27	HP became@[11]{1B}MP became@[12]
+0x6B6589	28	@[11]{1B}\n@[12]
+0x6B65A6	15	@[11]{1A}Learned magic
+0x6B65B6	25	@[11]{1A}HP\n@[12]
+0x6B65D0	18	@[11]{1A}HP\n
+0x6B65E3	25	@[11]{1A}MP\n@[12]
+0x6B65FD	18	@[11]{1A}MP\n
+0x6B661E	13	@[11]{1A}Set barrier
+0x6B662C	14	@[10]{1A}Bubble gone
+0x6B666E	21	@[10]{1A}Can attack now
+0x6B6684	18	@[11]{1A}Attack blocked
+0x6B6697	22	@[10]{1A}Can use magic now
+0x6B66AE	18	@[11]{1A}Magic blocked
+0x6B66C1	16	@[10]{1A}Can move now
+0x6B66F2	15	@[10]\n@[11]{1A}
+0x6B6702	15	@[10]\n@[11]{1A}
+0x6B6712	15	@[10]\n@[11]{1A}
+0x6B6735	14	@[11]{1A}Blind
+0x6B6744	14	@[10]\n{1A}Watching{1B}
+0x6B6753	14	@[10]\n{1A}Preparing{1B}
+0x6B679F	13	@[11]\n{1A}Poisoned{1B}
+0x6B67F8	14	@[10]\ncovered you
+0x6B681C	16	@[10]\nrammed you
+0x6B683E	13	@[10]{1A}vacuumed
+0x6B684C	15	@[10]\npoisoned you
+0x6B686B	18	@[10]\nthrew a bomb
+0x6B687E	16	@[10]\nthrew ice
+0x6B68A0	16	@[11]\nhead spun
+0x6B68C2	18	@[10]\nthrew a grenade
+0x6B68D5	12	@[10]{1A}split
+0x6B6A96	14	@[11]is{1A}cursed
+0x6B6AA5	20	@[10]is{1A}attack sealed{1A}
+0x6B6ABA	20	@[10]is{1A}magic sealed{1A}
+0x6B6ACF	20	@[10]is{1A}action sealed{1A}
+0x6B6B37	15	@[10]moved{1A}toward@[11]
+0x6B6B58	10	@[11]'s{1A}attack
+0x6B6B63	18	@[11]'s{1A}overhang fell{1A}
+0x6B6B76	16	@[11]was{1A}paralyzed{1A}
+0x6B6B99	13	@[10]'s{1A}@[11]attack
+0x6B6BA7	16	@D shouted{1A}loudly
+0x6B6BB8	15	@D licked{1A}@[11]
+0x6B6BC8	16	@D defended{1A}@[11]
+0x6B6BE9	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x6B6BFF	20	@[10]weakened{1A}@[11]'s magic
+0x6B6C14	22	@[11]deflected{1A}@[10]'s attack
+0x6B6C2B	22	@[10]deflected{1A}@[11]'s magic
+0x6B6C42	14	@[10]is{1A}confused
+0x6B6C51	20	@[11]was{1A}blown into sky
+0x6B6CA9	21	@M was{1A}blown into sky
+0x6C84AC	18	The chest held @[11]
+0x6C84BF	18	@[10]gained{1A}@[11]
+0x6C84D2	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x6C84ED	18	@[12]gained{1A}@[11]
+0x6C8533	18	The chest held @[11]
+0x6C8546	18	@[10]gained{1A}@[11]
+0x6C8559	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x6C8574	18	@[12]gained{1A}@[11]
+0x6D8D39	18	The chest held @[11]
+0x6D8D4C	18	@[10]gained{1A}@[11]
+0x6D8D5F	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x6D8D7A	18	@[12]gained{1A}@[11]
+0x6FADAE	10	{1E}Mooh{1A}Mooh
+0x6FADB9	6	{1E}Nmoon
+0x731A3D	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x7443C2	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x74CB93	22	{1E}Cursed people{1A}seem{1A}none
+0x783407	22	{1E}Cursed people{1A}seem{1A}none
+0x7A037E	17	@[12]\n{1A}handed over\n{1A}@[11]
+0x7A0390	18	@[10]gained{1A}@[11]
+0x7A03A3	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x7A03BE	18	@[12]gained{1A}@[11]
+0x7A03D1	53	{1E}If your\n{1A}comrade dies\n{1A}use this stardust{1B}\n{1A}Thank you
+0x7D74FE	18	@[10]\n{1A}fainted
+0x7E29DA	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x7E29F5	18	@[12]gained{1A}@[11]
+0x7E3580	22	{1E}Cursed people{1A}seem{1A}none
+0x7F1C29	22	{1E}Cursed people{1A}seem{1A}none
+0x809293	22	{1E}Cursed people{1A}seem{1A}none
+0x84535A	14	What a{1A}found{1A}@[11]
+0x845369	18	@[10]gained{1A}@[11]
+0x84537C	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x845397	18	@[12]gained{1A}@[11]
+0x8453DD	14	What a{1A}found{1A}@[11]
+0x8453EC	18	@[10]gained{1A}@[11]
+0x8453FF	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x84541A	18	@[12]gained{1A}@[11]
+0x86007A	22	{1E}Cursed people{1A}seem{1A}none
+0x86A266	14	What a{1A}found{1A}@[11]
+0x86A275	18	@[10]gained{1A}@[11]
+0x86A288	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x86A2A3	18	@[12]gained{1A}@[11]
+0x86A2E9	14	What a{1A}found{1A}@[11]
+0x86A2F8	18	@[10]gained{1A}@[11]
+0x86A30B	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x86A326	18	@[12]gained{1A}@[11]
+0x86F6CF	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x86F6EA	18	@[12]gained{1A}@[11]
+0x88930C	176	{1E}I'm the\n{1A}composer\n{1
+0x889DB4	22	{1E}Cursed people{1A}seem{1A}none
+0x897E6B	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x897E86	18	@[12]gained{1A}@[11]
+0x898BD1	22	{1E}Cursed people{1A}seem{1A}none
+0x8ACAE7	10	@[10]'s{1A}Attack
+0x8ACB1B	18	Evil's{1A}First attack
+0x8ACB4B	14	@[11]\n@[12]
+0x8ACB5A	14	@[10]{1A}Fled
+0x8ACB69	12	@[10]{1A}Fled
+0x8ACB89	15	@[10]\n@[11]{1A}
+0x8ACBAC	12	No{1A}Opponent
+0x8ACBB9	20	@[10]\n@[11]\n
+0x8ACBCE	17	@[11]{1A}No effect
+0x8ACBE0	24	@[11]{1A}Power vanished
+0x8ACC0A	20	@M{1A}Defeated in battle
+0x8ACC42	10	@[11]{1A}Defeated
+0x8ACC4D	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x8ACC6C	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x8ACC89	20	@[12]{1A}Gained exp
+0x8ACC9E	18	@[11]\n{1A}@[12]
+0x8ACCB1	27	HP became@[11]{1B}MP became@[12]
+0x8ACCED	28	@[11]{1B}\n@[12]
+0x8ACD0A	15	@[11]{1A}Learned magic
+0x8ACD1A	25	@[11]{1A}HP\n@[12]
+0x8ACD34	18	@[11]{1A}HP\n
+0x8ACD47	25	@[11]{1A}MP\n@[12]
+0x8ACD61	18	@[11]{1A}MP\n
+0x8ACD82	13	@[11]{1A}Set barrier
+0x8ACD90	14	@[10]{1A}Bubble gone
+0x8ACDD2	21	@[10]{1A}Can attack now
+0x8ACDE8	18	@[11]{1A}Attack blocked
+0x8ACDFB	22	@[10]{1A}Can use magic now
+0x8ACE12	18	@[11]{1A}Magic blocked
+0x8ACE25	16	@[10]{1A}Can move now
+0x8ACE56	15	@[10]\n@[11]{1A}
+0x8ACE66	15	@[10]\n@[11]{1A}
+0x8ACE76	15	@[10]\n@[11]{1A}
+0x8ACE99	14	@[11]{1A}Blind
+0x8ACEA8	14	@[10]\n{1A}Watching{1B}
+0x8ACEB7	14	@[10]\n{1A}Preparing{1B}
+0x8ACF03	13	@[11]\n{1A}Poisoned{1B}
+0x8ACF5C	14	@[10]\ncovered you
+0x8ACF80	16	@[10]\nrammed you
+0x8ACFA2	13	@[10]{1A}vacuumed
+0x8ACFB0	15	@[10]\npoisoned you
+0x8ACFCF	18	@[10]\nthrew a bomb
+0x8ACFE2	16	@[10]\nthrew ice
+0x8AD004	16	@[11]\nhead spun
+0x8AD169	12	@[10]{1A}split
+0x8AD1FA	14	@[11]is{1A}cursed
+0x8AD209	20	@[10]is{1A}attack sealed{1A}
+0x8AD21E	20	@[10]is{1A}magic sealed{1A}
+0x8AD233	20	@[10]is{1A}action sealed{1A}
+0x8AD29B	15	@[10]moved{1A}toward@[11]
+0x8AD2BC	10	@[11]'s{1A}attack
+0x8AD2C7	18	@[11]'s{1A}overhang fell{1A}
+0x8AD2DA	16	@[11]was{1A}paralyzed{1A}
+0x8AD2FD	13	@[10]'s{1A}@[11]attack
+0x8AD30B	16	@D shouted{1A}loudly
+0x8AD31C	15	@D licked{1A}@[11]
+0x8AD32C	16	@D defended{1A}@[11]
+0x8AD34D	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x8AD363	20	@[10]weakened{1A}@[11]'s magic
+0x8AD378	22	@[11]deflected{1A}@[10]'s attack
+0x8AD38F	22	@[10]deflected{1A}@[11]'s magic
+0x8AD3A6	14	@[10]is{1A}confused
+0x8AD3B5	20	@[11]was{1A}blown into sky
+0x8AD40D	21	@M was{1A}blown into sky
+0x8B95A6	22	{1E}Cursed people{1A}seem{1A}none
+0x8BA12D	35	{1E}Dad{1B}\n{1A}Dad... come home\n{1A}Dad{1B}
+0x8CD91B	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x8CD936	18	@[12]gained{1A}@[11]
+0x8CDDDB	90	{1E}My cow barks 11 times at good folks\n{1A}and 13 times at bad ones\n{1A}  [over 12 - cut 12]
+0x8D8514	91	{1E}Do you have a flying dragon?\n{1A}Then... the\n{1E}Oh\n{1A}people of the world\n{  [9 lines - cut 3]
+0x8E121B	22	{1E}Cursed people{1A}seem{1A}none
+0x93F893	10	@[10]'s{1A}Attack
+0x93F8C7	18	Evil's{1A}First attack
+0x93F8F7	14	@[11]\n@[12]
+0x93F906	14	@[10]{1A}Fled
+0x93F915	12	@[10]{1A}Fled
+0x93F935	15	@[10]\n@[11]{1A}
+0x93F958	12	No{1A}Opponent
+0x93F965	20	@[10]\n@[11]\n
+0x93F97A	17	@[11]{1A}No effect
+0x93F98C	24	@[11]{1A}Power vanished
+0x93F9B6	20	@M{1A}Defeated in battle
+0x93F9EE	10	@[11]{1A}Defeated
+0x93F9F9	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x93FA18	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x93FA35	20	@[12]{1A}Gained exp
+0x93FA4A	18	@[11]\n{1A}@[12]
+0x93FA5D	27	HP became@[11]{1B}MP became@[12]
+0x93FA99	28	@[11]{1B}\n@[12]
+0x93FAB6	15	@[11]{1A}Learned magic
+0x93FAC6	25	@[11]{1A}HP\n@[12]
+0x93FAE0	18	@[11]{1A}HP\n
+0x93FAF3	25	@[11]{1A}MP\n@[12]
+0x93FB0D	18	@[11]{1A}MP\n
+0x93FB2E	13	@[11]{1A}Set barrier
+0x93FB3C	14	@[10]{1A}Bubble gone
+0x93FB7E	21	@[10]{1A}Can attack now
+0x93FB94	18	@[11]{1A}Attack blocked
+0x93FBA7	22	@[10]{1A}Can use magic now
+0x93FBBE	18	@[11]{1A}Magic blocked
+0x93FBD1	16	@[10]{1A}Can move now
+0x93FC02	15	@[10]\n@[11]{1A}
+0x93FC12	15	@[10]\n@[11]{1A}
+0x93FC22	15	@[10]\n@[11]{1A}
+0x93FC45	14	@[11]{1A}Blind
+0x93FC54	14	@[10]\n{1A}Watching{1B}
+0x93FC63	14	@[10]\n{1A}Preparing{1B}
+0x93FCAF	13	@[11]\n{1A}Poisoned{1B}
+0x93FD08	14	@[10]\ncovered you
+0x93FD2C	16	@[10]\nrammed you
+0x93FD4E	13	@[10]{1A}vacuumed
+0x93FD5C	15	@[10]\npoisoned you
+0x93FD7B	18	@[10]\nthrew a bomb
+0x93FD8E	16	@[10]\nthrew ice
+0x93FDB0	16	@[11]\nhead spun
+0x93FDD2	18	@[10]\nthrew a grenade
+0x93FDE5	12	@[10]{1A}split
+0x93FE76	14	@[11]is{1A}cursed
+0x93FE85	20	@[10]is{1A}attack sealed{1A}
+0x93FE9A	20	@[10]is{1A}magic sealed{1A}
+0x93FEAF	20	@[10]is{1A}action sealed{1A}
+0x93FF17	15	@[10]moved{1A}toward@[11]
+0x93FF38	10	@[11]'s{1A}attack
+0x93FF43	18	@[11]'s{1A}overhang fell{1A}
+0x93FF56	16	@[11]was{1A}paralyzed{1A}
+0x93FF79	13	@[10]'s{1A}@[11]attack
+0x93FF87	16	@D shouted{1A}loudly
+0x93FF98	15	@D licked{1A}@[11]
+0x93FFA8	16	@D defended{1A}@[11]
+0x93FFC9	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x93FFDF	20	@[10]weakened{1A}@[11]'s magic
+0x93FFF4	22	@[11]deflected{1A}@[10]'s attack
+0x940161	20	@[11]was{1A}blown into sky
+0x9401B9	21	@M was{1A}blown into sky
+0x946897	16	@S used\n@[11]
+0x95F933	18	The chest held @[11]
+0x95F946	18	@[10]gained{1A}@[11]
+0x95FAEA	18	The chest held @[11]
+0x95FAFD	18	@[10]gained{1A}@[11]
+0x95FB10	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x95FB2B	18	@[12]gained{1A}@[11]
+0x96B867	18	The chest held @[11]
+0x96B87A	18	@[10]gained{1A}@[11]
+0x96B88D	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x96B8A8	18	@[12]gained{1A}@[11]
+0x970CCE	10	@[10]'s{1A}Attack
+0x970E62	14	@[11]\n@[12]
+0x970E71	14	@[10]{1A}Fled
+0x970E80	12	@[10]{1A}Fled
+0x970EA0	15	@[10]\n@[11]{1A}
+0x970EC3	12	No{1A}Opponent
+0x970ED0	20	@[10]\n@[11]\n
+0x970EE5	17	@[11]{1A}No effect
+0x970EF7	24	@[11]{1A}Power vanished
+0x970F21	20	@M{1A}Defeated in battle
+0x970F59	10	@[11]{1A}Defeated
+0x970F64	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x970F83	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x970FA0	20	@[12]{1A}Gained exp
+0x970FB5	18	@[11]\n{1A}@[12]
+0x970FC8	27	HP became@[11]{1B}MP became@[12]
+0x971004	28	@[11]{1B}\n@[12]
+0x971021	15	@[11]{1A}Learned magic
+0x971031	25	@[11]{1A}HP\n@[12]
+0x97104B	18	@[11]{1A}HP\n
+0x97105E	25	@[11]{1A}MP\n@[12]
+0x971078	18	@[11]{1A}MP\n
+0x971099	13	@[11]{1A}Set barrier
+0x9710A7	14	@[10]{1A}Bubble gone
+0x9710E9	21	@[10]{1A}Can attack now
+0x9710FF	18	@[11]{1A}Attack blocked
+0x971112	22	@[10]{1A}Can use magic now
+0x971129	18	@[11]{1A}Magic blocked
+0x97113C	16	@[10]{1A}Can move now
+0x97116D	15	@[10]\n@[11]{1A}
+0x97117D	15	@[10]\n@[11]{1A}
+0x97118D	15	@[10]\n@[11]{1A}
+0x9711B0	14	@[11]{1A}Blind
+0x9711BF	14	@[10]\n{1A}Watching{1B}
+0x9711CE	14	@[10]\n{1A}Preparing{1B}
+0x97121A	13	@[11]\n{1A}Poisoned{1B}
+0x971273	14	@[10]\ncovered you
+0x971297	16	@[10]\nrammed you
+0x9712B9	13	@[10]{1A}vacuumed
+0x9712C7	15	@[10]\npoisoned you
+0x9712E6	18	@[10]\nthrew a bomb
+0x9712F9	16	@[10]\nthrew ice
+0x97131B	16	@[11]\nhead spun
+0x97133D	18	@[10]\nthrew a grenade
+0x971350	12	@[10]{1A}split
+0x9713E1	14	@[11]is{1A}cursed
+0x9713F0	20	@[10]is{1A}attack sealed{1A}
+0x971405	20	@[10]is{1A}magic sealed{1A}
+0x97141A	20	@[10]is{1A}action sealed{1A}
+0x971482	15	@[10]moved{1A}toward@[11]
+0x9714A3	10	@[11]'s{1A}attack
+0x9714AE	18	@[11]'s{1A}overhang fell{1A}
+0x9714C1	16	@[11]was{1A}paralyzed{1A}
+0x9714E4	13	@[10]'s{1A}@[11]attack
+0x9714F2	16	@D shouted{1A}loudly
+0x971503	15	@D licked{1A}@[11]
+0x971513	16	@D defended{1A}@[11]
+0x971534	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x97154A	20	@[10]weakened{1A}@[11]'s magic
+0x97155F	22	@[11]deflected{1A}@[10]'s attack
+0x971576	22	@[10]deflected{1A}@[11]'s magic
+0x97158D	14	@[10]is{1A}confused
+0x97159C	20	@[11]was{1A}blown into sky
+0x9715F4	21	@M was{1A}blown into sky
+0x97E021	18	@[10]gained{1A}@[11]
+0x97E034	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x97E1C5	18	The chest held @[11]
+0x97E1D8	18	@[10]gained{1A}@[11]
+0x97E1EB	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x97E206	18	@[12]gained{1A}@[11]
+0x97E24C	18	The chest held @[11]
+0x97E25F	18	@[10]gained{1A}@[11]
+0x97E272	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x97E28D	18	@[12]gained{1A}@[11]
+0x983ECB	10	@[10]'s{1A}Attack
+0x983EFF	18	Evil's{1A}First attack
+0x983F2F	14	@[11]\n@[12]
+0x983F3E	14	@[10]{1A}Fled
+0x983F4D	12	@[10]{1A}Fled
+0x983F6D	15	@[10]\n@[11]{1A}
+0x983F90	12	No{1A}Opponent
+0x983F9D	20	@[10]\n@[11]\n
+0x983FB2	17	@[11]{1A}No effect
+0x983FC4	24	@[11]{1A}Power vanished
+0x983FEE	20	@M{1A}Defeated in battle
+0x984026	10	@[11]{1A}Defeated
+0x984031	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x984050	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x98406D	20	@[12]{1A}Gained exp
+0x984082	18	@[11]\n{1A}@[12]
+0x984095	27	HP became@[11]{1B}MP became@[12]
+0x9840D1	28	@[11]{1B}\n@[12]
+0x9840EE	15	@[11]{1A}Learned magic
+0x9840FE	25	@[11]{1A}HP\n@[12]
+0x984118	18	@[11]{1A}HP\n
+0x98412B	25	@[11]{1A}MP\n@[12]
+0x984145	18	@[11]{1A}MP\n
+0x984166	13	@[11]{1A}Set barrier
+0x984174	14	@[10]{1A}Bubble gone
+0x9841B6	21	@[10]{1A}Can attack now
+0x9841CC	18	@[11]{1A}Attack blocked
+0x9841DF	22	@[10]{1A}Can use magic now
+0x9841F6	18	@[11]{1A}Magic blocked
+0x984209	16	@[10]{1A}Can move now
+0x98423A	15	@[10]\n@[11]{1A}
+0x98424A	15	@[10]\n@[11]{1A}
+0x98425A	15	@[10]\n@[11]{1A}
+0x98427D	14	@[11]{1A}Blind
+0x98428C	14	@[10]\n{1A}Watching{1B}
+0x98429B	14	@[10]\n{1A}Preparing{1B}
+0x9842E7	13	@[11]\n{1A}Poisoned{1B}
+0x984340	14	@[10]\ncovered you
+0x984364	16	@[10]\nrammed you
+0x984386	13	@[10]{1A}vacuumed
+0x984394	15	@[10]\npoisoned you
+0x9843B3	18	@[10]\nthrew a bomb
+0x9843C6	16	@[10]\nthrew ice
+0x9843E8	16	@[11]\nhead spun
+0x98440A	18	@[10]\nthrew a grenade
+0x98441D	12	@[10]{1A}split
+0x9844AE	14	@[11]is{1A}cursed
+0x9844BD	20	@[10]is{1A}attack sealed{1A}
+0x9844D2	20	@[10]is{1A}magic sealed{1A}
+0x9844E7	20	@[10]is{1A}action sealed{1A}
+0x98454F	15	@[10]moved{1A}toward@[11]
+0x9846BE	16	@[11]was{1A}paralyzed{1A}
+0x9846E1	13	@[10]'s{1A}@[11]attack
+0x9846EF	16	@D shouted{1A}loudly
+0x984700	15	@D licked{1A}@[11]
+0x984710	16	@D defended{1A}@[11]
+0x984731	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x984747	20	@[10]weakened{1A}@[11]'s magic
+0x98475C	22	@[11]deflected{1A}@[10]'s attack
+0x984773	22	@[10]deflected{1A}@[11]'s magic
+0x98478A	14	@[10]is{1A}confused
+0x984799	20	@[11]was{1A}blown into sky
+0x9847F1	21	@M was{1A}blown into sky
+0x990634	18	The chest held @[11]
+0x990647	18	@[10]gained{1A}@[11]
+0x9907EB	18	The chest held @[11]
+0x9907FE	18	@[10]gained{1A}@[11]
+0x990811	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x99082C	18	@[12]gained{1A}@[11]
+0x9965C2	10	@[10]'s{1A}Attack
+0x9965F6	18	Evil's{1A}First attack
+0x996626	14	@[11]\n@[12]
+0x996635	14	@[10]{1A}Fled
+0x996644	12	@[10]{1A}Fled
+0x996664	15	@[10]\n@[11]{1A}
+0x996687	12	No{1A}Opponent
+0x996694	20	@[10]\n@[11]\n
+0x9966A9	17	@[11]{1A}No effect
+0x9966BB	24	@[11]{1A}Power vanished
+0x9966E5	20	@M{1A}Defeated in battle
+0x99671D	10	@[11]{1A}Defeated
+0x996728	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x996747	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x996764	20	@[12]{1A}Gained exp
+0x996779	18	@[11]\n{1A}@[12]
+0x99678C	27	HP became@[11]{1B}MP became@[12]
+0x9967C8	28	@[11]{1B}\n@[12]
+0x9967E5	15	@[11]{1A}Learned magic
+0x9967F5	25	@[11]{1A}HP\n@[12]
+0x99680F	18	@[11]{1A}HP\n
+0x996822	25	@[11]{1A}MP\n@[12]
+0x99683C	18	@[11]{1A}MP\n
+0x99685D	13	@[11]{1A}Set barrier
+0x99686B	14	@[10]{1A}Bubble gone
+0x9968AD	21	@[10]{1A}Can attack now
+0x9968C3	18	@[11]{1A}Attack blocked
+0x9968D6	22	@[10]{1A}Can use magic now
+0x9968ED	18	@[11]{1A}Magic blocked
+0x996900	16	@[10]{1A}Can move now
+0x996931	15	@[10]\n@[11]{1A}
+0x996941	15	@[10]\n@[11]{1A}
+0x996951	15	@[10]\n@[11]{1A}
+0x996974	14	@[11]{1A}Blind
+0x996983	14	@[10]\n{1A}Watching{1B}
+0x996992	14	@[10]\n{1A}Preparing{1B}
+0x9969DE	13	@[11]\n{1A}Poisoned{1B}
+0x996A37	14	@[10]\ncovered you
+0x996A5B	16	@[10]\nrammed you
+0x996A7D	13	@[10]{1A}vacuumed
+0x996A8B	15	@[10]\npoisoned you
+0x996AAA	18	@[10]\nthrew a bomb
+0x996ABD	16	@[10]\nthrew ice
+0x996ADF	16	@[11]\nhead spun
+0x996B01	18	@[10]\nthrew a grenade
+0x996B14	12	@[10]{1A}split
+0x996CD5	14	@[11]is{1A}cursed
+0x996CE4	20	@[10]is{1A}attack sealed{1A}
+0x996CF9	20	@[10]is{1A}magic sealed{1A}
+0x996D0E	20	@[10]is{1A}action sealed{1A}
+0x996D76	15	@[10]moved{1A}toward@[11]
+0x996D97	10	@[11]'s{1A}attack
+0x996DA2	18	@[11]'s{1A}overhang fell{1A}
+0x996DB5	16	@[11]was{1A}paralyzed{1A}
+0x996DD8	13	@[10]'s{1A}@[11]attack
+0x996DE6	16	@D shouted{1A}loudly
+0x996DF7	15	@D licked{1A}@[11]
+0x996E07	16	@D defended{1A}@[11]
+0x996E28	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x996E3E	20	@[10]weakened{1A}@[11]'s magic
+0x996E53	22	@[11]deflected{1A}@[10]'s attack
+0x996E6A	22	@[10]deflected{1A}@[11]'s magic
+0x996E81	14	@[10]is{1A}confused
+0x996E90	20	@[11]was{1A}blown into sky
+0x996EE8	21	@M was{1A}blown into sky
+0x9A2BF2	18	The chest held @[11]
+0x9A2C05	18	@[10]gained{1A}@[11]
+0x9A2C18	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x9A2C33	18	@[12]gained{1A}@[11]
+0x9A2DA9	18	The chest held @[11]
+0x9A2DBC	18	@[10]gained{1A}@[11]
+0x9A2DCF	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x9A2DEA	18	@[12]gained{1A}@[11]
+0x9A8B22	10	@[10]'s{1A}Attack
+0x9A8B56	18	Evil's{1A}First attack
+0x9A8B86	14	@[11]\n@[12]
+0x9A8B95	14	@[10]{1A}Fled
+0x9A8BA4	12	@[10]{1A}Fled
+0x9A8BC4	15	@[10]\n@[11]{1A}
+0x9A8BE7	12	No{1A}Opponent
+0x9A8BF4	20	@[10]\n@[11]\n
+0x9A8C09	17	@[11]{1A}No effect
+0x9A8C1B	24	@[11]{1A}Power vanished
+0x9A8C45	20	@M{1A}Defeated in battle
+0x9A8C7D	10	@[11]{1A}Defeated
+0x9A8C88	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x9A8CA7	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x9A8CC4	20	@[12]{1A}Gained exp
+0x9A8CD9	18	@[11]\n{1A}@[12]
+0x9A8CEC	27	HP became@[11]{1B}MP became@[12]
+0x9A8D28	28	@[11]{1B}\n@[12]
+0x9A8D45	15	@[11]{1A}Learned magic
+0x9A8D55	25	@[11]{1A}HP\n@[12]
+0x9A8D6F	18	@[11]{1A}HP\n
+0x9A8D82	25	@[11]{1A}MP\n@[12]
+0x9A8D9C	18	@[11]{1A}MP\n
+0x9A8DBD	13	@[11]{1A}Set barrier
+0x9A8DCB	14	@[10]{1A}Bubble gone
+0x9A8E0D	21	@[10]{1A}Can attack now
+0x9A8E23	18	@[11]{1A}Attack blocked
+0x9A8E36	22	@[10]{1A}Can use magic now
+0x9A8E4D	18	@[11]{1A}Magic blocked
+0x9A8E60	16	@[10]{1A}Can move now
+0x9A8E91	15	@[10]\n@[11]{1A}
+0x9A8EA1	15	@[10]\n@[11]{1A}
+0x9A8EB1	15	@[10]\n@[11]{1A}
+0x9A8ED4	14	@[11]{1A}Blind
+0x9A8EE3	14	@[10]\n{1A}Watching{1B}
+0x9A8EF2	14	@[10]\n{1A}Preparing{1B}
+0x9A8F3E	13	@[11]\n{1A}Poisoned{1B}
+0x9A8F97	14	@[10]\ncovered you
+0x9A8FBB	16	@[10]\nrammed you
+0x9A8FDD	13	@[10]{1A}vacuumed
+0x9A8FEB	15	@[10]\npoisoned you
+0x9A900A	18	@[10]\nthrew a bomb
+0x9A901D	16	@[10]\nthrew ice
+0x9A903F	16	@[11]\nhead spun
+0x9A9061	18	@[10]\nthrew a grenade
+0x9A9074	12	@[10]{1A}split
+0x9A9105	14	@[11]is{1A}cursed
+0x9A9114	20	@[10]is{1A}attack sealed{1A}
+0x9A9129	20	@[10]is{1A}magic sealed{1A}
+0x9A913E	20	@[10]is{1A}action sealed{1A}
+0x9A92D6	15	@[10]moved{1A}toward@[11]
+0x9A92F7	10	@[11]'s{1A}attack
+0x9A9302	18	@[11]'s{1A}overhang fell{1A}
+0x9A9315	16	@[11]was{1A}paralyzed{1A}
+0x9A9338	13	@[10]'s{1A}@[11]attack
+0x9A9346	16	@D shouted{1A}loudly
+0x9A9357	15	@D licked{1A}@[11]
+0x9A9367	16	@D defended{1A}@[11]
+0x9A9388	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x9A939E	20	@[10]weakened{1A}@[11]'s magic
+0x9A93B3	22	@[11]deflected{1A}@[10]'s attack
+0x9A93CA	22	@[10]deflected{1A}@[11]'s magic
+0x9A93E1	14	@[10]is{1A}confused
+0x9A93F0	20	@[11]was{1A}blown into sky
+0x9A9448	21	@M was{1A}blown into sky
+0x9B53C5	18	@[10]gained{1A}@[11]
+0x9B53D8	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x9B53F3	18	@[12]gained{1A}@[11]
+0x9B5439	18	The chest held @[11]
+0x9B544C	18	@[10]gained{1A}@[11]
+0x9B545F	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x9B547A	18	@[12]gained{1A}@[11]
+0x9B54C0	18	The chest held @[11]
+0x9B54D3	18	@[10]gained{1A}@[11]
+0x9B54E6	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x9B5501	18	@[12]gained{1A}@[11]
+0x9BA872	10	@[10]'s{1A}Attack
+0x9BA8A6	18	Evil's{1A}First attack
+0x9BA8D6	14	@[11]\n@[12]
+0x9BA8E5	14	@[10]{1A}Fled
+0x9BA8F4	12	@[10]{1A}Fled
+0x9BA914	15	@[10]\n@[11]{1A}
+0x9BA937	12	No{1A}Opponent
+0x9BA944	20	@[10]\n@[11]\n
+0x9BA959	17	@[11]{1A}No effect
+0x9BA96B	24	@[11]{1A}Power vanished
+0x9BA995	20	@M{1A}Defeated in battle
+0x9BA9CD	10	@[11]{1A}Defeated
+0x9BA9D8	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x9BA9F7	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x9BAA14	20	@[12]{1A}Gained exp
+0x9BAA29	18	@[11]\n{1A}@[12]
+0x9BAA3C	27	HP became@[11]{1B}MP became@[12]
+0x9BAA78	28	@[11]{1B}\n@[12]
+0x9BAA95	15	@[11]{1A}Learned magic
+0x9BAAA5	25	@[11]{1A}HP\n@[12]
+0x9BAABF	18	@[11]{1A}HP\n
+0x9BAAD2	25	@[11]{1A}MP\n@[12]
+0x9BAAEC	18	@[11]{1A}MP\n
+0x9BAB0D	13	@[11]{1A}Set barrier
+0x9BAB1B	14	@[10]{1A}Bubble gone
+0x9BAB5D	21	@[10]{1A}Can attack now
+0x9BAB73	18	@[11]{1A}Attack blocked
+0x9BAB86	22	@[10]{1A}Can use magic now
+0x9BAB9D	18	@[11]{1A}Magic blocked
+0x9BABB0	16	@[10]{1A}Can move now
+0x9BABE1	15	@[10]\n@[11]{1A}
+0x9BABF1	15	@[10]\n@[11]{1A}
+0x9BAC01	15	@[10]\n@[11]{1A}
+0x9BAC24	14	@[11]{1A}Blind
+0x9BAC33	14	@[10]\n{1A}Watching{1B}
+0x9BAC42	14	@[10]\n{1A}Preparing{1B}
+0x9BAC8E	13	@[11]\n{1A}Poisoned{1B}
+0x9BACE7	14	@[10]\ncovered you
+0x9BAD0B	16	@[10]\nrammed you
+0x9BAD2D	13	@[10]{1A}vacuumed
+0x9BAD3B	15	@[10]\npoisoned you
+0x9BAD5A	18	@[10]\nthrew a bomb
+0x9BAD6D	16	@[10]\nthrew ice
+0x9BAD8F	16	@[11]\nhead spun
+0x9BADB1	18	@[10]\nthrew a grenade
+0x9BADC4	12	@[10]{1A}split
+0x9BAF85	14	@[11]is{1A}cursed
+0x9BAF94	20	@[10]is{1A}attack sealed{1A}
+0x9BAFA9	20	@[10]is{1A}magic sealed{1A}
+0x9BAFBE	20	@[10]is{1A}action sealed{1A}
+0x9BB026	15	@[10]moved{1A}toward@[11]
+0x9BB047	10	@[11]'s{1A}attack
+0x9BB052	18	@[11]'s{1A}overhang fell{1A}
+0x9BB065	16	@[11]was{1A}paralyzed{1A}
+0x9BB088	13	@[10]'s{1A}@[11]attack
+0x9BB096	16	@D shouted{1A}loudly
+0x9BB0A7	15	@D licked{1A}@[11]
+0x9BB0B7	16	@D defended{1A}@[11]
+0x9BB0D8	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x9BB0EE	20	@[10]weakened{1A}@[11]'s magic
+0x9BB103	22	@[11]deflected{1A}@[10]'s attack
+0x9BB11A	22	@[10]deflected{1A}@[11]'s magic
+0x9BB131	14	@[10]is{1A}confused
+0x9BB140	20	@[11]was{1A}blown into sky
+0x9BB198	21	@M was{1A}blown into sky
+0x9CAE6F	10	@[10]'s{1A}Attack
+0x9CAEA3	18	Evil's{1A}First attack
+0x9CAED3	14	@[11]\n@[12]
+0x9CAEE2	14	@[10]{1A}Fled
+0x9CAEF1	12	@[10]{1A}Fled
+0x9CAF11	15	@[10]\n@[11]{1A}
+0x9CAF34	12	No{1A}Opponent
+0x9CAF41	20	@[10]\n@[11]\n
+0x9CAF56	17	@[11]{1A}No effect
+0x9CB0C2	20	@M{1A}Defeated in battle
+0x9CB0FA	10	@[11]{1A}Defeated
+0x9CB105	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x9CB124	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x9CB141	20	@[12]{1A}Gained exp
+0x9CB156	18	@[11]\n{1A}@[12]
+0x9CB169	27	HP became@[11]{1B}MP became@[12]
+0x9CB1A5	28	@[11]{1B}\n@[12]
+0x9CB1C2	15	@[11]{1A}Learned magic
+0x9CB1D2	25	@[11]{1A}HP\n@[12]
+0x9CB1EC	18	@[11]{1A}HP\n
+0x9CB1FF	25	@[11]{1A}MP\n@[12]
+0x9CB219	18	@[11]{1A}MP\n
+0x9CB23A	13	@[11]{1A}Set barrier
+0x9CB248	14	@[10]{1A}Bubble gone
+0x9CB28A	21	@[10]{1A}Can attack now
+0x9CB2A0	18	@[11]{1A}Attack blocked
+0x9CB2B3	22	@[10]{1A}Can use magic now
+0x9CB2CA	18	@[11]{1A}Magic blocked
+0x9CB2DD	16	@[10]{1A}Can move now
+0x9CB30E	15	@[10]\n@[11]{1A}
+0x9CB31E	15	@[10]\n@[11]{1A}
+0x9CB32E	15	@[10]\n@[11]{1A}
+0x9CB351	14	@[11]{1A}Blind
+0x9CB360	14	@[10]\n{1A}Watching{1B}
+0x9CB36F	14	@[10]\n{1A}Preparing{1B}
+0x9CB3BB	13	@[11]\n{1A}Poisoned{1B}
+0x9CB414	14	@[10]\ncovered you
+0x9CB438	16	@[10]\nrammed you
+0x9CB45A	13	@[10]{1A}vacuumed
+0x9CB468	15	@[10]\npoisoned you
+0x9CB487	18	@[10]\nthrew a bomb
+0x9CB49A	16	@[10]\nthrew ice
+0x9CB4BC	16	@[11]\nhead spun
+0x9CB4DE	18	@[10]\nthrew a grenade
+0x9CB4F1	12	@[10]{1A}split
+0x9CB582	14	@[11]is{1A}cursed
+0x9CB591	20	@[10]is{1A}attack sealed{1A}
+0x9CB5A6	20	@[10]is{1A}magic sealed{1A}
+0x9CB5BB	20	@[10]is{1A}action sealed{1A}
+0x9CB623	15	@[10]moved{1A}toward@[11]
+0x9CB644	10	@[11]'s{1A}attack
+0x9CB64F	18	@[11]'s{1A}overhang fell{1A}
+0x9CB662	16	@[11]was{1A}paralyzed{1A}
+0x9CB685	13	@[10]'s{1A}@[11]attack
+0x9CB693	16	@D shouted{1A}loudly
+0x9CB6A4	15	@D licked{1A}@[11]
+0x9CB6B4	16	@D defended{1A}@[11]
+0x9CB6D5	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x9CB6EB	20	@[10]weakened{1A}@[11]'s magic
+0x9CB700	22	@[11]deflected{1A}@[10]'s attack
+0x9CB717	22	@[10]deflected{1A}@[11]'s magic
+0x9CB72E	14	@[10]is{1A}confused
+0x9CB73D	20	@[11]was{1A}blown into sky
+0x9CB795	21	@M was{1A}blown into sky
+0x9DED74	10	@[10]'s{1A}Attack
+0x9DEDA8	18	Evil's{1A}First attack
+0x9DEDD8	14	@[11]\n@[12]
+0x9DEDE7	14	@[10]{1A}Fled
+0x9DEDF6	12	@[10]{1A}Fled
+0x9DEE16	15	@[10]\n@[11]{1A}
+0x9DEE39	12	No{1A}Opponent
+0x9DEE46	20	@[10]\n@[11]\n
+0x9DEE5B	17	@[11]{1A}No effect
+0x9DEE6D	24	@[11]{1A}Power vanished
+0x9DEE97	20	@M{1A}Defeated in battle
+0x9DEECF	10	@[11]{1A}Defeated
+0x9DEEDA	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x9DEEF9	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x9DEF16	20	@[12]{1A}Gained exp
+0x9DEF2B	18	@[11]\n{1A}@[12]
+0x9DEF3E	27	HP became@[11]{1B}MP became@[12]
+0x9DEF7A	28	@[11]{1B}\n@[12]
+0x9DEF97	15	@[11]{1A}Learned magic
+0x9DEFA7	25	@[11]{1A}HP\n@[12]
+0x9DEFC1	18	@[11]{1A}HP\n
+0x9DEFD4	25	@[11]{1A}MP\n@[12]
+0x9DEFEE	18	@[11]{1A}MP\n
+0x9DF00F	13	@[11]{1A}Set barrier
+0x9DF01D	14	@[10]{1A}Bubble gone
+0x9DF05F	21	@[10]{1A}Can attack now
+0x9DF075	18	@[11]{1A}Attack blocked
+0x9DF088	22	@[10]{1A}Can use magic now
+0x9DF09F	18	@[11]{1A}Magic blocked
+0x9DF0B2	16	@[10]{1A}Can move now
+0x9DF0E3	15	@[10]\n@[11]{1A}
+0x9DF0F3	15	@[10]\n@[11]{1A}
+0x9DF256	14	@[11]{1A}Blind
+0x9DF265	14	@[10]\n{1A}Watching{1B}
+0x9DF274	14	@[10]\n{1A}Preparing{1B}
+0x9DF2C0	13	@[11]\n{1A}Poisoned{1B}
+0x9DF319	14	@[10]\ncovered you
+0x9DF33D	16	@[10]\nrammed you
+0x9DF35F	13	@[10]{1A}vacuumed
+0x9DF36D	15	@[10]\npoisoned you
+0x9DF38C	18	@[10]\nthrew a bomb
+0x9DF39F	16	@[10]\nthrew ice
+0x9DF3C1	16	@[11]\nhead spun
+0x9DF3E3	18	@[10]\nthrew a grenade
+0x9DF3F6	12	@[10]{1A}split
+0x9DF487	14	@[11]is{1A}cursed
+0x9DF496	20	@[10]is{1A}attack sealed{1A}
+0x9DF4AB	20	@[10]is{1A}magic sealed{1A}
+0x9DF4C0	20	@[10]is{1A}action sealed{1A}
+0x9DF528	15	@[10]moved{1A}toward@[11]
+0x9DF549	10	@[11]'s{1A}attack
+0x9DF554	18	@[11]'s{1A}overhang fell{1A}
+0x9DF567	16	@[11]was{1A}paralyzed{1A}
+0x9DF58A	13	@[10]'s{1A}@[11]attack
+0x9DF598	16	@D shouted{1A}loudly
+0x9DF5A9	15	@D licked{1A}@[11]
+0x9DF5B9	16	@D defended{1A}@[11]
+0x9DF5DA	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x9DF5F0	20	@[10]weakened{1A}@[11]'s magic
+0x9DF605	22	@[11]deflected{1A}@[10]'s attack
+0x9DF61C	22	@[10]deflected{1A}@[11]'s magic
+0x9DF633	14	@[10]is{1A}confused
+0x9DF642	20	@[11]was{1A}blown into sky
+0x9DF69A	21	@M was{1A}blown into sky
+0x9EFE42	18	The chest held @[11]
+0x9EFE55	18	@[10]gained{1A}@[11]
+0x9EFE68	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0x9EFE83	18	@[12]gained{1A}@[11]
+0x9F6DDB	10	@[10]'s{1A}Attack
+0x9F6E0F	18	Evil's{1A}First attack
+0x9F6E3F	14	@[11]\n@[12]
+0x9F6E4E	14	@[10]{1A}Fled
+0x9F6E5D	12	@[10]{1A}Fled
+0x9F6E7D	15	@[10]\n@[11]{1A}
+0x9F6EA0	12	No{1A}Opponent
+0x9F6EAD	20	@[10]\n@[11]\n
+0x9F6EC2	17	@[11]{1A}No effect
+0x9F6ED4	24	@[11]{1A}Power vanished
+0x9F6EFE	20	@M{1A}Defeated in battle
+0x9F6F36	10	@[11]{1A}Defeated
+0x9F6F41	30	@M\n{1A}{1B}\n@[11]G{1A}
+0x9F6F60	28	@M\n{1A}{1B}\n@[11]G{1A}
+0x9F6F7D	20	@[12]{1A}Gained exp
+0x9F6F92	18	@[11]\n{1A}@[12]
+0x9F6FA5	27	HP became@[11]{1B}MP became@[12]
+0x9F6FE1	28	@[11]{1B}\n@[12]
+0x9F6FFE	15	@[11]{1A}Learned magic
+0x9F700E	25	@[11]{1A}HP\n@[12]
+0x9F7028	18	@[11]{1A}HP\n
+0x9F703B	25	@[11]{1A}MP\n@[12]
+0x9F7055	18	@[11]{1A}MP\n
+0x9F7076	13	@[11]{1A}Set barrier
+0x9F7084	14	@[10]{1A}Bubble gone
+0x9F70C6	21	@[10]{1A}Can attack now
+0x9F70DC	18	@[11]{1A}Attack blocked
+0x9F70EF	22	@[10]{1A}Can use magic now
+0x9F7106	18	@[11]{1A}Magic blocked
+0x9F7119	16	@[10]{1A}Can move now
+0x9F714A	15	@[10]\n@[11]{1A}
+0x9F715A	15	@[10]\n@[11]{1A}
+0x9F716A	15	@[10]\n@[11]{1A}
+0x9F718D	14	@[11]{1A}Blind
+0x9F719C	14	@[10]\n{1A}Watching{1B}
+0x9F71AB	14	@[10]\n{1A}Preparing{1B}
+0x9F71F7	13	@[11]\n{1A}Poisoned{1B}
+0x9F7250	14	@[10]\ncovered you
+0x9F7274	16	@[10]\nrammed you
+0x9F7296	13	@[10]{1A}vacuumed
+0x9F72A4	15	@[10]\npoisoned you
+0x9F72C3	18	@[10]\nthrew a bomb
+0x9F72D6	16	@[10]\nthrew ice
+0x9F744A	18	@[10]\nthrew a grenade
+0x9F745D	12	@[10]{1A}split
+0x9F74EE	14	@[11]is{1A}cursed
+0x9F74FD	20	@[10]is{1A}attack sealed{1A}
+0x9F7512	20	@[10]is{1A}magic sealed{1A}
+0x9F7527	20	@[10]is{1A}action sealed{1A}
+0x9F758F	15	@[10]moved{1A}toward@[11]
+0x9F75B0	10	@[11]'s{1A}attack
+0x9F75BB	18	@[11]'s{1A}overhang fell{1A}
+0x9F75CE	16	@[11]was{1A}paralyzed{1A}
+0x9F75F1	13	@[10]'s{1A}@[11]attack
+0x9F75FF	16	@D shouted{1A}loudly
+0x9F7610	15	@D licked{1A}@[11]
+0x9F7620	16	@D defended{1A}@[11]
+0x9F7641	21	@[11]weakened{1A}@[10]'s{1A}attack
+0x9F7657	20	@[10]weakened{1A}@[11]'s magic
+0x9F766C	22	@[11]deflected{1A}@[10]'s attack
+0x9F7683	22	@[10]deflected{1A}@[11]'s magic
+0x9F769A	14	@[10]is{1A}confused
+0x9F76A9	20	@[11]was{1A}blown into sky
+0x9F7701	21	@M was{1A}blown into sky
+0xA02445	18	The chest held @[11]
+0xA02458	18	@[10]gained{1A}@[11]
+0xA0246B	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA02486	18	@[12]gained{1A}@[11]
+0xA093DE	10	@[10]'s{1A}Attack
+0xA09412	18	Evil's{1A}First attack
+0xA09442	14	@[11]\n@[12]
+0xA09451	14	@[10]{1A}Fled
+0xA09460	12	@[10]{1A}Fled
+0xA09480	15	@[10]\n@[11]{1A}
+0xA094A3	12	No{1A}Opponent
+0xA094B0	20	@[10]\n@[11]\n
+0xA094C5	17	@[11]{1A}No effect
+0xA094D7	24	@[11]{1A}Power vanished
+0xA09501	20	@M{1A}Defeated in battle
+0xA09539	10	@[11]{1A}Defeated
+0xA09544	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xA09563	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xA09580	20	@[12]{1A}Gained exp
+0xA09595	18	@[11]\n{1A}@[12]
+0xA095A8	27	HP became@[11]{1B}MP became@[12]
+0xA095E4	28	@[11]{1B}\n@[12]
+0xA09601	15	@[11]{1A}Learned magic
+0xA09611	25	@[11]{1A}HP\n@[12]
+0xA0962B	18	@[11]{1A}HP\n
+0xA0963E	25	@[11]{1A}MP\n@[12]
+0xA09658	18	@[11]{1A}MP\n
+0xA09679	13	@[11]{1A}Set barrier
+0xA09687	14	@[10]{1A}Bubble gone
+0xA096C9	21	@[10]{1A}Can attack now
+0xA096DF	18	@[11]{1A}Attack blocked
+0xA096F2	22	@[10]{1A}Can use magic now
+0xA09709	18	@[11]{1A}Magic blocked
+0xA0971C	16	@[10]{1A}Can move now
+0xA0974D	15	@[10]\n@[11]{1A}
+0xA0975D	15	@[10]\n@[11]{1A}
+0xA0976D	15	@[10]\n@[11]{1A}
+0xA09790	14	@[11]{1A}Blind
+0xA0979F	14	@[10]\n{1A}Watching{1B}
+0xA097AE	14	@[10]\n{1A}Preparing{1B}
+0xA097FA	13	@[11]\n{1A}Poisoned{1B}
+0xA09853	14	@[10]\ncovered you
+0xA09877	16	@[10]\nrammed you
+0xA09899	13	@[10]{1A}vacuumed
+0xA098A7	15	@[10]\npoisoned you
+0xA098C6	18	@[10]\nthrew a bomb
+0xA098D9	16	@[10]\nthrew ice
+0xA09A4D	18	@[10]\nthrew a grenade
+0xA09A60	12	@[10]{1A}split
+0xA09AF1	14	@[11]is{1A}cursed
+0xA09B00	20	@[10]is{1A}attack sealed{1A}
+0xA09B15	20	@[10]is{1A}magic sealed{1A}
+0xA09B2A	20	@[10]is{1A}action sealed{1A}
+0xA09B92	15	@[10]moved{1A}toward@[11]
+0xA09BB3	10	@[11]'s{1A}attack
+0xA09BBE	18	@[11]'s{1A}overhang fell{1A}
+0xA09BD1	16	@[11]was{1A}paralyzed{1A}
+0xA09BF4	13	@[10]'s{1A}@[11]attack
+0xA09C02	16	@D shouted{1A}loudly
+0xA09C13	15	@D licked{1A}@[11]
+0xA09C23	16	@D defended{1A}@[11]
+0xA09C44	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xA09C5A	20	@[10]weakened{1A}@[11]'s magic
+0xA09C6F	22	@[11]deflected{1A}@[10]'s attack
+0xA09C86	22	@[10]deflected{1A}@[11]'s magic
+0xA09C9D	14	@[10]is{1A}confused
+0xA09CAC	20	@[11]was{1A}blown into sky
+0xA09D04	21	@M was{1A}blown into sky
+0xA16FF3	18	The chest held @[11]
+0xA17006	18	@[10]gained{1A}@[11]
+0xA17019	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA17034	18	@[12]gained{1A}@[11]
+0xA173C9	18	The chest held @[11]
+0xA173DC	18	@[10]gained{1A}@[11]
+0xA173EF	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA1740A	18	@[12]gained{1A}@[11]
+0xA1A846	10	@[10]'s{1A}Attack
+0xA1A87A	18	Evil's{1A}First attack
+0xA1A8AA	14	@[11]\n@[12]
+0xA1A8B9	14	@[10]{1A}Fled
+0xA1A8C8	12	@[10]{1A}Fled
+0xA1A8E8	15	@[10]\n@[11]{1A}
+0xA1A90B	12	No{1A}Opponent
+0xA1A918	20	@[10]\n@[11]\n
+0xA1A92D	17	@[11]{1A}No effect
+0xA1A93F	24	@[11]{1A}Power vanished
+0xA1A969	20	@M{1A}Defeated in battle
+0xA1A9A1	10	@[11]{1A}Defeated
+0xA1A9AC	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xA1A9CB	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xA1A9E8	20	@[12]{1A}Gained exp
+0xA1A9FD	18	@[11]\n{1A}@[12]
+0xA1AA10	27	HP became@[11]{1B}MP became@[12]
+0xA1AA4C	28	@[11]{1B}\n@[12]
+0xA1AA69	15	@[11]{1A}Learned magic
+0xA1AA79	25	@[11]{1A}HP\n@[12]
+0xA1AA93	18	@[11]{1A}HP\n
+0xA1AAA6	25	@[11]{1A}MP\n@[12]
+0xA1AAC0	18	@[11]{1A}MP\n
+0xA1AAE1	13	@[11]{1A}Set barrier
+0xA1AAEF	14	@[10]{1A}Bubble gone
+0xA1AB31	21	@[10]{1A}Can attack now
+0xA1AB47	18	@[11]{1A}Attack blocked
+0xA1AB5A	22	@[10]{1A}Can use magic now
+0xA1AB71	18	@[11]{1A}Magic blocked
+0xA1AB84	16	@[10]{1A}Can move now
+0xA1ABB5	15	@[10]\n@[11]{1A}
+0xA1ABC5	15	@[10]\n@[11]{1A}
+0xA1ABD5	15	@[10]\n@[11]{1A}
+0xA1ABF8	14	@[11]{1A}Blind
+0xA1AC07	14	@[10]\n{1A}Watching{1B}
+0xA1AC16	14	@[10]\n{1A}Preparing{1B}
+0xA1AC62	13	@[11]\n{1A}Poisoned{1B}
+0xA1ADEB	14	@[10]\ncovered you
+0xA1AE0F	16	@[10]\nrammed you
+0xA1AE31	13	@[10]{1A}vacuumed
+0xA1AE3F	15	@[10]\npoisoned you
+0xA1AE5E	18	@[10]\nthrew a bomb
+0xA1AE71	16	@[10]\nthrew ice
+0xA1AE93	16	@[11]\nhead spun
+0xA1AEB5	18	@[10]\nthrew a grenade
+0xA1AEC8	12	@[10]{1A}split
+0xA1AF59	14	@[11]is{1A}cursed
+0xA1AF68	20	@[10]is{1A}attack sealed{1A}
+0xA1AF7D	20	@[10]is{1A}magic sealed{1A}
+0xA1AF92	20	@[10]is{1A}action sealed{1A}
+0xA1AFFA	15	@[10]moved{1A}toward@[11]
+0xA1B01B	10	@[11]'s{1A}attack
+0xA1B026	18	@[11]'s{1A}overhang fell{1A}
+0xA1B039	16	@[11]was{1A}paralyzed{1A}
+0xA1B05C	13	@[10]'s{1A}@[11]attack
+0xA1B06A	16	@D shouted{1A}loudly
+0xA1B07B	15	@D licked{1A}@[11]
+0xA1B08B	16	@D defended{1A}@[11]
+0xA1B0AC	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xA1B0C2	20	@[10]weakened{1A}@[11]'s magic
+0xA1B0D7	22	@[11]deflected{1A}@[10]'s attack
+0xA1B0EE	22	@[10]deflected{1A}@[11]'s magic
+0xA1B105	14	@[10]is{1A}confused
+0xA1B114	20	@[11]was{1A}blown into sky
+0xA1B16C	21	@M was{1A}blown into sky
+0xA2AF47	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA2AF62	18	@[12] received\n@[11]
+0xA2B303	18	The chest held @[11]
+0xA2B316	18	@[10]gained{1A}@[11]
+0xA2B329	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA2B344	18	@[12]gained{1A}@[11]
+0xA3AAE3	10	@[10]'s{1A}Attack
+0xA3AB17	18	Evil's{1A}First attack
+0xA3AB47	14	@[11]\n@[12]
+0xA3AB56	14	@[10]{1A}Fled
+0xA3AB65	12	@[10]{1A}Fled
+0xA3AB85	15	@[10]\n@[11]{1A}
+0xA3ABA8	12	No{1A}Opponent
+0xA3ABB5	20	@[10]\n@[11]\n
+0xA3ABCA	17	@[11]{1A}No effect
+0xA3ABDC	24	@[11]{1A}Power vanished
+0xA3AC06	20	@M{1A}Defeated in battle
+0xA3AC3E	10	@[11]{1A}Defeated
+0xA3AC49	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xA3AC68	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xA3AC85	20	@[12]{1A}Gained exp
+0xA3AC9A	18	@[11]\n{1A}@[12]
+0xA3ACAD	27	HP became@[11]{1B}MP became@[12]
+0xA3ACE9	28	@[11]{1B}\n@[12]
+0xA3AD06	15	@[11]{1A}Learned magic
+0xA3AD16	25	@[11]{1A}HP\n@[12]
+0xA3AD30	18	@[11]{1A}HP\n
+0xA3AD43	25	@[11]{1A}MP\n@[12]
+0xA3AD5D	18	@[11]{1A}MP\n
+0xA3AD7E	13	@[11]{1A}Set barrier
+0xA3AD8C	14	@[10]{1A}Bubble gone
+0xA3ADCE	21	@[10]{1A}Can attack now
+0xA3ADE4	18	@[11]{1A}Attack blocked
+0xA3ADF7	22	@[10]{1A}Can use magic now
+0xA3AE0E	18	@[11]{1A}Magic blocked
+0xA3AE21	16	@[10]{1A}Can move now
+0xA3AE52	15	@[10]\n@[11]{1A}
+0xA3AE62	15	@[10]\n@[11]{1A}
+0xA3AE72	15	@[10]\n@[11]{1A}
+0xA3AE95	14	@[11]{1A}Blind
+0xA3AEA4	14	@[10]\n{1A}Watching{1B}
+0xA3AEB3	14	@[10]\n{1A}Preparing{1B}
+0xA3AEFF	13	@[11]\n{1A}Poisoned{1B}
+0xA3B088	14	@[10]\ncovered you
+0xA3B0AC	16	@[10]\nrammed you
+0xA3B0CE	13	@[10]{1A}vacuumed
+0xA3B0DC	15	@[10]\npoisoned you
+0xA3B0FB	18	@[10]\nthrew a bomb
+0xA3B10E	16	@[10]\nthrew ice
+0xA3B130	16	@[11]\nhead spun
+0xA3B152	18	@[10]\nthrew a grenade
+0xA3B165	12	@[10]{1A}split
+0xA3B1F6	14	@[11]is{1A}cursed
+0xA3B205	20	@[10]is{1A}attack sealed{1A}
+0xA3B21A	20	@[10]is{1A}magic sealed{1A}
+0xA3B22F	20	@[10]is{1A}action sealed{1A}
+0xA3B297	15	@[10]moved{1A}toward@[11]
+0xA3B2B8	10	@[11]'s{1A}attack
+0xA3B2C3	18	@[11]'s{1A}overhang fell{1A}
+0xA3B2D6	16	@[11]was{1A}paralyzed{1A}
+0xA3B2F9	13	@[10]'s{1A}@[11]attack
+0xA3B307	16	@D shouted{1A}loudly
+0xA3B318	15	@D licked{1A}@[11]
+0xA3B328	16	@D defended{1A}@[11]
+0xA3B349	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xA3B35F	20	@[10]weakened{1A}@[11]'s magic
+0xA3B374	22	@[11]deflected{1A}@[10]'s attack
+0xA3B38B	22	@[10]deflected{1A}@[11]'s magic
+0xA3B3A2	14	@[10]is{1A}confused
+0xA3B3B1	20	@[11]was{1A}blown into sky
+0xA3B409	21	@M was{1A}blown into sky
+0xA49B15	14	What a{1A}found{1A}@[11]
+0xA49B24	18	@[10]gained{1A}@[11]
+0xA49B37	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA49B52	18	@[12]gained{1A}@[11]
+0xA53855	10	@[10]'s{1A}Attack
+0xA53889	18	Evil's{1A}First attack
+0xA538B9	14	@[11]\n@[12]
+0xA538C8	14	@[10]{1A}Fled
+0xA538D7	12	@[10]{1A}Fled
+0xA538F7	15	@[10]\n@[11]{1A}
+0xA5391A	12	No{1A}Opponent
+0xA53927	20	@[10]\n@[11]\n
+0xA5393C	17	@[11]{1A}No effect
+0xA5394E	24	@[11]{1A}Power vanished
+0xA53978	20	@M{1A}Defeated in battle
+0xA539B0	10	@[11]{1A}Defeated
+0xA539BB	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xA539DA	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xA539F7	20	@[12]{1A}Gained exp
+0xA53A0C	18	@[11]\n{1A}@[12]
+0xA53B8B	28	@[11]{1B}\n@[12]
+0xA53BA8	15	@[11]{1A}Learned magic
+0xA53BB8	25	@[11]{1A}HP\n@[12]
+0xA53BD2	18	@[11]{1A}HP\n
+0xA53BE5	25	@[11]{1A}MP\n@[12]
+0xA53BFF	18	@[11]{1A}MP\n
+0xA53C20	13	@[11]{1A}Set barrier
+0xA53C2E	14	@[10]{1A}Bubble gone
+0xA53C70	21	@[10]{1A}Can attack now
+0xA53C86	18	@[11]{1A}Attack blocked
+0xA53C99	22	@[10]{1A}Can use magic now
+0xA53CB0	18	@[11]{1A}Magic blocked
+0xA53CC3	16	@[10]{1A}Can move now
+0xA53CF4	15	@[10]\n@[11]{1A}
+0xA53D04	15	@[10]\n@[11]{1A}
+0xA53D14	15	@[10]\n@[11]{1A}
+0xA53D37	14	@[11]{1A}Blind
+0xA53D46	14	@[10]\n{1A}Watching{1B}
+0xA53D55	14	@[10]\n{1A}Preparing{1B}
+0xA53DA1	13	@[11]\n{1A}Poisoned{1B}
+0xA53DFA	14	@[10]\ncovered you
+0xA53E1E	16	@[10]\nrammed you
+0xA53E40	13	@[10]{1A}vacuumed
+0xA53E4E	15	@[10]\npoisoned you
+0xA53E6D	18	@[10]\nthrew a bomb
+0xA53E80	16	@[10]\nthrew ice
+0xA53EA2	16	@[11]\nhead spun
+0xA53EC4	18	@[10]\nthrew a grenade
+0xA53ED7	12	@[10]{1A}split
+0xA53F68	14	@[11]is{1A}cursed
+0xA53F77	20	@[10]is{1A}attack sealed{1A}
+0xA53F8C	20	@[10]is{1A}magic sealed{1A}
+0xA53FA1	20	@[10]is{1A}action sealed{1A}
+0xA54009	15	@[10]moved{1A}toward@[11]
+0xA5402A	10	@[11]'s{1A}attack
+0xA54035	18	@[11]'s{1A}overhang fell{1A}
+0xA54048	16	@[11]was{1A}paralyzed{1A}
+0xA5406B	13	@[10]'s{1A}@[11]attack
+0xA54079	16	@D shouted{1A}loudly
+0xA5408A	15	@D licked{1A}@[11]
+0xA5409A	16	@D defended{1A}@[11]
+0xA540BB	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xA540D1	20	@[10]weakened{1A}@[11]'s magic
+0xA540E6	22	@[11]deflected{1A}@[10]'s attack
+0xA540FD	22	@[10]deflected{1A}@[11]'s magic
+0xA54114	14	@[10]is{1A}confused
+0xA54123	20	@[11]was{1A}blown into sky
+0xA5417B	21	@M was{1A}blown into sky
+0xA5A6A3	18	The chest held @[11]
+0xA5A6B6	18	@[10]gained{1A}@[11]
+0xA5A6C9	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA5A6E4	18	@[12]gained{1A}@[11]
+0xA5A72A	18	The chest held @[11]
+0xA5A73D	18	@[10]gained{1A}@[11]
+0xA5A750	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA5A76B	18	@[12]gained{1A}@[11]
+0xA5F725	10	@[10]'s{1A}Attack
+0xA5F759	18	Evil's{1A}First attack
+0xA5F789	14	@[11]\n@[12]
+0xA5F798	14	@[10]{1A}Fled
+0xA5F7A7	12	@[10]{1A}Fled
+0xA5F7C7	15	@[10]\n@[11]{1A}
+0xA5F7EA	12	No{1A}Opponent
+0xA5F7F7	20	@[10]\n@[11]\n
+0xA5F80C	17	@[11]{1A}No effect
+0xA5F81E	24	@[11]{1A}Power vanished
+0xA5F848	20	@M{1A}Defeated in battle
+0xA5F880	10	@[11]{1A}Defeated
+0xA5F88B	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xA5F8AA	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xA5F8C7	20	@[12]{1A}Gained exp
+0xA5F8DC	18	@[11]\n{1A}@[12]
+0xA5F8EF	27	HP became@[11]{1B}MP became@[12]
+0xA5F92B	28	@[11]{1B}\n@[12]
+0xA5F948	15	@[11]{1A}Learned magic
+0xA5F958	25	@[11]{1A}HP\n@[12]
+0xA5F972	18	@[11]{1A}HP\n
+0xA5F985	25	@[11]{1A}MP\n@[12]
+0xA5F99F	18	@[11]{1A}MP\n
+0xA5F9C0	13	@[11]{1A}Set barrier
+0xA5F9CE	14	@[10]{1A}Bubble gone
+0xA5FA10	21	@[10]{1A}Can attack now
+0xA5FA26	18	@[11]{1A}Attack blocked
+0xA5FA39	22	@[10]{1A}Can use magic now
+0xA5FA50	18	@[11]{1A}Magic blocked
+0xA5FA63	16	@[10]{1A}Can move now
+0xA5FA94	15	@[10]\n@[11]{1A}
+0xA5FAA4	15	@[10]\n@[11]{1A}
+0xA5FAB4	15	@[10]\n@[11]{1A}
+0xA5FAD7	14	@[11]{1A}Blind
+0xA5FAE6	14	@[10]\n{1A}Watching{1B}
+0xA5FAF5	14	@[10]\n{1A}Preparing{1B}
+0xA5FC71	13	@[11]\n{1A}Poisoned{1B}
+0xA5FCCA	14	@[10]\ncovered you
+0xA5FCEE	16	@[10]\nrammed you
+0xA5FD10	13	@[10]{1A}vacuumed
+0xA5FD1E	15	@[10]\npoisoned you
+0xA5FD3D	18	@[10]\nthrew a bomb
+0xA5FD50	16	@[10]\nthrew ice
+0xA5FD72	16	@[11]\nhead spun
+0xA5FD94	18	@[10]\nthrew a grenade
+0xA5FDA7	12	@[10]{1A}split
+0xA5FE38	14	@[11]is{1A}cursed
+0xA5FE47	20	@[10]is{1A}attack sealed{1A}
+0xA5FE5C	20	@[10]is{1A}magic sealed{1A}
+0xA5FE71	20	@[10]is{1A}action sealed{1A}
+0xA5FED9	15	@[10]moved{1A}toward@[11]
+0xA5FEFA	10	@[11]'s{1A}attack
+0xA5FF05	18	@[11]'s{1A}overhang fell{1A}
+0xA5FF18	16	@[11]was{1A}paralyzed{1A}
+0xA5FF3B	13	@[10]'s{1A}@[11]attack
+0xA5FF49	16	@D shouted{1A}loudly
+0xA5FF5A	15	@D licked{1A}@[11]
+0xA5FF6A	16	@D defended{1A}@[11]
+0xA5FF8B	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xA5FFA1	20	@[10]weakened{1A}@[11]'s magic
+0xA5FFB6	22	@[11]deflected{1A}@[10]'s attack
+0xA5FFCD	22	@[10]deflected{1A}@[11]'s magic
+0xA5FFE4	14	@[10]is{1A}confused
+0xA5FFF3	20	@[11]was{1A}blown into sky
+0xA6004B	21	@M was{1A}blown into sky
+0xA6D4EF	18	The chest held @[11]
+0xA6D502	18	@[10]gained{1A}@[11]
+0xA6D515	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA6D530	18	@[12]gained{1A}@[11]
+0xA75167	22	@[10]has\nreceived @[11] gold
+0xA751A5	22	@[10]has\nreceived @[11] gold
+0xA751CC	18	The chest held @[11]
+0xA751DF	18	@[10]gained{1A}@[11]
+0xA751F2	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA7520D	18	@[12]gained{1A}@[11]
+0xA7526A	22	@[10]has\nreceived @[11] gold
+0xA7550C	18	The chest held @[11]
+0xA7551F	18	@[10]gained{1A}@[11]
+0xA75532	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA7554D	18	@[12]gained{1A}@[11]
+0xA75F8B	10	@[10]'s{1A}Attack
+0xA75FBF	18	Evil's{1A}First attack
+0xA75FEF	14	@[11]\n@[12]
+0xA75FFE	14	@[10]{1A}Fled
+0xA7600D	12	@[10]{1A}Fled
+0xA7602D	15	@[10]\n@[11]{1A}
+0xA76050	12	No{1A}Opponent
+0xA7605D	20	@[10]\n@[11]\n
+0xA76072	17	@[11]{1A}No effect
+0xA76084	24	@[11]{1A}Power vanished
+0xA760AE	20	@M{1A}Defeated in battle
+0xA760E6	10	@[11]{1A}Defeated
+0xA760F1	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xA76110	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xA7612D	20	@[12]{1A}Gained exp
+0xA76142	18	@[11]\n{1A}@[12]
+0xA762C1	28	@[11]{1B}\n@[12]
+0xA762DE	15	@[11]{1A}Learned magic
+0xA762EE	25	@[11]{1A}HP\n@[12]
+0xA76308	18	@[11]{1A}HP\n
+0xA7631B	25	@[11]{1A}MP\n@[12]
+0xA76335	18	@[11]{1A}MP\n
+0xA76356	13	@[11]{1A}Set barrier
+0xA76364	14	@[10]{1A}Bubble gone
+0xA763A6	21	@[10]{1A}Can attack now
+0xA763BC	18	@[11]{1A}Attack blocked
+0xA763CF	22	@[10]{1A}Can use magic now
+0xA763E6	18	@[11]{1A}Magic blocked
+0xA763F9	16	@[10]{1A}Can move now
+0xA7642A	15	@[10]\n@[11]{1A}
+0xA7643A	15	@[10]\n@[11]{1A}
+0xA7644A	15	@[10]\n@[11]{1A}
+0xA7646D	14	@[11]{1A}Blind
+0xA7647C	14	@[10]\n{1A}Watching{1B}
+0xA7648B	14	@[10]\n{1A}Preparing{1B}
+0xA764D7	13	@[11]\n{1A}Poisoned{1B}
+0xA76530	14	@[10]\ncovered you
+0xA76554	16	@[10]\nrammed you
+0xA76576	13	@[10]{1A}vacuumed
+0xA76584	15	@[10]\npoisoned you
+0xA765A3	18	@[10]\nthrew a bomb
+0xA765B6	16	@[10]\nthrew ice
+0xA765D8	16	@[11]\nhead spun
+0xA765FA	18	@[10]\nthrew a grenade
+0xA7660D	12	@[10]{1A}split
+0xA7669E	14	@[11]is{1A}cursed
+0xA766AD	20	@[10]is{1A}attack sealed{1A}
+0xA766C2	20	@[10]is{1A}magic sealed{1A}
+0xA766D7	20	@[10]is{1A}action sealed{1A}
+0xA7673F	15	@[10]moved{1A}toward@[11]
+0xA76760	10	@[11]'s{1A}attack
+0xA7676B	18	@[11]'s{1A}overhang fell{1A}
+0xA7677E	16	@[11]was{1A}paralyzed{1A}
+0xA767A1	13	@[10]'s{1A}@[11]attack
+0xA767AF	16	@D shouted{1A}loudly
+0xA767C0	15	@D licked{1A}@[11]
+0xA767D0	16	@D defended{1A}@[11]
+0xA767F1	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xA76807	20	@[10]weakened{1A}@[11]'s magic
+0xA7681C	22	@[11]deflected{1A}@[10]'s attack
+0xA76833	22	@[10]deflected{1A}@[11]'s magic
+0xA7684A	14	@[10]is{1A}confused
+0xA76859	20	@[11]was{1A}blown into sky
+0xA768B1	21	@M was{1A}blown into sky
+0xA7FF53	18	The chest held @[11]
+0xA7FF66	18	@[10]gained{1A}@[11]
+0xA7FF79	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xA7FF94	18	@[12]gained{1A}@[11]
+0xA87126	10	@[10]'s{1A}Attack
+0xA8715A	18	Evil's{1A}First attack
+0xA8718A	14	@[11]\n@[12]
+0xA87199	14	@[10]{1A}Fled
+0xA871A8	12	@[10]{1A}Fled
+0xA871C8	15	@[10]\n@[11]{1A}
+0xA871EB	12	No{1A}Opponent
+0xA871F8	20	@[10]\n@[11]\n
+0xA8720D	17	@[11]{1A}No effect
+0xA8721F	24	@[11]{1A}Power vanished
+0xA87249	20	@M{1A}Defeated in battle
+0xA87281	10	@[11]{1A}Defeated
+0xA8728C	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xA872AB	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xA872C8	20	@[12]{1A}Gained exp
+0xA872DD	18	@[11]\n{1A}@[12]
+0xA872F0	27	HP became@[11]{1B}MP became@[12]
+0xA8732C	28	@[11]{1B}\n@[12]
+0xA87349	15	@[11]{1A}Learned magic
+0xA87359	25	@[11]{1A}HP\n@[12]
+0xA87373	18	@[11]{1A}HP\n
+0xA87386	25	@[11]{1A}MP\n@[12]
+0xA873A0	18	@[11]{1A}MP\n
+0xA873C1	13	@[11]{1A}Set barrier
+0xA873CF	14	@[10]{1A}Bubble gone
+0xA87411	21	@[10]{1A}Can attack now
+0xA87427	18	@[11]{1A}Attack blocked
+0xA8743A	22	@[10]{1A}Can use magic now
+0xA87451	18	@[11]{1A}Magic blocked
+0xA87464	16	@[10]{1A}Can move now
+0xA87495	15	@[10]\n@[11]{1A}
+0xA874A5	15	@[10]\n@[11]{1A}
+0xA874B5	15	@[10]\n@[11]{1A}
+0xA874D8	14	@[11]{1A}Blind
+0xA874E7	14	@[10]\n{1A}Watching{1B}
+0xA87672	13	@[11]\n{1A}Poisoned{1B}
+0xA876CB	14	@[10]\ncovered you
+0xA876EF	16	@[10]\nrammed you
+0xA87711	13	@[10]{1A}vacuumed
+0xA8771F	15	@[10]\npoisoned you
+0xA8773E	18	@[10]\nthrew a bomb
+0xA87751	16	@[10]\nthrew ice
+0xA87773	16	@[11]\nhead spun
+0xA87795	18	@[10]\nthrew a grenade
+0xA877A8	12	@[10]{1A}split
+0xA87839	14	@[11]is{1A}cursed
+0xA87848	20	@[10]is{1A}attack sealed{1A}
+0xA8785D	20	@[10]is{1A}magic sealed{1A}
+0xA87872	20	@[10]is{1A}action sealed{1A}
+0xA878DA	15	@[10]moved{1A}toward@[11]
+0xA878FB	10	@[11]'s{1A}attack
+0xA87906	18	@[11]'s{1A}overhang fell{1A}
+0xA87919	16	@[11]was{1A}paralyzed{1A}
+0xA8793C	13	@[10]'s{1A}@[11]attack
+0xA8794A	16	@D shouted{1A}loudly
+0xA8795B	15	@D licked{1A}@[11]
+0xA8796B	16	@D defended{1A}@[11]
+0xA8798C	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xA879A2	20	@[10]weakened{1A}@[11]'s magic
+0xA879B7	22	@[11]deflected{1A}@[10]'s attack
+0xA879CE	22	@[10]deflected{1A}@[11]'s magic
+0xA879E5	14	@[10]is{1A}confused
+0xA879F4	20	@[11]was{1A}blown into sky
+0xA87A4C	21	@M was{1A}blown into sky
+0xA9A40A	10	@[10]'s{1A}Attack
+0xA9A56E	18	Evil's{1A}First attack
+0xA9A59E	14	@[11]\n@[12]
+0xA9A5AD	14	@[10]{1A}Fled
+0xA9A5BC	12	@[10]{1A}Fled
+0xA9A5DC	15	@[10]\n@[11]{1A}
+0xA9A5FF	12	No{1A}Opponent
+0xA9A60C	20	@[10]\n@[11]\n
+0xA9A621	17	@[11]{1A}No effect
+0xA9A633	24	@[11]{1A}Power vanished
+0xA9A65D	20	@M{1A}Defeated in battle
+0xA9A695	10	@[11]{1A}Defeated
+0xA9A6A0	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xA9A6BF	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xA9A6DC	20	@[12]{1A}Gained exp
+0xA9A6F1	18	@[11]\n{1A}@[12]
+0xA9A704	27	HP became@[11]{1B}MP became@[12]
+0xA9A740	28	@[11]{1B}\n@[12]
+0xA9A75D	15	@[11]{1A}Learned magic
+0xA9A76D	25	@[11]{1A}HP\n@[12]
+0xA9A787	18	@[11]{1A}HP\n
+0xA9A79A	25	@[11]{1A}MP\n@[12]
+0xA9A7B4	18	@[11]{1A}MP\n
+0xA9A7D5	13	@[11]{1A}Set barrier
+0xA9A7E3	14	@[10]{1A}Bubble gone
+0xA9A825	21	@[10]{1A}Can attack now
+0xA9A83B	18	@[11]{1A}Attack blocked
+0xA9A84E	22	@[10]{1A}Can use magic now
+0xA9A865	18	@[11]{1A}Magic blocked
+0xA9A878	16	@[10]{1A}Can move now
+0xA9A8A9	15	@[10]\n@[11]{1A}
+0xA9A8B9	15	@[10]\n@[11]{1A}
+0xA9A8C9	15	@[10]\n@[11]{1A}
+0xA9A8EC	14	@[11]{1A}Blind
+0xA9A8FB	14	@[10]\n{1A}Watching{1B}
+0xA9A90A	14	@[10]\n{1A}Preparing{1B}
+0xA9A956	13	@[11]\n{1A}Poisoned{1B}
+0xA9A9AF	14	@[10]\ncovered you
+0xA9A9D3	16	@[10]\nrammed you
+0xA9A9F5	13	@[10]{1A}vacuumed
+0xA9AA03	15	@[10]\npoisoned you
+0xA9AA22	18	@[10]\nthrew a bomb
+0xA9AA35	16	@[10]\nthrew ice
+0xA9AA57	16	@[11]\nhead spun
+0xA9AA79	18	@[10]\nthrew a grenade
+0xA9AA8C	12	@[10]{1A}split
+0xA9AB1D	14	@[11]is{1A}cursed
+0xA9AB2C	20	@[10]is{1A}attack sealed{1A}
+0xA9AB41	20	@[10]is{1A}magic sealed{1A}
+0xA9AB56	20	@[10]is{1A}action sealed{1A}
+0xA9ABBE	15	@[10]moved{1A}toward@[11]
+0xA9ABDF	10	@[11]'s{1A}attack
+0xA9ABEA	18	@[11]'s{1A}overhang fell{1A}
+0xA9ABFD	16	@[11]was{1A}paralyzed{1A}
+0xA9AC20	13	@[10]'s{1A}@[11]attack
+0xA9AC2E	16	@D shouted{1A}loudly
+0xA9AC3F	15	@D licked{1A}@[11]
+0xA9AC4F	16	@D defended{1A}@[11]
+0xA9AC70	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xA9AC86	20	@[10]weakened{1A}@[11]'s magic
+0xA9AC9B	22	@[11]deflected{1A}@[10]'s attack
+0xA9ACB2	22	@[10]deflected{1A}@[11]'s magic
+0xA9ACC9	14	@[10]is{1A}confused
+0xA9ACD8	20	@[11]was{1A}blown into sky
+0xA9AD30	21	@M was{1A}blown into sky
+0xAA57AE	18	@[10]gained{1A}@[11]
+0xAA57C1	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xAA57DC	18	@[12]gained{1A}@[11]
+0xAA58A4	14	What a{1A}found{1A}@[11]
+0xAA58B3	18	@[10]gained{1A}@[11]
+0xAA58C6	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xAA58E1	18	@[12]gained{1A}@[11]
+0xAAF512	10	@[10]'s{1A}Attack
+0xAAF546	18	Evil's{1A}First attack
+0xAAF576	14	@[11]\n@[12]
+0xAAF585	14	@[10]{1A}Fled
+0xAAF594	12	@[10]{1A}Fled
+0xAAF5B4	15	@[10]\n@[11]{1A}
+0xAAF5D7	12	No{1A}Opponent
+0xAAF5E4	20	@[10]\n@[11]\n
+0xAAF5F9	17	@[11]{1A}No effect
+0xAAF60B	24	@[11]{1A}Power vanished
+0xAAF635	20	@M{1A}Defeated in battle
+0xAAF66D	10	@[11]{1A}Defeated
+0xAAF678	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xAAF697	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xAAF6B4	20	@[12]{1A}Gained exp
+0xAAF6C9	18	@[11]\n{1A}@[12]
+0xAAF6DC	27	HP became@[11]{1B}MP became@[12]
+0xAAF718	28	@[11]{1B}\n@[12]
+0xAAF735	15	@[11]{1A}Learned magic
+0xAAF745	25	@[11]{1A}HP\n@[12]
+0xAAF75F	18	@[11]{1A}HP\n
+0xAAF772	25	@[11]{1A}MP\n@[12]
+0xAAF78C	18	@[11]{1A}MP\n
+0xAAF7AD	13	@[11]{1A}Set barrier
+0xAAF7BB	14	@[10]{1A}Bubble gone
+0xAAF7FD	21	@[10]{1A}Can attack now
+0xAAF96D	18	@[11]{1A}Magic blocked
+0xAAF980	16	@[10]{1A}Can move now
+0xAAF9B1	15	@[10]\n@[11]{1A}
+0xAAF9C1	15	@[10]\n@[11]{1A}
+0xAAF9D1	15	@[10]\n@[11]{1A}
+0xAAF9F4	14	@[11]{1A}Blind
+0xAAFA03	14	@[10]\n{1A}Watching{1B}
+0xAAFA12	14	@[10]\n{1A}Preparing{1B}
+0xAAFA5E	13	@[11]\n{1A}Poisoned{1B}
+0xAAFAB7	14	@[10]\ncovered you
+0xAAFADB	16	@[10]\nrammed you
+0xAAFAFD	13	@[10]{1A}vacuumed
+0xAAFB0B	15	@[10]\npoisoned you
+0xAAFB2A	18	@[10]\nthrew a bomb
+0xAAFB3D	16	@[10]\nthrew ice
+0xAAFB5F	16	@[11]\nhead spun
+0xAAFB81	18	@[10]\nthrew a grenade
+0xAAFB94	12	@[10]{1A}split
+0xAAFC25	14	@[11]is{1A}cursed
+0xAAFC34	20	@[10]is{1A}attack sealed{1A}
+0xAAFC49	20	@[10]is{1A}magic sealed{1A}
+0xAAFC5E	20	@[10]is{1A}action sealed{1A}
+0xAAFCC6	15	@[10]moved{1A}toward@[11]
+0xAAFCE7	10	@[11]'s{1A}attack
+0xAAFCF2	18	@[11]'s{1A}overhang fell{1A}
+0xAAFD05	16	@[11]was{1A}paralyzed{1A}
+0xAAFD28	13	@[10]'s{1A}@[11]attack
+0xAAFD36	16	@D shouted{1A}loudly
+0xAAFD47	15	@D licked{1A}@[11]
+0xAAFD57	16	@D defended{1A}@[11]
+0xAAFD78	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xAAFD8E	20	@[10]weakened{1A}@[11]'s magic
+0xAAFDA3	22	@[11]deflected{1A}@[10]'s attack
+0xAAFDBA	22	@[10]deflected{1A}@[11]'s magic
+0xAAFDD1	14	@[10]is{1A}confused
+0xAAFDE0	20	@[11]was{1A}blown into sky
+0xAAFE38	21	@M was{1A}blown into sky
+0xAB769B	14	What a{1A}found{1A}@[11]
+0xAB76AA	18	@[10]gained{1A}@[11]
+0xAB76BD	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xAB76D8	18	@[12]gained{1A}@[11]
+0xAC1911	10	@[10]'s{1A}Attack
+0xAC1945	18	Evil's{1A}First attack
+0xAC1975	14	@[11]\n@[12]
+0xAC1984	14	@[10]{1A}Fled
+0xAC1993	12	@[10]{1A}Fled
+0xAC19B3	15	@[10]\n@[11]{1A}
+0xAC19D6	12	No{1A}Opponent
+0xAC19E3	20	@[10]\n@[11]\n
+0xAC19F8	17	@[11]{1A}No effect
+0xAC1A0A	24	@[11]{1A}Power vanished
+0xAC1A34	20	@M{1A}Defeated in battle
+0xAC1A6C	10	@[11]{1A}Defeated
+0xAC1A77	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xAC1A96	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xAC1AB3	20	@[12]{1A}Gained exp
+0xAC1AC8	18	@[11]\n{1A}@[12]
+0xAC1ADB	27	HP became@[11]{1B}MP became@[12]
+0xAC1B17	28	@[11]{1B}\n@[12]
+0xAC1B34	15	@[11]{1A}Learned magic
+0xAC1B44	25	@[11]{1A}HP\n@[12]
+0xAC1B5E	18	@[11]{1A}HP\n
+0xAC1B71	25	@[11]{1A}MP\n@[12]
+0xAC1B8B	18	@[11]{1A}MP\n
+0xAC1BAC	13	@[11]{1A}Set barrier
+0xAC1BBA	14	@[10]{1A}Bubble gone
+0xAC1BFC	21	@[10]{1A}Can attack now
+0xAC1C12	18	@[11]{1A}Attack blocked
+0xAC1C25	22	@[10]{1A}Can use magic now
+0xAC1C3C	18	@[11]{1A}Magic blocked
+0xAC1C4F	16	@[10]{1A}Can move now
+0xAC1C80	15	@[10]\n@[11]{1A}
+0xAC1C90	15	@[10]\n@[11]{1A}
+0xAC1CA0	15	@[10]\n@[11]{1A}
+0xAC1CC3	14	@[11]{1A}Blind
+0xAC1CD2	14	@[10]\n{1A}Watching{1B}
+0xAC1CE1	14	@[10]\n{1A}Preparing{1B}
+0xAC1D2D	13	@[11]\n{1A}Poisoned{1B}
+0xAC1D86	14	@[10]\ncovered you
+0xAC1DAA	16	@[10]\nrammed you
+0xAC1DCC	13	@[10]{1A}vacuumed
+0xAC1DDA	15	@[10]\npoisoned you
+0xAC1DF9	18	@[10]\nthrew a bomb
+0xAC1E0C	16	@[10]\nthrew ice
+0xAC1F80	18	@[10]\nthrew a grenade
+0xAC1F93	12	@[10]{1A}split
+0xAC2024	14	@[11]is{1A}cursed
+0xAC2033	20	@[10]is{1A}attack sealed{1A}
+0xAC2048	20	@[10]is{1A}magic sealed{1A}
+0xAC205D	20	@[10]is{1A}action sealed{1A}
+0xAC20C5	15	@[10]moved{1A}toward@[11]
+0xAC20E6	10	@[11]'s{1A}attack
+0xAC20F1	18	@[11]'s{1A}overhang fell{1A}
+0xAC2104	16	@[11]was{1A}paralyzed{1A}
+0xAC2127	13	@[10]'s{1A}@[11]attack
+0xAC2135	16	@D shouted{1A}loudly
+0xAC2146	15	@D licked{1A}@[11]
+0xAC2156	16	@D defended{1A}@[11]
+0xAC2177	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xAC218D	20	@[10]weakened{1A}@[11]'s magic
+0xAC21A2	22	@[11]deflected{1A}@[10]'s attack
+0xAC21B9	22	@[10]deflected{1A}@[11]'s magic
+0xAC21D0	14	@[10]is{1A}confused
+0xAC21DF	20	@[11]was{1A}blown into sky
+0xAC2237	21	@M was{1A}blown into sky
+0xAD2B19	10	@[10]'s{1A}Attack
+0xAD2B4D	18	Evil's{1A}First attack
+0xAD2B7D	14	@[11]\n@[12]
+0xAD2B8C	14	@[10]{1A}Fled
+0xAD2B9B	12	@[10]{1A}Fled
+0xAD2BBB	15	@[10]\n@[11]{1A}
+0xAD2BDE	12	No{1A}Opponent
+0xAD2BEB	20	@[10]\n@[11]\n
+0xAD2C00	17	@[11]{1A}No effect
+0xAD2C12	24	@[11]{1A}Power vanished
+0xAD2C3C	20	@M{1A}Defeated in battle
+0xAD2C74	10	@[11]{1A}Defeated
+0xAD2C7F	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xAD2C9E	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xAD2CBB	20	@[12]{1A}Gained exp
+0xAD2CD0	18	@[11]\n{1A}@[12]
+0xAD2CE3	27	HP became@[11]{1B}MP became@[12]
+0xAD2D1F	28	@[11]{1B}\n@[12]
+0xAD2D3C	15	@[11]{1A}Learned magic
+0xAD2D4C	25	@[11]{1A}HP\n@[12]
+0xAD2D66	18	@[11]{1A}HP\n
+0xAD2D79	25	@[11]{1A}MP\n@[12]
+0xAD2D93	18	@[11]{1A}MP\n
+0xAD2DB4	13	@[11]{1A}Set barrier
+0xAD2DC2	14	@[10]{1A}Bubble gone
+0xAD2E04	21	@[10]{1A}Can attack now
+0xAD2E1A	18	@[11]{1A}Attack blocked
+0xAD2E2D	22	@[10]{1A}Can use magic now
+0xAD2E44	18	@[11]{1A}Magic blocked
+0xAD2E57	16	@[10]{1A}Can move now
+0xAD2E88	15	@[10]\n@[11]{1A}
+0xAD2E98	15	@[10]\n@[11]{1A}
+0xAD2EA8	15	@[10]\n@[11]{1A}
+0xAD2ECB	14	@[11]{1A}Blind
+0xAD2EDA	14	@[10]\n{1A}Watching{1B}
+0xAD2EE9	14	@[10]\n{1A}Preparing{1B}
+0xAD2F35	13	@[11]\n{1A}Poisoned{1B}
+0xAD2F8E	14	@[10]\ncovered you
+0xAD2FB2	16	@[10]\nrammed you
+0xAD2FD4	13	@[10]{1A}vacuumed
+0xAD2FE2	15	@[10]\npoisoned you
+0xAD3001	18	@[10]\nthrew a bomb
+0xAD3014	16	@[10]\nthrew ice
+0xAD3036	16	@[11]\nhead spun
+0xAD3058	18	@[10]\nthrew a grenade
+0xAD306B	12	@[10]{1A}split
+0xAD30FC	14	@[11]is{1A}cursed
+0xAD310B	20	@[10]is{1A}attack sealed{1A}
+0xAD3120	20	@[10]is{1A}magic sealed{1A}
+0xAD3135	20	@[10]is{1A}action sealed{1A}
+0xAD319D	15	@[10]moved{1A}toward@[11]
+0xAD330C	16	@[11]was{1A}paralyzed{1A}
+0xAD332F	13	@[10]'s{1A}@[11]attack
+0xAD333D	16	@D shouted{1A}loudly
+0xAD334E	15	@D licked{1A}@[11]
+0xAD335E	16	@D defended{1A}@[11]
+0xAD337F	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xAD3395	20	@[10]weakened{1A}@[11]'s magic
+0xAD33AA	22	@[11]deflected{1A}@[10]'s attack
+0xAD33C1	22	@[10]deflected{1A}@[11]'s magic
+0xAD33D8	14	@[10]is{1A}confused
+0xAD33E7	20	@[11]was{1A}blown into sky
+0xAD343F	21	@M was{1A}blown into sky
+0xAE5939	18	Evil's{1A}First attack
+0xAE5969	14	@[11]\n@[12]
+0xAE5978	14	@[10]{1A}Fled
+0xAE5987	12	@[10]{1A}Fled
+0xAE59A7	15	@[10]\n@[11]{1A}
+0xAE59CA	12	No{1A}Opponent
+0xAE59D7	20	@[10]\n@[11]\n
+0xAE59EC	17	@[11]{1A}No effect
+0xAE59FE	24	@[11]{1A}Power vanished
+0xAE5A28	20	@M{1A}Defeated in battle
+0xAE5A60	10	@[11]{1A}Defeated
+0xAE5A6B	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xAE5A8A	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xAE5AA7	20	@[12]{1A}Gained exp
+0xAE5ABC	18	@[11]\n{1A}@[12]
+0xAE5ACF	27	HP became@[11]{1B}MP became@[12]
+0xAE5B0B	28	@[11]{1B}\n@[12]
+0xAE5B28	15	@[11]{1A}Learned magic
+0xAE5B38	25	@[11]{1A}HP\n@[12]
+0xAE5B52	18	@[11]{1A}HP\n
+0xAE5B65	25	@[11]{1A}MP\n@[12]
+0xAE5B7F	18	@[11]{1A}MP\n
+0xAE5BA0	13	@[11]{1A}Set barrier
+0xAE5BAE	14	@[10]{1A}Bubble gone
+0xAE5BF0	21	@[10]{1A}Can attack now
+0xAE5C06	18	@[11]{1A}Attack blocked
+0xAE5C19	22	@[10]{1A}Can use magic now
+0xAE5C30	18	@[11]{1A}Magic blocked
+0xAE5C43	16	@[10]{1A}Can move now
+0xAE5C74	15	@[10]\n@[11]{1A}
+0xAE5C84	15	@[10]\n@[11]{1A}
+0xAE5C94	15	@[10]\n@[11]{1A}
+0xAE5CB7	14	@[11]{1A}Blind
+0xAE5CC6	14	@[10]\n{1A}Watching{1B}
+0xAE5CD5	14	@[10]\n{1A}Preparing{1B}
+0xAE5D21	13	@[11]\n{1A}Poisoned{1B}
+0xAE5D7A	14	@[10]\ncovered you
+0xAE5D9E	16	@[10]\nrammed you
+0xAE5DC0	13	@[10]{1A}vacuumed
+0xAE5DCE	15	@[10]\npoisoned you
+0xAE5DED	18	@[10]\nthrew a bomb
+0xAE5E00	16	@[10]\nthrew ice
+0xAE5E22	16	@[11]\nhead spun
+0xAE5E44	18	@[10]\nthrew a grenade
+0xAE5E57	12	@[10]{1A}split
+0xAE5EE8	14	@[11]is{1A}cursed
+0xAE5EF7	20	@[10]is{1A}attack sealed{1A}
+0xAE5F0C	20	@[10]is{1A}magic sealed{1A}
+0xAE5F21	20	@[10]is{1A}action sealed{1A}
+0xAE5F89	15	@[10]moved{1A}toward@[11]
+0xAE5FAA	10	@[11]'s{1A}attack
+0xAE5FB5	18	@[11]'s{1A}overhang fell{1A}
+0xAE5FC8	16	@[11]was{1A}paralyzed{1A}
+0xAE5FEB	13	@[10]'s{1A}@[11]attack
+0xAE5FF9	16	@D shouted{1A}loudly
+0xAE600A	15	@D licked{1A}@[11]
+0xAE601A	16	@D defended{1A}@[11]
+0xAE603B	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xAE6051	20	@[10]weakened{1A}@[11]'s magic
+0xAE6066	22	@[11]deflected{1A}@[10]'s attack
+0xAE607D	22	@[10]deflected{1A}@[11]'s magic
+0xAE6094	14	@[10]is{1A}confused
+0xAE60A3	20	@[11]was{1A}blown into sky
+0xAF8F1E	10	@[10]'s{1A}Attack
+0xAF8F52	18	Evil's{1A}First attack
+0xAF8F82	14	@[11]\n@[12]
+0xAF8F91	14	@[10]{1A}Fled
+0xAF8FA0	12	@[10]{1A}Fled
+0xAF8FC0	15	@[10]\n@[11]{1A}
+0xAF8FE3	12	No{1A}Opponent
+0xAF8FF0	20	@[10]\n@[11]\n
+0xAF9005	17	@[11]{1A}No effect
+0xAF9171	20	@M{1A}Defeated in battle
+0xAF91A9	10	@[11]{1A}Defeated
+0xAF91B4	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xAF91D3	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xAF91F0	20	@[12]{1A}Gained exp
+0xAF9205	18	@[11]\n{1A}@[12]
+0xAF9218	27	HP became@[11]{1B}MP became@[12]
+0xAF9254	28	@[11]{1B}\n@[12]
+0xAF9271	15	@[11]{1A}Learned magic
+0xAF9281	25	@[11]{1A}HP\n@[12]
+0xAF929B	18	@[11]{1A}HP\n
+0xAF92AE	25	@[11]{1A}MP\n@[12]
+0xAF92C8	18	@[11]{1A}MP\n
+0xAF92E9	13	@[11]{1A}Set barrier
+0xAF92F7	14	@[10]{1A}Bubble gone
+0xAF9339	21	@[10]{1A}Can attack now
+0xAF934F	18	@[11]{1A}Attack blocked
+0xAF9362	22	@[10]{1A}Can use magic now
+0xAF9379	18	@[11]{1A}Magic blocked
+0xAF938C	16	@[10]{1A}Can move now
+0xAF93BD	15	@[10]\n@[11]{1A}
+0xAF93CD	15	@[10]\n@[11]{1A}
+0xAF93DD	15	@[10]\n@[11]{1A}
+0xAF9400	14	@[11]{1A}Blind
+0xAF940F	14	@[10]\n{1A}Watching{1B}
+0xAF941E	14	@[10]\n{1A}Preparing{1B}
+0xAF946A	13	@[11]\n{1A}Poisoned{1B}
+0xAF94C3	14	@[10]\ncovered you
+0xAF94E7	16	@[10]\nrammed you
+0xAF9509	13	@[10]{1A}vacuumed
+0xAF9517	15	@[10]\npoisoned you
+0xAF9536	18	@[10]\nthrew a bomb
+0xAF9549	16	@[10]\nthrew ice
+0xAF956B	16	@[11]\nhead spun
+0xAF958D	18	@[10]\nthrew a grenade
+0xAF95A0	12	@[10]{1A}split
+0xAF9631	14	@[11]is{1A}cursed
+0xAF9640	20	@[10]is{1A}attack sealed{1A}
+0xAF9655	20	@[10]is{1A}magic sealed{1A}
+0xAF966A	20	@[10]is{1A}action sealed{1A}
+0xAF96D2	15	@[10]moved{1A}toward@[11]
+0xAF96F3	10	@[11]'s{1A}attack
+0xAF96FE	18	@[11]'s{1A}overhang fell{1A}
+0xAF9711	16	@[11]was{1A}paralyzed{1A}
+0xAF9734	13	@[10]'s{1A}@[11]attack
+0xAF9742	16	@D shouted{1A}loudly
+0xAF9753	15	@D licked{1A}@[11]
+0xAF9763	16	@D defended{1A}@[11]
+0xAF9784	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xAF979A	20	@[10]weakened{1A}@[11]'s magic
+0xAF97AF	22	@[11]deflected{1A}@[10]'s attack
+0xAF97C6	22	@[10]deflected{1A}@[11]'s magic
+0xAF97DD	14	@[10]is{1A}confused
+0xAF97EC	20	@[11]was{1A}blown into sky
+0xAF9844	21	@M was{1A}blown into sky
+0xB00EE7	14	What a{1A}found{1A}@[11]
+0xB00EF6	18	@[10]gained{1A}@[11]
+0xB00F09	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB00F24	18	@[12]gained{1A}@[11]
+0xB0A2B9	10	@[10]'s{1A}Attack
+0xB0A2ED	18	Evil's{1A}First attack
+0xB0A31D	14	@[11]\n@[12]
+0xB0A32C	14	@[10]{1A}Fled
+0xB0A33B	12	@[10]{1A}Fled
+0xB0A35B	15	@[10]\n@[11]{1A}
+0xB0A37E	12	No{1A}Opponent
+0xB0A38B	20	@[10]\n@[11]\n
+0xB0A3A0	17	@[11]{1A}No effect
+0xB0A50C	20	@M{1A}Defeated in battle
+0xB0A544	10	@[11]{1A}Defeated
+0xB0A54F	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xB0A56E	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xB0A58B	20	@[12]{1A}Gained exp
+0xB0A5A0	18	@[11]\n{1A}@[12]
+0xB0A5B3	27	HP became@[11]{1B}MP became@[12]
+0xB0A5EF	28	@[11]{1B}\n@[12]
+0xB0A60C	15	@[11]{1A}Learned magic
+0xB0A61C	25	@[11]{1A}HP\n@[12]
+0xB0A636	18	@[11]{1A}HP\n
+0xB0A649	25	@[11]{1A}MP\n@[12]
+0xB0A663	18	@[11]{1A}MP\n
+0xB0A684	13	@[11]{1A}Set barrier
+0xB0A692	14	@[10]{1A}Bubble gone
+0xB0A6D4	21	@[10]{1A}Can attack now
+0xB0A6EA	18	@[11]{1A}Attack blocked
+0xB0A6FD	22	@[10]{1A}Can use magic now
+0xB0A714	18	@[11]{1A}Magic blocked
+0xB0A727	16	@[10]{1A}Can move now
+0xB0A758	15	@[10]\n@[11]{1A}
+0xB0A768	15	@[10]\n@[11]{1A}
+0xB0A778	15	@[10]\n@[11]{1A}
+0xB0A79B	14	@[11]{1A}Blind
+0xB0A7AA	14	@[10]\n{1A}Watching{1B}
+0xB0A7B9	14	@[10]\n{1A}Preparing{1B}
+0xB0A805	13	@[11]\n{1A}Poisoned{1B}
+0xB0A85E	14	@[10]\ncovered you
+0xB0A882	16	@[10]\nrammed you
+0xB0A8A4	13	@[10]{1A}vacuumed
+0xB0A8B2	15	@[10]\npoisoned you
+0xB0A8D1	18	@[10]\nthrew a bomb
+0xB0A8E4	16	@[10]\nthrew ice
+0xB0A906	16	@[11]\nhead spun
+0xB0A928	18	@[10]\nthrew a grenade
+0xB0A93B	12	@[10]{1A}split
+0xB0A9CC	14	@[11]is{1A}cursed
+0xB0A9DB	20	@[10]is{1A}attack sealed{1A}
+0xB0A9F0	20	@[10]is{1A}magic sealed{1A}
+0xB0AA05	20	@[10]is{1A}action sealed{1A}
+0xB0AA6D	15	@[10]moved{1A}toward@[11]
+0xB0AA8E	10	@[11]'s{1A}attack
+0xB0AA99	18	@[11]'s{1A}overhang fell{1A}
+0xB0AAAC	16	@[11]was{1A}paralyzed{1A}
+0xB0AACF	13	@[10]'s{1A}@[11]attack
+0xB0AADD	16	@D shouted{1A}loudly
+0xB0AAEE	15	@D licked{1A}@[11]
+0xB0AAFE	16	@D defended{1A}@[11]
+0xB0AB1F	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xB0AB35	20	@[10]weakened{1A}@[11]'s magic
+0xB0AB4A	22	@[11]deflected{1A}@[10]'s attack
+0xB0AB61	22	@[10]deflected{1A}@[11]'s magic
+0xB0AB78	14	@[10]is{1A}confused
+0xB0AB87	20	@[11]was{1A}blown into sky
+0xB0ABDF	21	@M was{1A}blown into sky
+0xB128D9	18	The chest held @[11]
+0xB128EC	18	@[10]gained{1A}@[11]
+0xB128FF	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB1291A	18	@[12]gained{1A}@[11]
+0xB16A8B	10	@[10]'s{1A}Attack
+0xB16ABF	18	Evil's{1A}First attack
+0xB16AEF	14	@[11]\n@[12]
+0xB16AFE	14	@[10]{1A}Fled
+0xB16B0D	12	@[10]{1A}Fled
+0xB16B2D	15	@[10]\n@[11]{1A}
+0xB16B50	12	No{1A}Opponent
+0xB16B5D	20	@[10]\n@[11]\n
+0xB16B72	17	@[11]{1A}No effect
+0xB16B84	24	@[11]{1A}Power vanished
+0xB16BAE	20	@M{1A}Defeated in battle
+0xB16BE6	10	@[11]{1A}Defeated
+0xB16BF1	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xB16C10	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xB16C2D	20	@[12]{1A}Gained exp
+0xB16C42	18	@[11]\n{1A}@[12]
+0xB16C55	27	HP became@[11]{1B}MP became@[12]
+0xB16C91	28	@[11]{1B}\n@[12]
+0xB16CAE	15	@[11]{1A}Learned magic
+0xB16CBE	25	@[11]{1A}HP\n@[12]
+0xB16CD8	18	@[11]{1A}HP\n
+0xB16CEB	25	@[11]{1A}MP\n@[12]
+0xB16D05	18	@[11]{1A}MP\n
+0xB16D26	13	@[11]{1A}Set barrier
+0xB16D34	14	@[10]{1A}Bubble gone
+0xB16D76	21	@[10]{1A}Can attack now
+0xB16D8C	18	@[11]{1A}Attack blocked
+0xB16D9F	22	@[10]{1A}Can use magic now
+0xB16DB6	18	@[11]{1A}Magic blocked
+0xB16DC9	16	@[10]{1A}Can move now
+0xB16F2A	15	@[10]\n@[11]{1A}
+0xB16F3A	15	@[10]\n@[11]{1A}
+0xB16F4A	15	@[10]\n@[11]{1A}
+0xB16F6D	14	@[11]{1A}Blind
+0xB16F7C	14	@[10]\n{1A}Watching{1B}
+0xB16F8B	14	@[10]\n{1A}Preparing{1B}
+0xB16FD7	13	@[11]\n{1A}Poisoned{1B}
+0xB17030	14	@[10]\ncovered you
+0xB17054	16	@[10]\nrammed you
+0xB17076	13	@[10]{1A}vacuumed
+0xB17084	15	@[10]\npoisoned you
+0xB170A3	18	@[10]\nthrew a bomb
+0xB170B6	16	@[10]\nthrew ice
+0xB170D8	16	@[11]\nhead spun
+0xB170FA	18	@[10]\nthrew a grenade
+0xB1710D	12	@[10]{1A}split
+0xB1719E	14	@[11]is{1A}cursed
+0xB171AD	20	@[10]is{1A}attack sealed{1A}
+0xB171C2	20	@[10]is{1A}magic sealed{1A}
+0xB171D7	20	@[10]is{1A}action sealed{1A}
+0xB1723F	15	@[10]moved{1A}toward@[11]
+0xB17260	10	@[11]'s{1A}attack
+0xB1726B	18	@[11]'s{1A}overhang fell{1A}
+0xB1727E	16	@[11]was{1A}paralyzed{1A}
+0xB172A1	13	@[10]'s{1A}@[11]attack
+0xB172AF	16	@D shouted{1A}loudly
+0xB172C0	15	@D licked{1A}@[11]
+0xB172D0	16	@D defended{1A}@[11]
+0xB172F1	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xB17307	20	@[10]weakened{1A}@[11]'s magic
+0xB1731C	22	@[11]deflected{1A}@[10]'s attack
+0xB17333	22	@[10]deflected{1A}@[11]'s magic
+0xB1734A	14	@[10]is{1A}confused
+0xB17359	20	@[11]was{1A}blown into sky
+0xB173B1	21	@M was{1A}blown into sky
+0xB1BB7D	18	The chest held @[11]
+0xB1BB90	18	@[10]gained{1A}@[11]
+0xB1BBA3	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB1BBBE	18	@[12]gained{1A}@[11]
+0xB24513	18	The chest held @[11]
+0xB24526	18	@[10]gained{1A}@[11]
+0xB24539	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB24554	18	@[12]gained{1A}@[11]
+0xB28E77	18	@Q's MP\nrecovered.
+0xB28E8A	18	@D's MP\nrecovered.
+0xB28EAD	14	What a{1A}found{1A}@[11]
+0xB28EBC	18	@[10]gained{1A}@[11]
+0xB28ECF	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB28EEA	18	@[12]gained{1A}@[11]
+0xB28F30	14	What a{1A}found{1A}@[11]
+0xB28F3F	18	@[10]gained{1A}@[11]
+0xB28F52	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB28F6D	18	@[12]gained{1A}@[11]
+0xB2C506	10	@[10]'s{1A}Attack
+0xB2C53A	18	Evil's{1A}First attack
+0xB2C56A	14	@[11]\n@[12]
+0xB2C579	14	@[10]{1A}Fled
+0xB2C588	12	@[10]{1A}Fled
+0xB2C5A8	15	@[10]\n@[11]{1A}
+0xB2C5CB	12	No{1A}Opponent
+0xB2C5D8	20	@[10]\n@[11]\n
+0xB2C5ED	17	@[11]{1A}No effect
+0xB2C5FF	24	@[11]{1A}Power vanished
+0xB2C629	20	@M{1A}Defeated in battle
+0xB2C661	10	@[11]{1A}Defeated
+0xB2C66C	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xB2C68B	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xB2C6A8	20	@[12]{1A}Gained exp
+0xB2C6BD	18	@[11]\n{1A}@[12]
+0xB2C6D0	27	HP became@[11]{1B}MP became@[12]
+0xB2C70C	28	@[11]{1B}\n@[12]
+0xB2C729	15	@[11]{1A}Learned magic
+0xB2C739	25	@[11]{1A}HP\n@[12]
+0xB2C753	18	@[11]{1A}HP\n
+0xB2C766	25	@[11]{1A}MP\n@[12]
+0xB2C780	18	@[11]{1A}MP\n
+0xB2C7A1	13	@[11]{1A}Set barrier
+0xB2C7AF	14	@[10]{1A}Bubble gone
+0xB2C7F1	21	@[10]{1A}Can attack now
+0xB2C807	18	@[11]{1A}Attack blocked
+0xB2C81A	22	@[10]{1A}Can use magic now
+0xB2C831	18	@[11]{1A}Magic blocked
+0xB2C844	16	@[10]{1A}Can move now
+0xB2C875	15	@[10]\n@[11]{1A}
+0xB2C885	15	@[10]\n@[11]{1A}
+0xB2C895	15	@[10]\n@[11]{1A}
+0xB2C8B8	14	@[11]{1A}Blind
+0xB2C8C7	14	@[10]\n{1A}Watching{1B}
+0xB2C8D6	14	@[10]\n{1A}Preparing{1B}
+0xB2C922	13	@[11]\n{1A}Poisoned{1B}
+0xB2C97B	14	@[10]\ncovered you
+0xB2C99F	16	@[10]\nrammed you
+0xB2C9C1	13	@[10]{1A}vacuumed
+0xB2C9CF	15	@[10]\npoisoned you
+0xB2C9EE	18	@[10]\nthrew a bomb
+0xB2CA01	16	@[10]\nthrew ice
+0xB2CA23	16	@[11]\nhead spun
+0xB2CA45	18	@[10]\nthrew a grenade
+0xB2CA58	12	@[10]{1A}split
+0xB2CAE9	14	@[11]is{1A}cursed
+0xB2CC52	20	@[10]is{1A}action sealed{1A}
+0xB2CCBA	15	@[10]moved{1A}toward@[11]
+0xB2CCDB	10	@[11]'s{1A}attack
+0xB2CCE6	18	@[11]'s{1A}overhang fell{1A}
+0xB2CCF9	16	@[11]was{1A}paralyzed{1A}
+0xB2CD1C	13	@[10]'s{1A}@[11]attack
+0xB2CD2A	16	@D shouted{1A}loudly
+0xB2CD3B	15	@D licked{1A}@[11]
+0xB2CD4B	16	@D defended{1A}@[11]
+0xB2CD6C	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xB2CD82	20	@[10]weakened{1A}@[11]'s magic
+0xB2CD97	22	@[11]deflected{1A}@[10]'s attack
+0xB2CDAE	22	@[10]deflected{1A}@[11]'s magic
+0xB2CDC5	14	@[10]is{1A}confused
+0xB2CDD4	20	@[11]was{1A}blown into sky
+0xB2CE2C	21	@M was{1A}blown into sky
+0xB374E1	18	The chest held @[11]
+0xB374F4	18	@[10]gained{1A}@[11]
+0xB37507	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB37522	18	@[12]gained{1A}@[11]
+0xB37568	18	The chest held @[11]
+0xB3757B	18	@[10]gained{1A}@[11]
+0xB3758E	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB375A9	18	@[12]gained{1A}@[11]
+0xB375EF	18	The chest held @[11]
+0xB37602	18	@[10]gained{1A}@[11]
+0xB37615	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB37630	18	@[12]gained{1A}@[11]
+0xB37676	18	The chest held @[11]
+0xB37689	18	@[10]gained{1A}@[11]
+0xB3769C	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB376B7	18	@[12]gained{1A}@[11]
+0xB3CA29	10	@[10]'s{1A}Attack
+0xB3CA5D	18	Evil's{1A}First attack
+0xB3CA8D	14	@[11]\n@[12]
+0xB3CA9C	14	@[10]{1A}Fled
+0xB3CAAB	12	@[10]{1A}Fled
+0xB3CACB	15	@[10]\n@[11]{1A}
+0xB3CAEE	12	No{1A}Opponent
+0xB3CAFB	20	@[10]\n@[11]\n
+0xB3CB10	17	@[11]{1A}No effect
+0xB3CB22	24	@[11]{1A}Power vanished
+0xB3CB4C	20	@M{1A}Defeated in battle
+0xB3CB84	10	@[11]{1A}Defeated
+0xB3CB8F	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xB3CBAE	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xB3CBCB	20	@[12]{1A}Gained exp
+0xB3CBE0	18	@[11]\n{1A}@[12]
+0xB3CBF3	27	HP became@[11]{1B}MP became@[12]
+0xB3CD8C	25	@[11]{1A}HP\n@[12]
+0xB3CDA6	18	@[11]{1A}HP\n
+0xB3CDB9	25	@[11]{1A}MP\n@[12]
+0xB3CDD3	18	@[11]{1A}MP\n
+0xB3CDF4	13	@[11]{1A}Set barrier
+0xB3CE02	14	@[10]{1A}Bubble gone
+0xB3CE44	21	@[10]{1A}Can attack now
+0xB3CE5A	18	@[11]{1A}Attack blocked
+0xB3CE6D	22	@[10]{1A}Can use magic now
+0xB3CE84	18	@[11]{1A}Magic blocked
+0xB3CE97	16	@[10]{1A}Can move now
+0xB3CEC8	15	@[10]\n@[11]{1A}
+0xB3CED8	15	@[10]\n@[11]{1A}
+0xB3CEE8	15	@[10]\n@[11]{1A}
+0xB3CF0B	14	@[11]{1A}Blind
+0xB3CF1A	14	@[10]\n{1A}Watching{1B}
+0xB3CF29	14	@[10]\n{1A}Preparing{1B}
+0xB3CF75	13	@[11]\n{1A}Poisoned{1B}
+0xB3CFCE	14	@[10]\ncovered you
+0xB3CFF2	16	@[10]\nrammed you
+0xB3D014	13	@[10]{1A}vacuumed
+0xB3D022	15	@[10]\npoisoned you
+0xB3D041	18	@[10]\nthrew a bomb
+0xB3D054	16	@[10]\nthrew ice
+0xB3D076	16	@[11]\nhead spun
+0xB3D098	18	@[10]\nthrew a grenade
+0xB3D0AB	12	@[10]{1A}split
+0xB3D13C	14	@[11]is{1A}cursed
+0xB3D14B	20	@[10]is{1A}attack sealed{1A}
+0xB3D160	20	@[10]is{1A}magic sealed{1A}
+0xB3D175	20	@[10]is{1A}action sealed{1A}
+0xB3D1DD	15	@[10]moved{1A}toward@[11]
+0xB3D1FE	10	@[11]'s{1A}attack
+0xB3D209	18	@[11]'s{1A}overhang fell{1A}
+0xB3D21C	16	@[11]was{1A}paralyzed{1A}
+0xB3D23F	13	@[10]'s{1A}@[11]attack
+0xB3D24D	16	@D shouted{1A}loudly
+0xB3D25E	15	@D licked{1A}@[11]
+0xB3D26E	16	@D defended{1A}@[11]
+0xB3D28F	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xB3D2A5	20	@[10]weakened{1A}@[11]'s magic
+0xB3D2BA	22	@[11]deflected{1A}@[10]'s attack
+0xB3D2D1	22	@[10]deflected{1A}@[11]'s magic
+0xB3D2E8	14	@[10]is{1A}confused
+0xB3D2F7	20	@[11]was{1A}blown into sky
+0xB3D34F	21	@M was{1A}blown into sky
+0xB49482	18	The chest held @[11]
+0xB49495	18	@[10]gained{1A}@[11]
+0xB494A8	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB494C3	18	@[12]gained{1A}@[11]
+0xB49509	18	The chest held @[11]
+0xB4951C	18	@[10]gained{1A}@[11]
+0xB4952F	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB4954A	18	@[12]gained{1A}@[11]
+0xB49590	18	The chest held @[11]
+0xB495A3	18	@[10]gained{1A}@[11]
+0xB495B6	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB495D1	18	@[12]gained{1A}@[11]
+0xB49617	18	The chest held @[11]
+0xB4962A	18	@[10]gained{1A}@[11]
+0xB4963D	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB497E5	22	@[10]has\nreceived @[11] gold
+0xB4DCEC	10	@[10]'s{1A}Attack
+0xB4DD20	18	Evil's{1A}First attack
+0xB4DD50	14	@[11]\n@[12]
+0xB4DD5F	14	@[10]{1A}Fled
+0xB4DD6E	12	@[10]{1A}Fled
+0xB4DD8E	15	@[10]\n@[11]{1A}
+0xB4DDB1	12	No{1A}Opponent
+0xB4DDBE	20	@[10]\n@[11]\n
+0xB4DDD3	17	@[11]{1A}No effect
+0xB4DDE5	24	@[11]{1A}Power vanished
+0xB4DE0F	20	@M{1A}Defeated in battle
+0xB4DE47	10	@[11]{1A}Defeated
+0xB4DE52	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xB4DE71	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xB4DE8E	20	@[12]{1A}Gained exp
+0xB4DEA3	18	@[11]\n{1A}@[12]
+0xB4DEB6	27	HP became@[11]{1B}MP became@[12]
+0xB4DEF2	28	@[11]{1B}\n@[12]
+0xB4DF0F	15	@[11]{1A}Learned magic
+0xB4DF1F	25	@[11]{1A}HP\n@[12]
+0xB4DF39	18	@[11]{1A}HP\n
+0xB4DF4C	25	@[11]{1A}MP\n@[12]
+0xB4DF66	18	@[11]{1A}MP\n
+0xB4DF87	13	@[11]{1A}Set barrier
+0xB4DF95	14	@[10]{1A}Bubble gone
+0xB4E130	22	@[10]{1A}Can use magic now
+0xB4E147	18	@[11]{1A}Magic blocked
+0xB4E15A	16	@[10]{1A}Can move now
+0xB4E18B	15	@[10]\n@[11]{1A}
+0xB4E19B	15	@[10]\n@[11]{1A}
+0xB4E1AB	15	@[10]\n@[11]{1A}
+0xB4E1CE	14	@[11]{1A}Blind
+0xB4E1DD	14	@[10]\n{1A}Watching{1B}
+0xB4E1EC	14	@[10]\n{1A}Preparing{1B}
+0xB4E238	13	@[11]\n{1A}Poisoned{1B}
+0xB4E291	14	@[10]\ncovered you
+0xB4E2B5	16	@[10]\nrammed you
+0xB4E2D7	13	@[10]{1A}vacuumed
+0xB4E2E5	15	@[10]\npoisoned you
+0xB4E304	18	@[10]\nthrew a bomb
+0xB4E317	16	@[10]\nthrew ice
+0xB4E339	16	@[11]\nhead spun
+0xB4E35B	18	@[10]\nthrew a grenade
+0xB4E36E	12	@[10]{1A}split
+0xB4E3FF	14	@[11]is{1A}cursed
+0xB4E40E	20	@[10]is{1A}attack sealed{1A}
+0xB4E423	20	@[10]is{1A}magic sealed{1A}
+0xB4E438	20	@[10]is{1A}action sealed{1A}
+0xB4E4A0	15	@[10]moved{1A}toward@[11]
+0xB4E4C1	10	@[11]'s{1A}attack
+0xB4E4CC	18	@[11]'s{1A}overhang fell{1A}
+0xB4E4DF	16	@[11]was{1A}paralyzed{1A}
+0xB4E502	13	@[10]'s{1A}@[11]attack
+0xB4E510	16	@D shouted{1A}loudly
+0xB4E521	15	@D licked{1A}@[11]
+0xB4E531	16	@D defended{1A}@[11]
+0xB4E552	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xB4E568	20	@[10]weakened{1A}@[11]'s magic
+0xB4E57D	22	@[11]deflected{1A}@[10]'s attack
+0xB4E594	22	@[10]deflected{1A}@[11]'s magic
+0xB4E5AB	14	@[10]is{1A}confused
+0xB4E5BA	20	@[11]was{1A}blown into sky
+0xB4E612	21	@M was{1A}blown into sky
+0xB50B8F	18	The chest held @[11]
+0xB50BA2	18	@[10]gained{1A}@[11]
+0xB50BB5	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB50BD0	18	@[12]gained{1A}@[11]
+0xB5C11A	22	@[10]has\nreceived @[11] gold
+0xB62D50	10	@[10]'s{1A}Attack
+0xB62D84	18	Evil's{1A}First attack
+0xB62DB4	14	@[11]\n@[12]
+0xB62DC3	14	@[10]{1A}Fled
+0xB62DD2	12	@[10]{1A}Fled
+0xB62DF2	15	@[10]\n@[11]{1A}
+0xB62E15	12	No{1A}Opponent
+0xB62E22	20	@[10]\n@[11]\n
+0xB62E37	17	@[11]{1A}No effect
+0xB62E49	24	@[11]{1A}Power vanished
+0xB62E73	20	@M{1A}Defeated in battle
+0xB62EAB	10	@[11]{1A}Defeated
+0xB62EB6	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xB62ED5	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xB62EF2	20	@[12]{1A}Gained exp
+0xB62F07	18	@[11]\n{1A}@[12]
+0xB62F1A	27	HP became@[11]{1B}MP became@[12]
+0xB62F56	28	@[11]{1B}\n@[12]
+0xB62F73	15	@[11]{1A}Learned magic
+0xB62F83	25	@[11]{1A}HP\n@[12]
+0xB62F9D	18	@[11]{1A}HP\n
+0xB62FB0	25	@[11]{1A}MP\n@[12]
+0xB62FCA	18	@[11]{1A}MP\n
+0xB62FEB	13	@[11]{1A}Set barrier
+0xB62FF9	14	@[10]{1A}Bubble gone
+0xB6303B	21	@[10]{1A}Can attack now
+0xB63051	18	@[11]{1A}Attack blocked
+0xB63064	22	@[10]{1A}Can use magic now
+0xB6307B	18	@[11]{1A}Magic blocked
+0xB6308E	16	@[10]{1A}Can move now
+0xB630BF	15	@[10]\n@[11]{1A}
+0xB630CF	15	@[10]\n@[11]{1A}
+0xB630DF	15	@[10]\n@[11]{1A}
+0xB63102	14	@[11]{1A}Blind
+0xB63111	14	@[10]\n{1A}Watching{1B}
+0xB63120	14	@[10]\n{1A}Preparing{1B}
+0xB6316C	13	@[11]\n{1A}Poisoned{1B}
+0xB631C5	14	@[10]\ncovered you
+0xB631E9	16	@[10]\nrammed you
+0xB6320B	13	@[10]{1A}vacuumed
+0xB63219	15	@[10]\npoisoned you
+0xB63238	18	@[10]\nthrew a bomb
+0xB6324B	16	@[10]\nthrew ice
+0xB6326D	16	@[11]\nhead spun
+0xB6328F	18	@[10]\nthrew a grenade
+0xB632A2	12	@[10]{1A}split
+0xB63333	14	@[11]is{1A}cursed
+0xB63342	20	@[10]is{1A}attack sealed{1A}
+0xB63357	20	@[10]is{1A}magic sealed{1A}
+0xB6336C	20	@[10]is{1A}action sealed{1A}
+0xB63525	10	@[11]'s{1A}attack
+0xB63530	18	@[11]'s{1A}overhang fell{1A}
+0xB63543	16	@[11]was{1A}paralyzed{1A}
+0xB63566	13	@[10]'s{1A}@[11]attack
+0xB63574	16	@D shouted{1A}loudly
+0xB63585	15	@D licked{1A}@[11]
+0xB63595	16	@D defended{1A}@[11]
+0xB635B6	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xB635CC	20	@[10]weakened{1A}@[11]'s magic
+0xB635E1	22	@[11]deflected{1A}@[10]'s attack
+0xB635F8	22	@[10]deflected{1A}@[11]'s magic
+0xB6360F	14	@[10]is{1A}confused
+0xB6361E	20	@[11]was{1A}blown into sky
+0xB63676	21	@M was{1A}blown into sky
+0xB6DF14	26	@Q took{1A}@[11]points damage
+0xB6DF2F	26	@D took{1A}@[11]points damage
+0xB71CB2	10	@[10]'s{1A}Attack
+0xB71CE6	18	Evil's{1A}First attack
+0xB71D16	14	@[11]\n@[12]
+0xB71D25	14	@[10]{1A}Fled
+0xB71D34	12	@[10]{1A}Fled
+0xB71D54	15	@[10]\n@[11]{1A}
+0xB71D77	12	No{1A}Opponent
+0xB71D84	20	@[10]\n@[11]\n
+0xB71D99	17	@[11]{1A}No effect
+0xB71DAB	24	@[11]{1A}Power vanished
+0xB71DD5	20	@M{1A}Defeated in battle
+0xB71E0D	10	@[11]{1A}Defeated
+0xB71E18	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xB71E37	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xB71E54	20	@[12]{1A}Gained exp
+0xB71E69	18	@[11]\n{1A}@[12]
+0xB71E7C	27	HP became@[11]{1B}MP became@[12]
+0xB71EB8	28	@[11]{1B}\n@[12]
+0xB71ED5	15	@[11]{1A}Learned magic
+0xB71EE5	25	@[11]{1A}HP\n@[12]
+0xB71EFF	18	@[11]{1A}HP\n
+0xB71F12	25	@[11]{1A}MP\n@[12]
+0xB71F2C	18	@[11]{1A}MP\n
+0xB71F4D	13	@[11]{1A}Set barrier
+0xB71F5B	14	@[10]{1A}Bubble gone
+0xB71F9D	21	@[10]{1A}Can attack now
+0xB71FB3	18	@[11]{1A}Attack blocked
+0xB71FC6	22	@[10]{1A}Can use magic now
+0xB71FDD	18	@[11]{1A}Magic blocked
+0xB71FF0	16	@[10]{1A}Can move now
+0xB72021	15	@[10]\n@[11]{1A}
+0xB72031	15	@[10]\n@[11]{1A}
+0xB72041	15	@[10]\n@[11]{1A}
+0xB72064	14	@[11]{1A}Blind
+0xB72073	14	@[10]\n{1A}Watching{1B}
+0xB72082	14	@[10]\n{1A}Preparing{1B}
+0xB720CE	13	@[11]\n{1A}Poisoned{1B}
+0xB72127	14	@[10]\ncovered you
+0xB7214B	16	@[10]\nrammed you
+0xB7216D	13	@[10]{1A}vacuumed
+0xB7217B	15	@[10]\npoisoned you
+0xB7219A	18	@[10]\nthrew a bomb
+0xB721AD	16	@[10]\nthrew ice
+0xB721CF	16	@[11]\nhead spun
+0xB721F1	18	@[10]\nthrew a grenade
+0xB72204	12	@[10]{1A}split
+0xB72295	14	@[11]is{1A}cursed
+0xB723FE	20	@[10]is{1A}action sealed{1A}
+0xB72466	15	@[10]moved{1A}toward@[11]
+0xB72487	10	@[11]'s{1A}attack
+0xB72492	18	@[11]'s{1A}overhang fell{1A}
+0xB724A5	16	@[11]was{1A}paralyzed{1A}
+0xB724C8	13	@[10]'s{1A}@[11]attack
+0xB724D6	16	@D shouted{1A}loudly
+0xB724E7	15	@D licked{1A}@[11]
+0xB724F7	16	@D defended{1A}@[11]
+0xB72518	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xB7252E	20	@[10]weakened{1A}@[11]'s magic
+0xB72543	22	@[11]deflected{1A}@[10]'s attack
+0xB7255A	22	@[10]deflected{1A}@[11]'s magic
+0xB72571	14	@[10]is{1A}confused
+0xB72580	20	@[11]was{1A}blown into sky
+0xB725D8	21	@M was{1A}blown into sky
+0xB8022E	18	The chest held @[11]
+0xB80241	18	@[10]gained{1A}@[11]
+0xB80254	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB8026F	18	@[12]gained{1A}@[11]
+0xB802B5	18	The chest held @[11]
+0xB802C8	18	@[10]gained{1A}@[11]
+0xB802DB	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB802F6	18	@[12]gained{1A}@[11]
+0xB8033C	18	The chest held @[11]
+0xB8034F	18	@[10]gained{1A}@[11]
+0xB80362	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB8037D	18	@[12]gained{1A}@[11]
+0xB803C3	18	The chest held @[11]
+0xB803D6	18	@[10]gained{1A}@[11]
+0xB803E9	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xB80404	18	@[12]gained{1A}@[11]
+0xB859AA	10	@[10]'s{1A}Attack
+0xB859DE	18	Evil's{1A}First attack
+0xB85A0E	14	@[11]\n@[12]
+0xB85A1D	14	@[10]{1A}Fled
+0xB85A2C	12	@[10]{1A}Fled
+0xB85A4C	15	@[10]\n@[11]{1A}
+0xB85A6F	12	No{1A}Opponent
+0xB85A7C	20	@[10]\n@[11]\n
+0xB85A91	17	@[11]{1A}No effect
+0xB85AA3	24	@[11]{1A}Power vanished
+0xB85ACD	20	@M{1A}Defeated in battle
+0xB85B05	10	@[11]{1A}Defeated
+0xB85C7C	20	@[12]{1A}Gained exp
+0xB85C91	18	@[11]\n{1A}@[12]
+0xB85CA4	27	HP became@[11]{1B}MP became@[12]
+0xB85CE0	28	@[11]{1B}\n@[12]
+0xB85CFD	15	@[11]{1A}Learned magic
+0xB85D0D	25	@[11]{1A}HP\n@[12]
+0xB85D27	18	@[11]{1A}HP\n
+0xB85D3A	25	@[11]{1A}MP\n@[12]
+0xB85D54	18	@[11]{1A}MP\n
+0xB85D75	13	@[11]{1A}Set barrier
+0xB85D83	14	@[10]{1A}Bubble gone
+0xB85DC5	21	@[10]{1A}Can attack now
+0xB85DDB	18	@[11]{1A}Attack blocked
+0xB85DEE	22	@[10]{1A}Can use magic now
+0xB85E05	18	@[11]{1A}Magic blocked
+0xB85E18	16	@[10]{1A}Can move now
+0xB85E49	15	@[10]\n@[11]{1A}
+0xB85E59	15	@[10]\n@[11]{1A}
+0xB85E69	15	@[10]\n@[11]{1A}
+0xB85E8C	14	@[11]{1A}Blind
+0xB85E9B	14	@[10]\n{1A}Watching{1B}
+0xB85EAA	14	@[10]\n{1A}Preparing{1B}
+0xB85EF6	13	@[11]\n{1A}Poisoned{1B}
+0xB85F4F	14	@[10]\ncovered you
+0xB85F73	16	@[10]\nrammed you
+0xB85F95	13	@[10]{1A}vacuumed
+0xB85FA3	15	@[10]\npoisoned you
+0xB85FC2	18	@[10]\nthrew a bomb
+0xB85FD5	16	@[10]\nthrew ice
+0xB85FF7	16	@[11]\nhead spun
+0xB86019	18	@[10]\nthrew a grenade
+0xB8602C	12	@[10]{1A}split
+0xB860BD	14	@[11]is{1A}cursed
+0xB860CC	20	@[10]is{1A}attack sealed{1A}
+0xB860E1	20	@[10]is{1A}magic sealed{1A}
+0xB860F6	20	@[10]is{1A}action sealed{1A}
+0xB8615E	15	@[10]moved{1A}toward@[11]
+0xB8617F	10	@[11]'s{1A}attack
+0xB8618A	18	@[11]'s{1A}overhang fell{1A}
+0xB8619D	16	@[11]was{1A}paralyzed{1A}
+0xB861C0	13	@[10]'s{1A}@[11]attack
+0xB861CE	16	@D shouted{1A}loudly
+0xB861DF	15	@D licked{1A}@[11]
+0xB861EF	16	@D defended{1A}@[11]
+0xB86210	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xB86226	20	@[10]weakened{1A}@[11]'s magic
+0xB8623B	22	@[11]deflected{1A}@[10]'s attack
+0xB86252	22	@[10]deflected{1A}@[11]'s magic
+0xB86269	14	@[10]is{1A}confused
+0xB86278	20	@[11]was{1A}blown into sky
+0xB862D0	21	@M was{1A}blown into sky
+0xC2E728	10	@[10]'s{1A}Attack
+0xC2E75C	18	Evil's{1A}First attack
+0xC2E78C	14	@[11]\n@[12]
+0xC2E79B	14	@[10]{1A}Fled
+0xC2E7AA	12	@[10]{1A}Fled
+0xC2E7CA	15	@[10]\n@[11]{1A}
+0xC2E7ED	12	No{1A}Opponent
+0xC2E7FA	20	@[10]\n@[11]\n
+0xC2E80F	17	@[11]{1A}No effect
+0xC2E97B	20	@M{1A}Defeated in battle
+0xC2E9B3	10	@[11]{1A}Defeated
+0xC2E9BE	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xC2E9DD	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xC2E9FA	20	@[12]{1A}Gained exp
+0xC2EA0F	18	@[11]\n{1A}@[12]
+0xC2EA22	27	HP became@[11]{1B}MP became@[12]
+0xC2EA5E	28	@[11]{1B}\n@[12]
+0xC2EA7B	15	@[11]{1A}Learned magic
+0xC2EA8B	25	@[11]{1A}HP\n@[12]
+0xC2EAA5	18	@[11]{1A}HP\n
+0xC2EAB8	25	@[11]{1A}MP\n@[12]
+0xC2EAD2	18	@[11]{1A}MP\n
+0xC2EAF3	13	@[11]{1A}Set barrier
+0xC2EB01	14	@[10]{1A}Bubble gone
+0xC2EB43	21	@[10]{1A}Can attack now
+0xC2EB59	18	@[11]{1A}Attack blocked
+0xC2EB6C	22	@[10]{1A}Can use magic now
+0xC2EB83	18	@[11]{1A}Magic blocked
+0xC2EB96	16	@[10]{1A}Can move now
+0xC2EBC7	15	@[10]\n@[11]{1A}
+0xC2EBD7	15	@[10]\n@[11]{1A}
+0xC2EBE7	15	@[10]\n@[11]{1A}
+0xC2EC0A	14	@[11]{1A}Blind
+0xC2EC19	14	@[10]\n{1A}Watching{1B}
+0xC2EC28	14	@[10]\n{1A}Preparing{1B}
+0xC2EC74	13	@[11]\n{1A}Poisoned{1B}
+0xC2ECCD	14	@[10]\ncovered you
+0xC2ECF1	16	@[10]\nrammed you
+0xC2ED13	13	@[10]{1A}vacuumed
+0xC2ED21	15	@[10]\npoisoned you
+0xC2ED40	18	@[10]\nthrew a bomb
+0xC2ED53	16	@[10]\nthrew ice
+0xC2ED75	16	@[11]\nhead spun
+0xC2ED97	18	@[10]\nthrew a grenade
+0xC2EDAA	12	@[10]{1A}split
+0xC2EE3B	14	@[11]is{1A}cursed
+0xC2EE4A	20	@[10]is{1A}attack sealed{1A}
+0xC2EE5F	20	@[10]is{1A}magic sealed{1A}
+0xC2EE74	20	@[10]is{1A}action sealed{1A}
+0xC2EEDC	15	@[10]moved{1A}toward@[11]
+0xC2EEFD	10	@[11]'s{1A}attack
+0xC2EF08	18	@[11]'s{1A}overhang fell{1A}
+0xC2EF1B	16	@[11]was{1A}paralyzed{1A}
+0xC2EF3E	13	@[10]'s{1A}@[11]attack
+0xC2EF4C	16	@D shouted{1A}loudly
+0xC2EF5D	15	@D licked{1A}@[11]
+0xC2EF6D	16	@D defended{1A}@[11]
+0xC2EF8E	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xC2EFA4	20	@[10]weakened{1A}@[11]'s magic
+0xC2EFB9	22	@[11]deflected{1A}@[10]'s attack
+0xC2EFD0	22	@[10]deflected{1A}@[11]'s magic
+0xC2EFE7	14	@[10]is{1A}confused
+0xC2EFF6	20	@[11]was{1A}blown into sky
+0xC2F04E	21	@M was{1A}blown into sky
+0xC39986	14	What a{1A}found{1A}@[11]
+0xC39995	18	@[10]gained{1A}@[11]
+0xC43729	10	@[10]'s{1A}Attack
+0xC4375D	18	Evil's{1A}First attack
+0xC4378D	14	@[11]\n@[12]
+0xC4379C	14	@[10]{1A}Fled
+0xC437AB	12	@[10]{1A}Fled
+0xC437CB	15	@[10]\n@[11]{1A}
+0xC437EE	12	No{1A}Opponent
+0xC437FB	20	@[10]\n@[11]\n
+0xC43810	17	@[11]{1A}No effect
+0xC43822	24	@[11]{1A}Power vanished
+0xC4384C	20	@M{1A}Defeated in battle
+0xC43884	10	@[11]{1A}Defeated
+0xC4388F	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xC438AE	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xC438CB	20	@[12]{1A}Gained exp
+0xC438E0	18	@[11]\n{1A}@[12]
+0xC438F3	27	HP became@[11]{1B}MP became@[12]
+0xC4392F	28	@[11]{1B}\n@[12]
+0xC4394C	15	@[11]{1A}Learned magic
+0xC4395C	25	@[11]{1A}HP\n@[12]
+0xC43976	18	@[11]{1A}HP\n
+0xC43989	25	@[11]{1A}MP\n@[12]
+0xC439A3	18	@[11]{1A}MP\n
+0xC439C4	13	@[11]{1A}Set barrier
+0xC439D2	14	@[10]{1A}Bubble gone
+0xC43A14	21	@[10]{1A}Can attack now
+0xC43A2A	18	@[11]{1A}Attack blocked
+0xC43A3D	22	@[10]{1A}Can use magic now
+0xC43A54	18	@[11]{1A}Magic blocked
+0xC43A67	16	@[10]{1A}Can move now
+0xC43A98	15	@[10]\n@[11]{1A}
+0xC43AA8	15	@[10]\n@[11]{1A}
+0xC43AB8	15	@[10]\n@[11]{1A}
+0xC43ADB	14	@[11]{1A}Blind
+0xC43AEA	14	@[10]\n{1A}Watching{1B}
+0xC43AF9	14	@[10]\n{1A}Preparing{1B}
+0xC43B45	13	@[11]\n{1A}Poisoned{1B}
+0xC43B9E	14	@[10]\ncovered you
+0xC43BC2	16	@[10]\nrammed you
+0xC43BE4	13	@[10]{1A}vacuumed
+0xC43BF2	15	@[10]\npoisoned you
+0xC43D76	16	@[11]\nhead spun
+0xC43D98	18	@[10]\nthrew a grenade
+0xC43DAB	12	@[10]{1A}split
+0xC43E3C	14	@[11]is{1A}cursed
+0xC43E4B	20	@[10]is{1A}attack sealed{1A}
+0xC43E60	20	@[10]is{1A}magic sealed{1A}
+0xC43E75	20	@[10]is{1A}action sealed{1A}
+0xC43EDD	15	@[10]moved{1A}toward@[11]
+0xC43EFE	10	@[11]'s{1A}attack
+0xC43F09	18	@[11]'s{1A}overhang fell{1A}
+0xC43F1C	16	@[11]was{1A}paralyzed{1A}
+0xC43F3F	13	@[10]'s{1A}@[11]attack
+0xC43F4D	16	@D shouted{1A}loudly
+0xC43F5E	15	@D licked{1A}@[11]
+0xC43F6E	16	@D defended{1A}@[11]
+0xC43F8F	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xC43FA5	20	@[10]weakened{1A}@[11]'s magic
+0xC43FBA	22	@[11]deflected{1A}@[10]'s attack
+0xC43FD1	22	@[10]deflected{1A}@[11]'s magic
+0xC43FE8	14	@[10]is{1A}confused
+0xC43FF7	20	@[11]was{1A}blown into sky
+0xC4404F	21	@M was{1A}blown into sky
+0xC62603	18	The chest held @[11]
+0xC62616	18	@[10]gained{1A}@[11]
+0xC62629	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xC62644	18	@[12]gained{1A}@[11]
+0xC626A4	18	@[10]gained{1A}@[11]
+0xC626B7	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xC626D2	18	@[12]gained{1A}@[11]
+0xC65277	18	Evil's{1A}First attack
+0xC652A7	14	@[11]\n@[12]
+0xC652B6	14	@[10]{1A}Fled
+0xC652C5	12	@[10]{1A}Fled
+0xC652E5	15	@[10]\n@[11]{1A}
+0xC65308	12	No{1A}Opponent
+0xC65315	20	@[10]\n@[11]\n
+0xC6532A	17	@[11]{1A}No effect
+0xC6533C	24	@[11]{1A}Power vanished
+0xC65366	20	@M{1A}Defeated in battle
+0xC6539E	10	@[11]{1A}Defeated
+0xC653A9	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xC653C8	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xC653E5	20	@[12]{1A}Gained exp
+0xC653FA	18	@[11]\n{1A}@[12]
+0xC6540D	27	HP became@[11]{1B}MP became@[12]
+0xC65449	28	@[11]{1B}\n@[12]
+0xC65466	15	@[11]{1A}Learned magic
+0xC65476	25	@[11]{1A}HP\n@[12]
+0xC65490	18	@[11]{1A}HP\n
+0xC654A3	25	@[11]{1A}MP\n@[12]
+0xC654BD	18	@[11]{1A}MP\n
+0xC654DE	13	@[11]{1A}Set barrier
+0xC654EC	14	@[10]{1A}Bubble gone
+0xC6552E	21	@[10]{1A}Can attack now
+0xC65544	18	@[11]{1A}Attack blocked
+0xC65557	22	@[10]{1A}Can use magic now
+0xC6556E	18	@[11]{1A}Magic blocked
+0xC65581	16	@[10]{1A}Can move now
+0xC655B2	15	@[10]\n@[11]{1A}
+0xC655C2	15	@[10]\n@[11]{1A}
+0xC655D2	15	@[10]\n@[11]{1A}
+0xC655F5	14	@[11]{1A}Blind
+0xC65604	14	@[10]\n{1A}Watching{1B}
+0xC65613	14	@[10]\n{1A}Preparing{1B}
+0xC6565F	13	@[11]\n{1A}Poisoned{1B}
+0xC656B8	14	@[10]\ncovered you
+0xC656DC	16	@[10]\nrammed you
+0xC656FE	13	@[10]{1A}vacuumed
+0xC6570C	15	@[10]\npoisoned you
+0xC6572B	18	@[10]\nthrew a bomb
+0xC6573E	16	@[10]\nthrew ice
+0xC65760	16	@[11]\nhead spun
+0xC65782	18	@[10]\nthrew a grenade
+0xC65795	12	@[10]{1A}split
+0xC65826	14	@[11]is{1A}cursed
+0xC65835	20	@[10]is{1A}attack sealed{1A}
+0xC6584A	20	@[10]is{1A}magic sealed{1A}
+0xC6585F	20	@[10]is{1A}action sealed{1A}
+0xC658C7	15	@[10]moved{1A}toward@[11]
+0xC658E8	10	@[11]'s{1A}attack
+0xC658F3	18	@[11]'s{1A}overhang fell{1A}
+0xC65906	16	@[11]was{1A}paralyzed{1A}
+0xC65929	13	@[10]'s{1A}@[11]attack
+0xC65937	16	@D shouted{1A}loudly
+0xC65948	15	@D licked{1A}@[11]
+0xC65958	16	@D defended{1A}@[11]
+0xC65979	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xC6598F	20	@[10]weakened{1A}@[11]'s magic
+0xC659A4	22	@[11]deflected{1A}@[10]'s attack
+0xC659BB	22	@[10]deflected{1A}@[11]'s magic
+0xC659D2	14	@[10]is{1A}confused
+0xC659E1	20	@[11]was{1A}blown into sky
+0xC70262	16	@S used\n@[11]
+0xC7708B	10	@[10]'s{1A}Attack
+0xC770BF	18	Evil's{1A}First attack
+0xC770EF	14	@[11]\n@[12]
+0xC770FE	14	@[10]{1A}Fled
+0xC7710D	12	@[10]{1A}Fled
+0xC7712D	15	@[10]\n@[11]{1A}
+0xC77150	12	No{1A}Opponent
+0xC7715D	20	@[10]\n@[11]\n
+0xC77172	17	@[11]{1A}No effect
+0xC77184	24	@[11]{1A}Power vanished
+0xC771AE	20	@M{1A}Defeated in battle
+0xC771E6	10	@[11]{1A}Defeated
+0xC771F1	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xC77210	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xC7722D	20	@[12]{1A}Gained exp
+0xC77242	18	@[11]\n{1A}@[12]
+0xC77255	27	HP became@[11]{1B}MP became@[12]
+0xC77291	28	@[11]{1B}\n@[12]
+0xC772AE	15	@[11]{1A}Learned magic
+0xC772BE	25	@[11]{1A}HP\n@[12]
+0xC772D8	18	@[11]{1A}HP\n
+0xC772EB	25	@[11]{1A}MP\n@[12]
+0xC77305	18	@[11]{1A}MP\n
+0xC77326	13	@[11]{1A}Set barrier
+0xC77334	14	@[10]{1A}Bubble gone
+0xC77376	21	@[10]{1A}Can attack now
+0xC7738C	18	@[11]{1A}Attack blocked
+0xC7739F	22	@[10]{1A}Can use magic now
+0xC773B6	18	@[11]{1A}Magic blocked
+0xC773C9	16	@[10]{1A}Can move now
+0xC773FA	15	@[10]\n@[11]{1A}
+0xC7740A	15	@[10]\n@[11]{1A}
+0xC7741A	15	@[10]\n@[11]{1A}
+0xC7743D	14	@[11]{1A}Blind
+0xC7744C	14	@[10]\n{1A}Watching{1B}
+0xC7745B	14	@[10]\n{1A}Preparing{1B}
+0xC774A7	13	@[11]\n{1A}Poisoned{1B}
+0xC77500	14	@[10]\ncovered you
+0xC77524	16	@[10]\nrammed you
+0xC77546	13	@[10]{1A}vacuumed
+0xC77554	15	@[10]\npoisoned you
+0xC77573	18	@[10]\nthrew a bomb
+0xC77586	16	@[10]\nthrew ice
+0xC775A8	16	@[11]\nhead spun
+0xC775CA	18	@[10]\nthrew a grenade
+0xC775DD	12	@[10]{1A}split
+0xC7766E	14	@[11]is{1A}cursed
+0xC7767D	20	@[10]is{1A}attack sealed{1A}
+0xC77692	20	@[10]is{1A}magic sealed{1A}
+0xC776A7	20	@[10]is{1A}action sealed{1A}
+0xC77860	10	@[11]'s{1A}attack
+0xC7786B	18	@[11]'s{1A}overhang fell{1A}
+0xC7787E	16	@[11]was{1A}paralyzed{1A}
+0xC778A1	13	@[10]'s{1A}@[11]attack
+0xC778AF	16	@D shouted{1A}loudly
+0xC778C0	15	@D licked{1A}@[11]
+0xC778D0	16	@D defended{1A}@[11]
+0xC778F1	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xC77907	20	@[10]weakened{1A}@[11]'s magic
+0xC7791C	22	@[11]deflected{1A}@[10]'s attack
+0xC77933	22	@[10]deflected{1A}@[11]'s magic
+0xC7794A	14	@[10]is{1A}confused
+0xC77959	20	@[11]was{1A}blown into sky
+0xC779B1	21	@M was{1A}blown into sky
+0xD192C0	10	@[10]'s{1A}Attack
+0xD192F4	18	Evil's{1A}First attack
+0xD19324	14	@[11]\n@[12]
+0xD19333	14	@[10]{1A}Fled
+0xD19342	12	@[10]{1A}Fled
+0xD19362	15	@[10]\n@[11]{1A}
+0xD19385	12	No{1A}Opponent
+0xD19392	20	@[10]\n@[11]\n
+0xD193A7	17	@[11]{1A}No effect
+0xD193B9	24	@[11]{1A}Power vanished
+0xD193E3	20	@M{1A}Defeated in battle
+0xD1941B	10	@[11]{1A}Defeated
+0xD19426	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xD19445	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xD19462	20	@[12]{1A}Gained exp
+0xD19477	18	@[11]\n{1A}@[12]
+0xD1948A	27	HP became@[11]{1B}MP became@[12]
+0xD194C6	28	@[11]{1B}\n@[12]
+0xD194E3	15	@[11]{1A}Learned magic
+0xD194F3	25	@[11]{1A}HP\n@[12]
+0xD1950D	18	@[11]{1A}HP\n
+0xD19520	25	@[11]{1A}MP\n@[12]
+0xD1953A	18	@[11]{1A}MP\n
+0xD1955B	13	@[11]{1A}Set barrier
+0xD19569	14	@[10]{1A}Bubble gone
+0xD195AB	21	@[10]{1A}Can attack now
+0xD195C1	18	@[11]{1A}Attack blocked
+0xD1972E	16	@[10]{1A}Can move now
+0xD1975F	15	@[10]\n@[11]{1A}
+0xD1976F	15	@[10]\n@[11]{1A}
+0xD1977F	15	@[10]\n@[11]{1A}
+0xD197A2	14	@[11]{1A}Blind
+0xD197B1	14	@[10]\n{1A}Watching{1B}
+0xD197C0	14	@[10]\n{1A}Preparing{1B}
+0xD1980C	13	@[11]\n{1A}Poisoned{1B}
+0xD19865	14	@[10]\ncovered you
+0xD19889	16	@[10]\nrammed you
+0xD198AB	13	@[10]{1A}vacuumed
+0xD198B9	15	@[10]\npoisoned you
+0xD198D8	18	@[10]\nthrew a bomb
+0xD198EB	16	@[10]\nthrew ice
+0xD1990D	16	@[11]\nhead spun
+0xD1992F	18	@[10]\nthrew a grenade
+0xD19942	12	@[10]{1A}split
+0xD199D3	14	@[11]is{1A}cursed
+0xD199E2	20	@[10]is{1A}attack sealed{1A}
+0xD199F7	20	@[10]is{1A}magic sealed{1A}
+0xD19A0C	20	@[10]is{1A}action sealed{1A}
+0xD19A74	15	@[10]moved{1A}toward@[11]
+0xD19A95	10	@[11]'s{1A}attack
+0xD19AA0	18	@[11]'s{1A}overhang fell{1A}
+0xD19AB3	16	@[11]was{1A}paralyzed{1A}
+0xD19AD6	13	@[10]'s{1A}@[11]attack
+0xD19AE4	16	@D shouted{1A}loudly
+0xD19AF5	15	@D licked{1A}@[11]
+0xD19B05	16	@D defended{1A}@[11]
+0xD19B26	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xD19B3C	20	@[10]weakened{1A}@[11]'s magic
+0xD19B51	22	@[11]deflected{1A}@[10]'s attack
+0xD19B68	22	@[10]deflected{1A}@[11]'s magic
+0xD19B7F	14	@[10]is{1A}confused
+0xD19B8E	20	@[11]was{1A}blown into sky
+0xD19BE6	21	@M was{1A}blown into sky
+0xD4029A	13	@Q revived.
+0xD402A8	13	@D revived.
+0xD8D32F	10	@[10]'s{1A}Attack
+0xD8D363	18	Evil's{1A}First attack
+0xD8D393	14	@[11]\n@[12]
+0xD8D3A2	14	@[10]{1A}Fled
+0xD8D3B1	12	@[10]{1A}Fled
+0xD8D3D1	15	@[10]\n@[11]{1A}
+0xD8D3F4	12	No{1A}Opponent
+0xD8D401	20	@[10]\n@[11]\n
+0xD8D416	17	@[11]{1A}No effect
+0xD8D428	24	@[11]{1A}Power vanished
+0xD8D452	20	@M{1A}Defeated in battle
+0xD8D48A	10	@[11]{1A}Defeated
+0xD8D495	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xD8D4B4	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xD8D4D1	20	@[12]{1A}Gained exp
+0xD8D4E6	18	@[11]\n{1A}@[12]
+0xD8D4F9	27	HP became@[11]{1B}MP became@[12]
+0xD8D535	28	@[11]{1B}\n@[12]
+0xD8D552	15	@[11]{1A}Learned magic
+0xD8D562	25	@[11]{1A}HP\n@[12]
+0xD8D57C	18	@[11]{1A}HP\n
+0xD8D58F	25	@[11]{1A}MP\n@[12]
+0xD8D5A9	18	@[11]{1A}MP\n
+0xD8D708	14	@[10]{1A}Bubble gone
+0xD8D74A	21	@[10]{1A}Can attack now
+0xD8D760	18	@[11]{1A}Attack blocked
+0xD8D773	22	@[10]{1A}Can use magic now
+0xD8D78A	18	@[11]{1A}Magic blocked
+0xD8D79D	16	@[10]{1A}Can move now
+0xD8D7CE	15	@[10]\n@[11]{1A}
+0xD8D7DE	15	@[10]\n@[11]{1A}
+0xD8D7EE	15	@[10]\n@[11]{1A}
+0xD8D811	14	@[11]{1A}Blind
+0xD8D820	14	@[10]\n{1A}Watching{1B}
+0xD8D82F	14	@[10]\n{1A}Preparing{1B}
+0xD8D87B	13	@[11]\n{1A}Poisoned{1B}
+0xD8D8D4	14	@[10]\ncovered you
+0xD8D8F8	16	@[10]\nrammed you
+0xD8D91A	13	@[10]{1A}vacuumed
+0xD8D928	15	@[10]\npoisoned you
+0xD8D947	18	@[10]\nthrew a bomb
+0xD8D95A	16	@[10]\nthrew ice
+0xD8D97C	16	@[11]\nhead spun
+0xD8D99E	18	@[10]\nthrew a grenade
+0xD8D9B1	12	@[10]{1A}split
+0xD8DA42	14	@[11]is{1A}cursed
+0xD8DA51	20	@[10]is{1A}attack sealed{1A}
+0xD8DA66	20	@[10]is{1A}magic sealed{1A}
+0xD8DA7B	20	@[10]is{1A}action sealed{1A}
+0xD8DAE3	15	@[10]moved{1A}toward@[11]
+0xD8DB04	10	@[11]'s{1A}attack
+0xD8DB0F	18	@[11]'s{1A}overhang fell{1A}
+0xD8DB22	16	@[11]was{1A}paralyzed{1A}
+0xD8DB45	13	@[10]'s{1A}@[11]attack
+0xD8DB53	16	@D shouted{1A}loudly
+0xD8DB64	15	@D licked{1A}@[11]
+0xD8DB74	16	@D defended{1A}@[11]
+0xD8DB95	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xD8DBAB	20	@[10]weakened{1A}@[11]'s magic
+0xD8DBC0	22	@[11]deflected{1A}@[10]'s attack
+0xD8DBD7	22	@[10]deflected{1A}@[11]'s magic
+0xD8DBEE	14	@[10]is{1A}confused
+0xD8DBFD	20	@[11]was{1A}blown into sky
+0xD8DC55	21	@M was{1A}blown into sky
+0xD9C2AA	10	@[10]'s{1A}Attack
+0xD9C2DE	18	Evil's{1A}First attack
+0xD9C30E	14	@[11]\n@[12]
+0xD9C31D	14	@[10]{1A}Fled
+0xD9C32C	12	@[10]{1A}Fled
+0xD9C34C	15	@[10]\n@[11]{1A}
+0xD9C36F	12	No{1A}Opponent
+0xD9C37C	20	@[10]\n@[11]\n
+0xD9C391	17	@[11]{1A}No effect
+0xD9C3A3	24	@[11]{1A}Power vanished
+0xD9C3CD	20	@M{1A}Defeated in battle
+0xD9C405	10	@[11]{1A}Defeated
+0xD9C410	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xD9C42F	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xD9C44C	20	@[12]{1A}Gained exp
+0xD9C461	18	@[11]\n{1A}@[12]
+0xD9C474	27	HP became@[11]{1B}MP became@[12]
+0xD9C5FD	15	@[11]{1A}Learned magic
+0xD9C60D	25	@[11]{1A}HP\n@[12]
+0xD9C627	18	@[11]{1A}HP\n
+0xD9C63A	25	@[11]{1A}MP\n@[12]
+0xD9C654	18	@[11]{1A}MP\n
+0xD9C675	13	@[11]{1A}Set barrier
+0xD9C683	14	@[10]{1A}Bubble gone
+0xD9C6C5	21	@[10]{1A}Can attack now
+0xD9C6DB	18	@[11]{1A}Attack blocked
+0xD9C6EE	22	@[10]{1A}Can use magic now
+0xD9C705	18	@[11]{1A}Magic blocked
+0xD9C718	16	@[10]{1A}Can move now
+0xD9C749	15	@[10]\n@[11]{1A}
+0xD9C759	15	@[10]\n@[11]{1A}
+0xD9C769	15	@[10]\n@[11]{1A}
+0xD9C78C	14	@[11]{1A}Blind
+0xD9C79B	14	@[10]\n{1A}Watching{1B}
+0xD9C7AA	14	@[10]\n{1A}Preparing{1B}
+0xD9C7F6	13	@[11]\n{1A}Poisoned{1B}
+0xD9C84F	14	@[10]\ncovered you
+0xD9C873	16	@[10]\nrammed you
+0xD9C895	13	@[10]{1A}vacuumed
+0xD9C8A3	15	@[10]\npoisoned you
+0xD9C8C2	18	@[10]\nthrew a bomb
+0xD9C8D5	16	@[10]\nthrew ice
+0xD9C8F7	16	@[11]\nhead spun
+0xD9C919	18	@[10]\nthrew a grenade
+0xD9C92C	12	@[10]{1A}split
+0xD9C9BD	14	@[11]is{1A}cursed
+0xD9C9CC	20	@[10]is{1A}attack sealed{1A}
+0xD9C9E1	20	@[10]is{1A}magic sealed{1A}
+0xD9C9F6	20	@[10]is{1A}action sealed{1A}
+0xD9CA5E	15	@[10]moved{1A}toward@[11]
+0xD9CA7F	10	@[11]'s{1A}attack
+0xD9CA8A	18	@[11]'s{1A}overhang fell{1A}
+0xD9CA9D	16	@[11]was{1A}paralyzed{1A}
+0xD9CAC0	13	@[10]'s{1A}@[11]attack
+0xD9CACE	16	@D shouted{1A}loudly
+0xD9CADF	15	@D licked{1A}@[11]
+0xD9CAEF	16	@D defended{1A}@[11]
+0xD9CB10	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xD9CB26	20	@[10]weakened{1A}@[11]'s magic
+0xD9CB3B	22	@[11]deflected{1A}@[10]'s attack
+0xD9CB52	22	@[10]deflected{1A}@[11]'s magic
+0xD9CB69	14	@[10]is{1A}confused
+0xD9CB78	20	@[11]was{1A}blown into sky
+0xD9CBD0	21	@M was{1A}blown into sky
+0xDBD8A9	10	@[10]'s{1A}Attack
+0xDBD8DD	18	Evil's{1A}First attack
+0xDBD90D	14	@[11]\n@[12]
+0xDBD91C	14	@[10]{1A}Fled
+0xDBD92B	12	@[10]{1A}Fled
+0xDBD94B	15	@[10]\n@[11]{1A}
+0xDBD96E	12	No{1A}Opponent
+0xDBDAD2	24	@[11]{1A}Power vanished
+0xDBDAFC	20	@M{1A}Defeated in battle
+0xDBDB34	10	@[11]{1A}Defeated
+0xDBDB3F	30	@M\n{1A}{1B}\n@[11]G{1A}
+0xDBDB5E	28	@M\n{1A}{1B}\n@[11]G{1A}
+0xDBDB7B	20	@[12]{1A}Gained exp
+0xDBDB90	18	@[11]\n{1A}@[12]
+0xDBDBA3	27	HP became@[11]{1B}MP became@[12]
+0xDBDBDF	28	@[11]{1B}\n@[12]
+0xDBDBFC	15	@[11]{1A}Learned magic
+0xDBDC0C	25	@[11]{1A}HP\n@[12]
+0xDBDC26	18	@[11]{1A}HP\n
+0xDBDC39	25	@[11]{1A}MP\n@[12]
+0xDBDC53	18	@[11]{1A}MP\n
+0xDBDC74	13	@[11]{1A}Set barrier
+0xDBDC82	14	@[10]{1A}Bubble gone
+0xDBDCC4	21	@[10]{1A}Can attack now
+0xDBDCDA	18	@[11]{1A}Attack blocked
+0xDBDCED	22	@[10]{1A}Can use magic now
+0xDBDD04	18	@[11]{1A}Magic blocked
+0xDBDD17	16	@[10]{1A}Can move now
+0xDBDD48	15	@[10]\n@[11]{1A}
+0xDBDD58	15	@[10]\n@[11]{1A}
+0xDBDD68	15	@[10]\n@[11]{1A}
+0xDBDD8B	14	@[11]{1A}Blind
+0xDBDD9A	14	@[10]\n{1A}Watching{1B}
+0xDBDDA9	14	@[10]\n{1A}Preparing{1B}
+0xDBDDF5	13	@[11]\n{1A}Poisoned{1B}
+0xDBDE4E	14	@[10]\ncovered you
+0xDBDE72	16	@[10]\nrammed you
+0xDBDE94	13	@[10]{1A}vacuumed
+0xDBDEA2	15	@[10]\npoisoned you
+0xDBDEC1	18	@[10]\nthrew a bomb
+0xDBDED4	16	@[10]\nthrew ice
+0xDBDEF6	16	@[11]\nhead spun
+0xDBDF18	18	@[10]\nthrew a grenade
+0xDBDF2B	12	@[10]{1A}split
+0xDBDFBC	14	@[11]is{1A}cursed
+0xDBDFCB	20	@[10]is{1A}attack sealed{1A}
+0xDBDFE0	20	@[10]is{1A}magic sealed{1A}
+0xDBDFF5	20	@[10]is{1A}action sealed{1A}
+0xDBE05D	15	@[10]moved{1A}toward@[11]
+0xDBE07E	10	@[11]'s{1A}attack
+0xDBE089	18	@[11]'s{1A}overhang fell{1A}
+0xDBE09C	16	@[11]was{1A}paralyzed{1A}
+0xDBE0BF	13	@[10]'s{1A}@[11]attack
+0xDBE0CD	16	@D shouted{1A}loudly
+0xDBE0DE	15	@D licked{1A}@[11]
+0xDBE0EE	16	@D defended{1A}@[11]
+0xDBE10F	21	@[11]weakened{1A}@[10]'s{1A}attack
+0xDBE125	20	@[10]weakened{1A}@[11]'s magic
+0xDBE13A	22	@[11]deflected{1A}@[10]'s attack
+0xDBE151	22	@[10]deflected{1A}@[11]'s magic
+0xDBE168	14	@[10]is{1A}confused
+0xDBE177	20	@[11]was{1A}blown into sky
+0xDBE1CF	21	@M was{1A}blown into sky
+0xDD4AAE	18	@[10]gained{1A}@[11]
+0xDD4AC1	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xDD4ADC	18	@[12]gained{1A}@[11]
+0xDD4B22	18	The chest held @[11]
+0xDD4B35	18	@[10]gained{1A}@[11]
+0xDD4B48	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xDD4B63	18	@[12]gained{1A}@[11]
+0xDD4BA9	18	The chest held @[11]
+0xDD4BBC	18	@[10]gained{1A}@[11]
+0xDD4BCF	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xDD4BEA	18	@[12]gained{1A}@[11]
+0xDD4C30	18	The chest held @[11]
+0xDD4C43	18	@[10]gained{1A}@[11]
+0xDD4C56	26	@[10]put{1A}@[11]into{1A}@[12]'s bag
+0xDD4C71	18	@[12]gained{1A}@[11]

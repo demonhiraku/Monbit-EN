@@ -1,0 +1,25 @@
+offset	src_bytes	disposition	note	offset_anchor	text_start
+0x12E87D	51	recovered	full copy at 0x12E819 (100B) - translate from fragment_map.tsv	separator 00	0x12E87E
+0x199EAD	19	recovered	full copy at 0x199EAE (22B) - translate from fragment_map.tsv	separator 00	0x199EAE
+0x3A101C	36	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 1A 00	0x3A101E
+0x3DAFF4	60	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 1A 00	0x3DAFF6
+0x3EDF4A	22	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 00	0x3EDF4B
+0x4DD66E	34	recovered	full copy at 0x28EBFF (53B) - translate from fragment_map.tsv	separator 00	0x4DD66F
+0x52970B	120	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 00	0x52970C
+0x74BDB5	27	recovered	full copy at 0x794346 (46B) - translate from fragment_map.tsv	separator 00	0x74BDB6
+0x794345	43	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 00	0x794346
+0x7E4054	44	recovered	full copy at 0x7E4055 (47B) - translate from fragment_map.tsv	separator 00	0x7E4055
+0x7E4257	63	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 00	0x7E4258
+0x7F1340	63	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 00	0x7F1341
+0x7F13A7	41	recovered	full copy at 0x7E42BF (48B) - translate from fragment_map.tsv	separator 00	0x7F13A8
+0x888E80	12	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	text B9	0x888E80
+0x88A6AF	67	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 1A 00	0x88A6B1
+0x8BA364	12	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 1A 00	0x8BA366
+0x8CE6B5	64	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 00	0x8CE6B6
+0x9BAE2E	18	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 00	0x9BAE2F
+0xA9A423	13	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 00	0xA9A424
+0xAF9150	16	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	text 42	0xAF9150
+0xC65A23	13	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	separator 00	0xC65A24
+0xD703C1	21	triaged	no longer copy found; see build/tr/fragment_map.tsv (pointer-level if truly cut)	markup 1B	0xD703C2
+0x6109CE	18	untriaged	PRE-EXISTING unclaimed {1E} fragment (bytes identical in the s26 body); its prose score tipped 0.49->0.53 when the record that ends at this offset grew 1 B in the glued_tag pass. Gakuji-san line, still JP - needs a translation + a walk that claims it	separator 0D 1E	0x6109CF
+0x0A9F90	2048	data	s57d: 16-bit tile/graphics words (3e 00 22 00 62 00 ...) just past the dev-tool range; scores as prose only because 00-split single bytes decode as kana	-	-

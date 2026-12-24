@@ -1,0 +1,9 @@
+# pinned artifacts - python build/pin_artifact.py record
+#artifact	sha256	size	iso_time	git_head
+build/tr/en_all_rec.tsv	407e39674f050c6ffc1384e5ddd36aee93b090f83bec5325cd7ee826ea86bbe8	847960	2026-12-23T04:28:56	3eb919e
+build/t2_en_dte_rec.bin	7ba358dfcbd124531131dfd753063fc3fc3f1b44a0ddf7e6b3204f732b5a8f22	60067728	2026-12-23T04:29:25	3eb919e
+build/t2_en_disc.bin	7be58eed232465ab55e2fc7dd718e72b0f108534e109f439b8436719400cdbb6	60086544	2026-12-23T04:30:42	3eb919e
+build/tr/dte_out_rec.tsv	e2576c0f0deba90cacae772f2a016a810f4a01cbdced5e2cc48024b34105babf	1078884	2026-12-23T04:29:05	3eb919e
+build/tr/dte_dict_rec96.bin	11dbbd46aed3eb917f19ced322faf4a42adab94da38cac625e656392f49bc1c7	192	2026-11-30T00:15:58	3eb919e
+build/dte_table_rec.bin	11dbbd46aed3eb917f19ced322faf4a42adab94da38cac625e656392f49bc1c7	192	2026-12-23T04:29:04	3eb919e
+build/card_dte_rec.pce	e5d3bd4a33a9c6c46c025ceeabcca284b2ac81338b604f29e18bd13339ec367c	262144	2026-12-23T04:29:24	3eb919e

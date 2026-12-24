@@ -1,0 +1,44 @@
+Seiryuu Densetsu Monbit — English Translation (PC Engine CD-ROM²)
+====================================================================
+
+Patch   : monbit_disc_only_04e3d745.bps (1,262,029 bytes)
+Target  : Seiryuu Densetsu Monbit (Japan) (Rev 4) — Track 2 (MODE1/2352)
+          Base:    60,067,728 bytes | CRC32 528F0F46
+          Patched: 60,086,544 bytes | CRC32 45A63BA5
+                   SHA-1   d974fb22b19e7a55e4b9b1ba57d141a67ffc79fa
+                   SHA-256 04e3d74542734fa8c8ce729d5459ae8df9621088ce095316bd762d12bf47ca65
+
+100% AI-Developed Project:
+All reverse engineering, HuC6280 assembly hooks, VWF/DTE text engine patches,
+script translation/rewriting, automated verification gates, and build tooling
+were 100% AI-developed, with human direction, playtesting, and review.
+
+Spleen Font License (BSD 2-Clause)
+----------------------------------
+The English 8x16 font embedded in this patch is derived from Spleen by
+Frederic Cambus (https://github.com/fcambus/spleen):
+
+Copyright (c) 2018-2026, Frederic Cambus
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+
+  * Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS
+BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.

@@ -1,0 +1,11 @@
+offset	src_bytes	en
+# WRAP-EDGE-1 (s56): editorial fit - no 188-px layout of this row fits its 50-B slot unchanged (best 52).
+# "I am"->"I'm", "... No,"->"... no" (trailing speech, comma dropped) are the only edits; every word kept,
+# and the full "..." survives (the previous build shipped it cut to ".."). the user approved the trailing "no".
+# 0X363BF2: with its three JP pages restored no layout fits 148 B (best 149); "It would be" -> "It'd be".
+0X67EC78	50	I'm so glad, truly.\nBut if evil comes again...\nno that won't happen, right?
+0X363BF2	148	Are you traveling too?\nSorry, but where\ndo I go from here?\nSeems I cannot go.{1E}The door is closed from the\nother side. However,\nthe door is missing a bit...{1E}It is such a small hole.\nWhat did we do?\nIt'd be impossible to pass.
+# s56 REWRITE (the user, rewritme.state): the king's dragon-egg speech, both copies - natural English from
+# the JP, every fact kept incl. all seven 5s (byte_class DIGIT_LOST caught a 3-of-7 draft), the four {1B} waits where the JP has them; 349/351 B by the fitter's own measure.
+0X12C9F2	351	My son, @M. I entrust\nyou with our hope for\npeace: the last dragon egg.{1E}Only the Great Priest can\nraise a dragon, guide it as a\nfriend and wield its power.{1E}But the [15] seals it needs to\nevolve were stolen by Gheel\nand his [15] evil kings.{1E}The [15] seals stand for the\n[15] continents; with them the\nkings rule all [15].{1E}@M, defeat the [15] evil\nkings and take back the [15]\nseals.{1B}{1E}Then follow the seals,\nevolve the dragon and face\nGheel with its power.{1B}{1E}I'm counting on you, @M.{1B}{1E}With the dragon, defeat\nGheel and restore peace to\nthe world.{1B}{1B}
+0X231C7C	351	My son, @M. I entrust\nyou with our hope for\npeace: the last dragon egg.{1E}Only the Great Priest can\nraise a dragon, guide it as a\nfriend and wield its power.{1E}But the [15] seals it needs to\nevolve were stolen by Gheel\nand his [15] evil kings.{1E}The [15] seals stand for the\n[15] continents; with them the\nkings rule all [15].{1E}@M, defeat the [15] evil\nkings and take back the [15]\nseals.{1B}{1E}Then follow the seals,\nevolve the dragon and face\nGheel with its power.{1B}{1E}I'm counting on you, @M.{1B}{1E}With the dragon, defeat\nGheel and restore peace to\nthe world.{1B}{1B}

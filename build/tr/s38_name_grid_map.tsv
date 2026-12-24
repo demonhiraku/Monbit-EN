@@ -1,0 +1,105 @@
+group	row	col	tile_bat	tile_plane2	code	note
+grid	1	6	235	235	41	caps A-E, block 1
+grid	1	7	236	236	42	
+grid	1	8	237	237	43	
+grid	1	9	238	238	44	
+grid	1	10	239	239	45	
+grid	1	13	23A	23A	61	lowercase a-e, block 2
+grid	1	14	23B	23B	62	
+grid	1	15	23C	23C	63	
+grid	1	16	23D	23D	64	
+grid	1	17	23E	23E	65	
+grid	1	20	23F	23F	30	digits 0-4, block 3
+grid	1	21	240	240	31	
+grid	1	22	241	241	32	
+grid	1	23	242	242	33	
+grid	1	24	243	243	34	
+grid	2	6	24A	24A	46	caps F-J
+grid	2	7	24B	24B	47	
+grid	2	8	24C	24C	48	
+grid	2	9	24D	24D	49	
+grid	2	10	24E	24E	4A	
+grid	2	13	24F	24F	66	lowercase f-j
+grid	2	14	250	250	67	
+grid	2	15	251	251	68	
+grid	2	16	252	252	69	
+grid	2	17	253	253	6A	
+grid	2	20	254	254	35	digits 5-9
+grid	2	21	255	255	36	
+grid	2	22	256	256	37	
+grid	2	23	257	257	38	
+grid	2	24	258	258	39	
+grid	3	6	25F	25F	4B	caps K-O
+grid	3	7	260	260	4C	
+grid	3	8	261	261	4D	
+grid	3	9	262	262	4E	
+grid	3	10	263	263	4F	
+grid	3	13	264	264	6B	lowercase k-o
+grid	3	14	265	265	6C	
+grid	3	15	266	266	6D	
+grid	3	16	267	267	6E	
+grid	3	17	268	268	6F	
+grid	3	20	269	269	2E	punctuation . , ' - ?
+grid	3	21	26A	26A	2C	
+grid	3	22	26B	26B	27	
+grid	3	23	26C	26C	2D	
+grid	3	24	26D	26D	3F	
+grid	4	6	276	276	50	caps P-T
+grid	4	7	277	277	51	
+grid	4	8	278	278	52	
+grid	4	9	279	279	53	
+grid	4	10	27A	27A	54	
+grid	4	13	27B	27B	70	lowercase p-t
+grid	4	14	27C	27C	71	
+grid	4	15	27D	27D	72	
+grid	4	16	27E	27E	73	
+grid	4	17	27F	27F	74	
+grid	4	20	280	280	21	punctuation ! & / ( )
+grid	4	21	281	281	26	
+grid	4	22	282	282	2F	
+grid	4	23	283	283	28	
+grid	4	24	284	284	29	
+grid	5	6	28D	28D	55	caps U-Y
+grid	5	7	28E	28E	56	
+grid	5	8	28F	28F	57	
+grid	5	9	290	290	58	
+grid	5	10	291	291	59	
+grid	5	13	292	292	75	lowercase u-y
+grid	5	14	293	293	76	
+grid	5	15	294	294	77	
+grid	5	16	295	295	78	
+grid	5	17	296	296	79	
+grid	5	20	298	298	20	Sp cell: code $1A = space; label drawn by romaji_name_patch.SP_LIGATURE
+grid	6	6	2A1	2A1	5A	caps Z + 4 blanks
+grid	6	7	2A2	2A2	00	blank
+grid	6	8	2A3	2A3	00	blank
+grid	6	9	2A4	2A4	00	blank
+grid	6	10	2A5	2A5	00	blank
+grid	6	13	2A6	2A6	7A	lowercase z + 4 blanks
+grid	6	14	2A7	2A7	00	blank
+grid	6	15	2A8	2A8	00	blank
+grid	6	16	2A9	2A9	00	blank
+grid	6	17	2AA	2AA	00	blank
+action	23	19	2AE	2AE	45	END (cols 19-21)
+action	23	20	2AF	2AF	4E	
+action	23	21	2B0	2B0	44	
+action	21	23	299	299	4F	OK at cols 23-24 (す tile carries O)
+action	21	24	299_RETARGET	297	4B	BAT 0x0558 -> 0x0297; 0x0559..0x055A -> 0x022F (col 27 border untouched)
+action	23	23	2AB	2AB	42	BACK at cols 23-26, K on freed interior tile $29A
+action	23	24	2AC	2AC	41	BAT 0x05D3..0x05DA = 2AE 2AF 2B0 22F 2AB 2AC 2AD 29A
+action	23	25	2AD	2AD	43	
+action	23	26	29A	29A	4B	BACK K on freed interior tile $29A (r21 c26 blanked to $22F); $2B1 is col-27 right border art, untouched
+banner	4	10	19B	19B	43	CHOOSE A NAME, 13 cells (centred: cols 10-22)
+banner	4	11	19C	19C	48	
+banner	4	12	19D	19D	4F	
+banner	4	13	19E	19E	4F	
+banner	4	14	19F	19F	53	
+banner	4	15	1A0	1A0	45	
+banner	4	16	1A1	1A1	20	space
+banner	4	17	1A2	1A2	41	
+banner	4	18	1A3	1A3	20	space
+banner	4	19	1A4	1A4	4E	
+banner	4	20	19F_RETARGET	100	41	BAT 0x0114 -> 0x0100, glyph in free tile $100
+banner	4	21	1A5	1A5	4D	
+banner	4	22	1A6	1A6	45	
+bat	4	23	19A	19A	00	blanked + flattened (paper) so the shift has no leftover kana

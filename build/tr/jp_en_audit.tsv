@@ -1,0 +1,918 @@
+offset	checks	ja	en
+0X12C998	short_for_jp 0.17	{1E}＠Ｍさま{1B}\n{1A}私は{1A}たましいとなろうとも\n{1A}いつも{1A}あなたのそばにいますわ	My lord @M
+0X12E819	vars 1->0	アメリの印は{1A}アメリランドの象徴\n大自然の温もりを守る神を\nあらわすものなり\n大神官が{1A}アメリの印の力を使う時\nシードラゴンは{1A}進化し\nフ·73·イヤードラゴンとなろう{1B}	Ameri's mark: Amerirand's\nsymbol. Shows god guarding\nnature's warmth.\nGreat Priest uses it:\nSea Dragon bec
+0X12E9E0	vars 1->0	む官が{1A}オースの印の力を使う時\nフ·73·イヤードラゴンは{1A}進化し\n大なる{1A}スォイドラゴンとなろう{1B}	\nPriests use Aus's mark\nFiard Dragon evolves\nInto great Sword Dragon[1B]
+0X12EBA9	names 5->4	今{1A}シーアの印の力で\n＠Ｄは{1A}シードラゴンに\n進化した{1B}\n＠Ｄは{1A}水かきがはえた{1B}\n＠Ｍたちを乗せて\n泳ぐことが{1A}できるようになった{1B}\n＠Ｄの{1A}傷がいえた{1B	Sea's seal makes @D evolve\ninto\na Sea Dragon.[1B]\n@D grew webbed feet.[1B]\nIt carries @M swimming.[1B]{1E}
+0X12EC80	vars 1->0	今{1A}アメリの印の力で\n＠Ｄは{1A}フ·73·イヤードラゴンに\n進化した{1B}\n＠Ｄは{1A}火炎をはくことが\nできるようになった{1B}\n＠Ｄの{1A}傷がいえた{1B}\n＠Ｄの体に{1A}力がみな	0x12EC80 By Ameri seal,\n@D is Fire Dragon.\n@D breathes fire.\n@D healed.\n@D full of power.[1B]
+0X131BAD	vars 5->6	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n横一列の敵に{1A}·16··15·ポイント前後の\n＠·12·オーロラの魔法	<@[10]>MP@[11]\n@[11]row@[16]@[15]pts\n@[12]aurora spell
+0X131BE6	vars 5->6	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n横一列の敵に{1A}·19··10·ポイント前後の\n＠·12·オーロラの魔法	<@[10]>MP@[11]\n@[11]row@[19]@[10]pts\n@[12]aurora spell
+0X131C1F	vars 6->7	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n横一列の敵に{1A}·11··17··10·ポイント前後の\n＠·12·オーロラの魔法	<@[10]>MP@[11]\n@[11]row@[11]@[17]@[10]pts\n@[12]aurora spell
+0X131CA9	vars 9->3	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近い敵·11·匹に{1A}·11··19··10·ポイント前後\n遠くの敵全員に{1A}·19··15·ポイント前後の\n＠·12·貫光の魔法	<@[10]> MP: @[11]\n[11] nearby foes: [11][19][10] pts\nAll far foes: [19][15] pts\n@[12] Piercing Light
+0X131D4A	vars 5->3	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近くの全敵に{1A}·18··15·ポイント前後の\n＠·12·真空斬りの魔法	<@[10]> MP @[11]\nMagic: about [18][15]\ndamage to all near foes.\n@[12], vacuum slash.
+0X131D85	vars 6->3	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近くの全敵に{1A}·11··13··15·ポイント前後の\n＠·12·真空斬りの魔法	<@[10]> MP @[11]\nMagic: about [11][13][15]\ndamage to all near foes.\n@[12], vacuum slash.
+0X131E3A	vars 6->3	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n近くの全敵に{1A}·11··19··10·ポイント前後の\n＠·12·真空斬りの魔法	<@[10]> MP @[11]\nMagic: about [11][19][10]\ndamage to all near foes.\n@[12], vacuum slash.
+0X131EBC	vars 6->4	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n·11·人のＨＰを{1A}·11··18··10·ポイント\n回復する魔法	<@[10]>MP@[11]\n@[11]HP@[11][18][10]pts\nheal spell
+0X131EEE	vars 5->6	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n仲間全員のＨＰを{1A}·12··10··10·ポイント\n回復する魔法	<@[10]>MP@[11]\n@[11]all allies@[12]@[10]@[10]pts\nheal spell
+0X131F25	vars 2->3	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n仲間全員のＨＰを{1A}全回復する魔法	<@[10]>MP@[11]\n@[11]all alliesfull heal
+0X132108	vars 2->3	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵にかけられた\n魔法や能力の効力を{1A}消し去る魔法	<@[10]>MP@[11]\n@[11]spellseffectserase spell
+0X1323F2	vars 3->2|short_for_jp 0.23	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n戦いの間{1A}仲間全員の防御力を\n·12·倍に高める魔法	@[10]>MP@[11]
+0X13242C	vars 6->7	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n全敵に{1A}·11··11··10·ポイント前後の\n＠·12·大気爆発の魔法	<@[10]>MP@[11]\n@[11]all enemies@[11]@[11]@[10]pts\n@[12]airburst spell
+0X132465	vars 6->7	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n全敵に{1A}·11··16··10·ポイント前後の\n＠·12·大気爆発の魔法	<@[10]>MP@[11]\n@[11]all enemies@[11]@[16]@[10]pts\n@[12]airburst spell
+0X13249E	short_for_jp 0.23	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵の目をくらませ{1A}攻撃に\nミスを{1A}生じさせる魔法	@[10]>MP@[11]
+0X13257B	vars 6->7	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n全敵に{1A}·11··10··10·ポイント前後の\n＠·12·火炎の魔法	<@[10]>MP@[11]\n@[11]all enemies@[11]@[10]@[10]pts\n@[12]fire spell
+0X1325B0	vars 6->7	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n全敵に{1A}·11··13··15·ポイント前後の\n＠·12·火炎の魔法	<@[10]>MP@[11]\n@[11]all enemies@[11]@[13]@[15]pts\n@[12]fire spell
+0X1325E5	vars 6->5	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n全敵に{1A}·11··18··10·ポイント前後の\n＠·12·火炎の魔法	<@[10]>MP@[11]\n@[11]all enemies@[11][18][10]pts\n@[12]fire spell
+0X13261A	vars 5->6	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n遠くの敵たちに{1A}·18··10·ポイント前後の\n＠·12·超音波の魔法	<@[10]>MP@[11]\n@[11]distant enemies@[18]@[10]pts\n@[12]sonic spell
+0X132719	vars 6->7	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵全員に{1A}·11··13··15·ポイント前後の\n＠·12·落雷の魔法	<@[10]>MP@[11]\n@[11]all enemies@[11]@[13]@[15]pts\n@[12]lightning spell
+0X132750	vars 6->7	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵全員に{1A}·11··16··15·ポイント前後の\n＠·12·落雷の魔法	<@[10]>MP@[11]\n@[11]all enemies@[11]@[16]@[15]pts\n@[12]lightning spell
+0X132787	vars 6->7	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵全員に{1A}·13··10··10·ポイント前後の\n＠·12·落雷の魔法	<@[10]>MP@[11]\n@[11]all enemies@[13]@[10]@[10]pts\n@[12]lightning spell
+0X1327BE	vars 6->7	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n全敵に{1A}·12··10··10·ポイント前後の\n＠·12·竜巻きの魔法	<@[10]>MP@[11]\n@[11]all enemies@[12]@[10]@[10]pts\n@[12]tornado spell
+0X1327F4	vars 6->3	〈＠·10·〉{1A}消費ＭＰ{1A}＠·11·\n敵全員に{1A}·15··10··10·ポイント前後の\n＠·12·究極の大天災魔法	<@[10]> MP @[11]\nMagic: about [15][10][10]\ndamage to all foes.\n@[12], ultimate catastrophe.
+0X132D49	vars 1->2	＠·10·（はすぶねのたね）\n池に投げ入れると{1A}舟になるという\nふしぎなハスの種	@[10](lotus seed)\n@[11]thrownpondbecomesboat
+0X132E1A	vars 1->2	＠·10·（みるく）\nベビードラゴンの{1A}食料にもなる\n牛の乳	@[10](milk)\n@[11]babydragonfoodcow milk
+0X132E3D	vars 1->2	＠·10·（どくとりそう）\n体内の毒を{1A}すべて\n消し去ることができる{1A}便利な薬草	@[10](poison grass)\n@[11]bodypoisonallerase\nusefulherb
+0X132EAA	vars 1->2	＠·10·（ぷぷ）\nかわいいので{1A}女性が好んで\nペットにしている{1A}めずらしい動物	@[10](pupu)\n@[11]cutewomenlovepet\nrareanimal
+0X133108	vars 2->1	＠·10·（りゅうのうろこ）\n戦闘中使うと\n防御力が{1A}·12·倍にあがる	@[10](dragon scale)\nUsing itin battledoubles
+0X133132	vars 2->1|short_for_jp 0.44	＠·10·（りゅうのつめ）\n戦闘中使うと\nすばやさが{1A}·12·倍にあがる	@[10](dragon claw)
+0X13340B	short_for_jp 0.11	＠·10·（ふーぷのたま）\n行ったことのある村や町へ\n瞬時に移動できる{1A}魔法の玉	@[10]
+0X13343E	short_for_jp 0.13	＠·10·（なっぷるだん）\n投げつけると{1A}破裂して\nダメージを与える	@[10]
+0X133465	short_for_jp 0.38	＠·10·（だいや）\n美しく輝く{1A}高価な宝石	@[10](gem)
+0X133482	vars 2->1|short_for_jp 0.09	＠·10·（むらさきしんじゅ）\n世界の島のどこかに隠されてるという\n全部で·14·つしかない{1A}美しい真珠	@[10]
+0X1334BD	vars 2->1|short_for_jp 0.09	＠·10·（まほんのみ）\n食べると{1A}ＭＰを全部回復できる\n魔法の実で{1A}·11·つしか持ち歩けない	@[10]
+0X1334F7	short_for_jp 0.10	＠·10·（かいしんのつの）\n女性の愛の心で海の渦を静めるという\n聖なる彫刻がほどこされた道具	@[10]
+0X133533	short_for_jp 0.09	＠·10·（あいすぼんば）\n大きな氷山でも{1A}たちどころに\n砕いてしまうという{1A}魔法のハンマー	@[10]
+0X133585	short_for_jp 0.10	＠·10·（さらまんのふえ）\n笛の音を聞いた{1A}子供たちを\nあやつる{1A}ことができる魔笛	@[10]
+0X1335B7	short_for_jp 0.10	＠·10·（しんじつのたま）\nいつわりの姿を{1A}あばき\n本当の姿を写しだす{1A}ふしぎの玉	@[10]
+0X1336A7	short_for_jp 0.10	＠·10·（きのにんぎょう）\n自分の身がわりに{1A}攻撃を受ける\n堅い木でできた{1A}魔法の人形	@[10]
+0X13371F	short_for_jp 0.09	＠·10·（じんかのらんぷ）\n炎のォベを作り出し{1A}猛吹雪を防ぐと\n伝えられる{1A}ふしぎなランプ	@[10]
+0X133756	short_for_jp 0.11	＠·10·（うつくしいどれす）\n細かいししゅうが{1A}施された\nきらびやかなドレス	@[10]
+0X133780	short_for_jp 0.16	＠·10·（どらごなっつ）\nドーラの実よりも{1A}強力な実	@[10]
+0X1337A0	short_for_jp 0.12	＠·10·（ろうやのかぎ）\nゴーザミックが住む塔の\n牢屋を開ける{1A}ォギ	@[10]
+0X1337F6	short_for_jp 0.17	＠·10·（がらす）\n宝石に見せかけた\nカラスの細工品	@[10]
+0X133836	short_for_jp 0.16	＠·10·（あたりけん）\nレース場で{1A}宝箱選びのできる券	@[10]
+0X133858	short_for_jp 0.09	＠·10·（とらわれのつぼ）\nロールックの町の人々が{1A}呪いで\n封じ込められてるという{1A}邪悪のツボ	@[10]
+0X133891	short_for_jp 0.10	＠·10·（むしめがね）\n凸レンズで作った{1A}拡大鏡\n小さな物を{1A}大きくして見る道具	@[10]
+0X1338C6	short_for_jp 0.11	＠·10·（はれつきのこ）\n邪悪の軍団に投げつけると{1A}破裂し\nダメージを与えられる	@[10]
+0X1338F8	short_for_jp 0.10	＠·10·（はじゃのやじり）\n邪悪の者が張った{1A}結界を\n打ち破る力を秘めた{1A}聖なる矢じり	@[10]
+0X133F97	vars 5->2|short_for_jp 0.20	＠·10·（＠·12·）\n傷ついた体に使うと{1A}体力を\n·11··16··10·ポイント回復する{1A}薬のコケ	@[10](@[12])
+0X135B8C	page_breaks 1->0	ぐふっ{1A}ぐふふふふっ{1B}\n{1A}エローよ{1B}{1A}レッダよ{1B}\n{1A}見たか{1A}わが力を{1B}\n{1E}ゴミ共めがっ{1B}\n{1A}消えて{1A}なくなれい{1B}\n{1A}ぐふ	Ero! Redda, see my power!\nHate trash!\nVanish, Rei!\nGufufufufu
+0X135C16	page_breaks 1->0	戦いを挑むとは\n{1A}バォ者共めがっ{1B}\n{1A}\n{1E}フフ……\n{1A}フフフフフ……\n{1A}フハハハハハハ……	Why challenge us?\nI hate you idiots\nHehe...\nHehehehehe...\nHahahahahahaha......
+0X135CCC	short_for_jp 0.45	{1E}グヲッ{1B}{1A}こ{1A}これは\n{1A}この力は……まさか\n{1A}モ{1A}モン…ゲ{1A}ゲホッ{1B}\nマグーダを{1A}倒した	GwoThisPower..could it\nbeMon..GeGe
+0X1366E2	page_breaks 1->0	フフフ……\n{1E}おまえらは{1A}すでに\n{1A}おれさまの{1A}てのなかに\n{1A}いるぞ{1B}{1A}フフフ……	Hehehe...\nyou guys already\nIn your arms\nThere you are, hehehehe...
+0X13689F	page_breaks 3->2	クピーッ{1B}{1A}クピピピー\n{1A}まった{1B}\n{1A}まってやあーっ{1B}\n{1E}あ{1A}あんたは……\n{1A}モンビット族の\n{1A}人じゃないんか？\n{1E}ほ{1A}ほなら\n{1A	Kupeekpipipi\nWaited\nWait!\nOh you...\nMonbit tribe{1E}Isn't it a person?\nIf your cheeks\nYou can win\nI don
+0X136ADE	page_breaks 2->1	あんたたちも\n{1A}いーかげん{1A}しつこいね{1B}\n{1A}\n{1E}とうとう{1A}あっしを\n{1A}怒らせちまいやしたね{1B}\n{1A}\n{1E}こうなりゃ{1A}あっしも\n{1A}まじですぜ	You are\npersistent.\nYou made me\nangry.\nNow I am{1E}serious.
+0X136C2A	page_breaks 2->1	な{1A}なぜに{1A}おまえら\n{1A}どこに{1A}そんな力が{1B}\n{1A}いったい{1A}なにが……\n{1E}人々を救おうとする心が\n{1A}仲間を愛する{1A}こ{1A}心が\n{1A}これほどの力を	Why? Where\nis this power?\nWhat is it...\nHeart to save\nLoving friends{1E}Gives power...\nOh wretched\nI am 
+0X136CBB	short_for_jp 0.30	{1E}クピー{1B}\n{1A}ああ{1A}よかった{1B}\n{1A}恩に{1A}きます	will repay you
+0X136EA8	page_breaks 1->0	ばふふふふ……\n{1A}残念だったね{1B}\n{1A}ばふふふふ……\n{1E}覚めることのない\n{1A}悪夢の世界を\n{1A}さまようがいいぜ{1B}	Buh fu fu fu..Pity\nBuh fu fu fu..Wander in\nEndless nightmare world
+0X136F28	page_breaks 1->0	グモモモ{1A}愚かなり\n{1A}モンビットの大神官{1B}\n{1A}\n{1E}その程度で\n{1A}我に{1A}たち向かうとは\n{1A}笑止千万{1B}{1A}グモモモ{1B}	Gumomomo.\nFoolish Monbit\nGreat Priest.\nDare to fight\nme? Ridiculous.
+0X137016	page_breaks 1->0	ふふふふ\n{1A}無念であったな\n{1A}せめて{1A}あの世にて\n{1E}この{1A}シーラミックに\n{1A}倒されたことを\n{1A}じまんするがいい{1B}	Fufufu.\nRegrettable.\nIn the afterlife\nboast you fell\nto Shiramic.
+0X137054	vars 1->0	{1E}うひひひひ\n{1A}おいしそうだこと\n{1A}さあて…·81·	Uhihihi.\nLooks tasty.\nNow then...
+0X13706E	vars 1->0	{1E}ばふふふふ……\n{1A}残念だったね{1B}\n{1A}ばふふふふ…·81·	Bafufufufu...\nToo bad for you!\nBafufufufu...
+0X137685	page_breaks 2->1	ぐわーっ{1B}{1A}ぬう……\n{1A}おまえたち相手に\n{1A}このギールが……\n{1E}変身せねば\n{1A}ならぬとは…うむむ\n{1A}仕方ないは{1B}\n{1E}見よっ{1B}{1A}我が姿を{1B}	Guwaa! Nuu...\nAgainst you,\nGheel must\ntransform...\nUmu.{1E}Look at my form.\nFeel my hid
+0X1376F3	page_breaks 1->0	わしが\n{1A}姿を{1A}変えたからには\n{1A}覚悟を{1A}することだ\n{1E}今までの{1A}ひとつ上\n{1A}どころでは{1A}ないぞ\n{1A}さあ{1A}いくぞぇーっ{1B}	I changed form.\nPrepare yourself.\nNot one step up.\nHere I come!
+0X13789A	vars 1->0	{1E}ぬあああーっ{1B}\n{1A}バ…バォな\n{1A}この{1A}ギールが…·81·	Nwaaah!\nBa...Baobab!\nI, Gheel...
+0X14ED98	vars 2->0	、け⟨886C⟩こ{1A}·17··18·さどっっ	Kekko{1A}[17][18] sado!
+0X15A423	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X162B0C	vars 1->0	{1E}しかたがありません{1A}ほかにだれか\n{1A}旅の人でも{1A}通るのをまちましょう\n{1A}どうも{1A}すいませんでした·81·	It can't be helped.\nLet's wait for some\nother traveler to pass.\nI'm very sorry...
+0X162B43	vars 1->0	{1E}いや{1A}いや{1A}けっこうですよ\n{1A}むりを{1A}しないでくださいな\n{1A}ま{1A}なんとかなるでしょうから·81·	No, no, it's fine.\nPlease don't push\nyourself.\nWell, it'll work out...
+0X162C4E	vars 1->0	{1E}やっぱり{1A}だめですか…\n{1A}こまったなあ{1A}ぐずぐずしてると\n{1A}化け物でも{1A}出てきそうだ…\n{1E}しかたがありません{1A}ほかにだれか\n{1A}旅の人でも{1A}通るのをまち	No good after all...\nWhat a mess. If we\nlinger, monsters may\ncome out...\nIt can't be helped.{1E}Let's wait
+0X16CEF8	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X175183	vars 1->0	{1E}北{1A}マランゼの村\n{1A}東{1A}モンビットの遺跡\n{1A}南{1A}高山のため通行不·89·	N: Maranze Village\nE: Monbit Ruins\nS: High mountains, no way
+0X17D3914	vars 2->0	{1E}あマに縛ぺグ·18·ヂ廝マ·10·ク	Bound by [18] and [10]...
+0X17E756	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X18EA90	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X1A4231	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X1B2782	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X1C850D	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X1DB81D	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X1ED4D3	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X1FC34E	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X20A6EF	vars 1->0	タッぷサをウ？{1A}·13·	Tappusa?{1A}[13]
+0X20E39E	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X2240DB	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X22BFC6	page_breaks 1->0	へー{1A}そいつが\n{1A}ドラゴンのタマゴか…\n{1A}\n{1E}探していたんだぜ{1B}\n{1A}ギール様の{1A}ご命令でよ\n{1A}悪いが{1A}タマゴはいただくぜ{1B}	Oh? That's the dragon\negg? I was looking\nfor it. Gheel's orders.
+0X22C2C0	page_breaks 1->0	お帰りなさい{1B}\n{1A}モンビット族の大神官\n{1A}＠Ｍ様{1B}\n{1E}きっと{1A}＠Ｍ様のお力で\n{1A}邪帝ギールを{1A}倒してくださいね{1B}\n{1A}	Welcome back,\nGreat Priest of the\nMonbit tribe, @M.\n@M, please defeat Gheel.
+0X23156D	vars 1->0	{1E}世界を{1A}ひどい目にあわしてるのは\n{1A}邪帝ギールと{1A}·15·人の邪王なんだ\n{1A}うーん…{1A}恐しい奴らだぜ	World's suffering comes\nfrom Evil\nEmperor Gheel and [15] evil\nkings.\nTerrifying foes!
+0X231F47	vars 1->0	{1E}いらっしゃい{1B}{1A}温泉宿屋です\n{1A}泊りは·13·ゴールド{1A}泊りますか？\n	Welcome! Hot spring inn.\nA night is [15] gold.\nStay?
+0X2325ED	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X2326D3	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X232A17	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X232C88	vars 1->0	旅のナイフ（たびのないふ）\n装備すると{1A}攻撃力が\n·17·ポイントあがる	Travel Knife. Equip to raise
+0X232CB2	vars 1->0	旅人の服（たびびとのふく）\n装備すると{1A}防御力が\n·16·ポイントあがる	Traveler's Clothes. Equip
+0X233257	vars 1->0	{1E}おお{1B}{1A}あなたはモンビット族{1B}\n{1A}大神官＠Ｍどのの他にも\n{1A}いらっしゃったとは·81·	Oh! You're Monbit tribe!\nBesides Great Priest @M,\nanother came...
+0X2332B7	page_breaks 1->0|vars 1->0|short_for_jp 0.22	モンビットの大神官{1A}＠Ｍどの\n{1A}全世界の民は{1A}今や\n{1A}あなたに{1A}すがる他はありません\n{1E}·15·人の邪王を{1A}打ち倒し\n{1A}必ずや{1A}邪帝ギールの野望を\n{1A}	Monbit Great Priest@M-doAll
+0X2333A1	vars 2->0	{1E}知っての通り{1A}世界の平和は\n{1A}邪帝ギールと·15·人の邪王に奪われ\n{1A}·96·	As you know, world peace\nwas stolen by Gheel\nand his 15 evil kings.
+0X233513	vars 1->0	{1E}その·15·人の邪王のひとり{1A}エローが\n{1A}ついに{1A}このユーアランドにまで\n{1A}邪悪の軍団を伴い{1A}現れたのじ	One of those 15 kings,\nElow, has come at last to\nAmerirand with an army.
+0X233550	vars 1->0	{1E}このままでは{1A}世界は征服され\n{1A}邪悪の魔界と{1A}化してしまう\n{1A}そこでじゃ{1A}実はの·81·	At this rate the world\nfalls to the demon realm.\nSo... I must tell you.
+0X233586	vars 1->0	{1E}うちあけねば{1A}ならぬことがある\n{1A}それは{1A}遠い日{1A}そなたがまだ\n{1A}目も開かぬ{1A}幼き頃じゃった·81·	There is something I must\nconfess. It was long ago,\nwhen you were still a babe
+0X2337D7	vars 1->0	{1E}大神官は{1A}モンビット族の中でも\n{1A}唯一{1A}ドラゴンと心を通じ合い\n{1A}育てる能力が{1A}あると聞きます·81·	Only the Great Priest could\nspeak with dragons among\nthe Monbit, and raise them.
+0X233818	vars 1->0	{1E}モンビット族とともに\n{1A}ドラゴンも滅び{1A}その卵さえも\n{1A}邪悪の者らに{1A}焼き払われたとか·81·	With the Monbit, the dragons\ndied; even their eggs were\nburned by the evil ones.
+0X233AC0	page_breaks 1->0|short_for_jp 0.16	村の中にも{1A}スパイがいたように\n{1A}邪悪の軍団は{1A}人の心のスガを\n{1A}突くのが{1A}うまいようです\n{1E}あなたは{1A}まだ若いし\n{1A}よほど{1A}用心をして\n{1A}旅を{1A	Even in villagespies
+0X233B40	short_for_jp 0.41	そっかあ{1B}{1A}＠Ｍは\n{1A}モンビット族の大神官だったのかー\n{1A}絶対{1A}ギールを倒してくれよ{1B}	@M is Monbit tribe's Great
+0X2375CA	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X2503D8	vars 2->0	＊＊{1A}警告{1B}{1B}{1A}＊＊\nフ·73·イルをセーブする\n容量が足りません{1B}\n一度リセットして\nいらないフ·73·イルを消してから\nゲー⟨D3⟩をスタートして下さい	**WARNING**\nNot enough space to save.\nReset, delete a file,\nthen start the game.[1B]
+0X25042B	vars 1->0	ロードするフ·73·イルを\n選んでください{1B}	Choose the file\nto load
+0X262C21	vars 1->0	{1E}邪悪の者共を{1A}倒すにゃ\n{1A}ドラゴンでもいないと{1A}無理だよな\n{1A}でも{1A}ドラゴンがいたって\n{1E}ドラゴンを{1A}操ることのできる\n{1A}モンビット族が{1A}いなければな	To beat the evil ones, you\nneed a dragon.\nBut even with a dragon,\nwithout the Monbit tribe to\ncontrol it,{
+0X262E30	vars 1->0|short_for_jp 0.35	{1E}くっ{1A}くそ{1B}{1A}邪悪の化け物に\n{1A}やられてしまった{1B}\n{1A}村まで今一歩なのに{1A}·93·	Damn, evil monsters took
+0X268636	page_breaks 1->0|short_for_jp 0.27	えーん{1A}えーん{1B}\n{1A}お母さんに{1A}おこられちゃったの\n{1A}\n{1E}悪い子だと\n{1A}アリの搭の化け物に食べさせるよ{1B}\n{1A}なんて言うんだもん{1A}こわいよー{1B}	Eean Eean Mom scolded me\nBad
+0X268E2D	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X268F13	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X269265	short_for_jp 0.39	主人を{1A}助けていただき\n{1A}ほんとに{1A}ありがとうございました\n{1A}主人も{1A}すっかり元気です{1B}	saved my master,thank you
+0X269838	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X269941	vars 2->0	短剣（たんけん）\n装備すると{1A}攻撃力が\n·11··12·ポイントあがる	Dagger. Equip to raise
+0X269968	vars 1->0	旅のぼうし（たびのぼうし）\n装備すると{1A}防御力が\n·12·ポイントあがる	Travel Hat. Equip to raise
+0X269992	vars 1->0	旅人の服（たびびとのふく）\n装備すると{1A}防御力が\n·16·ポイントあがる	Traveler's Clothes. Equip
+0X2699BE	vars 1->0	旅のマント（たびのまんと）\n装備すると{1A}すばやさが\n·15·ポイントあがる	Travel Mantle. Equip
+0X26A0D6	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X275628	questions 1->0	あなた{1A}知ってた？\n{1A}この町に{1A}品物を預かってくれる\n{1A}あずかり屋さんが{1A}開店したのよ{1B}	locksmith who keeps\nitems for safekeeping\nhas opened
+0X27572A	page_breaks 1->0	{1E}あのね\n{1A}ちゃわんをもつのは\n{1A}ひだりだから{1A}うんと{1A}にしだから\n{1E}みぎのほうに\n{1A}しゃべるいしが\n{1A}いるんだっ	Listen. Bowl in left hand,\nso very hard.\nThey say a talking stone\nis on the right side.
+0X281CCB	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X281DD4	vars 1->0	皮の兜（かわのかぶと）\n装備すると{1A}防御力が\n·16·ポイントあがる	Leather Helm. Equip to raise
+0X281DFD	vars 2->0	皮の鎧（かわのよろい）\n装備すると{1A}防御力が\n·12··10·ポイントあがる	Leather Armor. Equip
+0X281E27	vars 1->0	皮の盾（かわのたて）\n装備すると{1A}防御力が\n·19·ポイントあがる	Leather Shield. Equip
+0X282224	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X2826B7	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X2828E0	questions 1->0|short_for_jp 0.44	{1E}何をみたいのかね？\n{1A}\n{1A}	What do you
+0X2828F0	vars 2->0	短剣（たんけん）\n装備すると{1A}攻撃力が\n·11··12·ポイントあがる	Dagger. Equip to raise
+0X282917	vars 2->0	石の斧（いしのおの）\n装備すると{1A}攻撃力が\n·11··18·ポイントあがる	Stone axe. Equip to raise
+0X282940	vars 2->0	ハンマー（はんまー）\n装備すると{1A}攻撃力が\n·12··12·ポイントあがる	Hammer. Equip to raise
+0X282967	vars 2->0	銅の剣（どうのけん）\n装備すると{1A}攻撃力が\n·12··17·ポイントあがる	Copper sword. Equip to raise
+0X282E6F	vars 1->0	{1E}お客さん{1A}それ以上\n{1A}お金は{1A}持てないようですが·81·	Customer more no money...
+0X282F12	vars 2->0	{1E}引きだす時に{1A}あずかり代として\n{1A}·11··10·ゴールド{1A}いただきますが\n{1A}いいですか？\n	When withdrawing, I charge\n[11][10] gold as a holding fee.\nIs that okay?
+0X2836BA	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X2837A0	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X283901	vars 2->0	どうだい{1A}立派になったろう\n{1A}地上·13·階{1A}地下·11·階なんだぜ{1B}	How it? You've grown up
+0X28ECFD	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X28EE06	vars 1->0	旅のナイフ（たびのないふ）\n装備すると{1A}攻撃力が\n·17·ポイントあがる	Travel Knife. Equip to raise
+0X28EE30	vars 2->0	短剣（たんけん）\n装備すると{1A}攻撃力が\n·11··12·ポイントあがる	Dagger. Equip to raise
+0X28EE57	vars 2->0	石の斧（いしのおの）\n装備すると{1A}攻撃力が\n·11··18·ポイントあがる	Stone axe. Equip to raise
+0X28F5E1	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X28F6C7	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X2A1295	page_breaks 1->0|short_for_jp 0.23	前にね{1A}占いのおじいちゃんがね\n{1A}遺跡で{1A}ドラゴンが誕生するぞ{1B}\n{1A}なんて言ってたのよ\n{1E}占いのおじいちゃん{1A}よく当るの\n{1A}だから{1A}きっとドラゴンが生まれて\	Before, old\nfortune-tellersaid
+0X2A16FB	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X2A1934	vars 2->0	短剣（たんけん）\n装備すると{1A}攻撃力が\n·11··12·ポイントあがる	Dagger. Equip to raise
+0X2A195B	vars 2->0	石の斧（いしのおの）\n装備すると{1A}攻撃力が\n·11··18·ポイントあがる	Stone axe. Equip to raise
+0X2A1984	vars 2->0	ハンマー（はんまー）\n装備すると{1A}攻撃力が\n·12··12·ポイントあがる	Hammer. Equip to raise
+0X2A1C51	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X2A1D5A	vars 1->0	旅のぼうし（たびのぼうし）\n装備すると{1A}防御力が\n·12·ポイントあがる	Travel Hat. Equip to raise
+0X2A1D84	vars 1->0	皮の兜（かわのかぶと）\n装備すると{1A}防御力が\n·16·ポイントあがる	Leather Helm. Equip to raise
+0X2A1DAD	vars 2->0	丈夫な服（じょうぶなふく）\n装備すると{1A}防御力が\n·11··10·ポイントあがる	Durable clothes. Equip
+0X2A1DDA	vars 1->0	皮の盾（かわのたて）\n装備すると{1A}防御力が\n·19·ポイントあがる	Leather Shield. Equip
+0X2A2232	vars 1->0	{1E}やはり{1A}わしの占いは{1A}当りました\n{1A}モンビット族の{1A}王女さまですな{1B}\n{1A}ならば·81·	My divination was right.\nYou are Monbit princess!\nThen...
+0X2A22C2	page_breaks 2->1	おお{1A}＠Ｍどの{1B}\n{1A}\n{1A}\n{1E}ユーアの印を{1A}手に入れた今\n{1A}モンビットの遺跡にたちより\n{1A}ドラゴンを誕生させる事です{1B}\n{1E}ドラゴンを仲間にしてこそ\n	Oh @M Do\nNow I have the Seal of Yua\nFrom the Monbit Ruins\nto give birth to a dragon\nMake a dragon your fri
+0X2A2C67	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X2AC252	page_breaks 1->0	{1E}北には{1A}きれいな池があって\n{1A}昔は{1A}舟で遊んだもんだって\n{1A}父さんは言うんだ\n{1E}おいらも{1A}行きたいよー\n{1A}\n	There's a beautiful pond\nnorth. Dad\nsays long ago people played\nthere by\nboat. I want to go too!
+0X2AED5D	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X2AEE66	vars 1->0	旅のぼうし（たびのぼうし）\n装備すると{1A}防御力が\n·12·ポイントあがる	Travel Hat. Equip to raise
+0X2AEE90	vars 2->0	丈夫な服（じょうぶなふく）\n装備すると{1A}防御力が\n·11··10·ポイントあがる	Durable clothes. Equip
+0X2AEEBD	vars 1->0	旅のマント（たびのまんと）\n装備すると{1A}すばやさが\n·15·ポイントあがる	Travel Mantle. Equip
+0X2AF3DD	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X2AFB6C	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X2AFC52	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X2BE7B0	short_for_jp 0.27	モェー{1A}モェー{1B}\n{1A}\n{1A}	Moe moe
+0X2C1854	vars 1->0	{1E}エーデンの町にいる\n{1A}もの知りじいさんを\n{1A}訪ねたことは{1A}あるかい？\n{1E}あの{1A}じいさんときたら{1A}よく\n{1A}進化のコケとかの話を{1A}してたが\n{1A}あるのかね	Have you visited the\nknow-it-all old man\nin Eden Town?\n{1E}\nThat old man often\ntalked of evolving moss.\n
+0X2C1C71	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X2D15CD	page_breaks 1->0	{1E}あのね\n{1A}ちゃわんをもつのは{1A}ひだりだから\n{1A}うんと…{1A}にしだから\n{1E}ひがしのほうに\n{1A}しゃべるいしが\n{1A}いるんだっ	You hold the bowl\nwith your left, that's... west.\nThey say a talking stone\nis to the east.
+0X2D1640	vars 1->0	{1E}私は{1A}旅の者です\n{1A}あちこちと{1A}旅をしてきましたが\n{1A}変な{1A}奴も{1A}いるものですな\n{1E}東にある{1A}岩山で会ったんですが\n{1A}もの言う{1A}石なんですよ\n	I'm a traveler.\nI've roamed far; strange\nfolks exist.\n{1E}\nI met a talking stone east in\nthe hills.\nSton
+0X2D1734	vars 1->0	{1E}どうしましょう{1B}\n{1A}こんなに{1A}まっ暗では\n{1A}なにも{1A}できないわ·81·	What do we do?\nThis dark,\nwe can't do anything...
+0X2DC563	vars 1->0	{1E}ちっきしょう{1B}\n{1A}モンビット族とドラゴンが\n{1A}いてくれたらなあ·81·	Damn it!\nIf only a Monbit and a\ndragon\nwere here...
+0X2DD1B7	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X2DD29D	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X31A4ED	page_breaks 1->0|short_for_jp 0.23	ありがとう{1A}ございました\n{1A}今{1A}闇は去り{1A}世界に再び\n{1A}光が{1A}あふれるでしょう{1B}\n{1E}人々も{1A}勇気をとり戻し\n{1A}村や町も{1A}復興できましょう\n{1A	Thank you Darkness gone\nLight
+0X330D95	page_breaks 1->0	ギッヒヒヒ…{1A}悪いな\n{1A}おまえさんの{1A}卵は\n{1A}盗ませてもらうぜっ{1B}\n{1E}なんせ{1A}うちらの女王さまは\n{1A}卵が{1A}大好きなもんでよ\n{1A}ギヒ{1A}ギヒヒヒッ	Hee hee hee... too bad.\nYour eggs, I will steal them.\nAfter all, our queen\nloves eggs.\nGihigihihihihi.
+0X332BE4	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X346801	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X35BF7C	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X37D94A	vars 2->1	{1E}お{1A}おお{1B}{1A}それは＠·11·ですな\n{1A}ああ{1A}なんと神に感謝すればよいか\n{1A}＠Ｍ様{1A}ほんとにどうも…·81·	Oh! Oh! That is @[11]!\nAh, how can I thank the\ngods?\n@M, truly thank you...
+0X37D99C	page_breaks 1->0	………そうですか…し{1A}しかし\n{1A}アルジの北の遺跡には{1A}きっと\n{1A}村人を治せる薬が{1A}あるはず…\n{1E}どうか{1A}お願いいたします\n{1A}私どもでは{1A}遺跡は調べられません\	114I see..but\nA cure lies north of Arji\nWe can't search\nLord @M, please
+0X37EC80	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X37EED0	vars 1->0	皮の兜（かわのかぶと）\n装備すると{1A}防御力が\n·16·ポイントあがる	Leather Helm. Equip to raise
+0X37EEF9	vars 2->0	皮の鎧（かわのよろい）\n装備すると{1A}防御力が\n·12··10·ポイントあがる	Leather Armor. Equip
+0X37EF23	vars 1->0	皮の盾（かわのたて）\n装備すると{1A}防御力が\n·19·ポイントあがる	Leather Shield. Equip
+0X37EF4B	vars 2->0	銅の盾（どうのたて）\n装備すると{1A}防御力が\n·11··17·ポイントあがる	Copper shield. Equip
+0X37F561	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X37F647	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X39006A	vars 1->0	{1E}邪王レッダは\n{1A}炎をよく使うという{1A}話です\n{1A}並の盾では{1A}防ぎきれんでしょう\n{1E}その昔{1A}この国の勇士が使った\n{1A}メカロの盾が{1A}北の洞くつに\n{1A}隠され	Redda uses fire often.\nNormal shields fail.\n{1E}\nOld Mekaro Shield in the\nnorth cave may help.\n{1E}\nBut 
+0X3909D5	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X390ABB	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X390E52	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3914B0	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3915B9	vars 2->0	木の弓（きのゆみ）\n装備すると遠・近どちらの敵に\n対しても攻撃力が·12··14·ポイントあがる	Wooden bow. Equip to raise\nagainst all.
+0X3915F2	vars 2->0	鉄の斧（てつのおの）\n装備すると{1A}攻撃力が\n·13··12·ポイントあがる	Iron axe. Equip to raise
+0X39161B	vars 2->0	銅の剣（どうのけん）\n装備すると{1A}攻撃力が\n·12··17·ポイントあがる	Copper sword. Equip to raise
+0X3916AD	vars 1->0	皮の兜（かわのかぶと）\n装備すると{1A}防御力が\n·16·ポイントあがる	Leather Helm. Equip to raise
+0X391700	vars 2->0	銅の盾（どうのたて）\n装備すると{1A}防御力が\n·11··17·ポイントあがる	Copper shield. Equip
+0X391729	vars 2->0|short_for_jp 0.41	丈夫なマント（じょうぶなまんと）\n装備すると{1A}すばやさが\n·11··18·ポイントあがる	Durable cloak. Equip
+0X3A094A	page_breaks 1->0|vars 1->0	{1E}れん金術師の{1A}トビーという人が\n{1A}溶岩を固める粉を{1A}作れるという\n{1A}そんな話{1A}聞いたことがあるな\n{1E}確か{1A}ォバロの村に\n{1A}そういう人がいるという\n{1A}	I've heard of an alchemist\nnamed Toby who can make\npowder that hardens lava.\nI think that person is in\nOba
+0X3A0F15	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3AD839	page_breaks 1->0	たいへんだ{1B}{1A}たいへんだ{1B}\n{1A}村に住む{1A}れん金術師トビーさんが\n{1A}西のどうくつに連れ去られちまった\n{1E}トビーさんは{1A}流れ出る溶岩を\n{1A}固める粉を{1A}つくろ	Oh dear\nToby, the alchemist,\nwas taken west\nHe tried to make\npo [8 lines - cut 2])
+0X3AD950	questions 1->0	やあ{1A}あんたも湯治かい？\n{1A}いい湯だなーとくりゃってか{1B}	What wonderful spring
+0X3B484C	page_breaks 1->0	{1E}トルポノの町が\n{1A}すくわれたんですって{1B}\n{1A}うわさだと{1A}旅の少年が\n{1E}邪悪の者を{1A}倒したそうよ\n{1A}すごいわよね\n{1A}あなたも{1A}カンバリなさ	They say Torpono town was\nsaved.\nRumor is a traveling boy\nbeat the evil one.\nAmazing. You work hard too.
+0X3B4AA9	vars 1->0	{1E}邪王レッダてのは\n{1A}しまいにゃ{1A}ォリアランドの人々を\n{1A}火あぶりにでも{1A}する気かのう·81·	Evil King Redda will burn\nOrialand's people alive,\nI say...
+0X3B4B84	page_breaks 1->0	＠Ｍどのと同じ\n{1A}モンビット族の方ですな{1B}\n{1A}\n{1E}私は{1A}トビーという者\n{1A}＠Ｍどのには\n{1A}たいへん{1A}お世話になったのですよ	Same as @M. You're\nMonbit too, I see.\nI'm Toby. @M was\nvery kind to me.
+0X3B553D	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X3B5623	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X3B5914	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3B638E	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3B65C7	vars 2->0	木の弓（きのゆみ）\n装備すると遠・近どちらの敵に\n対しても攻撃力が·12··14·ポイントあがる	Wooden bow. Equip to raise\nagainst all.
+0X3B6600	vars 2->0	銅の剣（どうのけん）\n装備すると{1A}攻撃力が\n·12··17·ポイントあがる	Copper sword. Equip to raise
+0X3B6629	vars 2->0	鉄の斧（てつのおの）\n装備すると{1A}攻撃力が\n·13··12·ポイントあがる	Iron axe. Equip to raise
+0X3B68F8	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3B6A01	vars 1->0	皮の兜（かわのかぶと）\n装備すると{1A}防御力が\n·16·ポイントあがる	Leather Helm. Equip to raise
+0X3B6A2A	vars 2->0	皮の鎧（かわのよろい）\n装備すると{1A}防御力が\n·12··10·ポイントあがる	Leather Armor. Equip
+0X3B6A54	vars 2->0	銅の盾（どうのたて）\n装備すると{1A}防御力が\n·11··17·ポイントあがる	Copper shield. Equip
+0X3C61F6	vars 1->0	{1E}ちぅっ{1A}残念だなーっ\n{1A}ボクさ{1A}ミルク{1A}だい好きなのに·81·	What a pity.\nI love milk...
+0X3C6DD1	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3C729B	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X3C7381	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X3C7791	vars 1->0	{1E}モッコロの村なら\n{1A}北東にあるわ\n{1A}でも{1A}邪悪の者が·81·	Mokkor village is to the\nnortheast.\nBut the evil ones...
+0X3C7B0F	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3C7C18	vars 2->0	木の弓（きのゆみ）\n装備すると遠・近どちらの敵に\n対しても攻撃力が·12··14·ポイントあがる	Wooden bow. Equip to raise\nagainst all.
+0X3C7C51	vars 2->0	石の斧（いしのおの）\n装備すると{1A}攻撃力が\n·11··18·ポイントあがる	Stone axe. Equip to raise
+0X3C7C7A	vars 2->0	ハンマー（はんまー）\n装備すると{1A}攻撃力が\n·12··12·ポイントあがる	Hammer. Equip to raise
+0X3C7CA1	vars 2->0	銅の剣（どうのけん）\n装備すると{1A}攻撃力が\n·12··17·ポイントあがる	Copper sword. Equip to raise
+0X3DA916	vars 1->0	{1E}な{1B}{1A}知ってたかい？\n{1A}モンビットの大神官さまが\n{1A}旅に出られたという{1A}話を·81·	Hey, know this?\nMonbit's Great Priest\nhas left on a journey...
+0X3DAB73	vars 1->0	{1E}ウホン{1A}ォバロの村は行ったかね？\n{1A}温泉で有名な{1A}村なんじゃそうじゃ\n{1A}ウホン{1A}えーのう{1A}やっぱ温泉は·81·	Uhon, been to Obarlo?\nIt's famed for hot springs,\nthey say.\nUhon, ah, hot springs...
+0X3DAEED	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3DB4A2	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3DB5AB	vars 2->0	木の弓（きのゆみ）\n装備すると遠・近どちらの敵に\n対しても攻撃力が·12··14·ポイントあがる	Wooden bow. Equip to raise\nagainst all.
+0X3DB5E4	vars 2->0	銅の剣（どうのけん）\n装備すると{1A}攻撃力が\n·12··17·ポイントあがる	Copper sword. Equip to raise
+0X3DB60D	vars 2->0	鉄の斧（てつのおの）\n装備すると{1A}攻撃力が\n·13··12·ポイントあがる	Iron axe. Equip to raise
+0X3DB636	vars 2->0	オオハンマー（おおはんまー）\n装備すると{1A}攻撃力が\n·13··16·ポイントあがる	Great Hammer. Equip to raise
+0X3DBB68	vars 1->0	皮の兜（かわのかぶと）\n装備すると{1A}防御力が\n·16·ポイントあがる	Leather Helm. Equip to raise
+0X3DBB91	vars 2->0	皮の鎧（かわのよろい）\n装備すると{1A}防御力が\n·12··10·ポイントあがる	Leather Armor. Equip
+0X3DBBBB	vars 2->0	銅の盾（どうのたて）\n装備すると{1A}防御力が\n·11··17·ポイントあがる	Copper shield. Equip
+0X3DBBE4	vars 2->0|short_for_jp 0.41	丈夫なマント（じょうぶなまんと）\n装備すると{1A}すばやさが\n·11··18·ポイントあがる	Durable cloak. Equip
+0X3DC09B	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X3DC181	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X3E3F0D	vars 1->0	ぶぶぶびぶっ·11·ぢづづづづづづづづづづづづ	Bu bu bu\nzu zu zu zu
+0X3E5034	vars 2->0	{1E}始めのうちは{1A}化け物を\n{1A}やっつけようとしたが\n{1A}·14·対·11·でもかないやしねえ	At first I tried to fight\nthe monsters, but [14]\ncan't beat [11].
+0X3E50B9	vars 1->0	{1E}村に橋をかけたものの\n{1A}自分じゃ{1A}渡ったことねえんだ\n{1A}だって{1A}高所恐怖症なんだ…·89·	I built it, never crossed.\nI fear heights.
+0X3E525A	vars 1->0	{1E}この化け物に{1A}みんな困ってんだ\n{1A}みんなで力を併せたって\n{1A}橋を架けるくらいしかできんし·81·	All fear\nthis monster.\nTogether, we can\nonly build a bridge...
+0X3E5775	vars 1->0	{1E}旅をするのも{1A}楽じゃないよな\n{1A}まして{1A}世界がこんなありさまじゃ\n{1A}何が起きることやら…·81·	Traveling isn't easy.\nWith the world\nlike this, who knows\nwhat will happen...
+0X3E57AC	vars 1->0	{1E}やあ{1B}{1A}旅をしてるのかね？\n{1A}勇気があるんだなあ\n{1A}どうだね{1A}外のようすは·81·	Hi! Are you traveling?\nYou're brave.\nSo, what's it like outside...
+0X3ECFF6	vars 1->0|questions 1->0	{1E}えへへ…{1A}ここだけの話だけど\n{1A}谷向こうにいる{1A}ナーナちゃんて\n{1A}とても{1A}かわいいんだ\n{1E}あれ…？{1A}で{1A}でも{1A}君も\n{1A}すっごく{1A}かわいいん	Heh... just between us,\nNaana across the valley is\nvery cute.\n{1E}\nWait...\nBut you are cute too.\nOh boy.
+0X3ED086	page_breaks 2->1	えへへ…{1A}ここだけの話だけど\n{1A}谷向こうにいる{1A}ナーナちゃんて\n{1A}とても{1A}かわいいんだ\n{1E}だからって{1A}会いに行くのは\n{1A}やめといた方が{1A}いーぜ{1B}\n{1	Ehehe...but only here.\nNana on the other side of\nthe valley\nis so cute.\nThat's why I go to see her.{1E}It'
+0X3ED7C0	vars 1->0	{1E}私の名は{1A}ナーナです\n{1A}ああ{1A}夢の王子さまにそっくりの\n{1A}＠Ｍさまが{1A}忘れられないわ·81·	My name is Naana.\nAh, I can't forget\n@M, like my dream\nprince...
+0X3EDA07	vars 1->0	{1E}邪悪なやつらが{1A}入って来れんよう\n{1A}村に{1A}がっちり囲いを作ったのさ{1B}\n{1A}どうだい{1A}ォッコイーだろ{1B}\n{1E}……おんや？\n{1A}うけていただけないと\n{1A}	So evil ones can't get in,\nwe built a sturdy fence\naround the village!\nHow's that? Cool, huh!\n{1E}...Oh? I
+0X3EDE18	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3EE090	vars 2->0	と{1A}防御力が\n·11··17·ポイントあがる	equip: defense\nup [11][17]
+0X3EE0A4	vars 2->0	鉄の盾（てつのたて）\n装備すると{1A}防御力が\n·12··17·ポイントあがる	Iron shield (tetsu\nEquip it defense
+0X3EE0CD	vars 2->0|short_for_jp 0.41	丈夫なマント（じょうぶなまんと）\n装備すると{1A}すばやさが\n·11··18·ポイントあがる	Durable cloak. Equip
+0X3EE480	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X3EE847	vars 1->0	ロざみす{1A}ロ·11·ジ、ロす	Hate Ro[11]ji, Ro
+0X3EED79	vars 1->0	{1E}＠Ｍどのは{1A}どうされました？\n{1A}ドラゴンがいっしょとはいえ\n{1A}お嬢さんお·11·人では{1A}たいへんじ	Where is @M? Even with a\ndragon, a young lady\nalone has it hard.
+0X3EEDAE	vars 1->0	{1E}＠Ｍどのは{1A}どうされました？\n{1A}しかもドラゴンすら{1A}いないとは…\n{1A}お嬢さん·11·人では危険すぎますぞ	Where is @M? And no dragon\neither... A young lady\nalone is too dangerous.
+0X3EF2F8	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X3EF3DE	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X3EFF60	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X408EDD	vars 1->0	ロ{1A}清けツ·14·	Ro clear[14]
+0X41F252	vars 1->0	{1E}なんと{1A}やはり{1B}\n{1A}これは{1A}うれしいことです{1B}\n{1A}神に{1A}感謝いたさねば·81·	What, as I thought!\nThis is happy!\nI must thank the gods...
+0X41F27C	vars 1->0	{1E}実は{1A}モッコロの村人を救うのに\n{1A}モンビット族の薬が{1A}欲しいのです\n{1A}それが{1A}遺跡にあるとか·81·	To save Mokoko villagers,\nI need Monbit tribe medicine.\nI hear it's in the ruins...
+0X420A8A	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X43292C	vars 1->0	{1E}グオッ{1B}{1A}誰だあ{1A}おまえは？\n{1A}おれの奪った{1A}石像を取りに来たか\n{1A}グオッホッホ{1B}{1A}ちょうどいい·81·	Guo! Who are you? Did you\ncome for my stolen statue?\nGuohoho! Good timing...
+0X432A98	vars 1->0	{1E}私は{1A}流れ出す溶岩だけでも\n{1A}くい止めようと{1A}溶岩を固める\n{1A}薬を{1A}作ろうとしたのですが·81·	I tried to make a potion to\nharden the lava, to at least\nstop the flow...
+0X432B5D	vars 1->0	{1E}そこの宝箱には{1A}マグーダの奪った\n{1A}大陸の{1A}守り神の石像があるはず\n{1A}まずは{1A}それを持ってほこらへ·81·	That chest should hold the\nguardian statue Maguda\nstole. First take it to the\nshrine...
+0X4357A3	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X440790	vars 2->0	ロ{1A}·11·ドおド·14·	Ro{1A}[11]Dood[14]
+0X440812	vars 2->0	ロ{1A}·19·ドおド·14·	Ro{1A}[19]Dood[14]
+0X440894	vars 1->0	ロ{1A}あドおド·14·	Ro aDood[14]
+0X44584A	vars 1->0	ロ{1A}弦ヂヅ·14·	Ro Genzu[14]
+0X4458C8	vars 1->0	ロ{1A}塙ヂヅ·14·	Ro Hanzu[14]
+0X44594A	vars 1->0	ロ{1A}惺ヂヅ·14·	Ro Sezu[14]
+0X4459C8	vars 1->0	ロ{1A}ゲヅヂヅ·14·	Ro Gezu[14]
+0X445A46	vars 1->0	ロ{1A}ズヅヂヅ·14·	Ro Zuzu[14]
+0X44843D	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X45B444	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X4692A4	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X4770AA	vars 1->0	{1E}お{1A}おりょりょ{1B}{1A}なんと…\n{1A}モンビット族のお姫さま{1A}お·11·人で\n{1A}＠Ｍどのは{1A}どうされました	Oh my! What... The\nMonbit princess alone...\nWhere is @M?
+0X4771EC	vars 1->0	{1E}そうですか…それは心配なことじゃ\n{1A}何十年前だか{1A}ドラシンの草を\n{1A}大神官様が{1A}取りに来られたが·81·	I see...that worries me.\n{1A}Decades ago the Great\nPriest\n{1A}came for Drashin grass.
+0X47722E	vars 1->0	{1E}あの大神官様の{1A}むすこどのとは{1B}\n{1A}邪帝ギールの野望を{1A}打ち砕くには\n{1A}ドラゴンの力は{1A}ぜひとも必·97·	The Great Priest's son\n{1A}To crush evil Emperor Gheel,\n{1A}dragon power is truly\nneeded.
+0X4772DF	vars 1->0	{1E}＠Ｍどの{1B}{1A}このままでは\n{1A}全世界の水が{1A}汚されてしまいます\n{1A}この島の池も·81·	@M At this rate,\n{1A}all world water turns foul.\n{1A}This isle's pond too...
+0X48F4C4	vars 1->0	{1E}やあやあやあ{1A}もひとつ{1A}やあ{1B}\n{1A}あの邪王バーブが{1A}倒れての\n{1A}水がきれいに戻りました…が·81·	Well well well.\nEvil King Baab fell,\nwater is clean...but...
+0X48F663	vars 1->0	{1E}やあやあ{1A}わしは村長ですわい\n{1A}まったく{1A}ごらんの通りですわい\n{1A}水という水は{1A}みな汚れてのう…\n{1E}これもみな{1A}邪帝ギールの配下\n{1A}邪王バーブの呪いの{1A	Well, I am the elder.\nAs you see, all water is\nfouled.\n{1E}\nThis is the\ncurse of Evil King Baab,\n{1E}\nu
+0X48F815	page_breaks 2->1	やあやあ{1A}なんだい{1A}用かね？\n{1A}旅の人に話してやれるようなこと…\n{1A}…そういや{1A}知っとるかね{1B}\n{1E}東の山をこえると{1A}町があってな\n{1A}うわさに{1A}聞いたんだ	Hey, what do you need?\nThings to tell travelers...\n...Know any?\nEast beyond the mountains\nis a town.{1E}I 
+0X48FC47	vars 2->0	オオハンマー（おおはんまー）\n装備すると{1A}攻撃力が\n·13··16·ポイントあがる	Great Hammer. Equip to raise
+0X48FC72	vars 2->0	鉄の弓（てつのゆみ）\n装備すると遠・近どちらの敵に\n対しても攻撃力が·13··16·ポイントあがる	Iron bow (tetsu\nEquip it attack\n+13-16 pts. vs\nenemies.
+0X48FCAC	vars 2->0	鉄の斧（てつのおの）\n装備すると{1A}攻撃力が\n·13··12·ポイントあがる	Iron axe. Equip to raise
+0X48FD9F	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X490981	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X4909AE	short_for_jp 0.40	＠·10·が{1A}レベルを上げるには\n{1A}あと{1A}＠·11·の経験を\n{1A}積み重ねて{1A}ゆくことじゃ{1B}	@[10]\n{1A}@[11]\n{1A}More
+0X49C443	page_breaks 2->1	東の山のふもとの\n{1A}つりかごに乗って\n{1A}山脈をこえて行くとね\n{1E}ビマールの町があってね\n{1A}そこには{1A}耳の長い女の人が\n{1A}いるんだってさ{1B}{1A}もしかして…\n{1E}	Ride the basket at the\neastern mountain foot.\n{1E}\nBimaal is there, and a\nlong-eared woman. Is she\nMonbit
+0X4A212B	vars 4->0	ロ滴す、ワ·11·⟨70⟩をなも·10·ザねねくぱザズ{1A}ぇ·17·ぇ？·18·べ	Drop [11], eat [10]\nseeds, [17]? [18]?{1A}
+0X4A3D76	vars 2->0	鉄の兜（てつのかぶと）\n装備すると{1A}防御力が\n·11··12·ポイントあがる	Iron helmet (tetsu\nEquip it defense
+0X4A3DCA	vars 2->0	銅の盾（どうのたて）\n装備すると{1A}防御力が\n·11··17·ポイントあがる	Copper shield. Equip
+0X4A3DF3	vars 2->0	鉄の盾（てつのたて）\n装備すると{1A}防御力が\n·12··17·ポイントあがる	Iron shield (tetsu\nEquip it defense
+0X4A3EE4	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X4B3398	vars 3->0	{1E}いや{1A}そこをなんとか{1A}お客さん…\n{1A}磁力の石を{1A}·15··10··10·ゴールドで{1B}\n	No, please, customer...\nThe magnetic stone for\n[15][10][10] gold...
+0X4B33C2	vars 3->0	ま{1A}ま{1A}お客さん{1B}{1A}どうかひとつ\n{1A}·15··10··10·ゴールドで{1A}磁力の石を{1B}\n{1A}	Wait, customer, please.\n[15][10][10] gold for\nthe magnetic stone.
+0X4B341E	vars 7->4	いや{1A}そうですか{1B}\n{1A}これは{1A}ありがとうございます{1B}\n{1A}では{1A}·15··10··10·ゴールドどうぞ{1B}\n＠Ｍは{1A}·15··10··10·ゴールド受け取り\n＠·	No, I see.\nThank you for this\n15, 10, 10 gold please.\n{1E}\n@M receives @[15]@[10]@[10]gold\n@[10]
+0X4B374D	vars 3->2	{1E}はいよ{1B}{1A}つりかごへどうぞっ{1B}\n{1A}お代の·11··10·ゴールドいただいたよ{1B}\n{1A}それじゃ{1A}動くから気をつけて·81·	Right! To the basket. I\nreceived @[11]@[10] gold.\nIt will move, so be\ncareful...
+0X4B3980	vars 2->0	はい{1A}お客さん{1A}いらっしゃい{1B}\n{1A}代金は·11··10·ゴールド{1B}{1A}のるかね？	Yes, customer welcome.\nIs the price 11...10 gold?
+0X4D3837	page_breaks 2->1	見ればわかりますじゃよ\n{1A}あなたさまは{1A}モンビット族ですな\n{1A}ご一族は{1A}よく戦ってくださった\n{1E}しかしのう{1A}邪帝ギールの力は\n{1A}あまりに強大でした…\n{1A}さすがのド	You can tell by looking.\nYou are Monbit tribe.\nYour family fought well.\nBut evil emperor Gheel's\npower{1E}
+0X4D38D9	questions 1->0	どうでい{1B}{1A}りっぱな{1A}ヒゲだろ？\n{1A}実はこれ{1A}つけヒゲなんだぜ\n{1A}ヒゲ屋のおやじから{1A}買ったのさ{1B}	Sorry, I can't help you.\nPlease come back another\ntime.
+0X4DC619	vars 2->0	{1E}ヒゲのだんなさん{1A}飲んでいけ\n{1A}いっぱい{1A}·13··10·ゴールドだ{1B}\n	Bearded sir, have a\ndrink. One cup is\n[13][10] gold.
+0X4DCC13	vars 3->0	{1E}ははは{1A}ひやかして{1A}ごめんよ\n{1A}·11··10··10·ゴールドだけど{1A}つけるか？\n	Haha, sorry. It's [11][10][10] gold.\nWant me to add it?
+0X4DD16B	vars 1->0	{1E}ごめんね\n{1A}この耳は{1A}飾りなのよ\n{1A}あ{1A}でもね{1A}ちょっとまって·81·	Sorry.\nAh, these ears are just\ndecor.\nBut wait...
+0X4DD8D2	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X4DD9DB	vars 2->0	鉄の弓（てつのゆみ）\n装備すると遠・近どちらの敵に\n対しても攻撃力が·13··16·ポイントあがる	Iron bow (tetsu\nEquip it attack\n+13-16 pts. vs\nenemies.
+0X4DDA41	vars 2->0	鉄の斧（てつのおの）\n装備すると{1A}攻撃力が\n·13··12·ポイントあがる	Iron axe. Equip to raise
+0X4DDAFA	vars 2->0	鉄の盾（てつのたて）\n装備すると{1A}防御力が\n·12··17·ポイントあがる	Iron shield (tetsu\nEquip it defense
+0X4DDB23	vars 2->0	鉄の兜（てつのかぶと）\n装備すると{1A}防御力が\n·11··12·ポイントあがる	Iron helmet (tetsu\nEquip it defense
+0X4DDB4D	vars 2->0	鉄の鎧（てつのよろい）\n装備すると{1A}防御力が\n·14··15·ポイントあがる	Iron armor (tetsu\nEquip it defense +14-15
+0X4DE259	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X4DE33F	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X4DE36C	short_for_jp 0.40	＠·10·が{1A}レベルを上げるには\n{1A}あと{1A}＠·11·の経験を\n{1A}積み重ねて{1A}ゆくことじゃ{1B}	@[10]\n{1A}@[11]\n{1A}More
+0X4E5B69	page_breaks 5->4	ふふふ{1A}まっていたぞ{1B}\n{1A}よもや{1A}おぬし\n{1A}わしを{1A}忘れてはおるまいな{1B}\n{1E}あのような{1A}へっぴり腰で\n{1A}よくもまあ{1A}ここまで来れたものよ\n{1A	Fufufufu.\nYomoya Onushi\nDon't forget me\nWith a waist that flat\nWell, you've come this far.{1E}Did your arm
+0X4E5CB1	page_breaks 1->0	うーむ…{1A}少しは\n{1A}やるように\n{1A}なったではないか\n{1E}ならば{1A}このわしが\n{1A}相手をしようぞ{1B}\n{1A}	Hmm... you've improved.\nThen, I shall be your\nopponent.
+0X4E5ECF	vars 1->0	{1E}それが{1A}よくぞ{1A}よくぞここまで\n{1A}腕をあげられました{1B}{1A}が…しかし\n{1A}邪帝ギールの力は{1A}あまりに強·91·	Well done, so well,\nso strong. But...\nGheel's power is too great.
+0X4E5FA1	vars 1->0	{1E}どうぞ{1A}こののちの戦いには\n{1A}影の戦士を{1A}お役立てくだされ\n{1A}私めも·81·	Use the shadow warrior\nin battles to come.\nI too...
+0X4E61E2	vars 1->0	{1E}さあ{1B}{1A}行きなされ{1B}{1A}大神官どの{1B}\n{1A}皆{1A}あなたさまを待ち望んでいます\n{1A}世界に平和を{1A}とり戻せるのは·81·	Now, go, Great Priest.\nEveryone awaits you.\nOnly you can restore peace\nto the world...
+0X4E646B	vars 3->1	＠·10·は\n念波を使った{1B}\n{1A}\nすると{1A}ふしぎなことに\n石板に{1A}文字がうき出てきた{1B}\n{1A}\nモンビットの神は{1A}邪悪を封ずるため\n·15·つの神器を{1A}この世に与	@[10] used a thought wave.\n{1A} {1A}Then, strangely,\n{1A}letters rose from the stone.\n{1A}{1E}Monbit's god,
+0X4EA8B8	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X4F813C	page_breaks 3->2|vars 1->0	{1E}あんたも{1A}旅をしながら聞いたろ？\n{1A}この海は{1A}すっかり汚れてしまって\n{1A}死の海になってしまったことを…\n{1E}うちらあ{1A}漁師の村だでよ\n{1A}こんなに{1A}困っちまうこ	You heard while traveling,\nright?\nThis sea is all polluted now,\nturned into a sea of death...{1E}We're a fi
+0X4F8283	page_breaks 1->0	そう{1A}そういえば{1A}その時\n{1A}あみに{1A}古くて汚ないつぼが\n{1A}ひっかかってしまったのよね\n{1E}でも{1A}形がめずらしかったので\n{1A}村長さんが{1A}持ってかえられたわ{1B}	By the way, back then\nAn old dirty pot got stuck\nin the net, right?\nBut its shape was odd, so\nThe chief br
+0X4F82D8	page_breaks 2->1	昔は{1A}村人みんなで\n{1A}あみを引いたものですの\n{1A}そうしますとね{1A}時には…\n{1E}潮に流されてきたのか\n{1A}魚にまじって{1A}めずらしい物が\n{1A}かかったりしたものですわ{1B	Long ago, all the villagers\ncast nets here.\nDoing that, sometimes...\nThe tide carried them off?\nRare thing
+0X4F84B3	page_breaks 1->0	{1E}へーっ{1B}{1A}旅をしてるのかい？\n{1A}そんじゃさあ{1A}つりかごに\n{1A}乗ったこと{1A}あんだろ？\n{1E}いいなあー\n{1A}おいらも{1A}山を越えて\n{1A}西の国の方へ{1A	Hey! You travel? So you've\nridden a basket lift? Nice. I\nwant to cross the mountains\nwest too.
+0X4FEB49	short_for_jp 0.34	{1E}ああ{1A}そうかい{1A}そうかい\n{1A}あんたあ{1A}ええ子に見えるが\n{1A}けっこう{1A}つ	You look a good kid.
+0X4FF391	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X50A6B8	page_breaks 4->3	{1E}おい{1B}{1A}＠Ｍよ\n{1A}ちょっと{1A}聞いてほしいことが\n{1A}あるんだ{1B}\n{1E}実は{1A}ぼくは…いえ{1A}私は\n{1A}あなたと同じ\n{1A}モンビット族の者です\n{1	Hey, @M. There's something I\nwant you to hear.\nActually, I... no, I am of the\nMonbit tribe, same as you.\n{
+0X50AE04	page_breaks 6->4	無念にも{1A}水の守り神の石像を\n{1A}邪王バーブに{1A}奪われたために\n{1A}水が汚れ{1A}死の海と化したのです\n{1E}しかも{1A}ポロッサの町の人びとは\n{1A}ブラガールという邪悪の者によって	Alas, Evil King Baab\ntook the water god's\nstatue, so the water\nis foul - a Sea of Death.\nWorse, the people
+0X5267C3	page_breaks 1->0	{1E}びっくりしちゃった{1B}\n{1A}岩みたいな人に{1A}アルマの村への\n{1A}道を{1A}聞かれちゃったの\n{1E}海底温泉に{1A}行きたいんですって\n{1A}ちょっと{1A}こわかったけど\n{1	Startled. Rock-like man\nasked way\nto Alma. Wants undersea hot\nspring.\nScary but seemed kind.
+0X527110	vars 1->0	{1E}よく{1A}このポロッサの町に{1A}来たね\n{1A}ほこらのじいちゃんが{1A}入れたの？\n{1A}てことは{1A}もしかして·81·	You came to Porossa! Shrine\nold man\nlet you in? Then that means...
+0X52763B	page_breaks 6->4	おかげで{1A}みな呪いもとけて\n{1A}元気にくらしております\n{1A}ありがとう{1A}ございました{1B}\n{1E}ずうずうしいのですが\n{1A}皆からの{1A}いや{1A}世界の民からの\n{1A}お願い	Thanks to you every\ncurse is lifted, and we\nlive in health now.\nI know it's rude, but\nI have a request fro
+0X527D45	vars 2->0	洗い物は{1A}なんでも{1A}·11··10·ゴールド\n{1A}お客はん{1B}{1A}なんぞ洗いまっか？\n{1A}	Wash anything - 11 - - 10\nGold.\nDo all customers wash?
+0X528B98	vars 1->0	{1E}かわいそうにね{1A}池のセイドンの子\n{1A}早くお母さんに{1A}会いたいだろうに\n{1A}川も海も{1A}汚れててはねえ·81·	Poor Seidon child in the\npond.\nHe must miss his mother.\nBut the rivers and sea are\ndirty...
+0X528CB9	page_breaks 1->0	悪いが{1A}長老さまのいいつけでな\n{1A}許可のない者は\n{1A}\n{1E}ひみつのぬけ道を\n{1A}おしえるわけには{1A}いかないのだ\n{1A}とくに{1A}よその者はな{1B}	Sorry, by the elder's\norder, I can't tell\noutsiders the secret\npass. Not to strangers.
+0X528E06	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X528EEC	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X5290A2	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X529877	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X529980	vars 2->0	鉄の兜（てつのかぶと）\n装備すると{1A}防御力が\n·11··12·ポイントあがる	Iron helmet (tetsu\nEquip it defense
+0X5299AA	vars 2->0	鉄の鎧（てつのよろい）\n装備すると{1A}防御力が\n·14··15·ポイントあがる	Iron armor (tetsu\nEquip it defense +14-15
+0X5299D4	vars 2->0	鉄の盾（てつのたて）\n装備すると{1A}防御力が\n·12··17·ポイントあがる	Iron shield (tetsu\nEquip it defense
+0X5299FD	vars 2->0	鋼鉄の盾（はがねのたて）\n装備すると{1A}防御力が\n·13··15·ポイントあがる	Steel shield (hagane\nEquip it defense
+0X52F7E6	vars 1->0	{1E}ですが{1A}このババから見れば\n{1A}まだまだ{1A}こどもなのですわ\n{1A}お願いです{1A}＠Ｍさま·81·	But to this old woman,\n{1A}you are all still children.\n{1A}Please,{1A}@M...
+0X52FC67	vars 1->0	{1E}なに{1B}{1A}あんたの友だちが\n{1A}プテラードに{1A}さらわれたって？\n{1A}そ{1A}そいつあ…気の毒だが·81·	What? Your friend was\ntaken by a Pterad? That\nis... truly a pity.
+0X52FCCE	page_breaks 2->0|questions 1->0|short_for_jp 0.11	あんた{1A}のんびり歩いてると\n{1A}あぶねえぞ{1B}\n{1A}なんだ{1A}知らねえのか？\n{1E}この村じゃ{1A}ここんとこ\n{1A}プテラードつう{1A}怪物が{1A}たびたび\n{1A}えさを探し	Walking slowdangerous
+0X538401	page_breaks 1->0	でもね{1A}時には{1A}ドラゴンでも\n{1A}守りきれなくてね{1A}そうなると\n{1A}みーんな全滅したんだってさ\n{1E}海って{1A}こわいんだねえ{1B}	But sometimes dragons\ncan't guard enough.\nThen all were wiped out.\nThe sea is scary.
+0X538B23	short_for_jp 0.22	{1E}＠Ｍどのは{1A}最後の希望の星\n{1A}邪悪の者に{1A}屈してはなりませぬ\n{1A}くじけず{1A}旅をお続けくだされ	@M, last hope..
+0X538E9A	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X538F80	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X539325	vars 2->0	鉄の弓（てつのゆみ）\n遠い敵に対して有効な{1A}飛び道具\n攻撃力が{1A}·13··16·ポイントあがる	Effective vs distant\nenemies. Attack +13-16
+0X53935E	vars 2->0	木のボーカン（ぼーがん）\n遠い敵に対して有効な{1A}飛び道具\n攻撃力が{1A}·15··10·ポイントあがる	Effective vs distant\nenemies. Attack +15-10
+0X5397F0	page_breaks 1->0	しっかり力を{1A}たくわえて\n{1A}きっちり装備を{1A}ととのえて\n{1A}それから考えなさいよ{1B}\n{1E}悪がしこい{1A}化け物がいるからね{1B}\n{1A}この辺の化け物は{1A}かわいいもんさ	Keep your strength up.\nEquip well, then think.\nEvil monsters are here,\nbut these are very mild.\nFew have s
+0X545555	short_for_jp 0.40	{1E}塔のどこぞに{1A}この牢のォギが\n{1A}おいてあるという{1A}話だ\n{1A}もしかしたら屋·8F·	say this cage somewhere
+0X545826	vars 1->0	{1E}神火のランプは{1A}吹雪から\n{1A}身を守ってくれるという\n{1A}大事な{1A}お宝なんさ{1A}けんど·81·	The Lamp of Sacred Fire\nprotects from blizzards.\nIt is a vital treasure.
+0X548A4E	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X5545AD	vars 1->0	{1E}よお{1B}{1A}あっしですよ\n{1A}オンアダで{1A}ござんすよ{1B}\n{1A}へへへ{1A}この前はどうも·81·	Yo! It's me, Onada.\nHeh heh, thanks for before...
+0X559981	vars 1->0	{1E}まいったな\n{1A}変な所に{1A}迷いこんじゃったよ\n{1A}\n{1E}この城の地下に\n{1A}山脈を越えて{1A}南へぬける\n{1A}トンネルが{1A}あると聞いたが…\n{1E}この地下の奥にある	Oh no, I'm lost.\n{1E}\nI heard a tunnel under\nthis castle leads south\nacross the mountains.\n{1E}\nThe smal
+0X55BD80	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X57CDFC	vars 1->0	⟨6F⟩ロゾぁ{1A}ぇロゾぁ{1B}ぇロゾぁ？ぇロゾ·12·ブゾ	Zozo zo zo[1B]zo?Zozo[12] buzz
+0X580798	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X58B456	page_breaks 1->0|short_for_jp 0.43	う{1A}うわーっ{1B}\n{1A}\n{1A}\n{1E}だ{1A}誰かーっ{1B}\n{1A}誰か{1A}助けてくれーっ{1B}{1B}\n{1A}	Uwaa!\nSomeone!\nSomeone help me!
+0X590336	page_breaks 1->0	これは\n{1A}私の作りました\n{1A}＠·11·です\n{1E}どうぞ\n{1A}お受取り下さい{1B}\n{1A}	This is\nmade by me\nIt's @[11]\nPlease\nPlease accept
+0X5913D8	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X5A56DF	vars 1->0	{1E}ギギ{1A}ゴシュジン{1A}モンビットサマ\n{1A}ジャアクノ{1A}ココロノモノニ\n{1A}マケテハ{1A}ナリマセヌ{1B}\n{1E}ギギー{1A}シーバハ{1A}コレォラモ\n{1A}セイチ⟨E5⟩	Gigi.{1A}Master Monbit,\n{1A}do not yield to those\n{1A}of evil heart.\n{1E}\nGigi.{1A}Sheeba too shall keep\n
+0X5A878E	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X5B3184	page_breaks 3->1	クピーッ{1B}\n{1A}＠·10·さん\n{1A}よく{1A}来ましたなあ\n{1E}あては{1A}ほれ{1B}\n{1A}この通り{1A}元気にやってますでぅ\n{1A}\n{1E}＠·10·さんも\n{1A}元気	@[10]\nNice to see you here\nHere's the answer\nI'm doing well just like this.\n@[10] too{1E}Please travel wel
+0X5B4B63	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X5C2138	vars 1->0	{1E}おまえさんだけが{1A}頼りだよ\n{1A}なっ{1B}{1A}頼むよ{1B}\n{1A}じゃあな…たたっ{1A}あいたたた·81·	You're all I can rely on.\nRight? Please.\nSee ya... ouch, ow ow ow...
+0X5C2285	page_breaks 5->3	おらだよ{1A}おら{1B}\n{1A}ほれ{1A}石男のロックだよ{1B}\n{1A}\n{1E}旅をしながらよ\n{1A}うめえ{1A}コケやら泥を\n{1A}もりもり{1A}喰って歩いてたもんで\n{1E}こーんな	I'm so tired\nIt's a stone man's rock.\nWhile traveling\nLots of moss and mud\nI was walking around eating{1E}
+0X5C23FE	vars 1->0	{1E}おらの{1A}固い体から\n{1A}とげを{1A}ひっこぬけるような\n{1A}薬をよ{1B}{1A}あっ{1A}あたたたた·81·	Medicine to pull the thorns\n{1A}from my hard body...\n{1A}Ow ow ow ow...
+0X5C242C	page_breaks 2->1	こうして{1A}話してても\n{1A}けっこう{1A}つらいんさ\n{1A}\n{1E}もし{1A}薬が{1A}手に入ったら\n{1A}また{1A}ここへ{1A}来てくれよ\n{1A}おら{1A}まってるでよ\n{1E}	Even if we talk like this\nIt's pretty tough\nIf medicine is available\nPlease come here again\nPlease wait{1E
+0X5C25E0	vars 1->0	{1E}この体じゃ\n{1A}町の人を\n{1A}おどろかしちまうしな、·81·	This body\n{1A}will scare\n{1A}the townsfolk...
+0X5C262F	vars 1->0	{1E}おらの{1A}固い体から\n{1A}とげを{1A}ひっこぬけるような\n{1A}薬をよ{1B}{1A}あっ{1A}あたたたた·81·	Medicine to pull the thorns\n{1A}from my hard body...\n{1A}Ow ow ow ow...
+0X5D47FA	page_breaks 5->1|short_for_jp 0.36	バフ{1A}バフー{1B}\n{1A}よくも{1A}おれ様の悪夢の呪術に\n{1A}びびらなかったもんだな{1B}\n{1E}人間どもに\n{1A}悪夢を見させたり\n{1A}夢を見せなくしたのは{1A}おれ様よ\n{1	The dragon egg sleeps deep\nin the shrine.\nOnly the Great Priest knows\nthe way.\nThe elder waits at the{1E}s
+0X5DA0C7	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X5E6D91	page_breaks 3->0|questions 1->0|short_for_jp 0.31	ありがとう{1A}ございました{1B}\n{1A}人々を代表して{1A}お礼いたします\n{1A}それにしても{1A}あなたは……\n{1E}そうか{1B}{1A}モンビット族の方ですね\n{1A}連れていられるのは{1	The Monbit tribe took the\ndragon egg.\nThe elder told us.\nGo to the shrine and take it\nback.
+0X5E6EB9	short_for_jp 0.32	お願いします{1B}{1A}さあ早く{1A}その…\n{1A}その台座に{1A}石像をっ{1B}{1B}\n{1A}大地に緑も復活するはずじゃっ{1B}	Beat Amerirand and Gheel
+0X5FFD97	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X610930	vars 1->0	{1E}そうですか{1B}{1A}あんた方\n{1A}ガクージさんに{1A}お会いなさったか\n{1A}よかったなあ{1A}無事でいらして·81·	I see! So you\nmet Gakuuji.\nGood that he's safe...
+0X61100E	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X631034	vars 1->0	{1E}私たち{1A}このままでは\n{1A}天に召されることも{1A}かなわないわ\n{1A}サトリメスが{1A}やられない限り·81·	At this rate, we\ncan't reach heaven.\nUnless Satorimesu falls...
+0X6310CC	vars 1->0	{1E}誰か{1A}サトリメスを\n{1A}倒しては{1A}くれないだろうか？\n{1A}でないと{1A}永久にオレたちは·81·	Beat Satorimesu\nfor us, won't you?\nOr we're stuck forever...
+0X631129	vars 1->0	{1E}こんなことなら\n{1A}友だちの言うことを\n{1A}聞いとくんだったよ{1A}あーあ·81·	Should've listened to my\nfriend.\nOh well...
+0X638EB8	short_for_jp 0.41	{1E}この町は{1A}最高よ{1B}\n{1A}人はみな{1A}とても親切だし\n{1A}品物は{1A}なんでも安いのよ	This town is the best!\n{
+0X639160	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X639223	vars 2->0	水晶のナイフ（すいしょうのないふ）\n装備すると{1A}攻撃力が\n·12··15·ポイントあがる	Crystal knife (suishou\nEquip it attack +12-15
+0X639253	vars 2->0	ブーメラン（ぶーめらん）\n装備すると{1A}遠・近の敵それぞれに\n対して{1A}攻撃力が·12··12·ポイントあがる	Boomerang (bu-me-ran)\nEquip it vs\nenemies. Attack +12-12
+0X63928F	vars 2->0	星のナイフ（ほしのないふ）\n装備すると{1A}攻撃力が\n·13··15·ポイントあがる	Star knife (hoshi\nEquip it attack +13-15
+0X6392BA	vars 2->0	鋼鉄の斧（はがねのおの）\n装備すると{1A}攻撃力が\n·14··15·ポイントあがる	Steel axe (hagane no\nEquip it attack +14-15
+0X63956F	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X639622	questions 1->0	{1E}何をみたいのかね？\n{1A}	What do you
+0X6399AB	questions 1->0|short_for_jp 0.29	{1E}どうです{1A}この町\n{1A}気に入ったんじゃ{1A}ありませんか？\n{1A}旅などやめて{1A}お住みなさいな	How about it, this
+0X639CF5	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X639DB8	vars 2->0	月のベール（つきのべーる）\n装備すると{1A}防御力が\n·12··10·ポイントあがる	Moon veil (tsuki\nEquip it defense +12-10
+0X639DE3	vars 2->0	翼のドレス（つばさのどれす）\n装備すると{1A}防御力が\n·13··17·ポイントあがる	Wing dress (tsubasa\nEquip it defense +13-17
+0X639E0F	vars 2->0	鉄仮面（てっかめん）\n装備すると{1A}防御力が\n·12··10·ポイントあがる	Iron mask (tetsu\nEquip it defense +12-10
+0X639E39	vars 2->0	星の盾（ほしのたて）\n装備すると{1A}防御力が\n·13··12·ポイントあがる	Star shield (hoshi\nEquip it defense
+0X63B9B5	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X643038	page_breaks 3->2	世にも珍しい{1A}真珠だギャ{1B}\n{1A}それがある島を{1A}知ってるギャでよ\n{1A}この島の南の小島に{1A}あるギャ{1B}\n{1E}それと{1A}オレの持ってる\n{1A}世界地図を{1A}おまえさ	A rare pearl.\nYou know the island it's on.\nGya, a small island south of\nhere.\nAnd I have it.{1E}Your world
+0X648AF3	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X67A67E	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X67EDD1	short_for_jp 0.39	{1E}おっ{1B}{1A}おお{1B}{1B}{1A}そなた\n	Oh! Oh! You..
+0X67F00B	page_breaks 6->3|vars 4->2	{1E}おお{1A}わしのかわいい姫が\n{1A}海から来た{1A}邪悪の者の呪いで\n{1A}ネコに{1A}されてしまったのじゃ\n{1E}呪いをとくには\n{1A}⟨D3⟩ラサガ真珠を{1A}·14·つ集めて\n{1	Oh, my dear princess\n{1A}was turned into a cat\n{1A}by a curse from the sea!{1E}Who would have the courage\n{
+0X67F33E	short_for_jp 0.36	{1E}まあ{1B}\n{1A}あなたが{1A}私を…{1B}\n	Well, you...
+0X67F37E	vars 1->0	{1E}ありがとう{1A}ございました\n{1A}心から{1A}感謝いたします\n{1A}それに·81·	Thanks.\nI thank you from my heart.\nAnd also...
+0X692F42	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X6A8963	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X6B6569	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X6C8204	vars 1->0	ロげぢロ{1A}しヅピヅ·14·	Beat Roge Shi[14]
+0X6C821C	vars 1->0	ロげぢロ{1A}ぅヅピヅ·14·	Roge Dupi[14]
+0X6C8234	vars 1->0	ロげぢロ{1A}くヅピヅ·14·	Lojelo kud
+0X6C824C	vars 1->0	ロげぢロ{1A}みヅピヅ·14·	Lojelo mid
+0X6C8264	vars 1->0	ロげぢロ{1A}ょヅピヅ·14·	Lojelo yod
+0X6C82AC	vars 1->0	ロげぢロ{1A}カヅピヅ·14·	Lojelo kad
+0X6C82F4	vars 1->0	ロげぢロ{1A}くヅピヅ·14·	Lojelo kud
+0X6C830C	vars 1->0	ロげぢロ{1A}でヅピヅ·14·	Lojelo ded
+0X6C8324	vars 1->0	ロげぢロ{1A}みヅピヅ·14·	Lojelo mid
+0X6C833C	vars 1->0	ロげぢロ{1A}カヅピヅ·14·	Lojelo kad
+0X6C8354	vars 1->0	ロげぢロ{1A}ツヅピヅ·14·	Lojelo tsu
+0X6C836C	vars 1->0	ロげぢロ{1A}ゼヅピヅ·14·	Lojelo zed
+0X6C83B4	vars 1->0	ロげぢロ{1A}たヅピヅ·14·	Lojelo tad
+0X6C83CC	vars 1->0	ロげぢロ{1A}イヅピヅ·14·	Lojelo idz
+0X6C83E4	vars 1->0	ロげぢロ{1A}鵡ピヅ·14·	Lojelo uzu
+0X6C83FC	vars 1->0	ロげぢロ{1A}楾ピヅ·14·	Lojelo tsu
+0X6C8414	vars 1->0	ロげぢロ{1A}ゼヅピヅ·14·	Lojelo zed
+0X6C842C	vars 1->0	ロげぢロ{1A}ンツピヅ·14·	Roge Ntsu[14]
+0X6C845C	vars 1->0	ロげぢロ{1A}たヅピヅ·14·	Lojelo tad
+0X6C8474	vars 1->0	ロげぢロ{1A}ぷヅピヅ·14·	Lojelo pud
+0X6C848C	vars 1->0	ロげぢロ{1A}楾ピヅ·14·	Lojelo tsu
+0X6D8DB0	vars 2->1|short_for_jp 0.42	＠·10·は\n念波を使った{1B}\n{1A}\n石板には\nバスチの残した\n文字が{1A}書いてあった\n＠·10·は\n石板を{1A}読んだ\n{1A}	@[10] used telepathy[1B]{1A}Tablet
+0X6FAAE3	page_breaks 3->2	うおっほん{1B}\n{1A}わしは{1A}こうみえても\n{1A}はかせじゃ{1A}ブンはかせじゃよ{1B}\n{1E}ちょいと{1A}いい薬をつくったんじゃ\n{1A}ないしょじゃが{1A}おしえたろかい{1B}\n	Ahem! Old as I look,\nI'm a scholar, a real\nscholar!\nI have brewed a fine\nmedicine. Want to hear{1E}a secre
+0X6FAD18	vars 1->0	なんと{1A}＠Ｄは\nフ·73·イヤードラゴンに{1A}成長した{1B}\n＠Ｄは{1A}火を吹いた{1B}	What? @D grew\n{1A}into a flying dragon[1B]\n@D breathed fire.
+0X70316C	vars 2->0	翼のドレス（つばさのどれす）\n装備すると{1A}防御力が\n·14··12·ポイントあがる	Equipping it raises\nyour defense
+0X703198	vars 2->0	鋼鉄の盾（はがねのたて）\n装備すると{1A}防御力が\n·13··15·ポイントあがる	Steel shield (hagane\nEquip it defense
+0X70328E	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X70CDC9	page_breaks 4->3	はい{1A}いらっしゃい{1A}旅の人{1B}\n{1A}おや？{1A}なんと{1A}あなたは…\n{1A}いやいや{1A}そのせつは{1A}どうも{1B}\n{1E}ほら{1A}あっしですよ{1B}{1A}荷車の…{1	Welcome, traveler.\nOh? How you...\nNo, I don't care about that.\nThere you go, the cart...\nThank you for pus
+0X70CF18	page_breaks 4->3	はい{1A}いらっしゃい{1A}旅の人{1B}\n{1A}しかし{1A}なんだね{1A}お客さん\n{1A}あっしも荷車ひいて{1A}旅したけど\n{1E}世の中{1A}つめたい人もいるもんだね\n{1A}荷車が{1A}	Welcome, traveler. I\nonce traveled with a cart\ntoo. Some people are so\ncold-hearted.\n{1E}\nMy cart got stu
+0X70D01F	vars 3->0	{1E}はいどうも{1B}{1A}·11··10··10·ゴールドね{1B}\n{1A}ゆっくり{1A}あたたまってってよ	Thank you! That's\n{1A}[11][10][10] gold.\n{1A}Relax and warm up!
+0X70D1E9	vars 3->0	{1E}はいどうも{1B}{1A}·11··10··10·ゴールドね{1B}\n{1A}ゆっくり{1A}あったまってください	Thanks! [11][10][10] gold.\nPlease relax and warm up!
+0X712F7A	vars 3->0	{1E}いやあ{1A}遠くから来たかいがあるね\n{1A}この温泉なら{1A}·11··10··10·ゴールドは\n{1A}安いよねえ{1B}{1A}だろ？あんさん	Wow, worth the trip!\nFor this hot spring,\n[11][10][10] gold is cheap!\nRight, friend?
+0X713018	vars 1->0	{1E}ふー{1A}ふー\n{1A}のぼせちゃったよー\n{1A}ふー{1A}ふー{1A}ふーっ·81·	Phew, phew. Too hot. Phew,\nphew, phew...
+0X71319B	page_breaks 6->4	お？{1A}おおおー{1B}{1A}おまえさんは？\n{1A}やっぱり{1A}おまえさんだね{1B}\n{1A}ほれ{1A}おらだ{1A}石男のロックだ{1B}\n{1E}旅先で{1A}海底温泉のこと聞いてね\n{1A}	Oh? Ooooh! It's you\nall right. It's me -\nRock, the stone man!\nOn my travels I heard\nof the undersea hot{1E
+0X731B00	page_breaks 2->1|short_for_jp 0.37	その海神のツノは{1A}必ず\n{1A}二子岩の間にて{1A}乙女の祈りと共に\n{1A}海へ投じるのですよ{1B}\n{1E}男の方では{1A}いけません{1B}\n{1A}女性の持つ{1A}やさしき乙女の祈りが\n{	between rocks\nOnly woman\nmaiden's prayer\ncalms waves\nPlease{1E}between
+0X7441C1	vars 1->0	{1E}やはり{1A}あのうわさの町は\n{1A}化け物のつくった{1A}幻だったんだな\n{1A}オレの友達も{1A}かわいそうに·81·	So that rumored town was\njust an illusion made by\nmonsters.\nMy friend, how sad...
+0X74B8BB	vars 1->0	{1E}かわいそうに…{1A}勇気ある人にでも\n{1A}助けてもらえりゃいいが\n{1A}どうしただろうな、{1A}あの男·81·	How sad... Hope a brave man\nhelps him.\nWhat happened to him...
+0X74BC82	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X74BF00	vars 2->0|short_for_jp 0.44	ると{1A}防御力が\n·12··10·ポイントあがる	your defense
+0X74BF15	vars 2->0	翼のドレス（つばさのどれす）\n装備すると{1A}防御力が\n·14··12·ポイントあがる	Equipping it raises\nyour defense
+0X74BF41	vars 2->0	鉄仮面（てっかめん）\n装備すると{1A}防御力が\n·12··10·ポイントあがる	Iron mask (tetsu\nEquip it defense +12-10
+0X74C1F1	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X74C2FA	vars 2->0	星のナイフ（ほしのないふ）\n装備すると{1A}攻撃力が\n·14··11·ポイントあがる	Equipping it raises\nyour attack
+0X74C325	vars 2->0	ブーメラン（ぶーめらん）\n装備すると{1A}遠・近の敵それぞれに\n対して{1A}攻撃力が·14··14·ポイントあがる	Boomerang (Buumeran)\nyour attack\nagainst far
+0X74C38D	vars 2->0	木のボーカン（きのぼーがん）\n遠い敵に対して有効な{1A}飛び道具\n攻撃力が{1A}·15··10·ポイントあがる	Raises your attack\nagainst distant foes.
+0X74CB06	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X74CBEC	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X756307	vars 1->0	{1E}あら{1A}よく来たわね旅の方\n{1A}この村は{1A}セリナの村といいます\n{1A}私·92·	Oh You've come\nSerina's village We
+0X75C320	vars 1->0	{1E}あたし{1A}とってもうれしい{1B}\n{1A}だって{1A}邪王ブールがやられて\n{1A}この国も{1A}あたたかくなって·81·	I'm so happy!\n{1A}Evil King Buul was beaten,\n{1A}so this land's warmer...
+0X75C6BC	questions 1->0	ねえ{1A}あなた{1A}旅をしてるのなら\n{1A}知ってるでしょ？{1A}あの伝説の島\n{1A}本当は{1A}化け物の島だったそうね{1B}	Heyif traveling know\nlegend\nactually\nmonster island
+0X75CD33	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X770F98	vars 1->0	{1E}もしかと思うておったがの…\n{1A}おまえ様の勇気ある行動やその姿は\n{1A}ひょっとして{1A}モンビットさま·81·	I thought it might be so...\n{1A}Your brave deeds and\nappearance\n{1A}are surely Monbit...
+0X77104C	vars 1->0	{1E}あたしゃ昔{1A}爺さんに聞いたっけよ\n{1A}なんでもよ{1A}ちょいとした氷山なら\n{1A}アイスボンバで{1A}ドォンじゃとよ\n{1E}そんでも{1A}アイスボンバつうのは\n{1A}今となっては{1	I heard from my grandpa\nlong ago\nthat a small iceberg can be\nsmashed with Ice Bomba.\nBut Ice Bomba, these 
+0X771C21	vars 1->0	{1E}いらっしゃい{1B}\n{1A}うちは·95·	Welcome\nWe are
+0X771E07	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X771F10	vars 2->0	水晶のナイフ（すいしょうのないふ）\n装備すると{1A}攻撃力が\n·13··10·ポイントあがる	Equipping it raises\nattack by 13
+0X771F40	vars 2->0	ブーメラン（ぶーめらん）\n装備すると{1A}遠・近の敵それぞれに\n対して{1A}攻撃力が·14··14·ポイントあがる	Boomerang (Buumeran)\nyour attack\nagainst far
+0X771F7C	vars 2->0	星のナイフ（ほしのないふ）\n装備すると{1A}攻撃力が\n·14··11·ポイントあがる	Equipping it raises\nyour attack
+0X772204	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X7722EA	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X77273B	vars 1->0	{1E}わしが{1A}旅先で聞いた話だが\n{1A}モンビットの大神官ならばこそ\n{1A}身につけられる{1A}品があるとか…\n{1E}先の戦いでは{1A}あまりに邪悪の者が\n{1A}疾風の如く攻めて来たもので\n	I heard on my travels:\nonly the Monbit Great Priest\ncan wear certain items...\n{1E}\nIn the last battle, evi
+0X77B330	vars 1->0	{1E}どこのどなたかしらねえ？\n{1A}邪王ブールを{1A}やっつけてくれた人\n{1A}筋肉モリモリの{1A}戦士かしらね·81·	Who are you?\nBeat evil King Buul?\nA muscle-bound warrior...?
+0X781F44	vars 4->0	{1E}妖星ギールは{1A}·13··10··10·年に·11·度\n{1A}この星に近づくのじゃがな\n{1A}今は{1A}遠ざかって行くところじ	Demon star Gheel nears this\nstar\n[11] times per [13][10][10] years.\nNow moving away.
+0X781F7C	vars 1->0	{1E}遠ざかるに連れ{1A}邪帝ギールの力も\n{1A}やがて{1A}弱まるはずなのじゃが\n{1A}それでも{1A}倒せる者はもうおらん\n{1E}悲しいことじゃ\n{1A}もう{1A}ヲシらの力では\n{1A}永遠	As we part, evil Emperor\nGheel's\npower should soon weaken,\nbut no one can beat him.\n{1E}\nHow sad.\nOur po
+0X782637	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X78268E	questions 1->0	{1E}ほかに\n{1A}買うものがあるかい？	Anything else you
+0X7828CD	vars 2->0	水晶のナイフ（すいしょうのないふ）\n装備すると{1A}攻撃力が\n·13··10·ポイントあがる	Equipping it raises\nattack by 13
+0X7828FD	vars 2->0	ブーメラン（ぶーめらん）\n装備すると{1A}遠・近の敵それぞれに\n対して{1A}攻撃力が·14··14·ポイントあがる	Boomerang (Buumeran)\nyour attack\nagainst far
+0X782BF4	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X782D28	vars 2->0	星の髪飾り（ほしのかみかざり）\n装備すると{1A}防御力が\n·12··10·ポイントあがる	Equipping it raises\ndefense by 12
+0X782D57	vars 2->0	星の盾（ほしのたて）\n装備すると{1A}防御力が\n·13··17·ポイントあがる	Equipping it raises\ndefense by 13
+0X782D80	vars 2->0	鋼鉄の鎧（はがねのよろい）\n装備すると{1A}防御力が\n·16··10·ポイントあがる	Equipping it raises\ndefense by 16
+0X78337A	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X783460	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X78D71A	vars 1->0	ぢ·12·うロケはチ{1A}？け	Ji[12]u Ro?{1A}Ke
+0X793F08	vars 1->0	{1E}ゴホ{1A}ゴホッ{1A}ゴホン\n{1A}あ{1A}失礼しましたですじゃ\n{1A}ちと{1A}風邪をひきましての{1A}ゴホ\n{1E}前は{1A}こんなに寒いことは\n{1A}ありませんでしたんじゃがの\n	Cough, cough, cough.\nOh, excuse me.\nI caught a slight cold,\ncough.\nBefore, it was never this{1E}cold,\nbut
+0X794212	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X7944A5	vars 2->0	星の盾（ほしのたて）\n装備すると{1A}防御力が\n·13··17·ポイントあがる	Equipping it raises\ndefense by 13
+0X7944CE	vars 2->0	鉄仮面（てっかめん）\n装備すると{1A}防御力が\n·12··10·ポイントあがる	Iron mask (tetsu\nEquip it defense +12-10
+0X794843	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X794C64	short_for_jp 0.41	{1E}東にある大陸は{1A}オースランドじゃ\n{1A}南へ下ると{1A}大きな湾があってな\n{1A}そこの島ではな……オッホン	continent to east Amerirand
+0X7A0643	vars 1->0	{1E}ハッ{1B}{1A}ど{1A}どうなったんじゃ？\n{1A}体が動かず{1A}頭がボーッとしてたが\n{1A}何がなんだか……お{1B}{1A}なんと·81·	Hah! What happened? Body\nwouldn't\nmove, head blank, know\nnothing...
+0X7A7446	vars 1->0	{1E}へへ{1A}うちの子も帰ってきました\n{1A}この前は{1A}ひどい事言っちまって\n{1A}お恥かしいですや…すんませんね·81·	Heh, my child came home too.\nI said awful things before.\nHow embarrassing... sorry...
+0X7A7AED	vars 1->0	{1E}心配だわ{1A}うちの子ときたら\n{1A}止めるのもきかずに\n{1A}また{1A}外へ遊びに出てしまって·81·	I'm worried. My child\nignored me and went\nout to play again...
+0X7A7D86	vars 1->0	{1E}困った{1B}{1A}あーどうしよう…\n{1A}うちの子が{1A}いなくなってしまった\n{1A}いったい{1A}どこへ消えたのやら·81·	Trouble! Ah, what now...\nMy child is gone.\nWhere did they vanish...
+0X7A8262	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X7A84DC	vars 1->0	{1E}あたりに{1A}人影は無いのにだぜ{1B}\n{1A}なんだか怖くなってさ\n{1A}·92·	There's no onearound\nI'm scared
+0X7A8BDF	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X7A8CE8	vars 2->0	星のナイフ（ほしのないふ）\n装備すると{1A}攻撃力が\n·14··11·ポイントあがる	Equipping it raises\nyour attack
+0X7A8D13	vars 2->0	ブーメラン（ぶーめらん）\n装備すると{1A}遠・近の敵それぞれに\n対して{1A}攻撃力が·14··14·ポイントあがる	Boomerang (Buumeran)\nyour attack\nagainst far
+0X7B8B5C	vars 2->0	ロゾゲ{1A}ゾ·14·夢·16·ギダ	Rozo zo[14]dream[16]
+0X7B8E9E	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X7B9CDA	vars 2->0	こんにちは{1B}\n{1A}望遠鏡を{1A}のぞきに来たのね\n{1A}料金は{1A}·11··10·ゴールドよ{1B}\n{1E}今なら{1A}大空に浮かぶ\n{1A}浮遊大陸が{1A}見れるわよ{1B}\n{1A}	Hello.\nCame to look through\nthe telescope?\nFee: 11 10 gold.{1E}Now you can see the floating\ncontinent in t
+0X7B9D73	vars 1->0	{1E}あら{1A}お仲間が前に立ってたのね\n{1A}もう·11·度{1A}ごらんになります？\n	Oh, your companion stood in\nfront.\nLook again?
+0X7B9EC6	vars 3->1	{1E}旅先で{1A}邪悪の者が\n{1A}シーアランドの西側の北にある\n{1A}·13·軒家へ{1A}行くのを見たぞ\n{1E}それも{1A}·11·人の男を連れてな\n{1A}ガクージさんに{1A}似ていたが\n{	On travels, saw evil ones go\nto\nhouse north of west\nSealand.{1E}They had @[11] men. Looked like\nGakuji. So
+0X7B9F31	vars 1->0	{1E}あんたも{1A}聞いたことはないかな？\n{1A}どこぞに{1A}ユートピアの島があると\n{1A}ヲシは{1A}クサイと見とるんじゃが·81·	Heard this too?\nUtopia's isle lies somewhere.\nI call it fishy...
+0X7B9F6B	vars 3->0	{1E}ぼく{1A}知ってるよ{1B}\n{1A}邪悪の星{1A}妖星ギールって\n{1A}·13··10··10·年に一度{1A}やって来るっ	I know!\nThe evil star, demon star\nGheel,\ncomes once every [13][10][10]\nyears.
+0X7C44FB	vars 1->0	{1E}おいら·11·人じゃ{1A}どうもなんねえよ\n{1A}にしても…{1A}あんたら\n{1A}よくここまで{1A}来なすったね	One person cannot do a\nthing.\nStill... you all\nmade it all the way here.
+0X7CA5C5	page_breaks 4->3	まあ{1A}私の探していたドレスを…\n{1A}うれしいー{1B}\n{1A}早く見せて{1A}くださいなっ{1B}\n{1E}んまあっ{1B}{1A}失礼ねっ{1B}{1B}\n{1A}私のお母さんの形見は\n{1A}	You got the dress I sought...\nI'm so happy.\nShow me soon.\nHmm, rude.\nMy mom's memento.{1E}Not this dirty d
+0X7CAFBD	page_breaks 2->1	{1E}氷のテントを{1A}知っとるかね？\n{1A}大地の聖霊の気が{1A}固まって\n{1A}できあがった{1A}テントじゃそうだ\n{1E}雪の上で{1A}難儀しとる者には\n{1A}宿代わりになってくれるという\	Know the ice tent? They say\nit forms from\nthe earth spirit's power. It\nshelters\n{1E}\ntravelers in need on
+0X7CB1B9	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X7D75FD	page_breaks 1->0	えれえこったよお{1B}\n{1A}いったい{1A}何がどーしたってんだ？\n{1A}\n{1E}む{1A}村が…{1A}海へ流されちまった{1B}\n{1A}どーしたらええんだよぇー	I was so excited.\nWhat the hell is wrong?\nA village...was washed away\nto sea.\nWhat can I do?
+0X7D7831	short_for_jp 0.37	{1E}きゃー{1B}{1A}きゃー{1B}\n{1A}\n	Kyaa! Kyaa!
+0X7D7A79	page_breaks 1->0	たいへんだ{1B}\n{1A}あの{1A}村を漂流させた野郎が\n{1A}逃げちまいやがった{1B}\n{1E}あんたら{1A}まさか…{1B}\n{1A}いや{1A}ごめんよ\n{1A}うたぐったりして	Big deal. Bastard who set\nvillage\nadrift, I ran! Never\nexpected...\nSorry. So tired.
+0X7D7CAC	vars 1->0	{1E}怪しい男が\n{1A}村に{1A}入りこんだらしいんだ\n{1A}何か{1A}おこらなければいいんだが·81·	A strange man seems to have\nentered village. Hope\nnothing happens...
+0X7E11BB	page_breaks 2->1	ほーら{1A}やっぱり\n{1A}ぼくの{1A}言った通り\n{1A}セイドンが{1A}助けてくれたろ{1B}\n{1E}ね{1A}あっちに見える\n{1A}氷の城に{1A}行くのかい？\n{1A}だったら…\n{1E}	See? Seidon helped us{1A} as I\nsaid.\n{1E}\nGoing to that ice\ncastle?{1A}Be careful, I sense{1A} a\ntrap.
+0X7E1245	vars 1->0	{1E}ぼくたち\n{1A}どうなっちゃうんだろう？\n{1A}でもね·81·	What will become of us?\n{1A}But still...
+0X7E13DE	page_breaks 1->0|vars 1->0	{1E}ぼくの予感は\n{1A}よく{1A}当るんだよ{1B}\n{1A}最近…\n{1E}何か{1A}村に\n{1A}よくないことが\n{1A}おこる{1A}気がするんだ·81·	My hunches often come true.\nLately... I feel something bad\nwill happen\nin the village...
+0X7E14C8	page_breaks 2->1	{1E}はたして\n{1A}オースランドの人々は\n{1A}どうしてますかのう…\n{1E}邪帝ギールの居城は\n{1A}オースランドに{1A}あるのだとか…\n{1A}\n{1E}オースランドの人々は\n{1A}わしら	How are Oosland's people\ndoing...? Gheel's castle\nis in Oosland.\n{1E}\nOosland's people must\nbe suffering 
+0X7E1537	vars 3->0	{1E}邪帝ギールは\n{1A}モンビットの{1A}·15·つの印を\n{1A}·15·人の邪王に{1A}分け与えたとか·81·	Emperor Gheel gave the [15]\nseals\nof the Monbit tribe\nto [15] evil kings...
+0X7E15C1	vars 1->0	{1E}ああ{1A}なんということじゃ\n{1A}世界は{1A}このまま\n{1A}ギールに{1A}征服されるのかのう·81·	Oh, what is this...\nWill the world be conquered\nby Gheel like\nthis...
+0X7E1762	page_breaks 1->0	やっぱり\n{1A}心配していた通りだわ\n{1A}こんなことに{1A}なるなんて…\n{1E}お婆ちゃんが\n{1A}いてくれなかったら\n{1A}とても{1A}怖くていられなかったわ{1B}	As I feared,\nit has come to this..\nIf Grandma weren't here,\nI'd be too scared to bear it.
+0X7E17E0	page_breaks 4->3	{1E}お婆ちゃんを\n{1A}助けていただいた上\n{1A}送っていただき{1A}すいません\n{1E}ところで{1A}この村も\n{1A}最近{1A}変なことが\n{1A}あるんですの…\n{1E}やけに{1A}地震	Thanks for saving Grandma\nand\nbringing her here. By the\nway,\n{1E}\nodd things have happened\nhere lately.\
+0X7E1898	page_breaks 2->0	{1E}これは{1A}これは\n{1A}よくぞ{1A}たずねてくだしゃった\n{1A}\n{1E}あちしは{1A}これ{1A}この通り\n{1A}孫娘と{1A}仲良く\n{1A}くらしておりますぞい\n{1E}邪悪の軍団	Well, well, thanks for coming.\nAs you see, I live happily\nwith my granddaughter.
+0X7E1904	page_breaks 1->0	{1E}うーん\n{1A}あんたたちゃ…{1A}もしや？\n{1A}いや{1A}たずねんでおきましょう\n{1E}この上は{1A}ただ{1A}ただ\n{1A}旅の無事を{1A}祈ってますわい\n	Hmm. You folks... could you\nbe?\nNo, I won't ask.\nI'll just pray for your safe\njourney.
+0X7E194A	page_breaks 1->0	{1E}おや{1A}あんた方\n{1A}無事だったかい？\n{1A}あれま…\n{1E}頭に{1A}タンコブつくっちまって\n{1A}大丈夫かいの？\n{1A}気をつけなされや…うひゃひゃ	Oh, you folks made it safely?\nMy, you've got a bump on your\nhead!\nAre you all right? Take\ncare... uhihi!
+0X7E19C2	page_breaks 1->0	うひゃひゃ{1B}\n{1A}助かったぞい\n{1A}ありがとうよ{1B}\n{1E}会いたかった\n{1A}孫娘に会えて\n{1A}あちしは{1A}とてもうれしいぞい{1B}	Uhyahhya! You saved me,\nthanks!\nMy grand-daughter\nat last! So happy!
+0X7E1B8A	vars 1->0	{1E}し{1A}信じられないわ{1B}\n{1A}セイドンが\n{1A}村を{1A}助けてくれたなんて·81·	I can't believe it!\n{1A}Seidon\n{1A}saved the village...
+0X7E1CFF	page_breaks 2->1	きゃーっ{1B}\n{1A}村が{1A}ぶつかった{1A}あの島は…\n{1A}\n{1E}セイドンの島じゃないの{1B}\n{1A}\n{1A}\n{1E}わ{1A}私たちみんな\n{1A}セイドンに\n{1A}食べら	That island the village hit...\nIsn't it Seidon's island?\nWow, all of us\nto Seidon\n{1E}\nI'll be eaten
+0X7E1D4E	page_breaks 2->1	{1E}この村から\n{1A}ずっと東の沖には\n{1A}セイドンの島が{1A}あります\n{1E}その島には{1A}昔から\n{1A}セイドンという\n{1A}怪物が{1A}住んでるそうなのよ\n{1E}なんでも\n{	East of this village, out at\nsea, lies\nSeidon's island. They say a\nmonster called\n{1E}\nSeidon has lived t
+0X7E1E93	page_breaks 1->0|vars 1->0	{1E}わー{1B}{1A}びっくりよ{1B}\n{1A}\n{1A}\n{1E}あの{1A}セイドンが\n{1A}村を{1A}助けてくれたなんて·81·	Wow! I'm surprised!\nThat Seidon saved the\nvillage...
+0X7E1ED0	page_breaks 1->0	セイドンの島に\n{1A}村が{1A}ぶつかっちゃったわー\n{1A}\n{1E}みんな\n{1A}あの{1A}セイドンに\n{1A}食べられ{1A}ちゃうよー{1B}{1A}わーん{1B}	On Seidon's island\nThe village collided\nEveryone\nThat Seidon\nWill eat us! Waaah!
+0X7E1FF2	page_breaks 2->1	{1E}ウホホン\n{1A}わしゃ{1A}村長じゃ\n{1A}\n{1E}あなたでしたか\n{1A}おなつかしい{1A}ですのう\n{1A}元気でしたかいの\n{1E}おかげで{1A}村は{1A}その後\n{1A}何事も	Ahem. I'm the village elder.\nIt's you! How nostalgic. Were\nyou well?\nThanks to you, the village\nhas since 
+0X7E2054	page_breaks 4->2	{1E}ウホホン\n{1A}わしゃ{1A}村長じゃ\n{1A}\n{1E}あなたが{1A}いらしたおかげで\n{1A}村が{1A}救われましたじゃ\n{1A}ありがとう{1A}ございました\n{1E}それはそうと\n{1	Ahem. I'm the elder.\nYou saved the village.\nThanks.\n{1E}\nBad: Onaada fled.\nHe looked shady.\nIf more trou
+0X7E210F	page_breaks 4->3	{1E}わしゃ{1A}村長じゃ\n{1A}\n{1A}\n{1E}怪しい男を{1A}捕まえてな\n{1A}地下の牢に{1A}閉じ込めているんじゃ\n{1A}\n{1E}どうも{1A}あの男が\n{1A}村を{1A}漂流さ	I'm the elder.\n{1E}\nWe caught the shady man and\njailed him underground. He\nseems\nto have made the village
+0X7E21BC	page_breaks 1->0	{1E}わしゃ{1A}村長じゃよ\n{1A}ウホホン{1B}\n{1A}\n{1E}なんじゃか{1A}怪しげな者が\n{1A}ウロついてるらしくてのう\n{1A}わしゃ{1A}心配じゃ	I'm the village elder. Ahem!\nSome suspicious fellow\nseems to be\nwandering about. I'm\nworried.
+0X7E27B1	vars 1->0	{1E}さ{1A}ひとつ{1A}たのみますぜ\n{1A}さっさと{1A}開けてやってくださいよ\n{1A}へへへっ{1A}うれしいねぅ·81·	One favor.\nHurry and open it.\nHeh heh, I'm so happy...
+0X7E2932	page_breaks 4->2	えへへへへっ{1B}\n{1A}助かりましたぜ\n{1A}\n{1E}おっと{1A}いけねえ\n{1A}お礼は{1A}ドーラの実だったっけ？\n{1A}\n{1E}悪い{1B}{1A}ごめんなせぅ{1B}\n{1A}まち	Hehehehehe\nThanks for your help\nDon't take it easy\nGot a dora fruit as thanks?\nI'm sorry.{1E}I made a mist
+0X7E3490	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X7E35D9	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X7E3636	page_breaks 2->1	{1E}おや{1A}おや\n{1A}また{1A}お目にかかりましたな\n{1A}\n{1E}えらいことですな\n{1A}まだ{1A}旅をつづけられてるとは\n{1A}\n{1E}私など\n{1A}外へ出るのも{1A}恐く	Oh my, oh my.\nWe meet again.\nWhat a thing.\nStill on your journey.\nI myself feared{1E}to go out and quit tr
+0X7E36A4	page_breaks 1->0	村の外に{1A}見えるのは…\n{1A}ありゃ{1A}邪王ブールの\n{1A}氷の城じゃ{1A}ないか{1B}？\n{1E}な{1A}なんてことだ\n{1A}助かったと{1A}思ったら…	Outside the village...\nThat's Evil King Boole's\nice castle, right?\nOh no!\nWe thought we were safe...
+0X7E38DB	page_breaks 4->3	{1E}邪帝ギールは\n{1A}アメリランドに\n{1A}邪王ブールを{1A}送りこんだようだ\n{1E}邪王ブールは\n{1A}ものすごい{1A}吹雪を\n{1A}おこす力が{1A}あるそうだぜ\n{1E}並の装備じゃ	Gheel seems to have sent\nEvil King Bool to\nAmerirand{1E}Bool can cause terrible\nblizzards{1E}Normal gear ca
+0X7E3D97	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X7E3EEA	vars 2->0	鋼鉄の鎧（はがねのよろい）\n装備すると{1A}防御力が\n·16··10·ポイントあがる	Equipping it raises\ndefense by 16
+0X7E3F17	vars 2->0	三日月の盾（みかづきのたて）\n装備すると{1A}防御力が\n·14··15·ポイントあがる	Equipping it raises\ndefense by 14
+0X7E3F46	vars 2->0	正義の盾（せいぎのたて）\n装備すると{1A}防御力が\n·14··15·ポイントあがる	Equipping it raises\ndefense by 14
+0X7F120C	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X7F1B9C	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X7F1C82	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X7FC07C	page_breaks 1->0	{1E}ね{1B}{1A}ね{1B}\n{1A}町の近くに\n{1A}曲芸団が{1A}来たんだって{1B}\n{1E}行ってみたかい？\n{1A}\n	Hey. Hey.\nA circus came\nnear the town.\nDid you go see it?
+0X7FC0AD	page_breaks 1->0|vars 1->0	{1E}あれー？\n{1A}おかしいなあ…\n{1A}\n{1E}町には\n{1A}もっと{1A}たくさんの人が\n{1A}住んでた{1A}はずなのになあ·81·	Huh?\nThat's strange...\nThere should be\nmany more people\nliving in the town...
+0X7FC173	page_breaks 1->0	私たち\n{1A}氷に{1A}閉じ込められていたなんて\n{1A}とても{1A}信じられないわ{1B}\n{1E}それにしても\n{1A}なんだか\n{1A}町のようすが{1A}さびしいわねえ	Trapped in ice\nI can't believe it.\nEven so,\nSomehow\nThe town looks lonely.
+0X7FC230	short_for_jp 0.41	{1E}あなたにも{1A}見せたい夢でしたよ\n{1A}うーん{1A}…気持ちよく\n{1A}眠れるという{1A}もんです	It dream I wanted to show
+0X7FC392	page_breaks 2->1	まあ{1A}聞いてくださいよ\n{1A}\n{1A}\n{1E}ここんとこ{1A}悪夢にうなされ通しで\n{1A}全然{1A}眠れないんですよ\n{1A}\n{1E}もう{1A}恐くて{1A}恐くて…\n{1A}ほら{1	Please listen.\nLately nightmares\nI can't sleep at all\nI'm scared, scared...\nLook{1E}Your eyes are bright r
+0X7FC454	page_breaks 1->0	{1E}ひどい目に会ったなー\n{1A}\n{1A}\n{1E}おら{1A}こんりんざい\n{1A}ツボの中になんか\n{1A}入りたか{1A}ねーだ	What a terrible time.\nI never ever\nwant to get\ninside a pot again.
+0X7FC4D5	page_breaks 3->2	強いんだなあー{1A}おねえちゃん{1B}\n{1A}それに{1A}とっても美人だし…\n{1A}ね{1B}{1A}ホッペに{1A}チューしてぅ\n王女＠Ｑは\n男の子の{1A}ホッペタに\nチューして{1A}あげた{1	Strong, sis.\nAnd so beautiful...\nChew to Hoppe\nPrincess @Q\nOn the boy's cheek{1E}I gave a chew\nYay yay ya
+0X7FC682	page_breaks 1->0	これからは\n{1A}自分らの町は\n{1A}自分で{1A}守らんとな{1B}\n{1E}な{1B}\n{1A}あんたも{1A}そう思うだろ{1B}\n{1A}	From now on\ntheir town\nI must protect myself\nNa\nYou think so too
+0X7FC6B8	page_breaks 1->0	邪悪の者らめ\n{1A}今度入って{1A}来やがったら\n{1A}ぶった切って{1A}やるぜ{1B}\n{1E}町の守りは\n{1A}この{1A}戦士アーベに\n{1A}おまかせだぜ{1B}	Evil one.\nNext time you come,\nI'll cut you up.\nThe town's defense\nIs up to warrior Abe.
+0X7FC702	short_for_jp 0.36	んもーぇ{1B}\n{1A}んもーぇ{1B}\n{1A}	Hmm!\nHmm!
+0X807619	page_breaks 1->0	{1E}おいら{1A}もう\n{1A}ツボを{1A}見るのもやだよ\n{1A}\n{1E}あんな中に\n{1A}とじ込められてたなんて\n{1A}思い出したくも{1A}ないや	I hate even seeing\na pot now.\nI don't want to recall\nbeing shut in there!
+0X807747	page_breaks 1->0	{1E}ずっと{1A}南方の岬には\n{1A}昔から{1A}ぶきみな洞くつがあるのよ\n{1A}\n{1E}邪悪の者が{1A}潜むには\n{1A}おあつらえ向きの{1A}洞くつだわ\n{1A}おお恐い{1A}恐い	A creepy cave has long\nbeen at the southern cape.\nA perfect cave for\nevil ones to hide.\nOh, so scary, scar
+0X807861	page_breaks 1->0|vars 1->0	{1E}まーったく\n{1A}うちの{1A}じいさまときたらよ\n{1A}\n{1E}帰ったと思うたら\n{1A}もう{1A}レース場へ行きおってからに\n{1A}まったく{1A}ブツブツブツ·81·	Honestly, grandpa's\nat it again.\nI think he's home,\nthen he's at the track.\nMutter, mutter...
+0X8078A8	page_breaks 2->0|vars 1->0	{1E}やれやれ\n{1A}こんな{1A}年寄りまでも\n{1A}氷に{1A}とじ込めるとは\n{1E}邪帝ギールは\n{1A}ほんとに\n{1A}血も涙も{1A}ない奴じゃわい\n{1E}それにしても\n{1A}うちの	Good grief.\nI got frozen too.\nGheel's heartless,\ntearless brute.\nWhere'd grandpa go?...
+0X807B79	vars 1->0	{1E}邪悪の者が\n{1A}うろうろしているような所に\n{1A}·11·人で{1A}大丈夫なのかね	Safe alone where evil ones\nwander?
+0X807CC2	page_breaks 4->2	おどろいたぞい{1B}\n{1A}もう{1A}ドラゴンは\n{1A}この世に{1A}おらんと思っとった{1B}\n{1E}しかも{1A}そこまで\n{1A}育てて{1A}いなさるとは…\n{1A}\n{1E}なんと{1A	Surprised.\nNo more dragons\nI thought none existed here\nAnd that's all\nYou haven't raised me...{1E}It's Mon
+0X807E9C	page_breaks 5->3	とっても{1A}ふしぎな夢を見たのよ\n{1A}あの{1A}伝説の\n{1A}モンビット族の人が{1A}出てきたの\n{1E}それでね\n{1A}いつも{1A}夢に出てきた\n{1A}花園の{1A}化け物をね\n{1E}	Such a strange dream.\nThat legendary\nMonbit tribe member\nappeared.\nThat's it{1E}always in my dreams\nThe m
+0X807F7F	page_breaks 3->2	なんだか\n{1A}とっても{1A}信じられないわ\n{1A}でもね…\n{1E}いつも{1A}変な夢ばかり見るのよ{1B}\n{1A}\n{1A}\n{1E}花園に{1A}化け物がいてね\n{1A}私を{1A}とって喰	Somehow\nI can't believe it.\nBut...\nI always have weird dreams\nA monster in the flower{1E}garden\nTake me a
+0X8086D8	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X808A71	vars 2->0	三日月の盾（みかづきのたて）\n装備すると{1A}防御力が\n·14··15·ポイントあがる	Equipping it raises\ndefense by 14
+0X808AA0	vars 2->0	きぬのローブ（きぬのろーぶ）\n装備すると{1A}防御力が\n·15··15·ポイントあがる	Equipping it raises\ndefense by 15
+0X808ACB	vars 2->0	正義の盾（せいぎのたて）\n装備すると{1A}防御力が\n·14··15·ポイントあがる	Equipping it raises\ndefense by 14
+0X808AF7	vars 2->0	鋼鉄の鎧（はがねのよろい）\n装備すると{1A}防御力が\n·16··10·ポイントあがる	Equipping it raises\ndefense by 16
+0X809206	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X8092EC	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X809512	vars 7->0	{1E}貴重品だからな…\n{1A}よし{1A}·11··10··10··10··10··10··10·ゴールドで\n{1A}売ってあげよう	It is precious...\nAll right, I will sell it\nfor [11][10][10][10][10][10][10] gold.
+0X80953C	page_breaks 1->0	うそです{1B}\n{1A}\n{1A}\n{1E}今まで売れた{1A}感謝をこめて\n{1A}あなたに{1A}あげちゃいましょう{1B}\n{1A}	That's a lie.\nThanks for all sales so far\nI'll give it to you
+0X809C39	page_breaks 7->4	わしは\n{1A}ロールックの町の\n{1A}町長ですじゃ\n{1E}氷の封印は{1A}とかれましたものの\n{1A}消えた人間が{1A}何人もおってのう\n{1A}ふしぎな{1A}ことですじゃ\n{1E}ある者の{1A	I am the mayor of\nRolook town.\nThe ice seal is broken,\nbut many people vanished.\nA strange business.{1E}So
+0X809D74	vars 1->0	{1E}えっ{1B}？{1A}なんですと{1B}{1B}\n{1A}あなたが{1A}お持ちのツボに\n{1A}消えた{1A}町の人々が·81·	Eh? What? The vanished\ntownspeople are in the pot\nyou carry...
+0X809E14	page_breaks 4->2	昔語りに{1A}聞いたことがあります\n{1A}確か…\n{1A}\n{1E}ツボに{1A}捕われた者は\n{1A}聞き覚えのある声で{1A}呼ばれた時\n{1A}ツボより{1A}出てこれるのだとか…\n{1E}町のもの	I once heard in an old tale.\nI'm sure...\nThose caught in the pot\nWhen called by a familiar\nvoice{1E}It's s
+0X80AD1C	page_breaks 3->1	はあー{1A}困りました\n{1A}どうして{1A}よいのやら…\n{1A}\n{1E}私は{1A}オースランドの者ですが\n{1A}用意してきた\n{1A}旅の{1A}お金を…うう\n{1E}オンアダという男に\n{1	Ah, I'm in trouble.\nWhat should I do...\nI'm from Ausland.\nI saved trip money...ugh.\nA man named Onada{1E}s
+0X80ADB5	vars 4->0	{1E}できれば{1A}·11··10··10··10·ゴールドで\n{1A}買っては{1A}もらえませんか？\n	If you can, would you buy\nit for [11][10][10][10] gold?
+0X80AE93	page_breaks 1->0	で{1A}でも{1A}あなた\n{1A}それ以上{1A}物は{1A}持てんでしょう{1B}\n{1A}\n{1E}しょうが{1A}ないですよね\n{1A}はいと{1A}言ってくださった\n{1A}お気持ちだけで{1A}う	but you\ncan't have more than that.\nIt can't be helped, right?\nYou said yes.\nI'm glad you like it.
+0X80AEE3	page_breaks 1->0	{1E}あの…気持は\n{1A}うれしいのですが\n{1A}お金が{1A}足りないようですよ…\n{1E}あなたも\n{1A}本当は{1A}苦労なさってんですね\n{1A}お互いに{1A}がんばりましょう	Um... I'm glad,\nbut you lack money...\nYou too\nare struggling.\nLet's both try hard!
+0X80AF36	page_breaks 1->0|vars 1->0	{1E}そうですか…{1A}ううう…うっ\n{1A}世間の風は{1A}きびしいですなあ\n{1A}いいんです{1A}いいんですとも\n{1E}他人様の{1A}親切に\n{1A}すがろうとした{1A}この自分が\n{1A}	I see... ugh.\nThe world is harsh.\nFine, fine.\nI was weak to lean\non another's kindness.
+0X80E60F	page_breaks 2->1	{1E}あれま{1B}\n{1A}こんな{1A}雪の中をよく…\n{1A}\n{1E}この村は\n{1A}エルパの村と{1A}いいますのよ\n{1A}\n{1E}私たちは\n{1A}ノス族という\n{1A}種族の者です	My, my!\nTo come through this snow...\nThis village\nis called Elpa Village.\nWe are{1E}of the race called the
+0X80E65C	page_breaks 1->0|questions 1->0	{1E}ロールックの町が\n{1A}復興したんだって{1B}？\n{1A}\n{1E}すると{1A}昔のように\n{1A}レース場も{1A}やってるのかなあ…\n{1A}にぎやかだろう	They say Rallock town\nwas rebuilt!\nMaybe the racetrack\nruns as before...\nIt must be lively.
+0X80E6A0	vars 1->0	{1E}ひゃあ{1A}恐しい目に会ったよ{1B}\n{1A}\n{1A}\n{1E}西の方に行ってみたら\n{1A}洞くつが{1A}あったもんでさ\n{1A}のぞいてみたんだよ\n{1E}そしたら{1A}いきなり\n{1	Yikes! I had\na real scare.\n{1E}\nI went out west\nand found a cave,\nso I looked in.\n{1E}\nThen all at once
+0X80E781	page_breaks 1->0	あの{1A}変なバクの化け物が\n{1A}出てこなくなったんだよ{1B}\n{1A}\n{1E}だから{1A}眠るのが楽しくて…\n{1A}さあ{1A}今日は\n{1A}お菓子の夢を{1A}見ようかなあ	That weird tapir monster\nstopped appearing.\nSo I love sleeping...\nToday\nI'll dream of sweets.
+0X80E7E7	page_breaks 2->1	いつも{1A}いつも\n{1A}こわい夢ばっかり\n{1A}見るんだよぇ\n{1E}バクみたいな{1A}お化けが出てきて\n{1A}ぼくたちを{1A}喰っちゃうんだよぇ\n{1A}\n{1E}うえーん{1B}\n{1A}	Always, always\nfull of scary dreams.\nLook!\nA tapir-like ghost appeared.\nIt'll eat us.{1E}Well,\nit's scary
+0X80E992	page_breaks 3->2	夢を見ても\n{1A}化け物に{1A}喰われることが\n{1A}なくなったんだよ\n{1E}おかげで\n{1A}楽しい夢を{1A}見れるんだ{1B}\n{1A}へへへ…\n{1E}夕べも{1A}夢でな\n{1A}あこがれ	No more monster meals\nin dreams.\nThanks, fun dreams now.\nHehe...\n{1E}\nLast night my dream:\nmy dream girl
+0X80EA95	page_breaks 4->2	{1E}お婆ちゃんに\n{1A}聞いたことがあるの\n{1A}\n{1E}ずーっと昔\n{1A}村に{1A}モンビット族の大神官様が\n{1A}いらしたんですって\n{1E}その時{1A}大神官様は\n{1A}戦いに{1	I heard this from Grandma.\nLong, long ago,\nthe Monbit tribe's Great\nPriest\nvisited the village.{1E}At that
+0X80EB3F	page_breaks 1->0	{1E}ロールックの町が\n{1A}救われたそうですわね\n{1A}\n{1E}よかったわあ{1B}\n{1A}一度{1A}訪ねてみようかし	Rallock town\nwas saved, I hear.\nI'm so glad!\nMaybe I'll visit once.
+0X80EBE3	short_for_jp 0.38	{1E}あたち{1A}うれしいのっ{1B}\n{1A}\n	We're happy
+0X80EC43	page_breaks 2->1	あたち\n{1A}もう{1A}眠るの\n{1A}つまんなーい{1B}\n{1E}だって{1A}お人形さんの夢も\n{1A}おいしい食べ物の夢も\n{1A}全然{1A}見れないんだもの{1B}\n{1E}変な{1A}お化け	I'll sleep already.\nIt's boring.\nIt's a doll's dream too.\nDelicious food dreams too,\nI can't see them at a
+0X815F49	page_breaks 2->1	昔っから\n{1A}雪男っていう怪物が\n{1A}この大陸に{1A}いるんですって{1B}\n{1E}雪男は{1A}溶けることのない\n{1A}万年雪の下に\n{1A}住んでるってことよ\n{1E}でも{1A}この雪の原	Long ago, a monster\ncalled Yukio lived here.\nIt lives under snow\nthat never melts.\n{1E}\nBut in this snowf
+0X8161B9	page_breaks 1->0	町の者たちも\n{1A}みんな{1A}元気にしているのかね？\n{1A}\n{1E}よかった{1A}よかった\n{1A}ほんとうに{1A}よかった{1B}\n{1A}	The townspeople too,\nis everyone well?\nGood, good.\nIt was really nice.
+0X8161F2	page_breaks 3->1	この村から{1A}ずっと西へ行き\n{1A}そして{1A}少し北へ進むとね\n{1A}\n{1E}あるんだよ{1B}{1A}これが…\n{1A}\n{1A}\n{1E}いかにも…{1A}みたいな\n{1A}不気味な{1A	From this village, go all\nwest.\nThen a bit further north.\nThere is...\n{1E}\nIt seems...\na creepy cave.\nI
+0X816339	page_breaks 2->1	その{1A}力強きまなざしこそは\n{1A}まさしく{1A}勇者たる者の証じゃ\n{1A}\n{1E}大神官様のマントを\n{1A}お使いなさるのに\n{1A}ふさわしい{1A}お方じゃ{1B}\n{1E}大神官様のマン	That powerful gaze\nis truly a hero's proof.\nGreat Priest's cloak,\neven though you use it,\nyou're a worthy 
+0X8168D7	vars 1->0	{1E}おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}·95·	Oh @M which\nI'm sorry for your\nloss With my
+0X816B76	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X816C5C	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X816D6F	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X817015	page_breaks 6->2	{1E}ようこそ{1A}旅のお方\n{1A}このような所まで\n{1A}よく{1A}いらっしゃいました\n{1E}氷も雪も溶けて\n{1A}昔のように{1A}くらしやすくなり\n{1A}村の者も{1A}大よろこびです\n	Welcome, traveler.\nYou came all this way.\nIce and snow melted;\nlife is easy as before,\nand the village rej
+0X817116	page_breaks 6->2	{1E}ようこそ{1A}旅のお方\n{1A}このような所まで\n{1A}よく{1A}いらっしゃいました\n{1E}私が{1A}このエルパの村の\n{1A}村長で{1A}ございます\n{1A}\n{1E}邪悪の者の{1A}	Welcome, traveler.\nYou came all this way.\nI am the elder of\nElpa village.\nBy the evil ones' doing,{1E}the 
+0X817366	page_breaks 3->1	{1E}私が{1A}このエルパの村の\n{1A}村長で{1A}ございます\n{1A}\n{1E}邪悪の者の{1A}なせる業か\n{1A}すっかり{1A}雪と氷に閉ざされた\n{1A}大陸となって{1A}しまいました\n{	I am the elder of\nElpa village.\nBy the evil ones' doing,\nthe continent is locked\nin snow and ice.{1E}Some 
+0X817495	page_breaks 4->2	いやいや{1A}他言はいたしませぬ\n{1A}ただ…\n{1A}\n{1E}うれしくて\n{1A}涙が{1A}出てまいりますのじゃ…\n{1A}\n{1E}モンビット族の方が\n{1A}この世に{1A}生きておられたとは	No, I won't say more.\nJust...\nI'm happy.\nTears come out...\nThe Monbit tribe is better.{1E}What is it like 
+0X81753B	page_breaks 3->2	アメリランドが\n{1A}雪と氷に{1A}閉ざされたのは\n{1A}守り神の石像様が…\n{1E}石像様が\n{1A}邪悪の者の手に\n{1A}落ちてしまったためなのじゃ{1B}\n{1E}石像様を{1A}奪い返し\n{	Amerirand,\ncovered in snow and ice,\nthe guardian stone statue...\nThe stone statue\nin the hands of the evil
+0X81792E	page_breaks 3->1	ロールックの町は\n{1A}とっても{1A}にぎやかで\n{1A}いい町だったのに…{1A}ううう…\n{1E}あんな目に{1A}会うとは\n{1A}邪悪の軍団め\n{1A}ひどいことを{1A}しやがる\n{1E}石像さ	Rolook was once such\na lively town... now\nlook at it. Boo hoo.\nTo end up like this!\nThose evil thugs!{1E}P
+0X820845	page_breaks 7->4	やれ{1A}うれしや{1B}\n{1A}人に会えると{1A}ホッといたしますな\n{1A}石像を奪われ{1A}困っていたのです\n{1E}お{1B}{1A}おおお{1B}{1A}おーっ{1B}\n{1A}そ{1A}それは	Yare, how joyful.\nSeeing people calms me.\nMy statue was stolen.\n{1E}\nOoooooooooooo\nThat's...\nIs this Ame
+0X8209A9	page_breaks 6->4	このアメリランドの\n{1A}守り神の石像を\n{1A}奪われて{1A}しまいましてな、\n{1E}クグツーバという名の\n{1A}邪悪の者が{1A}やって来て\n{1A}強引に{1A}持ち去ってしまって…\n{1E}今	Amerirand's guardian\nstatue was stolen.\nKugtuba, the evil one, came\nand took it by force...\n{1E}\nNow the 
+0X84526D	vars 1->0	{1E}わしは{1A}·11·人もんじゃで\n{1A}村の思い出とともに\n{1A}ここで{1A}一生を終えるつもりじゃ	I am [15] years old.\nI'll end my life here\nwith village memories.
+0X84529E	page_breaks 3->2	{1E}オーカの村は{1A}この通りじゃよ\n{1A}もう{1A}復興することも\n{1A}できんじゃろうなあ\n{1E}せめて{1A}遺品なり\n{1A}使えるものでもあればと\n{1A}拾って歩いてんじゃよ\n{1E	Oka village is like this now.\nIt can never be rebuilt.\nAt least if relics or\nusable things remain,\nI walk 
+0X857B68	page_breaks 2->0	ふーん\n{1A}あんた{1A}旅してんの？\n{1A}もの好きね{1A}このご時世に…\n{1E}何も{1A}こんなに荒れ果てた\n{1A}オースランドまで\n{1A}来なくてもいいのに\n{1E}見れば{1A}若そう	Hmm, you travel?\nIn times like these...\nWhy come to ruined\nAusland? You look\nyoung. Cherish life.
+0X857BD6	page_breaks 1->0	{1E}やれ{1A}うれしやな\n{1A}大陸が{1A}元のようになったわ\n{1A}\n{1E}すさみきっていた\n{1A}人々の心にも\n{1A}希望の光が{1A}ともったようじ	Oh, joy.\nThe continent is back\nas it was.\nEven in worn hearts,\na light of hope seems lit.
+0X857C1C	page_breaks 3->1	{1E}この{1A}ノートンの村も\n{1A}いつまで\n{1A}こうして{1A}あるのかのう\n{1E}なにしろ{1A}北のオーカの村も\n{1A}東のリントンの町も\n{1A}全滅だと{1A}いうことじゃ\n{1E}	How long will Norton\nvillage stay like this?\nNorth Oka village and\neast Linton town\nare both wiped out.{1E
+0X857CAC	vars 1->0	{1E}よかったー{1B}\n{1A}バニールの町も\n{1A}にぎやかに{1A}なったってねー\n{1E}これが\n{1A}幻では\n{1A}ありませんよーに·81·	Great! Banir town is{1A} lively\nagain.\n{1E}\nI hope this isn't{1A}\njust a dream.
+0X857D54	page_breaks 1->0	ちっきしょー{1B}\n{1A}おれたちゃ\n{1A}どーなっちまうんだよぇ\n{1E}どこかへ{1A}逃げたくても\n{1A}村の外は{1A}邪悪な奴らで\n{1A}いっぱいなんだぜ{1B}	Damn it!\nWhat's to become of us?\nEven if we wanted to flee,\noutside the village is full\nof evil ones.
+0X857D9C	vars 1->0	{1E}はて？{1A}おかしなことじゃ\n{1A}このあいだまで\n{1A}誰かに{1A}あやつられていたような·81·	Hm? Strange.\nUntil recently, someone\nseemed to control me...
+0X85F3CE	page_breaks 2->1	{1E}あたし{1A}以前に\n{1A}失礼なこと\n{1A}申し上げませんでしたっけ？\n{1E}なんだか{1A}前は\n{1A}妙にイライラ{1A}してたようですわ…\n{1A}自分では{1A}覚えてないんですの\n	Did I say something rude\nto you before?\nSomehow I was oddly\nirritated before...\nI do not recall it myself.
+0X85F574	page_breaks 1->0	{1E}東にある{1A}リントンの町は\n{1A}全滅しちゃったそうよ\n{1A}かわいそうに…\n{1E}リントンの町から南にある\n{1A}カスタの村は\n{1A}だいじょぶだったのかしら…	East Linton town\nwas wiped out, they say.\nHow sad...\nWas Kasta village, south\nof Linton, all right...?
+0X85F5C6	page_breaks 1->0	{1E}アメリランドの\n{1A}ロールックの町には\n{1A}洗い物屋が{1A}あるんだってな\n{1E}汚れた{1A}落し物でも\n{1A}洗ってみりゃ\n{1A}案外{1A}高い物も{1A}あるのかもな	In Amerirand's\nRoluk town there's a\nlaundry shop, they say.\nWash dirty lost items;\nyou may find valuables.
+0X85F6A2	page_breaks 1->0	{1E}リントンの町の\n{1A}ォヤバシーという人は\n{1A}地下室に居て{1A}難を逃れたってね\n{1E}おいらも\n{1A}やっぱし{1A}地下室を\n{1A}作ろうかな、…{1A}うー	A man named Oyabashy\nin Linton town stayed\nin a basement and survived.\nMaybe I should build\na basement too
+0X85FAAF	page_breaks 2->0	いやー{1A}よかった\n{1A}おれは{1A}うれしいんだ{1B}\n{1A}\n{1E}最近は\n{1A}村のみんなの顔が\n{1A}明るくなってね\n{1E}邪悪の者らに\n{1A}負けちゃいけないって\n{1A}	Good, I'm glad.\nVillagers' faces\nare brighter now.\nCan't lose to evil,\nmore think so too.
+0X85FB10	page_breaks 2->1	おれは{1A}恐しいよ{1B}\n{1A}\n{1A}\n{1E}みんなの心が\n{1A}どんどん{1A}すさんでいくようだ\n{1A}やさしさも{1A}思いやりも無く…\n{1E}まるで{1A}愛のかけらさえも\n{1	I'm scared.\nEveryone's hearts grow\nmore and more stale.\nNo kindness or care...\n{1E}\nFolks who seem to hav
+0X85FFED	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X8600D3	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X860740	page_breaks 4->2	はい{1A}いらっしゃい{1B}\n{1A}うちは{1A}武器屋だよ\n{1A}\n{1E}おおーっ{1B}{1A}あ{1A}あなたは{1B}\n{1A}\n{1A}\n{1E}私ですよ{1B}\n{1A}ロールックの町	Welcome.\nWe are a weapon shop.\nOooh, you are...\nIt's me.\nWhen I was in trouble in{1E}Rolook town,\nI bough
+0X86081D	page_breaks 4->2	はい{1A}いらっしゃい{1B}\n{1A}うちは{1A}武器屋だよ\n{1A}\n{1E}お客さんも{1A}旅人だね？\n{1A}私も{1A}旅では\n{1A}ひどい目に{1A}会いましたよ\n{1E}オンアダという奴	Welcome. This is a\nweapon shop.\nA traveller too, eh?\nI've had a rough time\non the road myself.{1E}A man na
+0X86099D	page_breaks 1->0	{1E}せっかく{1A}選んでいただいたのに\n{1A}それ以上{1A}持てないようですね\n{1A}\n{1E}何か{1A}捨てるか{1A}売ってから\n{1A}いらしては{1A}どうですか？\n{1A}半額に{1A}	You chose it, but you\ncannot carry any more.\nHow about discarding or\nselling something first?\nI will make 
+0X860C5D	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X860D66	vars 2->0	勇者の剣（ゆうしゃのけん）\n装備すると{1A}攻撃力が\n·18··13·ポイントあがる	Hero's Sword\nEquip: Attack +[18][13].
+0X86F5AC	page_breaks 6->4	邪悪の者では{1A}ないようだね\n{1A}おどかさないで{1A}くれよぇ\n{1A}\n{1E}おれは\n{1A}ォヤバシーって{1A}いうんだ\n{1A}\n{1E}見た通り{1A}リントンの町は\n{1A}邪悪の軍	I don't think you're evil.\nPlease don't scare me.\nI am\ncalled Oyabashi.\nAs you see, Linton town{1E}was bea
+0X87CBE0	short_for_jp 0.19	{1E}んモーッ{1B}{1A}んモーッ{1B}\n{1A}\n	Oh, oh
+0X87CBF1	short_for_jp 0.27	{1E}モェー{1A}モェー\n{1A}\n	Oh, oh
+0X87CC2F	vars 1->0	{1E}また{1A}邪悪な化け物が\n{1A}やって来るかも{1A}しんないし\n{1A}ぼくたち{1A}とっても不·88·	More evil monsters\n{1A}may come again.\n{1A}We are so uneasy.
+0X87CDB8	questions 1->0	この町の曲{1A}すてきでしょ？\n{1A}町を救ってくれた{1A}勇者の曲なの\n{1A}ハナォシさんが{1A}作曲したのよ{1B}	This town's song is nice.\n{1A}It's the Hero's song.\n{1A}Hanaoshi composed it.
+0X87CEB2	page_breaks 1->0	{1E}町長さまは\n{1A}町の名前を{1A}変えたいのですって\n{1A}\n{1E}私も{1A}そう思うわ\n{1A}みんなが{1A}希望を持てるような\n{1A}新しい名前に{1A}してほしいも	The mayor says he wants\nto change the town's name.\nI think so too.\nI want a new name that\ngives everyone h
+0X888247	vars 2->0	{1E}なんと{1A}この部屋は\n{1A}地下·15·階ではなく\n{1A}·11·階だったとはな	What! This room is not\nbasement floor [15], but\nfloor [11]!
+0X8888F9	page_breaks 1->0	{1E}モンビットの遺跡には\n{1A}聖なる原石っていう{1A}宝が\n{1A}隠されているって話だよ\n{1E}その他にも{1A}きっと\n{1A}モンビットの物が\n{1A}何か{1A}あるんだろう	They say a treasure called\nthe holy rough stone is\nhidden in the Monbit ruins.\nThere must surely be other\n
+0X88901A	page_breaks 1->0	{1E}ほこらの西の方に\n{1A}ランスの村が{1A}あるそうよ\n{1A}\n{1E}男の人たちは{1A}戦いに出て\n{1A}女の人ばかり{1A}なんですって\n{1A}かわいそうね	West of the shrine is Lanth\nvillage, they say.\nThe men went off to fight, so\nit is mostly women.\nHow sad.
+0X88914E	questions 1->0	{1E}ギールには{1A}邪王ビングという\n{1A}部下が{1A}いるそうだが\n{1A}たぶん…\n{1E}ランスの村のそばの\n{1A}城に住むのが{1A}ビングじゃないか？\n{1A}\n{1E}なんでも\n{1	Gheel has evil king Bing as\nhelp, but...\nMaybe Bing lives in the\ncastle\n{1E}\nby Lanth village.\n{1E}\nThe
+0X88930C	page_breaks 3->0|short_for_jp 0.09	私は{1A}作曲家の{1A}ハナォシじゃ\n{1A}今{1A}忙しいんじゃ\n{1A}\n{1E}なにしろ{1A}早く{1A}人々を勇気づける\n{1A}町の曲を{1A}作らねばならんのだ\n{1A}\n{1E}あんた{	I'm the\ncomposer {1
+0X8894B3	page_breaks 5->4	やややっ{1B}{1A}おおー{1B}\n{1A}あなたは{1A}も{1A}もしや？\n{1A}\n{1E}大陸を救い{1A}町を復興させてくれた\n{1A}うわさの{1A}勇気ある旅のお方では{1B}\n{1A}これは	Oh! You are...?\n{1E}\nAre you the famed brave one\nwho saved the land and\nrevived the town? Sorry!\n{1E}\nMo
+0X889D27	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X889E0D	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X889F20	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X88A5A8	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X88A6F2	vars 2->0	勇者の剣（ゆうしゃのけん）\n装備すると{1A}攻撃力が\n·18··13·ポイントあがる	Hero's Sword\nEquip: Attack +[18][13].
+0X88A761	vars 2->0	流星の⟨D3⟩チ（りゅうせいのむち）\n装備すると{1A}攻撃力が·18··15·ポイント\nあがり{1A}連続攻撃ができる{1B}	Meteor Whip\nEquip: {1A}ATK +[18]\n+[15]; combos[1B]
+0X88A804	vars 2->0	霧のローブ（きりのろーぶ）\n装備すると{1A}防御力が\n·17··10·ポイントあがる	Equipping it raises\ndefense by 17
+0X88A82F	vars 2->0	勇者の盾（ゆうしゃのたて）\n装備すると{1A}防御力が\n·15··15·ポイントあがる	Equipping it raises\ndefense by 15
+0X88A85C	vars 2->0	黄金の鎧（おうごんのよろい）\n装備すると{1A}防御力が\n·17··10·ポイントあがる	Equipping it raises\ndefense by 17
+0X88A88A	vars 2->0	満月の盾（まんげつのたて）\n装備すると{1A}防御力が\n·16··10·ポイントあがる	Equipping it raises\ndefense by 16
+0X88AD0E	page_breaks 3->1|short_for_jp 0.22	わしは{1A}かじやである\n{1A}しかも{1A}世界で唯一人\n{1A}聖なる武器を{1A}作れる者である\n{1E}だが{1A}聖なる武器を作るには\n{1A}聖なる原石が{1A}必要なのである\n{1A}それが手	need\nholy ore\nget any\ncan't\nsell them{1E}holy ore
+0X88AF2D	vars 5->0	{1E}では{1A}·14··10··10··10··10·ゴールドで\n{1A}作ってさしあげましょう{1B}\n{1A}高いですかな…	Then I will make it for\n[14][10][10][10][10] gold.\nIs that too expensive...?
+0X88AF57	vars 5->0	世界唯一の技術を{1A}提供するのです\n{1A}しかも{1A}わしは少々\n{1A}金に{1A}困っておるわけです\n{1E}だからして…助けると思って\n{1A}ここは{1A}·14··10··10··10··10·	We offer the world's only\ntechnique.\nAnd I'm a little\nshort on money.\nSo please, help me out.{1E}14,10,10,
+0X88B03C	vars 2->1	{1E}ところで{1A}聖なる武器は\n{1A}原石から{1A}·11·種類しか作れません\n{1A}それは·81·	Only @[11] holy weapon types\nfrom raw stone. They are...
+0X88B09C	vars 6->1	{1E}では{1A}前金で\n{1A}·14··10··10··10··10·ゴールド{1A}いただきます\n{1A}それと{1A}＠·11·を{1A}預りま	Then I'll take\n[14][10][10][10][10] gold in\nadvance. I'll keep @[11].
+0X88B0C8	page_breaks 2->1	{1E}お作りしますのに\n{1A}お時間を{1A}いただきたいのですが\n{1A}そうですねぅ…{1A}例えて言えば\n{1E}もしも{1A}空を飛べるなら\n{1A}世界を一周するぐらいの\n{1A}お時間を…という	I need time to make it, but...\nlet me see... for example,\nif one could fly in the sky,\nabout the time to ci
+0X88B19C	page_breaks 1->0	思ったほど{1A}時間がかからずに\n{1A}先ほど{1A}ご注文の\n{1A}＠·11·が{1A}できた所です{1B}\n{1E}さあ{1A}この立派な\n{1A}＠·11·は{1A}あなたの物です\n{1A}お受け取	You just ordered\nThis is where @[11] was made.\nNow this fine\n@[11] is yours\nPlease accept
+0X88B9AC	vars 1->0	{1E}それに{1A}人々はまだ\n{1A}邪悪の影に{1A}おびえてるようじゃ\n{1A}そこでの·81·	Besides, people still\nfear the shadow of evil.\nSo then...
+0X88BA0A	questions 1->0	あっあなたこそは{1A}もしや…あの{1B}\n{1A}\n{1A}\n{1E}やはり{1A}あなたが\n{1A}大陸を{1A}そして町を救ったお方…\n{1A}これは{1A}失礼をいたしました{1B}\n{1E}そうじ	Oh, maybe you're... that\n{1E}\nYou saved the continent and\ntown...\nI apologize.\n{1E}\nThat's right.\nPleas
+0X88F476	vars 1->0	{1E}ふが…\n{1A}何が{1A}どうなってんだ？\n{1A}店に{1A}いたはずなのに·81·	Fuga...\nWhat's going on?\nI was in the shop...
+0X88F51B	vars 1->0	{1E}はあ…\n{1A}どうしたんでしょ\n{1A}頭が{1A}ボーッとして·81·	Haa...\nWhat's wrong?\nMy head's fuzzy...
+0X88F555	page_breaks 1->0	邪帝ギール様の炎を\n{1A}汚す者が\n{1A}入りこんでいるわよーっ{1B}{1B}\n{1E}帰れ{1B}{1A}帰れ{1B}\n{1A}村から{1A}出て行け{1B}{1B}\n{1A}	One defiles Gheel's flames.\nI'm\nentering. Go home, go home.\nLeave\nthe village.
+0X88F598	vars 1->0	{1E}ふが…\n{1A}何が{1A}どうなってんだ？\n{1A}店に{1A}いたはずなのに·81·	Fuga...\nWhat's going on?\nI was in the shop...
+0X88F63D	vars 1->0	{1E}はあ…\n{1A}どうしたんでしょ\n{1A}頭が{1A}ボーッとして·81·	Haa...\nWhat's wrong?\nMy head's fuzzy...
+0X88F677	page_breaks 1->0	邪帝ギール様の炎を\n{1A}汚す者が\n{1A}入りこんでいるわよーっ{1B}{1B}\n{1E}帰れ{1B}{1A}帰れ{1B}\n{1A}村から{1A}出て行け{1B}{1B}\n{1A}	One defiles Gheel's flame. I'm\nentering. Go home, go home.\nLeave\nthe village.
+0X88F6BA	vars 1->0	{1E}ふが…\n{1A}何が{1A}どうなってんだ？\n{1A}店に{1A}いたはずなのに·81·	Fuga...\nWhat's going on?\nI was in the shop...
+0X88F75F	vars 1->0	{1E}ふが…\n{1A}何が{1A}どうなってんだ？\n{1A}店に{1A}いたはずなのに·81·	Fuga...\nWhat's going on?\nI was in the shop...
+0X8971D3	page_breaks 1->0	うちの村にはね\n{1A}オーロラの鏡っていう\n{1A}宝物が{1A}あるんだってさ\n{1E}でも\n{1A}女の人が{1A}持たなきゃ\n{1A}宝の持ちぐされなんだって{1B}	treasure called\nAurora Mirror\nit can only\nheld by woman
+0X897529	vars 1->0	{1E}村の近くの{1A}洞くつへは\n{1A}有志の者が{1A}何人も行きました\n{1A}でも{1A}誰も……うっうう\n{1E}私の主人も\n{1A}帰っては{1A}来ませんでした\n{1A}うっううう·81·	Many volunteers went to the\ncave near the village.\nBut no one... ohh.\nMy master did not come back\neither.{
+0X89776D	page_breaks 2->0	なっなんと\n{1A}あなたは{1A}精霊の水を\n{1A}お持ちに{1A}なったのですか{1B}\n{1E}ありがとう{1A}ございます\n{1A}それがあれば\n{1A}村人は{1A}正気に戻れましょう{1B}\n{	What! You have spirit water?\nThanks.\nWith it, villagers\nwill regain their sanity. N
+0X897B47	vars 1->0	{1E}おそろしいことじゃ…\n{1A}やはり{1A}世界は\n{1A}ギールのものに{1A}なり申すのか·81·	How awful...\nAs I feared, will the world\nbecome Gheel's...
+0X897D81	page_breaks 4->2	{1E}なんと{1A}お礼を\n{1A}申し上げてよいのやら\n{1A}ことばも{1A}みつかりませんわ\n{1E}そこで{1A}お礼の気持ちとして\n{1A}この{1A}オーロラの鏡を\n{1A}お受け取り{1A}いた	I cannot find words\nto thank you enough.\nSo as thanks, please\naccept this Aurora Mirror.\nWhen a friend's h
+0X8982FA	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X898403	vars 2->0	勇者の剣（ゆうしゃのけん）\n装備すると{1A}攻撃力が\n·18··13·ポイントあがる	Hero's Sword\nEquip: Attack +[18][13].
+0X898B44	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X898C2A	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X8A165F	vars 1->0	{1E}村ん中まで\n{1A}化け物どもが出よる\n{1A}この村も{1A}おしまいかな·81·	Monsters come into the\nvillage.\nThis village may be\nfinished...
+0X8A1686	vars 1->0	{1E}ブタどもは{1A}よく働くぜ{1B}\n{1A}荷物運びにゃ\n{1A}もってこいってもんさ\n{1E}なにしろ{1A}元は邪悪の化け物だ\n{1A}力だけは{1A}ばっちりさね\n{1A}ははは{1A}はははは	Pigs work hard!\nGreat for carrying loads.\n{1E}\nOnce evil monsters.\nTheir strength is perfect.\nHaha! Hahah
+0X8A178D	questions 1->0	ここにいるブタが\n{1A}邪悪の奴らだったなんて\n{1A}信じられないでしょ{1B}？	The elder is in the house.\nPlease go and speak with him.
+0X8A17B5	page_breaks 3->2	目に見えて{1A}世界が\n{1A}良くなってくようですわ{1B}\n{1A}\n{1E}邪帝ギールも{1A}きっと\n{1A}あわてている{1A}ことでしょうねぅ\n{1A}それにしても…\n{1E}どこのどなたが\n	The world is clearly\ngetting better.\nGheel must be panicking too.\nAnyway...\n{1E}\nWho guards us?\n{1E}\nOn
+0X8A19CA	vars 1->0	{1E}わーっ{1B}{1A}ゴ…ゴメンよー\n{1A}薬を{1A}まちがえちゃったみたい…\n{1A}ど{1A}どうしよう{1A}オロオロ·81·	Waa! S...Sorry!\nI mixed up the medicine...\nW...What do I do? Panic...
+0X8A1B70	vars 1->0	{1E}わーっ{1B}{1A}ゴ…ゴメンよー\n{1A}薬を{1A}まちがえちゃったみたい…\n{1A}ど{1A}どうしよう{1A}オロオロ·81·	Waa! S...Sorry!\nI mixed up the medicine...\nW...What do I do? Panic...
+0X8A31E5	vars 2->0	レブぢイド·18·ち私·11·い{1B}	Rev[18]chi,I[11]i[1B]
+0X8A9221	page_breaks 3->2	ほんとに{1A}すまんことでした{1B}\n{1A}おわびに{1A}元気になる薬も\n{1A}かけておきましたでな\n{1E}うちの{1A}悪カガは\n{1A}よーく{1A}叱っときますでな{1B}\n{1A}\n{1E	Truly sorry.\nAs an apology I left\na healing medicine.\nAnd I'll scold that\nbad Kaga well for it.{1E}The tes
+0X8A93B4	page_breaks 3->2	ほんとに{1A}すまんことでした{1B}\n{1A}おわびに{1A}元気になる薬も\n{1A}かけておきましたでな\n{1E}うちの{1A}悪カガは\n{1A}よーく{1A}叱っときますでな{1B}\n{1A}\n{1E	Truly sorry.\nAs an apology I left\na healing medicine.\nAnd I'll scold that\nbad Kaga well for it.{1E}The tes
+0X8A946A	page_breaks 1->0	わしゃ{1A}ォノジじゃが…\n{1A}悪いな{1A}今は{1A}研究中でな\n{1A}とても{1A}忙しいんじや{1B}\n{1E}話など{1A}しておれんよ\n{1A}すまんが{1A}出て行っておくれ{1B}\n{1	I'm Onoji, but...\nSorry, I'm researching now.\nI'm very busy.\nI can't talk.\nSorry, leave.
+0X8A9F9C	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X8AA0A5	vars 2->0	霧のローブ（きりのろーぶ）\n装備すると{1A}防御力が\n·17··10·ポイントあがる	Equipping it raises\ndefense by 17
+0X8AA0D0	vars 2->0	きぬのローブ（きぬのろーぶ）\n装備すると{1A}防御力が\n·15··15·ポイントあがる	Equipping it raises\ndefense by 15
+0X8AA0FB	vars 2->0	輝きの盾（かがやきのたて）\n装備すると{1A}防御力が\n·16··18·ポイントあがる	Equipping it raises\ndefense by 16
+0X8AA127	vars 2->0	黄金の鎧（おうごんのよろい）\n装備すると{1A}防御力が\n·17··10·ポイントあがる	Equipping it raises\ndefense by 17
+0X8AA76D	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X8AA853	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X8AAD02	vars 1->0	{1E}薬剤師の{1A}ォノジさん\n{1A}化け物を{1A}退治できるような\n{1A}薬を{1A}作れんのかなあ·81·	Pharmacist Onoji...\nCan he make a drug\nthat beats monsters?
+0X8ACCCD	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X8B9519	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X8B95FF	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X8B9892	page_breaks 1->0	{1E}うちの人が\n{1A}帰って来れたのは\n{1A}あなたさまの{1A}おかげ\n{1E}あなたさまこそが{1A}いつの日か\n{1A}この絶望の世界に{1A}希望を\n{1A}与えてくださるような{1A}気がしま	My husband could come back\nthanks to you.\nI feel you are the one who\nwill someday give hope\nto this world 
+0X8B98EB	page_breaks 1->0|vars 1->0	{1E}石像のほこらは\n{1A}東の湖に\n{1A}ありますわ…ああ…\n{1E}これ以上{1A}とても旅の方と\n{1A}お話する気には\n{1A}なれません…{1A}ああ·81·	The stone statue shrine is\nat the eastern lake... ah...\nI cannot bring myself to\ntalk with a traveler\nanym
+0X8B9993	page_breaks 1->0	{1E}子供も{1A}すっかりよろこんで\n{1A}失礼を申し上げて{1A}すいません\n{1A}\n{1E}うちの人に\n{1A}それほどの力が{1A}無いことは\n{1A}私には{1A}よくわかってます	The child is so happy.\nSorry for the rudeness.\nI know well that my husband\ndoes not have that much\npower.
+0X8B9A1C	vars 1->0	{1E}あなたのおかげで\n{1A}我らは{1A}目が覚めました\n{1A}この後は·81·	Thanks to you,\n{1A}we have awakened.\n{1A}After this...
+0X8BA4A0	vars 2->0	んげつのたて）\n装備すると{1A}防御力が\n·16··10·ポイントあがる	Shield\nEquipping it raises\ndefense by 16
+0X8BA4C3	vars 2->0	霧のローブ（きりのろーぶ）\n装備すると{1A}防御力が\n·17··10·ポイントあがる	Equipping it raises\ndefense by 17
+0X8BA4EE	vars 2->0	勇者の盾（ゆうしゃのたて）\n装備すると{1A}防御力が\n·15··15·ポイントあがる	Equipping it raises\ndefense by 15
+0X8BA51B	vars 2->0	勇者の鎧（ゆうしゃのよろい）\n装備すると{1A}防御力が\n·18··13·ポイントあがる	Equipping it raises\ndefense by 18
+0X8BA611	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X8C5FB6	page_breaks 2->1	{1E}石像のほこらの{1A}西の方\n{1A}湖の中に{1A}不気味な城があるのを\n{1A}知っていなさるかね\n{1E}邪帝ギールに従う\n{1A}邪王ビングの{1A}城だそうだ\n{1A}\n{1E}ビングは{1	Know you of the eerie castle\nin the lake west of the stone\nstatue shrine?\nIt is the castle of evil king\nBi
+0X8C6062	vars 1->0	{1E}邪王ビングの城の近く\n{1A}ランスの村では\n{1A}困っているでしょうねぅ\n{1E}なにしろ\n{1A}男たちが{1A}城へ向ったまま\n{1A}戻って来ないというのだから·81·	Near evil king Bing's castle,\nLance village must suffer.\nAfter all, the men went to\nthe castle and never\n{
+0X8C63CD	page_breaks 2->1	むかしのように\n{1A}大空を{1A}竜が飛んでたんじゃ{1B}\n{1A}\n{1E}年はとったとて\n{1A}あんなもん\n{1A}見誤りは{1A}せんぞい{1B}\n{1E}こりゃあ{1A}そのうち\n{1A}邪	Like long ago, a\ndragon flew across\nthe sky!\nOld as I am, I don't\nmisjudge that!{1E}Soon comes a great\nba
+0X8CD172	page_breaks 1->0	{1E}ぼく{1A}バスチさんのお話\n{1A}聞いたことあるよ\n{1A}\n{1E}ずっと昔に\n{1A}南の方の{1A}トレモの村近くに\n{1A}住んでいたんだって	I have heard about Baschi.\nLong ago he lived near\nTremo\nvillage in the south.
+0X8CE402	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X8CE67A	vars 2->0	流星の⟨D3⟩チ（りゅうせいのむち）\n装備すると{1A}攻撃力が·18··15·ポイント\nあがり{1A}連続攻撃ができる{1B}	Meteor Whip\nEquip: {1A}ATK +[18]\n+[15]; combos[1B]
+0X8D8570	page_breaks 2->1	トレモの村も{1A}もう…\n{1A}風前の灯だよ\n{1A}\n{1E}今まで{1A}無事でいたのが\n{1A}ふしぎなぐらいだ\n{1A}なにしろ…\n{1E}邪帝ギールは\n{1A}すぐそこの{1A}西の海の島にあ	Tremo is on the brink.\n{1E}\nIt's a wonder it stayed safe.\nGheel is in a tower on an\nisland\nin the western
+0X8D865F	questions 1->0	浮遊大陸の{1A}仙人様や人々は\n{1A}無事なのでしょうか{1B}？\n{1A}とても{1A}心配だわ{1B}	I see.\nCome again when tired.
+0X8D86BE	vars 1->0	{1E}そうか{1A}ギールはやはり…\n{1A}浮遊大陸までも{1A}その手に{1B}\n{1A}なんということか{1A}なんという·81·	I see. Gheel has...\neven the floating continent\nin his grasp!\nWhat, what...
+0X8DFBCB	vars 1->0	{1E}昔はね{1A}浮遊大陸の平和の鐘が\n{1A}世界中に{1A}鳴りひびいてね\n{1A}平和であることを{1A}告げてたんだ\n{1E}今度はいつ{1A}鐘が鳴るんだろう？\n{1A}もう永久に{1A}鳴らないの	Long ago, the bell of peace\non the floating continent\nrang across the world,\nproclaiming peace.\nWhen will 
+0X8DFE1F	page_breaks 3->2	やさしくて{1A}勇気のある\n{1A}心正しき人よ{1A}ププをいただいた\n{1A}お礼を{1A}したいのですが…\n{1E}私には{1A}歌を歌うことぐらいしか\n{1A}できません\n{1A}バスチより伝えられし	Kind and brave\nrighteous people, I got\nPupu.\nI want to thank you...\nAll I do is sing{1E}I can't.\nThis son
+0X8DFEE0	page_breaks 7->4	{1E}私は{1A}バスチの血をひく者\n{1A}エナといいます\n{1A}\n{1E}確かに{1A}バスチは\n{1A}破邪の矢じりを{1A}封印しましたわ\n{1A}東にある{1A}洞くつにね\n{1E}そして{1A	I am Ena, of the blood\nof Baschi.\nIndeed, Baschi sealed\nthe evil-banishing\narrowhead{1E}in a cave to the e
+0X8E0691	page_breaks 3->1	{1E}ギールの住む塔には\n{1A}何者も{1A}侵入することは\n{1A}不可能だろうよ\n{1E}塔のまわりには\n{1A}ギールの念による{1A}強力な\n{1A}邪悪の結界が{1A}張られているんだ\n{1E}	No one can intrude into\nthe tower where Gheel lives.\nAround the tower, Gheel's\nwill casts a powerful\nbarri
+0X8E0888	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X8E118E	short_for_jp 0.32	{1E}うーむ{1A}セーブのまじないが\n{1A}効きません	{1A}\n{1A}
+0X8E1274	vars 2->1	{1E}＠·10·さんですな\n{1A}では{1A}呪いときの{1A}まじないを·81·	@[10]\n{1A}{1A}{1A}...
+0X8E1387	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0X8E15C0	vars 2->0	満月の盾（まんげつのたて）\n装備すると{1A}防御力が\n·16··10·ポイントあがる	Equipping it raises\ndefense by 16
+0X8E15ED	vars 2->0	霧のローブ（きりのろーぶ）\n装備すると{1A}防御力が\n·17··10·ポイントあがる	Equipping it raises\ndefense by 17
+0X8E1618	vars 2->0	勇者の盾（ゆうしゃのたて）\n装備すると{1A}防御力が\n·15··15·ポイントあがる	Equipping it raises\ndefense by 15
+0X8E1645	vars 2->0	勇者の鎧（ゆうしゃのよろい）\n装備すると{1A}防御力が\n·18··13·ポイントあがる	Equipping it raises\ndefense by 18
+0X8EE1F1	page_breaks 2->1	{1E}私らは{1A}その昔の弓つくりの名人\n{1A}バスチの{1A}血を引く者です\n{1A}\n{1E}私は兄の{1A}ナッォです\n{1A}私らの妹{1A}エナは\n{1A}動物が{1A}大好きです\n{1E}エ	We are of the blood of\nBaschi,\nthe famed bowmaker of old.\nI am his brother, Naoo.\nOur sister Ena loves{1E}
+0X8EE271	page_breaks 3->2	{1E}私らは{1A}その昔の弓つくりの名人\n{1A}バスチの{1A}血を引く者です\n{1A}\n{1E}私は兄の{1A}ナッォです\n{1A}私らには{1A}妹がいますが\n{1A}今は{1A}トレモの村に住んでま	We are of the blood of\nBaschi,\nthe famed bowmaker of old.\nI am his brother, Naoo.\nWe have a sister, but sh
+0X8EE40E	page_breaks 3->2	{1E}私らは{1A}その昔の弓つくりの名人\n{1A}バスチの{1A}血を引く者です\n{1A}\n{1E}私は弟の{1A}ハーラです\n{1A}私らの{1A}妹エナは\n{1A}この先の{1A}トレモの村にいます\n	We are of the blood of\nBaschi,\nthe famed bowmaker of old.\nI am his brother, Haara.\nOur sister Ena is in{1E
+0X9050C9	vars 1->0	{1E}ここには\n{1A}バニールの町があると\n{1A}聞いて{1A}来たのだが·81·	I came here hearing Banir\ntown was nearby, but...
+0X9050EB	vars 2->1	{1E}無人の{1A}·11·軒家だけとはな、\n{1A}まさか{1A}邪帝ギールには\n{1A}町を無にする力が{1A}あるのか·81·	Just @[11] empty houses, huh.\nCan Gheel wipe out a town...
+0X90F5DB	page_breaks 2->1	おお{1A}これは＠Ｍ様{1B}\n{1A}ごきげん{1A}うるわしゅうございます\n{1A}\n{1E}ご覧の通り{1A}守り神の石像様は\n{1A}今日も{1A}このオースランドの人々を\n{1A}見守っていて{1A	Oh, @M! Good day.\nAs you see, the guardian\nstatue still watches\nover Ausland's people.\nAll this is thanks 
+0X90F661	page_breaks 2->1	おお{1A}これは＠Ｑ様{1B}\n{1A}ごきげん{1A}うるわしゅうございます\n{1A}\n{1E}ご覧の通り{1A}守り神の石像様は\n{1A}今日も{1A}このオースランドの人々を\n{1A}見守っていて{1A	Oh, @Q! Good day.\nAs you see, the guardian\nstatue still watches\nover Ausland's people.\nAll this is thanks 
+0X90F717	page_breaks 3->2	ありがとう{1A}ございました{1B}\n{1A}ありがとう{1A}ございました{1B}\n{1A}\n{1E}これで{1A}オースランドの地には\n{1A}再び{1A}神の栄光が注がれて\n{1A}美しさを{1A}とり	Thank you very much.\nThank you very much.\nNow in Ausland\nGod's glory pours out again,\nrestoring its beauty
+0X90FDA6	vars 1->0	{1E}なんとか{1A}石像を奪い返し\n{1A}地に平和を{1A}人の心に希望を\n{1A}取り戻したいものですがのう·81·	If only we'd retake it,\nbring peace to the land\nand hope to hearts...
+0X90FF4F	page_breaks 3->1|short_for_jp 0.28	ありがとう{1A}ございました{1B}\n{1A}ありがとう{1A}ございました{1B}\n{1A}\n{1E}これで{1A}オースランドの地には\n{1A}再び{1A}神の栄光が注がれて\n{1A}美しさを{1A}とり	Thank you\nthank you\nhearts\ntroubled people\nGo outside{1E}[19 lines
+0X93FA79	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X959FE7	short_for_jp 0.43	{1E}む{1B}{1A}なに者だっ{1B}\n{1A}\n	What are you?
+0X95A052	vars 1->0	{1E}すいません…\n{1A}私の力が{1A}およばず…\n{1A}\n{1E}邪イン石を{1A}奪われてしまって\n{1A}申しわけありません\n{1A}ウウッ{1A}ショボン·81·	Sorry...\nMy power failed...\n{1E}\nThe evil In stone was taken.\nI'm sorry.\nUgh... I'm crushed...
+0X95A3B8	vars 1->0	{1E}ギールは{1A}ひどい奴じゃ\n{1A}わしの従者たちを{1A}その呪いで\n{1A}小さな姿に変えて…{1A}うううっ·81·	Gheel is a cruel one.\nHe turned my servants into\nsmall forms with his curse...\nOhhh...
+0X95A530	vars 1->0	{1E}とうとう{1A}この地下室も\n{1A}邪帝ギールに{1A}見つかってしまい\n{1A}わしも{1A}兵士も{1A}何もできずに·81·	At last Gheel found even\nthis basement. The soldiers\nand I could do nothing...
+0X95A698	short_for_jp 0.36	{1E}モンビット族に{1A}ゆかりの者が\n{1A}いるはずゆえ{1A}助けも\n{1A}あるやも{1A}知	Monbit tribe someone
+0X95A826	page_breaks 3->1	あ…{1A}そうじゃった{1B}\n{1A}＠Ｍどの\n{1A}\n{1E}一度{1A}シーアランドの\n{1A}ストークのほこらを\n{1A}訪ねなさると{1A}よいじゃろう\n{1E}モンビット族に{1A}ゆかりの者	Ah... right. @M, go see\nStoke Shrine in Sealand.\nOne tied to Monbit\nshould help you there.\nPlease, with th
+0X95EEA2	vars 1->0	りヂ⟨6D⟩ヂ·16·ッ{1A}ッ	Ri[16]ji ji
+0X96191B	vars 1->0	{1E}おまえたち{1A}残念だったな\n{1A}戦うこともできず{1A}そこで\n{1A}朽ち果ててしまおうとは·81·	Too bad for you. Unable to\nfight, you will rot away\nthere...
+0X96194B	vars 1->0	{1E}なあに{1A}心配することはない\n{1A}楽に{1A}眠らせてやろう\n{1A}永遠にな…{1A}はは…はははははは·81·	No need to worry. I will let\nyou sleep easy. Forever...\nhaha... hahahahaha...
+0X9619BD	page_breaks 3->1	お？{1A}まだ{1A}息がある…\n{1A}おーい{1A}みんな来てくれー{1B}\n{1A}\n{1E}みんなで{1A}＠·10·さんたちを\n{1A}浮遊仙人様の所へ\n{1A}お運びするんだっ{1B}\n{1E}	Oh? Still alive...\nHey, everyone, come!\nEveryone @[10]\nTo the floating hermit\nI'll carry you{1E}Okay...\nS
+0X970FE4	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X9840B1	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X9967A8	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X9A8D08	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X9BAA58	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X9CB185	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X9D98C0	vars 1->0	{1E}ふっふっふふふふふ\n{1A}ついに{1A}来おったか\n{1A}ここまで{1A}ふふふふ·81·	Fufufufufufu. At last you\ncame this far. Fufufufu...
+0X9D98FF	vars 1->0	{1E}正直{1A}その勇気は{1A}たいしたものよ\n{1A}部下どもにも{1A}見習わせたいわ\n{1A}ふふふふふ·81·	Grand courage.\nI want underlings to learn\nit.\nFufufufu...
+0X9D9963	vars 1->0	{1E}おまえたちのいう\n{1A}平和の神とかにでも\n{1A}感謝することだな{1A}はははは·81·	Thank\nyour so-called peace god\nor whatever. Ha ha ha...
+0X9DEF5A	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0X9F6FC1	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XA095C4	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XA18278	vars 1->0	え·14·ヨけ⟨6D⟩べ{1A}	E[14]Yokebe{1A}
+0XA1AA2C	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XA28F25	vars 1->0	まどみ{1A}むブみブみブみ·10·	Madomi{1A}BuBuBu[10]
+0XA29D98	page_breaks 1->0	{1E}こうして{1A}お目にかかれるとは\n{1A}我ら{1A}光栄に存じます\n{1A}\n{1E}何年も{1A}何十年も\n{1A}ほこらを{1A}守ってきた\n{1A}かいがあると{1A}いうものです	To meet you like this is our\nhonor.\nIt is worth guarding the\nshrine for many years, for\ndecades.
+0XA29DF7	page_breaks 3->2	ここは{1A}ストークのほこら\n{1A}めったな者は\n{1A}通さんぞ{1B}{1B}\n{1E}やっ{1B}？{1A}あなた方は\n{1A}モンビットの大神官様{1A}そっそれに\n{1A}王女様に{1A}なんとド	This is the Shrine in Stoke.\nThe rare one,\nsir.\nYay? You guys,\nMonbit's Great Priest,{1E}the princess, eve
+0XA29EDD	page_breaks 4->2	おい{1A}まて{1B}\n{1A}何者だ{1B}\n{1A}\n{1E}ここは{1A}モンビット族に\n{1A}ゆかりのほこら\n{1A}怪しい者は{1A}通せぬぞ{1B}\n{1E}おっ{1B}？{1A}おおおー{1	Hey, stop!\nWho are you?\nThis shrine ties to\nthe Monbit tribe.\n{1E}\nNo suspicious ones pass.\nOh? Great Pr
+0XA29F8A	page_breaks 3->2	大神官の剣の力は\n{1A}石板に{1A}記されていた通りです\n{1A}\n{1E}大神官の剣は\n{1A}大神官＠Ｍ様{1A}お一人しか\n{1A}扱うことが{1A}できません\n{1E}ドラゴンの力と{1A}剣の力	The Great Priest's sword\npower is as the tablet says.\nOnly Great Priest@M\ncan wield it.\n{1E}\nCombine drag
+0XA2A3DD	vars 1->0	{1E}封印をとくには\n{1A}王家の証が{1A}必要なのです\n{1A}しかし…{1A}それは·81·	To break the seal,\n{1A}the royal proof is needed.\n{1A}But...{1A}that's...
+0XA2A473	short_for_jp 0.44	{1E}＠Ｍ様{1B}\n{1A}王家の証を{1A}なんとか取り返し\n{1A}地下の封印を{1A}とか	@M-sama Somehow recover
+0XA2A988	page_breaks 4->3	これは…大神官＠Ｍ様{1B}\n{1A}お父様に{1A}よう似てらっしゃる\n{1A}ご無事で{1A}いらしたんですね{1B}\n{1E}なっなんと{1A}王女＠Ｑ様も\n{1A}ごいっしょとは\n{1A}これを{1A}	So...Great Priest@M.\nYou look just like your\nfather.\nYou are safe.\n{1E}\nWhat? Princess @Q is here\ntoo?\n
+0XA3552F	vars 1->0	{1E}ククククッ{1A}これは{1A}これは\n{1A}モンビットの大神官の{1A}むすこどの\n{1A}隠れていなされば{1A}よいものを·81·	Kukukuku. Well, well. Monbit\nGreat\nPriest's son. Should've\nstayed hidden...
+0XA3559E	vars 1->0	{1E}それとも{1A}私の持つ\n{1A}ユーアの印が{1A}欲しいのかな？\n{1A}ククククッ{1A}いずれにしても·81·	Or do you want the Mark of\nYua I hold? Kukukuku. Either\nway...
+0XA35839	vars 1->0	{1E}ふふふ…{1A}大神官のむすこよ\n{1A}再び会えることを{1A}願っておるぞ\n{1A}ただし·81·	Fufufu... Great Priest's son.\nI hope we meet again.\nBut...
+0XA35892	vars 1->0	{1E}さて{1A}また会うことができるかな？\n{1A}はは{1A}ははは\n{1A}はっはっはははははは·81·	Now, shall we meet again?\nHaha hahaha\nhahhahahahahaha...
+0XA3ACC9	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XA496D5	page_breaks 4->3	しかも{1A}＠Ｍどのは{1A}あの…\n{1A}モンビット族の大神官様だったとは\n{1A}私{1A}二重のよろこびです{1B}\n{1E}この上は{1A}この国の邪悪の王\n{1A}邪王レッダを倒すために\n{1A}	And @M... you're\nMonbit tribe's Great Priest.\nDouble joy.\nHelp me beat evil king Redd\nall I can.\n{1E}\nTh
+0XA49978	page_breaks 3->2	うわっははは{1B}{1A}また会ったのお\n{1A}それとも{1A}おぬし{1A}忘れたかいや？\n{1A}なんだ、？{1A}びびっとるのかよ\n{1E}名ばかりの{1A}ドラゴンを連れおって\n{1A}あいかわらず{	Wow, haha, we met again.\nOr did you forget?\nWhat? Are you scared?\nBringing the titular dragon,\nas usual, e
+0XA53B6B	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XA5A544	short_for_jp 0.41	邪帝ギールさまよ{1B}{1A}ごらんあれ{1B}\n{1A}今{1A}このおろかなる者の魂を\n{1A}ギールさまに{1A}ささげましょうぞ{1B}	look\nI'll offer\nto Gheel-sama
+0XA5A625	vars 1->0	{1E}私は{1A}楽しみに待っているよ\n{1A}だがな{1A}我が城まで来れるかな？\n{1A}海をこえねば{1A}ならんのだぞ·81·	I'm waiting eagerly.\nCan you reach my castle?\nYou must cross the sea...
+0XA5A65D	vars 1->0	{1E}海は{1A}恐ろしいところよ\n{1A}バーブのような{1A}まぬけはおらぬわ\n{1A}楽しい旅だとよいな{1B}{1A}はははは·81·	Sea is terrifying. No fool\nlike Baab.\nHope your trip's fun.\nHahaha...
+0XA5F90B	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XA762A1	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XA8730C	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XA9A720	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XAAF6F8	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XAC1AF7	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XAC9C2F	vars 1->0	{1E}北{1A}マランゼの村\n{1A}東{1A}モンビットの遺跡\n{1A}南{1A}高山のため通行不·89·	N: Maranze Village\nE: Monbit Ruins\nS: High mountains, no way
+0XAD2CFF	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XAD32F0	vars 1->0	·11·の{1A}攻撃{1B}	[11]'s attack[1B]
+0XADC41A	vars 1->0	{1E}なだれ注意{1B}\n{1A}大声を出すな{1B}\n{1A}{1A}{1A}−エルパの村・村長·81·	Avalanche!\nDon't shout.\n- Elpa Village Chief -
+0XAE58F0	questions 1->0	ニ<87BE?>ゴネそれは\nここでは{1A}使えない{1B}	Nigone 87 can't be used\nhere.
+0XAE5AEB	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XAF9234	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XB0A5CF	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XB125E6	short_for_jp 0.44	おりゃー{1B}\n{1A}これでも{1A}くらえい{1B}{1B}	Hah! Take this!
+0XB127DB	vars 1->0	{1E}さて{1A}おまえたち\n{1A}あくまでも{1A}わしを倒そうなどと\n{1A}夢を見ておるようだが·81·	Now then, you lot.\nIt seems you still dream\nof defeating me...
+0XB16C71	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XB1BA7D	page_breaks 2->1	足を{1A}すべらしちまってよ\n{1A}落っこっちまうよ\n{1A}\n{1E}な{1A}頼むよ\n{1A}手を{1A}かしてくれよ\n{1A}助けてくれよ{1B}{1A}な{1B}{1A}な{1B}\n{1E}は{1	Don't let your feet slip.\nI'm going to fall\nI beg you\nGive me your hand.\nPlease help me{1E}quickly, quickl
+0XB1BADC	short_for_jp 0.41	オンアダを{1A}助けますか？\n{1A}\n{1A}	help Onada?
+0XB1BB10	short_for_jp 0.14	あーれーっ{1B}\n{1A}\n{1A}	Ah,
+0XB1BB1C	page_breaks 2->1	そ{1A}そんな\n{1A}せっしょうな…{1A}あ{1A}あああっ\n{1A}手{1A}手が…\n{1E}ひゃあー{1B}\n{1A}\n{1A}\n{1E}おぼえてろー{1B}{1B}\n{1A}\n{1A}	Right.\nWhat a shame...aaah!\nMy hand...\nHyaaah\n{1E}\nRemember this!
+0XB287D1	vars 1->0	{1E}ウイーッ{1A}ヒック…\n{1A}うれしいねぅ{1A}酒はうまいし\n{1A}ビング様は{1A}きれいとくりゃあ·81·	Whee! Hic...\nSo happy. Booze is good,\nLady Bing is beautiful...
+0XB28924	page_breaks 1->0	{1E}この城に{1A}魔女が住むなんて\n{1A}とんでもない{1A}デマだったぜ{1B}\n{1A}\n{1E}だって{1A}そうだろ？\n{1A}あんなに{1A}きれいでやさしい\n{1A}ビング様が{1A}魔女に	Witch here? False rumor.\nRight?\nKind, fair Lady Bing\ncan't be a witch!
+0XB28A14	page_breaks 1->0|vars 1->0	{1E}うちの女房ときたら\n{1A}何かというと\n{1A}しつこくていけねぅ\n{1E}そこへいくと\n{1A}ここは{1A}わずらわしくなくて\n{1A}気に入っちまったね{1A}へへへ·81·	My wife nags me about\neverything. It never ends.\nBut here there's no hassle,\nand I like it. Heh heh...
+0XB28C6F	page_breaks 1->0|vars 1->0	{1E}おお{1A}我らが\n{1A}ビングさま、…\n{1A}オーロラの鏡なんて…\n{1E}きっと{1A}おいらが見つけて\n{1A}ぶちこわしてやりますよぇ…\n{1A}ビングさま、·81·	Oh, our Lord Bing... The\nAurora Mirror... I'll surely\nfind it and smash it to bits,\nLord Bing...
+0XB28CB9	page_breaks 1->0	{1E}酒を飲めば{1A}飲むほど\n{1A}料理を食べれば{1A}食べるほど\n{1A}何か{1A}忘れていくようだ…\n{1E}何かしに{1A}来たはずだったんだけど\n{1A}…ま…いいかっ{1B}\n{1A}楽し	The more I drink and eat,\nthe more I seem to forget\nsomething... I came here for\nsomething... Well... whate
+0XB2C6EC	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XB3CC0F	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XB4DED2	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XB50906	vars 1->0	{1E}オンアダか{1A}あいかわらず\n{1A}調子のよい{1A}ツラをしとるの\n{1A}フフフフ{1A}ところで·81·	Onada. Still that\n{1A}smug face. Heh.\n{1A}By the way...
+0XB50957	vars 1->0	{1E}フフフ{1A}まあ{1A}よいわ\n{1A}我が{1A}氷の城へ入ったからには\n{1A}あやつらの{1A}運命は決ったも同·91·	Heh heh. Fine.\nIn my ice castle,\ntheir fate is sealed.
+0XB509E8	vars 1->0	{1E}えっへへへ{1B}\n{1A}こりゃどうも{1A}邪王ブールさま\n{1A}ところで{1A}せんえつながら·81·	Ehehehe. Thanks, Evil King\nBoole. By the way...
+0XB50B29	vars 1->0	{1E}オンアダよ\n{1A}城の床は{1A}すべりやすいのでな\n{1A}気をつけろよ{1A}フフフ·81·	Onada. Castle floors slick.\nWatch it. Heh...
+0XB5BF02	vars 1->0	{1E}長く{1A}そしてつらい旅をな…\n{1A}ふふふ{1A}ふふ\n{1A}ふははははは·81·	Long, hard trip... Fufu. Fufu.\nFuhahaha...
+0XB62F36	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XB6DE37	short_for_jp 0.38	くそっ{1A}くそっ{1A}くそーおっ{1B}\n{1A}なめたまねを{1A}しゃーがって{1B}\n{1A}	Damn, dammit, dammit.
+0XB71E98	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XB85CC0	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XBFAA84	vars 4->0	·19··10·ぅマ？·10··16·マ{1A}	[19][10]Ma?[10][16]ma{1A}
+0XC00823	vars 1->0|short_for_jp 0.44	ロゾ·73·チむツょデ声の出演{1A}{1A}{1A}{1A}{1A}{1A}銀河{1A}{1A}万丈\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}岸野{1A}{1A}幸正\n{1A	\Voice Cast: {1A}Galaxy\nBanjou\nKishino {1A}Yukimasa\nInoue {1A}Amami
+0XC0086D	short_for_jp 0.41	声の出演{1A}{1A}{1A}{1A}{1A}{1A}佐藤{1A}{1A}正治\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}江森{1A}{1A}浩子\n{1A}{1A}{1A}{1	\Voice Cast: Sato\nMasaharu\nEmori Hiroko\nKakegawa Hirohiko
+0XC008AF	short_for_jp 0.36	声の出演{1A}{1A}{1A}{1A}{1A}{1A}宮内{1A}{1A}幸平\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}関根{1A}{1A}明子\n{1A}{1A}{1A}{1	\Voice Cast: Miyauchi\nKohei\nSekine Akiko\nMachi Yuji
+0XC00A7F	short_for_jp 0.44	プロデューサー{1A}{1A}{1A}青山{1A}{1A}英治\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}小山{1A}{1A}俊典	producerAoyamaHideji\nKoyamaToshinori
+0XC00AF2	short_for_jp 0.38	マップデザイン\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}本間{1A}{1A}友貴\n{1A}{1A}{1A}{1A}{1A}{1A}（シープロジゥクト）	map design\nHonmaTomoki\n(Seiproject)
+0XC00B22	short_for_jp 0.44	シナリオメッセージ\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}榎本{1A}{1A}一夫\n{1A}{1A}{1A}{1A}{1A}{1A}（シープロジゥクト）	scenario message\nEnomotoKazuo\n(Seiproject)
+0XC00B73	short_for_jp 0.42	プログラマー{1A}{1A}{1A}{1A}安部{1A}{1A}利也\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}若林{1A}{1A}哲也	programmerAbeRiye\nWakabayashiTetsuya
+0XC00B9D	short_for_jp 0.37	デザイナー{1A}{1A}{1A}{1A}{1A}岡田{1A}{1A}寿夫\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}瓜田{1A}{1A}智昭\n{1A}{1A}{1A}{1A}{	\Designer: Okada\nToshio\nUrata Tomoaki\nSato Daisuke
+0XC00BDC	short_for_jp 0.29	デザイナー{1A}{1A}{1A}{1A}{1A}伊藤{1A}{1A}真希\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}向井{1A}{1A}由美	designerItoMaki\nMukaiYumi
+0XC00D0B	vars 1->0	エンデァングテーマ協力\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}フ·73·ンハウス\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}メリーゴーランド	Ending Theme Help\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}F\nHouse\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Merry-Go-
+0XC00D3B	short_for_jp 0.28	{1A}{1A}{1A}バーニングパブリッシャーズ\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}ＩＰＡ	burning publishers\nIPA
+0XC00D60	short_for_jp 0.35	タイトルロゴデザイン\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}島田{1A}{1A}英明\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}	title logo design\nShimadaHideaki\n(BGS)
+0XC00D96	short_for_jp 0.43	アシスタント{1A}{1A}{1A}{1A}中村{1A}奈々絵\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}西野{1A}美保子	assistantNakamuraNanae\nNishinoMiho
+0XC00DC2	short_for_jp 0.42	アシスタント{1A}{1A}{1A}{1A}中沢{1A}{1A}栄美\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}金沢{1A}{1A}昌子	assistantNakazawaEimi\nKanazawaMasako
+0XC00DEC	short_for_jp 0.31	協力\n{1A}{1A}{1A}{1A}{1A}バナナグローブスタジオ	Cooperation
+0XC00E02	short_for_jp 0.16	協力{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}松本{1A}{1A}常男\n{1A}{1A}{1A}{1A}{1A}{1A}（ガャラメル・ママ）	(GaramelMama)
+0XC00E2D	short_for_jp 0.37	スペシャルサンクス\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}さくまあきら\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}桝田{1A}{1A}省	special thanks\nsaku maohira\nMasudaShoji
+0XC00EDB	short_for_jp 0.35	スペシャルサンクス\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}安田{1A}{1A}圭吾\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}和気{1A	special thanks\nYasudaKeigo\nWakiMasanori
+0XC00F19	short_for_jp 0.44	川田{1A}{1A}忠之\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}高津{1A}{1A}敏之\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}市沢	Kawada Tadayuki\nTakatsu Toshiyuki\nIchizawa Yasuhiro
+0XC00FB6	short_for_jp 0.38	スペシャルサンクス\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}藤井{1A}{1A}康博\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}小林{1A	special thanks\nFujiiYasuharu\nKobayashiIsamu
+0XC01063	short_for_jp 0.41	企画{1A}{1A}{1A}{1A}{1A}{1A}シープロジゥクト	planSeiproject
+0XC25B88	vars 1->0	{1E}モンビット族の大神官だとか\n{1A}王女だとか言っても\n{1A}このような{1A}子供らに…ほほほ·81·	Great Priest, princess,\nwhatever. Kids like these...\nhoho...
+0XC25BF9	vars 1->0	{1E}あなたたち{1A}私が{1A}女だからって\n{1A}やさしくすると思ってたら\n{1A}大きなまちがいよ{1A}ほほほほほ·81·	Thought I'd go easy as a\nwoman?\nBadly mistaken. Hohohoho...
+0XC25C57	page_breaks 1->0	ま…まあっ{1B}\n{1A}それは{1A}オーロラの鏡ですね\n{1A}\n{1E}私は{1A}その鏡の輝きは\n{1A}好きでは{1A}ありませんの\n{1A}ね{1A}それを{1A}捨ててくださいな…	Well... well...\nThat's Aurora's mirror.\nI hate its shine. Toss it\naway...
+0XC25E2E	short_for_jp 0.41	{1E}えっ{1B}？{1A}私が…{1A}邪王{1B}？\n{1A}あら{1A}どこでそのような\n{1A}根も葉もない{1A}うわさを…ほ	What? I.. Evil King where did
+0XC26127	vars 1->0	{1E}決して{1A}臆して{1A}逃げるでないぞ{1B}\n{1A}必ず{1A}この邪帝ギールの元へ\n{1A}来るのだぞ{1B}{1A}はは…ははははは·81·	Never flee in fear!\nCome to evil Emperor\nGheel!\nHa... ha ha ha ha...
+0XC26189	vars 1->0	{1E}このギール\n{1A}なかなかに{1A}感心させられたぞ\n{1A}だがな·81·	This Gheel\nis quite impressed.\nBut...
+0XC261D1	vars 1->0	{1E}私は{1A}はなから\n{1A}あ奴らなど{1A}あてにはしとらん\n{1A}私の信ずるものは·81·	From the start\nI never counted on them.\nWhat I believe is...
+0XC2EA3E	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XC396A5	questions 1->0	{1E}なんだ、？{1A}その程度の腕で\n{1A}邪帝ギール	What, with such mediocre
+0XC4390F	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XC65429	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XC701D3	page_breaks 1->0	浮遊城には{1A}約束どおり\n{1A}あたしたちで{1A}穴を開けたわ{1B}\n{1A}\n{1E}城の穴から{1A}忍び込んで\n{1A}きっと{1A}あの憎い{1A}ギールを\n{1A}やっつけて{1A}ください	Castle's as promised.\nWe made a hole.\nSneak in via castle hole.\nBeat hated Gheel.
+0XC70229	page_breaks 1->0	おっとっと{1B}\n{1A}気をつけとくれよ\n{1A}\n{1E}虫メカネを{1A}持っているなら\n{1A}そこで{1A}のぞいて\n{1A}見とくれよ{1B}	Oops Be careful\nIf you have\nlook there\nand check it out
+0XC70273	vars 1->0	{1E}おれたち{1A}邪帝ギールの呪いで\n{1A}小さくされちまったんだ\n{1A}ひどい奴だよ{1A}あのギールは·81·	We were shrunk by\nEmperor Gheel's curse.\nGheel's so cruel...
+0XC702A6	vars 1->0	{1E}そういえば{1A}ギールの奴\n{1A}いつになく{1A}あわてて\n{1A}帰ってきたが·81·	Gheel returned panicked,\nmore than\never...
+0XC703FD	page_breaks 3->2	下界へ{1A}行かれるんでしょ{1B}？\n{1A}だったら{1A}光のエレベーターを\n{1A}お使いください\n{1E}ぼくたちが{1A}くずれた岩を\n{1A}かたづけて{1A}おきましたからね{1B}\n{1A}	You're going to the lower\nworld, right?\nThen take the elevator of\nlight\nPlease use it{1E}The rock we crumb
+0XC751EF	vars 1->0	{1E}にしても{1A}岩の下じきにならぬとは\n{1A}運のよい{1A}奴めらよのう\n{1A}ふふふふ·81·	Still, not crushed\nby the rock? Lucky.\nHeh heh heh...
+0XC77271	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XCDB6D3	vars 4->1	さ·11·ロロぃ·11·ノ、·19··10·ノ	<11>ro @[11] no
+0XD06111	vars 2->0	を·18·を·19·を{1A}を{1B}を？をーを{1E}を·1F·を、を？を？をあハぁハいハぃハうハぅをえをぇをおをかをがをきをぎをくをぐを？をけをげをこをごを	Wo[18] wo[19] wo, wo?\nWo? Wo--\n{1E}Wo[1F], wo? wo? Ah ha\nhee hee hu hu e eh o
+0XD14AB5	vars 1->0	{1E}ふふふふ…{1A}·15·人の邪王よ\n{1A}そなたたちの{1A}真の姿を\n{1A}現す時が{1A}きたよう	Fufufu... [15] Evil Kings.\nTime has come for you\nto show your true forms.
+0XD14B51	short_for_jp 0.44	我を恐れぬ{1A}そやつらをうて{1B}\n{1A}モンビット族を{1A}滅ぼせ{1B}\n{1A}それに従う{1A}ドラゴンを倒すのだ{1B}	Destroy those\nand defeat dragon
+0XD14DAD	page_breaks 6->5	私は{1A}平和を見守る神として\n{1A}二度と再び{1A}邪帝ギールが\n{1A}その姿を{1A}見せること無きよう\n{1E}このォリアランドの大火山を\n{1A}封印することとしよう{1B}\n{1A}\n{1E	As the god who keeps\nwatch over peace, so\nthat evil emperor Gheel\nshows himself no more.\nI will seal this 
+0XD194A6	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XD3FF36	page_breaks 5->3	大神官＠Ｍよ\n{1A}王女＠Ｑよ{1A}そして\n{1A}聖竜＠Ｄよ\n{1E}そなたたちは{1A}ここで\n{1A}倒れてしまっては\n{1A}ならんのだ{1B}\n{1E}邪帝ギールを{1A}倒し\n{1A}世界の	Great Priest @M,\nPrincess @Q, and\nHoly Dragon @D.\nYou must not fall\nhere, of all places.{1E}Defeat the evi
+0XD40148	page_breaks 3->2	さて{1A}よくぞ来た\n{1A}大神官＠Ｍよ{1A}そして\n{1A}王女＠Ｑと聖竜＠Ｄよ{1B}\n{1E}邪帝ギールは\n{1A}ォリアランドの{1A}大火山にて\n{1A}邪悪の力を{1A}蓄えていよう\n{1E	Well, you came. Great\nPriest @M, and Princess\n@Q and Holy Dragon @D.\nEvil Emperor Gheel is\nat the great vo
+0XD403F1	vars 1->0	{1E}だが{1A}世界の危機は変らぬ\n{1A}邪悪の根源たる{1A}邪帝ギールを倒し\n{1A}世界に{1A}平和をもたらせねば·81·	The world's crisis stays.\nBeat Gheel, root of evil,\nand bring peace to\nthe world.
+0XD4048C	vars 1->0	{1E}今こそ{1A}そなたたちに\n{1A}我が意志を{1A}ゆだねよう\n{1A}そして{1A}その意志の証を·81·	Now I entrust my will to\nyou. And as proof of that\nwill...
+0XD404E0	page_breaks 1->0	ドラゴンよ{1A}我が意志を\n{1A}その体に{1A}受けとめよ{1B}\n{1A}そして{1A}今より…\n{1E}聖なるドラゴンたれ{1B}\n{1A}平和の使途\n{1A}聖竜となって{1A}はばたくのだ{1B}	The holy dragon's power\nUse it well.\nDefeat the evil emperor\nGheel.
+0XD4056F	vars 1->0	{1E}更に{1A}強大な軍団をひきい\n{1A}世界を{1A}邪悪のはびこる\n{1A}恐怖の魔界と{1A}せんがために·81·	He leads a greater army\nto make the world a realm\nof terror where evil runs\nwild...
+0XD4087C	page_breaks 3->1|short_for_jp 0.32	では{1A}そなたたち…\n{1A}\n{1A}\n{1E}ギールが再び{1A}世界に現れる前に\n{1A}そなたたちの力にて\n{1A}邪悪なる野望を{1A}打ち砕け{1B}\n{1E}聖竜となりし{1A}ドラゴンは\	Then you...\n{1E}Before Gheel returns,\ncrush evil ambition\nwith
+0XD40949	page_breaks 2->0|names 0->1	ギールが再び{1A}世界に現れる前に\n{1A}そなたたちの力にて\n{1A}邪悪なる野望を{1A}打ち砕け{1B}\n{1E}聖竜となりし{1A}ドラゴンは\n{1A}大火山を鎮め\n{1A}火口内へと{1A}舞い降り	The Monbit tribe's mission\nis to protect peace.\nJoin forces with Holy\nDragon @D\nand defeat evil.
+0XD5D857	page_breaks 2->1|vars 1->0	{1E}海を渡って{1A}旅をしているのなら\n{1A}とっても美しく{1A}いい町があるって\n{1A}話を{1A}聞いたことがあるだろ？\n{1E}そいつは{1A}どうも怪しい話さ\n{1A}真実の玉でもあれば\n{	Cross the sea? You've heard\nof a lovely, fine town, right?\nThat story is suspect\nWith a truth orb you'd kno
+0XD70377	page_breaks 1->0|vars 2->1	ゾ·14·ヂネッ{1E}いらっしゃい{1B}{1A}温泉宿屋です\n{1A}泊りは＠·10·ゴールド{1A}泊りますか？\n{1A}	Welcome to the hot spring\ninn.\nStay for @[10]Gold?
+0XD70507	vars 1->0	{1E}お客さん{1A}それ以上\n{1A}お金は{1A}持てないようですが·81·	Customer more no money...
+0XD840E9	vars 1->0	{1E}北{1A}マランゼの村\n{1A}東{1A}モンビットの遺跡\n{1A}南{1A}高山のため通行不·89·	N: Maranze E: Monbit Ruins\nS: Mountains, no passage
+0XD8D515	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XDBDBBF	short_for_jp 0.44	攻撃力が＠·11·になった{1B}\n防御力が＠·12·になった{1B}	@[11][1B]\n@[12]
+0XDCC388	page_breaks 3->1	{1E}おっほっほ\n{1A}今日は{1A}勝ったぞぇ{1B}\n{1A}\n{1E}これで{1A}帰りゃあ\n{1A}あの{1A}口うるさい{1A}ばあさまも\n{1A}ええ顔すんじゃろ…\n{1E}じゃが{1A}も少	Ho ho ho.\nI won today!\nIf I go home now,\neven that nagging granny\nwill look pleased...{1E}But I want to pl
+0XDCC4E0	page_breaks 2->1	{1E}レース場でしたら{1A}二階です\n{1A}そちらの階段をのぼって{1A}右手の\n{1A}券売所で{1A}券をお求めください\n{1E}また\n{1A}一階の交換所にて{1A}当り券と\n{1A}物品の交換を行	Racetrack is on floor 2.\nGo up those stairs; buy at\nthe\nright booth.\n{1E}\nTrade winning tickets for\ngood
+0XDCC607	vars 1->0	{1E}当り券{1A}·11·枚と{1A}交換しますか？\n{1A}\n	Exchange for [11] winning\ntickets?
+0XDCC638	vars 1->0	{1E}なんと{1B}\n{1A}·15·枚と交換ですか？\n	What! Exchange [15] tickets?
+0XDCC693	vars 2->0	{1E}はい{1B}{1A}·11·枚と交換ですね\n{1A}では{1A}·14·つの木の箱の中から\n{1A}好きな箱を{1A}選んでくださいね	Yes, exchange for [11]\ntickets. Now choose any\nbox from the [14] wooden\nboxes.
+0XDCC71D	vars 2->0	{1E}はい{1B}{1A}·13·枚と交換ですね\n{1A}では{1A}·14·つの銅の箱の中から\n{1A}好きな箱を{1A}選んでくださいね	Yes, exchange for [13]\ntickets. Now choose any\nbox from the [14] copper\nboxes.
+0XDCC7A7	vars 2->0	{1E}はい{1B}{1A}·15·枚と交換ですね\n{1A}では{1A}·14·つの金の箱の中から\n{1A}好きな箱を{1A}選んでくださいね	Yes, exchange for [15]\ntickets. Now choose any\nbox from the [14] gold\nboxes.
+0XDCCA80	page_breaks 1->0	＠·11·さんは\n{1A}持ち物がいっぱいだね\n{1A}\n{1E}どれかを売るか\n{1A}捨ててから\n{1A}また来てくださいね{1B}	Your bag is full, @[11].\nSell or toss something,\nthen come back.
+0XDD5398	vars 1->0	ロ{1A}鎖匿·14·	Ro hide[14]
+0XDD5620	vars 1->0	ロ{1A}ずニらニ·14·	Ro confuse[14]
+0XDD5954	vars 5->4	·11·等を{1A}当てれば\n{1A}すてきな品物と{1A}交換できる\n{1A}当たり券を{1A}さしあげますよ{1B}\n{1E}さあ{1A}さあ\n{1A}レースも{1A}今や最高潮だ{1B}\n{1A}券·11	@[11] etc. Exchanged for nice\nitems.\nWinning ticket for you. Come\non!\nRace peaking. Tickets{1E}@[11]@[10]@
+0XDD59E7	vars 3->0	だめ{1A}だめ{1A}お客さん\n{1A}券は{1A}·11··10··10·ゴールドだよ{1B}\n{1A}お金を{1A}持ってからおいでよ{1B}	No, no, no, sir.\nThe ticket is [11][10][10] gold.\nCome back with the money.
+0XDD5A90	vars 4->1	＠·10·コ−スの券だね{1B}\n{1A}では{1A}·11··10··10·ゴールド\n{1A}いただきますよ{1B}	@[10]course ticket.\nSo [11][10][10]Gold\nItadakimasuyo
+0XDD5AF9	page_breaks 1->0	やったね{1A}お客さん{1B}\n{1A}おめでとう{1B}\n{1A}\n{1E}では{1A}レース券と引き換えに\n{1A}当たり券を{1A}さしあげましょう{1B}\n{1A}	Well done, customer.\nCongratulations\nFor a race ticket,\nHere's the winning ticket.
+0XDD5E38	vars 3->0	約束通り{1A}借金{1A}返しちゃうよん\n{1A}倍にして…\n{1A}はい{1A}·12··10··10·ゴールド{1B}	I'll pay off the debt as\npromised.\nDouble it...\nYes[12][10][10]Gold
+0XDD5F14	vars 1->0	{1E}こんなことなら\n{1A}兄ちゃんの{1A}言った通り\n{1A}島を{1A}出なければ{1A}よかった·81·	Like my brother said,\nI should not have left\nthe island...
+0XDD5F40	vars 1->0	{1E}お願い{1B}{1B}\n{1A}お金{1A}貸して{1A}ほしいのねん{1B}\n{1A}倍にして{1A}返すから·81·	Please!\nLend me money.\nI'll pay back double...
+0XDD5F69	vars 3->0	{1E}ね{1B}{1A}ね{1B}{1A}ねったら{1A}ねっ{1B}\n{1A}·11··10··10·ゴールド{1A}借金させてねん？\n	Hey, hey, hey, listen!\nLend me [11][10][10] gold,\nwill you?
+0XDD5F8F	vars 2->1	私は{1A}ぜったいに\n{1A}次は{1A}第·11·コースが\n{1A}·11·等だと{1A}思うわ{1B}\n{1E}なぜって…\n{1A}やっぱり\n{1A}女の勘って{1A}やつよ{1B}	I'm sure\nNext is course\n11. I think it's @[11] etc.\nWhy...\nAs expected{1E}A woman's intuition
+0XDDE2D8	page_breaks 1->0|vars 2->0	あのー\n{1A}お客さん{1B}\n{1A}\n{1E}お金が{1A}足りないようですね\n{1A}今度来る時は{1A}·15··10·ゴールド\n{1A}用意して{1A}来てくださいねっ{1B}	Um Customer\ndon't have enough\nNext time, come prepared\nwith 150 gold
+0XDDE31E	vars 2->0	では{1A}·15··10·ゴールド\n{1A}いただきます{1B}\n{1A}	15 10 gold\nItadakimasu
+0XDE6B88	page_breaks 2->1|vars 1->0	長らく{1A}おまたせいたしました\n{1A}第·11·部は{1A}ォヲイコちゃんの\n{1A}ダンスでありまーす{1B}\n{1E}お客様に{1A}ご注意いたします\n{1A}踊り子には{1A}手を触れないよう\n{1	Sorry for the long delay.\nPart 11 is Owoiko-chan.\nIt's a dance\nA reminder to our customers\nDon't touch the
+0XDE6C04	vars 1->0	{1E}はいっ{1B}{1A}盛大なる拍手\n{1A}ありがとう{1A}ございましたっ{1B}\n{1A}つづいては·81·	Yes! Thank you for the\ngreat applause. Next up...
+0XDE6C2E	vars 1->0	第·12·部{1A}ふしぎふしぎの\n{1A}大マージックを\n{1A}ご覧いただきましょう{1B}\n{1E}お客様に{1A}ご注意いたします\n{1A}舞台には{1A}あき缶やゴミは\n{1A}投げないよう{1A}お	Part 12: Mysterious,\nmysterious big magic.\nLet's watch.{1E}Customers: no empty cans\nor trash on the stage.\
+0XE042FE	short_for_jp 0.36	見てください\n{1A}おれたち{1A}元の姿に\n{1A}戻れたんですよっ{1B}	to our original

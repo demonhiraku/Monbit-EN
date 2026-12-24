@@ -1,0 +1,2965 @@
+# FILEMAP — where everything is
+
+Generated from `git ls-files` by `python build/filemap.py`; every line under a file name is
+that file's own first description, not a summary. Regenerate after adding files.
+
+`3294` tracked files: `4` at the root, `14` in `.agents/`, `0` in `docs/`, `1` in `tools/`, `3275` in `build/` (`286` flat, `12` subdirectories).
+
+## Start here
+
+| question | open |
+|---|---|
+| what are the rules / what must I never do | `BOOT.md` -> `AGENTS.md` -> `build/notes/rules.md` |
+| what is true about the engine (measured) | `build/notes/engine.md` section `HARDENED` |
+| what state is the work in | `NEXT.md` (live block) + `TASKS.md` + newest `build/tr/handoff_s*.md` |
+| which tool/command does this job | `python build/tools.py` (`build/TOOLS.md`) |
+| where is the canonical rewritten script & style guide | `build/tr/rewrite/final_en.tsv`, `style_guide.md`, `canon_names.tsv`, `build/tr/rewrite_plan.md` |
+| how do I run the build | `build/notes/ops.md` + `build/disc_only_assemble.sh` |
+| is the shipped disc correct | `python build/verify_outputs.py` (39 checks) |
+| do all gates pass | `python build/gate_sweep.py --quick` |
+| is the toolchain sane | `python build/selftest_build_tools.py` |
+| where does our code and data live (card bank `$68`, name-entry pages, hooks) | `build/notes/bank_layouts.md` |
+| how do I test something in the emulator (automated, no fumbling) | `python build/gg_harness.py run build/gg_scenarios/<x>.json` — skill `geargrafx-harness`; ops in `build/gg_scenarios/README.md` |
+| which savestates exist, and which disc each one loads on | `build/STATE_MAP.md` — **514** states scanned from the git-ignored `build/states*/` dirs, grouped by `content_crc`; states are not tracked, so this map cannot list them. Refresh with `python build/state_map.py --write` |
+
+## The evidence you actually open
+
+| file | rows | what it decides |
+|---|---|---|
+| `build/tr/corpus.tsv` | 18,057 | the release corpus (derived - never edit; fix the draft) |
+| `build/tr/en_all_rec.tsv` | 18,057 | the merged work set the fitter reads |
+| `build/tr/dte_out_rec.tsv` | 18,057 | the fitted/encoded bodies that get written |
+| `build/tr/markerless_enum.tsv` | 11,129 | per-occurrence marker-less ledger (regenerated each build) |
+| `build/tr/markerless_pending.tsv` | 154 | marker-less bodies deliberately not written, with reasons |
+| `build/tr/markerless_heads.tsv` | 19 | the MEASURED text heads (14 and 6) and their state evidence |
+| `build/tr/ui_strings.tsv` | 2,053 | UI/table entries + `region` kind (text/fragment/ascii/devtool) |
+| `build/tr/ui_work.tsv` | 6 | the UI work list - 0 rows means no UI label is untranslated |
+| `build/tr/glued_tag_blocked.tsv` | 35 | the +1 B word-loss queue (ratcheted, needs wording) |
+| `build/tr/jp_census.tsv` | 10 | still-Japanese count by class (the ratchet the build reads) |
+| `build/untranslated_report.tsv` | 41 | what the gates report as left, per class |
+| `build/tr/region_class.tsv` | 275,751 | text/code/data verdict per unowned region |
+| `build/tr/outside_prose_baseline.tsv` | 24 | prose outside every class (22 triaged) |
+| `build/gate_baselines.json` | 84 | every ratchet value, with the reason for each |
+| `build/PINS.tsv` | 8 | pinned artifact hashes (the release contract) |
+| `build/CHAIN.json` | 55 | layer hashes: disc -> body -> code -> card |
+
+## Root
+- `.gitattributes`
+- `.gitignore`
+- `README.md` — Seiryuu Densetsu Monbit — English Translation (PC Engine CD-ROM²)
+- `TASKS.md` — TASKS — open work (checkboxes, cross-session)
+
+## .agents/ (repo-local portable skills, 14 files; indexed in `build/SKILLS.md`)
+- `.agents/skills/geargrafx-harness/SKILL.md` — Geargrafx harness — one scenario, one command, one verdict
+- `.agents/skills/pce-cd-text-engine/SKILL.md` — PC Engine CD text engines
+
+## tools/ (standalone, not part of the build)
+- `tools/history.py` — Derive dated history from git for every project doc.
+
+## docs/ (proposal + audit; the ACTIVE one is v3)
+
+## Prior art — cloned references (29, in `build/vendor/_ref/`, git-ignored)
+
+Read `build/prior_art_notes.md` before touching one; never import from here in shipped code.
+Ask this list BEFORE writing a tool - the BPS encoder already had three copies when one was written.
+
+- `Alshark-PCECD-En/` — Python PCE Super CD toolchain; `tools/reinsert.py` writes in COOKED 2048-B sector space, `cdecc.py` is a pure-Python EDC/ECC fixer, `huc6280dis.py` + JSON ops
+- `Atlas/` — script insertion with pointer relocation - EVALUATED, NOT A FIT (Monbit uses custom card-bank $6A-$7F relocation via build/reloc_text.py)
+- `AuroraQuest-English/` — Aurora Quest: Otaku no Seiza in Another World — English Translation
+- `benkei-gaiden-pce-en/` — stdlib PCE extract/fit/.tbl tooling + tests; `tools/fit.py` is the per-ENTRY budget model (different shape from our per-body fitter)
+- `bssmpcetools/` — Sailor Moon PCE-CD toolchain, assets-heavy (same blackt family)
+- `dis6280/` — small HuC6280 disassembler (a second opinion for our decoder)
+- `emdrtools/` — Emerald Dragon FULL-SOURCE rebuild: discaster/libpce/blackt - the rebuild pipeline reference
+- `Etripator/` — PCE disassembler with `--cd` mode + JSON section config; the reference CD-track disassembly
+- `ezrominject-main/` — SJIS injector + the BIOS font->Latin hack (`patch_kanji2latin_letters_only.py`, offsets 0x138A2 / 0x31FDA) - measured as NOT what Monbit's intro uses
+- `hexstring/` — trigraph/pair-selection study - the variable-length lever if 96 DTE codes stop being enough
+- `huc6280disasm/` — small HuC6280 disassembler (cross-check)
+- `linda3pce-english/` — Linda³ (PC Engine Super CD-ROM²) English translation v1.1
+- `mcp-crawl4ai-rag/` — crawl4ai RAG MCP server - doc retrieval, not PCE
+- `PCE-Disasm/` — PCE disassembler (cross-check)
+- `pceconv/` — shell script that rips/converts PCE (Super)CD data
+- `pidoltools/` — Private Eye Dol toolchain (same author/family as tenmatools)
+- `redumper/` — low-level CD dumper - validate the built cue/bin from an independent rip
+- `romtranslate-studio/` — Rust extractor/inserter with PCE-CD support + EDC/ECC (its tools are GBA/NDS TELA)
+- `snatcher/` — Snatcher PCE disassembly/reassembly
+- `snatcher-pce-english/` — AI-assisted translation toolchain: `translation/dte.py`, `asm6280.py`, `cpu6280.py`, `font.py` - a second DTE/asm implementation
+- `snatcher-reassembly/` — byte-identical reassembly: `lint_pceas.py` (pceas byte-traps), `dump_to_pceas.py` (independent disassembler), `REASSEMBLY.md` IPL map, hardware constants
+- `snatcher-translated/` — THE closest analogue (same hardware, same box model); `pce/tools/pcedict.py` is a per-module CELL dictionary, `pce_words.py` shows a relocatable design
+- `SYSCARD_Translatefont/` — stock BIOS glyph sets (`font8x12.bin`, `font8x16.bin`) - compare before/after a font patch
+- `tengai-makyou-2-pce-cd-main/` — Ziria VWF + `tools/map_sectors.py` (derive a block head from sector structure), `extract_iso.py`/`hudson_vm.py`
+- `tenmatools/` — Tengai Makyou Ziria full rebuild toolchain (ODS/CSV script -> ISO)
+- `translate-retro-game/` — the playbook: `boxes.py` box gate, `jp_left.py` leftover-JP scan, `qa_gate.py` screenshot manifest, `bps.py`, record/replay input tapes
+- `TurboRip/` — disc ripper (ISO/WAV/CUE)
+- `xak-i-ii-pce-english-main/` — Xak I&II EN patch; `DEVELOPMENT.md` = the subtitle failure modes to design against
+- `yunatools/` — Yuna PCE-CD toolchain (blackt/discaster/libpce family)
+
+### vendored assets and directories (15, in `build/vendor/`, git-ignored)
+- `carddir/` — the card directory the core reads by default
+- `carddir_dte/` — the DTE card build (dte_patch output under the core's expected name)
+- `carddir_dte_ext/` — the EXT build's card - the harness needs `--sysdir build/vendor/carddir_dte_ext`, which must equal `build/card_dte_ext.pce`
+- `carddir_dte_rec/` — the REC build's card - the one the shipped disc installs
+- `curl/` — a vendored curl binary
+- `dshadoff/` — the BIOS font->Latin hack lineage (`xlateFont.asm`, `font8x12.bin`)
+- `dtedir/` — a `syscard3.pce` copy under another directory name (harness variants)
+- `edcre/` — Mode-1 EDC/ECC fixer - THE one the build runs (`edcre -k -s 230`)
+- `manuals/` — official Hu7 manuals (BIOS, PSG driver, software) - schema truth, but OCR'd
+- `mt/` — NLLB/CTranslate model weights (~GB, gitignored) for the local translation lane
+- `oss-pce-cd-bios/` — a real BIOS reimplementation on the same core - where the `tam`+IRQ finding was measured
+- `pcedev/` — OCR of the same manuals (`bios_ocr.txt`) - faster to grep than the PDF
+- `spleen/` — the 8x16 spleen font our VWF glyphs are built from (`.bdf`/`.psfu`)
+- `stocksys/` — the System Card 3.0 image the QA harness boots (`--sysdir build/vendor/stocksys`)
+- `sysdir/` — the same card under the harness's default directory name
+
+## build/ — flat (286 files)
+
+### BUILD CHAIN (6)
+- `disc_only_assemble.sh` — One command: rebuild the disc-only image (renderer + bootstrap + dispatcher + installer), patch the
+- `dte_assemble.sh` — DTE path: fit natural English to the COMPRESSED budget -> compress -> insert -> patch -> gate.
+- `ext_assemble.sh` — Extended-corpus build: the same chain as dte_assemble.sh, but over the corpus EXTENSION, and it
+- `ext_run.sh` — Translate the corpus extension (build/messages_full.tsv rows with in_corpus=no) in batches.
+- `rec_assemble.sh` — Recovery build: the same chain as ext_assemble.sh, over the extended corpus PLUS the 763 recovered
+- `rec_run.sh` — Translate the recovery work units (build/batches_rec/batch_NNN.tsv) in batches.
+
+### GATE (63)
+- `ascii_lane_gate.py` — Gate: text the game draws WITHOUT DTE must ship as literal ASCII, never a DTE code.
+- `audio_span_gate.py` — No text write may land on an audio-shaped span (ADPCM/sample/compressed data) in Track 2.
+- `banner_gate.py` — NAME-BANNER-1 gate: does a name-entry state carry the English banner, drawn the JP way?
+- `box_budget.py` — GATE-1 — the box budget, as a blocking gate over a fitted corpus TSV.
+- `call_sites_gate.py` — Pin the patched text-hook call sites: right bytes, right place, or fail.
+- `claim_target_gate.py` — Gate `claim_target`: a corpus claim must start where its message starts, and never on a refused head.
+- `code_aware_gate.py` — Gate adapter: stop the text layer from being aimed at code, tiles or font bitmaps.
+- `compass_slot_gate.py` — Gate: the status panel's compass must not be drawn from the resident font page's letter slots.
+- `coverage_gate.py` — Coverage gate: prove that every user-data byte of Track 2 is accounted for.
+- `declared_range_gate.py` — Every byte the build CHANGES in Track 2 must lie inside a DECLARED write span.
+- `desc_names_gate.py` — desc_names gate (s61 DESC-NAME-1, the user: "Full name alone"): every item description row in
+- `dispatch_runtime_gate.py` — Gate the runtime dispatch map: indirect-jump sites, their real targets, and patches that touch them.
+- `dispatch_targets_gate.py` — Gate: the renderer dispatcher's target table stores **target-1**, and every entry must resolve.
+- `dte_gate.py` — End-to-end gate for the DTE-compressed insertion.
+- `dup_record_gate.py` — Gate: a JP record that exists at TWO offsets must be translated at BOTH of them.
+- `enc_line_gate.py` — Gate: every encoded line fits the 26-byte line budget in the shipped stream.
+- `env_switch_gate.py` — Gate: no build step may change what ships because of an environment variable nobody set.
+- `fade_hook_gate.py` — Gate: the NAME-FADE-1 call site at bank $80 $5C9C must hold our hook.
+- `fidelity_gate.py` — Fidelity-review gate for Phase 3 (final_en.tsv).
+- `fit_policy_gate.py` — Phase 4 `fit_policy` gate: every fit-report overflow must have an explicit, current disposition.
+- `fragment_gate.py` — Fragment/pair gate: a string that runs past its sector WALL continues at the next sector's user
+- `gate_baselines.json`
+- `gate_sweep.py` — One read-only sweep of every text gate against the CURRENT artifacts.
+- `instance_map_gate.py` — Gate for Phase 1 rewrite registry artifacts under build/tr/rewrite/.
+- `l1_gate.py` — L1 gate — the message box may never ask for a sixth line.
+- `layout_guard_gate.py` — layout_guard — the bank-$68 slots are bounded by their NEXT OCCUPANT, and nothing crosses it.
+- `map_claim_gate.py` — Gate `map_claim`: no text claim may sit on a BG tile map, and the elder-scene map must ship pristine.
+- `markup_only_audit.py` — Gate hole: an English body made only of markup is not a translation, and no gate sees it.
+- `mode_panel_gate.py` — MODE panel + seal list + name presets: every `21 FB lo hi` record must DRAW exactly its intended label (s59).
+- `name_canon_all_gate.py` — name_canon_all gate (rewrite Phase 2): every JP entity mention renders the exact canon English
+- `name_field_gate.py` — Gate: every field that DRAWS the player name must be as wide as the name the game STORES.
+- `name_labels_gate.py` — Verify the name-entry label hook and painter residence.
+- `name_presence_gate.py` — name_presence gate (rewrite Phase 2): every JP name mention has its canon English in the row.
+- `page_fill_gate.py` — Gate: a non-final page must FILL the box before the engine pauses on it.
+- `page_lines_gate.py` — page_lines gate (PAGE-FIT-1, s61): no shipped page may draw more than 3 lines.
+- `page_sep_gate.py` — Gate: a drawn LINE is a line because the stream says so, not because the text looked short.
+- `party_names_gate.py` — party_names_gate - the three party names on the BUILT disc (PARTY-NAMES-1, s84).
+- `patch_overlap_gate.py` — Every byte the build WRITES into the card or the disc must lie outside documented sensitive code.
+- `patches_gate.py` — Shipped-patch gate — the built IMAGE carries T2 (digit stride) and R1 (item columns), and the
+- `punct_trim_gate.py` — punct_trim_gate.py - ratchet: the fitter may not silently trim punctuation from more rows than it does now.
+- `ragged_gate.py` — ragged_breaks gate (s61, the user): no field-dialogue line breaks mid-clause when the whole next line fits on it.
+- `reloc_budget_gate.py` — Gate: relocated text fits inside card-RAM banks $6A-$7F without overlap (RELOC-HARDEN-2).
+- `reloc_eligible_gate.py` — Gate: independent eligibility verification of every relocated record (RELOC-HARDEN-2 / F5).
+- `reloc_gate.py` — Gate: the relocated-text mechanism is consistent in the built disc (RELOC-FREE-SPACE-1).
+- `reloc_pump_only_gate.py` — Gate: relocated rows are pump-only dialogue records and subs_msg redirects (RELOC-HARDEN-2).
+- `rewrite_markers_gate.py` — rewrite_markers gate: Phase 3 marker integrity for the rewrite work TSV.
+- `rewrite_terms_gate.py` — Term-coherence gate for the Phase 3 work TSV (final_en.tsv).
+- `script_gate.py` — Does the BUILT disc carry the whole rewritten script? (feature gate of SCRIPT-CONNECT-1, s83)
+- `sector_wall_gate.py` — sector_wall_gate — a message that crosses a sector wall must SHIP translated, both halves.
+- `stale_ref_audit.py` — Stale-reference audit: gates, the pipeline, the baselines, and the docs that describe them.
+- `state_gate.py` — State gate — assert on machine states, so visual/runtime bugs can regress-proof.
+- `style_gate.py` — style_gate (rewrite Phase 2): style rules from rewrite_plan.md Phase 2, rule 6, plus the
+- `subst_gate.py` — Substitution-integrity gate: a translated body must keep every runtime call the JP makes.
+- `t1_gate.py` — T1 gate — the DTE decoder's half-pair flag must not share an address with name slot 0.
+- `tam_bank_gate.py` — tam_bank_gate — an immediate loaded into A and handed to `tam` must be a REAL bank number.
+- `tam_guard_gate.py` — Gate: no unprotected `tam` in code we patched.
+- `title_gate.py` — TITLE-1 gate: the title screen must not change when the banner hook is enabled.
+- `untranslated_scan.py` — Build gate: no Japanese left in the `0x1E`-record space. Needs no emulator, runs every build.
+- `vm_operand_gate.py` — vm_operand gate (OPERAND-GUARD-1): no writer may change a UI-VM pointer operand or the script bytes in front of
+- `voice_pristine_gate.py` — voice_pristine_gate.py - every voice clip ships byte-identical to the JP track, and no text claim sits in one.
+- `voice_subs_gate.py` — Gate: the s56 voice subtitles, read back from the BUILT disc (build/t2_en_disc.bin).
+- `vram_contract_gate.py` — The VRAM destination contract, checked statically and opcode-aware on the SHIPPED images.
+- `wrap_phase_gate.py` — wrap_phase_gate.py - two s56 box-layout fixes, read off the BUILT disc so neither can quietly revert.
+
+### WRITER (47)
+- `attr_orbs_patch.py` — ATTR-ORBS-1: the attribute screen's pip meters drew `a` and `b` instead of round orbs.
+- `battle_fight_patch.py` — Battle command slot 1 (`戦う` / Fight): the one label in the grid that was still Japanese.
+- `cdpatch.py` — Robust CDRAM patching for savestates: locate sites by their bytes, never by address math.
+- `compass_slot_patch.py` — compass_slot_patch — BUG-4: give the status panel's compass back its third row.
+- `disc_only_install.py` — Assemble the disc-only install: append the blob, patch the IPL block, fix EDC/ECC.
+- `discpatch.py` — Apply the English-font code patch to the Track 2 image (persistent, disc-side).
+- `dispatch_census.py` — Census of indirect jumps in the anchored banks: what the runtime map covers, and what it misses.
+- `dte_patch.py` — DTE decoder for the patched System Card: expand codes 0xA0-0xF7 into two ASCII chars.
+- `enemy_names_patch.py` — BUG-5 part 2: English enemy names inside the LZSS-compressed battle records.
+- `ext_expand.py` — Expand the extension translations to every duplicate body and build the extended corpus.
+- `final_en_draft.py` — Connect the rewritten script (tr/rewrite/final_en.tsv) to the disc's text chain.
+- `fontpatch_str.py` — Draw a whole ASCII string through the game's own text engine (plan A, step 2).
+- `fontpatch_test2.py` — Plan A prototype v2: let EX_GETFNT fill the buffer, then overwrite it with our glyph.
+- `indent_patch.py` — Make continuation lines start at the same x as the first line of the box.
+- `item_names_patch.py` — Translate the item / equipment name tables in place — ALL of them, in all 156 copies.
+- `item_narrow_patch.py` — Narrow proportional item-name font + card-RAM bank $7F table (s86d, ITEM-NAMES-NARROW-1).
+- `l1_fix.py` — L1 — keep the message writer's glyph destination inside the box's 162-tile pool.
+- `label_ascii_apply.py` — Rewrite label/table rows as literal ASCII: the battle/menu lane has no DTE.
+- `labels_patch.py` — Translate the code-bank UI strings drawn by the $76FE string drawer, in place.
+- `markerless_expand.py` — Expand a marker-less draft to EVERY copy, and put the terminator back where the engine needs it.
+- `menu_labels_patch.py` — Field-menu / save-list labels: draw English words where the JP composer drew kana.
+- `mode_item_patch.py` — MODE panel: the first list row (`道具`) is TEXT drawn from the tile row's own bytes.
+- `name4x7_patch.py` — name4x7_patch — the $FC name-row hook at $6D86-$6DA2 (bank $81). RENDER-1, s45.
+- `name_buffer_xref.py` — Static xref: who reads and who writes the WRAM name buffers in build/t2_en_disc.bin.
+- `name_list_patch.py` — NAME-LIST-1: the 8-entry "…-chan" name list — entry 0 is still Japanese kana.
+- `name_tail_patch.py` — Give the player name six characters in the SAVE PAYLOAD, by moving one TII's tail.
+- `namerow_pad_patch.py` — Menu NAME ROW: send the stock two-bytes-per-pass name copy to `namepad` (bank $68, dispatcher index B).
+- `outside_class_apply.py` — Write the `00`-headed OUTSIDE-CLASS: item-description records whose head byte is `00`.
+- `phase05_overflow.py` — Phase 0.5 overflow measurement (rewrite_plan.md "Phase 0.5"): how far does natural, freshly
+- `place_names_patch.py` — Write the six place names (field menu + save-slot list + gold box) as English art.
+- `plain_label_patch.py` — Short menu labels must be PLAIN ASCII, not DTE-compressed.
+- `png_measure.py` — Decode a PNG written by pceharness.write_png (RGB8, filter 0) and measure
+- `price_row_patch.py` — Put the shop PRICE on its item's row instead of one line below it.
+- `r1_fix.py` — R1 — restore the item menu's two columns (position table $90A5) in a Track-02 image.
+- `reinsert.py` — Reinsert translated ASCII message bodies into the Track 2 image, in place.
+- `rewrite_registry.py` — Phase 1 of the rewrite program: canonical text + instance registry.
+- `romaji_name_patch.py` — Romaji name entry for the disc-only build — the three writes that make the name grid read A-Z.
+- `runtime_names_patch.py` — RUNTIME-NAMES-1 (s86g): $354E battle directions (x77) + $353E racetrack monster racers.
+- `short_record_apply.py` — Write the SHORT-RECORD class: `1E <body <= 8 B> 00` lines (NPC barks, greetings, cries).
+- `status_labels_patch.py` — Translate the status panel's (`つよさ`) label block, in place, from the disc.
+- `t2_fix.py` — T2 — make a full-width digit pair draw as ONE cell in the message pump (draw-side).
+- `ui_badges_patch.py` — UI status badges (PSN/CRS), battle Shadow label (SHD), and 9F-BLOCK-1 Fly town names.
+- `ui_banner_patch.py` — Translate the place-name banners the HUD draws, which no text writer can reach.
+- `ui_msg_patch.py` — Translate the file-select message rows that were still Japanese (junk on screen).
+- `vwf_patch.py` — VWF renderer patches: font size / glyph buffer / variable advance / fine shift.
+- `write_invariant.py` — The write invariant: every claimed byte range fits inside ONE pristine record body.
+- `write_ledger.py` — write_ledger - every byte of Track 2 we patch away from the pristine disc, attributed to its writer.
+
+### SCANNER (25)
+- `audit_docstrings.json`
+- `audit_leftover_ja2.py` — Leftover-Japanese audit, per kana SEGMENT (not per unchanged run).
+- `audit_leftover_ja3.py` — Triage the outside-record hits from audit_leftover_ja2: which decode as real prose?
+- `code_embedded_scan.py` — Find Japanese text embedded in code regions - the class the scanners cannot see.
+- `coverage_check.py` — Is any dialogue slot still Japanese?
+- `coverage_inventory.py` — Inventory EVERY decodable text region in Track 02 and check it against the known spans.
+- `en_len.py` — Measure the SHIPPED encoded size of an English draft.
+- `full_scan.py` — Inventory EVERY message body in the track-2 image, not just the ones the corpus knows.
+- `head_measure.py` — MEASURE a marker-less script block's head length from a running scene. Measurement, not inference.
+- `jp_census.py` — Census of every Japanese remaining on the disc, by STRUCTURE, with one exit code.
+- `jp_pristine_fullscan.py` — Comprehensive pristine-disc untranslated-Japanese scanner.
+- `jp_string_census.py` — JP-baseline string census: every Japanese string on the PRISTINE Track 2, and whether we still ship it.
+- `markerless_enumerate.py` — Enumerate MARKER-LESS text (no `0x1E`): from a live `.ggs`, or the whole class off the pristine track (`--scan-image`).
+- `markerless_scan.py` — Scope the MARKER-LESS text class: `0x00`-terminated strings with no `0x1E` box marker.
+- `opcode_census.py` — Opcode census — which HuC6280 opcodes does the shipped helper code actually use, and which of
+- `pitch_measure.py` — Enumerate every cooked-stream `$FB` record and judge its column width (the pitch job).
+- `placeholder_scan.py` — Refuse to fit English that is a PLACEHOLDER rather than a translation.
+- `region_classify.py` — Classify an image region as TEXT / CODE / DATA / GRAPHICS from evidence, not from a guess.
+- `scan_free.py` — Scan Track 2 for sectors that look unused (all-zero / all-$FF data areas).
+- `short_record_scan.py` — The SHORT-RECORD class: `1E <body<=8 B> 00` lines that no ledger covers.
+- `slab_measure.py` — Measure LOADED SLABS: contiguous disc ranges copied verbatim into CDRAM by the scene loader.
+- `strict_scan.py` — Strict message scanner: the image's real record boundaries, not just the first 0x00.
+- `tool_audit.py` — Audit the build tooling for the failure classes that have actually bitten this project.
+- `ui_string_scan.py` — Enumerate `00`-TERMINATED text tables - the UI string class (menus, commands, system labels).
+- `vm_head_scan.py` — Classify a marker-less 'quarantine' block by whether its TEXT START is self-marking.
+
+### ENCODER (15)
+- `accept.py` — Fold an audited batch into the master translation ledger.
+- `build_corpus.py` — Freeze the translatable corpus: real messages out of build/dialogue_full.tsv.
+- `cardfont.py` — Install the spleen 8x16 VWF font, its advance table and the VWF helper routines
+- `corpus_guard.py` — Corpus safety: a hash manifest of every file a translated row can come from.
+- `decode.py` — Decode the Monbit hybrid-encoding script and dump it with byte offsets.
+- `dte_compress.py` — DTE (digraph) compression for Monbit English text.
+- `dte_fit.py` — Fit natural English to the *compressed* slot budget (DTE), with the box's paging as part of the
+- `dte_row_budget.py` — Per-page compressed budget for chosen rows, so a hand rewrite can be measured exactly.
+- `fontbuild_vwf.py` — spleen 8x16 -> Monbit VWF font: 1bpp glyphs + 96-byte advance table.
+- `live_nufont2.py` — Live English test: STOCK dshadoff IPS + five one-byte game patches.
+- `mt_batch.py` — Machine-translate the corpus with a free web endpoint, as a *reference draft*.
+- `rewrap_corpus.py` — REWRAP-1 — word-boundary reflow of the drawn text: <=192 px per line, <=5 lines per box.
+- `rewrite_fit.py` — Global fit measurement for the Phase 3 fresh corpus (Phase 4, step 2) - READ-ONLY.
+- `sim_decoder_check.py` — sim_decoder — run the SHIPPED DTE decoder and compare it with the model the fitter trusts.
+- `t2_en_dte_rec.stamp.json`
+
+### EMULATOR / RENDER (18)
+- `bat_crawl.py` — WHAT: Crawl the HuCard6270 background attribute table (BAT) in Geargrafx .ggs savestates and report every cell's tile, palette and flips, with tile-co
+- `box_rows.py` — Reconstruct the dialogue-box text rows straight from VRAM via the BAT, and
+- `ggs_frame.py` — Render a Geargrafx `.ggs` state EXACTLY: let Geargrafx's own core draw the frame (libretro core via ctypes).
+- `ggs_probe.py` — Geargrafx `.ggs` probe — what was the game doing when the state was saved?
+- `ggs_render.py` — APPROXIMATE render of a `.ggs` from its stored VDC registers (one scroll band); for the exact frame use ggs_frame.py.
+- `ggs_state.py` — Read regions out of a Geargrafx `.ggs` savestate.
+- `state_diff.py` — Diff two Mednafen savestates and answer the questions this project keeps asking.
+- `state_dump_lib.py` — Core extraction library for Geargrafx `.ggs` savestate dumps (Monbit PC Engine CD, Rev 4).
+- `state_from_disc.py` — Re-place disc-side message bodies into a savestate's CDRAM, exactly as the game would load them.
+- `state_map.py` — Map every savestate in the tree -> the disc family it can load on, as a tracked file.
+- `tr_probe_indent.tsv`
+- `tr_probe_indent2.tsv`
+- `tr_probe_indent3.tsv`
+- `tr_probe_pad.tsv`
+- `tr_probe_pad2.tsv`
+- `tr_probe_pad3.tsv`
+- `vram_dump.py` — Extract PCE VRAM (64 KB) from a mednafen_pce serialize blob.
+- `vram_tiles.py` — PCE VRAM tile decoder and contact sheet generator.
+
+### RELEASE / PIN (8)
+- `FILEMAP.md` — FILEMAP — where everything is
+- `chain_provenance.py` — Provenance of the layered Track-2 artifacts — the chain that ends in build/t2_en_disc.bin.
+- `empty_guard.py` — Refuse to ship a body with NO VISIBLE ENGLISH, and log every one it replaces.
+- `filemap.py` — Generate build/FILEMAP.md — a readable, always-current map of the repository.
+- `markerless_guard.py` — Refuse marker-less rows whose "body" is really VM script with a string on its tail.
+- `pin_artifact.py` — Pin what is shippable, and prove it has not moved.
+- `selftest_build_tools.py` — Prove the build TOOLS still work against the consolidated work set, before any text is committed.
+- `verify_outputs.py` — Prove the on-disk build artifacts are CURRENT and CORRECT before anything ships.
+
+### DOC TOOLING (1)
+- `notes.py` — Project notes: list, show, and budget-check the split note files.
+
+### DATA / LEDGER (23)
+- `ALLOW_BUILD.reason`
+- `CHAIN.json`
+- `PINS.tsv`
+- `dialogue_block.tsv`
+- `dialogue_cdram.tsv`
+- `dialogue_dropped.tsv`
+- `dialogue_full.tsv`
+- `dialogue_msg.tsv`
+- `dialogue_msg_dropped.tsv`
+- `dialogue_msg_ext.tsv`
+- `dialogue_msg_rec.tsv`
+- `dialogue_sel.tsv`
+- `ext_messages.tsv`
+- `facing_msgs.tsv`
+- `gg_tools.json`
+- `git_commit_map_2026-11-30.tsv`
+- `messages_full.tsv`
+- `messages_strict.tsv`
+- `mt.tsv`
+- `preaudiobug_fasttext.state.sha256`
+- `table.json`
+- `tr_proof12.tsv`
+- `translated_block.tsv`
+
+### OTHER (75)
+- `BUILD_FREEZE`
+- `README.md` — `build/` — historical tool guide & ledger column semantics
+- `SKILLS.md` — Skills this project depends on (generated — do not hand-edit)
+- `TOOLS.md` — TOOLS.md - which tool does this job (generated by `python build/tools.py --write`; gate `tools_map`)
+- `b1t`
+- `battle_box.py` — battle_box - which script rows are drawn in the battle box, and a check that they fit it (BATTLE-WIDTH-1, s84).
+- `bdir_test.py` — Prove the $354E battle-direction trampoline (bank $68 $C680, index 1) + all 11 s86g items.
+- `bios_spec.py` — System Card BIOS spec: derive the EX_ slot table from the card, and assert our documented map.
+- `blit_test.py` — Drive the game's own glyph blit ($7790) from an injected program and dump VRAM.
+- `box_geometry.py` — Bind every on-screen widget's box geometry to ONE place: measured descriptor/record -> WANT.
+- `cdram_map.py` — Build a pointer map of the PC Engine CD RAM image dumped out of the debugger.
+- `column_table.py` — Scale the $6DE9 cooked-stream column table from CELL indices to PIXELS, in place.
+- `cpu_sim.py` — Subset HuC6280 interpreter — run the code that SHIPS, not a model of it.
+- `disc_only.py` — Assemble the disc-only (System Card free) renderer image and its BaseRAM entry stubs.
+- `disc_only_state.py` — Prove the disc-only renderer BEFORE solving the boot install: inject it into a savestate.
+- `enemyname_test.py` — Prove the enemy-name card-RAM trampoline (bank $68 $CC60, index 0) in the emulator.
+- `engine_syntax.py` — The text engine's own syntax, in one place, as executable gates.
+- `fix_line_starts.py` — Keep a DTE code out of the first byte of a line.
+- `fullbox.py` — Fully English box: patch messages BEFORE the box opens, then press talk.
+- `gg_extract_schemas.py` — Regenerate build/gg_tools.json from a Geargrafx checkout: python build/gg_extract_schemas.py <geargrafx>/platforms/shared/desktop/mcp/mcp_server.cpp b
+- `gg_fake_server.py` — Stand-in for `geargrafx --headless --mcp-stdio`: lets `gg_harness.py --selftest` run without the emulator.
+- `gg_harness.py` — Agent-friendly Geargrafx harness: one command runs a whole emulator test in a PRIVATE headless instance.
+- `grab_window.ps1`
+- `headless.cfg`
+- `huc6280_disasm.py` — HuC6280 disassembler: capstone (W65C02 superset) + hand-decoded HuC6280-only opcodes.
+- `itemdraw_test.py` — Prove the narrow proportional item-name stub + bank $7F renderer in the emulator (s86d).
+- `jp_left.tbl`
+- `linear_view.py` — The loader's view of a MODE1/2352 track: user areas concatenated, sector overhead skipped.
+- `live_english2.py` — Live English test on a real mid-typewriter savestate.
+- `lzss.py` — The game's own LZSS codec (bank $80 `$5D09-$5DA0`), for data the engine decompresses at run time.
+- `make_table.py` — Export build/table.json from table.py and print a coverage summary.
+- `markerless_runs.py` — Enumerate the runs AFTER the first inside each marker-less block, and write them.
+- `messages.py` — Extract message-structured dialogue from a RAM region (CDRAM) or the disc.
+- `norm_tr.py` — Normalise a subagent's translation TSV before it enters the pipeline.
+- `outside_record_work.py` — Turn the `outside-record` blind spot into a work list.
+- `pceharness.py` — Minimal headless libretro host for PC Engine CD QA.
+- `pointer_crawl.py` — pointer_crawl.py — measured heads from a savestate, offline.
+- `preflight.py` — Preflight: static TSV checks before any image I/O.
+- `pristine_structure.py` — Independent record structure, derived from the PRISTINE track only.
+- `prose_lint.py` — Prose lint for the translated corpus — the writing pass as a measurable gate.
+- `protected.py` — Ranges of Track 02 that must NEVER be written: the System Card verifies them at BOOT.
+- `rec_fold.py` — Fold the recovery translations into the extended corpus.
+- `rec_work.py` — Build the recovery work set: every message record no corpus row covers, as write units.
+- `recheck_local.py` — Ask a local model, a few rows at a time, whether each English line still says what the Japanese says.
+- `recheck_score.py` — Score a line-check pass against its planted errors and list the real flags by unit (build/tr/recheck_for_hermes.md).
+- `recheck_two.py` — Check lines in two steps: one model translates the Japanese without seeing our English, a second compares the two.
+- `reloc_select.py` — Choose the dialogue lines whose shortening cut the wording, and relocate their full text.
+- `reloc_test.py` — Prove the relocated-text redirect in subs_msg (bank $68) in the emulator, without the game.
+- `reloc_text.py` — Relocate message-pump text records into the free card-RAM banks ($6A-$7F).
+- `reword_local.py` — Ask a local model to reword the lines that do not fit their slot, measuring every version with the shipped encoder.
+- `rewrite_canon.py` — Phase 2 canon board: one entity, one English name, one source of truth.
+- `rewrite_triage.py` — Build/refresh the Phase 4 fit-policy tracker from build/tr/rewrite_fit.tsv.
+- `rzip.py` — Unwrap a RetroArch RZIP savestate into the raw libretro serialize blob.
+- `sheet.py` — Contact sheets for QA images and Geargrafx savestates: crop, zoom and JP-vs-EN pairs in one file.
+- `show.py` — Print address windows from build/cdram_disasm.txt.
+- `skills.py` — Generate `build/SKILLS.md`: the git-tracked map of the Hermes skills this project depends on.
+- `spell_names.py` — English spell names for the string pump (s59 SPELL-NAMES-1).
+- `st_base200`
+- `st_disc2`
+- `st_disc340`
+- `t1_soak.py` — T1 soak — is `$35B5` a safe home for the DTE decoder's half-pair flag?
+- `table.py` — Monbit hybrid-encoding tables (single source of truth).
+- `text_stage_stamp.py` — text_stage_stamp — bind the text body to the CONTENT of the modules that produced it.
+- `tools.py` — Which tool does this job, and what is the exact command? Prints the project's tool index.
+- `tr_api.py` — Direct-API translation lane: one HTTP call per batch, no agent loop.
+- `tr_damage.py` — Which fitted rows did the byte fitter damage?
+- `tr_merge_all.py` — Merge every per-batch draft into one corpus-wide TSV, with coverage.
+- `tr_shorten.py` — Fit a line into its byte slot by rule, not by asking a model to do arithmetic.
+- `trace_xref.py` — Harvest the indirect dispatches in an emulator trace into a static xref map (site -> targets).
+- `tramp_test.py` — Prove the page-1 bootstrap + bank-$68 dispatcher in the emulator, without the game.
+- `transplant.py` — Transplant a savestate from a different core build into our known-good layout.
+- `use_state.py` — One command: a savestate from build/states_in -> a state the harness can load.
+- `vm_isa.py` — Script-VM instruction set for Seiryuu Densetsu Monbit (PC Engine CD), recovered statically.
+- `voice_subs_build.py` — Build the voice-subtitle data: bank $69 (one timed message per voiced line) + the cue table.
+- `width.py` — Width in pixels for ASCII text in the VWF font, and a budget check for a message.
+
+### scratch/probe (leading underscore) (5)
+- `_audit_uncovered.tsv`
+- `_d.py` — Probe (2026-11-27, SUPERSEDED): disassemble `reinsert.enc_body` and dump its consts.
+- `_e.py` — Probe (2026-11-27, SUPERSEDED): `enc_body` hex for the `{1E}` + newline cases.
+- `_s17_prefix_work.json`
+- `_two.tsv`
+
+## build/ subdirectories (12)
+
+### build/tr/ (2921)
+- `_elder_block.json`
+- `_merge_orphans.py` — Build ONE consolidated draft from the orphaned files - filling only rows that are not already good.
+- `_t_table.bin`
+- `apply_lane.py` — Verify and apply a lane's dialogue revisions into the DRAFTS that own each row.
+- `banner_overlap_check.py` — Refuse-overlap check for the 31 place-name banner fields.
+- `byte_class_audit.py` — Classify the audit's `vars` rows by BYTE CLASS, and emit a fix only where the fix is mechanical.
+- `chain_idempotency.py` — Acceptance test: the corpus replay chain must be IDEMPOTENT.
+- `composer_jp_rows_gate.py` — MENU-KANA-2 gate: a composer row that still draws Japanese, and the cells we repainted under it.
+- `corpus.meta.json`
+- `corpus.sha256`
+- `corpus_qa.py` — Corpus QA sweep: every row, JP vs the English that ships, three kinds of defect.
+- `corpus_snapshot.py` — Materialise the work set into ONE file, with provenance, so the build stops depending on
+- `draft_markerless_rec.tsv.held`
+- `draft_overlap_lint.py` — The orphan draft must be a GAP-FILLER, not a silent override.
+- `draft_ui_rec.tsv.bak`
+- `dte_dict_rec.bin`
+- `dte_dict_rec96.bin`
+- `dte_table.bin`
+- `enemy_records.py` — Find every LZSS-compressed enemy record (79 B, name at +$41) on the pristine track.
+- `fact_check.py` — Deterministic fact check for the whole corpus: numbers, established names, glossary terms.
+- `fade_paint_check.py` — Does any VISIBLE frame of the name-entry fade show the Japanese banner? (NAME-FADE-1 check)
+- `fit_repair.py` — Repair the rows the DTE fitter had to shrink. Two outputs, no judgement calls.
+- `fix_kind_drafts.py` — Fix drafts whose SHAPE disagrees with the image's row kind.
+- `hygiene_fix.py` — Apply the SAFE mechanical text fixes (the ones no rewrite can improve on).
+- `jp_banner_ref.json`
+- `jp_en_audit.py` — Audit the whole corpus against its Japanese: facts and structure, every row, deterministically.
+- `jp_pristine_fullscan.out`
+- `jp_ref.sha256`
+- `kana_tile_census.py` — Which savestates still SHOW stock kana from the 8x8 menu font (and where).
+- `m9_make_work.py` — Build the marker-less translation work list from the CURRENT ledger (session 9).
+- `m9_redo_fixed.bak`
+- `marker_repair.py` — Restore runtime markers that an earlier MT pass flattened to a bare '@'.
+- `markerless_enum.stamp`
+- `markerless_ledgers.py` — The TWO marker-less ledgers: which one is authoritative for what, and how to tell if one is stale.
+- `name4x7_sim.py` — name4x7_sim — run the ASSEMBLED panel packer (build/helpers/name4x7.bin) and compare its output.
+- `name_banner_gen.py` — NAME-BANNER-1 data-half proof: build the 11 banner tiles for "Enter your name" and stamp them
+- `name_consistency.py` — Objective audit of translated names: one Japanese name must have one English spelling.
+- `name_fix.py` — Fix name drift row by row: replace a drifting English spelling with the established one.
+- `name_font4x7.py` — The glyph for `ch`: 5-px m/w, 3-px i/l/t, else the shared 4x7 cell.
+- `name_normalize.py` — Normalise one Japanese name to ONE English spelling across the corpus (majority wins).
+- `name_pack4.py` — name_pack4 — pack a 6-letter name into the four 8-px tiles of the status panel.
+- `name_presence_audit.py` — NAME-PRESENCE (s57): every row whose Japanese names a NAMES entry must carry that entry's canon spelling.
+- `page_breaks_audit.py` — Why a row lost a page break, and what to insert - one implementation, called by jp_en_audit.
+- `page_fit.py` — PAGE-FIT-1 (s61): re-wrap rows whose page has more than 3 drawn lines, without changing a word.
+- `page_font.py` — The resident 8x8 page: one codec, so no writer invents the byte layout again.
+- `qa_cleanup.py` — s58c QA cleanup: fix what corpus_qa still flags after CORPUS-REVIEW-1. Each fix is a rule with evidence.
+- `qa_states.sha256`
+- `ragged_scan.py` — Ragged-break scan (s61): field dialogue lines broken mid-clause although the WHOLE next line fits on them.
+- `recheck_key_pass1.json`
+- `recheck_key_pass2.json`
+- `recheck_key_pass3.json`
+- `refactor_dangling_fix_plan_2026-12-01.json`
+- `review_final.py` — CORPUS-REVIEW-1 final pass (s58c): decide every one of the 3,929 review pairs, then assemble one merge file.
+- `review_fit.py` — Fit check for review-lane rewrites: does new English fit the slot it replaces?
+- `review_merge.py` — Merge review-lane output into the corpus override draft.
+- `review_wrap.py` — Wrap prose into the message box, keeping the structure a writer asked for, and check that it fits.
+- `rewrite/canon_review.md` — Canon board review — decisions for the user (Phase 2)
+- `rewrite/context/bank_008/dossier.md` — Scene dossier `bank_008`
+- `rewrite/context/bank_009/dossier.md` — Scene dossier `bank_009`
+- `rewrite/context/bank_016/dossier.md` — Scene dossier `bank_016`
+- `rewrite/context/bank_018/dossier.md` — Scene dossier `bank_018`
+- `rewrite/context/bank_019/dossier.md` — Scene dossier `bank_019`
+- `rewrite/context/bank_020/dossier.md` — Scene dossier `bank_020`
+- `rewrite/context/bank_021/dossier.md` — Scene dossier `bank_021`
+- `rewrite/context/bank_022/dossier.md` — Scene dossier `bank_022`
+- `rewrite/context/bank_023/dossier.md` — Scene dossier `bank_023`
+- `rewrite/context/bank_024/dossier.md` — Scene dossier `bank_024`
+- `rewrite/context/bank_025/dossier.md` — Scene dossier `bank_025`
+- `rewrite/context/bank_026/dossier.md` — Scene dossier `bank_026`
+- `rewrite/context/bank_027/dossier.md` — Scene dossier `bank_027`
+- `rewrite/context/bank_028/dossier.md` — Scene dossier `bank_028`
+- `rewrite/context/bank_029/dossier.md` — Scene dossier `bank_029`
+- `rewrite/context/bank_030/dossier.md` — Scene dossier `bank_030`
+- `rewrite/context/bank_031/dossier.md` — Scene dossier `bank_031`
+- `rewrite/context/bank_032/dossier.md` — Scene dossier `bank_032`
+- `rewrite/context/bank_033/dossier.md` — Scene dossier `bank_033`
+- `rewrite/context/bank_034/dossier.md` — Scene dossier `bank_034`
+- `rewrite/context/bank_035/dossier.md` — Scene dossier `bank_035`
+- `rewrite/context/bank_036/dossier.md` — Scene dossier `bank_036`
+- `rewrite/context/bank_037/dossier.md` — Scene dossier `bank_037`
+- `rewrite/context/bank_038/dossier.md` — Scene dossier `bank_038`
+- `rewrite/context/bank_039/dossier.md` — Scene dossier `bank_039`
+- `rewrite/context/bank_040/dossier.md` — Scene dossier `bank_040`
+- `rewrite/context/bank_041/dossier.md` — Scene dossier `bank_041`
+- `rewrite/context/bank_042/dossier.md` — Scene dossier `bank_042`
+- `rewrite/context/bank_043/dossier.md` — Scene dossier `bank_043`
+- `rewrite/context/bank_044/dossier.md` — Scene dossier `bank_044`
+- `rewrite/context/bank_045/dossier.md` — Scene dossier `bank_045`
+- `rewrite/context/bank_046/dossier.md` — Scene dossier `bank_046`
+- `rewrite/context/bank_047/dossier.md` — Scene dossier `bank_047`
+- `rewrite/context/bank_048/dossier.md` — Scene dossier `bank_048`
+- `rewrite/context/bank_049/dossier.md` — Scene dossier `bank_049`
+- `rewrite/context/bank_050/dossier.md` — Scene dossier `bank_050`
+- `rewrite/context/bank_051/dossier.md` — Scene dossier `bank_051`
+- `rewrite/context/bank_052/dossier.md` — Scene dossier `bank_052`
+- `rewrite/context/bank_053/dossier.md` — Scene dossier `bank_053`
+- `rewrite/context/bank_054/dossier.md` — Scene dossier `bank_054`
+- `rewrite/context/bank_055/dossier.md` — Scene dossier `bank_055`
+- `rewrite/context/bank_056/dossier.md` — Scene dossier `bank_056`
+- `rewrite/context/bank_057/dossier.md` — Scene dossier `bank_057`
+- `rewrite/context/bank_058/dossier.md` — Scene dossier `bank_058`
+- `rewrite/context/bank_059/dossier.md` — Scene dossier `bank_059`
+- `rewrite/context/bank_060/dossier.md` — Scene dossier `bank_060`
+- `rewrite/context/bank_061/dossier.md` — Scene dossier `bank_061`
+- `rewrite/context/bank_062/dossier.md` — Scene dossier `bank_062`
+- `rewrite/context/bank_063/dossier.md` — Scene dossier `bank_063`
+- `rewrite/context/bank_064/dossier.md` — Scene dossier `bank_064`
+- `rewrite/context/bank_065/dossier.md` — Scene dossier `bank_065`
+- `rewrite/context/bank_067/dossier.md` — Scene dossier `bank_067`
+- `rewrite/context/bank_068/dossier.md` — Scene dossier `bank_068`
+- `rewrite/context/bank_069/dossier.md` — Scene dossier `bank_069`
+- `rewrite/context/bank_070/dossier.md` — Scene dossier `bank_070`
+- `rewrite/context/bank_071/dossier.md` — Scene dossier `bank_071`
+- `rewrite/context/bank_072/dossier.md` — Scene dossier `bank_072`
+- `rewrite/context/bank_073/dossier.md` — Scene dossier `bank_073`
+- `rewrite/context/bank_074/dossier.md` — Scene dossier `bank_074`
+- `rewrite/context/bank_075/dossier.md` — Scene dossier `bank_075`
+- `rewrite/context/bank_076/dossier.md` — Scene dossier `bank_076`
+- `rewrite/context/bank_077/dossier.md` — Scene dossier `bank_077`
+- `rewrite/context/bank_078/dossier.md` — Scene dossier `bank_078`
+- `rewrite/context/bank_079/dossier.md` — Scene dossier `bank_079`
+- `rewrite/context/bank_080/dossier.md` — Scene dossier `bank_080`
+- `rewrite/context/bank_081/dossier.md` — Scene dossier `bank_081`
+- `rewrite/context/bank_082/dossier.md` — Scene dossier `bank_082`
+- `rewrite/context/bank_083/dossier.md` — Scene dossier `bank_083`
+- `rewrite/context/bank_084/dossier.md` — Scene dossier `bank_084`
+- `rewrite/context/bank_085/dossier.md` — Scene dossier `bank_085`
+- `rewrite/context/bank_086/dossier.md` — Scene dossier `bank_086`
+- `rewrite/context/bank_087/dossier.md` — Scene dossier `bank_087`
+- `rewrite/context/bank_088/dossier.md` — Scene dossier `bank_088`
+- `rewrite/context/bank_089/dossier.md` — Scene dossier `bank_089`
+- `rewrite/context/bank_090/dossier.md` — Scene dossier `bank_090`
+- `rewrite/context/bank_091/dossier.md` — Scene dossier `bank_091`
+- `rewrite/context/bank_092/dossier.md` — Scene dossier `bank_092`
+- `rewrite/context/bank_093/dossier.md` — Scene dossier `bank_093`
+- `rewrite/context/bank_094/dossier.md` — Scene dossier `bank_094`
+- `rewrite/context/bank_095/dossier.md` — Scene dossier `bank_095`
+- `rewrite/context/bank_096/dossier.md` — Scene dossier `bank_096`
+- `rewrite/context/bank_097/dossier.md` — Scene dossier `bank_097`
+- `rewrite/context/bank_098/dossier.md` — Scene dossier `bank_098`
+- `rewrite/context/bank_100/dossier.md` — Scene dossier `bank_100`
+- `rewrite/context/bank_101/dossier.md` — Scene dossier `bank_101`
+- `rewrite/context/bank_102/dossier.md` — Scene dossier `bank_102`
+- `rewrite/context/bank_103/dossier.md` — Scene dossier `bank_103`
+- `rewrite/context/bank_104/dossier.md` — Scene dossier `bank_104`
+- `rewrite/context/bank_105/dossier.md` — Scene dossier `bank_105`
+- `rewrite/context/bank_106/dossier.md` — Scene dossier `bank_106`
+- `rewrite/context/bank_107/dossier.md` — Scene dossier `bank_107`
+- `rewrite/context/bank_108/dossier.md` — Scene dossier `bank_108`
+- `rewrite/context/bank_109/dossier.md` — Scene dossier `bank_109`
+- `rewrite/context/bank_110/dossier.md` — Scene dossier `bank_110`
+- `rewrite/context/bank_111/dossier.md` — Scene dossier `bank_111`
+- `rewrite/context/bank_112/dossier.md` — Scene dossier `bank_112`
+- `rewrite/context/bank_113/dossier.md` — Scene dossier `bank_113`
+- `rewrite/context/bank_115/dossier.md` — Scene dossier `bank_115`
+- `rewrite/context/bank_116/dossier.md` — Scene dossier `bank_116`
+- `rewrite/context/bank_117/dossier.md` — Scene dossier `bank_117`
+- `rewrite/context/bank_118/dossier.md` — Scene dossier `bank_118`
+- `rewrite/context/bank_119/dossier.md` — Scene dossier `bank_119`
+- `rewrite/context/bank_120/dossier.md` — Scene dossier `bank_120`
+- `rewrite/context/bank_121/dossier.md` — Scene dossier `bank_121`
+- `rewrite/context/bank_122/dossier.md` — Scene dossier `bank_122`
+- `rewrite/context/bank_123/dossier.md` — Scene dossier `bank_123`
+- `rewrite/context/bank_124/dossier.md` — Scene dossier `bank_124`
+- `rewrite/context/bank_125/dossier.md` — Scene dossier `bank_125`
+- `rewrite/context/bank_126/dossier.md` — Scene dossier `bank_126`
+- `rewrite/context/bank_128/dossier.md` — Scene dossier `bank_128`
+- `rewrite/context/bank_129/dossier.md` — Scene dossier `bank_129`
+- `rewrite/context/bank_130/dossier.md` — Scene dossier `bank_130`
+- `rewrite/context/bank_131/dossier.md` — Scene dossier `bank_131`
+- `rewrite/context/bank_132/dossier.md` — Scene dossier `bank_132`
+- `rewrite/context/bank_133/dossier.md` — Scene dossier `bank_133`
+- `rewrite/context/bank_134/dossier.md` — Scene dossier `bank_134`
+- `rewrite/context/bank_135/dossier.md` — Scene dossier `bank_135`
+- `rewrite/context/bank_136/dossier.md` — Scene dossier `bank_136`
+- `rewrite/context/bank_137/dossier.md` — Scene dossier `bank_137`
+- `rewrite/context/bank_138/dossier.md` — Scene dossier `bank_138`
+- `rewrite/context/bank_139/dossier.md` — Scene dossier `bank_139`
+- `rewrite/context/bank_140/dossier.md` — Scene dossier `bank_140`
+- `rewrite/context/bank_141/dossier.md` — Scene dossier `bank_141`
+- `rewrite/context/bank_142/dossier.md` — Scene dossier `bank_142`
+- `rewrite/context/bank_143/dossier.md` — Scene dossier `bank_143`
+- `rewrite/context/bank_144/dossier.md` — Scene dossier `bank_144`
+- `rewrite/context/bank_145/dossier.md` — Scene dossier `bank_145`
+- `rewrite/context/bank_146/dossier.md` — Scene dossier `bank_146`
+- `rewrite/context/bank_147/dossier.md` — Scene dossier `bank_147`
+- `rewrite/context/bank_148/dossier.md` — Scene dossier `bank_148`
+- `rewrite/context/bank_149/dossier.md` — Scene dossier `bank_149`
+- `rewrite/context/bank_150/dossier.md` — Scene dossier `bank_150`
+- `rewrite/context/bank_151/dossier.md` — Scene dossier `bank_151`
+- `rewrite/context/bank_152/dossier.md` — Scene dossier `bank_152`
+- `rewrite/context/bank_153/dossier.md` — Scene dossier `bank_153`
+- `rewrite/context/bank_154/dossier.md` — Scene dossier `bank_154`
+- `rewrite/context/bank_155/dossier.md` — Scene dossier `bank_155`
+- `rewrite/context/bank_156/dossier.md` — Scene dossier `bank_156`
+- `rewrite/context/bank_157/dossier.md` — Scene dossier `bank_157`
+- `rewrite/context/bank_158/dossier.md` — Scene dossier `bank_158`
+- `rewrite/context/bank_159/dossier.md` — Scene dossier `bank_159`
+- `rewrite/context/bank_160/dossier.md` — Scene dossier `bank_160`
+- `rewrite/context/bank_161/dossier.md` — Scene dossier `bank_161`
+- `rewrite/context/bank_167/dossier.md` — Scene dossier `bank_167`
+- `rewrite/context/bank_169/dossier.md` — Scene dossier `bank_169`
+- `rewrite/context/bank_170/dossier.md` — Scene dossier `bank_170`
+- `rewrite/context/bank_171/dossier.md` — Scene dossier `bank_171`
+- `rewrite/context/bank_172/dossier.md` — Scene dossier `bank_172`
+- `rewrite/context/bank_173/dossier.md` — Scene dossier `bank_173`
+- `rewrite/context/bank_174/dossier.md` — Scene dossier `bank_174`
+- `rewrite/context/bank_182/dossier.md` — Scene dossier `bank_182`
+- `rewrite/context/bank_183/dossier.md` — Scene dossier `bank_183`
+- `rewrite/context/bank_184/dossier.md` — Scene dossier `bank_184`
+- `rewrite/context/bank_186/dossier.md` — Scene dossier `bank_186`
+- `rewrite/context/bank_187/dossier.md` — Scene dossier `bank_187`
+- `rewrite/context/bank_188/dossier.md` — Scene dossier `bank_188`
+- `rewrite/context/bank_189/dossier.md` — Scene dossier `bank_189`
+- `rewrite/context/bank_190/dossier.md` — Scene dossier `bank_190`
+- `rewrite/context/bank_191/dossier.md` — Scene dossier `bank_191`
+- `rewrite/context/bank_192/dossier.md` — Scene dossier `bank_192`
+- `rewrite/context/bank_193/dossier.md` — Scene dossier `bank_193`
+- `rewrite/context/bank_195/dossier.md` — Scene dossier `bank_195`
+- `rewrite/context/bank_196/dossier.md` — Scene dossier `bank_196`
+- `rewrite/context/bank_197/dossier.md` — Scene dossier `bank_197`
+- `rewrite/context/bank_198/dossier.md` — Scene dossier `bank_198`
+- `rewrite/context/bank_199/dossier.md` — Scene dossier `bank_199`
+- `rewrite/context/table_enemies/dossier.md` — Scene dossier `table_enemies`
+- `rewrite/context/table_items/dossier.md` — Scene dossier `table_items`
+- `rewrite/context/table_spells/dossier.md` — Scene dossier `table_spells`
+- `rewrite/context/voice_group_3/dossier.md` — Scene dossier `voice_group_3`
+- `rewrite/context/voice_group_32/dossier.md` — Scene dossier `voice_group_32`
+- `rewrite/free_bank_sweep.md` — Free-bank / free-region sweep across all mapped states (Monbit PCE-CD)
+- `rewrite/instance_map_report.md` — Instance map report — Phase 1 registry (Monbit rewrite)
+- `rewrite/lane/compiled.json`
+- `rewrite/lane/manifest.json`
+- `rewrite/lane/out/b001_bank_016.json`
+- `rewrite/lane/out/b002_bank_016.json`
+- `rewrite/lane/out/b003_bank_016.json`
+- `rewrite/lane/out/b004_bank_016.json`
+- `rewrite/lane/out/b005_bank_016.json`
+- `rewrite/lane/out/b006_bank_016.json`
+- `rewrite/lane/out/b007_bank_016.json`
+- `rewrite/lane/out/b008_bank_016.json`
+- `rewrite/lane/out/b009_bank_016.json`
+- `rewrite/lane/out/b010_bank_016.json`
+- `rewrite/lane/out/b011_bank_016.json`
+- `rewrite/lane/out/b012_bank_016.json`
+- `rewrite/lane/out/b013_bank_016.json`
+- `rewrite/lane/out/b014_bank_016.json`
+- `rewrite/lane/out/b015_bank_016.json`
+- `rewrite/lane/out/b016_bank_016.json`
+- `rewrite/lane/out/b017_bank_016.json`
+- `rewrite/lane/out/b018_bank_016.json`
+- `rewrite/lane/out/b019_bank_016.json`
+- `rewrite/lane/out/b020_bank_016.json`
+- `rewrite/lane/out/b021_bank_016.json`
+- `rewrite/lane/out/b022_bank_016.json`
+- `rewrite/lane/out/b023_bank_019.json`
+- `rewrite/lane/out/b024_bank_019.json`
+- `rewrite/lane/out/b025_bank_019.json`
+- `rewrite/lane/out/b026_bank_019.json`
+- `rewrite/lane/out/b027_bank_019.json`
+- `rewrite/lane/out/b028_bank_019.json`
+- `rewrite/lane/out/b029_bank_019.json`
+- `rewrite/lane/out/b030_bank_022.json`
+- `rewrite/lane/out/b031_bank_024.json`
+- `rewrite/lane/out/b032_bank_030.json`
+- `rewrite/lane/out/b033_bank_030.json`
+- `rewrite/lane/out/b034_bank_030.json`
+- `rewrite/lane/out/b035_bank_030.json`
+- `rewrite/lane/out/b036_bank_030.json`
+- `rewrite/lane/out/b037_bank_030.json`
+- `rewrite/lane/out/b038_bank_033.json`
+- `rewrite/lane/out/b039_bank_033.json`
+- `rewrite/lane/out/b040_bank_033.json`
+- `rewrite/lane/out/b041_bank_034.json`
+- `rewrite/lane/out/b042_bank_034.json`
+- `rewrite/lane/out/b043_bank_034.json`
+- `rewrite/lane/out/b044_bank_034.json`
+- `rewrite/lane/out/b045_bank_035.json`
+- `rewrite/lane/out/b046_bank_035.json`
+- `rewrite/lane/out/b047_bank_036.json`
+- `rewrite/lane/out/b048_bank_036.json`
+- `rewrite/lane/out/b049_bank_036.json`
+- `rewrite/lane/out/b050_bank_037.json`
+- `rewrite/lane/out/b051_bank_038.json`
+- `rewrite/lane/out/b052_bank_038.json`
+- `rewrite/lane/out/b053_bank_039.json`
+- `rewrite/lane/out/b054_bank_040.json`
+- `rewrite/lane/out/b055_bank_041.json`
+- `rewrite/lane/out/b056_bank_043.json`
+- `rewrite/lane/out/b057_bank_044.json`
+- `rewrite/lane/out/b058_bank_045.json`
+- `rewrite/lane/out/b059_bank_047.json`
+- `rewrite/lane/out/b060_bank_048.json`
+- `rewrite/lane/out/b061_bank_048.json`
+- `rewrite/lane/out/b062_bank_049.json`
+- `rewrite/lane/out/b063_bank_049.json`
+- `rewrite/lane/out/b064_bank_050.json`
+- `rewrite/lane/out/b065_bank_051.json`
+- `rewrite/lane/out/b066_bank_051.json`
+- `rewrite/lane/out/b067_bank_052.json`
+- `rewrite/lane/out/b068_bank_053.json`
+- `rewrite/lane/out/b069_bank_053.json`
+- `rewrite/lane/out/b070_bank_054.json`
+- `rewrite/lane/out/b071_bank_054.json`
+- `rewrite/lane/out/b072_bank_054.json`
+- `rewrite/lane/out/b073_bank_054.json`
+- `rewrite/lane/out/b074_bank_055.json`
+- `rewrite/lane/out/b075_bank_057.json`
+- `rewrite/lane/out/b076_bank_058.json`
+- `rewrite/lane/out/b077_bank_061.json`
+- `rewrite/lane/out/b078_bank_062.json`
+- `rewrite/lane/out/b079_bank_063.json`
+- `rewrite/lane/out/b080_bank_064.json`
+- `rewrite/lane/out/b081_bank_064.json`
+- `rewrite/lane/out/b082_bank_065.json`
+- `rewrite/lane/out/b083_bank_065.json`
+- `rewrite/lane/out/b084_bank_067.json`
+- `rewrite/lane/out/b085_bank_067.json`
+- `rewrite/lane/out/b086_bank_067.json`
+- `rewrite/lane/out/b087_bank_068.json`
+- `rewrite/lane/out/b088_bank_068.json`
+- `rewrite/lane/out/b089_bank_069.json`
+- `rewrite/lane/out/b090_bank_069.json`
+- `rewrite/lane/out/b091_bank_070.json`
+- `rewrite/lane/out/b092_bank_070.json`
+- `rewrite/lane/out/b093_bank_071.json`
+- `rewrite/lane/out/b094_bank_071.json`
+- `rewrite/lane/out/b095_bank_071.json`
+- `rewrite/lane/out/b096_bank_071.json`
+- `rewrite/lane/out/b097_bank_072.json`
+- `rewrite/lane/out/b098_bank_072.json`
+- `rewrite/lane/out/b099_bank_073.json`
+- `rewrite/lane/out/b100_bank_074.json`
+- `rewrite/lane/out/b101_bank_075.json`
+- `rewrite/lane/out/b102_bank_076.json`
+- `rewrite/lane/out/b103_bank_077.json`
+- `rewrite/lane/out/b104_bank_079.json`
+- `rewrite/lane/out/b105_bank_080.json`
+- `rewrite/lane/out/b106_bank_080.json`
+- `rewrite/lane/out/b107_bank_081.json`
+- `rewrite/lane/out/b108_bank_082.json`
+- `rewrite/lane/out/b109_bank_084.json`
+- `rewrite/lane/out/b110_bank_085.json`
+- `rewrite/lane/out/b111_bank_086.json`
+- `rewrite/lane/out/b112_bank_086.json`
+- `rewrite/lane/out/b113_bank_087.json`
+- `rewrite/lane/out/b114_bank_089.json`
+- `rewrite/lane/out/b115_bank_090.json`
+- `rewrite/lane/out/b116_bank_090.json`
+- `rewrite/lane/out/b117_bank_090.json`
+- `rewrite/lane/out/b118_bank_093.json`
+- `rewrite/lane/out/b119_bank_095.json`
+- `rewrite/lane/out/b120_bank_097.json`
+- `rewrite/lane/out/b121_bank_097.json`
+- `rewrite/lane/out/b122_bank_098.json`
+- `rewrite/lane/out/b123_bank_098.json`
+- `rewrite/lane/out/b124_bank_100.json`
+- `rewrite/lane/out/b125_bank_101.json`
+- `rewrite/lane/out/b126_bank_101.json`
+- `rewrite/lane/out/b127_bank_102.json`
+- `rewrite/lane/out/b128_bank_103.json`
+- `rewrite/lane/out/b129_bank_103.json`
+- `rewrite/lane/out/b130_bank_104.json`
+- `rewrite/lane/out/b131_bank_104.json`
+- `rewrite/lane/out/b132_bank_105.json`
+- `rewrite/lane/out/b133_bank_106.json`
+- `rewrite/lane/out/b134_bank_106.json`
+- `rewrite/lane/out/b135_bank_106.json`
+- `rewrite/lane/out/b136_bank_107.json`
+- `rewrite/lane/out/b137_bank_108.json`
+- `rewrite/lane/out/b138_bank_108.json`
+- `rewrite/lane/out/b139_bank_109.json`
+- `rewrite/lane/out/b140_bank_109.json`
+- `rewrite/lane/out/b141_bank_109.json`
+- `rewrite/lane/out/b142_bank_109.json`
+- `rewrite/lane/out/b143_bank_109.json`
+- `rewrite/lane/out/b144_bank_109.json`
+- `rewrite/lane/out/b145_bank_110.json`
+- `rewrite/lane/out/b146_bank_110.json`
+- `rewrite/lane/out/b147_bank_111.json`
+- `rewrite/lane/out/b148_bank_111.json`
+- `rewrite/lane/out/b149_bank_111.json`
+- `rewrite/lane/out/b150_bank_111.json`
+- `rewrite/lane/out/b151_bank_112.json`
+- `rewrite/lane/out/b152_bank_112.json`
+- `rewrite/lane/out/b153_bank_112.json`
+- `rewrite/lane/out/b154_bank_112.json`
+- `rewrite/lane/out/b155_bank_113.json`
+- `rewrite/lane/out/b156_bank_116.json`
+- `rewrite/lane/out/b157_bank_116.json`
+- `rewrite/lane/out/b158_bank_116.json`
+- `rewrite/lane/out/b159_bank_117.json`
+- `rewrite/lane/out/b160_bank_118.json`
+- `rewrite/lane/out/b161_bank_118.json`
+- `rewrite/lane/out/b162_bank_118.json`
+- `rewrite/lane/out/b163_bank_119.json`
+- `rewrite/lane/out/b164_bank_119.json`
+- `rewrite/lane/out/b165_bank_119.json`
+- `rewrite/lane/out/b166_bank_119.json`
+- `rewrite/lane/out/b167_bank_120.json`
+- `rewrite/lane/out/b168_bank_120.json`
+- `rewrite/lane/out/b169_bank_120.json`
+- `rewrite/lane/out/b170_bank_121.json`
+- `rewrite/lane/out/b171_bank_121.json`
+- `rewrite/lane/out/b172_bank_122.json`
+- `rewrite/lane/out/b173_bank_122.json`
+- `rewrite/lane/out/b174_bank_122.json`
+- `rewrite/lane/out/b175_bank_123.json`
+- `rewrite/lane/out/b176_bank_123.json`
+- `rewrite/lane/out/b177_bank_126.json`
+- `rewrite/lane/out/b178_bank_126.json`
+- `rewrite/lane/out/b179_bank_130.json`
+- `rewrite/lane/out/b180_bank_130.json`
+- `rewrite/lane/out/b181_bank_130.json`
+- `rewrite/lane/out/b182_bank_137.json`
+- `rewrite/lane/out/b183_bank_141.json`
+- `rewrite/lane/out/b184_bank_141.json`
+- `rewrite/lane/out/b185_bank_141.json`
+- `rewrite/lane/out/b186_bank_143.json`
+- `rewrite/lane/out/b187_bank_144.json`
+- `rewrite/lane/out/b188_bank_148.json`
+- `rewrite/lane/out/b189_bank_154.json`
+- `rewrite/lane/out/b190_bank_154.json`
+- `rewrite/lane/out/b191_bank_155.json`
+- `rewrite/lane/out/b192_bank_155.json`
+- `rewrite/lane/out/b193_bank_156.json`
+- `rewrite/lane/out/b194_bank_158.json`
+- `rewrite/lane/out/b195_bank_159.json`
+- `rewrite/lane/out/b196_bank_160.json`
+- `rewrite/lane/out/b197_bank_169.json`
+- `rewrite/lane/out/b198_bank_169.json`
+- `rewrite/lane/out/b199_bank_170.json`
+- `rewrite/lane/out/b200_bank_172.json`
+- `rewrite/lane/out/b201_bank_173.json`
+- `rewrite/lane/out/b202_bank_173.json`
+- `rewrite/lane/out/b203_bank_182.json`
+- `rewrite/lane/out/b204_bank_182.json`
+- `rewrite/lane/out/b205_bank_184.json`
+- `rewrite/lane/out/b206_bank_184.json`
+- `rewrite/lane/out/b207_bank_186.json`
+- `rewrite/lane/out/b208_bank_187.json`
+- `rewrite/lane/out/b209_bank_192.json`
+- `rewrite/lane/out/b210_bank_192.json`
+- `rewrite/lane/out/b211_bank_192.json`
+- `rewrite/lane/out/b212_bank_193.json`
+- `rewrite/lane/out/b213_bank_193.json`
+- `rewrite/lane/out/b214_bank_195.json`
+- `rewrite/lane/out/b215_bank_020.json`
+- `rewrite/lane/out/b216_bank_046.json`
+- `rewrite/lane/out/b217_bank_078.json`
+- `rewrite/lane/out/b218_bank_078.json`
+- `rewrite/lane/out/b219_bank_115.json`
+- `rewrite/lane/out/b220_bank_124.json`
+- `rewrite/lane/out/b221_bank_142.json`
+- `rewrite/lane/out/b222_bank_150.json`
+- `rewrite/lane/out/b223_bank_151.json`
+- `rewrite/lane/out/b224_bank_157.json`
+- `rewrite/lane/out/b225_bank_188.json`
+- `rewrite/lane/out/b226_bank_125.json`
+- `rewrite/lane/out/b227_bank_059.json`
+- `rewrite/lane/out/b228_bank_008.json`
+- `rewrite/lane/out/b229_bank_009.json`
+- `rewrite/lane/out/b230_bank_018.json`
+- `rewrite/lane/out/b231_bank_021.json`
+- `rewrite/lane/out/b232_bank_023.json`
+- `rewrite/lane/out/b233_bank_025.json`
+- `rewrite/lane/out/b234_bank_026.json`
+- `rewrite/lane/out/b235_bank_027.json`
+- `rewrite/lane/out/b236_bank_028.json`
+- `rewrite/lane/out/b237_bank_032.json`
+- `rewrite/lane/out/b238_bank_042.json`
+- `rewrite/lane/out/b239_bank_083.json`
+- `rewrite/lane/out/b240_bank_092.json`
+- `rewrite/lane/out/b241_bank_094.json`
+- `rewrite/lane/out/b242_bank_096.json`
+- `rewrite/lane/out/b243_bank_129.json`
+- `rewrite/lane/out/b244_bank_131.json`
+- `rewrite/lane/out/b245_bank_133.json`
+- `rewrite/lane/out/b246_bank_134.json`
+- `rewrite/lane/out/b247_bank_135.json`
+- `rewrite/lane/out/b248_bank_140.json`
+- `rewrite/lane/out/b249_bank_147.json`
+- `rewrite/lane/out/b250_bank_166.json`
+- `rewrite/lane/out/b251_bank_167.json`
+- `rewrite/lane/out/b252_bank_167.json`
+- `rewrite/lane/out/b253_bank_168.json`
+- `rewrite/lane/out/b254_bank_175.json`
+- `rewrite/lane/out/b255_bank_176.json`
+- `rewrite/lane/out/b256_bank_178.json`
+- `rewrite/lane/out/b257_bank_180.json`
+- `rewrite/lane/out/b258_bank_185.json`
+- `rewrite/lane/out/b259_bank_189.json`
+- `rewrite/lane/out/b260_bank_191.json`
+- `rewrite/lane/out/b261_bank_196.json`
+- `rewrite/lane/out/b262_bank_197.json`
+- `rewrite/lane/out/b263_bank_198.json`
+- `rewrite/lane/out/b264_bank_199.json`
+- `rewrite/lane/out/b265_bank_307.json`
+- `rewrite/lane/packs/b001_bank_016.json`
+- `rewrite/lane/packs/b002_bank_016.json`
+- `rewrite/lane/packs/b003_bank_016.json`
+- `rewrite/lane/packs/b004_bank_016.json`
+- `rewrite/lane/packs/b005_bank_016.json`
+- `rewrite/lane/packs/b006_bank_016.json`
+- `rewrite/lane/packs/b007_bank_016.json`
+- `rewrite/lane/packs/b008_bank_016.json`
+- `rewrite/lane/packs/b009_bank_016.json`
+- `rewrite/lane/packs/b010_bank_016.json`
+- `rewrite/lane/packs/b011_bank_016.json`
+- `rewrite/lane/packs/b012_bank_016.json`
+- `rewrite/lane/packs/b013_bank_016.json`
+- `rewrite/lane/packs/b014_bank_016.json`
+- `rewrite/lane/packs/b015_bank_016.json`
+- `rewrite/lane/packs/b016_bank_016.json`
+- `rewrite/lane/packs/b017_bank_016.json`
+- `rewrite/lane/packs/b018_bank_016.json`
+- `rewrite/lane/packs/b019_bank_016.json`
+- `rewrite/lane/packs/b020_bank_016.json`
+- `rewrite/lane/packs/b021_bank_016.json`
+- `rewrite/lane/packs/b022_bank_016.json`
+- `rewrite/lane/packs/b023_bank_019.json`
+- `rewrite/lane/packs/b024_bank_019.json`
+- `rewrite/lane/packs/b025_bank_019.json`
+- `rewrite/lane/packs/b026_bank_019.json`
+- `rewrite/lane/packs/b027_bank_019.json`
+- `rewrite/lane/packs/b028_bank_019.json`
+- `rewrite/lane/packs/b029_bank_019.json`
+- `rewrite/lane/packs/b030_bank_022.json`
+- `rewrite/lane/packs/b031_bank_024.json`
+- `rewrite/lane/packs/b032_bank_030.json`
+- `rewrite/lane/packs/b033_bank_030.json`
+- `rewrite/lane/packs/b034_bank_030.json`
+- `rewrite/lane/packs/b035_bank_030.json`
+- `rewrite/lane/packs/b036_bank_030.json`
+- `rewrite/lane/packs/b037_bank_030.json`
+- `rewrite/lane/packs/b038_bank_033.json`
+- `rewrite/lane/packs/b039_bank_033.json`
+- `rewrite/lane/packs/b040_bank_033.json`
+- `rewrite/lane/packs/b041_bank_034.json`
+- `rewrite/lane/packs/b042_bank_034.json`
+- `rewrite/lane/packs/b043_bank_034.json`
+- `rewrite/lane/packs/b044_bank_034.json`
+- `rewrite/lane/packs/b045_bank_035.json`
+- `rewrite/lane/packs/b046_bank_035.json`
+- `rewrite/lane/packs/b047_bank_036.json`
+- `rewrite/lane/packs/b048_bank_036.json`
+- `rewrite/lane/packs/b049_bank_036.json`
+- `rewrite/lane/packs/b050_bank_037.json`
+- `rewrite/lane/packs/b051_bank_038.json`
+- `rewrite/lane/packs/b052_bank_038.json`
+- `rewrite/lane/packs/b053_bank_039.json`
+- `rewrite/lane/packs/b054_bank_040.json`
+- `rewrite/lane/packs/b055_bank_041.json`
+- `rewrite/lane/packs/b056_bank_043.json`
+- `rewrite/lane/packs/b057_bank_044.json`
+- `rewrite/lane/packs/b058_bank_045.json`
+- `rewrite/lane/packs/b059_bank_047.json`
+- `rewrite/lane/packs/b060_bank_048.json`
+- `rewrite/lane/packs/b061_bank_048.json`
+- `rewrite/lane/packs/b062_bank_049.json`
+- `rewrite/lane/packs/b063_bank_049.json`
+- `rewrite/lane/packs/b064_bank_050.json`
+- `rewrite/lane/packs/b065_bank_051.json`
+- `rewrite/lane/packs/b066_bank_051.json`
+- `rewrite/lane/packs/b067_bank_052.json`
+- `rewrite/lane/packs/b068_bank_053.json`
+- `rewrite/lane/packs/b069_bank_053.json`
+- `rewrite/lane/packs/b070_bank_054.json`
+- `rewrite/lane/packs/b071_bank_054.json`
+- `rewrite/lane/packs/b072_bank_054.json`
+- `rewrite/lane/packs/b073_bank_054.json`
+- `rewrite/lane/packs/b074_bank_055.json`
+- `rewrite/lane/packs/b075_bank_057.json`
+- `rewrite/lane/packs/b076_bank_058.json`
+- `rewrite/lane/packs/b077_bank_061.json`
+- `rewrite/lane/packs/b078_bank_062.json`
+- `rewrite/lane/packs/b079_bank_063.json`
+- `rewrite/lane/packs/b080_bank_064.json`
+- `rewrite/lane/packs/b081_bank_064.json`
+- `rewrite/lane/packs/b082_bank_065.json`
+- `rewrite/lane/packs/b083_bank_065.json`
+- `rewrite/lane/packs/b084_bank_067.json`
+- `rewrite/lane/packs/b085_bank_067.json`
+- `rewrite/lane/packs/b086_bank_067.json`
+- `rewrite/lane/packs/b087_bank_068.json`
+- `rewrite/lane/packs/b088_bank_068.json`
+- `rewrite/lane/packs/b089_bank_069.json`
+- `rewrite/lane/packs/b090_bank_069.json`
+- `rewrite/lane/packs/b091_bank_070.json`
+- `rewrite/lane/packs/b092_bank_070.json`
+- `rewrite/lane/packs/b093_bank_071.json`
+- `rewrite/lane/packs/b094_bank_071.json`
+- `rewrite/lane/packs/b095_bank_071.json`
+- `rewrite/lane/packs/b096_bank_071.json`
+- `rewrite/lane/packs/b097_bank_072.json`
+- `rewrite/lane/packs/b098_bank_072.json`
+- `rewrite/lane/packs/b099_bank_073.json`
+- `rewrite/lane/packs/b100_bank_074.json`
+- `rewrite/lane/packs/b101_bank_075.json`
+- `rewrite/lane/packs/b102_bank_076.json`
+- `rewrite/lane/packs/b103_bank_077.json`
+- `rewrite/lane/packs/b104_bank_079.json`
+- `rewrite/lane/packs/b105_bank_080.json`
+- `rewrite/lane/packs/b106_bank_080.json`
+- `rewrite/lane/packs/b107_bank_081.json`
+- `rewrite/lane/packs/b108_bank_082.json`
+- `rewrite/lane/packs/b109_bank_084.json`
+- `rewrite/lane/packs/b110_bank_085.json`
+- `rewrite/lane/packs/b111_bank_086.json`
+- `rewrite/lane/packs/b112_bank_086.json`
+- `rewrite/lane/packs/b113_bank_087.json`
+- `rewrite/lane/packs/b114_bank_089.json`
+- `rewrite/lane/packs/b115_bank_090.json`
+- `rewrite/lane/packs/b116_bank_090.json`
+- `rewrite/lane/packs/b117_bank_090.json`
+- `rewrite/lane/packs/b118_bank_093.json`
+- `rewrite/lane/packs/b119_bank_095.json`
+- `rewrite/lane/packs/b120_bank_097.json`
+- `rewrite/lane/packs/b121_bank_097.json`
+- `rewrite/lane/packs/b122_bank_098.json`
+- `rewrite/lane/packs/b123_bank_098.json`
+- `rewrite/lane/packs/b124_bank_100.json`
+- `rewrite/lane/packs/b125_bank_101.json`
+- `rewrite/lane/packs/b126_bank_101.json`
+- `rewrite/lane/packs/b127_bank_102.json`
+- `rewrite/lane/packs/b128_bank_103.json`
+- `rewrite/lane/packs/b129_bank_103.json`
+- `rewrite/lane/packs/b130_bank_104.json`
+- `rewrite/lane/packs/b131_bank_104.json`
+- `rewrite/lane/packs/b132_bank_105.json`
+- `rewrite/lane/packs/b133_bank_106.json`
+- `rewrite/lane/packs/b134_bank_106.json`
+- `rewrite/lane/packs/b135_bank_106.json`
+- `rewrite/lane/packs/b136_bank_107.json`
+- `rewrite/lane/packs/b137_bank_108.json`
+- `rewrite/lane/packs/b138_bank_108.json`
+- `rewrite/lane/packs/b139_bank_109.json`
+- `rewrite/lane/packs/b140_bank_109.json`
+- `rewrite/lane/packs/b141_bank_109.json`
+- `rewrite/lane/packs/b142_bank_109.json`
+- `rewrite/lane/packs/b143_bank_109.json`
+- `rewrite/lane/packs/b144_bank_109.json`
+- `rewrite/lane/packs/b145_bank_110.json`
+- `rewrite/lane/packs/b146_bank_110.json`
+- `rewrite/lane/packs/b147_bank_111.json`
+- `rewrite/lane/packs/b148_bank_111.json`
+- `rewrite/lane/packs/b149_bank_111.json`
+- `rewrite/lane/packs/b150_bank_111.json`
+- `rewrite/lane/packs/b151_bank_112.json`
+- `rewrite/lane/packs/b152_bank_112.json`
+- `rewrite/lane/packs/b153_bank_112.json`
+- `rewrite/lane/packs/b154_bank_112.json`
+- `rewrite/lane/packs/b155_bank_113.json`
+- `rewrite/lane/packs/b156_bank_116.json`
+- `rewrite/lane/packs/b157_bank_116.json`
+- `rewrite/lane/packs/b158_bank_116.json`
+- `rewrite/lane/packs/b159_bank_117.json`
+- `rewrite/lane/packs/b160_bank_118.json`
+- `rewrite/lane/packs/b161_bank_118.json`
+- `rewrite/lane/packs/b162_bank_118.json`
+- `rewrite/lane/packs/b163_bank_119.json`
+- `rewrite/lane/packs/b164_bank_119.json`
+- `rewrite/lane/packs/b165_bank_119.json`
+- `rewrite/lane/packs/b166_bank_119.json`
+- `rewrite/lane/packs/b167_bank_120.json`
+- `rewrite/lane/packs/b168_bank_120.json`
+- `rewrite/lane/packs/b169_bank_120.json`
+- `rewrite/lane/packs/b170_bank_121.json`
+- `rewrite/lane/packs/b171_bank_121.json`
+- `rewrite/lane/packs/b172_bank_122.json`
+- `rewrite/lane/packs/b173_bank_122.json`
+- `rewrite/lane/packs/b174_bank_122.json`
+- `rewrite/lane/packs/b175_bank_123.json`
+- `rewrite/lane/packs/b176_bank_123.json`
+- `rewrite/lane/packs/b177_bank_126.json`
+- `rewrite/lane/packs/b178_bank_126.json`
+- `rewrite/lane/packs/b179_bank_130.json`
+- `rewrite/lane/packs/b180_bank_130.json`
+- `rewrite/lane/packs/b181_bank_130.json`
+- `rewrite/lane/packs/b182_bank_137.json`
+- `rewrite/lane/packs/b183_bank_141.json`
+- `rewrite/lane/packs/b184_bank_141.json`
+- `rewrite/lane/packs/b185_bank_141.json`
+- `rewrite/lane/packs/b186_bank_143.json`
+- `rewrite/lane/packs/b187_bank_144.json`
+- `rewrite/lane/packs/b188_bank_148.json`
+- `rewrite/lane/packs/b189_bank_154.json`
+- `rewrite/lane/packs/b190_bank_154.json`
+- `rewrite/lane/packs/b191_bank_155.json`
+- `rewrite/lane/packs/b192_bank_155.json`
+- `rewrite/lane/packs/b193_bank_156.json`
+- `rewrite/lane/packs/b194_bank_158.json`
+- `rewrite/lane/packs/b195_bank_159.json`
+- `rewrite/lane/packs/b196_bank_160.json`
+- `rewrite/lane/packs/b197_bank_169.json`
+- `rewrite/lane/packs/b198_bank_169.json`
+- `rewrite/lane/packs/b199_bank_170.json`
+- `rewrite/lane/packs/b200_bank_172.json`
+- `rewrite/lane/packs/b201_bank_173.json`
+- `rewrite/lane/packs/b202_bank_173.json`
+- `rewrite/lane/packs/b203_bank_182.json`
+- `rewrite/lane/packs/b204_bank_182.json`
+- `rewrite/lane/packs/b205_bank_184.json`
+- `rewrite/lane/packs/b206_bank_184.json`
+- `rewrite/lane/packs/b207_bank_186.json`
+- `rewrite/lane/packs/b208_bank_187.json`
+- `rewrite/lane/packs/b209_bank_192.json`
+- `rewrite/lane/packs/b210_bank_192.json`
+- `rewrite/lane/packs/b211_bank_192.json`
+- `rewrite/lane/packs/b212_bank_193.json`
+- `rewrite/lane/packs/b213_bank_193.json`
+- `rewrite/lane/packs/b214_bank_195.json`
+- `rewrite/lane/packs/b215_bank_020.json`
+- `rewrite/lane/packs/b216_bank_046.json`
+- `rewrite/lane/packs/b217_bank_078.json`
+- `rewrite/lane/packs/b218_bank_078.json`
+- `rewrite/lane/packs/b219_bank_115.json`
+- `rewrite/lane/packs/b220_bank_124.json`
+- `rewrite/lane/packs/b221_bank_142.json`
+- `rewrite/lane/packs/b222_bank_150.json`
+- `rewrite/lane/packs/b223_bank_151.json`
+- `rewrite/lane/packs/b224_bank_157.json`
+- `rewrite/lane/packs/b225_bank_188.json`
+- `rewrite/lane/packs/b226_bank_125.json`
+- `rewrite/lane/packs/b227_bank_059.json`
+- `rewrite/lane/packs/b228_bank_008.json`
+- `rewrite/lane/packs/b229_bank_009.json`
+- `rewrite/lane/packs/b230_bank_018.json`
+- `rewrite/lane/packs/b231_bank_021.json`
+- `rewrite/lane/packs/b232_bank_023.json`
+- `rewrite/lane/packs/b233_bank_025.json`
+- `rewrite/lane/packs/b234_bank_026.json`
+- `rewrite/lane/packs/b235_bank_027.json`
+- `rewrite/lane/packs/b236_bank_028.json`
+- `rewrite/lane/packs/b237_bank_032.json`
+- `rewrite/lane/packs/b238_bank_042.json`
+- `rewrite/lane/packs/b239_bank_083.json`
+- `rewrite/lane/packs/b240_bank_092.json`
+- `rewrite/lane/packs/b241_bank_094.json`
+- `rewrite/lane/packs/b242_bank_096.json`
+- `rewrite/lane/packs/b243_bank_129.json`
+- `rewrite/lane/packs/b244_bank_131.json`
+- `rewrite/lane/packs/b245_bank_133.json`
+- `rewrite/lane/packs/b246_bank_134.json`
+- `rewrite/lane/packs/b247_bank_135.json`
+- `rewrite/lane/packs/b248_bank_140.json`
+- `rewrite/lane/packs/b249_bank_147.json`
+- `rewrite/lane/packs/b250_bank_166.json`
+- `rewrite/lane/packs/b251_bank_167.json`
+- `rewrite/lane/packs/b252_bank_167.json`
+- `rewrite/lane/packs/b253_bank_168.json`
+- `rewrite/lane/packs/b254_bank_175.json`
+- `rewrite/lane/packs/b255_bank_176.json`
+- `rewrite/lane/packs/b256_bank_178.json`
+- `rewrite/lane/packs/b257_bank_180.json`
+- `rewrite/lane/packs/b258_bank_185.json`
+- `rewrite/lane/packs/b259_bank_189.json`
+- `rewrite/lane/packs/b260_bank_191.json`
+- `rewrite/lane/packs/b261_bank_196.json`
+- `rewrite/lane/packs/b262_bank_197.json`
+- `rewrite/lane/packs/b263_bank_198.json`
+- `rewrite/lane/packs/b264_bank_199.json`
+- `rewrite/lane/packs/b265_bank_307.json`
+- `rewrite/recheck/INSTRUCTIONS.md` — Line check: does the English still say what the Japanese says?
+- `rewrite/recheck2/both/p01.jsonl`
+- `rewrite/recheck2/both/p02.jsonl`
+- `rewrite/recheck2/both/p03.jsonl`
+- `rewrite/recheck2/both/p04.jsonl`
+- `rewrite/recheck2/both/p05.jsonl`
+- `rewrite/recheck2/both/p06.jsonl`
+- `rewrite/recheck2/both/p07.jsonl`
+- `rewrite/recheck2/both/p08.jsonl`
+- `rewrite/recheck2/both/p09.jsonl`
+- `rewrite/recheck2/both/p10.jsonl`
+- `rewrite/recheck2/both/p11.jsonl`
+- `rewrite/recheck2/both/p12.jsonl`
+- `rewrite/recheck2/both/p13.jsonl`
+- `rewrite/recheck2/both/p14.jsonl`
+- `rewrite/recheck2/both/p15.jsonl`
+- `rewrite/recheck2/both/p16.jsonl`
+- `rewrite/recheck2/both/real.jsonl`
+- `rewrite/recheck2/gemma_gemma/p01.jsonl`
+- `rewrite/recheck2/gemma_gemma/p01.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p02.jsonl`
+- `rewrite/recheck2/gemma_gemma/p02.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p03.jsonl`
+- `rewrite/recheck2/gemma_gemma/p03.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p04.jsonl`
+- `rewrite/recheck2/gemma_gemma/p04.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p05.jsonl`
+- `rewrite/recheck2/gemma_gemma/p05.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p06.jsonl`
+- `rewrite/recheck2/gemma_gemma/p06.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p07.jsonl`
+- `rewrite/recheck2/gemma_gemma/p07.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p08.jsonl`
+- `rewrite/recheck2/gemma_gemma/p08.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p09.jsonl`
+- `rewrite/recheck2/gemma_gemma/p09.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p10.jsonl`
+- `rewrite/recheck2/gemma_gemma/p10.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p11.jsonl`
+- `rewrite/recheck2/gemma_gemma/p11.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p12.jsonl`
+- `rewrite/recheck2/gemma_gemma/p12.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p13.jsonl`
+- `rewrite/recheck2/gemma_gemma/p13.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p14.jsonl`
+- `rewrite/recheck2/gemma_gemma/p14.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p15.jsonl`
+- `rewrite/recheck2/gemma_gemma/p15.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/p16.jsonl`
+- `rewrite/recheck2/gemma_gemma/p16.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma/real.jsonl`
+- `rewrite/recheck2/gemma_gemma/real.trans.jsonl`
+- `rewrite/recheck2/gemma_gemma_think/p10.jsonl`
+- `rewrite/recheck2/gemma_gemma_think/real.jsonl`
+- `rewrite/recheck2/plamo_gemma/p01.jsonl`
+- `rewrite/recheck2/plamo_gemma/p01.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p02.jsonl`
+- `rewrite/recheck2/plamo_gemma/p02.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p03.jsonl`
+- `rewrite/recheck2/plamo_gemma/p03.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p04.jsonl`
+- `rewrite/recheck2/plamo_gemma/p04.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p05.jsonl`
+- `rewrite/recheck2/plamo_gemma/p05.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p06.jsonl`
+- `rewrite/recheck2/plamo_gemma/p06.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p07.jsonl`
+- `rewrite/recheck2/plamo_gemma/p07.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p08.jsonl`
+- `rewrite/recheck2/plamo_gemma/p08.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p09.jsonl`
+- `rewrite/recheck2/plamo_gemma/p09.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p10.jsonl`
+- `rewrite/recheck2/plamo_gemma/p10.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p11.jsonl`
+- `rewrite/recheck2/plamo_gemma/p11.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p12.jsonl`
+- `rewrite/recheck2/plamo_gemma/p12.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p13.jsonl`
+- `rewrite/recheck2/plamo_gemma/p13.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p14.jsonl`
+- `rewrite/recheck2/plamo_gemma/p14.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p15.jsonl`
+- `rewrite/recheck2/plamo_gemma/p15.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/p16.jsonl`
+- `rewrite/recheck2/plamo_gemma/p16.trans.jsonl`
+- `rewrite/recheck2/plamo_gemma/real.jsonl`
+- `rewrite/recheck2/plamo_gemma/real.trans.jsonl`
+- `rewrite/recheck2/qwen9b/p01.jsonl`
+- `rewrite/recheck2/qwen9b/p02.jsonl`
+- `rewrite/recheck2/qwen9b/p03.jsonl`
+- `rewrite/recheck2/qwen9b/p04.jsonl`
+- `rewrite/recheck2/qwen9b/p05.jsonl`
+- `rewrite/recheck2/qwen9b/p06.jsonl`
+- `rewrite/recheck2/qwen9b/p07.jsonl`
+- `rewrite/recheck2/qwen9b/p08.jsonl`
+- `rewrite/recheck2/qwen9b/p09.jsonl`
+- `rewrite/recheck2/qwen9b/p10.jsonl`
+- `rewrite/recheck2/qwen9b/p11.jsonl`
+- `rewrite/recheck2/qwen9b/p12.jsonl`
+- `rewrite/recheck2/qwen9b/p13.jsonl`
+- `rewrite/recheck2/qwen9b/p14.jsonl`
+- `rewrite/recheck2/qwen9b/p15.jsonl`
+- `rewrite/recheck2/qwen9b/p16.jsonl`
+- `rewrite/recheck2/shisa14b/p10.jsonl`
+- `rewrite/recheck2/shisa14b/p11.jsonl`
+- `rewrite/recheck3/both/p01.jsonl`
+- `rewrite/recheck3/both/p02.jsonl`
+- `rewrite/recheck3/both/p03.jsonl`
+- `rewrite/recheck3/both/p04.jsonl`
+- `rewrite/recheck3/both/p05.jsonl`
+- `rewrite/recheck3/both/p06.jsonl`
+- `rewrite/recheck3/both/p07.jsonl`
+- `rewrite/recheck3/both/p08.jsonl`
+- `rewrite/recheck3/both/p09.jsonl`
+- `rewrite/recheck3/both/p10.jsonl`
+- `rewrite/recheck3/gemma_gemma/p01.jsonl`
+- `rewrite/recheck3/gemma_gemma/p01.trans.jsonl`
+- `rewrite/recheck3/gemma_gemma/p02.jsonl`
+- `rewrite/recheck3/gemma_gemma/p02.trans.jsonl`
+- `rewrite/recheck3/gemma_gemma/p03.jsonl`
+- `rewrite/recheck3/gemma_gemma/p03.trans.jsonl`
+- `rewrite/recheck3/gemma_gemma/p04.jsonl`
+- `rewrite/recheck3/gemma_gemma/p04.trans.jsonl`
+- `rewrite/recheck3/gemma_gemma/p05.jsonl`
+- `rewrite/recheck3/gemma_gemma/p05.trans.jsonl`
+- `rewrite/recheck3/gemma_gemma/p06.jsonl`
+- `rewrite/recheck3/gemma_gemma/p06.trans.jsonl`
+- `rewrite/recheck3/gemma_gemma/p07.jsonl`
+- `rewrite/recheck3/gemma_gemma/p07.trans.jsonl`
+- `rewrite/recheck3/gemma_gemma/p08.jsonl`
+- `rewrite/recheck3/gemma_gemma/p08.trans.jsonl`
+- `rewrite/recheck3/gemma_gemma/p09.jsonl`
+- `rewrite/recheck3/gemma_gemma/p09.trans.jsonl`
+- `rewrite/recheck3/gemma_gemma/p10.jsonl`
+- `rewrite/recheck3/gemma_gemma/p10.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p01.jsonl`
+- `rewrite/recheck3/plamo_gemma/p01.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p02.jsonl`
+- `rewrite/recheck3/plamo_gemma/p02.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p03.jsonl`
+- `rewrite/recheck3/plamo_gemma/p03.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p04.jsonl`
+- `rewrite/recheck3/plamo_gemma/p04.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p05.jsonl`
+- `rewrite/recheck3/plamo_gemma/p05.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p06.jsonl`
+- `rewrite/recheck3/plamo_gemma/p06.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p07.jsonl`
+- `rewrite/recheck3/plamo_gemma/p07.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p08.jsonl`
+- `rewrite/recheck3/plamo_gemma/p08.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p09.jsonl`
+- `rewrite/recheck3/plamo_gemma/p09.trans.jsonl`
+- `rewrite/recheck3/plamo_gemma/p10.jsonl`
+- `rewrite/recheck3/plamo_gemma/p10.trans.jsonl`
+- `rewrite/recheck3/qwen9b/p01.jsonl`
+- `rewrite/recheck3/qwen9b/p02.jsonl`
+- `rewrite/recheck3/qwen9b/p03.jsonl`
+- `rewrite/recheck3/qwen9b/p04.jsonl`
+- `rewrite/recheck3/qwen9b/p05.jsonl`
+- `rewrite/recheck3/qwen9b/p06.jsonl`
+- `rewrite/recheck3/qwen9b/p07.jsonl`
+- `rewrite/recheck3/qwen9b/p08.jsonl`
+- `rewrite/recheck3/qwen9b/p09.jsonl`
+- `rewrite/recheck3/qwen9b/p10.jsonl`
+- `rewrite/reloc_boot_check2.json`
+- `rewrite/reloc_boot_check2_out/calls.jsonl`
+- `rewrite/reloc_boot_check2_out/media_info.json`
+- `rewrite/reloc_boot_check2_out/result.json`
+- `rewrite/review/manifest.json`
+- `rewrite/review/out/r001_b001_bank_016.json`
+- `rewrite/review/out/r002_b002_bank_016.json`
+- `rewrite/review/out/r003_b003_bank_016.json`
+- `rewrite/review/out/r004_b004_bank_016.json`
+- `rewrite/review/out/r005_b005_bank_016.json`
+- `rewrite/review/out/r006_b006_bank_016.json`
+- `rewrite/review/out/r007_b007_bank_016.json`
+- `rewrite/review/out/r008_b008_bank_016.json`
+- `rewrite/review/out/r009_b009_bank_016.json`
+- `rewrite/review/out/r010_b010_bank_016.json`
+- `rewrite/review/out/r011_b011_bank_016.json`
+- `rewrite/review/out/r012_b012_bank_016.json`
+- `rewrite/review/out/r013_b013_bank_016.json`
+- `rewrite/review/out/r014_b014_bank_016.json`
+- `rewrite/review/out/r015_b015_bank_016.json`
+- `rewrite/review/out/r016_b016_bank_016.json`
+- `rewrite/review/out/r017_b017_bank_016.json`
+- `rewrite/review/out/r018_b018_bank_016.json`
+- `rewrite/review/out/r019_b019_bank_016.json`
+- `rewrite/review/out/r020_b020_bank_016.json`
+- `rewrite/review/out/r021_b021_bank_016.json`
+- `rewrite/review/out/r022_b022_bank_016.json`
+- `rewrite/review/out/r023_b023_bank_019.json`
+- `rewrite/review/out/r024_b024_bank_019.json`
+- `rewrite/review/out/r025_b025_bank_019.json`
+- `rewrite/review/out/r026_b026_bank_019.json`
+- `rewrite/review/out/r027_b027_bank_019.json`
+- `rewrite/review/out/r028_b028_bank_019.json`
+- `rewrite/review/out/r029_b029_bank_019.json`
+- `rewrite/review/out/r030_b030_bank_022.json`
+- `rewrite/review/out/r031_b031_bank_024.json`
+- `rewrite/review/out/r032_b032_bank_030.json`
+- `rewrite/review/out/r033_b033_bank_030.json`
+- `rewrite/review/out/r034_b034_bank_030.json`
+- `rewrite/review/out/r035_b035_bank_030.json`
+- `rewrite/review/out/r036_b036_bank_030.json`
+- `rewrite/review/out/r037_b037_bank_030.json`
+- `rewrite/review/out/r038_b038_bank_033.json`
+- `rewrite/review/out/r039_b039_bank_033.json`
+- `rewrite/review/out/r040_b040_bank_033.json`
+- `rewrite/review/out/r041_b041_bank_034.json`
+- `rewrite/review/out/r042_b042_bank_034.json`
+- `rewrite/review/out/r043_b043_bank_034.json`
+- `rewrite/review/out/r044_b044_bank_034.json`
+- `rewrite/review/out/r045_b045_bank_035.json`
+- `rewrite/review/out/r046_b046_bank_035.json`
+- `rewrite/review/out/r047_b047_bank_036.json`
+- `rewrite/review/out/r048_b048_bank_036.json`
+- `rewrite/review/out/r049_b049_bank_036.json`
+- `rewrite/review/out/r050_b050_bank_037.json`
+- `rewrite/review/out/r051_b051_bank_038.json`
+- `rewrite/review/out/r052_b052_bank_038.json`
+- `rewrite/review/out/r053_b053_bank_039.json`
+- `rewrite/review/out/r054_b054_bank_040.json`
+- `rewrite/review/out/r055_b055_bank_041.json`
+- `rewrite/review/out/r056_b056_bank_043.json`
+- `rewrite/review/out/r057_b057_bank_044.json`
+- `rewrite/review/out/r058_b058_bank_045.json`
+- `rewrite/review/out/r059_b059_bank_047.json`
+- `rewrite/review/out/r060_b060_bank_048.json`
+- `rewrite/review/out/r061_b061_bank_048.json`
+- `rewrite/review/out/r062_b062_bank_049.json`
+- `rewrite/review/out/r063_b063_bank_049.json`
+- `rewrite/review/out/r064_b064_bank_050.json`
+- `rewrite/review/out/r065_b065_bank_051.json`
+- `rewrite/review/out/r066_b066_bank_051.json`
+- `rewrite/review/out/r067_b067_bank_052.json`
+- `rewrite/review/out/r068_b068_bank_053.json`
+- `rewrite/review/out/r069_b069_bank_053.json`
+- `rewrite/review/out/r070_b070_bank_054.json`
+- `rewrite/review/out/r071_b071_bank_054.json`
+- `rewrite/review/out/r072_b072_bank_054.json`
+- `rewrite/review/out/r073_b073_bank_054.json`
+- `rewrite/review/out/r074_b074_bank_055.json`
+- `rewrite/review/out/r075_b075_bank_057.json`
+- `rewrite/review/out/r076_b076_bank_058.json`
+- `rewrite/review/out/r077_b077_bank_061.json`
+- `rewrite/review/out/r078_b078_bank_062.json`
+- `rewrite/review/out/r079_b079_bank_063.json`
+- `rewrite/review/out/r080_b080_bank_064.json`
+- `rewrite/review/out/r081_b081_bank_064.json`
+- `rewrite/review/out/r082_b082_bank_065.json`
+- `rewrite/review/out/r083_b083_bank_065.json`
+- `rewrite/review/out/r084_b084_bank_067.json`
+- `rewrite/review/out/r085_b085_bank_067.json`
+- `rewrite/review/out/r086_b086_bank_067.json`
+- `rewrite/review/out/r087_b087_bank_068.json`
+- `rewrite/review/out/r088_b088_bank_068.json`
+- `rewrite/review/out/r089_b089_bank_069.json`
+- `rewrite/review/out/r090_b090_bank_069.json`
+- `rewrite/review/out/r091_b091_bank_070.json`
+- `rewrite/review/out/r092_b092_bank_070.json`
+- `rewrite/review/out/r093_b093_bank_071.json`
+- `rewrite/review/out/r094_b094_bank_071.json`
+- `rewrite/review/out/r095_b095_bank_071.json`
+- `rewrite/review/out/r096_b096_bank_071.json`
+- `rewrite/review/out/r097_b097_bank_072.json`
+- `rewrite/review/out/r098_b098_bank_072.json`
+- `rewrite/review/out/r099_b099_bank_073.json`
+- `rewrite/review/out/r100_b100_bank_074.json`
+- `rewrite/review/out/r101_b101_bank_075.json`
+- `rewrite/review/out/r102_b102_bank_076.json`
+- `rewrite/review/out/r103_b103_bank_077.json`
+- `rewrite/review/out/r104_b104_bank_079.json`
+- `rewrite/review/out/r105_b105_bank_080.json`
+- `rewrite/review/out/r106_b106_bank_080.json`
+- `rewrite/review/out/r107_b107_bank_081.json`
+- `rewrite/review/out/r108_b108_bank_082.json`
+- `rewrite/review/out/r109_b109_bank_084.json`
+- `rewrite/review/out/r110_b110_bank_085.json`
+- `rewrite/review/out/r111_b111_bank_086.json`
+- `rewrite/review/out/r112_b112_bank_086.json`
+- `rewrite/review/out/r113_b113_bank_087.json`
+- `rewrite/review/out/r114_b114_bank_089.json`
+- `rewrite/review/out/r115_b115_bank_090.json`
+- `rewrite/review/out/r116_b116_bank_090.json`
+- `rewrite/review/out/r117_b117_bank_090.json`
+- `rewrite/review/out/r118_b118_bank_093.json`
+- `rewrite/review/out/r119_b119_bank_095.json`
+- `rewrite/review/out/r120_b120_bank_097.json`
+- `rewrite/review/out/r121_b121_bank_097.json`
+- `rewrite/review/out/r122_b122_bank_098.json`
+- `rewrite/review/out/r123_b123_bank_098.json`
+- `rewrite/review/out/r124_b124_bank_100.json`
+- `rewrite/review/out/r125_b125_bank_101.json`
+- `rewrite/review/out/r126_b126_bank_101.json`
+- `rewrite/review/out/r127_b127_bank_102.json`
+- `rewrite/review/out/r128_b128_bank_103.json`
+- `rewrite/review/out/r129_b129_bank_103.json`
+- `rewrite/review/out/r130_b130_bank_104.json`
+- `rewrite/review/out/r131_b131_bank_104.json`
+- `rewrite/review/out/r132_b132_bank_105.json`
+- `rewrite/review/out/r133_b133_bank_106.json`
+- `rewrite/review/out/r134_b134_bank_106.json`
+- `rewrite/review/out/r135_b135_bank_106.json`
+- `rewrite/review/out/r136_b136_bank_107.json`
+- `rewrite/review/out/r137_b137_bank_108.json`
+- `rewrite/review/out/r138_b138_bank_108.json`
+- `rewrite/review/out/r139_b139_bank_109.json`
+- `rewrite/review/out/r140_b140_bank_109.json`
+- `rewrite/review/out/r141_b141_bank_109.json`
+- `rewrite/review/out/r142_b142_bank_109.json`
+- `rewrite/review/out/r143_b143_bank_109.json`
+- `rewrite/review/out/r144_b144_bank_109.json`
+- `rewrite/review/out/r145_b145_bank_110.json`
+- `rewrite/review/out/r146_b146_bank_110.json`
+- `rewrite/review/out/r147_b147_bank_111.json`
+- `rewrite/review/out/r148_b148_bank_111.json`
+- `rewrite/review/out/r149_b149_bank_111.json`
+- `rewrite/review/out/r150_b150_bank_111.json`
+- `rewrite/review/out/r151_b151_bank_112.json`
+- `rewrite/review/out/r152_b152_bank_112.json`
+- `rewrite/review/out/r153_b153_bank_112.json`
+- `rewrite/review/out/r154_b154_bank_112.json`
+- `rewrite/review/out/r155_b155_bank_113.json`
+- `rewrite/review/out/r156_b156_bank_116.json`
+- `rewrite/review/out/r157_b157_bank_116.json`
+- `rewrite/review/out/r158_b158_bank_116.json`
+- `rewrite/review/out/r159_b159_bank_117.json`
+- `rewrite/review/out/r160_b160_bank_118.json`
+- `rewrite/review/out/r161_b161_bank_118.json`
+- `rewrite/review/out/r162_b162_bank_118.json`
+- `rewrite/review/out/r163_b163_bank_119.json`
+- `rewrite/review/out/r164_b164_bank_119.json`
+- `rewrite/review/out/r165_b165_bank_119.json`
+- `rewrite/review/out/r166_b166_bank_119.json`
+- `rewrite/review/out/r167_b167_bank_120.json`
+- `rewrite/review/out/r168_b168_bank_120.json`
+- `rewrite/review/out/r169_b169_bank_120.json`
+- `rewrite/review/out/r170_b170_bank_121.json`
+- `rewrite/review/out/r171_b171_bank_121.json`
+- `rewrite/review/out/r172_b172_bank_122.json`
+- `rewrite/review/out/r173_b173_bank_122.json`
+- `rewrite/review/out/r174_b174_bank_122.json`
+- `rewrite/review/out/r175_b175_bank_123.json`
+- `rewrite/review/out/r176_b176_bank_123.json`
+- `rewrite/review/out/r177_b177_bank_126.json`
+- `rewrite/review/out/r178_b178_bank_126.json`
+- `rewrite/review/out/r179_b179_bank_130.json`
+- `rewrite/review/out/r180_b180_bank_130.json`
+- `rewrite/review/out/r181_b181_bank_130.json`
+- `rewrite/review/out/r182_b182_bank_137.json`
+- `rewrite/review/out/r183_b183_bank_141.json`
+- `rewrite/review/out/r184_b184_bank_141.json`
+- `rewrite/review/out/r185_b185_bank_141.json`
+- `rewrite/review/out/r186_b186_bank_143.json`
+- `rewrite/review/out/r187_b187_bank_144.json`
+- `rewrite/review/out/r188_b188_bank_148.json`
+- `rewrite/review/out/r189_b189_bank_154.json`
+- `rewrite/review/out/r190_b190_bank_154.json`
+- `rewrite/review/out/r191_b191_bank_155.json`
+- `rewrite/review/out/r192_b192_bank_155.json`
+- `rewrite/review/out/r193_b193_bank_156.json`
+- `rewrite/review/out/r194_b194_bank_158.json`
+- `rewrite/review/out/r195_b195_bank_159.json`
+- `rewrite/review/out/r196_b196_bank_160.json`
+- `rewrite/review/out/r197_b197_bank_169.json`
+- `rewrite/review/out/r198_b198_bank_169.json`
+- `rewrite/review/out/r199_b199_bank_170.json`
+- `rewrite/review/out/r200_b200_bank_172.json`
+- `rewrite/review/out/r201_b201_bank_173.json`
+- `rewrite/review/out/r202_b202_bank_173.json`
+- `rewrite/review/out/r203_b203_bank_182.json`
+- `rewrite/review/out/r204_b204_bank_182.json`
+- `rewrite/review/out/r205_b205_bank_184.json`
+- `rewrite/review/out/r206_b206_bank_184.json`
+- `rewrite/review/out/r207_b207_bank_186.json`
+- `rewrite/review/out/r208_b208_bank_187.json`
+- `rewrite/review/out/r209_b209_bank_192.json`
+- `rewrite/review/out/r210_b210_bank_192.json`
+- `rewrite/review/out/r211_b211_bank_192.json`
+- `rewrite/review/out/r212_b212_bank_193.json`
+- `rewrite/review/out/r213_b213_bank_193.json`
+- `rewrite/review/out/r214_b214_bank_195.json`
+- `rewrite/review/out/r215_b215_bank_020.json`
+- `rewrite/review/out/r216_b216_bank_046.json`
+- `rewrite/review/out/r217_b217_bank_078.json`
+- `rewrite/review/out/r218_b218_bank_078.json`
+- `rewrite/review/out/r219_b219_bank_115.json`
+- `rewrite/review/out/r220_b220_bank_124.json`
+- `rewrite/review/out/r221_b221_bank_142.json`
+- `rewrite/review/out/r222_b222_bank_150.json`
+- `rewrite/review/out/r223_b223_bank_151.json`
+- `rewrite/review/out/r224_b224_bank_157.json`
+- `rewrite/review/out/r225_b225_bank_188.json`
+- `rewrite/review/out/r226_b226_bank_125.json`
+- `rewrite/review/out/r227_b227_bank_059.json`
+- `rewrite/review/out/r228_b228_bank_008.json`
+- `rewrite/review/out/r229_b229_bank_009.json`
+- `rewrite/review/out/r230_b230_bank_018.json`
+- `rewrite/review/out/r231_b231_bank_021.json`
+- `rewrite/review/out/r232_b232_bank_023.json`
+- `rewrite/review/out/r233_b233_bank_025.json`
+- `rewrite/review/out/r234_b234_bank_026.json`
+- `rewrite/review/out/r235_b235_bank_027.json`
+- `rewrite/review/out/r236_b236_bank_028.json`
+- `rewrite/review/out/r237_b237_bank_032.json`
+- `rewrite/review/out/r238_b238_bank_042.json`
+- `rewrite/review/out/r239_b239_bank_083.json`
+- `rewrite/review/out/r240_b240_bank_092.json`
+- `rewrite/review/out/r241_b241_bank_094.json`
+- `rewrite/review/out/r242_b242_bank_096.json`
+- `rewrite/review/out/r243_b243_bank_129.json`
+- `rewrite/review/out/r244_b244_bank_131.json`
+- `rewrite/review/out/r245_b245_bank_133.json`
+- `rewrite/review/out/r246_b246_bank_134.json`
+- `rewrite/review/out/r247_b247_bank_135.json`
+- `rewrite/review/out/r248_b248_bank_140.json`
+- `rewrite/review/out/r249_b249_bank_147.json`
+- `rewrite/review/out/r250_b250_bank_166.json`
+- `rewrite/review/out/r251_b251_bank_167.json`
+- `rewrite/review/out/r252_b252_bank_167.json`
+- `rewrite/review/out/r253_b253_bank_168.json`
+- `rewrite/review/out/r254_b254_bank_175.json`
+- `rewrite/review/out/r255_b255_bank_176.json`
+- `rewrite/review/out/r256_b256_bank_178.json`
+- `rewrite/review/out/r257_b257_bank_180.json`
+- `rewrite/review/out/r258_b258_bank_185.json`
+- `rewrite/review/out/r259_b259_bank_189.json`
+- `rewrite/review/out/r260_b260_bank_191.json`
+- `rewrite/review/out/r261_b261_bank_196.json`
+- `rewrite/review/out/r262_b262_bank_197.json`
+- `rewrite/review/out/r263_b263_bank_198.json`
+- `rewrite/review/out/r264_b264_bank_199.json`
+- `rewrite/review/out/r265_b265_bank_307.json`
+- `rewrite/review/out/r266_extra_copies.json`
+- `rewrite/review/packs/r001_b001_bank_016.json`
+- `rewrite/review/packs/r002_b002_bank_016.json`
+- `rewrite/review/packs/r003_b003_bank_016.json`
+- `rewrite/review/packs/r004_b004_bank_016.json`
+- `rewrite/review/packs/r005_b005_bank_016.json`
+- `rewrite/review/packs/r006_b006_bank_016.json`
+- `rewrite/review/packs/r007_b007_bank_016.json`
+- `rewrite/review/packs/r008_b008_bank_016.json`
+- `rewrite/review/packs/r009_b009_bank_016.json`
+- `rewrite/review/packs/r010_b010_bank_016.json`
+- `rewrite/review/packs/r011_b011_bank_016.json`
+- `rewrite/review/packs/r012_b012_bank_016.json`
+- `rewrite/review/packs/r013_b013_bank_016.json`
+- `rewrite/review/packs/r014_b014_bank_016.json`
+- `rewrite/review/packs/r015_b015_bank_016.json`
+- `rewrite/review/packs/r016_b016_bank_016.json`
+- `rewrite/review/packs/r017_b017_bank_016.json`
+- `rewrite/review/packs/r018_b018_bank_016.json`
+- `rewrite/review/packs/r019_b019_bank_016.json`
+- `rewrite/review/packs/r020_b020_bank_016.json`
+- `rewrite/review/packs/r021_b021_bank_016.json`
+- `rewrite/review/packs/r022_b022_bank_016.json`
+- `rewrite/review/packs/r023_b023_bank_019.json`
+- `rewrite/review/packs/r024_b024_bank_019.json`
+- `rewrite/review/packs/r025_b025_bank_019.json`
+- `rewrite/review/packs/r026_b026_bank_019.json`
+- `rewrite/review/packs/r027_b027_bank_019.json`
+- `rewrite/review/packs/r028_b028_bank_019.json`
+- `rewrite/review/packs/r029_b029_bank_019.json`
+- `rewrite/review/packs/r030_b030_bank_022.json`
+- `rewrite/review/packs/r031_b031_bank_024.json`
+- `rewrite/review/packs/r032_b032_bank_030.json`
+- `rewrite/review/packs/r033_b033_bank_030.json`
+- `rewrite/review/packs/r034_b034_bank_030.json`
+- `rewrite/review/packs/r035_b035_bank_030.json`
+- `rewrite/review/packs/r036_b036_bank_030.json`
+- `rewrite/review/packs/r037_b037_bank_030.json`
+- `rewrite/review/packs/r038_b038_bank_033.json`
+- `rewrite/review/packs/r039_b039_bank_033.json`
+- `rewrite/review/packs/r040_b040_bank_033.json`
+- `rewrite/review/packs/r041_b041_bank_034.json`
+- `rewrite/review/packs/r042_b042_bank_034.json`
+- `rewrite/review/packs/r043_b043_bank_034.json`
+- `rewrite/review/packs/r044_b044_bank_034.json`
+- `rewrite/review/packs/r045_b045_bank_035.json`
+- `rewrite/review/packs/r046_b046_bank_035.json`
+- `rewrite/review/packs/r047_b047_bank_036.json`
+- `rewrite/review/packs/r048_b048_bank_036.json`
+- `rewrite/review/packs/r049_b049_bank_036.json`
+- `rewrite/review/packs/r050_b050_bank_037.json`
+- `rewrite/review/packs/r051_b051_bank_038.json`
+- `rewrite/review/packs/r052_b052_bank_038.json`
+- `rewrite/review/packs/r053_b053_bank_039.json`
+- `rewrite/review/packs/r054_b054_bank_040.json`
+- `rewrite/review/packs/r055_b055_bank_041.json`
+- `rewrite/review/packs/r056_b056_bank_043.json`
+- `rewrite/review/packs/r057_b057_bank_044.json`
+- `rewrite/review/packs/r058_b058_bank_045.json`
+- `rewrite/review/packs/r059_b059_bank_047.json`
+- `rewrite/review/packs/r060_b060_bank_048.json`
+- `rewrite/review/packs/r061_b061_bank_048.json`
+- `rewrite/review/packs/r062_b062_bank_049.json`
+- `rewrite/review/packs/r063_b063_bank_049.json`
+- `rewrite/review/packs/r064_b064_bank_050.json`
+- `rewrite/review/packs/r065_b065_bank_051.json`
+- `rewrite/review/packs/r066_b066_bank_051.json`
+- `rewrite/review/packs/r067_b067_bank_052.json`
+- `rewrite/review/packs/r068_b068_bank_053.json`
+- `rewrite/review/packs/r069_b069_bank_053.json`
+- `rewrite/review/packs/r070_b070_bank_054.json`
+- `rewrite/review/packs/r071_b071_bank_054.json`
+- `rewrite/review/packs/r072_b072_bank_054.json`
+- `rewrite/review/packs/r073_b073_bank_054.json`
+- `rewrite/review/packs/r074_b074_bank_055.json`
+- `rewrite/review/packs/r075_b075_bank_057.json`
+- `rewrite/review/packs/r076_b076_bank_058.json`
+- `rewrite/review/packs/r077_b077_bank_061.json`
+- `rewrite/review/packs/r078_b078_bank_062.json`
+- `rewrite/review/packs/r079_b079_bank_063.json`
+- `rewrite/review/packs/r080_b080_bank_064.json`
+- `rewrite/review/packs/r081_b081_bank_064.json`
+- `rewrite/review/packs/r082_b082_bank_065.json`
+- `rewrite/review/packs/r083_b083_bank_065.json`
+- `rewrite/review/packs/r084_b084_bank_067.json`
+- `rewrite/review/packs/r085_b085_bank_067.json`
+- `rewrite/review/packs/r086_b086_bank_067.json`
+- `rewrite/review/packs/r087_b087_bank_068.json`
+- `rewrite/review/packs/r088_b088_bank_068.json`
+- `rewrite/review/packs/r089_b089_bank_069.json`
+- `rewrite/review/packs/r090_b090_bank_069.json`
+- `rewrite/review/packs/r091_b091_bank_070.json`
+- `rewrite/review/packs/r092_b092_bank_070.json`
+- `rewrite/review/packs/r093_b093_bank_071.json`
+- `rewrite/review/packs/r094_b094_bank_071.json`
+- `rewrite/review/packs/r095_b095_bank_071.json`
+- `rewrite/review/packs/r096_b096_bank_071.json`
+- `rewrite/review/packs/r097_b097_bank_072.json`
+- `rewrite/review/packs/r098_b098_bank_072.json`
+- `rewrite/review/packs/r099_b099_bank_073.json`
+- `rewrite/review/packs/r100_b100_bank_074.json`
+- `rewrite/review/packs/r101_b101_bank_075.json`
+- `rewrite/review/packs/r102_b102_bank_076.json`
+- `rewrite/review/packs/r103_b103_bank_077.json`
+- `rewrite/review/packs/r104_b104_bank_079.json`
+- `rewrite/review/packs/r105_b105_bank_080.json`
+- `rewrite/review/packs/r106_b106_bank_080.json`
+- `rewrite/review/packs/r107_b107_bank_081.json`
+- `rewrite/review/packs/r108_b108_bank_082.json`
+- `rewrite/review/packs/r109_b109_bank_084.json`
+- `rewrite/review/packs/r110_b110_bank_085.json`
+- `rewrite/review/packs/r111_b111_bank_086.json`
+- `rewrite/review/packs/r112_b112_bank_086.json`
+- `rewrite/review/packs/r113_b113_bank_087.json`
+- `rewrite/review/packs/r114_b114_bank_089.json`
+- `rewrite/review/packs/r115_b115_bank_090.json`
+- `rewrite/review/packs/r116_b116_bank_090.json`
+- `rewrite/review/packs/r117_b117_bank_090.json`
+- `rewrite/review/packs/r118_b118_bank_093.json`
+- `rewrite/review/packs/r119_b119_bank_095.json`
+- `rewrite/review/packs/r120_b120_bank_097.json`
+- `rewrite/review/packs/r121_b121_bank_097.json`
+- `rewrite/review/packs/r122_b122_bank_098.json`
+- `rewrite/review/packs/r123_b123_bank_098.json`
+- `rewrite/review/packs/r124_b124_bank_100.json`
+- `rewrite/review/packs/r125_b125_bank_101.json`
+- `rewrite/review/packs/r126_b126_bank_101.json`
+- `rewrite/review/packs/r127_b127_bank_102.json`
+- `rewrite/review/packs/r128_b128_bank_103.json`
+- `rewrite/review/packs/r129_b129_bank_103.json`
+- `rewrite/review/packs/r130_b130_bank_104.json`
+- `rewrite/review/packs/r131_b131_bank_104.json`
+- `rewrite/review/packs/r132_b132_bank_105.json`
+- `rewrite/review/packs/r133_b133_bank_106.json`
+- `rewrite/review/packs/r134_b134_bank_106.json`
+- `rewrite/review/packs/r135_b135_bank_106.json`
+- `rewrite/review/packs/r136_b136_bank_107.json`
+- `rewrite/review/packs/r137_b137_bank_108.json`
+- `rewrite/review/packs/r138_b138_bank_108.json`
+- `rewrite/review/packs/r139_b139_bank_109.json`
+- `rewrite/review/packs/r140_b140_bank_109.json`
+- `rewrite/review/packs/r141_b141_bank_109.json`
+- `rewrite/review/packs/r142_b142_bank_109.json`
+- `rewrite/review/packs/r143_b143_bank_109.json`
+- `rewrite/review/packs/r144_b144_bank_109.json`
+- `rewrite/review/packs/r145_b145_bank_110.json`
+- `rewrite/review/packs/r146_b146_bank_110.json`
+- `rewrite/review/packs/r147_b147_bank_111.json`
+- `rewrite/review/packs/r148_b148_bank_111.json`
+- `rewrite/review/packs/r149_b149_bank_111.json`
+- `rewrite/review/packs/r150_b150_bank_111.json`
+- `rewrite/review/packs/r151_b151_bank_112.json`
+- `rewrite/review/packs/r152_b152_bank_112.json`
+- `rewrite/review/packs/r153_b153_bank_112.json`
+- `rewrite/review/packs/r154_b154_bank_112.json`
+- `rewrite/review/packs/r155_b155_bank_113.json`
+- `rewrite/review/packs/r156_b156_bank_116.json`
+- `rewrite/review/packs/r157_b157_bank_116.json`
+- `rewrite/review/packs/r158_b158_bank_116.json`
+- `rewrite/review/packs/r159_b159_bank_117.json`
+- `rewrite/review/packs/r160_b160_bank_118.json`
+- `rewrite/review/packs/r161_b161_bank_118.json`
+- `rewrite/review/packs/r162_b162_bank_118.json`
+- `rewrite/review/packs/r163_b163_bank_119.json`
+- `rewrite/review/packs/r164_b164_bank_119.json`
+- `rewrite/review/packs/r165_b165_bank_119.json`
+- `rewrite/review/packs/r166_b166_bank_119.json`
+- `rewrite/review/packs/r167_b167_bank_120.json`
+- `rewrite/review/packs/r168_b168_bank_120.json`
+- `rewrite/review/packs/r169_b169_bank_120.json`
+- `rewrite/review/packs/r170_b170_bank_121.json`
+- `rewrite/review/packs/r171_b171_bank_121.json`
+- `rewrite/review/packs/r172_b172_bank_122.json`
+- `rewrite/review/packs/r173_b173_bank_122.json`
+- `rewrite/review/packs/r174_b174_bank_122.json`
+- `rewrite/review/packs/r175_b175_bank_123.json`
+- `rewrite/review/packs/r176_b176_bank_123.json`
+- `rewrite/review/packs/r177_b177_bank_126.json`
+- `rewrite/review/packs/r178_b178_bank_126.json`
+- `rewrite/review/packs/r179_b179_bank_130.json`
+- `rewrite/review/packs/r180_b180_bank_130.json`
+- `rewrite/review/packs/r181_b181_bank_130.json`
+- `rewrite/review/packs/r182_b182_bank_137.json`
+- `rewrite/review/packs/r183_b183_bank_141.json`
+- `rewrite/review/packs/r184_b184_bank_141.json`
+- `rewrite/review/packs/r185_b185_bank_141.json`
+- `rewrite/review/packs/r186_b186_bank_143.json`
+- `rewrite/review/packs/r187_b187_bank_144.json`
+- `rewrite/review/packs/r188_b188_bank_148.json`
+- `rewrite/review/packs/r189_b189_bank_154.json`
+- `rewrite/review/packs/r190_b190_bank_154.json`
+- `rewrite/review/packs/r191_b191_bank_155.json`
+- `rewrite/review/packs/r192_b192_bank_155.json`
+- `rewrite/review/packs/r193_b193_bank_156.json`
+- `rewrite/review/packs/r194_b194_bank_158.json`
+- `rewrite/review/packs/r195_b195_bank_159.json`
+- `rewrite/review/packs/r196_b196_bank_160.json`
+- `rewrite/review/packs/r197_b197_bank_169.json`
+- `rewrite/review/packs/r198_b198_bank_169.json`
+- `rewrite/review/packs/r199_b199_bank_170.json`
+- `rewrite/review/packs/r200_b200_bank_172.json`
+- `rewrite/review/packs/r201_b201_bank_173.json`
+- `rewrite/review/packs/r202_b202_bank_173.json`
+- `rewrite/review/packs/r203_b203_bank_182.json`
+- `rewrite/review/packs/r204_b204_bank_182.json`
+- `rewrite/review/packs/r205_b205_bank_184.json`
+- `rewrite/review/packs/r206_b206_bank_184.json`
+- `rewrite/review/packs/r207_b207_bank_186.json`
+- `rewrite/review/packs/r208_b208_bank_187.json`
+- `rewrite/review/packs/r209_b209_bank_192.json`
+- `rewrite/review/packs/r210_b210_bank_192.json`
+- `rewrite/review/packs/r211_b211_bank_192.json`
+- `rewrite/review/packs/r212_b212_bank_193.json`
+- `rewrite/review/packs/r213_b213_bank_193.json`
+- `rewrite/review/packs/r214_b214_bank_195.json`
+- `rewrite/review/packs/r215_b215_bank_020.json`
+- `rewrite/review/packs/r216_b216_bank_046.json`
+- `rewrite/review/packs/r217_b217_bank_078.json`
+- `rewrite/review/packs/r218_b218_bank_078.json`
+- `rewrite/review/packs/r219_b219_bank_115.json`
+- `rewrite/review/packs/r220_b220_bank_124.json`
+- `rewrite/review/packs/r221_b221_bank_142.json`
+- `rewrite/review/packs/r222_b222_bank_150.json`
+- `rewrite/review/packs/r223_b223_bank_151.json`
+- `rewrite/review/packs/r224_b224_bank_157.json`
+- `rewrite/review/packs/r225_b225_bank_188.json`
+- `rewrite/review/packs/r226_b226_bank_125.json`
+- `rewrite/review/packs/r227_b227_bank_059.json`
+- `rewrite/review/packs/r228_b228_bank_008.json`
+- `rewrite/review/packs/r229_b229_bank_009.json`
+- `rewrite/review/packs/r230_b230_bank_018.json`
+- `rewrite/review/packs/r231_b231_bank_021.json`
+- `rewrite/review/packs/r232_b232_bank_023.json`
+- `rewrite/review/packs/r233_b233_bank_025.json`
+- `rewrite/review/packs/r234_b234_bank_026.json`
+- `rewrite/review/packs/r235_b235_bank_027.json`
+- `rewrite/review/packs/r236_b236_bank_028.json`
+- `rewrite/review/packs/r237_b237_bank_032.json`
+- `rewrite/review/packs/r238_b238_bank_042.json`
+- `rewrite/review/packs/r239_b239_bank_083.json`
+- `rewrite/review/packs/r240_b240_bank_092.json`
+- `rewrite/review/packs/r241_b241_bank_094.json`
+- `rewrite/review/packs/r242_b242_bank_096.json`
+- `rewrite/review/packs/r243_b243_bank_129.json`
+- `rewrite/review/packs/r244_b244_bank_131.json`
+- `rewrite/review/packs/r245_b245_bank_133.json`
+- `rewrite/review/packs/r246_b246_bank_134.json`
+- `rewrite/review/packs/r247_b247_bank_135.json`
+- `rewrite/review/packs/r248_b248_bank_140.json`
+- `rewrite/review/packs/r249_b249_bank_147.json`
+- `rewrite/review/packs/r250_b250_bank_166.json`
+- `rewrite/review/packs/r251_b251_bank_167.json`
+- `rewrite/review/packs/r252_b252_bank_167.json`
+- `rewrite/review/packs/r253_b253_bank_168.json`
+- `rewrite/review/packs/r254_b254_bank_175.json`
+- `rewrite/review/packs/r255_b255_bank_176.json`
+- `rewrite/review/packs/r256_b256_bank_178.json`
+- `rewrite/review/packs/r257_b257_bank_180.json`
+- `rewrite/review/packs/r258_b258_bank_185.json`
+- `rewrite/review/packs/r259_b259_bank_189.json`
+- `rewrite/review/packs/r260_b260_bank_191.json`
+- `rewrite/review/packs/r261_b261_bank_196.json`
+- `rewrite/review/packs/r262_b262_bank_197.json`
+- `rewrite/review/packs/r263_b263_bank_198.json`
+- `rewrite/review/packs/r264_b264_bank_199.json`
+- `rewrite/review/packs/r265_b265_bank_307.json`
+- `rewrite/review/packs/r266_extra_copies.json`
+- `rewrite/reword/manifest.json`
+- `rewrite/reword/out/rw001_b001_bank_016.json`
+- `rewrite/reword/out/rw002_b002_bank_016.json`
+- `rewrite/reword/out/rw003_b003_bank_016.json`
+- `rewrite/reword/out/rw004_b003_bank_016.json`
+- `rewrite/reword/out/rw005_b004_bank_016.json`
+- `rewrite/reword/out/rw006_b004_bank_016.json`
+- `rewrite/reword/out/rw007_b005_bank_016.json`
+- `rewrite/reword/out/rw008_b005_bank_016.json`
+- `rewrite/reword/out/rw009_b006_bank_016.json`
+- `rewrite/reword/out/rw010_b006_bank_016.json`
+- `rewrite/reword/out/rw011_b007_bank_016.json`
+- `rewrite/reword/out/rw012_b008_bank_016.json`
+- `rewrite/reword/out/rw013_b008_bank_016.json`
+- `rewrite/reword/out/rw014_b009_bank_016.json`
+- `rewrite/reword/out/rw015_b009_bank_016.json`
+- `rewrite/reword/out/rw016_b009_bank_016.json`
+- `rewrite/reword/out/rw017_b010_bank_016.json`
+- `rewrite/reword/out/rw018_b010_bank_016.json`
+- `rewrite/reword/out/rw019_b010_bank_016.json`
+- `rewrite/reword/out/rw020_b011_bank_016.json`
+- `rewrite/reword/out/rw021_b011_bank_016.json`
+- `rewrite/reword/out/rw022_b011_bank_016.json`
+- `rewrite/reword/out/rw023_b012_bank_016.json`
+- `rewrite/reword/out/rw024_b015_bank_016.json`
+- `rewrite/reword/out/rw025_b017_bank_016.json`
+- `rewrite/reword/out/rw026_b018_bank_016.json`
+- `rewrite/reword/out/rw027_b018_bank_016.json`
+- `rewrite/reword/out/rw028_b019_bank_016.json`
+- `rewrite/reword/out/rw029_b020_bank_016.json`
+- `rewrite/reword/out/rw030_b020_bank_016.json`
+- `rewrite/reword/out/rw031_b021_bank_016.json`
+- `rewrite/reword/out/rw032_b021_bank_016.json`
+- `rewrite/reword/out/rw033_b022_bank_016.json`
+- `rewrite/reword/out/rw034_b022_bank_016.json`
+- `rewrite/reword/out/rw035_b023_bank_019.json`
+- `rewrite/reword/out/rw036_b024_bank_019.json`
+- `rewrite/reword/out/rw037_b024_bank_019.json`
+- `rewrite/reword/out/rw038_b025_bank_019.json`
+- `rewrite/reword/out/rw039_b025_bank_019.json`
+- `rewrite/reword/out/rw040_b026_bank_019.json`
+- `rewrite/reword/out/rw041_b027_bank_019.json`
+- `rewrite/reword/out/rw042_b028_bank_019.json`
+- `rewrite/reword/out/rw043_b030_bank_022.json`
+- `rewrite/reword/out/rw044_b031_bank_024.json`
+- `rewrite/reword/out/rw045_b032_bank_030.json`
+- `rewrite/reword/out/rw046_b032_bank_030.json`
+- `rewrite/reword/out/rw047_b033_bank_030.json`
+- `rewrite/reword/out/rw048_b033_bank_030.json`
+- `rewrite/reword/out/rw049_b033_bank_030.json`
+- `rewrite/reword/out/rw050_b034_bank_030.json`
+- `rewrite/reword/out/rw051_b034_bank_030.json`
+- `rewrite/reword/out/rw052_b035_bank_030.json`
+- `rewrite/reword/out/rw053_b036_bank_030.json`
+- `rewrite/reword/out/rw054_b036_bank_030.json`
+- `rewrite/reword/out/rw055_b036_bank_030.json`
+- `rewrite/reword/out/rw056_b037_bank_030.json`
+- `rewrite/reword/out/rw057_b037_bank_030.json`
+- `rewrite/reword/out/rw058_b038_bank_033.json`
+- `rewrite/reword/out/rw059_b038_bank_033.json`
+- `rewrite/reword/out/rw060_b039_bank_033.json`
+- `rewrite/reword/out/rw061_b039_bank_033.json`
+- `rewrite/reword/out/rw062_b040_bank_033.json`
+- `rewrite/reword/out/rw063_b040_bank_033.json`
+- `rewrite/reword/out/rw064_b041_bank_034.json`
+- `rewrite/reword/out/rw065_b042_bank_034.json`
+- `rewrite/reword/out/rw066_b042_bank_034.json`
+- `rewrite/reword/out/rw067_b042_bank_034.json`
+- `rewrite/reword/out/rw068_b043_bank_034.json`
+- `rewrite/reword/out/rw069_b043_bank_034.json`
+- `rewrite/reword/out/rw070_b043_bank_034.json`
+- `rewrite/reword/out/rw071_b044_bank_034.json`
+- `rewrite/reword/out/rw072_b045_bank_035.json`
+- `rewrite/reword/out/rw073_b045_bank_035.json`
+- `rewrite/reword/out/rw074_b045_bank_035.json`
+- `rewrite/reword/out/rw075_b046_bank_035.json`
+- `rewrite/reword/out/rw076_b047_bank_036.json`
+- `rewrite/reword/out/rw077_b047_bank_036.json`
+- `rewrite/reword/out/rw078_b047_bank_036.json`
+- `rewrite/reword/out/rw079_b048_bank_036.json`
+- `rewrite/reword/out/rw080_b048_bank_036.json`
+- `rewrite/reword/out/rw081_b049_bank_036.json`
+- `rewrite/reword/out/rw082_b050_bank_037.json`
+- `rewrite/reword/out/rw083_b050_bank_037.json`
+- `rewrite/reword/out/rw084_b051_bank_038.json`
+- `rewrite/reword/out/rw085_b051_bank_038.json`
+- `rewrite/reword/out/rw086_b052_bank_038.json`
+- `rewrite/reword/out/rw087_b053_bank_039.json`
+- `rewrite/reword/out/rw088_b053_bank_039.json`
+- `rewrite/reword/out/rw089_b054_bank_040.json`
+- `rewrite/reword/out/rw090_b055_bank_041.json`
+- `rewrite/reword/out/rw091_b055_bank_041.json`
+- `rewrite/reword/out/rw092_b056_bank_043.json`
+- `rewrite/reword/out/rw093_b056_bank_043.json`
+- `rewrite/reword/out/rw094_b057_bank_044.json`
+- `rewrite/reword/out/rw095_b058_bank_045.json`
+- `rewrite/reword/out/rw096_b059_bank_047.json`
+- `rewrite/reword/out/rw097_b060_bank_048.json`
+- `rewrite/reword/out/rw098_b060_bank_048.json`
+- `rewrite/reword/out/rw099_b061_bank_048.json`
+- `rewrite/reword/out/rw100_b062_bank_049.json`
+- `rewrite/reword/out/rw101_b062_bank_049.json`
+- `rewrite/reword/out/rw102_b063_bank_049.json`
+- `rewrite/reword/out/rw103_b064_bank_050.json`
+- `rewrite/reword/out/rw104_b064_bank_050.json`
+- `rewrite/reword/out/rw105_b065_bank_051.json`
+- `rewrite/reword/out/rw106_b065_bank_051.json`
+- `rewrite/reword/out/rw107_b066_bank_051.json`
+- `rewrite/reword/out/rw108_b066_bank_051.json`
+- `rewrite/reword/out/rw109_b067_bank_052.json`
+- `rewrite/reword/out/rw110_b067_bank_052.json`
+- `rewrite/reword/out/rw111_b068_bank_053.json`
+- `rewrite/reword/out/rw112_b068_bank_053.json`
+- `rewrite/reword/out/rw113_b068_bank_053.json`
+- `rewrite/reword/out/rw114_b069_bank_053.json`
+- `rewrite/reword/out/rw115_b070_bank_054.json`
+- `rewrite/reword/out/rw116_b070_bank_054.json`
+- `rewrite/reword/out/rw117_b070_bank_054.json`
+- `rewrite/reword/out/rw118_b071_bank_054.json`
+- `rewrite/reword/out/rw119_b071_bank_054.json`
+- `rewrite/reword/out/rw120_b072_bank_054.json`
+- `rewrite/reword/out/rw121_b072_bank_054.json`
+- `rewrite/reword/out/rw122_b072_bank_054.json`
+- `rewrite/reword/out/rw123_b073_bank_054.json`
+- `rewrite/reword/out/rw124_b074_bank_055.json`
+- `rewrite/reword/out/rw125_b075_bank_057.json`
+- `rewrite/reword/out/rw126_b075_bank_057.json`
+- `rewrite/reword/out/rw127_b076_bank_058.json`
+- `rewrite/reword/out/rw128_b076_bank_058.json`
+- `rewrite/reword/out/rw129_b077_bank_061.json`
+- `rewrite/reword/out/rw130_b078_bank_062.json`
+- `rewrite/reword/out/rw131_b079_bank_063.json`
+- `rewrite/reword/out/rw132_b079_bank_063.json`
+- `rewrite/reword/out/rw133_b080_bank_064.json`
+- `rewrite/reword/out/rw134_b080_bank_064.json`
+- `rewrite/reword/out/rw135_b080_bank_064.json`
+- `rewrite/reword/out/rw136_b081_bank_064.json`
+- `rewrite/reword/out/rw137_b082_bank_065.json`
+- `rewrite/reword/out/rw138_b082_bank_065.json`
+- `rewrite/reword/out/rw139_b083_bank_065.json`
+- `rewrite/reword/out/rw140_b084_bank_067.json`
+- `rewrite/reword/out/rw141_b084_bank_067.json`
+- `rewrite/reword/out/rw142_b085_bank_067.json`
+- `rewrite/reword/out/rw143_b085_bank_067.json`
+- `rewrite/reword/out/rw144_b085_bank_067.json`
+- `rewrite/reword/out/rw145_b086_bank_067.json`
+- `rewrite/reword/out/rw146_b086_bank_067.json`
+- `rewrite/reword/out/rw147_b087_bank_068.json`
+- `rewrite/reword/out/rw148_b087_bank_068.json`
+- `rewrite/reword/out/rw149_b088_bank_068.json`
+- `rewrite/reword/out/rw150_b089_bank_069.json`
+- `rewrite/reword/out/rw151_b089_bank_069.json`
+- `rewrite/reword/out/rw152_b089_bank_069.json`
+- `rewrite/reword/out/rw153_b090_bank_069.json`
+- `rewrite/reword/out/rw154_b090_bank_069.json`
+- `rewrite/reword/out/rw155_b090_bank_069.json`
+- `rewrite/reword/out/rw156_b091_bank_070.json`
+- `rewrite/reword/out/rw157_b091_bank_070.json`
+- `rewrite/reword/out/rw158_b092_bank_070.json`
+- `rewrite/reword/out/rw159_b093_bank_071.json`
+- `rewrite/reword/out/rw160_b093_bank_071.json`
+- `rewrite/reword/out/rw161_b093_bank_071.json`
+- `rewrite/reword/out/rw162_b094_bank_071.json`
+- `rewrite/reword/out/rw163_b094_bank_071.json`
+- `rewrite/reword/out/rw164_b095_bank_071.json`
+- `rewrite/reword/out/rw165_b095_bank_071.json`
+- `rewrite/reword/out/rw166_b096_bank_071.json`
+- `rewrite/reword/out/rw167_b096_bank_071.json`
+- `rewrite/reword/out/rw168_b097_bank_072.json`
+- `rewrite/reword/out/rw169_b097_bank_072.json`
+- `rewrite/reword/out/rw170_b097_bank_072.json`
+- `rewrite/reword/out/rw171_b098_bank_072.json`
+- `rewrite/reword/out/rw172_b098_bank_072.json`
+- `rewrite/reword/out/rw173_b098_bank_072.json`
+- `rewrite/reword/out/rw174_b099_bank_073.json`
+- `rewrite/reword/out/rw175_b099_bank_073.json`
+- `rewrite/reword/out/rw176_b100_bank_074.json`
+- `rewrite/reword/out/rw177_b101_bank_075.json`
+- `rewrite/reword/out/rw178_b102_bank_076.json`
+- `rewrite/reword/out/rw179_b103_bank_077.json`
+- `rewrite/reword/out/rw180_b103_bank_077.json`
+- `rewrite/reword/out/rw181_b104_bank_079.json`
+- `rewrite/reword/out/rw182_b105_bank_080.json`
+- `rewrite/reword/out/rw183_b105_bank_080.json`
+- `rewrite/reword/out/rw184_b106_bank_080.json`
+- `rewrite/reword/out/rw185_b107_bank_081.json`
+- `rewrite/reword/out/rw186_b108_bank_082.json`
+- `rewrite/reword/out/rw187_b109_bank_084.json`
+- `rewrite/reword/out/rw188_b110_bank_085.json`
+- `rewrite/reword/out/rw189_b110_bank_085.json`
+- `rewrite/reword/out/rw190_b111_bank_086.json`
+- `rewrite/reword/out/rw191_b111_bank_086.json`
+- `rewrite/reword/out/rw192_b112_bank_086.json`
+- `rewrite/reword/out/rw193_b113_bank_087.json`
+- `rewrite/reword/out/rw194_b113_bank_087.json`
+- `rewrite/reword/out/rw195_b114_bank_089.json`
+- `rewrite/reword/out/rw196_b115_bank_090.json`
+- `rewrite/reword/out/rw197_b115_bank_090.json`
+- `rewrite/reword/out/rw198_b116_bank_090.json`
+- `rewrite/reword/out/rw199_b116_bank_090.json`
+- `rewrite/reword/out/rw200_b118_bank_093.json`
+- `rewrite/reword/out/rw201_b118_bank_093.json`
+- `rewrite/reword/out/rw202_b119_bank_095.json`
+- `rewrite/reword/out/rw203_b120_bank_097.json`
+- `rewrite/reword/out/rw204_b120_bank_097.json`
+- `rewrite/reword/out/rw205_b120_bank_097.json`
+- `rewrite/reword/out/rw206_b121_bank_097.json`
+- `rewrite/reword/out/rw207_b122_bank_098.json`
+- `rewrite/reword/out/rw208_b122_bank_098.json`
+- `rewrite/reword/out/rw209_b123_bank_098.json`
+- `rewrite/reword/out/rw210_b123_bank_098.json`
+- `rewrite/reword/out/rw211_b124_bank_100.json`
+- `rewrite/reword/out/rw212_b125_bank_101.json`
+- `rewrite/reword/out/rw213_b125_bank_101.json`
+- `rewrite/reword/out/rw214_b126_bank_101.json`
+- `rewrite/reword/out/rw215_b127_bank_102.json`
+- `rewrite/reword/out/rw216_b127_bank_102.json`
+- `rewrite/reword/out/rw217_b127_bank_102.json`
+- `rewrite/reword/out/rw218_b128_bank_103.json`
+- `rewrite/reword/out/rw219_b128_bank_103.json`
+- `rewrite/reword/out/rw220_b128_bank_103.json`
+- `rewrite/reword/out/rw221_b129_bank_103.json`
+- `rewrite/reword/out/rw222_b129_bank_103.json`
+- `rewrite/reword/out/rw223_b130_bank_104.json`
+- `rewrite/reword/out/rw224_b130_bank_104.json`
+- `rewrite/reword/out/rw225_b130_bank_104.json`
+- `rewrite/reword/out/rw226_b131_bank_104.json`
+- `rewrite/reword/out/rw227_b132_bank_105.json`
+- `rewrite/reword/out/rw228_b132_bank_105.json`
+- `rewrite/reword/out/rw229_b133_bank_106.json`
+- `rewrite/reword/out/rw230_b133_bank_106.json`
+- `rewrite/reword/out/rw231_b134_bank_106.json`
+- `rewrite/reword/out/rw232_b134_bank_106.json`
+- `rewrite/reword/out/rw233_b135_bank_106.json`
+- `rewrite/reword/out/rw234_b136_bank_107.json`
+- `rewrite/reword/out/rw235_b136_bank_107.json`
+- `rewrite/reword/out/rw236_b137_bank_108.json`
+- `rewrite/reword/out/rw237_b137_bank_108.json`
+- `rewrite/reword/out/rw238_b138_bank_108.json`
+- `rewrite/reword/out/rw239_b139_bank_109.json`
+- `rewrite/reword/out/rw240_b139_bank_109.json`
+- `rewrite/reword/out/rw241_b139_bank_109.json`
+- `rewrite/reword/out/rw242_b140_bank_109.json`
+- `rewrite/reword/out/rw243_b140_bank_109.json`
+- `rewrite/reword/out/rw244_b141_bank_109.json`
+- `rewrite/reword/out/rw245_b141_bank_109.json`
+- `rewrite/reword/out/rw246_b142_bank_109.json`
+- `rewrite/reword/out/rw247_b142_bank_109.json`
+- `rewrite/reword/out/rw248_b143_bank_109.json`
+- `rewrite/reword/out/rw249_b143_bank_109.json`
+- `rewrite/reword/out/rw250_b145_bank_110.json`
+- `rewrite/reword/out/rw251_b145_bank_110.json`
+- `rewrite/reword/out/rw252_b145_bank_110.json`
+- `rewrite/reword/out/rw253_b146_bank_110.json`
+- `rewrite/reword/out/rw254_b147_bank_111.json`
+- `rewrite/reword/out/rw255_b147_bank_111.json`
+- `rewrite/reword/out/rw256_b148_bank_111.json`
+- `rewrite/reword/out/rw257_b148_bank_111.json`
+- `rewrite/reword/out/rw258_b148_bank_111.json`
+- `rewrite/reword/out/rw259_b149_bank_111.json`
+- `rewrite/reword/out/rw260_b149_bank_111.json`
+- `rewrite/reword/out/rw261_b150_bank_111.json`
+- `rewrite/reword/out/rw262_b151_bank_112.json`
+- `rewrite/reword/out/rw263_b151_bank_112.json`
+- `rewrite/reword/out/rw264_b152_bank_112.json`
+- `rewrite/reword/out/rw265_b152_bank_112.json`
+- `rewrite/reword/out/rw266_b153_bank_112.json`
+- `rewrite/reword/out/rw267_b154_bank_112.json`
+- `rewrite/reword/out/rw268_b155_bank_113.json`
+- `rewrite/reword/out/rw269_b156_bank_116.json`
+- `rewrite/reword/out/rw270_b156_bank_116.json`
+- `rewrite/reword/out/rw271_b156_bank_116.json`
+- `rewrite/reword/out/rw272_b157_bank_116.json`
+- `rewrite/reword/out/rw273_b157_bank_116.json`
+- `rewrite/reword/out/rw274_b158_bank_116.json`
+- `rewrite/reword/out/rw275_b159_bank_117.json`
+- `rewrite/reword/out/rw276_b160_bank_118.json`
+- `rewrite/reword/out/rw277_b160_bank_118.json`
+- `rewrite/reword/out/rw278_b161_bank_118.json`
+- `rewrite/reword/out/rw279_b161_bank_118.json`
+- `rewrite/reword/out/rw280_b162_bank_118.json`
+- `rewrite/reword/out/rw281_b163_bank_119.json`
+- `rewrite/reword/out/rw282_b163_bank_119.json`
+- `rewrite/reword/out/rw283_b164_bank_119.json`
+- `rewrite/reword/out/rw284_b164_bank_119.json`
+- `rewrite/reword/out/rw285_b165_bank_119.json`
+- `rewrite/reword/out/rw286_b165_bank_119.json`
+- `rewrite/reword/out/rw287_b165_bank_119.json`
+- `rewrite/reword/out/rw288_b166_bank_119.json`
+- `rewrite/reword/out/rw289_b166_bank_119.json`
+- `rewrite/reword/out/rw290_b167_bank_120.json`
+- `rewrite/reword/out/rw291_b167_bank_120.json`
+- `rewrite/reword/out/rw292_b167_bank_120.json`
+- `rewrite/reword/out/rw293_b168_bank_120.json`
+- `rewrite/reword/out/rw294_b168_bank_120.json`
+- `rewrite/reword/out/rw295_b168_bank_120.json`
+- `rewrite/reword/out/rw296_b169_bank_120.json`
+- `rewrite/reword/out/rw297_b170_bank_121.json`
+- `rewrite/reword/out/rw298_b170_bank_121.json`
+- `rewrite/reword/out/rw299_b171_bank_121.json`
+- `rewrite/reword/out/rw300_b172_bank_122.json`
+- `rewrite/reword/out/rw301_b172_bank_122.json`
+- `rewrite/reword/out/rw302_b173_bank_122.json`
+- `rewrite/reword/out/rw303_b173_bank_122.json`
+- `rewrite/reword/out/rw304_b174_bank_122.json`
+- `rewrite/reword/out/rw305_b174_bank_122.json`
+- `rewrite/reword/out/rw306_b175_bank_123.json`
+- `rewrite/reword/out/rw307_b175_bank_123.json`
+- `rewrite/reword/out/rw308_b175_bank_123.json`
+- `rewrite/reword/out/rw309_b176_bank_123.json`
+- `rewrite/reword/out/rw310_b177_bank_126.json`
+- `rewrite/reword/out/rw311_b178_bank_126.json`
+- `rewrite/reword/out/rw312_b179_bank_130.json`
+- `rewrite/reword/out/rw313_b179_bank_130.json`
+- `rewrite/reword/out/rw314_b180_bank_130.json`
+- `rewrite/reword/out/rw315_b180_bank_130.json`
+- `rewrite/reword/out/rw316_b180_bank_130.json`
+- `rewrite/reword/out/rw317_b181_bank_130.json`
+- `rewrite/reword/out/rw318_b182_bank_137.json`
+- `rewrite/reword/out/rw319_b182_bank_137.json`
+- `rewrite/reword/out/rw320_b183_bank_141.json`
+- `rewrite/reword/out/rw321_b183_bank_141.json`
+- `rewrite/reword/out/rw322_b184_bank_141.json`
+- `rewrite/reword/out/rw323_b184_bank_141.json`
+- `rewrite/reword/out/rw324_b185_bank_141.json`
+- `rewrite/reword/out/rw325_b186_bank_143.json`
+- `rewrite/reword/out/rw326_b187_bank_144.json`
+- `rewrite/reword/out/rw327_b187_bank_144.json`
+- `rewrite/reword/out/rw328_b188_bank_148.json`
+- `rewrite/reword/out/rw329_b189_bank_154.json`
+- `rewrite/reword/out/rw330_b189_bank_154.json`
+- `rewrite/reword/out/rw331_b190_bank_154.json`
+- `rewrite/reword/out/rw332_b191_bank_155.json`
+- `rewrite/reword/out/rw333_b191_bank_155.json`
+- `rewrite/reword/out/rw334_b193_bank_156.json`
+- `rewrite/reword/out/rw335_b194_bank_158.json`
+- `rewrite/reword/out/rw336_b194_bank_158.json`
+- `rewrite/reword/out/rw337_b195_bank_159.json`
+- `rewrite/reword/out/rw338_b196_bank_160.json`
+- `rewrite/reword/out/rw339_b197_bank_169.json`
+- `rewrite/reword/out/rw340_b197_bank_169.json`
+- `rewrite/reword/out/rw341_b197_bank_169.json`
+- `rewrite/reword/out/rw342_b198_bank_169.json`
+- `rewrite/reword/out/rw343_b198_bank_169.json`
+- `rewrite/reword/out/rw344_b199_bank_170.json`
+- `rewrite/reword/out/rw345_b199_bank_170.json`
+- `rewrite/reword/out/rw346_b200_bank_172.json`
+- `rewrite/reword/out/rw347_b200_bank_172.json`
+- `rewrite/reword/out/rw348_b201_bank_173.json`
+- `rewrite/reword/out/rw349_b201_bank_173.json`
+- `rewrite/reword/out/rw350_b202_bank_173.json`
+- `rewrite/reword/out/rw351_b203_bank_182.json`
+- `rewrite/reword/out/rw352_b203_bank_182.json`
+- `rewrite/reword/out/rw353_b204_bank_182.json`
+- `rewrite/reword/out/rw354_b205_bank_184.json`
+- `rewrite/reword/out/rw355_b205_bank_184.json`
+- `rewrite/reword/out/rw356_b205_bank_184.json`
+- `rewrite/reword/out/rw357_b206_bank_184.json`
+- `rewrite/reword/out/rw358_b206_bank_184.json`
+- `rewrite/reword/out/rw359_b207_bank_186.json`
+- `rewrite/reword/out/rw360_b208_bank_187.json`
+- `rewrite/reword/out/rw361_b209_bank_192.json`
+- `rewrite/reword/out/rw362_b209_bank_192.json`
+- `rewrite/reword/out/rw363_b209_bank_192.json`
+- `rewrite/reword/out/rw364_b210_bank_192.json`
+- `rewrite/reword/out/rw365_b210_bank_192.json`
+- `rewrite/reword/out/rw366_b210_bank_192.json`
+- `rewrite/reword/out/rw367_b211_bank_192.json`
+- `rewrite/reword/out/rw368_b212_bank_193.json`
+- `rewrite/reword/out/rw369_b212_bank_193.json`
+- `rewrite/reword/out/rw370_b213_bank_193.json`
+- `rewrite/reword/out/rw371_b214_bank_195.json`
+- `rewrite/reword/out/rw372_b215_bank_020.json`
+- `rewrite/reword/out/rw373_b216_bank_046.json`
+- `rewrite/reword/out/rw374_b217_bank_078.json`
+- `rewrite/reword/out/rw375_b217_bank_078.json`
+- `rewrite/reword/out/rw376_b217_bank_078.json`
+- `rewrite/reword/out/rw377_b218_bank_078.json`
+- `rewrite/reword/out/rw378_b219_bank_115.json`
+- `rewrite/reword/out/rw379_b220_bank_124.json`
+- `rewrite/reword/out/rw380_b221_bank_142.json`
+- `rewrite/reword/out/rw381_b221_bank_142.json`
+- `rewrite/reword/out/rw382_b222_bank_150.json`
+- `rewrite/reword/out/rw383_b224_bank_157.json`
+- `rewrite/reword/out/rw384_b224_bank_157.json`
+- `rewrite/reword/out/rw385_b225_bank_188.json`
+- `rewrite/reword/out/rw386_b226_bank_125.json`
+- `rewrite/reword/out/rw387_b227_bank_059.json`
+- `rewrite/reword/out/rw388_b229_bank_009.json`
+- `rewrite/reword/out/rw389_b232_bank_023.json`
+- `rewrite/reword/out/rw390_b233_bank_025.json`
+- `rewrite/reword/out/rw391_b234_bank_026.json`
+- `rewrite/reword/out/rw392_b236_bank_028.json`
+- `rewrite/reword/out/rw393_b237_bank_032.json`
+- `rewrite/reword/out/rw394_b238_bank_042.json`
+- `rewrite/reword/out/rw395_b239_bank_083.json`
+- `rewrite/reword/out/rw396_b241_bank_094.json`
+- `rewrite/reword/out/rw397_b242_bank_096.json`
+- `rewrite/reword/out/rw398_b245_bank_133.json`
+- `rewrite/reword/out/rw399_b246_bank_134.json`
+- `rewrite/reword/out/rw400_b247_bank_135.json`
+- `rewrite/reword/out/rw401_b248_bank_140.json`
+- `rewrite/reword/out/rw402_b249_bank_147.json`
+- `rewrite/reword/out/rw403_b250_bank_166.json`
+- `rewrite/reword/out/rw404_b251_bank_167.json`
+- `rewrite/reword/out/rw405_b252_bank_167.json`
+- `rewrite/reword/out/rw406_b254_bank_175.json`
+- `rewrite/reword/out/rw407_b256_bank_178.json`
+- `rewrite/reword/out/rw408_b257_bank_180.json`
+- `rewrite/reword/out/rw409_b259_bank_189.json`
+- `rewrite/reword/packs/rw001_b001_bank_016.json`
+- `rewrite/reword/packs/rw001_b032_bank_030.json`
+- `rewrite/reword/packs/rw002_b002_bank_016.json`
+- `rewrite/reword/packs/rw002_b042_bank_034.json`
+- `rewrite/reword/packs/rw003_b003_bank_016.json`
+- `rewrite/reword/packs/rw003_b068_bank_053.json`
+- `rewrite/reword/packs/rw004_b003_bank_016.json`
+- `rewrite/reword/packs/rw004_b111_bank_086.json`
+- `rewrite/reword/packs/rw005_b004_bank_016.json`
+- `rewrite/reword/packs/rw005_b121_bank_097.json`
+- `rewrite/reword/packs/rw006_b004_bank_016.json`
+- `rewrite/reword/packs/rw006_b134_bank_106.json`
+- `rewrite/reword/packs/rw007_b005_bank_016.json`
+- `rewrite/reword/packs/rw007_b163_bank_119.json`
+- `rewrite/reword/packs/rw008_b005_bank_016.json`
+- `rewrite/reword/packs/rw008_b173_bank_122.json`
+- `rewrite/reword/packs/rw009_b006_bank_016.json`
+- `rewrite/reword/packs/rw010_b006_bank_016.json`
+- `rewrite/reword/packs/rw011_b007_bank_016.json`
+- `rewrite/reword/packs/rw012_b008_bank_016.json`
+- `rewrite/reword/packs/rw013_b008_bank_016.json`
+- `rewrite/reword/packs/rw014_b009_bank_016.json`
+- `rewrite/reword/packs/rw015_b009_bank_016.json`
+- `rewrite/reword/packs/rw016_b009_bank_016.json`
+- `rewrite/reword/packs/rw017_b010_bank_016.json`
+- `rewrite/reword/packs/rw018_b010_bank_016.json`
+- `rewrite/reword/packs/rw019_b010_bank_016.json`
+- `rewrite/reword/packs/rw020_b011_bank_016.json`
+- `rewrite/reword/packs/rw021_b011_bank_016.json`
+- `rewrite/reword/packs/rw022_b011_bank_016.json`
+- `rewrite/reword/packs/rw023_b012_bank_016.json`
+- `rewrite/reword/packs/rw024_b015_bank_016.json`
+- `rewrite/reword/packs/rw025_b017_bank_016.json`
+- `rewrite/reword/packs/rw026_b018_bank_016.json`
+- `rewrite/reword/packs/rw027_b018_bank_016.json`
+- `rewrite/reword/packs/rw028_b019_bank_016.json`
+- `rewrite/reword/packs/rw029_b020_bank_016.json`
+- `rewrite/reword/packs/rw030_b020_bank_016.json`
+- `rewrite/reword/packs/rw031_b021_bank_016.json`
+- `rewrite/reword/packs/rw032_b021_bank_016.json`
+- `rewrite/reword/packs/rw033_b022_bank_016.json`
+- `rewrite/reword/packs/rw034_b022_bank_016.json`
+- `rewrite/reword/packs/rw035_b023_bank_019.json`
+- `rewrite/reword/packs/rw036_b024_bank_019.json`
+- `rewrite/reword/packs/rw037_b024_bank_019.json`
+- `rewrite/reword/packs/rw038_b025_bank_019.json`
+- `rewrite/reword/packs/rw039_b025_bank_019.json`
+- `rewrite/reword/packs/rw040_b026_bank_019.json`
+- `rewrite/reword/packs/rw041_b027_bank_019.json`
+- `rewrite/reword/packs/rw042_b028_bank_019.json`
+- `rewrite/reword/packs/rw043_b030_bank_022.json`
+- `rewrite/reword/packs/rw044_b031_bank_024.json`
+- `rewrite/reword/packs/rw045_b032_bank_030.json`
+- `rewrite/reword/packs/rw046_b032_bank_030.json`
+- `rewrite/reword/packs/rw047_b033_bank_030.json`
+- `rewrite/reword/packs/rw048_b033_bank_030.json`
+- `rewrite/reword/packs/rw049_b033_bank_030.json`
+- `rewrite/reword/packs/rw050_b034_bank_030.json`
+- `rewrite/reword/packs/rw051_b034_bank_030.json`
+- `rewrite/reword/packs/rw052_b035_bank_030.json`
+- `rewrite/reword/packs/rw053_b036_bank_030.json`
+- `rewrite/reword/packs/rw054_b036_bank_030.json`
+- `rewrite/reword/packs/rw055_b036_bank_030.json`
+- `rewrite/reword/packs/rw056_b037_bank_030.json`
+- `rewrite/reword/packs/rw057_b037_bank_030.json`
+- `rewrite/reword/packs/rw058_b038_bank_033.json`
+- `rewrite/reword/packs/rw059_b038_bank_033.json`
+- `rewrite/reword/packs/rw060_b039_bank_033.json`
+- `rewrite/reword/packs/rw061_b039_bank_033.json`
+- `rewrite/reword/packs/rw062_b040_bank_033.json`
+- `rewrite/reword/packs/rw063_b040_bank_033.json`
+- `rewrite/reword/packs/rw064_b041_bank_034.json`
+- `rewrite/reword/packs/rw065_b042_bank_034.json`
+- `rewrite/reword/packs/rw066_b042_bank_034.json`
+- `rewrite/reword/packs/rw067_b042_bank_034.json`
+- `rewrite/reword/packs/rw068_b043_bank_034.json`
+- `rewrite/reword/packs/rw069_b043_bank_034.json`
+- `rewrite/reword/packs/rw070_b043_bank_034.json`
+- `rewrite/reword/packs/rw071_b044_bank_034.json`
+- `rewrite/reword/packs/rw072_b045_bank_035.json`
+- `rewrite/reword/packs/rw073_b045_bank_035.json`
+- `rewrite/reword/packs/rw074_b045_bank_035.json`
+- `rewrite/reword/packs/rw075_b046_bank_035.json`
+- `rewrite/reword/packs/rw076_b047_bank_036.json`
+- `rewrite/reword/packs/rw077_b047_bank_036.json`
+- `rewrite/reword/packs/rw078_b047_bank_036.json`
+- `rewrite/reword/packs/rw079_b048_bank_036.json`
+- `rewrite/reword/packs/rw080_b048_bank_036.json`
+- `rewrite/reword/packs/rw081_b049_bank_036.json`
+- `rewrite/reword/packs/rw082_b050_bank_037.json`
+- `rewrite/reword/packs/rw083_b050_bank_037.json`
+- `rewrite/reword/packs/rw084_b051_bank_038.json`
+- `rewrite/reword/packs/rw085_b051_bank_038.json`
+- `rewrite/reword/packs/rw086_b052_bank_038.json`
+- `rewrite/reword/packs/rw087_b053_bank_039.json`
+- `rewrite/reword/packs/rw088_b053_bank_039.json`
+- `rewrite/reword/packs/rw089_b054_bank_040.json`
+- `rewrite/reword/packs/rw090_b055_bank_041.json`
+- `rewrite/reword/packs/rw091_b055_bank_041.json`
+- `rewrite/reword/packs/rw092_b056_bank_043.json`
+- `rewrite/reword/packs/rw093_b056_bank_043.json`
+- `rewrite/reword/packs/rw094_b057_bank_044.json`
+- `rewrite/reword/packs/rw095_b058_bank_045.json`
+- `rewrite/reword/packs/rw096_b059_bank_047.json`
+- `rewrite/reword/packs/rw097_b060_bank_048.json`
+- `rewrite/reword/packs/rw098_b060_bank_048.json`
+- `rewrite/reword/packs/rw099_b061_bank_048.json`
+- `rewrite/reword/packs/rw100_b062_bank_049.json`
+- `rewrite/reword/packs/rw101_b062_bank_049.json`
+- `rewrite/reword/packs/rw102_b063_bank_049.json`
+- `rewrite/reword/packs/rw103_b064_bank_050.json`
+- `rewrite/reword/packs/rw104_b064_bank_050.json`
+- `rewrite/reword/packs/rw105_b065_bank_051.json`
+- `rewrite/reword/packs/rw106_b065_bank_051.json`
+- `rewrite/reword/packs/rw107_b066_bank_051.json`
+- `rewrite/reword/packs/rw108_b066_bank_051.json`
+- `rewrite/reword/packs/rw109_b067_bank_052.json`
+- `rewrite/reword/packs/rw110_b067_bank_052.json`
+- `rewrite/reword/packs/rw111_b068_bank_053.json`
+- `rewrite/reword/packs/rw112_b068_bank_053.json`
+- `rewrite/reword/packs/rw113_b068_bank_053.json`
+- `rewrite/reword/packs/rw114_b069_bank_053.json`
+- `rewrite/reword/packs/rw115_b070_bank_054.json`
+- `rewrite/reword/packs/rw116_b070_bank_054.json`
+- `rewrite/reword/packs/rw117_b070_bank_054.json`
+- `rewrite/reword/packs/rw118_b071_bank_054.json`
+- `rewrite/reword/packs/rw119_b071_bank_054.json`
+- `rewrite/reword/packs/rw120_b072_bank_054.json`
+- `rewrite/reword/packs/rw121_b072_bank_054.json`
+- `rewrite/reword/packs/rw122_b072_bank_054.json`
+- `rewrite/reword/packs/rw123_b073_bank_054.json`
+- `rewrite/reword/packs/rw124_b074_bank_055.json`
+- `rewrite/reword/packs/rw125_b075_bank_057.json`
+- `rewrite/reword/packs/rw126_b075_bank_057.json`
+- `rewrite/reword/packs/rw127_b076_bank_058.json`
+- `rewrite/reword/packs/rw128_b076_bank_058.json`
+- `rewrite/reword/packs/rw129_b077_bank_061.json`
+- `rewrite/reword/packs/rw130_b078_bank_062.json`
+- `rewrite/reword/packs/rw131_b079_bank_063.json`
+- `rewrite/reword/packs/rw132_b079_bank_063.json`
+- `rewrite/reword/packs/rw133_b080_bank_064.json`
+- `rewrite/reword/packs/rw134_b080_bank_064.json`
+- `rewrite/reword/packs/rw135_b080_bank_064.json`
+- `rewrite/reword/packs/rw136_b081_bank_064.json`
+- `rewrite/reword/packs/rw137_b082_bank_065.json`
+- `rewrite/reword/packs/rw138_b082_bank_065.json`
+- `rewrite/reword/packs/rw139_b083_bank_065.json`
+- `rewrite/reword/packs/rw140_b084_bank_067.json`
+- `rewrite/reword/packs/rw141_b084_bank_067.json`
+- `rewrite/reword/packs/rw142_b085_bank_067.json`
+- `rewrite/reword/packs/rw143_b085_bank_067.json`
+- `rewrite/reword/packs/rw144_b085_bank_067.json`
+- `rewrite/reword/packs/rw145_b086_bank_067.json`
+- `rewrite/reword/packs/rw146_b086_bank_067.json`
+- `rewrite/reword/packs/rw147_b087_bank_068.json`
+- `rewrite/reword/packs/rw148_b087_bank_068.json`
+- `rewrite/reword/packs/rw149_b088_bank_068.json`
+- `rewrite/reword/packs/rw150_b089_bank_069.json`
+- `rewrite/reword/packs/rw151_b089_bank_069.json`
+- `rewrite/reword/packs/rw152_b089_bank_069.json`
+- `rewrite/reword/packs/rw153_b090_bank_069.json`
+- `rewrite/reword/packs/rw154_b090_bank_069.json`
+- `rewrite/reword/packs/rw155_b090_bank_069.json`
+- `rewrite/reword/packs/rw156_b091_bank_070.json`
+- `rewrite/reword/packs/rw157_b091_bank_070.json`
+- `rewrite/reword/packs/rw158_b092_bank_070.json`
+- `rewrite/reword/packs/rw159_b093_bank_071.json`
+- `rewrite/reword/packs/rw160_b093_bank_071.json`
+- `rewrite/reword/packs/rw161_b093_bank_071.json`
+- `rewrite/reword/packs/rw162_b094_bank_071.json`
+- `rewrite/reword/packs/rw163_b094_bank_071.json`
+- `rewrite/reword/packs/rw164_b095_bank_071.json`
+- `rewrite/reword/packs/rw165_b095_bank_071.json`
+- `rewrite/reword/packs/rw166_b096_bank_071.json`
+- `rewrite/reword/packs/rw167_b096_bank_071.json`
+- `rewrite/reword/packs/rw168_b097_bank_072.json`
+- `rewrite/reword/packs/rw169_b097_bank_072.json`
+- `rewrite/reword/packs/rw170_b097_bank_072.json`
+- `rewrite/reword/packs/rw171_b098_bank_072.json`
+- `rewrite/reword/packs/rw172_b098_bank_072.json`
+- `rewrite/reword/packs/rw173_b098_bank_072.json`
+- `rewrite/reword/packs/rw174_b099_bank_073.json`
+- `rewrite/reword/packs/rw175_b099_bank_073.json`
+- `rewrite/reword/packs/rw176_b100_bank_074.json`
+- `rewrite/reword/packs/rw177_b101_bank_075.json`
+- `rewrite/reword/packs/rw178_b102_bank_076.json`
+- `rewrite/reword/packs/rw179_b103_bank_077.json`
+- `rewrite/reword/packs/rw180_b103_bank_077.json`
+- `rewrite/reword/packs/rw181_b104_bank_079.json`
+- `rewrite/reword/packs/rw182_b105_bank_080.json`
+- `rewrite/reword/packs/rw183_b105_bank_080.json`
+- `rewrite/reword/packs/rw184_b106_bank_080.json`
+- `rewrite/reword/packs/rw185_b107_bank_081.json`
+- `rewrite/reword/packs/rw186_b108_bank_082.json`
+- `rewrite/reword/packs/rw187_b109_bank_084.json`
+- `rewrite/reword/packs/rw188_b110_bank_085.json`
+- `rewrite/reword/packs/rw189_b110_bank_085.json`
+- `rewrite/reword/packs/rw190_b111_bank_086.json`
+- `rewrite/reword/packs/rw191_b111_bank_086.json`
+- `rewrite/reword/packs/rw192_b112_bank_086.json`
+- `rewrite/reword/packs/rw193_b113_bank_087.json`
+- `rewrite/reword/packs/rw194_b113_bank_087.json`
+- `rewrite/reword/packs/rw195_b114_bank_089.json`
+- `rewrite/reword/packs/rw196_b115_bank_090.json`
+- `rewrite/reword/packs/rw197_b115_bank_090.json`
+- `rewrite/reword/packs/rw198_b116_bank_090.json`
+- `rewrite/reword/packs/rw199_b116_bank_090.json`
+- `rewrite/reword/packs/rw200_b118_bank_093.json`
+- `rewrite/reword/packs/rw201_b118_bank_093.json`
+- `rewrite/reword/packs/rw202_b119_bank_095.json`
+- `rewrite/reword/packs/rw203_b120_bank_097.json`
+- `rewrite/reword/packs/rw204_b120_bank_097.json`
+- `rewrite/reword/packs/rw205_b120_bank_097.json`
+- `rewrite/reword/packs/rw206_b121_bank_097.json`
+- `rewrite/reword/packs/rw207_b122_bank_098.json`
+- `rewrite/reword/packs/rw208_b122_bank_098.json`
+- `rewrite/reword/packs/rw209_b123_bank_098.json`
+- `rewrite/reword/packs/rw210_b123_bank_098.json`
+- `rewrite/reword/packs/rw211_b124_bank_100.json`
+- `rewrite/reword/packs/rw212_b125_bank_101.json`
+- `rewrite/reword/packs/rw213_b125_bank_101.json`
+- `rewrite/reword/packs/rw214_b126_bank_101.json`
+- `rewrite/reword/packs/rw215_b127_bank_102.json`
+- `rewrite/reword/packs/rw216_b127_bank_102.json`
+- `rewrite/reword/packs/rw217_b127_bank_102.json`
+- `rewrite/reword/packs/rw218_b128_bank_103.json`
+- `rewrite/reword/packs/rw219_b128_bank_103.json`
+- `rewrite/reword/packs/rw220_b128_bank_103.json`
+- `rewrite/reword/packs/rw221_b129_bank_103.json`
+- `rewrite/reword/packs/rw222_b129_bank_103.json`
+- `rewrite/reword/packs/rw223_b130_bank_104.json`
+- `rewrite/reword/packs/rw224_b130_bank_104.json`
+- `rewrite/reword/packs/rw225_b130_bank_104.json`
+- `rewrite/reword/packs/rw226_b131_bank_104.json`
+- `rewrite/reword/packs/rw227_b132_bank_105.json`
+- `rewrite/reword/packs/rw228_b132_bank_105.json`
+- `rewrite/reword/packs/rw229_b133_bank_106.json`
+- `rewrite/reword/packs/rw230_b133_bank_106.json`
+- `rewrite/reword/packs/rw231_b134_bank_106.json`
+- `rewrite/reword/packs/rw232_b134_bank_106.json`
+- `rewrite/reword/packs/rw233_b135_bank_106.json`
+- `rewrite/reword/packs/rw234_b136_bank_107.json`
+- `rewrite/reword/packs/rw235_b136_bank_107.json`
+- `rewrite/reword/packs/rw236_b137_bank_108.json`
+- `rewrite/reword/packs/rw237_b137_bank_108.json`
+- `rewrite/reword/packs/rw238_b138_bank_108.json`
+- `rewrite/reword/packs/rw239_b139_bank_109.json`
+- `rewrite/reword/packs/rw240_b139_bank_109.json`
+- `rewrite/reword/packs/rw241_b139_bank_109.json`
+- `rewrite/reword/packs/rw242_b140_bank_109.json`
+- `rewrite/reword/packs/rw243_b140_bank_109.json`
+- `rewrite/reword/packs/rw244_b141_bank_109.json`
+- `rewrite/reword/packs/rw245_b141_bank_109.json`
+- `rewrite/reword/packs/rw246_b142_bank_109.json`
+- `rewrite/reword/packs/rw247_b142_bank_109.json`
+- `rewrite/reword/packs/rw248_b143_bank_109.json`
+- `rewrite/reword/packs/rw249_b143_bank_109.json`
+- `rewrite/reword/packs/rw250_b145_bank_110.json`
+- `rewrite/reword/packs/rw251_b145_bank_110.json`
+- `rewrite/reword/packs/rw252_b145_bank_110.json`
+- `rewrite/reword/packs/rw253_b146_bank_110.json`
+- `rewrite/reword/packs/rw254_b147_bank_111.json`
+- `rewrite/reword/packs/rw255_b147_bank_111.json`
+- `rewrite/reword/packs/rw256_b148_bank_111.json`
+- `rewrite/reword/packs/rw257_b148_bank_111.json`
+- `rewrite/reword/packs/rw258_b148_bank_111.json`
+- `rewrite/reword/packs/rw259_b149_bank_111.json`
+- `rewrite/reword/packs/rw260_b149_bank_111.json`
+- `rewrite/reword/packs/rw261_b150_bank_111.json`
+- `rewrite/reword/packs/rw262_b151_bank_112.json`
+- `rewrite/reword/packs/rw263_b151_bank_112.json`
+- `rewrite/reword/packs/rw264_b152_bank_112.json`
+- `rewrite/reword/packs/rw265_b152_bank_112.json`
+- `rewrite/reword/packs/rw266_b153_bank_112.json`
+- `rewrite/reword/packs/rw267_b154_bank_112.json`
+- `rewrite/reword/packs/rw268_b155_bank_113.json`
+- `rewrite/reword/packs/rw269_b156_bank_116.json`
+- `rewrite/reword/packs/rw270_b156_bank_116.json`
+- `rewrite/reword/packs/rw271_b156_bank_116.json`
+- `rewrite/reword/packs/rw272_b157_bank_116.json`
+- `rewrite/reword/packs/rw273_b157_bank_116.json`
+- `rewrite/reword/packs/rw274_b158_bank_116.json`
+- `rewrite/reword/packs/rw275_b159_bank_117.json`
+- `rewrite/reword/packs/rw276_b160_bank_118.json`
+- `rewrite/reword/packs/rw277_b160_bank_118.json`
+- `rewrite/reword/packs/rw278_b161_bank_118.json`
+- `rewrite/reword/packs/rw279_b161_bank_118.json`
+- `rewrite/reword/packs/rw280_b162_bank_118.json`
+- `rewrite/reword/packs/rw281_b163_bank_119.json`
+- `rewrite/reword/packs/rw282_b163_bank_119.json`
+- `rewrite/reword/packs/rw283_b164_bank_119.json`
+- `rewrite/reword/packs/rw284_b164_bank_119.json`
+- `rewrite/reword/packs/rw285_b165_bank_119.json`
+- `rewrite/reword/packs/rw286_b165_bank_119.json`
+- `rewrite/reword/packs/rw287_b165_bank_119.json`
+- `rewrite/reword/packs/rw288_b166_bank_119.json`
+- `rewrite/reword/packs/rw289_b166_bank_119.json`
+- `rewrite/reword/packs/rw290_b167_bank_120.json`
+- `rewrite/reword/packs/rw291_b167_bank_120.json`
+- `rewrite/reword/packs/rw292_b167_bank_120.json`
+- `rewrite/reword/packs/rw293_b168_bank_120.json`
+- `rewrite/reword/packs/rw294_b168_bank_120.json`
+- `rewrite/reword/packs/rw295_b168_bank_120.json`
+- `rewrite/reword/packs/rw296_b169_bank_120.json`
+- `rewrite/reword/packs/rw297_b170_bank_121.json`
+- `rewrite/reword/packs/rw298_b170_bank_121.json`
+- `rewrite/reword/packs/rw299_b171_bank_121.json`
+- `rewrite/reword/packs/rw300_b172_bank_122.json`
+- `rewrite/reword/packs/rw301_b172_bank_122.json`
+- `rewrite/reword/packs/rw302_b173_bank_122.json`
+- `rewrite/reword/packs/rw303_b173_bank_122.json`
+- `rewrite/reword/packs/rw304_b174_bank_122.json`
+- `rewrite/reword/packs/rw305_b174_bank_122.json`
+- `rewrite/reword/packs/rw306_b175_bank_123.json`
+- `rewrite/reword/packs/rw307_b175_bank_123.json`
+- `rewrite/reword/packs/rw308_b175_bank_123.json`
+- `rewrite/reword/packs/rw309_b176_bank_123.json`
+- `rewrite/reword/packs/rw310_b177_bank_126.json`
+- `rewrite/reword/packs/rw311_b178_bank_126.json`
+- `rewrite/reword/packs/rw312_b179_bank_130.json`
+- `rewrite/reword/packs/rw313_b179_bank_130.json`
+- `rewrite/reword/packs/rw314_b180_bank_130.json`
+- `rewrite/reword/packs/rw315_b180_bank_130.json`
+- `rewrite/reword/packs/rw316_b180_bank_130.json`
+- `rewrite/reword/packs/rw317_b181_bank_130.json`
+- `rewrite/reword/packs/rw318_b182_bank_137.json`
+- `rewrite/reword/packs/rw319_b182_bank_137.json`
+- `rewrite/reword/packs/rw320_b183_bank_141.json`
+- `rewrite/reword/packs/rw321_b183_bank_141.json`
+- `rewrite/reword/packs/rw322_b184_bank_141.json`
+- `rewrite/reword/packs/rw323_b184_bank_141.json`
+- `rewrite/reword/packs/rw324_b185_bank_141.json`
+- `rewrite/reword/packs/rw325_b186_bank_143.json`
+- `rewrite/reword/packs/rw326_b187_bank_144.json`
+- `rewrite/reword/packs/rw327_b187_bank_144.json`
+- `rewrite/reword/packs/rw328_b188_bank_148.json`
+- `rewrite/reword/packs/rw329_b189_bank_154.json`
+- `rewrite/reword/packs/rw330_b189_bank_154.json`
+- `rewrite/reword/packs/rw331_b190_bank_154.json`
+- `rewrite/reword/packs/rw332_b191_bank_155.json`
+- `rewrite/reword/packs/rw333_b191_bank_155.json`
+- `rewrite/reword/packs/rw334_b193_bank_156.json`
+- `rewrite/reword/packs/rw335_b194_bank_158.json`
+- `rewrite/reword/packs/rw336_b194_bank_158.json`
+- `rewrite/reword/packs/rw337_b195_bank_159.json`
+- `rewrite/reword/packs/rw338_b196_bank_160.json`
+- `rewrite/reword/packs/rw339_b197_bank_169.json`
+- `rewrite/reword/packs/rw340_b197_bank_169.json`
+- `rewrite/reword/packs/rw341_b197_bank_169.json`
+- `rewrite/reword/packs/rw342_b198_bank_169.json`
+- `rewrite/reword/packs/rw343_b198_bank_169.json`
+- `rewrite/reword/packs/rw344_b199_bank_170.json`
+- `rewrite/reword/packs/rw345_b199_bank_170.json`
+- `rewrite/reword/packs/rw346_b200_bank_172.json`
+- `rewrite/reword/packs/rw347_b200_bank_172.json`
+- `rewrite/reword/packs/rw348_b201_bank_173.json`
+- `rewrite/reword/packs/rw349_b201_bank_173.json`
+- `rewrite/reword/packs/rw350_b202_bank_173.json`
+- `rewrite/reword/packs/rw351_b203_bank_182.json`
+- `rewrite/reword/packs/rw352_b203_bank_182.json`
+- `rewrite/reword/packs/rw353_b204_bank_182.json`
+- `rewrite/reword/packs/rw354_b205_bank_184.json`
+- `rewrite/reword/packs/rw355_b205_bank_184.json`
+- `rewrite/reword/packs/rw356_b205_bank_184.json`
+- `rewrite/reword/packs/rw357_b206_bank_184.json`
+- `rewrite/reword/packs/rw358_b206_bank_184.json`
+- `rewrite/reword/packs/rw359_b207_bank_186.json`
+- `rewrite/reword/packs/rw360_b208_bank_187.json`
+- `rewrite/reword/packs/rw361_b209_bank_192.json`
+- `rewrite/reword/packs/rw362_b209_bank_192.json`
+- `rewrite/reword/packs/rw363_b209_bank_192.json`
+- `rewrite/reword/packs/rw364_b210_bank_192.json`
+- `rewrite/reword/packs/rw365_b210_bank_192.json`
+- `rewrite/reword/packs/rw366_b210_bank_192.json`
+- `rewrite/reword/packs/rw367_b211_bank_192.json`
+- `rewrite/reword/packs/rw368_b212_bank_193.json`
+- `rewrite/reword/packs/rw369_b212_bank_193.json`
+- `rewrite/reword/packs/rw370_b213_bank_193.json`
+- `rewrite/reword/packs/rw371_b214_bank_195.json`
+- `rewrite/reword/packs/rw372_b215_bank_020.json`
+- `rewrite/reword/packs/rw373_b216_bank_046.json`
+- `rewrite/reword/packs/rw374_b217_bank_078.json`
+- `rewrite/reword/packs/rw375_b217_bank_078.json`
+- `rewrite/reword/packs/rw376_b217_bank_078.json`
+- `rewrite/reword/packs/rw377_b218_bank_078.json`
+- `rewrite/reword/packs/rw378_b219_bank_115.json`
+- `rewrite/reword/packs/rw379_b220_bank_124.json`
+- `rewrite/reword/packs/rw380_b221_bank_142.json`
+- `rewrite/reword/packs/rw381_b221_bank_142.json`
+- `rewrite/reword/packs/rw382_b222_bank_150.json`
+- `rewrite/reword/packs/rw383_b224_bank_157.json`
+- `rewrite/reword/packs/rw384_b224_bank_157.json`
+- `rewrite/reword/packs/rw385_b225_bank_188.json`
+- `rewrite/reword/packs/rw386_b226_bank_125.json`
+- `rewrite/reword/packs/rw387_b227_bank_059.json`
+- `rewrite/reword/packs/rw388_b229_bank_009.json`
+- `rewrite/reword/packs/rw389_b232_bank_023.json`
+- `rewrite/reword/packs/rw390_b233_bank_025.json`
+- `rewrite/reword/packs/rw391_b234_bank_026.json`
+- `rewrite/reword/packs/rw392_b236_bank_028.json`
+- `rewrite/reword/packs/rw393_b237_bank_032.json`
+- `rewrite/reword/packs/rw394_b238_bank_042.json`
+- `rewrite/reword/packs/rw395_b239_bank_083.json`
+- `rewrite/reword/packs/rw396_b241_bank_094.json`
+- `rewrite/reword/packs/rw397_b242_bank_096.json`
+- `rewrite/reword/packs/rw398_b245_bank_133.json`
+- `rewrite/reword/packs/rw399_b246_bank_134.json`
+- `rewrite/reword/packs/rw400_b247_bank_135.json`
+- `rewrite/reword/packs/rw401_b248_bank_140.json`
+- `rewrite/reword/packs/rw402_b249_bank_147.json`
+- `rewrite/reword/packs/rw403_b250_bank_166.json`
+- `rewrite/reword/packs/rw404_b251_bank_167.json`
+- `rewrite/reword/packs/rw405_b252_bank_167.json`
+- `rewrite/reword/packs/rw406_b254_bank_175.json`
+- `rewrite/reword/packs/rw407_b256_bank_178.json`
+- `rewrite/reword/packs/rw408_b257_bank_180.json`
+- `rewrite/reword/packs/rw409_b259_bank_189.json`
+- `rewrite/style_guide.md` — Monbit rewrite style guide (Phase 2, s74)
+- `s59_nameentry/en_A200_A425.asm`
+- `s59_nameentry/en_bank85.bin`
+- `s59_nameentry/jp_A200_A425.asm`
+- `s59_nameentry/menu_labels.diff`
+- `s59_nameentry/name_entry_cells_gate.py` — PROPOSED gate (s59 NAME-ENTRY-1): what each name-grid cell does, read from the BUILT disc.
+- `s59_nameentry/romaji_name_patch.diff`
+- `s61_desc/desc_names.py` — s61 DESC-NAME-1 (the user: "Full name alone"): item description rows open with the item's full English name.
+- `s64_shopdesc/shop_descs.py` — s64 SHOP-DESC-1: the shop description copies (Look panel) match the DESC-NAME-1 item-menu rows.
+- `softlock_s19_analysis.draft1.md.bak`
+- `term_coherence.py` — Terminology coherence report: one JP phrase should read one way in English.
+- `trace_attr/banner_jp.json`
+- `trace_attr/banner_jp_attr.json`
+- `translations.json`
+- `validate_fidelity.py` — Validate a fidelity lane's proposed replacements before a single byte is written.
+- `vdc_write_attr.py` — VRAM write attribution from a Geargrafx trace: WHO wrote each VRAM word, in what order.
+- `voice_bare_asr.json`
+- `voice_subs.json`
+- `wall_heads_s57d.py` — s57d WALL-HEADS: one row per string that crosses a sector wall, from its TRUE start.
+- `wordloss_queue.py` — Regenerate the word-loss queue from the CURRENT work set and fit.
+- `wrap_edge_fit.py` — wrap_edge_fit.py - WRAP-EDGE-1 (s56): re-lay rows the 188-px re-flow pushed over their byte slot.
+- `wrap_edge_s56/hot188b.json`
+- `p*` — 164 file(s)
+- `draft*` — 115 file(s)
+- `m9*` — 14 file(s)
+- `recover*` — 14 file(s)
+- `*` — 11 file(s)
+- `en*` — 11 file(s)
+- `markerless*` — 11 file(s)
+- `ui*` — 11 file(s)
+- `outside*` — 9 file(s)
+- `jp*` — 8 file(s)
+- `dte*` — 7 file(s)
+- `work*` — 7 file(s)
+- `r*` — 6 file(s)
+- `wordloss*` — 6 file(s)
+- `box*` — 5 file(s)
+- `damage*` — 5 file(s)
+- `fit*` — 5 file(s)
+- `fitfix*` — 5 file(s)
+- `name*` — 5 file(s)
+- `page*` — 5 file(s)
+- `plain*` — 5 file(s)
+- `real*` — 5 file(s)
+- `recheck*` — 4 file(s)
+- `s17*` — 4 file(s)
+- `wl916*` — 4 file(s)
+- `audit*` — 3 file(s)
+- `corpus*` — 3 file(s)
+- `facts*` — 3 file(s)
+- `fragment*` — 3 file(s)
+- `markup*` — 3 file(s)
+- `menu*` — 3 file(s)
+- `mixed*` — 3 file(s)
+- `quarantine*` — 3 file(s)
+- `gemma*` — 3 file(s)
+- `qwen9b*` — 3 file(s)
+- `rewrite*` — 3 file(s)
+- `s44*` — 3 file(s)
+- `voice*` — 3 file(s)
+- `a001.raw*` — 2 file(s)
+- `byte*` — 2 file(s)
+- `composer*` — 2 file(s)
+- `dispatch*` — 2 file(s)
+- `enemy*` — 2 file(s)
+- `glued*` — 2 file(s)
+- `mt*` — 2 file(s)
+- `nontext*` — 2 file(s)
+- `orphan*` — 2 file(s)
+- `phase05*` — 2 file(s)
+- `repair2*` — 2 file(s)
+- `repair*` — 2 file(s)
+- `review*` — 2 file(s)
+- `fidelity*` — 2 file(s)
+- `out*` — 2 file(s)
+- `both*` — 2 file(s)
+- `plamo*` — 2 file(s)
+- `style*` — 2 file(s)
+- `s1*` — 2 file(s)
+- `short*` — 2 file(s)
+- `subst*` — 2 file(s)
+- `banner*` — 2 file(s)
+- `untranslated*` — 2 file(s)
+- `a001.fit*` — 1 file(s)
+- `a*` — 1 file(s)
+- `a001b*` — 1 file(s)
+- `a001c*` — 1 file(s)
+- `b001.deep*` — 1 file(s)
+- `batch*` — 1 file(s)
+- `ascii*` — 1 file(s)
+- `aud001.fit*` — 1 file(s)
+- `aud*` — 1 file(s)
+- `aud001.tsv.raw*` — 1 file(s)
+- `aud001b*` — 1 file(s)
+- `b001.audit*` — 1 file(s)
+- `b001.fit*` — 1 file(s)
+- `b001.fix*` — 1 file(s)
+- `b001.short*` — 1 file(s)
+- `b*` — 1 file(s)
+- `changed*` — 1 file(s)
+- `claim*` — 1 file(s)
+- `corpus.provenance*` — 1 file(s)
+- `corrupt*` — 1 file(s)
+- `defect*` — 1 file(s)
+- `dup*` — 1 file(s)
+- `empty*` — 1 file(s)
+- `engine*` — 1 file(s)
+- `extra*` — 1 file(s)
+- `fact*` — 1 file(s)
+- `grid8x8*` — 1 file(s)
+- `hygiene*` — 1 file(s)
+- `kana*` — 1 file(s)
+- `marker*` — 1 file(s)
+- `master*` — 1 file(s)
+- `observed*` — 1 file(s)
+- `padding*` — 1 file(s)
+- `pitch*` — 1 file(s)
+- `prose*` — 1 file(s)
+- `q129*` — 1 file(s)
+- `ram*` — 1 file(s)
+- `rec*` — 1 file(s)
+- `region*` — 1 file(s)
+- `registry*` — 1 file(s)
+- `rep001.fit*` — 1 file(s)
+- `rep*` — 1 file(s)
+- `repair3*` — 1 file(s)
+- `candidates*` — 1 file(s)
+- `held*` — 1 file(s)
+- `verdicts*` — 1 file(s)
+- `canon*` — 1 file(s)
+- `index*` — 1 file(s)
+- `coverage*` — 1 file(s)
+- `faithful*` — 1 file(s)
+- `final*` — 1 file(s)
+- `glossary*` — 1 file(s)
+- `instances*` — 1 file(s)
+- `names*` — 1 file(s)
+- `shisa14b*` — 1 file(s)
+- `reloc*` — 1 file(s)
+- `applied*` — 1 file(s)
+- `unfit*` — 1 file(s)
+- `split*` — 1 file(s)
+- `tile*` — 1 file(s)
+- `units*` — 1 file(s)
+- `unresolved*` — 1 file(s)
+- `s38*` — 1 file(s)
+- `s57d*` — 1 file(s)
+- `desc*` — 1 file(s)
+- `slabs*` — 1 file(s)
+- `slot*` — 1 file(s)
+- `spell*` — 1 file(s)
+- `state*` — 1 file(s)
+- `t1*` — 1 file(s)
+- `tag*` — 1 file(s)
+- `term*` — 1 file(s)
+- `verify*` — 1 file(s)
+- `warning*` — 1 file(s)
+- `word*` — 1 file(s)
+- `write*` — 1 file(s)
+
+### build/helpers/ (40)
+- `.gitignore`
+- `bdir.asm`
+- `bdir.bin`
+- `build.sh` — Assemble the three disc-only routines with WLA DX (both binaries are vendored) and byte-check them.
+- `disc_glyph.asm`
+- `disc_glyph.bin`
+- `dispatch.asm`
+- `dispatch.bin`
+- `enemyname.asm`
+- `enemyname.bin`
+- `helper_adv.asm`
+- `helper_adv.bin`
+- `helper_shift.asm`
+- `helper_shift.bin`
+- `install.asm`
+- `install.bin`
+- `itembank.asm`
+- `itembank.bin`
+- `itemdraw.asm`
+- `itemdraw.bin`
+- `name4x7.asm`
+- `name4x7.bin`
+- `name4x7_font.inc`
+- `namecopy.asm`
+- `namecopy.bin`
+- `romaji_labels.asm`
+- `romaji_labels.bin`
+- `romaji_labels_v2.asm`
+- `romaji_labels_v2.bin`
+- `romaji_name.asm`
+- `romaji_name.bin`
+- `romaji_stride.asm`
+- `romaji_stride.bin`
+- `spells.bin`
+- `subs.asm`
+- `subs.bin`
+- `subs_cues.inc`
+- `subs_ncues.inc`
+- `tramp.asm`
+- `tramp.bin`
+
+### build/notes/ (8)
+- `bank_layouts.md` — Bank layouts — card bank `$68` and the name-entry pages (measured 2026-12-06, s41/s42)
+- `engine.md` — Engine facts — layout, disc, encoding, patch sites, panel, invariants, record kinds
+- `opcodes.md` — Opcodes — what the shipped helper code uses, and what `cpu_sim` can run
+- `ops.md` — Operations — tooling, prior art, delegation, doc map, the rebuild runbook
+- `pipeline_and_pages.md` — The two stages, the page pause, and why a gate must import the writer
+- `renderer.md` — Renderer & display facts — the box writer, panel layout, palette, bank `$68` map
+- `rules.md` — Rules — coverage policy, hard rules, failure modes, known negatives, gate semantics
+- `text_byte_classes.md` — Text byte classes — what each byte in a string means  [measured 2026-12-05]
+
+### build/audit/ (7)
+- `.gitignore`
+- `classify.py` — AUDIT-1 M1 — reachability classifier over a 64 KB CPU space.
+- `cli.py` — AUDIT-1 CLI — read-only static audit of a PC Engine CD image.
+- `load.py` — Load an image + regions into a 64 KB CPU address space (AUDIT-1 M1).
+- `monbit.toml`
+- `textaudit.py` — AUDIT-1 M2 — A4 text audit: observed draws vs corpus.tsv.
+- `xref.py` — AUDIT-1 M2 — xref index, routine map and call graph over a classified code map.
+
+### build/vwf/ (3)
+- `font8x16.bin`
+- `fontwidth.bin`
+- `grid8x8.bin`
+
+### build/batches_local/ (2)
+- `batch*` — 2 file(s)
+
+### build/kg/ (2)
+- `kg_build.py` — Build a knowledge graph over the project notes. Stdlib only, deterministic.
+- `kg_query.py` — Query the notes knowledge graph built by kg_build.py.
+
+### build/release/ (2)
+- `CREDITS_AND_LICENSE.txt`
+- `monbit_disc_only_04e3d745.bps`
+
+### build/batches_rec3/ (1)
+- `batch_001.tsv`
+
+### build/bench/ (1)
+- `results.json`
+
+### build/monbit.rtsproj/ (1)
+- `project.json`
+
+### build/notes_kg/ (1)
+- `notes_index.py` — Local notes index: header-aware chunks + SQLite FTS5 (BM25), no external services.

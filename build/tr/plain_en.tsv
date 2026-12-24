@@ -1,0 +1,152 @@
+text_id	en	bytes_used	verdict
+P001	But{1A}@[10]\npack full:\ncan't take @[11]	24	ok
+P002	Paralysis Powder\nNumbs foes{1A}and cuts their\natk. Near ones.	41	ok
+P003	Great Health Moss\nHeals [17][10] HP{1A}\nto a hurt body.{1A}	33	ok
+P004	Hoop Ring\nGo to any town{1A}\nyou have visited.{1A}	29	ok
+P005	But{1A}@[10]\npack full:\ncan't get @[11]	24	ok
+P006	Health Moss\nHeals [12][15] HP{1A}\nto a hurt body.{1A}	29	ok
+P007	@S set up\nthe stone statue.	18	ok
+P008	The Great Priest's blade{1A}\nholds the statue's{1A}holy power.{1B}\n{1A}	37	ok
+P009	Now{1A}the Great Priest's blade\nholds [15] statue powers{1A}\nand lives as a holy sword.	50	ok
+P010	Priest's blade{1A} shines\nwith god's glory.{1B}{1A}\n{1A}	27	ok
+P011	@[10] read the sign.{1B}\n{1E}N{1A}Maranze{1A}\nE{1A}Monbit Ruins{1A}\nS{1A}Peak\nno road{1A}\n	46	ok
+P012	@[10] used\nmind-wave.{1B}\n{1A}\nThen{1A}strangely\n{1A}he was drawn\ninto the rocks.	48	ok
+P013	@[10] used mind-wave.{1B}\n{1A}\nInside the statue{1A}was empty.{1B}\n{1A}\n{1A}\n	37	ok
+P014		0	skip: not text
+P015		0	skip: not text
+P016		0	skip: not text
+P017		0	skip: not text
+P018	@S used\nthe @[11].	13	ok
+P019	But{1A}@[10] had no\nmoney for the scope{1A}\nand could not look.{1A}	37	ok
+P020	Dragon Claw\nIn battle{1A}briefly\nraises speed [12]x.{1A}	34	ok
+P021	Discard something?{1A}\n{1A}\n{1A}	14	ok
+P022	Bing's red beam from\nhis eyes{1A}pierced\n@[10] and the rest.{1A}	36	ok
+P023	@M heard the princess{1B}\nin his heart.{1A}{1A}\n{1E}@M{1B}{1A}Help me{1B}\n{1A}I'm on the isle{1A}east\nof Alma. Hurry...{1A}{1A}\n{1A}	63	ok
+P024	Zomig:{1A}can't use now.	14	ok
+P025	This ring is the{1A}Great Priest's mark.\nIt seals Monbit's sign.{1A}\n[15] seals over [15] lands{1A}\nform Monbit's seal.{1A}\nThe seal guides dragons.\nHeir of the Priest:{1A}\nwhen you wear the ring,{1A}\nthe north shrine door opens.{1A}	131	ok
+P026	Yua's seal: Yualand's{1A}\nguardian of heaven's\nlight.{1A}\nAt the altar use its\npower{1A}: the egg cracks\nand life comes forth.{1A}	78	ok
+P027	Oria's seal: Orialand's{1A}\nguardian of the green\nearth.{1A}\nWhen the Priest uses it,{1A}\nthe baby dragon grows\ninto a child dragon.	79	ok
+P028	Sea's seal: Sealand's{1A}\nguardian of pure\nwater.{1A}\nWhen the Priest uses it,{1A}\nthe child dragon grows\ninto a sea dragon.	75	ok
+P029	Ameli's seal: Ameliland's{1A}\nguardian of the wilds.{1A}\nWhen the Priest\nuses its power,\nthe sea dragon grows.{1A}\n	69	ok
+P030	Set in Monbit's ring,{1A}\nAus' seal is the love{1A}\nthat raises all men.{1A}	42	ok
+P031	Fortune Charm (@[10])(@[12])\nLucky: draws monsters{1A}{1A}to you,\nso battles yield EXP.{1A}	59	ok
+P032	Gozzubah took{1A}a battle stance.{1B}\n{1E}Fufu...\n{1E}You are already{1A}\n{1A}in my hands,{1A}\n{1A}aren't you?{1B}{1A}Fufu...\n	65	ok
+P033	Evil King Bing took{1A}a stance.{1B}\n{1A}\n{1E}You fools are{1A}so\n{1A}reckless a race{1A}\n{1A}\n	43	ok
+P034	Banker took{1A}a battle stance.{1B}\n{1A}\n{1E}Heh heh heh\n{1A}Fresh food has{1A}\n{1A}come at last.\n	50	ok
+P035	Ha{1B}\n{1A}You've made me{1A}\n{1A}truly angry.{1A}\n{1E}Heh heh heh heh{1B}\n{1A}Look into{1A}\n{1A}my eyes...	51	ok
+P036	Sheeramic was{1A}badly hurt.{1B}{1A}{1A}\n{1A}{1A}\n{1E}Why{1A}why must you{1A}\n{1A}have such power?{1B}\n{1A}What in the world...\n{1E}A heart that saves{1A}\n{1A}a heart that loves{1A}friends--\n{1A}such power...\n{1E}Oh{1A}curse you{1B}\n{1A}I am the knight{1A}\nof the Dark Sea,\n{1A}Sheeramic!	134	ok
+P037	Gozzubah{1A}fell.	12	ok
+P038	Then{1A}voices of the dead{1B}\nspoke in @M's head.\n{1E}Thank you{1B}\n{1A}Thanks to you{1A}we can\n{1A}go to true heaven.{1A}\n	66	ok
+P039	Aurora Mirror\nshone blue{1A}and lit\nup @[11].{1A}	30	ok
+P040	@S hurled an Ice Bomb{1A}\nat the ice peak.{1B}\nThen...	31	ok
+P041	@M got\n@[11]\ntoday.	17	ok
+P042	Long ago in war{1A}{1A}\n{1A}they used this @[11].{1B}\n{1E}I hope it helps.{1A}\n{1A}Please take it.{1B}\n{1A}\n	46	ok
+P043	Once I saw a moss that{1A}{1A}\n{1A}shone near the north{1A}foot\nhills. What was it?{1A}\n{1E}But now without light{1A}\n{1A}it is gone. Is light{1B}\n{1A}never to return?{1A}	84	ok
+P044	{1E}Our cow's milk is{1A}the best!	16	ok
+P045	{1E}The evil Gheel hurts all{1A}\n{1A}people. I'm too scared{1A}\nto go out.{1A}	39	ok
+P046	{1E}My grandpa is the{1A}\n{1A}smartest in town.{1A}\n{1A}He's out fishing{1A}now.	39	ok
+P047	{1E}Hey there{1B}{1A}This town{1A}{1B}\n{1A}was designed by me{1B}\n{1A}Come visit{1A}once in a while.	42	ok
+P048	{1E}This shed stores\n{1A}goods left in our care.{1A}	25	ok
+P049	{1E}Go west and you'll{1A}\n{1A}find Obachi village.{1B}\n{1A}A fortune teller{1A}lives there.	42	ok
+P050	{1E}I love milk{1B}{1A}{1A}\n{1A}It makes me{1A}feel better\n{1A}in no time{1B}\n{1E}Long ago baby dragons\n{1A}drank milk when{1A}hungry,\n{1A}or so I've heard.{1A}	78	ok
+P051	{1E}Every land has a statue{1A}{1A}\n{1A}guarding its peace,{1A}\nkept in a shrine.{1A}	40	ok
+P052	{1E}Up north is a lovely{1A}\n{1A}lotus pond, they say.{1A}\n{1A}I'd love to take{1A}a boat out.	50	ok
+P053	{1E}The ruins near the village{1A}\n{1A}are where the Great{1A}\n{1A}Priest once bore a dragon.	46	ok
+P054	{1E}Our cow gives{1A}good milk,{1A}\n{1A}lots of it, sir.{1A}\n{1A}This milk is{1A}delicious!	46	ok
+P055	@[10] used mind-wave.{1B}{1A}{1A}\n{1A}{1A}\nThen{1A}strangely words\nappeared on the stone.{1B}\n{1A}\nThis is the altar where\nour great friend, the dragon,\nwas born in ancient days.{1B}\nTo guide the dragon as a friend\n{1A}is the Great Priest's gift and\n{1A}the power of Monbit's seal.{1A}\n{1A}	152	ok
+P056	@[10] used mind-wave.{1B}{1A}{1A}\n{1A}{1A}\nThen{1A}strangely words\nappeared on the stone.{1B}\n{1A}\nPlace the egg on the altar.\nRaise the holy ring on high.{1B}\nYua's seal in the ring\ngathers heaven's great light\nand wraps the egg in glow.{1A}\n{1A}\n{1A}	132	ok
+P057	They will appear...{1A}{1B}\n{1A}\n{1E}Please, soon may you\n{1A}receive god's glory{1A}\n{1A}and use it to defeat{1A}	55	ok
+P058	@M did not scold @D.{1A}{1A}\n{1A}\n@D is all smiles.{1B}\n{1A}{1A}\n{1E}Right, a kid's mistake.\n{1A}I got carried away.{1A}\n{1A}From now on{1A}watch your step.	84	ok
+P059	{1E}I hear a man named Toby{1A}{1A}\n{1A}can make a powder{1A}\n{1A}that hardens lava.{1A}\n{1E}He's in Obaro, I think...\n{1A}\n{1A}	61	ok
+P060	{1E}The west cave mouth sits{1A}\n{1A}over a deep ravine.{1B}\n{1A}You can't cross{1A}without a rope.	48	ok
+P061	Pacifier\nSoothes a crying baby dragon\nlonger than milk does.{1A}	40	ok
+P062	Our town has had hot springs{1A}{1A}{1E}\n{1A}since old times: [17] of them.\n{1A}The secret of a long life{1A}	55	ok
+P063	All our girls are beauties{1A}{1A}{1A}{1E}\n{1A}from the hot springs.{1B}\n{1A}Smooth white skin{1B}{1A}Heh heh.	53	ok
+P064	North of Orialand lies{1E}\n{1A}a pure water land called\n{1A}Sealand, they say.	43	ok
+P065	Wow! That's great{1B}{1A}{1A}\n{1A}But something's off...\n{1E}Look{1A}look{1A}the dragon\n{1A}seems low on energy.\n{1A}Is it sick?{1A}	63	ok
+P066	Copper Armor\nEquip:{1A}defense rises\n[13][10] points.	33	ok
+P067	@[10] used mind-wave.{1B}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1B}\n{1A}\nThen{1A}strangely words\nappeared on the stone.{1B}\n{1A}\nGuide of dragons, Priest!\nWith [12] seals before you,\nface the dragon and cast\n{1A}the god-light from the seals.\nWrapped in light, the dragon's\nhidden power awakes.{1B}\nIf you hold a Dora Fruit,\ngive it{1A}to bring courage.{1B}\nBy the seals' holy light\nthe dragon evolves and grows	219	ok
+P068		0	skip: not text
+P069	Guard of the pure pool.{1A}{1A}{1A}{1A}{1B}\n{1A}@[11] is no elder's cure.\n{1E}@M{1B}{1A}Hasten to heal the dragon\n{1A}and bring peace to the land.{1A}\n	70	ok
+P070	{1E}Hi there{1A}hello!{1B}{1A}{1A}\n{1A}Go east and a path leads\n{1A}into the woods to a tower	42	ok
+P071	@[10] used mind-wave.{1B}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1B}\n{1A}\nThen{1A}strangely words\nappeared on the stone.{1B}\n{1A}\nDragon bathed in [13] seals'\nlight becomes a water dragon\nand crosses the sea.{1B}\nWe too can cross with ease.\nKnow that evil stirs at sea.\nMonbit's folk first tamed the\nsea and made its ways safe.	164	ok
+P072	{1E}Well now{1A}ho{1A}ho{1A}ho...{1B}{1A}{1A}\n{1A}There's a shrine up northwest.\n{1A}From there you enter	47	ok
+P073	But{1A}@[10]'s pack is full:{1A}\n{1A}can't take @[11].\n{1E}Aw, too bad.\n{1A}Come back{1A}when you can carry.\n{1A}Fetch the jar later.\n	71	ok
+P074	The Great Priest raises them.{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1B}\n{1E}The Priest's loving care\n{1A}greatly shapes how\n{1A}a dragon grows{1B}\n{1E}But now the dragons and\n{1A}Monbit folk are gone.\n{1A}I wonder what they were like?\n	110	ok
+P075	{1E}I hear that dragons grow{1A}\n{1A}and carry riders{1A}over seas.\n{1A}What a thing!	43	ok
+P076	Leave the shrine, go east{1A}{1A}{1E}\n{1A}a long way to the shore:\n{1A}Alma village is there.	45	ok
+P077	Iron Sword\nEquip:{1A}attack rises\n[14][13] points.	31	ok
+P078	Steel Axe\nEquip:{1A}attack rises\n[14][17] points.	31	ok
+P079	That power is yours{1B}{1A}{1A}\n{1A}as a true Great Priest...{1A}\n{1E}Dragons too{1A}grow strong\n{1A}and loyal friends.{1A}\n{1A}Never forget love.{1A}\n{1E}A loving heart lets trust\n{1A}grow and courage well up;\n{1A}that is how power works.{1B}\n{1E}And a loving heart{1A}\n{1A}will destroy evil itself.{1B}\n{1A}Please{1A}please{1A}stop Gheel...	173	ok
+P080	{1E}Like my earrings?{1A}Cute, no?{1A}{1A}\n{1A}I collect them{1A}as a hobby.\n{1A}Say{1A}do you know?{1A}\n{1E}Earrings that speak the heart...\n{1A}Monbits did that long ago.\n{1A}I wonder if it's true.{1A}	103	ok
+P081	{1E}Seas and isles have always{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1B}\n{1A}held monsters of all kinds.\n{1A}So when crossing the sea,\n{1E}people asked the Monbits\n{1A}to let dragons guard them\n{1A}on the way to isles and lands.\n{1E}But sometimes even dragons\n{1A}could not save them all,\n{1A}and every soul was lost.\n{1E}The sea is frightening.	170	ok
+P082	{1E}Welcome{1B}\n{1A}This is the weapon shop.\n{1A}What do you need?	33	ok
+P083	Your pack is full.{1A}\n{1A}\n{1E}Sell something or toss it\n{1A}then come back{1B}\n{1A}\n	40	ok
+P084	Maybe...{1A}\n{1E}Just hurry{1A}and hand it over.{1B}\n{1A}Then let's defeat{1A}\nGozamic together.{1B}	49	ok
+P085	But{1A}@[10]'s pack is full:{1A}{1A}\n{1A}can't take @[11].\n{1E}Come back later{1A}\n{1A}and I'll forge the blade{1B}\n{1E}with my finest skill.\n{1A}I'll start right away.\n{1A}Excuse me.\n\n	97	ok
+P086	But{1A}@[10]'s pack is full:\ncan't take @[11].\n{1E}Come back later{1A}\n{1A}and I'll forge the blade\n{1A}with my finest skill.\n	72	ok
+P087	This is the holy ground\nthat honors Monbit's royalty.\n{1A}No evil heart may enter.\n{1A}If one does, we shall rise\n{1A}and drive them out.	82	ok
+P088	But{1A}@[10]'s pack is full:\n{1A}can't get @[11].\n{1E}I'll keep this cloak safe\n{1A}for you. Please come\n{1A}back for it again.\n	74	ok
+P089	@S rubbed Soft Powder{1A}\n{1A}on Rock Golem's foot{1B}\nThen{1A}that part grew soft\nand the thorn\n{1A}fell out{1A}with a pop.\n	70	ok
+P090	You didn't flinch at{1A}{1A}\n{1A}my nightmare curse.{1B}\n{1E}I am the one who gives\n{1A}nightmares{1A}and steals sleep.\n{1E}The townsfolk are held\n{1A}by me{1A}in the sealed jar.\n{1E}To save them, defeat me!\n{1B}{1A}Ha ha ha ha...\n{1E}Remember:{1A}not Bugbear-{1A}\nIce Bugbear!{1B}{1A}\n{1A}This is no dream.{1B}\n{1E}No dream, but I'll show you\n{1A}a worse nightmare{1A}\n{1A}than any dream!{1B}\n{1A}\n{1A}\n{1A}\n{1A}	205	ok
+P091	Peace is ours.{1B}{1E}{1A}{1A}\nBut don't trust Gheel.\n{1A}Get strong first, then{1A}\n{1A}fight him.	47	ok
+P092	But Monbit noticed{1A}{1A}\n{1A}her earrings were gone.{1B}\n{1E}I'm sorry{1B}{1A}Never mind...\n{1A}Without one{1A}I just felt\n{1A}a little uneasy.\n	72	ok
+P093	Do you have [14] Rasaga{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1B}\n{1A}pearls?{1B}\n{1A}How wonderful!\n{1E}With them the cat princess\n{1A}can become human again...\n{1A}Oh, I'm so happy!\n{1E}Then, traveler,\n{1A}trade [14] pearls for the\n{1A}treasure of the castle.{1B}\n{1E}Here is the treasure:\n{1A}@[11]{1B}\n{1A}\n{1E}If you should lose\n{1A}the battle, this statue\n{1A}will work a miracle.{1B}\n@[10] gave the king\n[14] Rasaga pearls.\nThen\n{1A}he took the Revival Statue.{1B}\n{1A}	232	ok
+P094	@S blew\nthe @[11].{1A}	13	ok
+P095	@[10] used mind-wave.{1B}{1A}{1A}\n{1A}{1A}\nThen{1A}strangely words\nappeared on the stone.{1B}\n{1A}{1A}\nEvil hearts may not enter.\nThis is the holy land\nof peaceful Monbit.{1A}\nIf you bear our blood,\nuse the mind-wave at{1A}\nthe altar as your proof.\n{1A}	133	ok
+P096		0	skip: not text
+P097	From the holy ore given{1A}{1A}\n{1A}by the god of peace,\n{1A}holy arms are made{1A}\nwith power to break evil.\nOnly one can forge them:\n{1A}the one chosen by us,	89	ok
+P098	@[10] used mind-wave.{1B}{1A}{1A}\n{1A}{1A}\nThe stone slab held words\nleft by Baschi.{1A}\n@[10] read the slab.{1A}\n{1A}{1A}\n{1E}My name is Baschi.{1A}\n{1A}To the one who holds the\n{1A}evil-breaking arrowhead:\n{1E}That tip is the strongest;\n{1A}it pierces anything,\n{1A}even the evil barrier.{1B}\n{1E}Brave and pure of heart,\n{1A}before the gate of evil\n{1A}strike without doubt{1A}\nwith the holy arrowhead.{1B}\n{1A}\n{1A}	219	ok
+P099	{1E}Be careful on sea trips{1B}{1A}{1A}\n{1A}People have drowned or{1A}\n{1A}been stranded on isles.{1A}\n{1E}The trouble never ends.{1B}\n{1A}Visit the item shop first.{1A}\n{1A}	79	ok
+P100	{1E}My son and grandson{1A}{1A}\n{1A}fought the evil ones.{1A}\n{1A}They lost, but they are	42	ok
+P101	{1E}Wild monsters live on{1A}{1A}\n{1A}the isles of the sea.{1A}\n{1A}Take care if you travel.	44	ok
+P102	{1E}Traveler, have you heard{1A}{1A}\n{1A}of a beautiful town on{1A}\n{1A}an isle?{1B}{1A}\n{1E}The people are so kind\n{1A}that all who come stay\n{1A}and forget to leave.{1A}	78	ok
+P103	Buy and prepare{1A}\n{1A}all you need.{1A}\n{1A}The sea is vast and hard.{1B}\n{1E}At least bring{1A}\n{1A}a Hoop Orb with you.{1B}\n	62	ok
+P104	Sorry, sir.{1A}{1A}{1A}\n{1A}As you know, the sea is{1A}\n{1A}foul today.{1E}{1A}\nThe undersea springs are{1A}\nclosed, and my husband is out.{1A}	69	ok
+P105	It looks that way.{1A}{1A}\n{1E}Then take this{1A}\n{1A}to you above all.{1B}\n{1A}	34	ok
+P106	But{1A}@[10]'s pack is full:{1A}{1A}\n{1A}can't take @[11].{1A}\n{1E}Too bad. I'm sorry.\n{1A}Unless my eyes deceive,\n{1A}you are the saviors.{1B}\n{1E}One day this Sea God's Horn\n{1A}will serve you well.{1B}\n{1A}Come for it anytime.\n{1A}	122	ok
+P107	But{1A}@[10]'s pack is full:{1A}\n{1A}can't take @[11].\n{1E}Too bad; take it with you.\n{1A}If you will carry it,\n{1A}come back anytime.\n	74	ok
+P108	{1E}On the isles in Aus Bay{1A}{1A}\n{1A}you may find rare{1A}\n{1A}Rasaga pearls, they say.\n{1E}Urba village is nearby.\n{1A}Grandpa told me so.\n{1A}{1A}	74	ok
+P109	Moon Veil\nEquip:{1A}defense rises\n[12][16] points.	32	ok
+P110	{1E}Long ago a man who crossed{1A}{1A}\n{1A}the sea told me of{1A}\n{1A}Orialand. Have you heard?\n{1E}Near that land is a little\n{1A}kingdom with a lovely{1A}\n{1A}princess, he said.	93	ok
+P111	{1E}Follow the coast east and{1A}{1A}\n{1A}you'll find Zelus village.\n{1A}I'm sure I heard of it.	47	ok
+P112	{1E}Hey{1A}hey{1B}{1A}Been there?{1A}{1A}\n{1A}I hear of a lovely isle\n{1A}covered in flowers.	41	ok
+P113	{1E}Between Ameliland and{1A}{1A}\n{1A}Ausland to the south\n{1A}there's a tunnel, I hear.	45	ok
+P114	{1E}Head north along the shore{1A}{1A}\n{1A}to Selina village.{1A}\n{1A}Far south lies Opple.	43	ok
+P115	{1E}You know of evil Gheel?{1A}{1A}\n{1A}He gained his great power\n{1A}from the Evil Star's light.\n{1E}That star comes near once\n{1A}every [13][10][10] years[11] time.\n{1A}Now it is moving away.{1A}\n{1E}As it leaves, Gheel's power\n{1A}should fade at last,{1A}\n{1A}but none can defeat him.{1A}\n{1E}Sad to say,{1A}\n{1A}we can never{1A}{1A}\n{1A}beat Gheel now...{1A}	183	ok
+P116	{1E}Out in the eastern sea{1A}{1A}\n{1A}is Saidon Isle, they say.{1B}\n{1A}Dad told me so.{1A}	45	ok
+P117	{1E}Near Orialand is a small{1A}\n{1A}kingdom with a castle.\n{1A}Have you been there?	43	ok
+P118	{1E}My yarn panties{1A}{1A}\n{1A}are cute, don't you think?{1B}\n{1A}Mom knitted them for me.	46	ok
+P119	{1E}Gheel is sending evil{1A}{1A}\n{1A}legions to the seas and isles.\n{1A}Sheeramic seems to lead them.	50	ok
+P120	{1E}On an isle far out at sea{1A}{1A}\n{1A}there is a place too lovely\n{1A}for words, they say.{1A}\n{1E}As you draw near,{1A}\n{1A}a beautiful singing voice{1A}\n{1A}can be heard from nowhere.	96	ok
+P121	White Ribbon\nEquip:{1A}defense rises\n[11][15] points.	34	ok
+P122	Then{1A}our heads went blank{1A}{1A}\n{1E}and we lost all sense.\n{1A}When we came to{1A}{1A}\nthe child was gone.{1A}\n{1A}Such a strange thing...\n{1E}Hmm...{1B}{1A}Wait{1A}that sound...\n{1A}It's the flute!{1B}{1A}	98	ok
+P123		0	skip: not text
+P124	Villagers seized{1A}{1A}\n{1A}a suspicious man.\n{1E}If you meet him,\n{1A}you might learn{1A}something...\n{1A}{1A}\n{1E}Brr{1A}shiver\n{1A}I'm too scared{1A}\nto meet him.{1A}	83	ok
+P125	Power Hammer\nEquip:{1A}attack rises\n[15][16] points.	31	ok
+P126	Past the shrine lives{1A}{1A}\n{1A}Jinta the smith.{1A}\n{1A}Evil ones wander there.\n{1E}Are you [11] all right\n{1A}going alone?{1A}\n{1E}I hope you're well;{1A}\n{1A}you never visit town.\n{1A}\n{1A}	93	ok
+P127	I'm so glad...{1A}{1A}\n{1E}Come, friends{1A}\n{1A}let's rebuild{1A}the town!{1B}\n{1A}{1A}\n{1E}Everyone,{1A}\n{1A}thank you{1A}so much!{1B}{1B}\n{1A}{1A}\n{1E}How can I repay you?\n{1A}Thank you all.\n{1E}Now our town\n{1A}will rise again{1A}\nas it was.{1B}\n{1A}	113	ok
+P128	I cannot walk.{1A}{1A}\n{1E}I am but [11].\n{1A}Here with my village's\n{1A}memories I will spend	46	ok
+P129	But{1A}@[10]'s pack is full:{1A}\n{1A}can't take @[11].\n{1E}Oh well.\n{1A}Come outside again and\n{1A}call when you remember.\n	68	ok
+P130	Dragon Fang\nIn battle{1A}briefly raises\n{1A}power [12]x.	33	ok
+P131	Lord Gheel...{1A}\n{1A}\n{1E}Evil flame lasts forever!\n{1A}Ooh{1B}{1A}Ooh la la{1B}\n{1A}Lord Gheel...	49	ok
+P132	@S used\nHoly Water.	13	ok
+P133	You saved us all from{1A}{1A}{1A}\n{1A}the curse of evil flame.{1A}\n{1E}How can I ever thank you?\n{1A}Words fail me.{1A}\n{1E}Please take this in thanks:\n{1A}the Aurora Mirror.{1A}\n{1E}When evil steals a friend's\n{1A}heart, this mirror will help.\n{1E}But the Aurora Mirror{1A}\n{1A}shows a woman's love.{1A}\n{1A}Let a woman carry it.{1A}\n{1E}May it aid you{1A}\n{1A}on your journey.{1A}\n{1A}{1A}\n{1A}\n{1A}\n{1A}	198	ok
+P134	Oh no!{1A}\n@[10] and friends\n{1A}turned into pigs!{1B}\n{1E}Eek!{1B}{1A}Sorry, sorry!\n{1A}I mixed up the potion...\n{1A}What{1A}shall we do?{1A}	75	ok
+P135	Oh no!{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1B}\n@[10] and friends\n{1A}are back to normal!{1B}\n{1E}I'm so sorry!{1B}\n{1A}As an apology I added\n{1A}a strength potion.\n{1E}That brat of mine\n{1A}will get a scolding.{1B}\n{1A}\n{1E}Thanks to you{1B}\n{1A}the test worked! With this\n{1A}we can turn the monsters\n{1A}ravaging the village to pigs!{1B}\n{1E}Come by someday.\n{1A}It'll be full of pigs	189	ok
+P136	Dragon Scale\nIn battle{1A}briefly raises\n{1A}defense [12]x.	36	ok
+P137	@[10] used mind-wave.{1B}{1A}{1A}\n{1A}{1A}\nThen{1A}strangely words\nappeared on the stone.{1B}\n{1A}{1A}\nThe spring here is the\nFountain of Life.\nThe dead shall rise again.{1B}\nIf wounded, bathe\nin its waters{1A}\nand heal in an instant.\n{1A}	126	ok
+P138	But{1A}@[10]'s pack is full:{1A}{1A}\n{1A}can't get @[11].\n{1E}What a shame.{1B}\n{1A}When next you come,\n{1A}I'll give you the Light Rod.\n{1A}	71	ok
+P139	But{1A}@[10]'s pack is full:{1A}{1A}\n{1A}can't get @[11].\n{1E}It cannot be helped.\n{1A}When you come again\n{1A}I will hand it over.\n	70	ok
+P140	@[10] used mind-wave.{1B}{1A}{1A}\n{1A}{1A}\nThen{1A}strangely words{1A}\nappeared on the stone.{1B}\n{1A}{1A}\nThe Priest's sword is god's\ngift to Monbit: the holiest,\nstrongest blade. Its might\nwas sealed away.{1A}\nTo wake its power, stand\nbefore the five statues{1A}\nand raise the sword.{1B}\nSpirits' power revives it.{1B}\n{1A}\n{1A}	179	ok
+P141	From the temple{1A}{1B}\nthe god of peace spoke:\n{1E}Come{1A}draw near{1B}\n{1A}enter my temple.{1B}\n{1A}\n	51	ok
+P142	Toby came to speak.{1B}\n{1A}\n{1A}\n{1E}@M{1B}\n{1A}Hurry{1A}\n{1A}let's go outside.{1B}\n{1E}Dun-dun!{1B}{1B}\n{1A}\n{1A}	49	ok
+P143	Voice Cast{1A}{1A}{1A}{1A}{1A}{1A}{1A}\n{1A}{1A}Ginga{1A}{1A}Manjou{1A}{1A}{1A}{1A}{1A}\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Kishino{1A}{1A}Yukimasa{1A}{1A}{1A}{1A}	28	ok
+P144	At once{1A}the mirror{1A}\nshone white and\nblocked it.	32	ok
+P145	At once the mirror shone{1A}{1A}\n{1A}and blocked{1A}Bing's red beam.{1B}\n{1E}W-wait!{1B}{1A}\n{1A}That's the Aurora Mirror.\n{1A}{1A}\n{1E}I don't like the way{1A}\n{1A}that mirror shines...\n{1A}Please throw it away.\n{1A}	106	ok
+P146	At once{1A}the mirror shone white{1A}{1A}\nand blocked{1A}Bing's red beam.{1B}\n{1E}Ooh...{1A}I see...{1A}\n{1A}You never listen to me.\n{1E}So be it, traveler...{1A}\n{1A}No,{1A}\n{1A}a survivor of Monbit.{1A}\n{1A}\n{1A}	99	ok
+P147	@S used\nthe @[11].{1A}	13	ok
+P148	Gather strength.{1A}{1A}{1A}\n{1E}Before Gheel returns,\n{1A}use your power to{1A}\n{1A}shatter his evil plans.{1B}\n{1E}The holy dragon calms\n{1A}the great volcano and\n{1A}descends into its mouth.\n{1E}Go now!{1B}{1A}\n{1A}With your power{1A}\n{1A}destroy evil Gheel!{1B}{1B}	130	ok
+P149	Now{1A}dragon @D{1A}{1A}\nreceives the peace god's power\nand nears its final change.\nHoly Dragon{1A}\nThe legend's final form\nGolden scales fully grown\nStrong limbs brim with power\nCourage burns in its eyes\nAnd now{1A}\n@D learns the ultimate magic:\nthe Drasuka.\n{1A}	166	ok
+P150		0	skip: not text
+P151	[11] on\n[10]{1A}	5	ok

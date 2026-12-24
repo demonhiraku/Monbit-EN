@@ -1,0 +1,56 @@
+{
+ "recorded": "2026-12-23",
+ "note": "Layer \"vwf\" is a SOURCE artifact: re-deriving it from pristine + this tree gives a file that differs in 30 bytes, so it is pinned here and backed up in build/_pre_s26/. Layer \"code\" is optional: it is only needed to re-derive vwf, and the on-disk vwf was NOT produced by the current discpatch.py output.",
+ "layers": [
+  {
+   "layer": "pristine",
+   "path": "Games/Seiryuu Densetsu - Monbit (Japan) (Rev 4) (Track 2).bin",
+   "producer": "none (read-only original)",
+   "input": null,
+   "required": true,
+   "exists": true,
+   "sha256": "5821c307790a1c5d8e549b17bfe230e5085449e79fc820f8c1fdcdef69c2d66d",
+   "bytes": 60067728
+  },
+  {
+   "layer": "code",
+   "path": "build/t2_en_code.bin",
+   "producer": "discpatch.py --in <pristine>",
+   "input": "pristine",
+   "required": false,
+   "exists": false,
+   "sha256": null,
+   "bytes": null
+  },
+  {
+   "layer": "vwf",
+   "path": "build/t2_vwf.bin",
+   "producer": "vwf_patch.py --disc --stage vwf (reads build/t2_en_code.bin)",
+   "input": "code",
+   "required": true,
+   "exists": true,
+   "sha256": "318990efc0bc71f03e6a4516522eec31eaabf3560d172a3a83067d31af390831",
+   "bytes": 60067728
+  },
+  {
+   "layer": "text",
+   "path": "build/t2_en_dte_rec.bin",
+   "producer": "rec_assemble.sh (reinsert.py --src build/t2_vwf.bin)",
+   "input": "vwf",
+   "required": true,
+   "exists": true,
+   "sha256": "7ba358dfcbd124531131dfd753063fc3fc3f1b44a0ddf7e6b3204f732b5a8f22",
+   "bytes": 60067728
+  },
+  {
+   "layer": "disc",
+   "path": "build/t2_en_disc.bin",
+   "producer": "disc_only_install.py + 37 in-place patchers",
+   "input": "text",
+   "required": true,
+   "exists": true,
+   "sha256": "7be58eed232465ab55e2fc7dd718e72b0f108534e109f439b8436719400cdbb6",
+   "bytes": 60086544
+  }
+ ]
+}

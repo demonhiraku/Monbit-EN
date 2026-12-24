@@ -1,0 +1,17 @@
+# Monbit markerless warning/message run: 0x250378 .. 0x2504F0 (377 B), 9 strings, NO fixed stride.
+# Format: variable-length 0x00-terminated strings; each entry = body + 0x00 terminator; next entry starts right after.
+# STRIDE: none (variable). The delimiter is the 0x00 byte. Bodies are same-length padded with 0x20 before 1B/00.
+# Layout: 0x25036E..0x250377 = opcode operands (bf e0 b1 90 b8 64 e0 b0 18 b9); 0x250378..0x2503D6 = code-embedded
+#   backup-RAM warning (prev byte 0xB9, NOT a terminator -> the "0x25036E" blind-spot string); 0x2503D8..0x2504F0 = the
+#   in-table strings (each prev byte 0x00). 0x2504F1 onward = UI bytecode. Format variants: {1A}...{1B} paired warnings
+#   and plain body strings (see text).
+offset	bytes	status	text
+0x250378	95	JA	＊＊{1A}警告{1B}{1B}{1A}＊＊\nバックアップＲＡＭが\n初期化されていません{1B}\n一度リセットして\nバックアップＲＡＭを初期化してから\nゲー<D3?>をスタートして下さい
+0x2503d8	82	EN	**WARNING**\nNot enough space to save.\nReset, delete a file,\nthen start the game.{1B}
+0x25042b	20	EN	Which file\nto load.      {1B}
+0x250440	12	EN	Please wait.
+0x25044d	8	EN	Loaded. {1B}
+0x250456	9	EN	No load.  {1B}
+0x250460	35	EN	Thus the dark age\nof fear and dread\ncame to pass.
+0x250484	58	EN	But the people\nbelieved that one day\nthe demons would fall\nand peace return.
+0x2504bf	49	EN	They never lost hope,\nbelieving a great one\nwould come. And now...

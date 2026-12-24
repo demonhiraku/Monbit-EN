@@ -1,0 +1,104 @@
+offset	src_bytes	jp_name	jp_ent10	jp_ent11	jp_ent12	en_name	en_ent10	en_ent11	en_ent12	bare_bytes	verdict
+0x12C9C3	45	1	0	0	0	0	0	0	0		lost-call
+0x22C2C0	33	1	0	0	0	0	0	0	0		lost-call
+0x22C2E3	38	1	0	0	0	0	0	0	0		lost-call
+0x2339F6	39	1	0	1	0	0	0	1	0		lost-call
+0x2687BF	23	1	0	0	0	0	0	0	0		lost-call
+0x282F12	44	0	0	0	0	0	0	0	0	11 10	bare-entity-byte
+0x2A242E	46	1	0	0	0	0	0	0	0		lost-call
+0x2A2563	46	1	0	0	0	0	0	0	0		lost-call
+0x2E2E5C	51	0	0	1	0	0	0	0	0		lost-call
+0x37D9D8	53	1	0	0	0	0	0	0	0		lost-call
+0x3E5034	42	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x3E53C4	55	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x3EED79	51	1	0	0	0	0	0	0	0		lost-call
+0x3EEDAE	57	1	0	0	0	0	0	0	0		lost-call
+0x3EEF26	53	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x3F68F8	59	1	0	0	0	0	0	0	0		lost-call
+0x4770AA	53	1	0	0	0	0	0	0	0		lost-call
+0x47747E	58	1	0	0	0	0	0	0	0		lost-call
+0x4B336D	41	0	0	0	0	0	0	0	0	10 10	bare-entity-byte
+0x4B3398	40	0	0	0	0	0	0	0	0	10 10	bare-entity-byte
+0x4B33C2	39	0	0	0	0	0	0	0	0	10 10	bare-entity-byte
+0x4B341E	79	1	1	0	0	1	1	0	0	10 10	bare-entity-byte
+0x4B374D	54	0	0	0	0	0	0	0	0	11 10	bare-entity-byte
+0x4B3785	40	0	0	0	0	0	0	0	0	11 10	bare-entity-byte
+0x4B39A6	50	0	0	0	0	0	0	0	0	11 10	bare-entity-byte
+0x4DC619	32	0	0	0	0	0	0	0	0	10	bare-entity-byte
+0x4DCC13	34	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x4DCC86	46	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x50B247	56	0	1	0	0	0	0	0	0		lost-call
+0x527FD4	83	0	1	2	0	0	1	2	0	11 10 11 10	bare-entity-byte
+0x528F49	41	0	1	0	0	0	0	0	0	10	lost-call,bare-entity-byte
+0x52F5E5	54	1	0	0	0	0	0	0	0		lost-call
+0x52F700	54	1	0	0	0	0	0	0	0		lost-call
+0x5B31BD	25	0	1	0	0	0	0	0	0		lost-call
+0x642E23	32	1	0	0	0	0	0	0	0		lost-call
+0x642E60	78	1	0	0	0	0	0	0	0		lost-call
+0x70CADE	57	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x70CFBB	58	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x70D01F	33	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x70D042	54	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x70D178	47	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x70D1E9	34	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x70D20D	54	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x712F7A	55	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x74B87B	62	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x74C962	41	0	1	0	0	0	0	0	0	10	lost-call,bare-entity-byte
+0x781F44	54	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0x7B9EFB	52	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x7B9F6B	50	0	0	0	0	0	0	0	0	10 10	bare-entity-byte
+0x7D7573	64	1	0	0	0	0	0	0	0		lost-call
+0x7E3242	46	1	0	0	0	0	0	0	0		lost-call
+0x809512	40	0	0	0	0	0	0	0	0	11 10 10 10 10 10 10	bare-entity-byte
+0x80A9D5	83	0	1	2	0	0	1	2	0	11 11 10	bare-entity-byte
+0x80ADB5	32	0	0	0	0	0	0	0	0	11 10 10 10	bare-entity-byte
+0x86F6A3	23	0	0	1	0	0	0	0	0		lost-call
+0x87CE80	48	1	0	0	0	0	0	0	0		lost-call
+0x888247	36	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x888C70	37	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x8893F8	58	1	0	0	0	0	0	0	0		lost-call
+0x8895A8	58	1	0	0	0	0	0	0	0		lost-call
+0x88AF2D	40	0	0	0	0	0	0	0	0	10 10 10 10	bare-entity-byte
+0x88B03C	43	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x88B09C	42	0	0	1	0	0	0	1	0	10 10 10 10	bare-entity-byte
+0x88B1CB	39	0	0	1	0	0	0	0	0		lost-call
+0x88BB09	45	2	0	0	0	0	0	0	0		lost-call
+0x8A1715	36	1	0	0	0	0	0	0	0		lost-call
+0x8A175E	45	1	0	0	0	0	0	0	0		lost-call
+0x8A9356	66	0	1	0	0	0	0	0	0		lost-call
+0x8CDD76	53	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x8CDE56	54	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x8CE0EC	51	1	0	0	0	0	0	0	0		lost-call
+0x8E0323	42	0	0	0	0	0	0	0	0	12	bare-entity-byte
+0x8E12A1	46	0	1	1	0	0	1	0	0	11	lost-call,bare-entity-byte
+0x9050EB	52	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0x90F63C	35	1	0	0	0	0	0	0	0		lost-call
+0x90F947	41	1	0	0	0	0	0	0	0		lost-call
+0x959CF4	26	0	1	0	0	0	0	0	0		lost-call
+0x95A0D8	49	1	0	0	0	0	0	0	0		lost-call
+0xA2A7AE	43	1	0	0	0	0	0	0	0		lost-call
+0xA2A922	50	1	0	0	0	0	0	0	0		lost-call
+0xA2AC47	34	0	1	0	0	0	0	0	0		lost-call
+0xA497B7	49	1	0	0	0	0	0	0	0		lost-call
+0xA4994E	40	1	0	0	0	0	0	0	0		lost-call
+0xAA568D	40	1	0	0	0	0	0	0	0		lost-call
+0xAB7661	40	1	0	0	0	0	0	0	0		lost-call
+0xC395A5	40	1	0	0	0	0	0	0	0		lost-call
+0xD7058B	38	0	0	0	0	0	0	0	0	11 10	bare-entity-byte
+0xDCC579	37	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0xDCC607	24	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0xDCC693	53	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0xDD5954	47	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0xDD5985	41	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0xDD59E7	45	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0xDD5A90	35	0	1	0	0	0	1	0	0	11 10 10	bare-entity-byte
+0xDD5DEA	42	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0xDD5E38	43	0	0	0	0	0	0	0	0	12 10 10	bare-entity-byte
+0xDD5E65	42	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0xDD5F69	36	0	0	0	0	0	0	0	0	11 10 10	bare-entity-byte
+0xDD5F8F	35	0	0	0	0	0	0	0	0	11	bare-entity-byte
+0xDDE26D	52	0	0	0	0	0	0	0	0	10	bare-entity-byte
+0xDE6EE3	32	0	0	0	0	0	0	0	0	12	bare-entity-byte
+0xDE7038	36	0	0	0	0	0	0	0	0	10	bare-entity-byte
+0x17D3914	15	0	0	0	0	0	0	0	0	10	bare-entity-byte

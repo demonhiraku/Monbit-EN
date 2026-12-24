@@ -1,0 +1,11 @@
+# Records the gate may not pass yet. Shrink by translating; never delete to make it green.
+# S43: 63 rows removed that allowed NOTHING - no current record reports a problem there, so the
+# line was a latent exemption for a future regression. Only a live problem belongs here.
+# offset	reason
+0x8B9056	uncovered,untranslated,leftover-japanese (surfaced 2026-11-28)
+0x8B909D	uncovered,untranslated,leftover-japanese (surfaced 2026-11-28)
+0x61DEEA	uncovered (surfaced 2026-11-29; page-bounded walk found a message the corpus lacks)
+# KANA-DECODE-2 (s57b, 2026-12-12): the fixed kana table made strict_scan see 0x1E records holding ム/ヲ/ァ; 38 were
+# untranslated and were translated in the same pass (tr/draft_rec_s57b_kana.tsv via rec_fold). Two are not text:
+0x3EBF8C	not text: decodes to あゾホァリァ衡ずィ + bare line breaks, data visible since KANA-DECODE-2 (s57b)
+0x17D3914	not text: 15 B page past the script area, decodes to noise; visible since KANA-DECODE-2 (s57b)

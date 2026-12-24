@@ -1,0 +1,11 @@
+class	measured	count	status	evidence
+C1 record bodies	y	1	unlisted	5954 records in the walk, 5949 clean, 1 with a problem
+C2a marker-less JP	y	0	clean	status JP of 10853 enumerated
+C2b marker-less mixed	y	0	clean	PARTLY translated (a page or two still JP) - charged by NEITHER the gate nor pending
+C2c marker-less quarantine	y	40	unproven	engine/unproven head - do not write
+C2d pending-charged	y	152	note	152 byte-keyed rows charge the gate (a cut of the enum, not the total)
+C2e still-JP in image	y	40	unlisted	occurrences `untranslated_scan.py --allow-pending` lets through (the build gate)
+C3 UI tables	y	242	unlisted	excluded as DATA needs per-row verdict (plan P2)
+C7 outside-record kana	y	5153	untriaged	183947 outside-record kana segments; 5153 are hiragana-heavy prose
+C5 name tables (codes)	n		UNMEASURED	INV-ENCODING: needs the slot-writer BP (plan P3)
+C6 tile graphics	n		UNMEASURED	screens + tile diff vs pristine (plan P4)
