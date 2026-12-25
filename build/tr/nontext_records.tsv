@@ -1,0 +1,60 @@
+# Records the 0x1E scan found that are NOT text. tr_merge_all.py drops them from the base corpus, so
+# their bytes ship pristine, and it FAILS if any draft still gives one English. Add a row only with a
+# measured reason (what the bytes really are, and the evidence).
+# offset	src_bytes	reason
+0X17D3914	15	ADPCM sample data, not text: inside voice clip sector 10618 (LBA 14214, group 2, 46 sectors, 11.78 s - tr/voice_clips.tsv). The samples happen to contain 1E..1B 00. Our English over it was the audio crackle (s56: the EN/JP ADPCM RAM differ in exactly these 15 bytes, $9B65-$9B73; every other byte of all 380 clips is identical to JP). Gate: voice_pristine.
+# 2026-12-18 (NONTEXT-OVERWRITE-1): bytes as "before | these bytes | after". Gate: voice_pristine compares them with the JP disc.
+0X16A239	7	binary table, not text: bytes 00 02 0b 00 00 | 20 98 58 d0 bb 32 1b | 00 00 21 ff 58 d0 25 32 04 04 sit inside a run of small counts and $D0xx/$32xx words
+0XABEE38	7	second copy of the binary table at 0X16A239 (same 12 bytes before, same 12 after)
+0X6C831E	5	script code, not text: e0 b0 12 77 b3 00 | 21 1a 26 b0 38 | 00 e0 31 41 e0 1a - E0-prefixed script operations on both sides
+0X768AE6	8	script code, not text: ff e0 04 e0 23 00 41 00 | 28 e0 a3 4e b3 1a 1c 20 | 00 00 03 e0 1c 21 - the same E0 A3 4E B3 branch as 0X78D71A, in a numbered option list
+0X78D71A	10	script code, not text: same E0 A3 4E B3 branch and numbered option list as 0X768AE6 (41 12 25 e0 a3 4e b3 1a 1c 30)
+0X57CDFC	21	script code, not text: e0 23 00 63 00 | 6f e0 b0 22 1a 28 e0 b0 22 1b 28 e0 b0 22 1c 28 e0 b0 12 c8 b0 - repeated E0 B0 nn script operations
+0X8604A6	7	script code, not text: e0 6a b3 70 18 00 e0 0d 00 | b3 67 a4 1a 35 aa 20 | 00 e0 d0 e1 36 - E0-prefixed script operations on both sides
+0X8A31E5	12	compressed or graphics data, not text: no message marker, dense high bytes on both sides (e1 e0 e0 60 a0 d2 e6 00 | df c8 41 76 bb 18 40 8e 84 11 23 1b | 00 7f c5 a0 b7 5b)
+0X95EEA2	8	pointer table, not text: little-endian words $B39A $B39E $B3F3 $B3F7 $B44C $0000 | $B469 $B46D $B516 $B51A | $B600 $B604 $B67E $B682, rising
+0XA18278	7	binary data, not text: 86 6d db 58 02 00 00 | 27 14 db 30 6d 58 1a | 00 00 27 ff 87 c3 6d 58 - 00 00 27 starts each repeated record
+0XA18D95	7	second copy of the binary data at 0XA18278 (same bytes before and after)
+0XA28F25	12	binary table, not text: 5d 48 5e 1a 5f c8 5e c8 5e c8 5e 10 | 00 10 00 02 00 02 - a run of $5Exx/$5Fxx words
+0XCFC74D	9	compressed or graphics data, not text: f8 51 f3 a8 97 0e 09 00 | 81 c0 20 26 60 e0 1a 46 71 | 00 87 60 20 7f 08 04 f0
+0X20A6EF	9	compressed or graphics data, not text: ec 38 bf 19 e4 f9 bc 00 | b1 b5 56 a7 71 78 1c 1a 13 | 00 8c 43 20 f2 33 d8 41
+0X4A212B	26	compressed or graphics data, not text: no real word, dense high bytes, followed by the 6f 74 / 6f 7b filler runs of the packed graphics
+0XBFAA84	9	binary table, not text: 38 10 03 03 28 11 25 00 | 19 10 26 d0 1c 10 16 d0 1a | 00 06 e0 08 31 f8 ca 15 - pairs ending $D0
+0XCDB6D3	11	tile map data, not text: the 11-byte pattern 34/24/19 11 e0 e0 .. 11 c0 20 19 10 c0 repeats before and after it
+0X14ED98	12	compressed or graphics data, not text: followed directly by the repeating 6f 7b ff c2 1e 21 b0 filler
+0X3E3F0D	20	graphics data, not text: 4-bit pixel runs 55 55 55 52 55 42 11 41 44 44 44 ... then zeros
+0XCA3270	14	tile map data, not text: 16-bit tile words $511A $511B alternating, continuing as $5100 $5101 and $914F $9150
+0X8B9056	16	script code, not text: 18 1d 1c e0 29 19 | 1e 1c e0 29 1a 1d 1d e0 29 1b 1e 1d e0 b0 27 bf b6 - a run of "nn 1c/1d e0 29 xx" operations then a $B6BF target. untranslated_skip.tsv said do not write; a draft wrote it anyway
+0X8B909D	16	script code, not text: second copy of 0X8B9056 with target $B706
+0X2AE975	3	script operand, not text: e0 b0 a4 00 | b0 82 b0 | 1e - the target words in front of the message, which starts at the 1E at 0X2AE978
+0X610EB8	12	script code, not text: e1 b3 05 a4 19 b0 0f 00 e0 0c 00 | e0 a4 1a a0 16 47 b2 e0 b0 16 4b b2 | 00 0a e0 c4 (never written)
+0X898183	12	script code, not text: same operations as 0X610EB8 with other targets (never written)
+0X7A5D11	7	graphics data, not text: 60 20 cf df 20 f9 00 | 20 d0 1f 20 1a 18 4c | 00 6f 7b ff c2 1e 21 b0 filler (never written)
+0X8DDB38	7	second copy of the graphics data at 0X7A5D11 (never written)
+0X0A6E19	5	machine code, not text: 73 83 ce 80 3d 20 00 = TII $CE83,$3D80,$0020 (never written)
+0X0A6E20	5	machine code, not text: TII block copy, see 0XA6E19 (never written)
+0X0A6E27	5	machine code, not text: TII block copy, see 0XA6E19 (never written)
+0X1610EB	12	copy of the packed data at 0X14ED98, same bytes before and after (never written)
+0XAA3998	12	copy of 0X14ED98 (never written)
+0XAB5CEB	12	copy of 0X14ED98 (never written)
+0X7005ED	26	copy of the packed data at 0X4A212B (never written)
+0XCDB74A	11	copy of the tile map data at 0XCDB6D3 (never written)
+0XA12B8	3	data table bytes between 00s, not text (never written; s82)
+0XB2320	3	data table bytes between 00s, not text (never written; s82)
+0X2597D0	7	data table bytes between 00s, not text (never written; s82)
+0X467D08	10	data table bytes between 00s, not text (never written; s82)
+0XC0B0FD	3	data table bytes between 00s, not text (never written; s82)
+0XC190CE	3	data table bytes between 00s, not text (never written; s82)
+0XC1910F	3	data table bytes between 00s, not text (never written; s82)
+0XC1915C	3	data table bytes between 00s, not text (never written; s82)
+0XC191E2	3	data table bytes between 00s, not text (never written; s82)
+0XC19298	3	data table bytes between 00s, not text (never written; s82)
+0XC192F1	3	data table bytes between 00s, not text (never written; s82)
+0XC9EC03	7	data table bytes between 00s, not text (never written; s82)
+0XCD21D3	6	data table bytes between 00s, not text (never written; s82)
+0XD4F86F	3	data table bytes between 00s, not text (never written; s82)
+0XD4F911	3	data table bytes between 00s, not text (never written; s82)
+0X160EE64	2	6502 code that decodes as kana (never written; s82)
+0XB1259F	2	pointer $BB3F to the text right after it (never written; s82)
+0XC00823	8	script operands E0 B0 73 B3 5F B6 66 B9 before the voice-cast credit; the text starts at 0xC0082B (s83)
+0X8D84EA	4	the script pointer $B28E starts the sentence 4 B later, at 0x8D84EE; these bytes stay as they are (s83)

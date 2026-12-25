@@ -1,0 +1,574 @@
+offset	src_bytes	en
+# NAME-CANON-1 (s57): the banner fields ship ONE spelling per place (6 cells), so every dialogue row
+# that names it must spell it the same way. 27 rows, 12 names; the two multi-country rows are handled
+# positionally (Amerirand/Seaerland -> Yourland/Sealand; Youaland/Olialand -> Yourland/Orialand).
+# Generated from build/tr/name_canon.tsv (name_consistency.py --canon) after the cross-name exemption.
+0X3C6C91	41	Welcome to Arji.\nThis is the village of the\nKolbok tribe.
+0X489B92	54	Well, well, traveler.\nYou came to Yamp village.\nWe are Kokuru tribe.
+0X4F83D4	109	In Yourland, Karialand and\nSealand, evil kings fell\nlike\nmiracles.{1E}Someday evil armies will\nfall. I want a peaceful world\nsoon.
+0X50A6B8	230	Hey, @M. There's\nsomething I want you to\nhear. Actually, I...{1E}no, I am of the\nMonbit tribe, same as you.{1E}I am @Q, princess of\nthe Monbit tribe. Sorry for\nhiding it.{1E}Your father the Great\nPriest saved me; my grandma\nraised me, hidden in\nSealand.{1E}But I heard a rumor of one\nwho saved Yourland and\nKarialand, and thought it\nmight be you.
+0X51D11B	48	Waaah! Everyone turned to\nshadows! Brakeel did it!
+0X526C97	53	Dreadful... Only Lord Azes's\npower, heard of long ago,\nbreaks Brakeel's curse.
+0X527145	52	So you have the power to\nbeat Brakeel? Hurry, go\nhelp the townspeople!
+0X527609	48	Well, you came! Heard from\nshrine old man. Well done\nbeating Brakeel!
+0X5458BE	54	Take me to my\ngranddaughter\nin Tara Village.\nHero or not, I'm still old.
+0X7444B8	40	This is Yourland.\nTalia Village is\nof the Trop tribe.
+0X77157D	54	Go north along the land and\nthere's Selina village, they\nsay. Far south is Kaple.
+0X77B2F8	54	Welcome to Zelus village!\nWe're Poko, like Kaple folk.\nWe live in holes.
+0X7822E3	84	Ice blocks our way to Tara\nVillage in the north...\n{1E}\nWhere can we enter inland\nAmerirand?
+0X7D7538	123	Hey, hey, are you\nall right? It's me.\nIt's @Q.\n{1E}Please, wake up\nsoon.\n{1E}The village... Tara\nvillage is in trouble.\nPlease notice!\n{1E}@M woke to the\nvoice of @Q.
+0X7D75B5	20	You came.\nThis is Tara Village.
+0X7E9819	63	The hero's grandma's kin{1A} is\nin Tara village.{1A}It is on the\npeninsula{1A} past the NE\nforest.
+0X857F1C	35	Banir town was\nrestored, they say.\nIt must be lively.
+0X87CB16	56	Welcome to Banir town!\nTravelers, this town was\nburied underground.\nBelieve it?
+0X897681	184	You saved Beran village.\nAt least tell me your name...\n{1E}\nNo, I won't be rude.\nYour gaze tells me enough.\n{1E}\nYou travel with a hidden,\nfirm will. I won't ask.\n{1E}\nTake care. Past here,\nbeyond the mountains,\nevil power grows ever\nstronger.
+0X8977EF	76	In Linton town, get\nSpirit Water and put out\nthe evil flames.\n{1E}\nBring Beran villagers\nback to their senses.\n{1A}
+0X89784F	341	You saved me. A sane\nface at last!\n{1E}\nBeran villagers are all\ncharmed by the evil flame\nand have lost their minds.\n{1E}\nThat flame cannot be\nput out unless Spirit\nWater is poured on it.\n{1E}\nI hear Spirit Water is a\ntreasure known in Linton.\n{1E}\nEven if town is ruined,\nsomeone may have taken it\nand hidden it below...\n{1E}\nIf you have the courage\nto come this far...\nI beg you.\n{1E}\nIn Linton, get Spirit\nWater and put out the evil\nflame.\n{1E}\nBring Beran villagers\nback to their senses.\n{1A}
+0X897B16	47	They say Banir town has a\nskilled craftsman who\nmakes holy weapons.
+0X8A1715	118	They call Banir\n{1A}the town of @M\n{1A}now, right?\n{1E}\nTo have a town named\n{1A}after you, they must\n{1A}be amazing.{1A}\n{1E}\nMaybe they will save\n{1A}the world.{1A}\n{1A}I wonder what @M\n{1A}is like.
+0X8C5F57	93	Reims village's men are\nback; the women must be\nglad. Truly, that is good.{1E}Still, whoever saved the\nmen from Bing has great\ncourage.
+0X8C610C	226	Evil king Bing uses dark\nmagic\nto steal hearts.\n{1E}\nIf only we had the Aurora\nMirror...\n{1E}\nThat mirror lies near the\nnorth entrance of the cave\nwhere the spider fiend was.\n{1E}\nI hear Beran village's chief\nhas it.\n{1E}\nEvil Emperor Gheel casts an\nevill ward around his castle\nand tightens its guard.\n{1E}\nNo matter what you use,\nyou can't break in.
+0X8CE0C3	92	They say Banir's name\nbecame\n@M Town.\n{1E}\n@M Town...\nHmm, nice name...\nIt suggests a hero.
+0XC25D7F	47	Reims Village men are\nsmart. They didn't die like\nyou.
+0X31A2A6	176	Thank you.\nDid you get the Great\nPriest's sword?\n{1E}\nThe Great Priest's Sword\nwakes\nas a sword by a guardian\nstatue\n{1E}\non [15] continents.\n{1E}\nYourland's statue is\nthe light guardian.\nBefore it, receive heaven's\nlight in the Great Priest's\n{1E}\nsword.
+0X3762C3	100	Hey, remember our path\nunder\nYourland? It scared me so\nI quit. Will you go on? Take\n{1E}\ncare.
+0X3E4F59	56	Travelers, welcome to\nGolan. It's a border village.\nSealand lies north.
+0X3EE364	102	Sealand's water was so\nclean,\nbut now it's all dirty...{1E}Gheel and his legion seem to\nhave done it. They're so\nevil.
+0X4B3A30	47	Yes, we have one.\nEast side of Sealand.\nPlease be careful
+0X50AB3C	117	The Sealand statue\nguards water.\nDirty water becomes clean.{1E}The sea of death will shine\nblue.{1E}Now go out and see.\nBy @M's courage and\npower, this world now\nrevives.
+0X52717B	46	But be careful.\nBrakeel's black forest,\nI hear, is a maze, so
+0X565F2C	128	Hmm? A stranger.\nWith Gozamic, the monster in\nMaranze's west tower?\n{1E}\nIf not, bring the\nsacred-fire\nlamp as proof and show it.\n{1E}\nElse I can't let you into\nTara Village.
+0X5E6C7E	155	Welcome. To revive\nGreat Priest's sword\npower...\n{1E}Karialand statue guards\ngreen. Mother earth's\nblessing gives that\nsword power.\n{1E}Stand before statue,\nraise Great Priest's\nsword to heaven.
+0X7E976A	38	Well, you all came to\nMaranze village.\nYou must be cold.
+0X8A9746	98	Oh, a traveler. How got\nhere?\n{1E}\nBeran village is far west.\nBut...\n{1E}\nI don't know if it's safe.\nOur village is like this.
+0X90FE0A	304	Monbit royal, @Q, as\nexpected.{1E}They fought to the end for\npeace.\nWords fail me.{1E}Ausland is like this due to\nGheel.{1E}Our guardian statue was\nstolen.\nHearts are greatly\ndisturbed;{1E}all tremble in anxiety.{1E}Spider magic in a cave of\nthe northern mountains\nstole it.{1E}I want the statue back,\npeace on\nearh, and hope in hearts.
+0X233881	53	Evil troops now reach\nYourland.\nOnly you can help.
+0X2D153C	45	Hey, look! Thanks to you,\nYourland is at peace. Glad!
+0X2DC629	116	Darkness came when evil\nones\nstole our guardian statues.\n{1E}\nEro, who attacked\nYourland,\nis said to be the dark evil\nking.
+0X7B9BF4	46	Go east around Ausland\nto Utal village.\nThey live in a pumpkin\nhouse.
+0X7CADB4	129	This is Dale, our Tosk\ntribe's village.\n{1E}\nTara, southeast on the\npeninsula,\nis bigger. Maranze village's\nhero's\n{1E}\ngrandma's granddaughter\nlives there.
+0X7E14C8	109	How are Ausland's people\ndoing...?\n{1E}\nGheel's castle\nis in Ausland.\n{1E}\nAusland's people must\nbe suffering more\nthan us.
+0X7F0664	47	The village hero's grandma\nis doing well in\nTara Village, I believe.
+0X7F0985	42	Hero's grandma lives\nwith her girl in\nTara, I hear.
+0X7F0BE4	54	Far north:\nA traveler hut.\nTara is just south.
+0X85F5C6	81	In Amerirand's\nRolook town there's a\nlaundry shop, they say.\n{1E}\nWash dirty lost items;\nyou may find valuables.
+0X87CB7F	95	By the way, Sealand too\nhas mountain-ringed land\nlike the desert near town.\n{1E}\nRumor says it has a shrine\nor something tied to\nthe Monbit tribe.
+0X87CF56	81	Is Tremo, Ausland's\nsouthmost\nvillage, okay?\n{1E}\n'Cause they say Gheel's\ncastle\nlies just west, by the sea.
+0X8970C7	45	Ausland's stone statue\nshrine: beyond mountains,\nat forest lake.
+0X8B9784	86	Traveler, you came to\nReims,\nbut... the village...\n{1E}\nThe men went to fight at the\nevil castle and still haven't\nreturned.
+0X8C6062	80	Near evil king Bing's castle,\nReims village must suffer.\nAfter all, the men went to\nthe castle and never\n{1E}\nreturned...
+0X90F50C	205	Greetings. Glad you're safe.\nOh, Great Priest's sword?\n{1E}\nI see. Use the statue's\npower\nat this shrine.\n{1E}\nThe Ausland statue watches\npeople with love and warms\nhearts.\n{1E}\nIts love gives Great\nPriest's sword\nthe power of justice.
+0X233513	59	One of those [15] kings,\nElow, came at last to\nYourland with an army.
+0X756307	40	Oh You've come\nSelina's village We
+0X90F817	393	Your father, Great Priest,\nwas bold and brave. I'm\nsorry.\n{1E}\nAusland too, for Gheel's\nsake,\nis now as you see.\n{1E}\nOur guardian statue was\nstolen;\nhearts are in chaos.\nAll tremble in fear.\n{1E}\nA spider mage in a cave\nin the north range took it.\n{1E}\nIf only we had the statue...\nOh! Is that what you carry?\n{1E}\nOur guardian statue!\nNothing could make me\nhappier.\n{1E}\nAs expected, Lord @M.\nYou're as brave as your\nfather.\n{1E}\nNow, place the statue\nthere on the pedestal.\nPlease.
+0X90F9CB	396	As expected, Monbit tribe\nroyal:\n@Q.{1E}Monbit tribe fought to the\nend\nto guard peace. I'm at a\nloss...{1E}Ausland too, for Gheel's\nsake,\nis now as you see.{1E}Our guardian statue was\nstolen;\nhearts are in chaos.\nAll tremble in fear.{1E}A spider mage in a cave\nin the north range took it.{1E}If only we had the statue...\nOh! Is that what you carry?{1E}As expected, @Q.\nYou're braver than you\nlook.{1E}Now, place the statue\nthere on the pedestal.\nPlease.
+0X794C64	59	The east continent is\nAusland. Go south to a big\nbay, and on that isle... ahem
+0X5E6EB9	59	Please!{1B} Quick, put the\nstatue on that pedestal!{1B}{1B}\nThen green will return to\nthe land!{1B}
+# s57 (Claude): 0X5E6EB9 shipped "Beat Amerirand and Gheel" for a line about placing the statue on its
+# pedestal (JP お願いします…その台座に石像を…大地に緑も復活する) - retranslated, not just respelled.
+0X135D5A	47	These fools can't be\ntrusted.\nBaab...\nBeat Brakeel.
+0X37E1B9	157	Redda ruined Karialand.\nThe guardian statue was\nstolen,\nso Mt. Karia's eruption\n{1E}\ncould\nnot be stopped.\n{1E}\nEvil ones came to the\nvillage.\nMy family barely fled and\nhid.
+0X3901E9	40	You saved\nKarialand.\nThank you.
+0X3A0A75	108	Know Maguda, Redda's man?\nHe seems to have stolen it.\n{1E}\nGet the guardian statue\nback\nand enshrine it, or Karialand\nwill be a sea of lava.
+0X3A0C51	48	East is Riska village. South\nof there? Evil king Redda's\ncastle!
+0X3AD7AE	46	Toyjin village Kabaro,\nalso called\nSpa Village.
+0X3AD7DE	50	Alchemist Toby is Kabaro's\ntreasure. The whole village\nrespects him.
+0X3C6C2F	96	Traveler? Did you see\nKarialand's state? Awful,\nhuh. Evil Emperor Gheel's\nvassal, Evil King Redda,\n{1E}\ncame and made it so.
+0X3D233B	46	Welcome to Torpono.\nEast is Riska, home\nof burst mushrooms.
+0X3D2510	33	How is it?\nTorpono is a fine\ntown now, right?
+0X464C07	103	Kukuku, a brat like you\nchallenges Brakeel?\nInsulting.\n{1E}\nBoy, regret\nnow. Dead men can't.
+0X49C559	90	Water polluted.\nSealand guardian statue\nwas harmed.\n{1E}Guardian is water god.
+0X50AE04	387	Alas, Evil King Baab\ntook the water god's\nstatue, so the water\nis foul - a Sea of Death.\n{1E}\nWorse, the people of\nPorossa suffer at the\nhands of an evil one\nnamed Brakeel.\n{1E}\nYou cannot beat Baab\nwithout defeating\nBrakeel first. Lend\nus your strength.\n{1E}\nYou carry the Shadow\nWarrior's power - you\ncan break his magic.\nSave the townsfolk.\n{1E}\nIf you can, bring back\nthe guardian statue\nfrom Evil King Baab.\n{1E}\nSet it on the pedestal\nhere, and the sea will\nsurely run clean again.\n{1E}\nTo enter Porossa, pass\nthrough here. Please,\nI beg of you.
+0X51D1E9	46	No, no, no!\nWhat a mess I'm in.\nBrakeel beat me.
+0X51D419	53	That Brakeel guy\nturned on me once -\nboy, was I scared.\nSo now I laugh.
+0X51D4CC	196	Hi. I'm traveling too.\nGot shadowed here.\nBummer.\n{1E}\nBy the way, you heard?\nMonbit and the dragon\nresist Gheel, they say.\n{1E}\nTruly, both Yourland\nand Karialand are\nfinding peace again.\n{1E}\nExciting. Hope to\nmeet a Monbit on my\njourney. Ah, thrilling.
+0X526D91	211	We're too scared to go\nout. Oh, there was a\nSeidon child in the pond.\n{1E}\nIt fled the dirty sea up\n{1E}\nthe river. We built a\npond for it.\n{1E}\nDid that\nBrakeel hurt it? I'm so\nworried.
+0X5E6EF6	117	Oh no! What now?\nKarialand's guardian statue\nwas\nstolen by a dread lava\nfiend.{1E}Trees died, lava burst\nforth,\nand the continent was\nruined.
+0X78D847	51	What nice weather! You made\nit to Kaple! Welcome to our\nPoko village!{1B}
+0X78D87C	52	Brr! In this cold you made it\nto Kaple! Welcome to our\nPoko village!{1B}
+0X7F0DF9	46	killed\nevil Gozamic\nyou\nkilled\nevil Gozamic
+0X817903	41	Rolook was revived.{1A}The\nstone statue is{1A} a true\nblessing.
+0X85F54C	38	Gasta village turned\nmonsters into pigs!
+0X8A151E	17	Welcome to Gasta Village
+0X8A1531	38	Amazing! To Gasta village.\nSafe trip.
+0X8A92D7	193	Oh my! Did you turn into\npigs?\n{1E}\nI thought one\nbottle\nwasn't enough. My bad.\n{1E}\nI'll\nfix it. Stay put.\n{1E}\nQuickly!\nUse this. Kanoji sprinkled\nmedicine on @[10].
+0X8A946A	78	I'm Kanoji, but...\nSorry, I'm researching now.\nI'm very busy.\n{1E}\nI can't talk.\nSorry, leave.
+0XA4981A	219	Evil king Redda is gone.\nPeople have hope and\nvitality for tomorrow.\nSurely it will come. Thank{1E}you very much. I returned\nto the village at once to{1E}reassure everyone. I'll go a\nstep further. When you come\nto Kabaro village, please\ncome to my house. Even{1E}though Redda is gone, the\nevil one still prowls.\n@M, everyone, please\nbe careful.
+0XB28D1D	229	Evil King Bing's magic made\nus fools. You beat him!\nWe're awake.{1E}We must return to the\nvillage\nand reassure women and\nchildren.{1E}Luckily, this room's evil\naura\nhas vanished.{1E}Come, return to Reims\nvillage with us.{1E}The village men used\nDanda's ring.
+0XD14DAD	361	As the god who keeps\nwatch over peace, so\nthat evil emperor Gheel\nshows himself no more.\n{1E}\nI will seal this great\nvolcano of Karialand.\n{1E}\nReturn to the surface,\nand tell the world\nthat peace has come.\n{1E}\nHurry to them!\nAnd keep helping them,\nwork for an endless\npeace, and watch over\nthem all.\n{1E}\nTo keep protecting\nthis irreplaceable\npeaceful world is the\nMonbit tribe's duty.\n{1E}\nTake the Holy Dragon\n@D's hand. Trust each\nother, love the people,\nguard peace with\nwisdom and courage.\n{1E}\nNow go. Before long\nthis volcano is\nsealed.
+0XD3FF36	271	Great Priest @M,\nPrincess @Q, and\nHoly Dragon @D.\n{1E}\nYou must not fall\nhere, of all places.\n{1E}\nDefeat the evil emperor\nGheel, and free the\nworld from evil's rule.\n{1E}\nNow go again to the\ngreat volcano of\nKarialand, and\nchallenge Gheel.\n{1E}\nDestroy Gheel, build\neternal peace in this\nworld, and keep it\nforever.\n{1E}\nGo! With Monbit's power\nand your great friend\nthe dragon, defeat\nGheel!
+0XD40148	163	Well, you came. Great\nPriest @M, Princess\n@Q and Holy Dragon\n@D.{1E}Evil Emperor Gheel is\nat Karialand's great\nvolcano, gathering\nevil power.{1E}So the fight is\nhard indeed.{1E}Shall I record your\nbattles so far, just in\ncase?
+0XD405DF	45	Now, go with my will\nto Karialand's Great\nVolcano.
+0X283862	46	Take the far north\nundersea\ntunnel to Karialand.
+0X2877C6	54	West is Kabachi Village.\nA fortune-teller lives\nthere,\nfamed for accuracy.
+0X28E3A0	44	Go far west to Kabachi\nVillage. A fortune teller\nlives there.
+0X299BF9	33	Oh! Traveler, welcome to\nKabachi Village.
+0X2A138F	58	Been far north? Lotus Pond\nforest\nis there; beyond is\nKarialand's gate.
+0X2AC449	45	To reach Karialand,\ngo through the\nunderground path\nto the north.
+0X2AE711	115	Could Kabachi's seer find the\nrampaging pawn fortress?\nEven so,\nwho can beat Ero?\n{1E}\nNo Monbit tribe left now.
+0X37E142	117	Bimaal in the cave ahead\nleft Mokkoro villagers\nspeechless.\n{1E}\nBimaal is Evil Emperor\nGheel's minion, Redda's\narmy, and uses dark magic.
+0X37E6C9	58	If we could enshrine\nKarialand's\nguardian statue here, the\nlava\n{1E}\nflow would stop.
+0X3886F5	34	We're the Talb tribe.\nWelcome to Riska,\ntraveler.
+0X388719	52	Oh! Oh, Great Priest!\nThank you so much.\nKarialand is saved!
+0X390034	52	Long ago, Karialand's hero\nused\nthe Megaro\nShield vs flames.
+0X3901B2	53	The one who saved Karialand\nwas a brave, strong,\nlong-eared traveling boy.
+0X39AD3A	104	Young one. Welcome to Sania\nvillage. Northwest is Golan\nvillage, but endlessly far.{1E}First head east to Riska. An\nold man's advice, so heed it.\nHeh heh.
+0X3A094A	100	I've heard of an alchemist\nnamed Toby who can make\npowder that hardens lava.\n{1E}\nI think that person is in\nKabaro village...
+0X3ADBBC	85	To enter the west cave, you\nneed a rope. You can't cross\n{1E}\nthat valley without one. I'm\nsure Mokkoro's elder had a\nvine rope.
+0X3B4AA9	50	Evil King Redda will burn\nKarialand's people alive,\nI say...
+0X3C7791	34	Mokkoro village is\nto the northeast.\nBut the evil ones...
+0X3D2475	52	If you hadn't come, this\ntown, no, Karialand, would\nhave... Thank you.
+0X3DA848	50	North of this Karialand\ncontinent\nis pure-water Sealand, they\nsay.
+0X3DAB73	62	Uhon, been to Kabaro?\nIt's famed for hot springs,\nthey say.\nUhon, ah, hot springs...
+0X41F27C	57	To save Mokkoro villagers,\nI need Monbit tribe\nmedicine. I hear it's in the\nruins...
+0X41F321	35	Please,\nsave the Mokkoro\nvillagers!
+0X41F36B	53	I'll go to Mokkoro,\npray med is found,\nand wait for you.
+0X4329E6	35	I am Toby, alchemist of\nKabaro village.
+0X432A0B	52	As you saw, Karialand is\nvolcanoes and lava, a\nterrible state.
+0X432BCA	52	And we must defeat Evil King\nRedda and save Karialand...\nNow, let us go together.
+0X75C15F	101	Long ago I heard from one\nwho crossed the sea.\nKnow Karialand?\n{1E}\nThey say a small land near\nthat continent has a fair\nprincess.
+0X75C254	52	If you go east along the\ncoast,\nthere is Zelus Village...\nI am sure I heard that.
+0X782151	55	Hey, hey! At Rolook town\na circus has come, they\nsay? I want to go see it too!
+0X782339	83	In Amerirand's western\ninlet lies Trek village.\n{1E}\nThere lives a master named\nDaokan who has mastered Ice\nBomba, they say!
+0X78D8E6	57	There was no iceberg\nbefore! So we could go\nshopping to Rolook town in\nthe north.
+0X79389B	46	A country with a small\ncastle is near Karialand.\nEver been there?
+0X7939A6	54	In Trek, Daokan works hard\nto smash the iceberg\nand open a road somehow.
+0X7A7833	39	Sail east across the sea\nto reach the continent\nof Karialand.
+0X7B91CB	37	Welcome to Ulba village.\nThis village has a\ntelescope.
+0X7B9E5C	104	Near Karialand is a land\nwith a small castle.\nIts princess, of all things...\n{1E}\nAn evil one's curse turned\nher\ninto a black cat.\nThe king is grief-stricken.
+0X80E65C	66	They say Rolook town\nwas rebuilt!\n{1E}\nMaybe the racetrack\nruns as before...\nIt must be lively.
+0X80EB3F	50	Rolook town\nwas saved, I hear.\n{1E}\nI'm so glad!\nMaybe I'll visit once.
+0X80EB73	110	Rolook was past the{1A}\nsouthwest\nmountains.\n{1E}\nThe evil seal\nfroze the{1A} town solid.\n{1E}\nI\n{1E}\nworry for the{1A} people there.
+0X84529E	170	Oga village is like this now.\nIt can never be rebuilt.{1E}At least if relics or\nusable things remain,\nI walk about picking them\nup.{1E}You may take any\nusable things too.\nGo and search.{1E}Better than being\nforgotten,\nthat would honor the dead.\nRight, you?
+0X857C1C	142	How long will Norton\nvillage stay like this?\n{1E}\nNorth Oga village and\neast Linton town\nare both wiped out.\n{1E}\nThe evil horde runs wild\nthese days.\n{1E}\nWill we Kokko folk\nalso perish?
+0X85F574	80	East Linton town\nwas wiped out, they say.\n{1E}\nHow sad...\nWas Gasta village, south\nof Linton, all right...?
+0X888FF8	32	Gasta village has many pigs,\nthey say.
+0X88901A	71	West of the shrine is Reims\nvillage, they say.{1E}The men went off to fight,\nso it is mostly women.\nHow sad.
+0X88911B	49	Reims village is relieved\ntoo.\nRumor says evil king Bing\nwas defeated.
+0X88914E	110	Gheel has evil king Bing as\nhelp, but...\nMaybe Bing lives in the\ncastle\n{1E}\nby Reims village.\n{1E}\nThey say the evil king hides\nan Oos mark.
+0X8971A4	45	In Gasta, they turned\na monster into a pig.\nWhat a funny thing!
+0X8AACDA	38	Yeah! Great.\nKanoji's drug made\nthe monsters pigs!
+0X8AAD02	48	Pharmacist Kanoji...\nCan he make a drug\nthat beats monsters?
+0X8BA24B	34	Lake island south\nof the shrine has\nTark Village.
+0X8C61F0	51	What?! Crossed the lake?\nWelcome to Tark. Rare\noutsider.
+0X8C65BF	44	Welcome.\nThis is Tark village.\nWe are called the Kokko\ntribe.
+0X8DFAA0	197	You saw it too, right?\nFrom Ulba, you viewed the\nwest sea by telescope?\n{1E}\nThey say sages and\nservants\nlive on the floating\ncontinent\n{1E}\nin the sky.\n{1E}\nBut I worry: the continent's\npeace bell has not rung\nfor a long time.\n{1E}\nEvil reaching even the\nfloating continent...\nI can't believe it.
+0XA5A480	49	Beaten by you, Brakeel?\nHow pitiful...\nEven Ero and Redda too.
+0XB28885	157	Ha... ehh...\nSince I heard Lady Bing's\nvoice, my heart has pounded\n{1E}\nnonstop. My fiancee in the\nvillage flew off beyond the\nmist. And Reims village too...\n{1E}\nAs Lady Bing's warrior,\nI will devote this body.\nAh, my lord Lady Bing...
+0XD40536	55	Now evil emperor Gheel\nhides in Karialand's great\nvolcano, storing his evil\npower.
+0X610930	51	I see! So you\nmet Kikuji.\nGood that he's safe...
+0X7316D5	47	I am one called Kikuji.\n{1A}By Banger's curse\n{1A}I was sealed away.
+0X74B87B	62	I saw the evil one take\n{1A}[11] men to the [13] houses\n{1A}lined up on the north coast\n{1A}of Sealand.
+0X7B9EC6	105	I saw evil ones head\nto [13] Houses in\nnorthwest Sealand.{1E}They had [11] man who\nlooked like Kikuji.\nSomeone must help...
+0X816195	34	They say the ice seal in\nRolook town has melted.
+0X2876D3	34	North Karialand has a big\nvolcano.
+0X2BE73D	12	Doyle Village.
+0X3D256F	32	East past the statue shrine\nlies Riska village.
+0X8A184F	16	My father Kanoji
+0X5C284D	18	Now on to Ausland...
+0X8CD282	29	The heir of legendary Basti\nin Tremo village
+0X84511A	33	Oga Village\n{1A}can no longer\n{1A}be rebuilt at all.
+# s57 KANA-DECODE-1 + NAME-PRESENCE (Claude): Karialand/Kanoji/Kikuji/Brakeel (table.py read 0x7D-0x80 one
+# slot off), every spelling name_presence_audit found, and 8 rows retranslated from the JP (broken or wrong-place).
+0X610965	52	Anyway, Kikuji has a good\neye. After all, you beat\nShiramic!{1B}
+0XD3FD4B	36	Evil Emperor Gheel, at\nKarialand's great volcano,
+# 0X610965 shipped "Beat the Great Priest and take the dragon egg." for "Kikuji has a good eye; you beat
+# Shiramic" - retranslated. 0XD3FD4B dropped Karialand ("Gheel at Great"). 0X77157D re-laid (fitter cut "is").
+0X12E755	97	Karia seal: symbol of\nKarialand. God of green\nearth. Great Priest uses it:\nBaby Dragon becomes Child\nDragon.
+0X12E7B7	97	Shea seal: symbol of\nSealand. God of pure water.\nGreat Priest uses it: Child\nDragon becomes\nSea Dragon.
+0X12E6F1	99	Yua seal: symbol of\nYourland. God of heaven's\nlight. Use it at the altar:\nthe dragon egg cracks and\nits form appears.
+0X8A1631	44	The pigs here are what's\nleft of evil monsters.\nServes them right!{1B}
+0X4DBF8E	33	They say far east on the\ncoast is Tomus village.[1B]
+0X768D33	51	Ah-choo! Sorry.\nWe're the Tosk tribe.\nWe live in big rock homes.
+0X768CF8	57	Hello. This is Trek Village.\nWe are the Tosk tribe.\nWe live in big rock houses.
+0X7CAC11	29	This is our Tosk tribe\nvillage,\n{1A}called Dale.
+0X133858	56	@[10](sealed pot)\nEvil pot; Rolook's folk\nare cursed and sealed in
+0X135A58	20	Brakeel took a\ncombat stance [1B]
+0X135AAF	38	Gozamic took\ncombat stance.[1B]\nGozamic strikes first.
+0X4F813C	222	You heard while traveling,\nright?\nThis sea is all polluted now,\nturned into a sea of death...{1E}We're a fisher village.\nWe've never been this\nstuck.{1E}Seems it's King Baab's\ndoing...{1E}We've no power to stop Baab,\nnor can we take back the\nguardian\nstatue. We just can't...{1E}If the sea stays dirty,\nTomus will starve.\nWhat to do...
+0X61DEEA	84	Did you think I eat people?\n{1A}That is just rumor.\n{1E}\nMuo, muooon!\n{1A}I know you.\n{1A}You saved my child, right?
+0X67F00B	365	A sea curse turned my\nprincess to a cat.{1E}Gather [14] purple pearls\non a magic circle.{1E}But which island\nhides them? No one knows.{1E}Who'd cross the sea\nand seek the pearls?{1E}Heard the pearl rumor?\nIf you get [14]...{1E}With [14] gathered,\nthe princess is human.{1E}Please: if you get [14]\npearls, give them to me.\nI'll give the castle\ntreasure!
+0X12ECE4	56	Aus seal, set in\nMonbit ring: love's power\nraising people, full\nof purple glow.
+0X12A42F	35	Music Room.\nChange data?
+0X12E9E0	55	\nGreat Priest uses Aus's\nmark: Fire Dragon grows\nto great Sky Dragon
+0X12EC80	99	By Ameri's mark @D is\nFire Dragon.\n@D can breathe fire.\n@D's wounds healed.\n@D feels power.
+0X12ED45	113	Now Aus's seal makes\n@D evolve into\na Sky Dragon.[1B]\n@D grew wings.[1B]{1E}It can carry @M and\n@Q flying.[1B]\n@D healed; strength\nsurge through @D.
+0X1337F6	33	@[10](glass)\nA glass trinket\ndressed as a gem
+0X133995	27	@[10] (Umbrella)\nOld and holey
+0X136784	19	Demunga\nreadies![1B]
+0X136798	21	Mega Demunga\ntook a stance[1B]
+0X15A6E7	16	@[10] fired a {1A}bowgun[1B]
+0X16D1BC	16	@[10] fired a {1A}bowgun[1B]
+0X17EA1A	16	@[10] fired a {1A}bowgun[1B]
+0X18ED54	16	@[10] fired a {1A}bowgun[1B]
+0X1A4625	16	@[10] fired a {1A}bowgun[1B]
+0X1B2B76	16	@[10] fired a {1A}bowgun[1B]
+0X1C8901	16	@[10] fired a {1A}bowgun[1B]
+0X1DBAE1	16	@[10] fired a {1A}bowgun[1B]
+0X1ED797	16	@[10] fired a {1A}bowgun[1B]
+0X1FC612	16	@[10] fired a {1A}bowgun[1B]
+0X20E662	16	@[10] fired a {1A}bowgun[1B]
+0X22439F	16	@[10] fired a {1A}bowgun[1B]
+0X23788E	16	@[10] fired a {1A}bowgun[1B]
+0X262FBB	55	I see... What a pity.\nSo I'll rot here too...\nI wanted to see my wife\nonce more.
+0X2BE7B0	12	Moo moo
+0X332FD8	16	@[10] fired a {1A}bowgun[1B]
+0X346AC5	16	@[10] fired a {1A}bowgun[1B]
+0X35C370	16	@[10] fired a {1A}bowgun[1B]
+0X388910	40	Fine, fine. A child\ndid it. I was\nchildish too.
+0X39006A	161	Redda favors fire.\nPlain shields fail.\n{1E}\nLong ago a hero's\nMegaro Shield is\n{1E}\nhid in a north cave.
+0X3E535C	45	Buhihi. What? That's...\nLizard or frog?\nBringing odd things, eh?
+0X3F0224	16	@[10] fired a {1A}bowgun[1B]
+0X420D4E	16	@[10] fired a {1A}bowgun[1B]
+0X435A67	16	@[10] fired a {1A}bowgun[1B]
+0X448701	16	@[10] fired a {1A}bowgun[1B]
+0X45B708	16	@[10] fired a {1A}bowgun[1B]
+0X469568	16	@[10] fired a {1A}bowgun[1B]
+0X4AE3E8	51	It drew something in...\nIt was an empty can![1B]\n@[10]{1A}tossed the can
+0X4DC963	43	I am Amy the bunny girl\n{1A}Someday\n{1A}I will be the best dancer.
+0X4EACAC	16	@[10] fired a {1A}bowgun[1B]
+0X548E42	16	@[10] fired a {1A}bowgun[1B]
+0X55C044	16	@[10] fired a {1A}bowgun[1B]
+0X580B8C	16	@[10] fired a {1A}bowgun[1B]
+0X59169C	16	@[10] fired a {1A}bowgun[1B]
+0X5A8A52	16	@[10] fired a {1A}bowgun[1B]
+0X5B4F57	16	@[10] fired a {1A}bowgun[1B]
+0X5DA4BB	16	@[10] fired a {1A}bowgun[1B]
+0X60018B	16	@[10] fired a {1A}bowgun[1B]
+0X63BDA9	16	@[10] fired a {1A}bowgun[1B]
+0X648DB7	16	@[10] fired a {1A}bowgun[1B]
+0X693336	16	@[10] fired a {1A}bowgun[1B]
+0X6A8C27	16	@[10] fired a {1A}bowgun[1B]
+0X6B682D	16	@[10] fired a {1A}bowgun[1B]
+0X768D68	53	Daokan toiled to\nsmash the iceberg.\nIce melted like a lie.
+0X768D9F	61	Daokan in that house\nis great, working hard\nto smash the iceberg\nand open the inland road.
+0X770E26	218	Ah, I'm Daokan...\nI tried to break ice\nand make a road.\n{1E}\nBut the ice is thick,\nmy hands freeze, so I gave\nup.\n{1E}\nJust east of the village,\ndeep in the bay,\nis ice I thinned by breaking\nit. Oh my.\n{1E}\nNo more is possible now.\nUnless I use Ice Bomb, but\nI can't get one.
+0X77B467	18	Zuzu{1A}zumooh{1A}Zururu{1A}bumoo
+0X77B47B	25	Moo{1A}momomo{1A}moocktion\n{1A}Zuruu{1A}zubibi
+0X7E9792	41	We Nos tribe live in\nclay igloos.\nEhehe, cute, huh?
+0X7FC712	12	Moo...\nMomoo!
+0X85F6A2	79	A man named Kayabashi\nin Linton town stayed\nin a basement and survived.\n{1E}\nMaybe I should build\na basement too... hmm.
+0X86F4EE	42	Hi, I am Kayabashi. You\ncame again? How are\nthings outside?
+0X86F5AC	270	I don't think you're evil.\nPlease don't scare me.{1E}I am called Kayabashi.{1E}As you see, Linton town\nwas beaten by an evil army.\nI'm the only one left.{1E}I can't believe I've come\nthis far. You have courage.\nWell then... Take this @[11].{1E}It is passed down as a\nvillage treasure.\nEven if I have it,{1E}the evil ones\nseem to have come to steal\nthis...{1E}I don't even know why.{1E}Come on, @[11],\nyou can take it with you.
+0X87CDB8	56	This town's song is nice.\n{1A}It's the Hero's song.\n{1A}Hanakashi composed it.
+0X87CDF2	54	The town composer\nHanakashi is desperately\nmaking a town song to cheer\neveryone up.
+0X88929D	47	How is it? This town song\ncomposed by Hanakashi\npraises @M.
+0X889434	32	I am Hanakashi the\ncomposer. I am busy now.
+0X8ACF91	16	@[10] fired a {1A}bowgun[1B]
+0X8C65B8	6	Moo!
+0X8EE18B	100	We descend from Baschi,\nfamed bowmaker of old.\nI'm his brother, Nakka.\n{1E}\nSomeday, as his kin,\nwe want to make an\nevilbreaking arrowhead.
+0X8EE1F1	126	We are of the blood of\nBaschi,\nthe famed bowmaker of old.\n{1E}\nI am his brother, Nakka.\nOur sister Ena loves\nanimals.\n{1E}\nShe often sang to them.\nIt was a strange song.
+0X8EE271	186	We are of the blood of\nBaschi,\nthe famed bowmaker of old.{1E}I am his brother, Nakka.\nWe have a sister, but she\nnow lives in Tremo village.{1E}We could never make\nanything rivaling Baschi's\nevil-banishing arrowhead.{1E}That arrowhead is sealed\nin the eastern cave,\nbut we cannot open it.
+0X93FD3D	16	@[10] fired a {1A}bowgun[1B]
+0X9712A8	16	@[10] fired a {1A}bowgun[1B]
+0X984375	16	@[10] fired a {1A}bowgun[1B]
+0X996A6C	16	@[10] fired a {1A}bowgun[1B]
+0X9A8FCC	16	@[10] fired a {1A}bowgun[1B]
+0X9BAD1C	16	@[10] fired a {1A}bowgun[1B]
+0X9CB449	16	@[10] fired a {1A}bowgun[1B]
+0X9DF34E	16	@[10] fired a {1A}bowgun[1B]
+0X9F7285	16	@[10] fired a {1A}bowgun[1B]
+0XA09888	16	@[10] fired a {1A}bowgun[1B]
+0XA1AE20	16	@[10] fired a {1A}bowgun[1B]
+0XA3B0BD	16	@[10] fired a {1A}bowgun[1B]
+0XA49978	212	Wahaha! We meet again!\nOr did you forget me?\nWhat? Scared, are you?{1E}With your dragon in\nname only, you still\nmean to beat Gheel?{1E}Got any stronger?\nLet's see what Monbit's\nGreat Priest is made of!{1E}I can't fight the\nweak. Let me fill up\nyour strength!\nDetaska.
+0XA49AE1	16	So sad.\nDetaska.
+0XA53E2F	16	@[10] fired a {1A}bowgun[1B]
+0XA5FCFF	16	@[10] fired a {1A}bowgun[1B]
+0XA76565	16	@[10] fired a {1A}bowgun[1B]
+0XA87700	16	@[10] fired a {1A}bowgun[1B]
+0XA9A9E4	16	@[10] fired a {1A}bowgun[1B]
+0XAAFAEC	16	@[10] fired a {1A}bowgun[1B]
+0XAC1DBB	16	@[10] fired a {1A}bowgun[1B]
+0XAD2FC3	16	@[10] fired a {1A}bowgun[1B]
+0XAE5DAF	16	@[10] fired a {1A}bowgun[1B]
+0XAF94F8	16	@[10] fired a {1A}bowgun[1B]
+0XB0A893	16	@[10] fired a {1A}bowgun[1B]
+0XB17065	16	@[10] fired a {1A}bowgun[1B]
+0XB2C9B0	16	@[10] fired a {1A}bowgun[1B]
+0XB3D003	16	@[10] fired a {1A}bowgun[1B]
+0XB4E2C6	16	@[10] fired a {1A}bowgun[1B]
+0XB631FA	16	@[10] fired a {1A}bowgun[1B]
+0XB7215C	16	@[10] fired a {1A}bowgun[1B]
+0XB85F84	16	@[10] fired a {1A}bowgun[1B]
+0XC00E02	42	Cooperation\nMatsumoto Tsuneo\n(Caramel Mama)
+0XC2ED02	16	@[10] fired a {1A}bowgun[1B]
+0XC39607	94	Can you defeat Gheel?\nLet me test you.\n{1E}\nWeaklings are useless.\nI will restore your\nstamina. Detaska.
+0XC39812	16	So sad.\nDetaska.
+0XC3987F	93	Yo! I can talk, moo.\nWhy do you think, moo?\nIt's a total secret, moo,{1E}but I licked evolution\nmoss, moo.\nSurprised, moo?
+0XC398F7	76	Keep me secret, moo!\nSearch rocks behind, moo!\n{1E}\nI licked it, moo,\nso just a bit left, moo.
+0XC39945	47	I see, fine then, moo.\nThat I can talk, moo,\nis a total secret, moo!
+0XC43BD3	16	@[10] fired a {1A}bowgun[1B]
+0XC656ED	16	@[10] fired a {1A}bowgun[1B]
+0XC77535	16	@[10] fired a {1A}bowgun[1B]
+0XD1989A	16	@[10] fired a {1A}bowgun[1B]
+0XD8D909	16	@[10] fired a {1A}bowgun[1B]
+0XD9C884	16	@[10] fired a {1A}bowgun[1B]
+0XDBDE83	16	@[10] fired a {1A}bowgun[1B]
+0XDD5EFB	23	Being naked IS cold.\nSniff.
+0XDE6B88	122	Thank you for waiting!\nPart [11] is a dance\nby our cuties!{1E}A word to our guests:\nplease don't touch\nthe dancers!{1E}And now...\nlet the show begin!
+0XC398DE	23	You want evolution moss\ntoo, moo?
+0X5A5544	20	Gigi! Sheeba's\npower...
+0X136FB3	38	Ha! Demunga!\nGreat job! Gheel will\nbe thrilled!
+0X12ED1D	39	Purple light shot\nfrom Aus's mark,\nwrapping @D.[1B]
+0X135AD6	18	Sheeba took a\nstance.[1B]
+0X1367ED	21	Banger\n{1A}took a stance[1B]
+0X136DA5	11	Beat Demunga[1B]
+0X136DB1	13	Beat Mega Demunga[1B]
+0X136E08	11	Beat Banger[1B]
+0X88930C	175	Hanakashi, the\ncomposer, busy.{1E}I must write a town\ntune to lift spirits.{1E}If free, bring one who\nstirs my spirit.{1E}Like the High Priest who\nsaved the town.
+0X135C16	55	Fools! You dare\nchallenge us!?{1E}Heh heh...\nHeh heh heh heh...\nHahahahaha...
+0X135DDA	113	Th-this is absurd...\nI, the evil king\nof evil kings...{1E}Lord Gheel...\nBuul has...\nfailed you...{1E}Gah... gahaaa!\nBeat Evil King Buul.
+0X136D1F	51	Gumo! Gumoooh!\nTh-this can't...\nGumomo... no way...\nBeat Kumo Mado
+0X1BEDA3	19	It's meee!\nOnada here!
+0X262E27	7	Mmooo!
+0X28F3CF	46	Oh, Lord @M.\nWhat a shame.\nBy my magic, be revived.
+0X8989D5	46	Oh, Lord @M.\nWhat a shame.\nBy my magic, be revived.
+0X7E3242	46	Oh, Lord @M.\nWhat a shame.\nBy my magic, be revived.
+0X33158C	27	Fool! You're prey\nfor my acid!
+0X388785	164	And the dragon lives!\nAll who despaired\nwill take heart.{1E}Redda hides the Karia\nmark that evolves\nthe dragon.{1E}Great Priest of Monbit,\nraise a fine dragon\nand defeat Gheel!
+0X38887E	47	Hey, hey! Stop that!\nThis is a burst\nmushroom field!
+0X3902F7	43	Here we drove off\nthe monsters with\nburst mushrooms.
+0X3E538B	55	Bukiii! What's that?\nCheeky little horns!\nCome on, fight me!
+0X3ED086	132	Ehehe... just between us,\nNana across the valley\nis super cute.{1E}But don't go see her.\nTrust me.{1E}Even a cool guy like me\ngot dumped. You've got\nno chance at all!
+0X52FB54	45	Kyaaa! Wh-what is it?\nHelp me, @M!\nHelp... me...
+0X5B3184	113	Kupii! @[10],\ngood to see you!{1E}As you see,\nI'm doing fine!{1E}Travel well,\n@[10]!{1E}I'm praying\nfor peace.
+0X5C2285	220	It's me! Me!\nRock the stone man!{1E}On my travels I ate\ntasty moss and mud\nall the way.{1E}I grew this huge, and\nnow, as you see,\nI'm a rock man!{1E}So these days even\nwalking is hard!\nHaha... ha... ow!{1E}Ow, it hurts...\nLaughing shakes me.{1E}Truth is, I got\nsomething stuck\nin my foot.
+0X6FAD7E	46	Tch! And I could've\nmade your dragon\nstronger...
+0X77166E	30	Walled in by ice...\nI'm so scared.
+0X77B269	45	Achoo!\nIt's warm now, but\nmy cold won't go! Choo!
+0X77B298	94	Achoo!\nDid I catch a cold?\nAh... ah... CHOO!{1E}Why's it so cold?\nThere was no ice\nmountain before!
+0X7E26F1	33	Aw, come on!\nDon't be so mean!
+0X7E2932	147	Ehehehe!\nYou saved me!{1E}Oops! The reward\nwas Dora fruit, right?{1E}Sorry! I got\nthat wrong.{1E}What I actually\nhave is @[11].{1E}Forgive me, okay?\nHere, take @[11].
+0X7E97BD	38	Our Nos homes are\nigloos. Ehehe,\ncute, huh?
+0X7FC4D5	201	You're so strong, sis!\nAnd so pretty, too...\nHey, kiss my cheek!\nPrincess @Q kissed\nthe boy's cheek.{1E}Yay! Yay! Yay!\nI did it!\nSis kissed me!{1E}I'm never washing\nthis cheek again!\nBecause...{1E}it's a charm so I\ncan grow up brave!
+0X7FC702	14	Nmoo!\nNmoo!
+0X80A0E0	6	Yooo!
+0X80E7E7	94	Every night I have\nscary dreams!{1E}A tapir ghost\ncomes and eats us!{1E}Waaah! I'm\nscared to sleep!
+0X88F873	34	I hate Emperor Gheel!\nI really do!
+0X8CD843	43	It's Onada!\nWhat luck!\nYou look well!
+0XA5A448	54	Gufufu, I waited.\nGreat Priest's heir?\nYou're just a brat!
+0XB1279B	24	And Buul is\na big fool!
+0XB2885A	41	Say that and I'll\nwhack you, you\nblockhead!
+0XB28994	44	Sick of my horned wife\nand bawling brats!
+0XB289C2	80	Hehe, pure heaven!\nAll the booze and food\nyou can take!{1E}Try some too.\nIt's great!
+0XB6DDBC	45	But I can't let you\ngo any deeper!\nHey, everybody!
+0XB6DE9F	40	Heh heh, sorry!\nNobody's more\nstubborn than me...
+0XC25D4B	50	Yes, I'm Evil King Bing!\nDefy Lord Gheel?\nYou silly fools...
+0XC3985F	30	I can talk, moo?\nTop secret, moo!
+0XC70229	55	Whoa! Careful!{1E}If you have a\nmagnifier, look there!
+0XD149FB	39	Redda is back!\nThis time, Redda\nwins for Gheel!
+0XD14B96	41	Nnnnuoooh!\nYou still dare\nchallenge me, Gheel!?
+0XDCC99D	43	Yikes! What a day!\nNo luck today.\nI'm flat broke...
+0X135CCC	50	Gwah! Th-this power...\nC-can it be... Mon...\nGah!\nBeat Maguda.
+0X2A10B9	41	My! You're honest\nand cute! Here's a\nkiss! Smooch!
+0X38893A	30	How about it? Take\na grown mushroom?
+0X3889BB	30	How about it? Take\na grown mushroom?
+0X3889DB	37	Take this mushroom.\nCareful it doesn't\nexplode.
+0X58B442	18	Gwaooo!\nGrrr! Grrrr!
+0X7E2760	44	Thank you kindly!\nI could cry for joy.\nHeheh, I owe you.
+0X7E278E	33	Really! I always knew\nyou were a good guy!
+0X7E290B	37	C'mon, please!\nIt's my one wish\nin life!
+0X80A0D6	8	Hi, hiii!
+0X8B9716	28	Sorry, hands off,\ndarling!
+0XB5BDBE	38	Want back the Karia\nmark we stole?\nBuhohhoho!
+0X2E2CFF	43	Yo! I'm Rock,\nthe stone man!\nDon't mock me!
+0X345AE3	34	Ohh, you brat!\nCome for the statue,\nhuh?
+0X9050EB	52	Just [11] empty house?\nCan Emperor Gheel\nerase a whole town...?
+0X888BE0	43	My, my!\nAren't you lucky!\nPupu had babies!
+0X3C61F6	32	Tch! Too bad!\nAnd I love milk...
+0X87CBF1	11	Moo! Moo!
+0X8168D7	40	Oh, Lord @M.\nWhat a shame.\nBy my magic...
+0X2A0E79	38	Past the south hills,\nrocks sparkle in\nthe light.
+0X545555	42	The cell key is\nsomewhere in the\ntower, they say.
+0XB28A8D	34	Hic... whee!\nMonbit? They're\nso weak...
+0XC396A5	26	Huh? That weak,\nagainst Gheel?
+0XDCC83B	36	Whoa! What luck!\nI'm on a roll today!
+0X133384	32	@[10](fitting)\nHook for the\nbasket lift
+0X133818	29	@[10]\nDented, holey kettle
+0X53935E	57	Wood Bowgun\nRanged; strong vs far\nfoes. ATK +[15][10]
+0X74C38D	59	Wood Bowgun\nRanged; strong vs far\nfoes. ATK +[15][10]
+0XC397F1	32	Beat him? You?\n{1A}Some Great Priest!\n[1B]{1A}Hahaha
+0X136F6D	68	Your folly\namazes me.\nKihihi...{1E}Defy Emperor\nGheel and this\nhappens.
+0X3ED8AF	146	Ah...sorry, I'm Nana.\nI'm surprised.\nNot a dream.\nDoki doki...\n{1E}\nYou look like\na traveler.\nAh, what to do...\nDoki doki...\n{1E}\nGlad to meet again.\nI'm Nana.\nDon't forget.\nI pray for your safe trip.
+0X41F1C7	44	Whew, what an ordeal!\nBama's curse turned me\ninto a stone statue.
+0X4DD10D	52	I'm Amy, a bunny girl.\nThis is my home, so relax.\nWhy did you do that?
+0X4DCFFA	52	I'm Amy, a bunny girl.\nI dream of being world's\nbest dancer someday.
+0X888C0D	136	I chose to give a baby Pupu\nto the first home visitor\nafter birth.\n{1E}\nThat's you! You're\nlucky, super lucky!\n{1E}\nHere, take these cute\n[11] baby Pupus.
+0X8A9221	180	Truly sorry.\nAs an apology I left\na healing medicine.\n{1E}\nAnd I'll scold my\nlittle brat well for it.\n{1E}\nThe test was a great\nsuccess, thanks to you!\nThis drug turns every\nmonster into a pig!\n{1E}\nVisit the village later\n- it must be full of\npigs by now! Ha ha ha!
+0X8A93B4	180	Truly sorry.\nAs an apology I left\na healing medicine.\n{1E}\nAnd I'll scold my\nlittle brat well for it.\n{1E}\nThe test was a great\nsuccess, thanks to you!\nThis drug turns every\nmonster into a pig!\n{1E}\nVisit the village later\n- it must be full of\npigs by now! Ha ha ha!
+0X9619BD	116	Oh? Still alive...\nHey, everyone, come!\n{1E}\nEveryone @[10]\nTo the floating hermit\nI'll carry you\nOkay...\n{1E}\nHeave!\n{1E}\nWasse wasse\nWasse wasse wasse...
+0X3C7916	119	Mokkoro Village suffers\nat the hands of evil Bama.\n{1E}Bama took the elder\nto his cave.\n{1E}We want to help,\nbut we can't...
+0X7A0187	46	This is Utal village.\nWe're the Gifuru.\nWe live in a pumpkin house.
+0X7A01B7	93	This is Utal village.\nWe are the Gifuru tribe.\nWe live in the pumpkin{1E}house. A strange case is\nhappening here now.\nChildren keep vanishing.
+0X12EA7B	53	Karia seal, set in\nMonbit ring: earth's\nbounty, full of green\nglow.[1B]
+0X12EAB1	39	Green light burst\nfrom Karia's mark\nand wrapped @D.[1B]
+0X12EAD9	118	Now Karia's seal makes\n@D evolve into\na Child Dragon.[1B]\n@D's head horns grew.[1B]{1E}It can fight now.[1B]\n@D stops milk; can\neat Dora fruit now.
+0XB5BE40	59	Monbit mark ring\nshone bright\nKaria's mark was guided\ninto the Monbit mark ring[1B]
+0XB5BE7C	21	@[10] got\nKaria's mark.[1B]
+0X6FAD18	43	What? @D grew\n{1A}into a Fire Dragon[1B]\n@D breathed fire.
+0XC00D0B	47	Ending Theme Help\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Fun House\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Merry-Go-Round
+0XD4009D	170	Dragon @D now nears\nfinal evolution by\npeace god's power.\nHoly dragon, legendary\nfinal form: gold scales{1E}fully grown, power in\nstrong limbs, courage\nburning in eyes.\n@D learned ultimate\nmagic, Drazuga.
+0XC704C5	45	We're at your feet.\nIf you've a magnifier,\nlook closely there.
+0X959ED4	273	Monbit tribe? This is the\nfloating car platform.\n{1E}\nFeel free to ride.\n{1E}\nOh,\n{1E}\nour friends were shrunk by\nGheel's curse.\n{1E}\nIf you\ngo up, take the magnifier.\nIt's here somewhere.\n{1E}\nGo\n{1E}\non, step to the center.
+0X8BA27D	48	This is my fiancee. Thanks\nto you, I marry as promised.\nThank you!
+0X6FAD72	11	Drug wore off
+0X808992	57	Chakram\nEquip: Attack +[16][12]\nvs foes near or far.
+0X816EE2	57	Chakram\nEquip: Attack +[16][12]\nvs foes near or far.
+0X8089CC	61	Iron Bowgun\nEquip: Attack +[16][12]\nvs foes near or far.
+0X816EA4	61	Iron Bowgun\nEquip: Attack +[16][12]\nvs foes near or far.
+0X7E4258	61	Iron Bowgun\nEquip: Attack +[16][12]\nvs foes near or far.
+0X7F1341	61	Iron Bowgun\nEquip: Attack +[16][12]\nvs foes near or far.
+0X8CE63B	62	Wind Chakram\nEquip: Attack +[11][11][10]\nvs foes near or far.
+0X6FA9C1	45	Yo! Yo! [11] more!\nFull of pep, huh?\nThis is Musk Village!
+0XD703C3	18	Sorry, you're short\non money.
+0X8CE6B6	62	Steel Bowgun\nEquip: Attack +[18][15]\nvs foes near or far.
+0X88A6B1	64	Steel Bowgun\nEquip: Attack +[18][15]\nvs foes near or far.
+0XA9A424	14	Lightning blow![1B]
+0X52970C	57	Iron Bow\nEquip: Attack +[13][16]\nvs foes near or far.
+0X529746	60	Wood Bowgun\nEquip: Attack +[15][10]\nvs foes near or far.
+0X3DAFF6	59	Vigor Moss\nOn a wounded body it\nrestores [17][10] HP.
+0X794346	46	Star Hair Ornament\nEquip: Defense\n+[12][10] points
+0X888D3A	33	@[10] got @[11]\nand put it in\n@[12]'s bag.[1B]
+0XAF9017	24	The effect on\n@[11] wore off.[1B]
+# Seal texts 0X12E6F1/755/7B7 re-decoded with the fixed table (カリアの印 = symbol of カリアランド) and retranslated;
+# 0X8A1631 shipped "This is Casta Village" for "the pigs here are what is left of evil monsters".
+# KANA-DECODE-2 (s57b): 0X4DBF8E トムスの村 shipped "Tokos" (old decode showed ト⟨D3⟩ス); 4 rows wrote トスク族 as "Tokos tribe";
+# 0X133858/0X135A58/0X135AAF carried Rolock/Bragall/Goza Mick for the canon Rolook/Brakeel/Gozamic.
+# s57b: 0X4F813C gained its last page (トムス fishermen, cut by the old decode at ム); 0X61DEEA ムオーン shipped "Gao gaoon";
+# 0X67F00B ムラサキ真珠 shipped "Rasa pearls" and 0X12ECE4 ムラサキの輝き "Rasaga's glow" (old decode showed ⟨D3⟩ラサキ).
+# s57b kana_name_fix_s57b.py: English translated from mis-decoded katakana (bowgun, Sky/Fire Dragon, Detaska,
+# Megaro, Hanakashi, Daokan, Nakka, Kayabashi, Banger, Demunga, Music Room, cows moo, ワシ = I, ...)
+# s57b kana_name_fix_s57b.py: English translated from mis-decoded katakana (bowgun, Sky/Fire Dragon, Detaska,
+# Megaro, Hanakashi, Daokan, Nakka, Kayabashi, Banger, Demunga, Music Room, cows moo, ワシ = I, ...)
+# s57d JP-CENSUS (tr/jp_census_fill_s57d.py): still-Japanese strings found on the JP baseline
+0X13448F	10	Iron Mask
+0X15A2D7	27	HP became @[11] [1B]\nMP became @[12]
+0X162CB7	11	The cart moved![1B]
+0X17E5A6	30	@M and co.\nwon, and gained\n@[11]G[1B]
+0X18F022	22	@[10] {1A} deflected @[11]'s magic[1B]
+0X1A441B	14	@[10]\nis guarding[1B]
+0X1B29C6	13	@[10]\nspit venom[1B]
+0X1C86E8	14	@[10] is watching[1B]
+0X1D12BD	39	Strange! A child's\nvoice from inside\nthe rock hill.[1B]
+0X1ED2E0	20	@M was\ndefeated in battle[1B]
+0X207056	18	@[10] got @[11][1B]
+0X20E7BF	20	@[10]has\nbeen {1A}sealed from magic[1B]
+0X282E90	7	Here.[1B]
+0X332C31	25	@[11]'s HP\nrecovered @[12][1B]
+0X345234	18	@[11] was in the chest[1B]
+0X345B64	18	@[10] got @[11][1B]
+0X3F041F	10	@[11]'s {1A} attack[1B]
+0X4207D8	14	@[11] took\n@[12] dmg
+0X435BC4	20	@[10]has\nbeen {1A}sealed from magic[1B]
+0X45BA28	22	Aura\nSummoned shadow warrior[1B]
+0X4EA9D3	18	@[11]'s attack was sealed[1B]
+0X50B29F	42	Great Priest's sword\nfilled with holy power\nfrom the god statue.
+0X53A6DE	18	@[12] {1A} got @[11][1B]
+0X5807B8	28	Speed became @[11][1B]\nWisdom became @[12]
+0X5DA104	15	@[11] learned magic {1A}[1B]
+0X5E6F9E	42	Great Priest's sword\nfilled with holy power\nfrom the god statue.
+0X5FFF63	14	@[11]\nsight fades[1B]
+0X63BAE3	22	@[10] could now use magic[1B]
+0X6B6903	13	@[10]has fallen asleep[1B]
+0X74B957	30	Past the hill, on\nthe lake, is Eden.
+0X820BED	42	Great Priest's sword\nfilled with holy power\nfrom the god statue.
+0X8AD015	16	@[10] raised a blizzard[1B]
+0X91001C	42	Great Priest's sword\nfilled with holy power\nfrom the god statue.
+0X94000B	22	@[10] {1A} deflected @[11]'s magic[1B]
+0X95F959	26	@[10] put @[11] into @[12]'s bag[1B]
+0X970D02	18	Evil's preemptive attack[1B]
+0X97E04F	18	@[12] {1A} got @[11][1B]
+0X99065A	26	@[10] put @[11] into @[12]'s bag[1B]
+0X996B68	11	Doll vanished[1B]
+0X9A2C46	34	But @[10]'s\nbag is full,\ncan't take @[11].[1B]
+0X9A915E	19	Cursed eyes: @[10] and @[11][1B]
+0X9CAF68	24	The effect on\n@[11] wore off.[1B]
+0X9DF103	15	@[10]'s @[11] returned[1B]
+0XA5FB04	15	@[10] can do nothing[1B]
+0XA874F6	14	@[10]\nis guarding[1B]
+0XAAF813	18	@[11]'s attack was sealed[1B]
+0XAEECD4	39	Strange! A child's\nvoice from inside\nthe rock hill.[1B]
+0XB0A3B2	24	The effect on\n@[11] wore off.[1B]
+0XB16DDA	13	@[10]\nmoving now[1B]
+0XB49658	18	@[12] {1A} got @[11][1B]
+0XB4DFD7	21	@[10] could now attack[1B]
+0XB633C4	15	But {1A} no one came[1B]
+0XB722A4	20	@[10]'s attack is sealed[1B]
+0XC2E821	24	The effect on\n@[11] wore off.[1B]
+0XC43C11	18	@[10]has\nthrown a bomb {1A}[1B]
+0XD195D4	22	@[10] could now use magic[1B]
+0XD70528	7	Here.[1B]
+0XD8D5BC	13	@[10]\nbarrier gone[1B]
+0XE155C9	17	{1A}{1A}{1A}{1A}@M Town
+0XE155DB	16	{1A}{1A}{1A}{1A}Tara Village
+0XE27C07	17	{1A}{1A}{1A}{1A}Bimaal Town
+0XE27C19	16	{1A}{1A}{1A}{1A}Kabaro Village
+0XE3A22D	17	{1A}{1A}{1A}{1A}Pearl Castle
+0XE3A23F	17	{1A}{1A}{1A}{1A}Eden Town
+0XE4C6EC	16	{1A}{1A}{1A}{1A}Noor Village
+# s57d WALL-HEADS (tr/wall_heads_s57d.py): one row per wall-crossing string, from its true start
+0X13322B	40	@[10] (Dragon Fang)\nIn battle: raises\nattack x[12].
+0X1506A1	65	@[10] used\npsychic power.[1B]\n{1A}\nGentle waves came from\nthe desert tree of life.\nStrength welled up.[1B]
+0X16D21E	16	@[10]'s\nconfusion {1A}cleared[1B]
+0X1DB619	16	@[11] fell,\nwounded.[1B]
+0X1FC1BD	28	@M\nwon the fight\nand gained @[11]G[1B]
+0X2244E7	20	@[10]'s attack is sealed[1B]
+0X23741A	30	@M and co.\nwon, and gained\n@[11]G[1B]
+0X346DCE	22	Aura\nCall shadow warrior?{1A}
+0X4481C9	15	@[10] used\n@[11]
+0X4FF49A	59	Great Energy Moss\nUse on wounds to {1A}restore\n[17][10] HP. {1A}A medicinal moss.
+0X591228	30	@M and co.\nwon, and gained\n@[11]G[1B]
+0X59D2EA	153	@[10] used\npsychic power.[1B]\n{1A}\nStrangely, letters rose\non the stone tablet.[1B]\n{1A}\nYou who come: this is\nholy ground of the\nMonbit royal house.\nNo evil heart may enter.\nIntruders we will\ndrive out by force.
+0X5A8AE7	18	@[10] threw\nnapalm[1B]
+0X5B4BDD	25	@[11]'s MP\nrecovered @[12][1B]
+0X630C5E	18	@[10] got @[11][1B]
+0X648E3B	16	@[10] raised a blizzard[1B]
+0X6A8C89	16	@[10]'s\nconfusion {1A}cleared[1B]
+0X6C3306	161	@[10] used\npsychic power.[1B]\n{1A}\nStrangely, letters rose\non the stone tablet.[1B]\n{1A}\nThe god of peace gave\nus Monbit a holy ore\nof sacred power.\nWeapons made from it\nshow their power\nwhen they strike evil.
+0X6C85AA	163	@[10] used\npsychic power.[1B]\n{1A}\nStrangely, letters rose\non the stone tablet.[1B]\n{1A}\nFrom the holy ore of the\ngod of peace come weapons:\nholy arms that break evil.\nOnly one chosen by us\nmay make them, and\npass the art down.
+0X8095A7	30	@[10] took @[11]\nand put it in\n@[12]'s bag.
+0X88B206	26	@[10] put @[11] into @[12]'s bag[1B]
+0X9F72E7	16	@[10]'s\nconfusion {1A}cleared[1B]
+0XA098EA	16	@[10]'s\nconfusion {1A}cleared[1B]
+0XA3AF0D	13	@[10]\nspit venom[1B]
+0XA76155	27	HP became @[11] [1B]\nMP became @[12]
+0XAC1E1D	16	@[10]'s\nconfusion {1A}cleared[1B]
+0XAD31BE	10	@[11]'s {1A} attack[1B]
+0XAE58F5	15	Can't use\nthat here.[1B]
+0XAE60E6	20	Not enough aura\nto call it[1B]
+0XB2CAF8	20	@[10]'s attack is sealed[1B]
+0XB3CC2F	28	Speed became @[11][1B]\nWisdom became @[12]
+0XC65233	15	Can't use\nthat here.[1B]
+0XC776FF	15	But {1A} no one came[1B]
+0XD9C490	31	Attack @[11]{1B}\nDefense @[12]
+0XDBD97B	20	@[10] used\n@[11] magic
+# s57d WALL-HEADS (tr/wall_heads_s57d.py): one row per wall-crossing string, from its true start
+0X692F62	28	Speed became @[11][1B]\nWisdom became @[12]
+# s57d JP-CENSUS (tr/jp_census_fill_s57d.py): still-Japanese strings found on the JP baseline
+0X283C1C	30	A safe hot spring.\nNice, isn't it?
+0X299AD0	28	Hi, traveler!\nThis is Kabachi.
+0X2DC51E	67	Huh? You're of the\nMonbit tribe? Yay!\nHurry, raise the dragon\nand bring peace to\nthe world!
+0X3FBF6C	114	@[10] used Psi.[1B]\n{1A}\nLetters rose on\nthe stone tablet.[1B]\n{1A}\nSeeker of medicine:\nuse it before the\nstatue.[1B]\nTo a true heart\nit shall be given.[1B]
+0X4AE3D2	21	@[10] used the\nmagnet stone.[1B]\n{1A}
+0X80E583	107	@[10] and co.\nregained lost\nmemories.[1B]\nRecalled how to use\nthe Hoop Ring.[1B]\n{1A}\nRecalled how to use\nthe Hoop Orb.[1B]\n{1A}\nRecalled how to use\nthe Magic Hoop.[1B]\n{1A}
+0X946873	35	Evil power has sealed\nthe tower entrance\nwith a barrier.[1B]
+0XA22A66	201	@[10] used\npsychic power.\n{1A}\nThen... strangely,\nletters rose on the\ntablet.[1B]\nYou who visit:[1B]{1A}this\nshrine is the great, holy\nshrine of the Monbit kings.\nNo unclean heart may\nenter, nor is it a place\nfor the souls of the dead.\nTo the brave and true\nof Monbit blood, its\ndoors shall open.[1B]
+0XAC9C04	18	@[10] used\nPsi.[1B]\n{1A}
+0XADC3ED	44	@S used\npsychic power.[1B]\n{1A}\n@S read the\nsign.[1B]
+# s57d JP-CENSUS (tr/jp_census_fill_s57d.py): still-Japanese strings found on the JP baseline
+0X1BECEA	44	@S used\npsychic power.[1B]\n{1A}\n@S read the\nsign.[1B]
+0X3B4B76	12	Oh,{1A}you are...[1B]\n{1A}\n{1A}
+0X4AE4D2	19	Tomohon spoke\nto you.[1B]\n{1A}\n{1A}
+0X50A6A1	22	A young traveler\nspoke to you.[1B]\n{1A}\n{1A}
+0X52F7A1	18	An old woman\nspoke to you.[1B]\n{1A}
+0X807E89	17	Hey,[1B]{1A}please listen.[1B]\n{1A}\n{1A}
+0X8BA26F	12	Meet them.[1B]\n{1A}\n{1A}
+0X959CB9	16	@[10]![1B]\n{1A}@[10]![1B]\n{1A}
+# s57d WALL-HEADS (tr/wall_heads_s57d.py): one row per wall-crossing string, from its true start
+0X67A45E	56	The king goes on\n{1A}about purple pearls,\n{1A}but who could bring one?
+# s57d JP-CENSUS (tr/jp_census_fill_s57d.py): still-Japanese strings found on the JP baseline
+0X28E592	32	Yay![1B]{1A}I'm happy![1B]\n{1A}No more bad\n{1A}dreams!
+0X6E7CBB	14	@M used{1A}@[10].
+# BUG-5 (s58): the row sat at 0x135942 = on the b0 opcode's three pointer operands (A928/AAC9/AD3A); text starts at 0x135948
+0X135948	11	He was a spy![1B]

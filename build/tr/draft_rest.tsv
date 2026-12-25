@@ -1,0 +1,734 @@
+offset	src_bytes	en
+0X0B6CA8	8	World map
+0X12A1F6	15	@M used mind wave
+0X12A206	15	@Q used mind wave
+0X12A216	22	But... nothing was felt
+0X12A22D	11	Cannot ride here
+0X12A24B	13	@D descended
+0X12A259	15	Cannot fly now
+0X12A269	13	Cannot land here
+0X12A292	10	Cannot use now
+0X12A29D	19	@[10] did useless thing
+0X12A31F	22	@[12] put @[11] in bag
+0X12A356	22	@[10] threw @[11] from bag
+0X12A36D	18	Could not throw @[11]
+0X12A380	18	Cannot equip now
+0X12A3AA	15	Cannot see now
+0X12A3F2	21	@[10] threw @[12] from bag
+0X12A408	17	@[12] cannot throw
+0X12C8B4	10	Cannot use now
+0X12C8CE	18	Cannot use here
+0X12C998	42	{1E}@M-sama{1B}\nI will be soul\nAlways by your side
+0X12C9C3	46	{1E}Kussh\n@M-sama\nNo need\nI am here
+0X12CB6B	20	@[12] HP recovered
+0X12CB99	17	Poison gone from @[12]
+0X12CBAB	20	@[12] HP recovered
+0X12CBC0	21	@D can only drink milk
+0X12CBED	23	@D learned Melzud magic
+0X12CC05	23	@D learned Saimabu magic
+0X12CC88	20	@[12] MP recovered
+0X12CCAA	14	{1E}Ice tent appeared
+0X12D12C	15	Cannot see here
+0X12E61B	20	No Monbit ring
+0X12EA18	19	@M used Monbit seal
+0X12EA2C	15	Nothing happened
+0X12EA3C	15	Nothing happened
+0X12EA4C	15	Nothing happened
+0X12EA5C	30	@M held Monbit ring high
+0X12EA7B	53	Orla seal in Monbit ring\nGreen light
+0X12EAB1	39	Orla seal\nGreen light\n@D bathed in light
+0X12EAD9	118	Now Orla seal\n@D became Child dragon\n@D grew horns\nCan fight\n@D stopped drinking milk\nCan give Dora fruit
+0X12EB50	50	Sea seal in Monbit ring\nBlue light
+0X12EB83	37	Sea seal\nBlue light\n@D bathed in light
+0X12EBA9	114	Now Sea seal\n@D became Seed dragon\n@D grew webbed feet\n@M can ride\n@D healed\n@D gained power
+0X12EDB7	15	@[11] magic learned
+0X132100	7	Make magic
+0X133931	41	@[10] (Soft Touch)\nRemove thorns\nEffect of all
+0X1342AC	34	Combat use with item\n@[10] magic effect
+0X13481F	8	Arrow bow
+0X134851	8	Stone axe
+0X134A1E	8	Half mace
+0X13596A	18	Gada takes battle stance
+0X1359CD	50	Bimaal\nhas taken battle stance\nBimaal\nattacks immediately
+0X135A00	19	Maguda takes battle stance
+0X135A58	20	Bragar\nhas taken battle stance
+0X135A9A	20	Argol\nhas taken battle stance
+0X135AAF	38	Gozamick\nhas taken battle stance\nGozamick attacks first
+0X135AD6	18	Seeba takes battle stance
+0X135B00	33	{1E}Heh heh heh{1A}after all\n{1A}Monbit tribe\n{1A}nothing but that
+0X135B22	34	{1E}Guo heh heh{1B}\n{1A}no way...{1A}Guo heh heh heh
+0X135B45	39	{1E}Buh{1A}Buhohohoh{1B}\n{1A}Redda strong{1B}strong{1B}\n{1A}Lord Geel{1A}happy
+0X135C4F	13	Defeated the spy
+0X135CCC	51	{1E}Guo{1B}{1A}this{1A}this is\n{1A}this power...no way\n{1A}Mo{1A}Mon...Ge{1A}Ge ho{1B}\nDefeated Maguda
+0X135D32	39	{1E}Buh hee{1A}Buh...\n{1A}lost...\n{1A}Defeated Great Deer
+0X135D5A	48	{1E}this{1A}these guys\n{1A}not to be trifled with\n{1A}Barb...\n{1A}Defeated Bragall
+0X135D9A	49	{1E}gu{1A}gu ho{1B}\n{1A}you have such power\n{1A}I never thought...\n{1A}Defeated Argool
+0X135DCC	13	Defeated Gozamick
+0X135E4D	31	The villagers\nrushed to help{1B}\nVillager A's attack
+0X135E6D	37	The spy\n{1A}was hit\n{1A}and fell\n{1A}Villager B's attack
+0X135E93	13	Defeated the spy
+0X1367AE	19	Onada\n{1A}takes battle stance
+0X1367D8	20	Pterad\n{1A}takes battle stance
+0X136821	21	Seeramick\n{1A}takes battle stance
+0X136837	20	Satorimes\n{1A}takes battle stance
+0X13684C	20	Ice Bax\n{1A}takes battle stance
+0X136861	38	{1E}this...this is a jerk\n{1A}I will show you\n{1A}my true power
+0X136CBB	25	{1E}Cupie{1B}\n{1A}ah{1A}good{1B}\n{1A}I will repay you
+0X136D1F	52	{1E}Gumo{1A}Gumoe{1B}\n{1A}this...this...\n{1A}Gumomo...stupid...\n{1A}Defeated Spider Sorcerer
+0X136DBF	45	{1E}ki{1A}ki shou me...{1A}Lord Onada\n{1A}this{1A}is it...{1A}Defeated Onada
+0X136DFB	12	Defeated Pterad
+0X136E14	13	Defeated Seeramick
+0X136EA8	66	{1E}buhuhuhuh...{1A}what a pity{1B}\n{1A}buhuhuhuh...{1E}wander in\n{1A}a nightmare world\n{1A}that never ends
+0X136EEB	32	{1E}Evil King Boor{1B}\n{1A}Kugtsuba\n{1A}took revenge
+0X136F0C	27	{1E}Kupiee{1A}you\n{1A}realized\n{1A}my true power
+0X136FFB	26	{1E}hehehehe\n{1A}you\n{1A}now know my power
+0X1370B1	32	aurora mirror\nblue shine{1A}light\nwrap @[11]
+0X1370D2	19	@[11]'s\nMarineo magic\nmelt
+0X1370E6	37	True Orb{1A}shine\nlight veil\nwrap Monbits
+0X137620	22	evil emperor Geel\nbattle stance
+0X137637	37	Bakoon\nbattle stance{1B}\n{1A}\nBakoon's attack
+0X13765D	39	Ice Bax\nbattle stance{1B}\n{1A}\nIce Bax's attack
+0X15065B	15	What\n@[11]\nare\nwearing
+0X162C2B	34	Guh{1A}Gug{1A}Gug\nCart\n{1A}won't move\n{1B}\nI lack\n{1A}strength
+0X1751D3	34	The ice mountain\n{1A}shattered\n{1B}\nA path\n{1A}leads inland
+0X199E5F	62	{1E}Goo {1A}Pee\n{1A}Soo {1A}Pee {1A}Zuz\n{1A}Goo {1A}Goo {1B}\nIt's strange\n{1A}this roc  [over 1 - cut 1]
+0X1AB893	47	...{1A}strange\nisland whirlpool\nquiet\nthen\nwhirlpool gone
+0X1BED41	26	@M\n{1A}received\n{1A}@[11]\n{1A}points of\n{1A}damage
+0X1BEDE2	19	...{1A}landslide\nhappen
+0X22C48B	19	@[10]\n{1A}used\n{1A}the\n{1A}Monbit mark
+0X231688	44	{1E}Wan{1B}scary{1B}\n{1A}dark\n{1A}brother\n{1A}help
+0X2316B5	48	{1E}I\n{1A}grow\n{1A}warrior\n{1A}kill\n{1A}evil emperor Geel
+0X231C67	20	@M\n{1A}read\n{1A}my father's\n{1A}letter
+0X23267A	22	{1E}There\n{1A}seems to\n{1A}be no one\n{1A}cursed
+0X232700	47	{1E}@[10]{1A}\n{1A}{1A}@[11]\n{1A}{1A}
+0X233338	56	{1E}Monbit's enemy\n{1A}or\n{1A}world's enemy\n{1A}evil emperor Geel{1B}\n{1A}defeat
+0X233A1F	19	@M\n{1A}received\n{1A}@[11]
+0X233A33	113	{1E}On your\n{1A}journey\n{1A}the minions\n{1A}o  [over 139 - cut 139]
+0X233AA5	26	{1E}First\n{1A}listen to\n{1A}the elder's\n{1A}words
+0X233B22	29	{1E}elder\n{1A}listen\n{1A}good
+0X233B40	53	{1E}so{1B}{1A}@[M]\n{1A}Monbit's priest\n{1A}kill\n{1A}Geel
+0X25042B	20	choose load\n<73?>
+0X25044D	8	Loaded
+0X250456	9	Load failed
+0X250AFB	7	Head, hand
+0X262FF4	21	@[10]\n{1A}gave\n{1A}@[11]\n{1A}to the\n{1A}soldier
+0X2686B6	46	{1E}Ant monsters\n{1A}were defeated\n{1B}\n{1A}Ant nest\n{1A}destroyed too
+0X268EBA	22	{1E}There\n{1A}seems to\n{1A}be no one\n{1A}cursed
+0X268F40	47	To level up, @[10]{1A}\n{1A}must {1A}gain @[11] more XP\n{1A}to {1A}proceed.
+0X269566	18	@[12]\n{1A}received\n{1A}@[11]
+0X275602	37	{1E}This town\n
+0X275628	53	{1E}Did you\n{1A}know?\n{1A}A storage\n{1A}shop opened\n{1A}in town
+0X2819CD	32	@[10]\n{1A}received\n{1A}@[11]\n{1A}in\n{1A}@[12]\n{1A}bag
+0X2819EE	18	@[12]\n{1A}received\n{1A}@[11]
+0X28357B	61	{1E}@{1A}last hope star\n{1A}no bow to evil\n{1A}keep journeying
+0X283747	22	{1E}Cursed\n{1A}people\n{1A}none
+0X2837CD	47	To level up, @[10]{1A}\n{1A}must {1A}gain @[11] more XP\n{1A}to {1A}proceed.
+0X283901	38	{1E}{1A}\n{1A}[13]{1A}[11]
+0X28F3FF	61	{1E}@{1A}last hope star\n{1A}no bow to evil\n{1A}keep journeying
+0X28F4B8	39	{1E}Are you\n{1A}tired?\n{1A}Then\n{1A}travel\n{1A}on
+0X28F66E	22	{1E}Cursed\n{1A}people\n{1A}none
+0X28F6F4	47	To level up, @[10]{1A}\n{1A}must {1A}gain @[11] more XP\n{1A}to {1A}proceed.
+0X2A10B9	42	{1E}well{1B}{1A}you're\n{1A}honest and cute{1B}\n{1A}I'll gas you{1A}chuu
+0X2A10E4	39	{1E}Well, you're\n{1A}a girl without charm\n{1A}so I can't have you
+0X2A110C	58	{1E}No way, this dark world\n{1A}I'm so beautiful, yet\n{1A}no one notices me
+0X2AFA2D	61	{1E}@{1A}last hope star\n{1A}no bow to evil\n{1A}keep journeying
+0X2AFBF9	22	{1E}There are no cursed people
+0X2AFC7F	47	To level up, @[10]{1A}\n{1A}must {1A}gain @[11] more XP\n{1A}to {1A}proceed.
+0X2BE603	52	{1E}Evil King Elo\n{1A}vanished when light\n{1A}returned{1B}\n{1A}he hates light
+0X2BE700	60	{1E}So... a giant\n{1A}that was Elo's castle{1B}\n{1A}we can't bite it
+0X2BE7BE	22	What a cow\n{1A}gave me milk
+0X2BE7D5	30	@M drank the milk {1B}\n{1A}a little more energetic
+0X2BE7F4	30	@Q drank the milk {1B}\n{1A}a little more energetic
+0X2BE813	30	@D drank the milk {1B}\n{1A}a little more energetic
+0X2C16E4	50	{1E}Amazing, amazing {1B}{1A}\n{1A}Brother is a hero {1B}\n{1A}Let me touch your body {1B}
+0X2C1DB2	34	\n{1A}food too\n
+0X2DD078	61	{1E}@{1A}last hope star\n{1A}no bow to evil\n{1A}keep journeying
+0X2DD244	22	{1E}There are no cursed people
+0X2DD2CA	47	To level up, @[10]{1A}\n{1A}must {1A}gain @[11] more XP\n{1A}to {1A}proceed.
+0X2E2E91	18	@M\nreceived @[11]
+0X31A4DA	18	@S\nplaced the stone statue
+0X31A59D	17	But @M\nis dead
+0X31A5AF	28	@{1A}can't use\nthe Great Priest's sword
+0X31A5CC	51	{1A}the Great Priest's sword\n[15] statues' power\nholy, alive
+0X32CC0B	22	\n@[11]gold
+0X330DE7	32	What a shame...\n@M's precious @[11]\nwas stolen
+0X330E08	16	Your opponent is\n{1A}this guy
+0X3315A9	32	@M\nretrieved the dragon's egg\n{1A}from Quinanto
+0X3315FC	31	@M\nthrew away @[11]\nand got the dragon egg
+0X33161C	13	@[11]{1A}can't throw
+0X33163A	19	Inside the egg\n{1A}was @[11]
+0X3316C2	19	Inside the egg\n{1A}was @[11]
+0X33174A	19	Inside the egg\n{1A}was @[11]
+0X3317D2	19	Inside the egg\n{1A}was @[11]
+0X37621A	50	{1E}I heard from Tauri\n{1A}thank you {1B}\n{1A}Be careful on your journey
+0X37D984	23	@M\nhanded @[11]\n{1A}to Tauri
+0X37DA0F	55	{1E}villagers are well\n{1A}thank the gods...\n{1A}won't forget @M-sama
+0X37DA47	46	{1E}thank you\n{1A}give this medicine\n{1A}to villagers
+0X37DAE1	19	@M\nreceived @[11]
+0X37DDD2	43	{1E}I saw my brother\n{1A}and wanted the rabbit doll\n{1A}so badly
+0X37DDFE	47	{1E}The crane rope
+0X37DE69	33	{1E}saved our village\n{1A}person{1B}\n{1A}thank you
+0X37E381	19	@M\nreceived @[11]
+0X37E395	33	@M\nhas too much stuff\n{1A}and cannot accept @[11]
+0X37E7A0	39	{1E}Are you tired?\n{1A}Then continue your journey\n{1A}in good health
+0X37F674	49	{1E}@[10] to level up\n{1A}needs @[11] exp\n{1A}keep stacking
+0X3888E6	41	{1B}{1A}{1B}\n{1B}{1A}{1B}\n{1B}{1A}{1B}\n{1B}{1A}{1B}\n{1B}{1A}{1B} [5 lines - cut 33]
+0X3901E9	41	{1E}You saved Yuarland\n{1A}thank you {1B
+0X390AE8	47	{1E}To raise @[10]'s level,\n{1A}gain @[11] experience\n{1A}and keep stacking it.
+0X3AD654	4	[17][16]
+0X3AD659	4	[18][16]
+0X3AD65E	4	[17][17]
+0X3AD6E0	17	@M's\npower{1A}[11]rose
+0X3AD6F2	17	@Q's\npower{1A}[11]rose
+0X3AD704	17	@D's\npower{1A}[11]rose
+0X3AD729	19	@M's\nspeed{1A}[11]rose
+0X3AD73D	19	@Q's\nspeed{1A}[11]rose
+0X3AD751	19	@D's\nspeed{1A}[11]rose
+0X3AD778	17	@M's\nwisdom{1A}[11]rose
+0X3AD78A	17	@Q's\nwisdom{1A}[11]rose
+0X3AD79C	17	@D's\nwisdom{1A}[11]rose
+0X3AD7AE	47	{1E}Toyin village\n{1A}Obalo\n{1A}Hot Springs
+0X3AD7DE	51	{1E}Ren the alchemist Mr. Toby\n{1A}Is Obalo's{1A}treasure\n{1A}Villagers all{1A}respect him
+0X3AD812	38	{1E}Help Mr. Toby\n{1A}Thank you
+0X3AD8AD	54	{1E}Oh{1A}No{1A}No{1B}\n{1A}Only{1A}villagers\n{1A}or{1A}Monbit's{1A}Great Priest\n{1A}may enter{1A}hot springs
+0X3AD8E4	55	{1E}Monbit's{1A}Great Priest{1B}\n{1A}I heard{1A}from Mr. Toby\n{1A}Please{1A}use{1A}hot springs
+0X3AD91C	51	{1E}Oh{1A}No{1A}No{1B}\n{1A}Villagers only\n{1A}No permission
+0X3AD950	32	{1E}Oh{1A}You{1A}seeking cure too?\n{1A}Good{1A}hot spring{1A}indeed
+0X3AD971	43	{1E}Oh{1B}{1A}It's{1A}mixed bath{1A}here\n{1A}Well{1A}you'll turn{1A}red...\n{1A}Innocent{1A}one
+0X3B53FE	61	{1E}@[M] last hope\n{1A}Not evil\n{1A}Keep journey
+0X3B55CA	22	{1E}Cursed{1A}people\n{1A}Seem{1A}none{1A}exist
+0X3B5650	49	{1E}@[10]to level up\n{1A}Need{1A}@[11]more exp\n{1A}Accumulate more to grow
+0X3C6BC8	61	{1E}@[M] last hope\n{1A}Not evil\n{1A}Keep journey
+0X3C6C06	40	{1E}Defeat Gheel\n{1A}No peace
+0X3C73AE	49	{1E}@[10]to level up\n{1A}Need{1A}@[11]more exp\n{1A}Accumulate more to grow
+0X3DA520	54	{1E}Hear Toby\n{1A}Great Priest\n{1A}Cool
+0X3DBF5C	61	{1E}@[M] last hope\n{1A}Not evil\n{1A}Keep journey
+0X3DC128	22	{1E}Cursed{1A}people\n{1A}Seem{1A}none{1A}exist
+0X3DC1AE	49	{1E}@[10]to level up\n{1A}Need{1A}@[11]more exp\n{1A}Accumulate more to grow
+0X3E4F93	52	{1E}Monbit priest\n{1A}Seal\n{1A}Dragon
+0X3E519C	52	{1E}Such{1A}horned{1A}monster\n{1A}Needs{1A}horned{1A}dragon\n{1A}To{1A}fight{1A}it{1A}indeed
+0X3E52E8	53	{1E}Traveler{1A}sorry{1A}indeed\n{1A}Can't{1A}reach{1A}other side{1A}yet
+0X3E531E	19	{1E}Sorry{1B}\n{1A}Move{1A}please
+0X3E5332	41	{1E}Bhee{1A}Bheehee\n{1A}No matter{1A}how many{1A}bridges\n{1A}I{1A}will{1A}break{1A}them
+0X3E535C	46	{1E}Bheehee{1A}What{1A}is{1A}that...\n{1A}Lizard{1A}or{1A}Oel{1A}maybe\n{1A}Strange{1A}thing{1A}brought{1A}along
+0X3E538B	56	{1E}Buga{1B}{1A}What{1A}is{1A}that...\n{1A}Arrogant{1A}horned{1B}\n{1A}Fight{1A}me{1A}now
+0X3E549D	24	Tomohon\n@M's\njoined{1A}party
+0X3E54B6	56	{1E}Outside{1A}evil{1A}creatures{1A}roam\n{1A}Sorry{1A}to protect{1A}village\n{1A}Can't{1A}open{1A}gate
+0X3EDD26	61	{1E}Outside{1A}Gheel's{1A}army{1A}gather{1B}\n{1A}They{1A}merge{1A}to grow{1A}stronger\n{1A}Can't{1A}fight{1A}such{1A}ones
+0X3EEC67	61	{1E}@[M] last hope\n{1A}Not evil\n{1A}Keep journey
+0X3EF40B	49	{1E}@[10]to level up\n{1A}Need{1A}@[11]more exp\n{1A}Accumulate more to grow
+0X3FC178	23	What{1A}inside{1A}statue\n@[11]was{1A}found
+0X3FC1A3	29	@[10]got\n@[11]from\n@12
+0X3FC1F7	15	{1A}Empty
+0X3FC263	23	{1A}What\n{1A}Inside\n{1A}@[11]
+0X432B00	41	{1E}I\n{1A}Know\n{1A}Join me
+0X432B2A	50	{1E}Our land\n{1A}Free\n{1A}Can't
+0X432C00	29	{1A}Toby\n{1A}Join
+0X432C1E	23	{1E}Stop\n{1A}Help
+0X49055A	61	{1E}@[M] last hope\n{1A}Not evil\n{1A}Keep journey
+0X490598	46	{1E}Pennon\n{1A}Iron\n{1A}Stone
+0X490642	39	{1E}Tired\n{1A}Go\n{1A}Travel
+0X4909AE	47	@[10]\n{1A}@[11]\n{1A}More
+0X49C4E6	57	{1E}Water\n{1A}Lake\n{1A}Bad\n{1A}Fish
+0X49C520	56	{1E}Good\n{1A}Water\n{1A}God\n{1A}Protect
+0X4A4533	18	{1A}@[12]\n{1A}@[11]\n{1A}Got
+0X4AE41C	19	{1A}@[10]\n{1A}Magnet
+0X4AE483	32	{1A}@[10]\n{1A}@[11]\n{1A}No
+0X4D3703	41	{1A}@[M]\n{1A}Bar\n{1A}Bad\n{1A}Regret
+0X4DD030	58	{1E}@[M]\n{1A}Dance\n{1A}World\n{1A}One
+0X4DE36C	47	@[10]\n{1A}@[11]\n{1A}More
+0X4DE417	39	{1E}Tired\n{1A}Go\n{1A}Travel
+0X4E629F	18	{1A}@[M]\n{1A}HP\n{1A}Heal
+0X4E62B2	18	{1A}@[Q]\n{1A}HP\n{1A}Heal
+0X4E62C5	18	@D's HP\nrestored
+0X4F85C1	32	{1A}Boy\n{1A}@[M]\n{1A}@[D]\n{1A}Join
+0X4FEF11	59	{1E}Hello\n{1A}Traveler\n{1A}Came\n{1A}Walk
+0X50B1F8	18	@S\nplaced the statue
+0X50B2CA	17	But{1A}@M\nis dead
+0X50B2DC	28	@{1A}\n{1A}cannot use.
+0X528F19	47	{1E}To raise @[10]'s level\nyou need to accumulate\n@[11]more experience
+0X528FC4	39	{1E}Are you tired?\n{1A}Then{1A}in good health\n{1A}continue your journey
+0X538FAD	47	{1E}To raise @[10]'s level\nyou need to accumulate\n@[11]more experience
+0X53994E	15	\n{1A}\n{1A}found.
+0X5456E4	15	@S\nused @[11]
+0X5456F4	9	The key{1A}opened
+0X5456FE	37	{1E}Thank you{1B}\n{1A}Now{1A}let's go\nand defeat the evil ones
+0X58B336	32	@[10]\nreceived @[11]\nand put it in @[12]'s bag
+0X58B357	18	@[12]\nreceived @[11]
+0X590248	54	{1E}Sorry{1A}in this noisy place\n{1A}This is my workplace\n{1A}I will work hard from now
+0X590374	32	@[10]\nreceived @[11]\nand put it in @[12]'s bag
+0X590395	18	@[12]\nreceived @[11]
+0X59D5E6	58	@[10]\nused Thought Wave{1B}\n{1A}\nBut...\nthe stone tablet is\nbroken{1A}letters unreadable
+0X5A5741	15	@M's\nwound healed
+0X5A5763	15	@Q's\nwound healed
+0X5A5785	15	@D's\nwound healed
+0X5A57A7	15	@M's\nwound healed
+0X5A57B7	15	@Q's\nwound healed
+0X5A57C7	15	@D's\nwound healed
+0X5C2747	74	@S\nput soft powder on\nRock Man Rock's feet{1B}\nthen{1A}the rock there\nbecame soft\nthorns{1A}fell off{1A}one by one
+0X5C7D36	3	[10]e[15]
+0X5E6F6D	18	@S\nplaced the statue
+0X5E6FC9	17	But{1A}@M\nis dead
+0X630F04	45	{1E}Hello{1B}{1A}You're a traveler\n{1A}Traveling is hard\n{1A}Well{1A}take it slow
+0X6311ED	15	@S\nused @[11]
+0X639A58	39	{1E}Are you tired?\n{1A}Then{1A}in good health\n{1A}continue your journey
+0X642FB1	80	{1E}Gyah {1B} {1A}Gyah {1B} {1E}Pterad descended {1B} {1E}Gyah {1B} {1A}What's up {1A}You'
+0X67A2EA	48	{1E}You{1A}crossed the sea\nand came here\n{1A}Something big is happening\nin this castle{1A}
+0X67A31B	44	{1E}Really{1A}thanks to you\n{1A}this castle is now\nbright as before\n0X
+0X69EBDD	4	iguroo
+0X6A3DF1	23	A treasure chest\ncontained @[11]gold
+0X6A3E30	19	A treasure chest\ncontained @[11]
+0X6B11C7	47	{1E}I will surely\n{1A}earn Lord Gheel's favor\n{1A}and become a proper\n{1A}evil soldier
+0X6B11F7	41	{1E}We{1A}fight for Lord Gheel{1A}\n{1A}You won't leave{1B}
+0X6B12B6	41	{1E}We are\n{1A}fighting for Lord Gheel.{1B}\n{1A}You will not return.{1B}
+0X6B1341	43	{1E}I am happy.\n{1A}To be of use to Lord Gheel\n{1A}is like a dream.
+0X6B146F	16	@S blew @[11].
+0X6C877E	58	@[10] used\n{1A}the thought wave.{1B}\n{1A}\nHowever...\nthe stone tablet is\n{1A}broken
+0X6D571C	30	Then...\nanswering the song\nthe cave entrance opened
+0X6E7CCA	17	Then{1A}@[10]\nstarted to grow.
+0X6FADAE	10	{1E}Mo ooo{1A}Mo mo o
+0X6FADB9	6	{1E}N mo oon
+0X731A58	18	@[12]\nreceived\n@[11].
+0X731B00	164	{1E}This Sea God horn must\n{1A}be thrown into the sea\n{1A}between the Two Childre
+0X7443DD	18	@[12]\nreceived\n@[11].
+0X74C924	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep going without losing
+0X74CB93	22	{1E}There are\n{1A}no cursed people.
+0X7562D5	49	{1E}U-{1A}cold, cold.{1B}\n{1A}Really\n{1A}what is this coldness.{1B}\n{1A}Heh-heh-heh!
+0X77166E	31	{1E}Ice monsters\n{1A}surround me\n{1A}I'm very\n{1A}anxious.
+0X771BE3	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X772317	47	{1E}@[10]@[11] to raise level\n{1A}accumulate more experience\n{1A}and keep going
+0X78323B	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X783407	22	{1E}There are no cursed people
+0X78348D	47	{1E}@[10]@[11] to raise level\n{1A}accumulate more experience\n{1A}and keep going
+0X78D87C	53	{1E}Hiee~ in this cold\n{1A}you reached Opu village.\n{1A}Welcome to Poko village.
+0X7944A0	4	To rise
+0X7A034D	17	@[10]\n@[11]\nhanded over
+0X7A035F	30	@[10]\nfrom @[12]'s bag\nhanded over @[11].
+0X7A03D1	53	{1E}If your companion dies\n{1A}please use this star sand\n{1B}\nThank you very much
+0X7A0610	50	Weird flute sound heard\n{1B}\nWhat happened\n@[10] could not move
+0X7A79A9	38	{1E}What happened?\n{1A}What happened?\n{1A}Grandson vanished.
+0X7A7ACC	32	{1E}Eh~\n{1A}my child disappeared\n{1B}?\n{1A}Hmm... Batta
+0X7B9D4C	38	@[10]\nput @[11]@[10] gold in\nthe telescope fee slot
+0X7B9D9B	44	But @[10]\nhad no telescope fee\nso could not see
+0X7B9DE8	44	But @[10]\nhad no telescope fee\nso could not see
+0X7B9E35	38	@[10]\nput @[11]@[10] gold in\nthe telescope fee slot
+0X7CA58D	55	{1E}Well\n{1A}glad you're well.\n{1A}The dress you sent\n{1A}is kept safely.
+0X7D74D7	7	Earthquake{1B}
+0X7D74DF	30	Unfortunately\n@[10] slipped and fell.
+0X7D7511	30	What\nthe quake shock\nmade the island flow.
+0X7D7530	7	Earthquake{1B}
+0X7E3204	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X7E3242	47	{1E}Oh @M\n{1A}what a pity\n{1A}revived by my spell
+0X7E333C	42	{1E}When in trouble\n{1A}it's mutual.\n{1A}So\n{1A}keep traveling.
+0X7E3367	39	{1E}Are you tired?\n{1A}So\n{1A}keep traveling.
+0X7E3500	57	When in trouble\nit's mutual\nrest assured\n{1A}I will perform a free\nrevival spell
+0X7E353A	22	{1E}No one to revive.
+0X7E3580	22	{1E}There are no cursed people
+0X7E3606	47	{1E}@[10]@[11] to raise level\n{1A}accumulate more experience\n{1A}and keep going
+0X7F0695	47	{1E}Well\n{1A}the village hero...\n{1A}good\n{1A}thank you very much
+0X7F0DF9	47	{1E}Wow\n{1A}you\n{1B}\n{1A}defeated evil Gozamic.\n{1A}Impressive.
+0X7F19BA	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X7F1A73	39	{1E}Are you tired?\n{1A}So\n{1A}keep traveling.
+0X7F1C29	22	{1E}There are no cursed people
+0X7F1CAF	47	{1E}@[10]@[11] to raise level\n{1A}accumulate more experience\n{1A}and keep going
+0X8090C7	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X809293	22	{1E}There are no cursed people
+0X809319	47	{1E}@[10]@[11] to raise level\n{1A}accumulate more experience\n{1A}and keep going
+0X809595	17	@[10]\n@[11]\nreceived
+0X8096F6	17	@[12]\n@[11]\nreceived
+0X816C89	47	{1E}@[10]@[11] to raise level\n{1A}accumulate more experience\n{1A}and keep going
+0X820B0D	18	@S\nplaced the statue
+0X820C18	17	But @M\nis dead
+0X85FEAE	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X86007A	22	{1E}There are no cursed people
+0X888D28	17	@[10]\n@[11]\nreceived
+0X888E8C	17	@[12]\n@[11]\nreceived
+0X889BE8	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X889DB4	22	{1E}There are no cursed people
+0X889E3A	47	{1E}@[10]@[11] to raise level\n{1A}accumulate more experience\n{1A}and keep going
+0X88AC61	31	{1E}Then\n{1A}when it's done\n{1A}please come again
+0X88B1F4	17	@[10]\nreceived\n@[11].
+0X88B351	17	@[12]\nreceived\n@[11].
+0X88B363	33	@[10]s\nhave too much\nand can't accept it.
+0X88F804	19	@S\nused spirit water.
+0X897E59	17	@[10]\nreceived\n@[11].
+0X897EF3	49	{1E}I saved the village {1A}\n{1A}I will never forget\n{1A}Please stay healthy
+0X898A05	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X898BD1	22	{1E}No cursed people.
+0X898C57	47	{1E}@[10] needs\n{1A}more\n{1A}@[11] experience.
+0X8AA604	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X8AA880	47	{1E}@[10] needs\n{1A}more\n{1A}@[11] experience.
+0X8B9337	61	{1E}@M-do is\n{1A}the last hope star.\n{1A}Do not bow to evil.\n{1A}Keep traveling.
+0X8B93F0	39	{1E}Are you tired? {1A}\n{1A}Then be healthy\n{1A}and continue your journey
+0X8B95A6	22	{1E}No cursed people.
+0X8B962C	47	{1E}@[10] needs\n{1A}more\n{1A}@[11] experience.
+0X8BA12D	35	{1E}Otoutan {1B}\n{1A}Otoutan... come home\n{1A}Otoutan {1B}
+0X8CD9FD	28	@[10] is\n@[12] discarded\n@[11] received
+0X8CDA41	23	@[10] is\n@[11]\nstopped receiving
+0X8CE67A	59	Meteor whip\n{1A}equipped\n{1A}attack +[18][15]\n{1A}can attack repeatedly
+0X8D8500	19	@[10] is\nremembered Ena's song
+0X8E121B	22	{1E}There are no cursed people
+0X8E12A1	47	{1E}@[10] must gain\n{1A}more[11]experience\n{1A}to level up
+0X90FF3C	18	@S is\nplaced the statue
+0X910047	17	However {1A}@M is\ndead
+0X910059	28	@Q cannot use\n{1A}the Great Priest's sword
+0X946897	16	@S is\nused @[11]
+0X9468A8	15	Broke the evil barrier
+0X9618C0	39	{1E}But that is useless\n{1A}because...\n{1A}I am the king
+0XA2A881	26	@[12] is\n@[11]\nput into @[10]'s bag
+0XA2AC99	39	{1E}@[10]-sama will surely\n{1A}defeat Emperor Gheel\n{1A}I believe {1B}
+0XA2AF34	18	@[10] is\nreceived @[11]
+0XA2AFC8	39	{1E}@[10]-sama will surely\n{1A}defeat Emperor Gheel\n{1A}I believe {1B}
+0XA3567A	21	@[10] is\nreceived the seal of Yua
+0XA358BB	19	Something broke\n{1A}on the right {1B}
+0XA49AF3	17	@[10]'s HP\nrecovered
+0XA5A544	55	{1E}Emperor Gheel-sama {1B}{1A}look\n{1A}now {1A}I will sacrifice\n{1A}this fool's soul\n{1A}to Gheel-sama {1B}
+0XA5A5B8	21	@[10] is\nreceived the seal of Shea
+0XAA56B7	21	Princess @Q\ncannot use @[11]
+0XAA5742	33	The door is {1A}closed\nCannot enter
+0XAA579E	15	What\n@[11] is\ngrowing
+0XAA5822	40	Felt a human presence\ninside the house {1B}\nBut {1A}cannot enter
+0XAEECFC	54	@[10] is\n{1A}using Thought Wave {1B}\n{1A}\n{1A}Then {1A}strangely\n{1A}it was sucked\n{1A}into the mountain {1B}
+0XB1270F	21	@[10] obtained\n{1A}the seal of Ameri
+0XB1285C	52	{1E}Well {1A}do as you like\n{1A}I look forward
+0XB128A9	31	What {1B}\nThe door is {1A}locked {1B}\nCannot get out
+0XB1298C	22	@[10] pressed\n{1A}the statue's switch
+0XB129A3	17	Then...\nthe stairs appeared
+0XB28E64	18	@M's {1A}MP recovered
+0XB5BE7C	21	@[10] is\nreceived the seal of Oria
+0XB6DED9	31	What {1A}the treasure chest\nwas a bomb set by Onada
+0XB6DEF9	26	@M is\n{1A}taking\n{1A}@[11] points\n{1A}of damage {1B}
+0XC00E5D	41	{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Oomatsuri {1A}{1A}Takahisa\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Akematsu {1A}{1A}Naoto
+0XC00E87	41	{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Matsuo {1A}{1A}Hiroyuki\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Kitaide {1A}{1A}Kazuhiko
+0XC00EB1	41	{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Chiba {1A}{1A}Keiichi\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Nakahara {1A}{1A}Ichihiko
+0XC00FE9	41	{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Takahashi {1A}{1A}Mitsuhiko\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Tsubota {1A}{1A}Kazuo
+0XC01013	41	{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Toda {1A}{1A}Masahide\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Tabata {1A}{1A}Akira
+0XC1934E	3	[18][10]
+0XC25AA4	24	@[10] are\nfollowed Bing's\nwords
+0XC25ABD	58	The seal of Monbit\nshone {1B}\n{1A}\n{1A}The seal of Ous\n{1A}was guided\n{1A}and fit
+0XC25AF8	21	@[10] is\nreceived the seal of Ous
+0XC25B31	37	{1E}Hoho...\n{1A}There is no way\n{1A}Prepare yourself {1A}shall we
+0XC25DB0	46	{1E}I ask again\n{1A}discard the Aurora mirror\n{1A}and serve\n{1A}as my subordinate {1B}
+0XC39667	17	@[10]'s HP\n{1A}restored {1B}
+0XC39679	43	{1E}Then {1A}are you ready...\n{1A}Go {1B}{1A}my avatar\n{1A}Shadow Warrior {1B}
+0XC39824	17	@[10]'s HP\n{1A}restored {1B}
+0XC3985F	31	{1E}I can speak\n{1A}only because\n{1A}it's a secret\n{1A}for sure {1B}
+0XC6268A	25	What\n{1A}on the table\n{1A}is\n{1A}@[11] {1B}
+0XC70262	16	@S is\n{1A}using\n{1A}@[11] {1B}
+0XC70355	50	{1E}We all\n{1A}will open a hole\n{1A}so you\n{1A}can sneak into\n{1A}the castle {1B}
+0XC70388	33	{1E}When this happens\n{1A}being small\n{1A}is convenient {1B}
+0XC704F4	16	@S is\n{1A}using\n{1A}@[11] {1B}
+0XCD21D3	6	10th try
+0XCDB6DF	4	[10][11]
+0XD14953	31	{1E}Taste evil's fear\n{1A}thoroughly{1B}
+0XD14973	38	{1E}Hahaha{1A}You now\n{1A}know you can't\n{1A}escape{1B}
+0XD1499A	54	{1E}Arise{1B}{1A}my servants{1B}\n{1A}Follow my life{1A}and wake\n{1A}to my voice{1B}
+0XD149D1	41	{1E}\n{1A}{1A}\n{1A}{1A} (previous attempt: {1E}\n{1A}{1A}\n{1A}{1A}  [empty-after-tags])
+0XD149FB	40	{1E}Reda{1A}has returned{1B}\n{1A}Reda{1A}this time\n{1A}for Gheel-sama{1A}
+0XD14A24	39	{1E}Gufufu{1A}Gheel-sama\n{1A}this Barb{1A}has returned\n{1A}with more power{1B}
+0XD14A4C	51	{1E}Bull{1A}bows\n{1A}now for Gheel-sama\n{1A}we join forces{1A}to fight{1B}
+0XD14A80	52	{1E}Hohoho{1A}I am Bing\n{1A}these insects are\n{1A}left to us{1A}\n{1A}[15] evil kings{1B}
+0XD14B51	53	{1E}Destroy those\n{1A}who fear not me{1B}\n{1A}Annihilate the\n{1A}Monbit tribe{1B}\n{1A}  {1B}
+0XD14B87	14	{1E}Go{1B}{1A}black dragon{1B}
+0XD14B96	42	{1E}Nununo{1B}\nYou still\n{1A}dare challenge{1A}me{1B}
+0XD14BC1	19	{1E}Unforgivable{1B}\n{1A}No pardon{1B}
+0XD14BD5	26	{1E}Defeat and\n{1A}split into eight{1A}\n{1B}
+0XD14F48	31	@[11]{1A}{1B}\n@[11]\n{1A}
+0XD14F68	46	{1E}Those wounded{1A}in battle{1B}\n{1A}I heal with\n{1A}my power{1A}and give\n{1A}strength again{1B}
+0XD14F97	31	@[11]{1A}{1B}\n@[11]\n{1A}
+0XD4028C	13	@M has\nresurrected{1B}
+0XD402B6	39	{1E}Those wounded{1B}\n{1A}I heal with\n{1A}my power{1B}\n{1A}and give\n{1A}strength again{1B}
+0XDD5AD5	12	Race results
+0XDD5C94	22	The race ticket\nbought{1A}lost{1A}
+0XE042FE	33	{1E}Look{1A}\nwe've returned\n{1A}to our original\nforms{1B}
+0X090711	6	Out comes jump
+0X091E88	4	Stuck
+0X091EC4	49	, disk full, cannot save. Change path
+0X091EF6	49	, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,
+0X091F28	49	, , (press any key to continue),
+0X0B5D8D	6	Attack power
+0X12A277	26	Holy dragon @D flaps great wings
+0X12CB52	24	@D feels better and stops crying
+0X12CB80	24	@D feels better and stops crying
+0X12E6F1	99	Seal of Yua is symbol of Yua land\nGod who protects light of heaven\nSeal of Yua used in shrine\nDragon egg cracks and shows form on earth
+0X12E755	97	Seal of Oria is symbol of Oria land\nGod who protects green earth\nHigh priest uses Oria seal\nBaby dragon evolves into child dragon
+0X12E7B7	97	Seal of Sea is symbol of Sea land\nGod who protects pure water\nHigh priest uses Sea seal\nChild dragon evolves into seed dragon
+0X12E819	100	Seal of Ameri is symbol of Ameri land\nGod who protects nature's warmth\nHigh priest uses Ameri seal\nSeed dragon evolves into fire dragon
+0X12EC1C	57	Seal of Ameri in Monbit ring\nSeal of Ameri shines with orange light
+0X12EC56	41	From Ameri seal orange light envelops @D
+0X12EC80	99	Now by Ameri seal @D becomes fire dragon\n@D can breathe fire\n@D's wounds heal\n@D's body fills with power
+0X12ECE4	56	Seal of Ameri in Monbit ring\nSeal of Ous shines with love's light
+0X12ED1D	39	From Ous seal light envelops @D
+0X12ED45	113	Now by Ous seal @D becomes sword dragon\n@D can fly with @M and @Q\n@D's wounds heal\n@D's body fills with power
+0X1337C9	44	@[10] (Angel Bow)\nAim at distant enemy and confuse
+0X1340A1	8	@[14] Thunder strikes
+0X135954	21	Quinanto takes battle stance
+0X13597D	56	Evil king Elro takes battle stance\nSimultaneously uses evil power\nDark clone
+0X1359B6	22	Shadow warrior takes battle stance
+0X135A14	22	\n{1A}
+0X135A2B	22	\n{1A}
+0X135A42	21	\n{1A}
+0X135A6D	22	\n{1A}
+0X135A84	21	\n{1A}
+0X135AE9	22	\n{1A}
+0X135B6D	30	{1E}{1A}\n{1A}\n{1A}{1A}
+0X135C5D	13	{1A}
+0X135C6B	10	{1A}
+0X135C76	74	{1E}{1A}{1B}\n{1A}{1A}......\n{1A}\n{1E}...\n{1A}{1A}......\n{1A}...{1B}\n{1A}
+0X135CC1	10	{1A}
+0X135D8B	14	{1A}
+0X135DDA	114	{1E}{1A}......\n{1A}{1A}\n{1A}{1A}......\n{1E}......\n{1A}{1A}......\n{1A}{1A}......\n{1E}{1A}\n{1A}{1B}\n{1A}\n{1A}
+0X135F15	24	\n{1A}
+0X136711	37	\n{1A}{1B}\n{1A}\n{1A}
+0X136737	21	\n{1A}
+0X136784	19	<D3?>\n{1A}
+0X136798	21	<D3?>\n{1A}
+0X1367C2	21	\n{1A}
+0X136888	22	{1E}\n{1A}
+0X136CD5	48	{1E}{1A}{1B}\n{1A}{1A}......\n{1A}{1A}{1B}\n{1A}
+0X136D06	12	{1A}
+0X136D13	11	{1A}
+0X136D54	80	{1E}{1B}\n{1A}...............\n{1A}{1A}\n{1E}...\n{1A}......{1B}\n{1A}.........{1B}\n{1A}
+0X136DA5	11	<D3?>{1A}
+0X136DB1	13	<D3?>{1A}
+0X136DED	13	{1A}
+0X136E08	11	{1A}
+0X136E22	12	{1A}
+0X136E76	49	{1E}{1A}{1B}\n{1A}{1A}......\n{1A}{1A}{1B}\n{1A}
+0X136F28	68	{1E}{1A}\n{1A}{1B}\n{1A}\n{1E}\n{1A}{1A}\n{1A}{1B}{1A}
+0X136F6D	69	{1E}\n{1A}\n{1A}{1A}\n{1E}{1A}\n{1A}{1A}\n{1A}
+0X137016	61	{1E}\n{1A}\n{1A}{1A}\n{1E}{1A}\n{1A}\n{1A}
+0X137685	109	{1E}Grrr{1B}{1A}never\n{1A}you\n{1A}Geel\n{1E}transform\n{1A}must\n{1A}no\n{1A}no way{1B}\n{1E}See{1B}{1A}my\n{1A}form{1B}\n{1A}know\n{1A}my\n{1A}power\n{1A}hidden (previous attempt: {1E}Grrr{1B}{1A}never\n{1A}you\n{1A}Geel\n{1E}transform\n{1A}must\n{1A}no\n{1A}no way{1B}\  [13 lines - cut 7])
+0X1376F3	67	{1E}I\n{1A}changed\n{1A}so\n{1A}ready\n{1E}now\n{1A}better\n{1A}not\n{1A}go (previous attempt: {1E}I\n{1A}changed\n{1A}so\n{1A}ready\n{1E}now\n{1A}better\n{1A}not\n{1A}go  [10 lines - cut 4])
+0X19F436	3	{1A} (previous attempt: {1A}  [empty-after-tags])
+0X19F43A	3	[19] (previous attempt: [19]  [empty-after-tags])
+0X19F43E	3	[18] (previous attempt: [18]  [empty-after-tags])
+0X19F442	3	[10] (previous attempt: [10]  [empty-after-tags])
+0X19F46A	3	[10] (previous attempt: [10]  [empty-after-tags])
+0X19F46E	3	[10] (previous attempt: [10]  [empty-after-tags])
+0X19F472	3	[10] (previous attempt: [10]  [empty-after-tags])
+0X1D12E5	54	@[10]\nused mind wave{1B}\n{1A}\nthen\nstrange\nrock mountain\nsucked (previous attempt: @[10]\nused mind wave{1B}\n{1A}\nthen\nstrange\nrock mountain\nsucked  [7 lines - cut 1])
+0X231C2D	57	{1A}chest\n{1A}egg\n{1A}father's letter\n{1B}\n{1A}\n@[M]\negg\n{1A}father's letter (previous attempt: chest\negg\nfather's letter\n{1B}\n{1A}\n@[M]\negg\nfather's letter  [8 lines - cut 2])
+0X2324AE	61	{1E}@[M]'s\nlast hope star\n{1A}evil\n{1A}no\n{1A}don't give up\n{1A}travel (previous attempt: {1E}@[M]'s\nlast hope star\n{1A}evil\n{1A}no\n{1A}don't give up\n{1A}travel  [7 lines - cut 1])
+0X2332B7	105	{1E}Monbit's Great Priest{1A}@[M]\n{1A}world's people\n{1A}now\n{1A}you\n{1A}only\n{1E}defeat\n{1A}15\n{1A}evil king\n{1A}stop\n{1A}Geel's\n{1A}ambition (previous attempt: {1E}Monbit's Great Priest{1A}@[M]\n{1A}world's people\n{1A}now\n{1A}you\n{1A}only\n{1E}def  [10 lines - cut 4])
+0X233AC0	97	{1E}village\n{1A}spy\n{1A}evil army\n{1A}people's heart\n{1A}stab\n{1A}good\n{1E}you\n{1A}youn (previous attempt: {1E}village\nspy\n{1A}evil army\n{1A}people's heart\n{1A}stab\n{1A}good\n{1E}you\n{1A}youn  [12 lines - cut 6])
+0X250B03	7	tudobabibabu (previous attempt: tudobabibabu  [over 4 - cut 4])
+0X250B0B	6	pifujifubupi (previous attempt: pifujifubupi  [over 3 - cut 3])
+0X250B12	9	punanejitote,ge (previous attempt: punanejitote,ge  [over 4 - cut 4])
+0X250B1C	9	punanejitote,ko (previous attempt: punanejitote,ko  [over 4 - cut 4])
+0X250B26	8	bahatodjibunudji (previous attempt: bahatodjibunudji  [over 4 - cut 4])
+0X250B2F	7	denatenedzu,ge (previous attempt: denatenedzu,ge  [over 4 - cut 4])
+0X250B37	7	denatenedzu,ko (previous attempt: denatenedzu,ko  [over 4 - cut 4])
+0X250B3F	8	pihenanoonahato (previous attempt: pihenanoonahato  [over 4 - cut 4])
+0X250B48	8	pinupe,tsunapute (previous attempt: pinupe,tsunapute  [over 4 - cut 4])
+0X26853E	18	{1E}outside\n{1A}dark\n{1A}scary (previous attempt: {1E}{1A}{1A}  [empty-after-tags])
+0X268636	79	{1E}e-en\n{1A}e-en{1B}\n{1A}mom\n{1A}angry\n{1A}\n{1E}bad kid\n{1A}ants\n{1A}eat\n{1A}you{1B}\n{1A}say\n{1A}scary (previous attempt: {1E}{1A}{1B}\n{1A}{1A}\n{1A}\n{1E}\n{1A}{1B}\n{1A}{1A}  [empty-after-tags])
+0X268686	47	{1E}still\n{1A}many\n{1A}people\n{1A}Geel\n{1A}bad\n{1A}see (previous attempt: {1E}{1A}\n{1A}{1A}\n{1A}  [empty-after-tags])
+0X268CEE	61	{1E}@{1A}\n{1A}last\n{1A}hope\n{1A}star\n{1A}evil\n{1A}no\n{1A}give up\n{1A}travel (previous attempt: {1E}@{1A}\n{1A}{1A}\n{1A}{1A}  [empty-after-tags])
+0X269265	52	{1E}save\n{1A}master\n{1A}thank\n{1A}you\n{1A}master\n{1A}well (previous attempt: {1E}{1A}\n{1A}{1A}\n{1A}{1A}  [empty-after-tags])
+0X2699F8	2	[14] (previous attempt: [14]  [empty-after-tags])
+0X2755CD	52	{1E}look\n{1B}{1A}all\n{1A}town\n{1A}fixed\n{1A}busy (previous attempt: {1E}{1B}{1A}{1A}\n{1A}{1A}\n{1A}{1A}  [empty-after-tags])
+0X27565E	60	{1E}light\n{1A}all\n{1A}people\n{1A}treasure\n{1A}statue\n{1A}safe\n{1A}watch (previous attempt: {1E}{1A}{1A}\n{1A}{1A}{1A}\n{1A}{1A}  [empty-after-tags])
+0X2756FF	42	{1E}you\n{1A}statue\n{1A}get\n{1A}back\n{1A}strong\n{1A}you (previous attempt: {1E}{1A}\n{1A}{1A}{1B}\n{1A}{1A}  [empty-after-tags])
+0X282426	2	[18]
+0X2829A2	2	[10]
+0X2A122C	104	{1E}controlling dragons...\n{1A}you're a Monbit{1B}\n{1A}please raise a strong\n{1E}dragon and defeat\n{1A}the evil emperor{1B}\n{1A}one last plea{1B}{1A}brother
+0X2A1295	109	{1E}the fortune teller\n{1A}said a dragon would\n{1A}be born in ruins{1B}\n{1E}he's always right\n{1A}so a dragon will\n{1A}save the world
+0X2A208B	104	{1A}my fortune says\n{1A}Elo is northeast of\n{1A}Doil's village, hiding\n{1A}under the plateau\n{1A}for his past sins...\n{1A}please help\n{1A}the Great Priest's son{1A}@M-do
+0X2A208C	103	\n{1A}{1A}\n{1A}{1A}\n{1A}...\n{1A}\n{1A}{1A}@
+0X2BE68F	112	{1E}Elo is weak to light{1B}\n{1A}so he stole it\n{1A}if we had dew grass...\n{1E}oops{1A}my bad{1A}just talking\n{1A}dew grass? I don't know\n{1A}it's by the lotus pond
+0X2F58FA	122	@M\nraised the Monbit ring\nhigh{1B}\nthe ring's seal\ngathered light\nbright red{1B}\nfrom the seal\nred light\nwrapped @[11]
+0X2F5A78	156	@[10]\n{1B}\n{1A}\nstrange thing\nletters floated\naltar, dragon egg\nhigh, holy Monbit ring\nraise it{1B}\nseal's seal\nGod's light\nwrap the egg
+0X31A4ED	102	{1E}thank you\nnow darkness gone\nlight returns{1B}\n{1E}people regain courage\nvillages rebuild\n{1A}look outside{1B}
+0X32CAFD	18	\n@[11]
+0X32CB84	18	\n@[11]
+0X330E29	18	\n@[11]
+0X3762C3	101	{1E}yo{1A}you{1B}\n{1A}remember? Horehore\n{1A}underground from Yuarland...\n{1E}scared now{1B}{1A}I quit\n{1A}you continue?{1A}stay well
+0X37D99C	114	{1E}......so... but\n{1A}ruins north of Arji\n{1A}must have cure\n{1E}please\n{1A}we can't enter\n{1A}@M-sama{1B}{1A}get the cure
+0X37DA76	106	{1E}@M-sama{1B}{1A}@M-sama{1B}\n{1A}thanks, villagers\n{1A}can move{1B}\n{1E}this is @[11]\n{1A}from all of Mokkoro\n{1A}please take
+0X37DE8B	90	{1E}brother saved us\n{1A}thank you for village\n{1E}but more\n{1A}scary ones exist\n{1A}stone statues\n{1A}stolen
+0X388719	53	{1E}Oh, this is the Great Priest.\n{1A}Thank you.\n{1A}Amerirand is saved.
+0X388910	41	{1E}I understand.\n{1A}I understand.\n{1A}It was done by a child.\n{1A}Oshi didn't even care.
+0X390213	33	{1E}The creepy castle to the south\n{1A}is the Evil King Reda's castle.
+0X3902F7	44	{1E}In this village,\n{1A}we used the broken Gano\n{1A}to drive away the monsters.
+0X390896	61	{1E}@M is the last star of hope.\n{1A}Do not submit to evil.\n{1A}Do not give up. Continue.
+0X390A62	22	{1E}There are no cursed people.
+0X390B93	39	{1E}Are you tired?\n{1A}Continue your journey in good health.
+0X391030	7	\n{1A} You're not tired.
+0X3A0A75	109	{1E}Do you know Maguda,\n{1A}Reda's subordinate?\n{1A}He stole the statues.\n{1E}Return the guardian statues\n{1A}and place them back,\n{1A}or Amerirand will drown in lava.
+0X3A0C51	49	{1E}East is the village of Liso.\n{1A}South from there is\n{1A}the Evil King Reda's castle.
+0X3AD839	115	{1E}Terrible.\n{1A}Terrible.\n{1A}Toby, the village alchemist,\n{1A}was taken to the western cave.\n{1E}He was making powder to harden\n{1A}the flowing lava.\n{1A}Oh no, what to do?
+0X3AD99D	152	{1E}Hic. Hot spring.\n{1A}I can't stop.\n{1A}Whee. Ah. It's fine.\n{1E}Oh.\n{1A}You look very human-faced.\n{1A}Like a legendary dragon...\n{1E}Whee. That's not right.\n{1A}I drank too much...\n{1A}Hic.
+0X3C6176	13	{1A} Gungunguh\n{1A}Pwah
+0X3C6C2F	97	{1E}Traveler,\n{1A}have you seen\n{1A}Amerirand?\n{1B}\n{1A}It's a mess...\n{1E}Gheel,\n{1A}Reda's subordinate,\n{1A}came and ruined it.
+0X3E3F08	4	[10][11] [10][11]chizu
+0X3E54EF	95	{1E}Please, Monbit.\n{1A}Feed the dragon\n{1A}lots of Dora fruit.\n{1B}\n{1E}Then\n{1A}raise it big and strong\n{1A}to defeat the evil Gheels.
+0X3EE364	103	{1E}Sea Land\n{1A}used to have clean water,\n{1A}but it's all polluted now...\n{1E}It must be the evil Gheel\n{1A}and his army doing it.\n{1A}They're truly evil.
+0X3EECA5	101	{1E}Good. The medicine was found.\n{1A}I'll stay here.\n{1A}\n{1E}You seem to have\n{1A}courage and ability\n{1A}I don't have.\n{1A}You'll surely achieve your journey's goal.
+0X49C559	91	{1E}The water is polluted\n{1A}because something happened to\n{1A}Sea Land's guardian statue.\n{1B}\n{1E}It's been the guardian of water\n{1A}since ancient times.
+0X4E63B8	178	@[10]\n{1A}used the wave spell.\n{1B}\n{1A}\n{1A}Strangely,\n{1A}letters appeared on the stone slab.\n{1B}\n{1A}\n{1A}When a dragon\n{1A}of the [13] kinds receives light,\n{1A}it becomes a water dragon\n{1A}and crosses the great sea.\n{1B}\n{1A}We too can cross the sea easily.\n{1A}Know that evil sprouts exist in the ocean.\n{1A}The people of Monbit\n{1A}will also begin with the ocean\n{1A}and measure safety.
+0X50B20B	117	{1E}Sea Land's statues are\n{1A}guardians of water.\n{1A}The polluted water will be purified.\n{1A}The sea of death will shine blue.\n{1B}\n{1E}Come outside and see.\n{1A}By the courage and strength of\n{1A}@[10],\n{1A}this world will now rise.
+0X50B2F9	51	Now the Great Priest's sword\n{1A}received the power of [15] statues\n{1A}and became a sacred sword\n{1A}with life.
+0X51D188	51	{1E}Did you know?\n{1A}A new shop called the Laundryman\n{1A}has opened in this town.
+0X51D1E9	47	{1E}No no no no no{1B}\n{1A}I had a terrible time with the Blagar.\n{1A}It was awful.
+0X51D219	37	{1E}The Elder lives in the house at the\n{1A}northwest corner of the town.
+0X5289E2	61	{1E}@M's is the last hope of the star.\n{1A}Do not bow to evil.\n{1A}Do not lose heart. Continue.
+0X52F5E5	55	{1E}It's very troublesome, @M-sama.\n{1A}Hurry up and save the Princess.
+0X52FC67	102	{1E}What?\n{1B}\n{1A}Your friend was taken to Pterad?\n{1A}So that... it's pitiful.\n{1E}We can do nothing.\n{1A}Just know that Pterad\n{1A}is said to live on an island nearby.
+0X52FCCE	134	{1E}If you walk leisurely,\n{1A}it's dangerous.\n{1A}What don't you know?\n{1E}In this village,\n{1A}recently\n{1A}Pterad monsters\n{1A}come here often\n{1A}to search for food.\n{1E}So everyone\n{1A}stays inside as much as possible.\n{1A}Be careful too.
+0X53862D	94	{1E}Zot<D3?>s village just east of there\n{1A}has a village called<D3?>sk.\n{1A}But a high mountain stands\n{1E}between them.\n{1A}To go to<D3?>sk village,\n{1A}you must cross the sea.
+0X59027F	144	{1E}This {1A}saved my life {1B} {1E}Thank you {1A} {1E}This Jinta  [wide 35 - cut 9]
+0X590310	37	{1E}This {1A}saved my life {1B} {1A}I waited {1A}for you {1B} {1A} {1E}I was waiting for you  [wide 56 - cut 30]
+0X5903F6	57	{1E}Thank you {1B} {1E}This locksmith Jinta  [wide 52 - cut 26]
+0X5A5751	17	@M {1A}regained consciousness  [over 1 - cut 1]
+0X5A5773	17	@Q {1A}regained consciousness  [over 1 - cut 1]
+0X5B33FA	85	{1E}I won't do bad things anymore I'm really a timid snowman {1E}Under the eternal snow I  [wide 57 - cut 31]
+0X5C2792	186	{1E}What the thorns were rusted spears {1B} {1E}Phew I feel good I'm saved {1E}Now it's my  [wide 36 - cut 10]
+0X5C7D3A	3	[10][17]zu (previous attempt: [10][17]zu  [over 1 - cut 1])
+0X5C7D3E	3	[17]ze (previous attempt: ,[17]ze  [over 1 - cut 1])
+0X5E6FDB	28	@Q {1A}cannot use the Great Priest's sword  [wide 38 - cut 12]
+0X5E70E7	51	Now the Great Priest's sword received the power of [15]statues and became a sacred sword  [over 3 - cut 3]
+0X610BFF	122	{1E}Well you came all the way to this island... {1A}We are from the big island next door {  [wide 82 - cut 56]
+0X630EA0	53	{1E}Hey isn't this town wonderful {1A}I think it's the most beautiful town in the world Yo  [wide 82 - cut 56]
+0X630ED6	45	{1E}Whew hic hehehe {1A}This town is heaven {1A}The wine is good and the sisters are prett  [over 3 - cut 3]
+0X630F32	56	{1E}I didn't believe in legends {1A}But I'm glad I came {1A}There really is such a wonderf  [wide 78 - cut 52]
+0X642DCD	36	Princess @Q {1A}joined @M and @D's  [over 4 - cut 4]
+0X642F07	50	{1E}I'm sorry {1B} {1A}Don't mind... {1A}I just felt uneasy because one of them was missin  [wide 74 - cut 48]
+0X69EBE2	4	(previous attempt: iiguroo  [over 1 - cut 1])
+0X69EBE7	4	(previous attempt: ikeuroo  [over 1 - cut 1])
+0X6B1106	55	{1E}Don't think of me as a girl and treat me sweetly it's terrible {1A}Though I look like  [wide 81 - cut 55]
+0X6B113E	46	{1E}You won't leave {1B} {1A}Just because you're a child {1A}don't treat evil soldiers lig  [over 2 - cut 2]
+0X6B116D	42	{1E}Hehehe {1B} {1A}The grown-ups are completely cowering before Lord Gheel  [wide 63 - cut 37]
+0X6B1198	46	{1E}You won't leave {1B} {1A}Just because you're a child {1A}don't treat evil soldiers lig  [over 2 - cut 2]
+0X6B1221	54	{1E}I'm awake {1B} {1A}Lord Gheel is the true king of this world {1B} {1A}The Monbit tribe  [wide 70 - cut 44]
+0X6B1258	46	{1E}You won't leave {1B} {1A}Just because you're a child {1A}don't treat evil soldiers lig  [over 2 - cut 2]
+0X6B1287	46	{1E}I am {1A}a proud {1A}evil soldier {1B} {1A}A loyal subordinate of Lord Gheel  [wide 60 - cut 34]
+0X6B12E0	49	{1E}What are you doing? {1A}Chattering aimlessly {1A}when you're off to conquer the world  [over 5 - cut 5]
+0X6B1312	46	{1E}You won't leave {1B} {1A}Just because you're a child {1A}don't treat evil soldiers lig  [over 5 - cut 5]
+0X6B1480	50	{1E}The flute's sound wipes away the children's evil hearts and instills the player's righ  [over 8 - cut 8]
+0X6C326B	15	Then a staircase appeared  [over 1 - cut 1]
+0X6C3585	58	@[10] used the mind wave {1B} {1A} {1A}But... the stone tablet is broken {1A}You can't rea  [wide 81 - cut 55]
+0X6C823F	6	[12]so (previous attempt: mo zo[12]so  [over 1 - cut 1])
+0X6C8246	5	aa u zo su (previous attempt: aa u zo su  [over 3 - cut 3])
+0X6C8257	6	also zo[12]zu da
+0X6C825E	5	ago, zo su
+0X6C826F	6	also zo[12]po da
+0X6C82A6	5	aku{1E}zo su
+0X6C82B7	6	also zo[12][17]chi
+0X6C82BE	5	a\nu zo su
+0X6C82CF	6	also zo[12]gu chi
+0X6C82D6	5	a[13]u zo su
+0X6C82DC	10	ro ge ji ro{1A}u zu pi zu[14]
+0X6C82E7	6	also zo[12]to chi
+0X6C82EE	5	a?\nzo su
+0X6C82FF	6	also zo[12]mu chi
+0X6C8306	5	a[19]-zo su
+0X6C8317	6	also zo[12]i chi
+0X6C832F	6	also zo[12]shou
+0X6C8336	5	ae, zo su
+0X6C8347	6	also zo[12]sa chi
+0X6C834E	5	ashi zo su
+0X6C835F	6	also zo[12]ne chi
+0X6C8377	6	also zo[12]ya chi
+0X6C837E	5	a\nu zo su
+0X6C83AE	5	a?[18]zo su
+0X6C83BF	6	also zo[12][1F]ji
+0X6C83C6	5	aka[19]zo su
+0X6C83D7	6	also zo[12]ji ji
+0X6C83DE	5	ashi[16]zo su
+0X6C83EF	6	also zo[12]ba ji
+0X6C83F6	5	aza{1B}zo su
+0X6C8407	6	also zo[12]yo ji
+0X6C840E	5	aze[15]zo su
+0X6C841F	6	also zo[12]ga ji
+0X6C844F	6	also zo[12]so ji
+0X6C8456	5	a?[12]zo su
+0X6C8467	6	also zo[12]fu ji
+0X6C846E	5	a-zo su
+0X6C847F	6	also zo[12]re ji
+0X6C8486	5	aza[16]zo su
+0X6FAD18	43	What a surprise{1A}@D\nbecame a Fire<73?>Yardragon.{1B}\n@D breathed fire
+0X7132FD	14	@M's fatigue relieved
+0X71330C	14	@Q's fatigue relieved
+0X71331B	14	@D's fatigue relieved
+0X74415E	98	{1E}Perhaps\n{1A}you left Noor's village\n{1A}hearing rumors?\n{1A}Are you @M-sama?\n{1E}Well\n{1A}as expected{1B}\n{1A}When you became\n{1A}dark{1A}I saved you\n{1A}I'm grateful
+0X744386	59	{1E}My friend is fine, but...\n{1A}You too\n{1A}be careful on your journey.\n{1A}Who knows
+0X7443F0	59	{1E}My friend is fine, but...\n{1A}You too\n{1A}be careful on your journey.\n{1A}Who knows
+0X74C9DD	39	{1E}Is your fatigue gone?\n{1A}Then\n{1A}continue your journey\n{1A}in good health
+0X74CC19	47	{1E}For @[10] to raise\n{1A}their level\n{1A}they need\n{1A}more @[11] experience\n{1A}to accumulate
+0X75C655	102	{1E}No way-{1B}{1A}It's so cold, no way-{1B}\n{1A}There is supposedly\n{1A}an island like paradise\n{1A}somewhere{1B}\n{1E}I want to go there-{1B}\n{1A}Eat delicious food on a warm island\n{1A}and play to my heart's content-{1B}
+0X75C6BC	61	{1E}Hey\n{1A}you\n{1A}if you're traveling\n{1A}you know, right?\n{1A}That legendary island\n{1A}is supposedly a monster island
+0X78D8B2	51	{1E}Someone defeated evil king Buel.\n{1A}Brave people like that\n{1A}existed
+0X7A7B55	48	{1E}We won't be fooled by\n{1A}strange flute sounds anymore.\n{1B}\n{1A}We wear earplugs
+0X7D7482	84	{1E}Now\n{1A}arrived in Ameriland\n{1B}\n{1E}We'll return to the island\n{1A}\n{1E}Defeat evil ones\n{1A}without bowing\n{1A}and win
+0X7D7538	124	{1E}Are you okay?\n{1A}I know?\n{1A}@Q\n{1B}\n{1E}Please\n{1A}wake up quickly.\n{1A}\n{1E}The village...\n{1A}Tara's village is in trouble.\n{1A}Wake up{1B}{1B}\n@M\nheard @Q's voice\nand realized
+0X7E17AE	49	{1E}Well\n{1A}Maranze village...\n{1A}\n{1A}\n{1E}Old woman\n{1A}you came\n{1A}I'm happy
+0X7E3272	44	{1E}I don't know\n{1A}but you look troubled.\n{1A}I'll revive your companions
+0X7F06C5	106	{1E}The village hero\n{1A}went to the west tower\n{1A}to retrieve the holy fire lamp.\n{1E}But... what happened?\n{1A}He hasn't returned\n{1A}I'm worried about the hero
+0X7F10DA	123	{1E}Go to the continent's depths?\n{1A}I won't stop you,\n{1A}but be very careful.\n{1E}Threats from evil ones\n{1A}led by evil king Buel\n{1A}are elite\n{1A}many froze to death
+0X820B20	174	{1E}Thank you very much.\n{1A}That power\n{1A}that courage\ntruly...\n{1A}You are from the Monbit tribe\n{1E}What a surprise\n{1A}how to express my gratitude...\n{1A}Now\n{1A}go outside\n{1A}and see{1B}\n{1E}Spring is arriving in Ameriland\n{1A}\n{1E}And now\n{1A}it will rise again\n{1A}as a green beautiful continent
+0X820C2A	28	@Q\ncannot use the Great Priest's sword
+0X820C47	51	Now\nthe Great Priest's sword\nreceived the power of @[15] statues\nand became a holy sword
+0X857B68	109	{1E}Hmph\n{1A}you're traveling?\n{1A}Curious one\nin these times...\n{1E}You don't need to come\n{1A}all the way to this ruined\n{1A}Ousland\n{1E}You look young\n{1A}so\n{1A}your life is precious
+0X88930C	176	{1E}I am composer Hanaoshi.\n{1A}I'm busy now.\n{1A}\n{1E}I must compose a town song\n{1A}to inspire the people quickly\n{1A}\n{1E}If you have time\n{1A}bring me someone\n{1A}who stimulates my creativity\n{1E}For example...\n{1A}yes{1B}\n{1A}the Great Priest\n{1A}rumored to have saved the town
+0X8893BD	118	{1E}I can\n{1B}\n{1A}I will compose a town song.\n{1B}\n{1A}Next time you visit the town\n{1A}music will flow through it{1B}\n{1E}Great Priest of Monbit\n{1A}I will compose a town song\n{1A}praising @M-sama's courage and strength and love
+0X88A761	59	Meteor's <D3?>chi (Meteor whip)\nEquipping it raises attack by @[18]@[15] points\nand enables continuous attacks
+0X88ACDB	50	{1E}I am a carpenter\n{1A}and the only one in the world\n{1A}who can make a holy weapon
+0X88AD0E	194	{1E}I am the smith\n{1A}the only one in the world\n{1A}who can make holy weapons\n{1E}But   to make holy weapons\n{1A}holy ore is needed\n{1A}I cannot get it\n{1E}So I cannot trade\n{1A}and am poor\n{1A}\n{1E}I thought\n{1A}you had\n{1A}holy ore (previous attempt: {1E}I am the smith\n{1A}the only one in the world\n{1A}who can make holy weapons\n{1E}But   [over 79 - cut 79])
+0X8971D3	73	{1E}My village has\n{1A}a treasure called\n{1A}Aurora's Mirror\n{1E}But\n{1A}only a woman\n{1A}can hold it (previous attempt: {1E}My cow and I\n{1A}will bark at good people[11]times\n{1A}at bad people[13]times\n{1A}h  [over 65 - cut 65])
+0X8CDDDB	90	{1E}My cow and I\n{1A}will bark at good people[11]times\n{1A}at bad people[13]times\n{1A}hahaha\n{1E}Also\n{1A}when Onada\n{1A}came\n{1A}it barked[13]times (previous attempt: {1E}My cow and I\n{1A}will bark at good people[11]times\n{1A}at bad people[13]times\n{1A}h  [over 65 - cut 65])
+0X8D8514	91	{1E}Are you\n{1A}leading a flying dragon{1B}?\n{1A}Then...{1A}Monbit's{1B}{1B}\n{1E}Oh{1B}\n{1A}all the world\n{1A}dreamed of this day\n{1A}and waited{1B} (previous attempt: {1E}Are you\n{1A}leading a flying dragon{1B}?\n{1A}Then...{1A}Monbit's{1B}{1B}\n{1E}Oh{1B}  [8 lines - cut 2])
+0X8E104F	61	{1E}@M is the last hope star\n{1A}Do not bow to evil\n{1A}Continue your journey (previous attempt: {1E}@M is the last hope star\n{1A}Do not bow to evil\n{1A}Continue your journey without de  [wide 37 - cut 11])
+0X90FF4F	174	{1E}Thank you{1B}\n{1A}Thank you{1B}\n{1A}\n{1E}Thus\n{1A}God's glory returns to Ousland\n{1A}beauty returns{1B}\n{1E}Also\n{1A}people's hearts\n{1A}return to peace{1B}\n{1A}\n{1E}Go outside\n{1A}see with your eyes{1B}\n{1A}Ousland rises (previous attempt: {1E}Thank you{1B}\n{1A}Thank you{1B}\n{1A}\n{1E}Thus\n{1A}God's glory returns to Ousland\n  [wide 30 - cut 4])
+0X910076	51	Now\n{1A}the Great Priest's sword\n{1A}received the power of[15]statues\n{1A}and became holy (previous attempt: Now\n{1A}the Great Priest's sword\n{1A}received the power of[15]statues\n{1A}and became a   [over 15 - cut 15])
+0X95FB61	133	@[10] used\n{1A}Thought Wave{1B}\n{1A}\n{1A}Then\n{1A}strangely\n{1A}characters appeared on stone\n{1A}\n{1A}This spring\n{1A}revives the dead\n{1A}heals the wounded{1B} (previous attempt: @[10] used\n{1A}Thought Wave{1B}\n{1A}\n{1A}Then\n{1A}strangely\n{1A}characters appeared o  [over 21 - cut 21])
+0XA25D6B	4	tehedede
+0XA25D81	4	ji jibu
+0XA29DE7	191	{1E}Wait{1B}\n{1A}Who are you{1B}\n{1A}\n{1A}\n{1E}This is Stoke's shrine\n{1A}No one\n{1A}passes through{1B}{1B}\n{1E}What{1B}?\n{1A}You are\n{1A}Monbit's Great Priest\n{1A}and the princess\n{1A}even a dragon{1B}\n{1E}We served\n{1A}Monbit's royal family\n{1A}and guarded the shrine\n{1E}I did not expect\n{1A}to meet you\n{1A}even in a dream\n{1A}Please pass (previous attempt: {1E}Wait{1B}{1A}Who are you{1B}\n{1A}\n{1A}\n{1E}This is the shrine of Stoke\n{1A}No one p  [over 3 - cut 3])
+0XA2A142	33	@[M] healed\n{1A}Power surged through\n{1A}@[M]'s body (previous attempt: @M's wounds healed{1B}\n{1A}Power surged through @M's body  [over 1 - cut 1])
+0XA2A164	41	Princess @Q healed\n{1A}Power surged through\n{1A}Princess @Q's body (previous attempt: Princess @Q's wounds healed{1B}\n{1A}Power surged through Princess @Q's body  [over 5 - cut 5])
+0XA2A18E	33	@[D] healed\n{1A}Power surged through\n{1A}@[D]'s body (previous attempt: @D's wounds healed{1B}\n{1A}Power surged through @D's body  [over 1 - cut 1])
+0XA2A1B0	195	{1E}Oh{1A}you are...{1B}\n{1A}Great Priest @M\n{1A}a living image of my father{1B}\n{1E}And the princess @Q\n{1A}too{1B}{1A}even\n{1A}raised a dragon\n{1E}Good\n{1A}truly good{1B}\n{1A}You endured\n{1A}hardship\n{1A}worked hard...{1B}\n{1E}God\n{1A}God of peace\n{1A}God of Monbit\n{1A}bless them{1B} (previous attempt: {1E}Oh{1A}you are...{1B}\n{1A}the Great Priest @M\n{1A}a living image of my father{1B}\n{1  [wide 28 - cut 2])
+0XA2A274	149	{1E}Oh{1B}?{1A}That is...\n{1A}not the royal seal{1B}\n{1A}\n{1E}If you hold the royal seal\n{1A}Monbit's seal\n{1A}will break{1B}\n{1E}The sword\n{1A}the legendary Great Priest's sword\n{1A}with its power\n{1A}defeat Emperor Gheel (previous attempt: {1E}Oh{1B}?{1A}That is...\n{1A}not the royal seal{1B}\n{1A}\n{1E}If you hold the royal sea  [over 7 - cut 7])
+0XA2A30A	52	{1E}Now\n{1A}descend the stairs\n{1A}and break the seal\n{1A}of the Great Priest's sword\n{1A}with the royal seal (previous attempt: {1E}Now\n{1A}descend the stairs\n{1A}and break the seal\n{1A}of the Great Priest's sword\n  [over 6 - cut 6])
+0XA2A922	101	{1E}Great Priest @M\n{1A}Please protect Princess @Q\n{1A}with your wisdom and courage\n{1A}and the dragon's power\n{1E}and surely\n{1A}defeat Emperor Gheel's ambition (previous attempt: {1E}Great Priest @M\n{1A}Please protect Princess @Q\n{1A}with your wisdom and courage\n{1A  [wide 39 - cut 13])
+0XA3563E	59	The seal of Monbit glowed{1B}\n{1A}\n{1A}The seal of Yua\n{1A}was guided\n{1A}and fitted into the seal of Monbit (previous attempt: The seal of Monbit glowed{1B}\n{1A}\n{1A}The seal of Yua was guided\n{1A}and fitted into t  [wide 34 - cut 8])
+0XA5A57C	59	The seal of Monbit glowed{1B}\n{1A}\n{1A}The seal of Shea\n{1A}was guided\n{1A}and fitted into the seal of Monbit (previous attempt: The seal of Monbit glowed{1B}\n{1A}\n{1A}The seal of Shea was guided\n{1A}and fitted into   [wide 34 - cut 8])
+0XAA56E9	30	The shrine of the\n{1A}Peace God of Monbit\n{1A}appeared (previous attempt: The shrine of the\n{1A}Peace God of Monbit\n{1A}appeared  [over 1 - cut 1])
+0XAA584B	72	@[10] used\n{1A}Thought Wave{1B}\n{1A}\n{1A}A gentle wave\n{1A}from the Tree of Life\n{1A}gave me strength (previous attempt: @[10] used\n{1A}Thought Wave{1B}\n{1A}\n{1A}A gentle wave\n{1A}from the Tree of Life in th  [over 4 - cut 4])
+0XAC9C5E	13	Entrance is blocked
+0XB126D4	58	The seal of Monbit glowed{1B}\n{1A}\n{1A}The seal of Ameri\n{1A}was guided\n{1A}and fitted into the seal of Monbit (previous attempt: The seal of Monbit glowed{1B}\n{1A}\n{1A}The seal of Ameri was guided\n{1A}and fitted into  [wide 34 - cut 8])
+0XB129B5	26	@[10] stopped\n{1A}pressing the statue's switch (previous attempt: @[10] stopped\n{1A}pressing the statue's switch  [wide 28 - cut 2])
+0XB5BE40	59	The seal of Monbit glowed{1B}\n{1A}\n{1A}The seal of Oria\n{1A}was guided\n{1A}and fitted into the seal of Monbit (previous attempt: The seal of Monbit glowed{1B}\n{1A}\n{1A}The seal of Oria was guided\n{1A}and fitted into   [wide 34 - cut 8])
+0XBD9B09	9	meke ro no zu[10
+0XBD9B13	5	ma jike,
+0XBD9B19	5	ro [10] , ke o {1B}
+0XC19347	2	[10] gi {1B}
+0XC1934A	3	, [10] i {1B}
+0XC25B0E	34	Instantly {1A}the Aurora mirror\n{1A}shone white\n{1A}blocking\n{1A}the red light {1B}
+0XC25CA2	37	Bing {1A}from those eyes\n{1A}emitted red light\n{1A}and shot\n{1A}@[10]'s eyes {1B}
+0XC25DDF	39	Bing {1A}from those eyes\n{1A}emitted red light\n{1A}and blinded\n{1A}@[10]'s eyes {1B}
+0XC2607F	39	Bing {1A}from those eyes\n{1A}emitted red light\n{1A}and blinded\n{1A}@[10]'s eyes {1B}
+0XC395CF	151	{1E}Hah {1B}{1A}You bring the dragon?\n{1A}Are you\n{1A}Monbit's Great Priest?\n{1A}Is Monbit\n{1A}still alive?\n{1E}So, with your\n{1A}skill,\n{1A}can you\n{1A}defeat the Evil Emperor Gheel?\n{1A}Let's\n{1A}test it.\n{1E}No HP\n{1A}means no talk.\n{1A}Fill your\n{1A}HP up.\n{1A}Detaso {1B}
+0XC70229	56	{1E}Oops {1B}\n{1A}be careful\n{1A}\n{1E}If you have\n{1A}the Bug Tool\n{1A}look\n{1A}there\n{1A}and see {1B}
+0XC703AA	43	{1E}So {1A}let's go...\n{1A}Come on {1A}everyone {1B}\n{1A}We'll go\n{1A}make a hole\n{1A}in the castle {1B}
+0XCABFE9	3	me [11] {1B}
+0XCABFED	3	11th try {1B}
+0XCABFF1	3	, 11th try {1B}
+0XCB5FEC	4	11th try {1B}
+0XCB5FF1	3	10th try {1B}
+0XCB5FF5	3	11th try {1B}
+0XCDB6D0	2	11th try {1B}
+0XD14B14	60	{1E}That power{1A}shatters the earth\n{1A}That voice{1A}thunders like\n{1A}evil dragon{1A}Black Dragon {1B}
+0XD14BF0	30	@M were\nstopped by the\nvoice of the\npeaceful god {1B}
+0XD4009D	170	Now{1A}dragon @D\nby the peaceful\nGod's power\nfinishes its\nfinal evolution\nholy dragon\nlegend says\nthe dragon's\nfinal form\nwith golden scales\nand strong limbs\nfull of power\nits eyes\nburn with courage\nand\n@D has\nlearned the\nultimate magic\nDragon Zuka {1B}
+0XD402DE	33	@M's wounds\nare healed{1B}\n@M's body\noverflows with\npower {1B}
+0XD40300	33	@Q's wounds\nare healed{1B}\n@Q's body\noverflows with\npower {1B}
+0XD40322	33	@D's wounds\nare healed{1B}\n@D's body\noverflows with\npower {1B}
+0XDD5AE2	22	What a\nwin{1B}\nthe race ticket\nbought{1A}won {1B}
+0XDDE2D8	69	{1E}Um{1A}\nCustomer{1B}\n{1A}\n{1E}You lack\nmoney{1A}I'll need\n[15][10]gold\nnext time\nbring it {1B}
+0XDE5F73	3	[10], lose {1B}
+0XDE5F77	3	[10][10]lose {1B}
+0XDE5F7B	3	[10]lose {1B}
+0XDE5F7F	3	[10]lose {1B}
+0XDE5F83	3	[10]lose {1B}

@@ -1,0 +1,70 @@
+# MENU-KANA-2: every composer row this gate walks. `state` = byte-identical to the JP
+# track (jp) or already ours (ours). `kana` = codes that are not intended ASCII (a row
+# with any is untranslated); `repaint` = codes whose page cell our build changed, so the
+# row draws our glyph over the JP one. Rewritten by
+# build/tr/composer_jp_rows_gate.py --report, kept so the card has one list to work from.
+ud	cells	state	hex	reading	kana	repaint	note
+0x0890A2	6	ours	af ce c4 8d d8 20	っほとヘり	AF,CE,C4,8D,D8		
+0x0890CC	6	ours	09 0a 0b 0c 0d 0f	ゾダヂヅデバ	09,0A,0B,0C,0D,0F		
+0x0890D6	6	ours	10 12 13 8e 15 16	ビベボホピプ	10,12,13,8E,15,16		
+0x0890E0	7	ours	17 18 ca 96 c7 cb cd	ペポはヨぬひへ	17,18,CA,96,C7,CB,CD		
+0x089127	4	jp	49 56 4e 4f	IVNO			
+0x089147	2	jp	20 3e				
+0x08915D	5	ours	41 54 4b 20 20	ATK			
+0x089168	5	ours	44 45 46 20 20	DEF			
+0x089173	5	ours	53 50 44 20 20	SPD			
+0x08918C	3	ours	53 65 65	See	65,65		
+0x089190	3	ours	55 73 65	Use	73,65		
+0x089239	12	jp	20 4c 56 20 20 20 20 20 20 20 20 20	LV			
+0x089295	9	jp	20 20 20 20 20 20 20 20 20				
+0x0892EC	9	jp	20 20 20 20 20 20 20 20 20				
+0x08932F	1	jp	04	ゴ	04		suffix cell after the two name rows (FC b0 36 / FC b5 36 = hero / companion name); glyph $04 is ゴ, meaning unknown, not repainted so it still draws JP art - check on screen
+0x089369	8	ours	20 57 49 53 de 20 20 20	WIS:	DE		
+0x089377	8	ours	20 56 49 54 de 20 20 20	VIT:	DE		
+0x089385	8	ours	20 53 54 52 de 20 20 20	STR:	DE		
+0x089393	8	ours	20 53 50 44 de 20 20 20	SPD:	DE		
+0x0893A1	8	ours	20 41 54 4b de 20 20 20	ATK:	DE		
+0x0893AF	8	ours	20 44 45 46 de 20 20 20	DEF:	DE		
+0x0893BD	8	ours	20 4d 41 58 20 48 50 de	MAXHP:	DE		
+0x0893CB	8	ours	20 4d 41 58 20 4d 50 de	MAXMP:	DE		
+0x0893D9	8	ours	20 53 48 41 44 4f 57 3a	SHADOW			
+0x0893F9	5	jp	20 45 58 de 20	EX:	DE		" EX:" is already English on the disc; only the stock colon tile is JP, and that tile is unrepainted, so the row draws correctly. Nothing to translate.
+0x08943D	4	ours	42 69 74 65	Bite	69,74,65		
+0x089449	3	ours	85 86 87	ナニヌ	85,86,87		
+0x089475	3	ours	88 89 8a	ネノハ	88,89,8A		
+0x08949E	8	ours	20 33 2d 48 69 74 20 20	3Hit	69,74		
+0x0894AE	8	ours	20 32 2d 53 74 61 67 65	2Stage	74,61,67,65		
+0x0894BE	8	ours	20 33 2d 53 74 61 67 65	3Stage	74,61,67,65		
+0x0894EB	5	ours	8b 90 91 20 05	ヒミムザ	8B,90,91,05		
+0x0894F6	5	ours	94 9a 9b 20 05	ヤレロザ	94,9A,9B,05		
+0x089501	5	ours	47 75 74 73 05	Gutsザ	75,74,73,05		
+0x08950C	5	ours	4c 75 63 6b 05	Luckザ	75,63,6B,05		
+0x089517	5	ours	9c a6 a7 a8 05	ワザ	9C,A6,A7,A8,05		
+0x089522	5	ours	4c 6f 76 65 05	Loveザ	6F,76,65,05		
+0x089553	4	ours	53 61 76 65	Save	61,76,65		
+0x089559	5	ours	52 61 69 73 65	Raise	61,69,73,65		
+0x089560	5	ours	43 75 72 73 65	Curse	75,72,73,65		
+0x089568	5	ours	47 72 6f 77 20	Grow	72,6F,77		
+0x089583	4	ours	43 72 73 31	Crs1	72,73		
+0x08958A	4	ours	43 72 73 32	Crs2	72,73		
+0x089591	4	ours	43 72 73 33	Crs3	72,73		
+0x089598	4	ours	43 72 73 34	Crs4	72,73		
+0x08959F	4	ours	43 72 73 35	Crs5	72,73		
+0x0895E2	7	jp	4d 4f 4e 42 49 54 32	MONBIT2		32	
+0x089603	7	jp	4d 4f 4e 42 49 54 33	MONBIT3		33	
+0x089624	7	jp	4d 4f 4e 42 49 54 34	MONBIT4		34	
+0x08962E	4	jp	20 20 20 06	ジ	06		three spaces plus the $06 icon cell - no word, a layout cell between rows.
+0x089654	2	jp	20 3e				
+0x089674	3	jp	20 20 3e				
+0x08968E	5	ours	53 74 6f 72 65	Store	74,6F,72,65		
+0x08968F	5	ours	53 74 6f 72 65	Store	74,6F,72,65		
+0x089695	4	ours	54 61 6b 65	Take	61,6B,65		
+0x0896AA	4	ours	47 6f 6c 64	Gold	6F,6C,64		
+0x0896AB	4	ours	47 6f 6c 64	Gold	6F,6C,64		
+0x0896B0	4	ours	49 74 65 6d	Item	74,65,6D		
+0x0896FD	5	ours	42 75 79 20 20	Buy	75,79		
+0x089705	5	ours	53 65 6c 6c 20	Sell	65,6C,6C		
+0x08970D	5	ours	4c 6f 6f 6b 20	Look	6F,6F,6B		
+0x089727	3	ours	55 73 65	Use	73,65		
+0x08972D	4	ours	47 69 76 65	Give	69,76,65		
+0x089733	4	ours	44 72 6f 70	Drop	72,6F,70		

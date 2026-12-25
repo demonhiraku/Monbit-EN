@@ -1,0 +1,4 @@
+# offset<TAB>reason (ONE line per row). Only CONTINUATION-ownership refusals are waived; every other
+# refusal still fails the run. The row must be complete in its own slot and the continuation must be
+# written by OUR rows, i.e. the marker-less class.
+0x199EAD	mid-word fragment: slot 0x199EAE+18 ends "...起きあ", the rest is the marker-less row at 0x199FF0 (+6 = " up.[1B]"), which we translate; both halves are ours so the continuation belongs to reinsert on purpose

@@ -1,0 +1,87 @@
+{
+ "_doc": "Voice subtitles: the 16 voiced lines with no text box (groups 3 = opening story, 32 = villain taunts). Key = script sector (voice_clips.tsv). Each segment: t/e = seconds from the clip start (Whisper large-v3 stamps, build/tr/voice_bare_asr.json), en = English. Draft translation by Claude 2026-12-11 from the raw ASR; names follow canon (Monbit tribe, Great Priest, Emperor Gheel, evil ones). 22105/21810/22489 were low-confidence ASR: check against the audio. Built by build/voice_subs_build.py.",
+ "17377": {"group": 32, "segments": [
+   {"t": 0.0, "e": 5.8, "en": "Well, well! Back again, are you? You won't leave here alive!"}]},
+ "17466": {"group": 32, "segments": [
+   {"t": 2.9, "e": 6.88, "en": "Know that there is nowhere left to run!"}]},
+ "21223": {"group": 3, "segments": [
+   {"t": 0.0, "e": 7.02, "en": "At the far edge of the vast universe, stars glittered silently like jewels."},
+   {"t": 8.14, "e": 16.28, "en": "Through it, a comet blazing like evil itself had wandered for three hundred years."},
+   {"t": 20.04, "e": 21.24, "en": "The comet Gheel."},
+   {"t": 22.86, "e": 27.54, "en": "It is said that wherever it passes, a world is doomed."}]},
+ "21332": {"group": 3, "segments": [
+   {"t": 0.0, "e": 6.68, "en": "And now the comet Gheel drew near the peaceful world of the Monbit tribe."}]},
+ "21359": {"group": 3, "segments": [
+   {"t": 5.5, "e": 7.8, "en": "Hey, what's that? Look at the sky!"},
+   {"t": 8.16, "e": 9.74, "en": "A sh-shooting star?"},
+   {"t": 9.74, "e": 15.64, "en": "No... that eerie light... it's... it's..."},
+   {"t": 18.26, "e": 21.5, "en": "C-c-comet Gheel!"}]},
+ "21446": {"group": 3, "segments": [
+   {"t": 8.54, "e": 13.4, "en": "As if mocking the people who feared the comet's approach,"},
+   {"t": 14.0, "e": 18.32, "en": "the evil ones gathered in the dark valley, rejoicing."},
+   {"t": 21.1, "e": 23.1, "en": "Lord Gheel!"},
+   {"t": 23.1, "e": 26.5, "en": "Our emperor!"},
+   {"t": 26.5, "e": 29.26, "en": "Lord Gheel!"},
+   {"t": 30.42, "e": 33.78, "en": "Silence, all of you!"}]},
+ "21586": {"group": 3, "segments": [
+   {"t": 0.0, "e": 9.0, "en": "After three hundred years, the comet Gheel has come to our skies."},
+   {"t": 9.0, "e": 18.0, "en": "Its light is the very source of the evil power we have awaited!"},
+   {"t": 18.0, "e": 27.3, "en": "Bathed in that shining light, our evil will swell, and we shall gain mighty power!"},
+   {"t": 27.3, "e": 33.5, "en": "Now, behold the comet Gheel!"},
+   {"t": 33.5, "e": 41.2, "en": "All of you, release your evil and gather it into me, into my arm!"},
+   {"t": 42.44, "e": 46.9, "en": "Comet Gheel, shine now!"},
+   {"t": 49.1, "e": 56.82, "en": "Unleash your light, the source of evil! Grant me great power!"}]},
+ "21810": {"group": 3, "segments": [
+   {"t": 0.0, "e": 4.92, "en": "Ooooh... RAAAAAGH!"},
+   {"t": 7.18, "e": 11.54, "en": "Inside my body... an unknown power!"},
+   {"t": 13.48, "e": 17.42, "en": "Truly, the comet Gheel is great!"},
+   {"t": 19.92, "e": 23.88, "en": "My power is now mighty beyond compare!"},
+   {"t": 26.16, "e": 28.94, "en": "I am Emperor Gheel!"},
+   {"t": 31.02, "e": 34.76, "en": "Nothing is impossible for us now."},
+   {"t": 35.86, "e": 40.34, "en": "With this power we shall crush the Monbit tribe"},
+   {"t": 42.4, "e": 46.26, "en": "and make the world our realm of evil!"},
+   {"t": 47.52, "e": 49.36, "en": "The world will be mine!"}]},
+ "22004": {"group": 3, "segments": [
+   {"t": 0.0, "e": 10.68, "en": "Y-Your Majesty! Terrible news! The evil ones have raised an army and declared war on the Monbit tribe!"},
+   {"t": 13.22, "e": 20.46, "en": "Wh-what?! So the comet Gheel was an ill omen after all..."},
+   {"t": 22.06, "e": 25.56, "en": "Hmm... Emperor Gheel."}]},
+ "22105": {"group": 3, "segments": [
+   {"t": 5.34, "e": 9.08, "en": "This is what you get for defying us!"},
+   {"t": 13.4, "e": 14.72, "en": "Help!"},
+   {"t": 15.84, "e": 17.36, "en": "Stop it!"},
+   {"t": 17.5, "e": 19.76, "en": "Stop!"}]},
+ "22183": {"group": 3, "segments": [
+   {"t": 0.0, "e": 3.42, "en": "Aagh! Aagh! Aagh!"},
+   {"t": 3.48, "e": 4.78, "en": "Ugh... wha-!"},
+   {"t": 5.06, "e": 6.78, "en": "Heeelp!"}]},
+ "22211": {"group": 3, "segments": [
+   {"t": 8.26, "e": 10.52, "en": "Everyone, do not falter!"},
+   {"t": 11.02, "e": 15.92, "en": "We of the Monbit tribe will defend the peace of the world to the end!"},
+   {"t": 17.18, "e": 18.86, "en": "Forward, all of you!"},
+   {"t": 19.5, "e": 23.02, "en": "Do not hand the world to the evil ones!"}]},
+ "22308": {"group": 3, "segments": [
+   {"t": 0.0, "e": 8.56, "en": "But before the overwhelming army of evil, the Monbit tribe fell one after another, and the peace of the world hung by a thread."},
+   {"t": 9.94, "e": 16.98, "en": "At last, the Monbits' Great Priest set out with his dragon for the final battle."}]},
+ "22375": {"group": 3, "segments": [
+   {"t": 0.0, "e": 13.88, "en": "Hah... hah... Curse you, Emperor Gheel! Why do you shatter the peace, torment the people and lay waste to the land?"},
+   {"t": 14.66, "e": 21.64, "en": "We of the Monbit tribe must guard this peace for all eternity."},
+   {"t": 22.26, "e": 28.94, "en": "This precious peace... we will never let you evil ones take it!"}]},
+ "22489": {"group": 3, "segments": [
+   {"t": 0.3, "e": 4.6, "en": "Fwahahahaha!"},
+   {"t": 4.8, "e": 8.68, "en": "Fools! Monbit tribe!"},
+   {"t": 9.84, "e": 11.74, "en": "Such arrogance!"},
+   {"t": 14.3, "e": 16.6, "en": "The world is ours!"},
+   {"t": 18.22, "e": 22.82, "en": "We demons of evil will never forget"},
+   {"t": 23.86, "e": 28.76, "en": "how you sealed our power beneath the earth,"},
+   {"t": 30.0, "e": 36.5, "en": "and how we were oppressed for three hundred years!"},
+   {"t": 36.5, "e": 43.0, "en": "Bathed in the comet Gheel's light, we now hold great power."},
+   {"t": 43.0, "e": 49.66, "en": "Now is the time to build our demon realm upon the earth, Great Priest!"},
+   {"t": 51.6, "e": 59.18, "en": "Only you remain. Even with a dragon at your side, what can you do?"},
+   {"t": 61.6, "e": 66.86, "en": "Hm? What say you? Will you surrender and join us?"},
+   {"t": 68.72, "e": 73.72, "en": "One such as you would be treated well."},
+   {"t": 78.9, "e": 84.28, "en": "Nonsense, Emperor Gheel! Cross swords with me!"}]},
+ "22820": {"group": 3, "segments": [
+   {"t": 0.0, "e": 5.8, "en": "Our precious peace will never, ever be yours!"},
+   {"t": 5.8, "e": 10.12, "en": "Here I come, Emperor Gheel!"},
+   {"t": 11.24, "e": 13.6, "en": "Taste my sword!"}]}
+}

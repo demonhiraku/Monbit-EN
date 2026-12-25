@@ -1,0 +1,548 @@
+offset	src_bytes	en
+0X131D85	59	<@[10]> MP @[11]\nAll near foes: ~[11][13][15] dmg.\n@[12] Vacuum Slash
+0X199E5F	61	Zzz... Zzz...\nSnore... Snore...\n{1E}\nStrange. This rock\nseems to be snoring\nin its sleep.
+0X4772AA	51	{1E}Search this island's pure\npond's waterside. Surely\nDrashin grass is there.
+0X8BA12D	34	{1E}Daddy!\nDaddy... come back!\nDaddy!
+0X15F3E4	6	DefPwr
+0X1719E4	6	DefPwr
+0X183FE4	6	DefPwr
+0X1965E4	6	DefPwr
+0X1A8BE4	6	DefPwr
+0X1BB1E4	6	DefPwr
+0X1CD7E4	6	DefPwr
+0X1DFDE4	6	DefPwr
+0X1F23E4	6	DefPwr
+0X2049E4	6	DefPwr
+0X216FE4	6	DefPwr
+0X2295E4	6	DefPwr
+0X23BBE4	6	DefPwr
+0X33CFE4	6	DefPwr
+0X34F5E4	6	DefPwr
+0X361BE4	6	DefPwr
+0X3F4BE4	6	DefPwr
+0X42BDE4	6	DefPwr
+0X43E3E4	6	DefPwr
+0X4509E4	6	DefPwr
+0X462FE4	6	DefPwr
+0X4755E4	6	DefPwr
+0X4F5FE4	6	DefPwr
+0X551DE4	6	DefPwr
+0X5643E4	6	DefPwr
+0X588FE4	6	DefPwr
+0X59B5E4	6	DefPwr
+0X5ADBE4	6	DefPwr
+0X5C01E4	6	DefPwr
+0X5E4DE4	6	DefPwr
+0X6099E4	6	DefPwr
+0X640BE4	6	DefPwr
+0X6531E4	6	DefPwr
+0X69C9E4	6	DefPwr
+0X6AEFE4	6	DefPwr
+0X6C15E4	6	DefPwr
+0X8B17E4	6	DefPwr
+0X9447E4	6	DefPwr
+0X97B9E4	6	DefPwr
+0X98DFE4	6	DefPwr
+0X9A05E4	6	DefPwr
+0X9B2BE4	6	DefPwr
+0X9C51E4	6	DefPwr
+0X9D77E4	6	DefPwr
+0X9E9DE4	6	DefPwr
+0X9FC3E4	6	DefPwr
+0XA0E9E4	6	DefPwr
+0XA20FE4	6	DefPwr
+0XA45BE4	6	DefPwr
+0XA581E4	6	DefPwr
+0XA6A7E4	6	DefPwr
+0XA7CDE4	6	DefPwr
+0XA8F3E4	6	DefPwr
+0XAA19E4	6	DefPwr
+0XAB3FE4	6	DefPwr
+0XAC65E4	6	DefPwr
+0XAD8BE4	6	DefPwr
+0XAEB1E4	6	DefPwr
+0XAFD7E4	6	DefPwr
+0XB0FDE4	6	DefPwr
+0XB223E4	6	DefPwr
+0XB349E4	6	DefPwr
+0XB46FE4	6	DefPwr
+0XB595E4	6	DefPwr
+0XB6BBE4	6	DefPwr
+0XB7E1E4	6	DefPwr
+0XB907E4	6	DefPwr
+0XC35DE4	6	DefPwr
+0XC483E4	6	DefPwr
+0XC5A9E4	6	DefPwr
+0XC6CFE4	6	DefPwr
+0XC7F5E4	6	DefPwr
+0XD24BE4	6	DefPwr
+0XD92FE4	6	DefPwr
+0XDA55E4	6	DefPwr
+0XDCA1E4	6	DefPwr
+0X12A3C5	27	Bag is full.\nDiscard something?
+0X12A42F	35	Music Room.\nChange data?
+0X12EBA9	114	{1E}By the Shia Seal's power,\n@D is a Sea Dragon now![1B]\n@D grew webbing![1B]\n{1E}It swims, carrying @M![1B]\n@D's wounds healed![1B]\nPower fills @D's body!
+0X131A7A	54	<@[10]> MP @[11]\n[11] group: ~[17][10] dmg.\n@[12] Thunder spell
+0X131BAD	56	<@[10]> MP @[11]\nRow of foes: ~[16][15] dmg.\n@[12] Aurora spell
+0X131BE6	56	<@[10]> MP @[11]\nRow of foes: ~[19][10] dmg.\n@[12] Aurora spell
+0X131C1F	57	<@[10]> MP @[11]\nRow of foes: ~[11][17][10] dmg.\n@[12] Aurora spell
+0X131CF9	80	<@[10]> MP @[11]\nNear [11] foes: [12][15][10] dmg.\nFar foes: [11][12][15] dmg.\n{1E}\n@[12] Piercing Light
+0X131D4A	58	<@[10]> MP @[11]\nAll near foes: ~[18][15] dmg.\n@[12] Vacuum Slash
+0X131E3A	59	<@[10]> MP @[11]\nAll near foes: ~[11][19][10] dmg.\n@[12] Vacuum Slash
+0X131EBC	49	<@[10]> MP @[11]\nHeal [11] ally [11][18][10] HP.
+0X131EEE	54	<@[10]> MP @[11]\nHeal all allies [12][10][10] HP.
+0X132108	56	<@[10]> MP @[11]\nNullifies magic/ability\neffects on enemies.
+0X1323B4	61	<@[10]> MP @[11]\nGuaranteed retreat.\nSome foes may resist.
+0X13242C	56	<@[10]> MP @[11]\nAll foes: ~[11][11][10] dmg.\n@[12] Airburst spell
+0X132465	56	<@[10]> MP @[11]\nAll foes: ~[11][16][10] dmg.\n@[12] Airburst spell
+0X1324D3	55	<@[10]> MP @[11]\n[11] foe: ~[13][10][10] dmg.\n@[12] Fireball spell
+0X13250B	55	<@[10]> MP @[11]\n[11] foe: ~[13][16][10] dmg.\n@[12] Fireball spell
+0X132543	55	<@[10]> MP @[11]\n[11] foe: ~[14][10][10] dmg.\n@[12] Fireball spell
+0X1326D4	68	<@[10]> MP @[11]\nSplit earth, seal nearby\nfoes deep underground.
+0X132719	54	<@[10]> MP @[11]\nAll foes: ~[11][13][15] dmg.\n@[12] Lightning spell
+0X132750	54	<@[10]> MP @[11]\nAll foes: ~[11][16][15] dmg.\n@[12] Lightning spell
+0X132787	54	<@[10]> MP @[11]\nAll foes: ~[13][10][10] dmg.\n@[12] Lightning spell
+0X132831	57	<@[10]> MP @[11]\nFar foes: ~[16][10] dmg.\n@[12] Supersonic spell
+0X13286B	62	<@[10]> MP @[11]\nMagic: reduces random\nencounters while active.
+0X132D19	47	@[10] (Evolution Moss)\nGlowing moss said to\nevolve creatures.
+0X133685	33	@[10] (Dirty Gem)\nA dull, dirty gem.
+0X133818	29	@[10]\nA dented, holey kettle
+0X1338C6	49	@[10] (Blast Shroom)\nThrow at the evil army\nto burst and deal damage.
+0X13395B	57	@[10] (Orola Mirror)\nA holy mirror that cures\nallies under Marineo magic.
+0X133995	27	@[10]\nAn old, holey umbrella
+0X13405A	25	Strong vs fire, thunder, ice
+0X1341E1	25	Strong vs fire, thunder, ice
+0X1340B6	32	Strikes fast, but attacks\nare easy to dodge.
+0X1340D7	32	Strikes fast, but attacks\nare easy to dodge.
+0X1340F8	32	Strikes fast, but attacks\nare easy to dodge.
+0X134221	28	Effective at both\nlong and close range
+0X134289	34	@[10] (@[12])\nEquipping this raises\n? points.
+0X134851	8	Stone Ax
+0X135C76	73	{1E}Gugu... Goo!\nThis shouldn't be...\n{1E}\nG... Gheel-sama, I'm so...\nSorry. We defeated Evil King\nEro.
+0X135D9A	48	{1E}Gu-guhoh! I never thought\nyou had such power...\nBeat Argol
+0X135EA1	64	{1E}Gii gii. Huh?\nSeems I made a\nmistake?\n{1E}\nYou are the Monbit\ntribe, right?\nGii gii. Sorry.
+0X136934	22	{1E}Please, I beg you,\nforgive me.
+0X136CD5	47	{1E}Ba-bafuh! No way...\nIt's a dream, just a dream!\nBeat Bakuda
+0X136DBF	44	{1E}Kii... kishoume...\nLord Onada too... Now...\nBeat Onada
+0X136E22	12	Beat Satorimes[1B]
+0X136E76	48	{1E}Ba-bafuh! No way...\nIt's a dream, just a dream!\nBeat Ice Baku
+0X15A273	30	@M's party won!\nGained @[11]G[1B]
+0X16CE78	30	@M's party won!\nGained @[11]G[1B]
+0X17E5A6	30	@M's party won!\nGained @[11]G[1B]
+0X18EA10	30	@M's party won!\nGained @[11]G[1B]
+0X1A41B1	30	@M's party won!\nGained @[11]G[1B]
+0X1B2702	30	@M's party won!\nGained @[11]G[1B]
+0X1C848D	30	@M's party won!\nGained @[11]G[1B]
+0X1DB79D	30	@M's party won!\nGained @[11]G[1B]
+0X1ED453	30	@M's party won!\nGained @[11]G[1B]
+0X1FC19E	30	@M's party won!\nGained @[11]G[1B]
+0X20E31E	30	@M's party won!\nGained @[11]G[1B]
+0X22405B	30	@M's party won!\nGained @[11]G[1B]
+0X23741A	30	@M's party won!\nGained @[11]G[1B]
+0X332B64	30	@M's party won!\nGained @[11]G[1B]
+0X346781	30	@M's party won!\nGained @[11]G[1B]
+0X35BEFC	30	@M's party won!\nGained @[11]G[1B]
+0X3EFEE0	30	@M's party won!\nGained @[11]G[1B]
+0X420A0A	30	@M's party won!\nGained @[11]G[1B]
+0X435723	30	@M's party won!\nGained @[11]G[1B]
+0X4483BD	30	@M's party won!\nGained @[11]G[1B]
+0X45B3C4	30	@M's party won!\nGained @[11]G[1B]
+0X469224	30	@M's party won!\nGained @[11]G[1B]
+0X4EA838	30	@M's party won!\nGained @[11]G[1B]
+0X5489CE	30	@M's party won!\nGained @[11]G[1B]
+0X580718	30	@M's party won!\nGained @[11]G[1B]
+0X591228	30	@M's party won!\nGained @[11]G[1B]
+0X5A870E	30	@M's party won!\nGained @[11]G[1B]
+0X5B4AE3	30	@M's party won!\nGained @[11]G[1B]
+0X5DA047	30	@M's party won!\nGained @[11]G[1B]
+0X5FFD17	30	@M's party won!\nGained @[11]G[1B]
+0X63B935	30	@M's party won!\nGained @[11]G[1B]
+0X648A73	30	@M's party won!\nGained @[11]G[1B]
+0X692EC2	30	@M's party won!\nGained @[11]G[1B]
+0X6A88E3	30	@M's party won!\nGained @[11]G[1B]
+0X6B64E9	30	@M's party won!\nGained @[11]G[1B]
+0X8ACC4D	30	@M's party won!\nGained @[11]G[1B]
+0X93F9F9	30	@M's party won!\nGained @[11]G[1B]
+0X970F64	30	@M's party won!\nGained @[11]G[1B]
+0X984031	30	@M's party won!\nGained @[11]G[1B]
+0X996728	30	@M's party won!\nGained @[11]G[1B]
+0X9A8C88	30	@M's party won!\nGained @[11]G[1B]
+0X9BA9D8	30	@M's party won!\nGained @[11]G[1B]
+0X9CB105	30	@M's party won!\nGained @[11]G[1B]
+0X9DEEDA	30	@M's party won!\nGained @[11]G[1B]
+0X9F6F41	30	@M's party won!\nGained @[11]G[1B]
+0XA09544	30	@M's party won!\nGained @[11]G[1B]
+0XA1A9AC	30	@M's party won!\nGained @[11]G[1B]
+0XA3AC49	30	@M's party won!\nGained @[11]G[1B]
+0XA539BB	30	@M's party won!\nGained @[11]G[1B]
+0XA5F88B	30	@M's party won!\nGained @[11]G[1B]
+0XA760F1	30	@M's party won!\nGained @[11]G[1B]
+0XA8728C	30	@M's party won!\nGained @[11]G[1B]
+0XA9A6A0	30	@M's party won!\nGained @[11]G[1B]
+0XAAF678	30	@M's party won!\nGained @[11]G[1B]
+0XAC1A77	30	@M's party won!\nGained @[11]G[1B]
+0XAD2C7F	30	@M's party won!\nGained @[11]G[1B]
+0XAE5A6B	30	@M's party won!\nGained @[11]G[1B]
+0XAF91B4	30	@M's party won!\nGained @[11]G[1B]
+0XB0A54F	30	@M's party won!\nGained @[11]G[1B]
+0XB16BF1	30	@M's party won!\nGained @[11]G[1B]
+0XB2C66C	30	@M's party won!\nGained @[11]G[1B]
+0XB3CB8F	30	@M's party won!\nGained @[11]G[1B]
+0XB4DE52	30	@M's party won!\nGained @[11]G[1B]
+0XB62EB6	30	@M's party won!\nGained @[11]G[1B]
+0XB71E18	30	@M's party won!\nGained @[11]G[1B]
+0XC2E9BE	30	@M's party won!\nGained @[11]G[1B]
+0XC4388F	30	@M's party won!\nGained @[11]G[1B]
+0XC653A9	30	@M's party won!\nGained @[11]G[1B]
+0XC771F1	30	@M's party won!\nGained @[11]G[1B]
+0XD19426	30	@M's party won!\nGained @[11]G[1B]
+0XD8D495	30	@M's party won!\nGained @[11]G[1B]
+0XD9C410	30	@M's party won!\nGained @[11]G[1B]
+0XDBDB3F	30	@M's party won!\nGained @[11]G[1B]
+0X15A292	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X16CE97	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X17E6F5	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X18EA2F	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X1A41D0	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X1B2721	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X1C84AC	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X1DB7BC	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X1ED472	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X1FC1BD	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X20E33D	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X22407A	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X237569	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X332B83	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X3467A0	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X35BF1B	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X3EFEFF	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X420A29	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X435742	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X4483DC	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X45B3E3	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X469243	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X4EA857	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X5489ED	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X55BD1F	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X580737	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X591377	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X5A872D	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X5B4B02	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X5DA066	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X5FFD36	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X63B954	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X648A92	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X692EE1	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X6A8902	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X6B6508	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X8ACC6C	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X93FA18	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X970F83	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X984050	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X996747	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X9A8CA7	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X9BA9F7	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X9CB124	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X9DEEF9	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X9F6F60	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XA09563	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XA1A9CB	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XA3AC68	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XA539DA	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XA5F8AA	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XA76110	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XA872AB	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XA9A6BF	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XAAF697	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XAC1A96	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XAD2C9E	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XAE5A8A	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XAF91D3	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XB0A56E	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XB16C10	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XB2C68B	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XB3CBAE	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XB4DE71	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XB62ED5	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XB71E37	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XB85C5F	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XC2E9DD	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XC438AE	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XC653C8	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XC77210	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XD19445	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XD8D4B4	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XD9C42F	28	@M\nwon the battle!\nGained @[11]G[1B]
+0XDBDB5E	28	@M\nwon the battle!\nGained @[11]G[1B]
+0X1BED41	26	@M took\n@[11] damage[1B]
+0XB6DEF9	26	@M took\n@[11] damage[1B]
+0X22C00B	45	{1E}The elder told us to\ngo and check on @M.
+0X22C43B	50	{1E}Tokos is to the east,\nbut quicksand has hit\nthat village hard.
+0X232554	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X268D94	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X283621	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X28F548	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X2AFAD3	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X2DD11E	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X37F4C8	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X39093C	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X3B54A4	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X3C7202	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X3DC002	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X3EF12F	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X4906D2	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X4DE1C0	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X528D6D	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X538E01	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X74CA6D	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X77216B	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X7832E1	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X7E33F7	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X7F1B03	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X80916D	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X816ADD	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X85FF54	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X889C8E	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X898AAB	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X8AA6D4	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X8B9480	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X8E10F5	35	{1E}To remove a curse,\nit costs @[10] gold.\nIs that okay?
+0X232C88	41	Travel Knife\nEquip to raise Atk by\n[17] points.
+0X28EE06	41	Travel Knife\nEquip to raise Atk by\n[17] points.
+0X232CB2	43	Travel Clothes\nEquip to raise Def by\n[16] points.
+0X269992	43	Travel Clothes\nEquip to raise Def by\n[16] points.
+0X269941	38	Dagger\nEquip to raise Atk by\n[11][12] points.
+0X2828F0	38	Dagger\nEquip to raise Atk by\n[11][12] points.
+0X28EE30	38	Dagger\nEquip to raise Atk by\n[11][12] points.
+0X2A1934	38	Dagger\nEquip to raise Atk by\n[11][12] points.
+0X269968	41	Travel Hat\nEquip to raise Def by\n[12] points.
+0X2A1D5A	41	Travel Hat\nEquip to raise Def by\n[12] points.
+0X2AEE66	41	Travel Hat\nEquip to raise Def by\n[12] points.
+0X2699BE	39	Travel Mantle\nEquip: Agi +[15]
+0X2AEEBD	39	Travel Mantle\nEquip: Agi +[15]
+0X281DD4	40	Leather Helm\nEquip: Def +[16]
+0X2A1D84	40	Leather Helm\nEquip: Def +[16]
+0X281DFD	41	Leather Armor\nEquip: Def +[12][10]
+0X281E27	39	Leather Shield\nEquip: Def +[19]
+0X2A1DDA	39	Leather Shield\nEquip: Def +[19]
+0X2823DE	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X28EBFF	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X2AF6AF	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X2C1DD5	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X37EDE8	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X3DB1C3	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X490087	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X529225	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X53973F	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X8BA796	53	Hoop Ring\nMagic ring to warp to\nvisited towns and villages.
+0X282917	40	Stone Axe\nEquip: Atk +[11][18]
+0X28EE57	40	Stone Axe\nEquip: Atk +[11][18]
+0X2A195B	40	Stone Axe\nEquip: Atk +[11][18]
+0X282940	38	Hammer\nEquip: Atk +[12][12]
+0X2A1984	38	Hammer\nEquip: Atk +[12][12]
+0X282967	40	Copper Sword\nEquip: Atk +[12][17]
+0X299AD0	28	Traveler? Welcome to\nKabachi Village.
+0X2A177A	29	@[10] costs\n@[11] gold. Okay?
+0X2A1CD0	29	@[10] costs\n@[11] gold. Okay?
+0X2A2CE6	29	@[10] costs\n@[11] gold. Okay?
+0X529121	29	@[10] costs\n@[11] gold. Okay?
+0X5298F6	29	@[10] costs\n@[11] gold. Okay?
+0X53963B	29	@[10] costs\n@[11] gold. Okay?
+0X70330D	29	@[10] costs\n@[11] gold. Okay?
+0X8E0907	29	@[10] costs\n@[11] gold. Okay?
+0X8E1406	29	@[10] costs\n@[11] gold. Okay?
+0X2A1DAD	44	Sturdy Clothes\nEquip: Def +[11][10]
+0X2AEE90	44	Sturdy Clothes\nEquip: Def +[11][10]
+0X2AEDDC	29	@[10] costs\n@[11] gold. Okay?
+0X2AF58C	29	@[10] costs\n@[11] gold. Okay?
+0X2C1CF0	29	@[10] costs\n@[11] gold. Okay?
+0X3DB521	29	@[10] costs\n@[11] gold. Okay?
+0X3DBADE	29	@[10] costs\n@[11] gold. Okay?
+0X2F5975	11	Pi[1B]\nPi pi[1B]
+0X330DE7	32	Oh no... @M had\n@[11] stolen.[1B]
+0X37D94A	56	Oh! Oh! That is @[11]!\nHow can I thank the gods?\n@M, thank you...
+0X37EED0	40	Leather Helm\nEquip: Def +[16]
+0X3916AD	40	Leather Helm\nEquip: Def +[16]
+0X3B6A01	40	Leather Helm\nEquip: Def +[16]
+0X3DBB68	40	Leather Helm\nEquip: Def +[16]
+0X3915B9	56	Wooden Bow\nEquip: Atk +[12][14]\nvs near or far foes.
+0X3B65C7	56	Wooden Bow\nEquip: Atk +[12][14]\nvs near or far foes.
+0X3C7C18	56	Wooden Bow\nEquip: Atk +[12][14]\nvs near or far foes.
+0X3DB5AB	56	Wooden Bow\nEquip: Atk +[12][14]\nvs near or far foes.
+0X391729	44	Durable Cloak\nEquip: Agi +[11][18]
+0X3DBBE4	44	Durable Cloak\nEquip: Agi +[11][18]
+0X3EE0CD	44	Durable Cloak\nEquip: Agi +[11][18]
+0X3ECFF6	93	Heh... just between us, Naana\nacross the valley is very\ncute.\n{1E}\nWait... but you are cute too.\nOh boy.
+0X3ED055	47	Gege... Naana said you're a\nprince!? No way! Sniff sniff.
+0X3EDA07	98	We built a sturdy fence\naround the village so evil\nones can't get in!\n{1E}\nHow's that? Cool, huh!\n...Oh? If you don't like it,\nI'll be very sad...
+0X3EE0A4	40	Iron Shield\nEquip: Def +[12][17]
+0X4A3DF3	40	Iron Shield\nEquip: Def +[12][17]
+0X4DDAFA	40	Iron Shield\nEquip: Def +[12][17]
+0X5299D4	40	Iron Shield\nEquip: Def +[12][17]
+0X432C1E	22	Stop! Stop it!\nHelp me!
+0X440CAF	24	@M,\nharden the lava below?
+0X440D67	24	@M,\nharden the lava below?
+0X440DC3	24	@M,\nharden the lava below?
+0X445B3F	24	@M,\nharden the lava below?
+0X440CDD	24	@M,\nharden the lava right?
+0X440DF1	24	@M,\nharden the lava right?
+0X440E4D	24	@M,\nharden the lava right?
+0X440EA9	24	@M,\nharden the lava right?
+0X445B6D	24	@M,\nharden the lava right?
+0X445BC9	24	@M,\nharden the lava right?
+0X445C25	24	@M,\nharden the lava right?
+0X445C81	24	@M,\nharden the lava right?
+0X440D39	24	@M,\nharden the lava above?
+0X440D95	24	@M,\nharden the lava above?
+0X48FC72	57	Iron Bow\nEquip to boost Atk by\n[13][16] vs near or far foes.
+0X4DD9DB	57	Iron Bow\nEquip to boost Atk by\n[13][16] vs near or far foes.
+0X4909AE	46	To raise your level, @[10]\nmust gain @[11] more EXP.\nKeep at it.
+0X4DE36C	46	To raise your level, @[10]\nmust gain @[11] more EXP.\nKeep at it.
+0X4A3D76	41	Iron Helmet\nEquip to boost Def by\n[11][12] points.
+0X4DDB23	41	Iron Helmet\nEquip to boost Def by\n[11][12] points.
+0X4A4484	42	{1E}Take this pebble as a\ngift. Come again!
+0X4A44B0	49	{1E}Yo, a rare customer. You\ncame all the way to this\ncave. We dig @[11] here.
+0X4D37C8	109	{1E}As expected of the Monbit\ntribe. I knew it was you\nwho beat Baab!\n{1E}\nHo ho ho, delightful! Gheel\nmust be fuming. Even my old\nbody feels lively.
+0X4D3837	160	{1E}You can tell by looking.\nYou are Monbit tribe.\nYour family fought well.\n{1E}\nBut Evil Emperor Gheel's\npower was too great...\nEven a dragon...\n{1E}\nAh, excuse me. Age makes\nme weak. Please, cherish\nyour life.
+0X4DC63B	26	{1E}Atta boy! Go on, mister.\nDo it!
+0X4DD030	57	{1E}Hi @M! How are you?\nI was practicing my dance.\nI'll be the best dancer!
+0X4DDB4D	41	Iron Armor\nEquip to boost Def by\n[14][15] points.
+0X5299AA	41	Iron Armor\nEquip to boost Def by\n[14][15] points.
+0X4E5A5B	48	{1E}Wash up and come back.\nI'll wait here.\n...Hmph, not worth it.
+0X50A6A1	22	A young traveler\nspoke to you.[1B]\n\n
+0X52756F	101	{1E}Well done! As expected of\n@M, the Monbit Great\nPriest.\n{1E}\nThank you. Now, enshrine\nthe statue, and the rivers\nand sea will be clean.
+0X528029	38	What a surprise! When we\nwashed @[11], it was\nreally @[12].
+0X80AA2A	38	What a surprise! When we\nwashed @[11], it was\nreally @[12].
+0X5B33AE	37	@[10] is full, so cannot\ntake @[11].
+0XA2A8C8	37	@[10] is full, so cannot\ntake @[11].
+0XA2AF75	37	@[10] is full, so cannot\ntake @[11].
+0X5C2138	44	{1E}You're my only hope, ok?\nPlease! Bye... ouch, ow ow\now...
+0X5C242C	114	{1E}Even talking like this is\nhard on me.\n{1E}\nIf you get some medicine,\ncome back here. I'll be\nwaiting.\n{1E}\nYou're my only hope, ok?\nPlease! Bye... ouch, ow ow\now...
+0X5C265D	127	{1E}Even talking like this is\nhard. I'll sleep there.\n{1E}\nIf you get some medicine,\ncome back here. I'll be\nout.\n{1E}\nYou're my only hope, miss.\nPlease! Bye... ouch, ow ow\now...
+0X639223	47	Crystal Knife\nEquip to boost Atk by\n[12][15] points.
+0X63928F	42	Star Knife\nEquip to boost Atk by\n[13][15] points.
+0X6392BA	43	Steel Axe\nEquip to boost Atk by\n[14][15] points.
+0X639809	73	Hoop Orb\nWarps to any village or town\nyou've visited. Endless use.[1B]
+0X67A82B	73	Hoop Orb\nWarps to any village or town\nyou've visited. Endless use.[1B]
+0X70343B	73	Hoop Orb\nWarps to any village or town\nyou've visited. Endless use.[1B]
+0X7A8412	73	Hoop Orb\nWarps to any village or town\nyou've visited. Endless use.[1B]
+0X639DB8	42	Moon Veil\nEquip to boost Def by\n[12][10] points.
+0X639DE3	43	Wing Dress\nEquip to boost Def by\n[13][17] points.
+0X639E0F	41	Iron Mask\nEquip to boost Def by\n[12][10] points.
+0X74BF41	41	Iron Mask\nEquip to boost Def by\n[12][10] points.
+0X7944CE	41	Iron Mask\nEquip to boost Def by\n[12][10] points.
+0X639E39	40	Star Shield\nEquip to boost Def by\n[13][12] points.
+0X67F1D7	12	Meow\nMeow
+0X692F42	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X6A8963	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X6B6569	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X8ACCCD	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X93FA79	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X970FE4	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X9840B1	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X9967A8	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X9A8D08	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X9BAA58	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X9CB185	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X9DEF5A	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X9F6FC1	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XA095C4	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XA1AA2C	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XA3ACC9	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XA53B6B	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XA5F90B	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XA762A1	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XA8730C	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XA9A720	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XAAF6F8	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XAC1AF7	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XAD2CFF	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XAE5AEB	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XAF9234	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XB0A5CF	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XB16C71	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XB2C6EC	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XB3CC0F	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XB4DED2	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XB62F36	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XB71E98	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XB85CC0	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XC2EA3E	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XC4390F	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XC65429	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XC77271	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XD194A6	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XD8D515	31	ATK is now @[11][1B]\nDEF is now @[12]
+0XDBDBBF	31	ATK is now @[11][1B]\nDEF is now @[12]
+0X6B1341	42	I'm so happy. Helping\nGheel-sama is like a\ndream come true.
+0X771F10	47	Crystal Knife\nEquip: Attack\n+[13][10] points.
+0X7828CD	47	Crystal Knife\nEquip: Attack\n+[13][10] points.
+0X782D28	46	Star Hairpin\nEquip: Defense\n+[12][10] points.
+0X7A035F	30	@[10] handed @[11]\nfrom @[12]'s bag[1B]
+0X7E17E0	182	Thank you for saving\nGrandma and bringing\nher here.\n{1E}\nBy the way, odd things\nhave been happening in\nthis village lately...\n{1E}\nThere are so many\nearthquakes, I am very\nuneasy.\n{1E}\nWe already live in fear\nof the Evil Emperor Gheel.\n{1E}\nWhat could possibly\nhappen next? I am so\nworried.
+0X7E422C	43	Steel Sword\nEquip: Attack\n+[16][15] points.
+0X7F1315	43	Steel Sword\nEquip: Attack\n+[16][15] points.
+0X80893D	43	Steel Sword\nEquip: Attack\n+[16][15] points.
+0X816E78	43	Steel Sword\nEquip: Attack\n+[16][15] points.
+0X860D93	43	Steel Sword\nEquip: Attack\n+[16][15] points.
+0X898430	43	Steel Sword\nEquip: Attack\n+[16][15] points.
+0X7E4258	61	Iron Bowgun\nEquip: Attack +[16][12]\nvs far or near foes.
+0X7F1341	61	Iron Bowgun\nEquip: Attack +[16][12]\nvs far or near foes.
+0X8089CC	61	Iron Bowgun\nEquip: Attack +[16][12]\nvs far or near foes.
+0X816EA4	61	Iron Bowgun\nEquip: Attack +[16][12]\nvs far or near foes.
+0X7E4296	40	Leather Whip\nEquip: Attack\n+[15][12] points.
+0X7F137F	40	Leather Whip\nEquip: Attack\n+[15][12] points.
+0X816F1C	40	Leather Whip\nEquip: Attack\n+[15][12] points.
+0X808969	40	Thorn Whip\nEquip: Attack\n+[16][17] points.
+0X860E01	40	Thorn Whip\nEquip: Attack\n+[16][17] points.
+0X808992	57	Chakram\nEquip: Attack +[16][12]\nvs far or near foes.
+0X816EE2	57	Chakram\nEquip: Attack +[16][12]\nvs far or near foes.
+0X809C39	313	I am the mayor of\nRolook town.\n{1E}\nThe ice seal is broken,\nbut many people have\nvanished. It is strange.\n{1E}\nSome say they heard a\nscream when people\nvanished.\n{1E}\n"Uwaa! I'm being sucked\ninto the pot!"... they say.\n{1E}\nWhat exactly is this pot?\n{1E}\nDear traveler...\nIf you learn anything\nabout our missing people\n{1E}\nduring your travels, or\nfind a suspicious pot,\nplease bring it to me.\n{1E}\nI would be so grateful\nif you could remember\nthat.
+0X80E65C	66	{1E}Rolook town was rebuilt?\n{1E}\nI wonder if the race\ntrack is open like before.\nIt must be lively.
+0X860D66	44	Hero's Sword\nEquip: Attack\n+[18][13] points.
+0X88A6F2	44	Hero's Sword\nEquip: Attack\n+[18][13] points.
+0X898403	44	Hero's Sword\nEquip: Attack\n+[18][13] points.
+0X860DBF	65	Falcon Boomerang\nEquip: ATK +[17][15] vs far\nand near enemies alike.
+0X88A71F	65	Falcon Boomerang\nEquip: ATK +[17][15] vs far\nand near enemies alike.
+0X87CDB8	56	{1E}Lovely song, right? It's\nthe hero's song. It was\ncomposed by Hanakashi.
+0X88A6B1	64	Steel Bowgun\nEquip: Attack +[18][15]\nvs far or near foes.
+0X88A761	59	Meteor Whip\nEquip: Attack +[18][15]\nand allows combos[1B]
+0X8CE67A	59	Meteor Whip\nEquip: Attack +[18][15]\nand allows combos[1B]
+0X88BA0A	300	{1E}Oh, could you be... that\nperson?\n{1E}\nIndeed, you are the one\nwho saved the continent\nand our town. My apologies.\n{1E}\nYes! Please, would you\ngive your name to this\ntown?\n{1E}\nPeople will be overjoyed\nto hear the name of our\nsavior, and it will\n{1E}\nfill them with courage.\n@M town... Yes.\n{1E}\nNo matter what, this\nshall be the name.\n@M town... Yes, yes.\n{1E}\nFrom now on, we shall\ncall it @M town.\n{1E}\nLord @M, thank you for\nthe name. Please visit\n@M town again.
+0X88F0AD	42	{1E}Evil flames are eternal!\nWoorah! Woolalah!\nDear Gheel...
+0X88F44A	42	{1E}Evil flames are eternal!\nWoorah! Woolalah!\nDear Gheel...
+0X88F105	42	{1E}Evil flame is eternal!\nWoorah! Woolalah!\nDear Gheel...
+0X88F164	42	{1E}Evil flame is eternal!\nWoorah! Woolalah!\nDear Gheel...
+0X88F1BC	42	{1E}Evil flame is eternal!\nWoorah! Woolalah!\nDear Gheel...
+0X88F213	42	{1E}Evil flame is eternal!\nWoorah! Woolalah!\nDear Gheel...
+0X88F39B	42	{1E}Evil flame is eternal!\nWoorah! Woolalah!\nDear Gheel...
+0X88F3F2	42	{1E}Evil flame is eternal!\nWoorah! Woolalah!\nDear Gheel...
+0X88F254	11	{1E}Uula{1B} Uula
+0X8974C7	96	{1E}Was it you, traveler, who\nbeat the spider sorcerer in\nthat cave?\n{1E}I am so happy. My master...\nno, the village volunteers\ncan finally rest... ohh.
+0X898C57	46	{1E}@[10] needs @[11] more\nEXP to level up.
+0X8AA880	46	{1E}@[10] needs @[11] more\nEXP to level up.
+0X8B962C	46	{1E}@[10] needs @[11] more\nEXP to level up.
+0X8BA51B	45	Hero's Armor\nEquip to raise Defense\nby [18][13] points.
+0X8E1645	45	Hero's Armor\nEquip to raise Defense\nby [18][13] points.
+0X8D85D8	46	You're that...\nPlease do your best!\nWe've no one but you to lean\n{1E}\non.
+0X8E0691	156	No one can intrude into\nthe tower where Gheel lives.\nAround the tower, Gheel's\n{1E}\nwill casts a powerful\nbarrier of evil.\nThe only one in the world\n{1E}\nwho can break it is that\nba... banishing...\n{1E}\nI forgot, but only that one.
+0X90F7F1	36	As expected of the Great\nPriest's son, Lord @M.
+0X90FB84	36	As expected of the Great\nPriest's son, Lord @M.
+0X90F9CB	396	As expected of the Monbit\ntribe's royal family, @Q.\n{1E}\nThe Monbit tribe fought to\nthe end to guard peace. It's\ntruly beyond words...\n{1E}\nAusland too, for Gheel's\nsake, is now as you see. Our\nguardian statue was stolen;\n{1E}\nhearts are in chaos.\nEveryone trembles in fear.\nThe one who stole\n{1E}\nthe statue is a spider mage\nnesting in a cave in the\nnorthern mountain range.\n{1E}\nIf only we could get the\nstatue back... Oh!\nIs that what you're\n{1E}\ncarrying there?\nAs expected of @Q. You\npossess courage beyond\n{1E}\nwhat your gentle\nappearance suggests.\nNow, please place\n{1E}\nthe statue there on the\npedestal. I beg you.
+0X95A160	87	No... that's not right.\nClear eyes\nand those strangely long\n{1E}\nears... Eh... Monbit tribe?\nExcuse me.\nPlease pass.
+0X96199F	28	@[10]!\n@[10]!\nGet a grip!
+0X9D99B4	164	But... saved life...\nTo live long, never face me\nagain.\n{1E}\nI won't hide; I\nmove to the sky's floating\ncontinent.\n{1E}\nFufufu... Do you have\nthe nerve to chase me to\nthe floating continent?\n{1E}\nHahaha...
+0XA2AD30	47	{1E}Looking into @[10]'s eyes,\nI can tell how many\nhardships you have faced.
+0XA496D5	275	And @M... you're the\nGreat Priest of the Monbit\ntribe. Double joy.\n{1E}\nI'll help you defeat Evil\nKing Redda with all my\nstrength.\n{1E}\nThe statue's power must\nhave saved Torpono too. I'll\ngo to the town.\n{1E}\nUsing materials in town, we\ncan surely make medicine to\nharden the lava.\n{1E}\nThat will surely help.\nWell then, I'll take my leave\nfor now. I'll meet you again,\n{1E}\n@M, in the town\nof Torpono.
+0XA5A544	54	Evil Emperor Gheel, look at\nthis fool's soul. We'll offer\nit to Gheel.
+0XB6DE59	35	Then I'll show 'em,\nLord Onada!
+0XC25F90	1	H
+0XC7521A	32	Can't reach me till you move\nthat rock, can you?
+0XD149D1	40	Gheel. Ero reports.\nI'll never be late again.
+0XD149FB	39	Redda is back! This time,\nRedda will fight for\nGheel!
+0XD14A24	38	Gufufu. Gheel. This\nBaab rose with even more\npower!
+0XD14A4C	50	Buul bows. Now is the time to\ncombine our powers and\nfight for Gheel!
+0XD7066E	30	Please give us your fee.\n@[12]G received.
+0XD7068E	22	You lack money.
+0XDE6E41	38	Hey hey.\nDon't loaf around.\nIt won't start till you sit.
+0XDE70B7	41	I have the\nacrobat's autograph.\nNice, huh? Hee hee.

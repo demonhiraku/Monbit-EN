@@ -1,0 +1,594 @@
+offset	src_bytes	en
+0x15A171	14	@[11] took\n@[12] dmg
+0x15A1AF	15	@[10] used\n@[11]
+0x15A1DF	20	@[10] used\n@[11] magic
+0x15A2C4	18	@[11] LV\n{1A}@[12]
+0x15A423	31	ATK @[11]{1B}\nDEF @[12]
+0x15A443	28	SPD @[11]{1B}\nWIS @[12]
+0x15A5AC	15	@[10]'s\n@[11] rose
+0x15A5BC	15	@[10]'s\n@[11] fell
+0x16CD76	14	@[11] took\n@[12] dmg
+0x16CDB4	15	@[10] used\n@[11]
+0x16CDE4	20	@[10] used\n@[11] magic
+0x16CEC9	18	@[11] LV\n{1A}@[12]
+0x16CEF8	31	ATK @[11]{1B}\nDEF @[12]
+0x16CF18	28	SPD @[11]{1B}\nWIS @[12]
+0x16D081	15	@[10]'s\n@[11] rose
+0x16D091	15	@[10]'s\n@[11] fell
+0x17E4A4	14	@[11] took\n@[12] dmg
+0x17E4E2	15	@[10] used\n@[11]
+0x17E512	20	@[10] used\n@[11] magic
+0x17E727	18	@[11] LV\n{1A}@[12]
+0x17E756	31	ATK @[11]{1B}\nDEF @[12]
+0x17E776	28	SPD @[11]{1B}\nWIS @[12]
+0x17E8DF	15	@[10]'s\n@[11] rose
+0x17E8EF	15	@[10]'s\n@[11] fell
+0x18E90E	14	@[11] took\n@[12] dmg
+0x18E94C	15	@[10] used\n@[11]
+0x18E97C	20	@[10] used\n@[11] magic
+0x18EA61	18	@[11] LV\n{1A}@[12]
+0x18EA90	31	ATK @[11]{1B}\nDEF @[12]
+0x18EAB0	28	SPD @[11]{1B}\nWIS @[12]
+0x18EC19	15	@[10]'s\n@[11] rose
+0x18EC29	15	@[10]'s\n@[11] fell
+0x1A40AF	14	@[11] took\n@[12] dmg
+0x1A40ED	15	@[10] used\n@[11]
+0x1A411D	20	@[10] used\n@[11] magic
+0x1A4202	18	@[11] LV\n{1A}@[12]
+0x1A4231	31	ATK @[11]{1B}\nDEF @[12]
+0x1A4251	28	SPD @[11]{1B}\nWIS @[12]
+0x1A43BA	15	@[10]'s\n@[11] rose
+0x1A43CA	15	@[10]'s\n@[11] fell
+0x1B2600	14	@[11] took\n@[12] dmg
+0x1B263E	15	@[10] used\n@[11]
+0x1B266E	20	@[10] used\n@[11] magic
+0x1B2753	18	@[11] LV\n{1A}@[12]
+0x1B2782	31	ATK @[11]{1B}\nDEF @[12]
+0x1B27A2	28	SPD @[11]{1B}\nWIS @[12]
+0x1B290B	15	@[10]'s\n@[11] rose
+0x1B291B	15	@[10]'s\n@[11] fell
+0x1C838B	14	@[11] took\n@[12] dmg
+0x1C83C9	15	@[10] used\n@[11]
+0x1C83F9	20	@[10] used\n@[11] magic
+0x1C84DE	18	@[11] LV\n{1A}@[12]
+0x1C850D	31	ATK @[11]{1B}\nDEF @[12]
+0x1C852D	28	SPD @[11]{1B}\nWIS @[12]
+0x1C8696	15	@[10]'s\n@[11] rose
+0x1C86A6	15	@[10]'s\n@[11] fell
+0x1DB56B	14	@[11] took\n@[12] dmg
+0x1DB5A9	15	@[10] used\n@[11]
+0x1DB5D9	20	@[10] used\n@[11] magic
+0x1DB7EE	18	@[11] LV\n{1A}@[12]
+0x1DB81D	31	ATK @[11]{1B}\nDEF @[12]
+0x1DB83D	28	SPD @[11]{1B}\nWIS @[12]
+0x1DB9A6	15	@[10]'s\n@[11] rose
+0x1DB9B6	15	@[10]'s\n@[11] fell
+0x1ED221	14	@[11] took\n@[12] dmg
+0x1ED25F	15	@[10] used\n@[11]
+0x1ED28F	20	@[10] used\n@[11] magic
+0x1ED4A4	18	@[11] LV\n{1A}@[12]
+0x1ED4D3	31	ATK @[11]{1B}\nDEF @[12]
+0x1ED4F3	28	SPD @[11]{1B}\nWIS @[12]
+0x1ED65C	15	@[10]'s\n@[11] rose
+0x1ED66C	15	@[10]'s\n@[11] fell
+0x1FC09C	14	@[11] took\n@[12] dmg
+0x1FC0DA	15	@[10] used\n@[11]
+0x1FC10A	20	@[10] used\n@[11] magic
+0x1FC31F	18	@[11] LV\n{1A}@[12]
+0x1FC34E	31	ATK @[11]{1B}\nDEF @[12]
+0x1FC36E	28	SPD @[11]{1B}\nWIS @[12]
+0x1FC4D7	15	@[10]'s\n@[11] rose
+0x1FC4E7	15	@[10]'s\n@[11] fell
+0x20E21C	14	@[11] took\n@[12] dmg
+0x20E25A	15	@[10] used\n@[11]
+0x20E28A	20	@[10] used\n@[11] magic
+0x20E36F	18	@[11] LV\n{1A}@[12]
+0x20E39E	31	ATK @[11]{1B}\nDEF @[12]
+0x20E3BE	28	SPD @[11]{1B}\nWIS @[12]
+0x20E527	15	@[10]'s\n@[11] rose
+0x20E537	15	@[10]'s\n@[11] fell
+0x223F59	14	@[11] took\n@[12] dmg
+0x223F97	15	@[10] used\n@[11]
+0x223FC7	20	@[10] used\n@[11] magic
+0x2240AC	18	@[11] LV\n{1A}@[12]
+0x2240DB	31	ATK @[11]{1B}\nDEF @[12]
+0x2240FB	28	SPD @[11]{1B}\nWIS @[12]
+0x224264	15	@[10]'s\n@[11] rose
+0x224274	15	@[10]'s\n@[11] fell
+0x237318	14	@[11] took\n@[12] dmg
+0x237356	15	@[10] used\n@[11]
+0x237386	20	@[10] used\n@[11] magic
+0x23759B	18	@[11] LV\n{1A}@[12]
+0x2375CA	31	ATK @[11]{1B}\nDEF @[12]
+0x2375EA	28	SPD @[11]{1B}\nWIS @[12]
+0x237753	15	@[10]'s\n@[11] rose
+0x237763	15	@[10]'s\n@[11] fell
+0x332A62	14	@[11] took\n@[12] dmg
+0x332AA0	15	@[10] used\n@[11]
+0x332AD0	20	@[10] used\n@[11] magic
+0x332BB5	18	@[11] LV\n{1A}@[12]
+0x332BE4	31	ATK @[11]{1B}\nDEF @[12]
+0x332C04	28	SPD @[11]{1B}\nWIS @[12]
+0x332E9D	15	@[10]'s\n@[11] rose
+0x332EAD	15	@[10]'s\n@[11] fell
+0x34667F	14	@[11] took\n@[12] dmg
+0x3466BD	15	@[10] used\n@[11]
+0x3466ED	20	@[10] used\n@[11] magic
+0x3467D2	18	@[11] LV\n{1A}@[12]
+0x346801	31	ATK @[11]{1B}\nDEF @[12]
+0x346821	28	SPD @[11]{1B}\nWIS @[12]
+0x34698A	15	@[10]'s\n@[11] rose
+0x34699A	15	@[10]'s\n@[11] fell
+0x35BDFA	14	@[11] took\n@[12] dmg
+0x35BE38	15	@[10] used\n@[11]
+0x35BE68	20	@[10] used\n@[11] magic
+0x35BF4D	18	@[11] LV\n{1A}@[12]
+0x35BF7C	31	ATK @[11]{1B}\nDEF @[12]
+0x35BF9C	28	SPD @[11]{1B}\nWIS @[12]
+0x35C105	15	@[10]'s\n@[11] rose
+0x35C115	15	@[10]'s\n@[11] fell
+0x3EFDDE	14	@[11] took\n@[12] dmg
+0x3EFE1C	15	@[10] used\n@[11]
+0x3EFE4C	20	@[10] used\n@[11] magic
+0x3EFF31	18	@[11] LV\n{1A}@[12]
+0x3EFF60	31	ATK @[11]{1B}\nDEF @[12]
+0x3EFF80	28	SPD @[11]{1B}\nWIS @[12]
+0x3F00E9	15	@[10]'s\n@[11] rose
+0x3F00F9	15	@[10]'s\n@[11] fell
+0x420946	15	@[10] used\n@[11]
+0x420976	20	@[10] used\n@[11] magic
+0x420A5B	18	@[11] LV\n{1A}@[12]
+0x420A8A	31	ATK @[11]{1B}\nDEF @[12]
+0x420AAA	28	SPD @[11]{1B}\nWIS @[12]
+0x420C13	15	@[10]'s\n@[11] rose
+0x420C23	15	@[10]'s\n@[11] fell
+0x435621	14	@[11] took\n@[12] dmg
+0x43565F	15	@[10] used\n@[11]
+0x43568F	20	@[10] used\n@[11] magic
+0x435774	18	@[11] LV\n{1A}@[12]
+0x4357A3	31	ATK @[11]{1B}\nDEF @[12]
+0x4357C3	28	SPD @[11]{1B}\nWIS @[12]
+0x43592C	15	@[10]'s\n@[11] rose
+0x43593C	15	@[10]'s\n@[11] fell
+0x44818B	14	@[11] took\n@[12] dmg
+0x448329	20	@[10] used\n@[11] magic
+0x44840E	18	@[11] LV\n{1A}@[12]
+0x44843D	31	ATK @[11]{1B}\nDEF @[12]
+0x44845D	28	SPD @[11]{1B}\nWIS @[12]
+0x4485C6	15	@[10]'s\n@[11] rose
+0x4485D6	15	@[10]'s\n@[11] fell
+0x45B2C2	14	@[11] took\n@[12] dmg
+0x45B300	15	@[10] used\n@[11]
+0x45B330	20	@[10] used\n@[11] magic
+0x45B415	18	@[11] LV\n{1A}@[12]
+0x45B444	31	ATK @[11]{1B}\nDEF @[12]
+0x45B464	28	SPD @[11]{1B}\nWIS @[12]
+0x45B5CD	15	@[10]'s\n@[11] rose
+0x45B5DD	15	@[10]'s\n@[11] fell
+0x469122	14	@[11] took\n@[12] dmg
+0x469160	15	@[10] used\n@[11]
+0x469190	20	@[10] used\n@[11] magic
+0x469275	18	@[11] LV\n{1A}@[12]
+0x4692A4	31	ATK @[11]{1B}\nDEF @[12]
+0x4692C4	28	SPD @[11]{1B}\nWIS @[12]
+0x46942D	15	@[10]'s\n@[11] rose
+0x46943D	15	@[10]'s\n@[11] fell
+0x4EA736	14	@[11] took\n@[12] dmg
+0x4EA774	15	@[10] used\n@[11]
+0x4EA7A4	20	@[10] used\n@[11] magic
+0x4EA889	18	@[11] LV\n{1A}@[12]
+0x4EA8B8	31	ATK @[11]{1B}\nDEF @[12]
+0x4EA8D8	28	SPD @[11]{1B}\nWIS @[12]
+0x4EAB71	15	@[10]'s\n@[11] rose
+0x4EAB81	15	@[10]'s\n@[11] fell
+0x5488CC	14	@[11] took\n@[12] dmg
+0x54890A	15	@[10] used\n@[11]
+0x54893A	20	@[10] used\n@[11] magic
+0x548A1F	18	@[11] LV\n{1A}@[12]
+0x548A4E	31	ATK @[11]{1B}\nDEF @[12]
+0x548A6E	28	SPD @[11]{1B}\nWIS @[12]
+0x548BD7	15	@[10]'s\n@[11] rose
+0x548BE7	15	@[10]'s\n@[11] fell
+0x55BACE	14	@[11] took\n@[12] dmg
+0x55BB0C	15	@[10] used\n@[11]
+0x55BB3C	20	@[10] used\n@[11] magic
+0x55BD51	18	@[11] LV\n{1A}@[12]
+0x55BD80	31	ATK @[11]{1B}\nDEF @[12]
+0x55BDA0	28	SPD @[11]{1B}\nWIS @[12]
+0x55BF09	15	@[10]'s\n@[11] rose
+0x55BF19	15	@[10]'s\n@[11] fell
+0x580616	14	@[11] took\n@[12] dmg
+0x580654	15	@[10] used\n@[11]
+0x580684	20	@[10] used\n@[11] magic
+0x580769	18	@[11] LV\n{1A}@[12]
+0x580798	31	ATK @[11]{1B}\nDEF @[12]
+0x580A51	15	@[10]'s\n@[11] rose
+0x580A61	15	@[10]'s\n@[11] fell
+0x591126	14	@[11] took\n@[12] dmg
+0x591164	15	@[10] used\n@[11]
+0x591194	20	@[10] used\n@[11] magic
+0x5913A9	18	@[11] LV\n{1A}@[12]
+0x5913D8	31	ATK @[11]{1B}\nDEF @[12]
+0x5913F8	28	SPD @[11]{1B}\nWIS @[12]
+0x591561	15	@[10]'s\n@[11] rose
+0x591571	15	@[10]'s\n@[11] fell
+0x5A860C	14	@[11] took\n@[12] dmg
+0x5A864A	15	@[10] used\n@[11]
+0x5A867A	20	@[10] used\n@[11] magic
+0x5A875F	18	@[11] LV\n{1A}@[12]
+0x5A878E	31	ATK @[11]{1B}\nDEF @[12]
+0x5A87AE	28	SPD @[11]{1B}\nWIS @[12]
+0x5A8917	15	@[10]'s\n@[11] rose
+0x5A8927	15	@[10]'s\n@[11] fell
+0x5B49E1	14	@[11] took\n@[12] dmg
+0x5B4A1F	15	@[10] used\n@[11]
+0x5B4A4F	20	@[10] used\n@[11] magic
+0x5B4B34	18	@[11] LV\n{1A}@[12]
+0x5B4B63	31	ATK @[11]{1B}\nDEF @[12]
+0x5B4B83	28	SPD @[11]{1B}\nWIS @[12]
+0x5B4E1C	15	@[10]'s\n@[11] rose
+0x5B4E2C	15	@[10]'s\n@[11] fell
+0x5D9F45	14	@[11] took\n@[12] dmg
+0x5D9F83	15	@[10] used\n@[11]
+0x5D9FB3	20	@[10] used\n@[11] magic
+0x5DA098	18	@[11] LV\n{1A}@[12]
+0x5DA0C7	31	ATK @[11]{1B}\nDEF @[12]
+0x5DA0E7	28	SPD @[11]{1B}\nWIS @[12]
+0x5DA380	15	@[10]'s\n@[11] rose
+0x5DA390	15	@[10]'s\n@[11] fell
+0x5FFC15	14	@[11] took\n@[12] dmg
+0x5FFC53	15	@[10] used\n@[11]
+0x5FFC83	20	@[10] used\n@[11] magic
+0x5FFD68	18	@[11] LV\n{1A}@[12]
+0x5FFD97	31	ATK @[11]{1B}\nDEF @[12]
+0x5FFDB7	28	SPD @[11]{1B}\nWIS @[12]
+0x5FFF20	15	@[10]'s\n@[11] rose
+0x5FFF30	15	@[10]'s\n@[11] fell
+0x63B833	14	@[11] took\n@[12] dmg
+0x63B871	15	@[10] used\n@[11]
+0x63B8A1	20	@[10] used\n@[11] magic
+0x63B986	18	@[11] LV\n{1A}@[12]
+0x63B9B5	31	ATK @[11]{1B}\nDEF @[12]
+0x63B9D5	28	SPD @[11]{1B}\nWIS @[12]
+0x63BC6E	15	@[10]'s\n@[11] rose
+0x63BC7E	15	@[10]'s\n@[11] fell
+0x648971	14	@[11] took\n@[12] dmg
+0x6489AF	15	@[10] used\n@[11]
+0x6489DF	20	@[10] used\n@[11] magic
+0x648AC4	18	@[11] LV\n{1A}@[12]
+0x648AF3	31	ATK @[11]{1B}\nDEF @[12]
+0x648B13	28	SPD @[11]{1B}\nWIS @[12]
+0x648C7C	15	@[10]'s\n@[11] rose
+0x648C8C	15	@[10]'s\n@[11] fell
+0x692DC0	14	@[11] took\n@[12] dmg
+0x692DFE	15	@[10] used\n@[11]
+0x692E2E	20	@[10] used\n@[11] magic
+0x692F13	18	@[11] LV\n{1A}@[12]
+0x692F42	31	ATK @[11]{1B}\nDEF @[12]
+0x6931FB	15	@[10]'s\n@[11] rose
+0x69320B	15	@[10]'s\n@[11] fell
+0x6A87E1	14	@[11] took\n@[12] dmg
+0x6A881F	15	@[10] used\n@[11]
+0x6A884F	20	@[10] used\n@[11] magic
+0x6A8934	18	@[11] LV\n{1A}@[12]
+0x6A8963	31	ATK @[11]{1B}\nDEF @[12]
+0x6A8983	28	SPD @[11]{1B}\nWIS @[12]
+0x6A8AEC	15	@[10]'s\n@[11] rose
+0x6A8AFC	15	@[10]'s\n@[11] fell
+0x6B63E7	14	@[11] took\n@[12] dmg
+0x6B6425	15	@[10] used\n@[11]
+0x6B6455	20	@[10] used\n@[11] magic
+0x6B653A	18	@[11] LV\n{1A}@[12]
+0x6B6569	31	ATK @[11]{1B}\nDEF @[12]
+0x6B6589	28	SPD @[11]{1B}\nWIS @[12]
+0x6B66F2	15	@[10]'s\n@[11] rose
+0x6B6702	15	@[10]'s\n@[11] fell
+0x8ACB4B	14	@[11] took\n@[12] dmg
+0x8ACB89	15	@[10] used\n@[11]
+0x8ACBB9	20	@[10] used\n@[11] magic
+0x8ACC9E	18	@[11] LV\n{1A}@[12]
+0x8ACCCD	31	ATK @[11]{1B}\nDEF @[12]
+0x8ACCED	28	SPD @[11]{1B}\nWIS @[12]
+0x8ACE56	15	@[10]'s\n@[11] rose
+0x8ACE66	15	@[10]'s\n@[11] fell
+0x93F8F7	14	@[11] took\n@[12] dmg
+0x93F935	15	@[10] used\n@[11]
+0x93F965	20	@[10] used\n@[11] magic
+0x93FA4A	18	@[11] LV\n{1A}@[12]
+0x93FA79	31	ATK @[11]{1B}\nDEF @[12]
+0x93FA99	28	SPD @[11]{1B}\nWIS @[12]
+0x93FC02	15	@[10]'s\n@[11] rose
+0x93FC12	15	@[10]'s\n@[11] fell
+0x970E62	14	@[11] took\n@[12] dmg
+0x970EA0	15	@[10] used\n@[11]
+0x970ED0	20	@[10] used\n@[11] magic
+0x970FB5	18	@[11] LV\n{1A}@[12]
+0x970FE4	31	ATK @[11]{1B}\nDEF @[12]
+0x971004	28	SPD @[11]{1B}\nWIS @[12]
+0x97116D	15	@[10]'s\n@[11] rose
+0x97117D	15	@[10]'s\n@[11] fell
+0x983F2F	14	@[11] took\n@[12] dmg
+0x983F6D	15	@[10] used\n@[11]
+0x983F9D	20	@[10] used\n@[11] magic
+0x984082	18	@[11] LV\n{1A}@[12]
+0x9840B1	31	ATK @[11]{1B}\nDEF @[12]
+0x9840D1	28	SPD @[11]{1B}\nWIS @[12]
+0x98423A	15	@[10]'s\n@[11] rose
+0x98424A	15	@[10]'s\n@[11] fell
+0x996626	14	@[11] took\n@[12] dmg
+0x996664	15	@[10] used\n@[11]
+0x996694	20	@[10] used\n@[11] magic
+0x996779	18	@[11] LV\n{1A}@[12]
+0x9967A8	31	ATK @[11]{1B}\nDEF @[12]
+0x9967C8	28	SPD @[11]{1B}\nWIS @[12]
+0x996931	15	@[10]'s\n@[11] rose
+0x996941	15	@[10]'s\n@[11] fell
+0x9A8B86	14	@[11] took\n@[12] dmg
+0x9A8BC4	15	@[10] used\n@[11]
+0x9A8BF4	20	@[10] used\n@[11] magic
+0x9A8CD9	18	@[11] LV\n{1A}@[12]
+0x9A8D08	31	ATK @[11]{1B}\nDEF @[12]
+0x9A8D28	28	SPD @[11]{1B}\nWIS @[12]
+0x9A8E91	15	@[10]'s\n@[11] rose
+0x9A8EA1	15	@[10]'s\n@[11] fell
+0x9BA8D6	14	@[11] took\n@[12] dmg
+0x9BA914	15	@[10] used\n@[11]
+0x9BA944	20	@[10] used\n@[11] magic
+0x9BAA29	18	@[11] LV\n{1A}@[12]
+0x9BAA58	31	ATK @[11]{1B}\nDEF @[12]
+0x9BAA78	28	SPD @[11]{1B}\nWIS @[12]
+0x9BABE1	15	@[10]'s\n@[11] rose
+0x9BABF1	15	@[10]'s\n@[11] fell
+0x9CAED3	14	@[11] took\n@[12] dmg
+0x9CAF11	15	@[10] used\n@[11]
+0x9CAF41	20	@[10] used\n@[11] magic
+0x9CB156	18	@[11] LV\n{1A}@[12]
+0x9CB185	31	ATK @[11]{1B}\nDEF @[12]
+0x9CB1A5	28	SPD @[11]{1B}\nWIS @[12]
+0x9CB30E	15	@[10]'s\n@[11] rose
+0x9CB31E	15	@[10]'s\n@[11] fell
+0x9DEDD8	14	@[11] took\n@[12] dmg
+0x9DEE16	15	@[10] used\n@[11]
+0x9DEE46	20	@[10] used\n@[11] magic
+0x9DEF2B	18	@[11] LV\n{1A}@[12]
+0x9DEF5A	31	ATK @[11]{1B}\nDEF @[12]
+0x9DEF7A	28	SPD @[11]{1B}\nWIS @[12]
+0x9DF0E3	15	@[10]'s\n@[11] rose
+0x9DF0F3	15	@[10]'s\n@[11] fell
+0x9F6E3F	14	@[11] took\n@[12] dmg
+0x9F6E7D	15	@[10] used\n@[11]
+0x9F6EAD	20	@[10] used\n@[11] magic
+0x9F6F92	18	@[11] LV\n{1A}@[12]
+0x9F6FC1	31	ATK @[11]{1B}\nDEF @[12]
+0x9F6FE1	28	SPD @[11]{1B}\nWIS @[12]
+0x9F714A	15	@[10]'s\n@[11] rose
+0x9F715A	15	@[10]'s\n@[11] fell
+0xA09442	14	@[11] took\n@[12] dmg
+0xA09480	15	@[10] used\n@[11]
+0xA094B0	20	@[10] used\n@[11] magic
+0xA09595	18	@[11] LV\n{1A}@[12]
+0xA095C4	31	ATK @[11]{1B}\nDEF @[12]
+0xA095E4	28	SPD @[11]{1B}\nWIS @[12]
+0xA0974D	15	@[10]'s\n@[11] rose
+0xA0975D	15	@[10]'s\n@[11] fell
+0xA1A8AA	14	@[11] took\n@[12] dmg
+0xA1A8E8	15	@[10] used\n@[11]
+0xA1A918	20	@[10] used\n@[11] magic
+0xA1A9FD	18	@[11] LV\n{1A}@[12]
+0xA1AA2C	31	ATK @[11]{1B}\nDEF @[12]
+0xA1AA4C	28	SPD @[11]{1B}\nWIS @[12]
+0xA1ABB5	15	@[10]'s\n@[11] rose
+0xA1ABC5	15	@[10]'s\n@[11] fell
+0xA3AB47	14	@[11] took\n@[12] dmg
+0xA3AB85	15	@[10] used\n@[11]
+0xA3ABB5	20	@[10] used\n@[11] magic
+0xA3AC9A	18	@[11] LV\n{1A}@[12]
+0xA3ACC9	31	ATK @[11]{1B}\nDEF @[12]
+0xA3ACE9	28	SPD @[11]{1B}\nWIS @[12]
+0xA3AE52	15	@[10]'s\n@[11] rose
+0xA3AE62	15	@[10]'s\n@[11] fell
+0xA538B9	14	@[11] took\n@[12] dmg
+0xA538F7	15	@[10] used\n@[11]
+0xA53927	20	@[10] used\n@[11] magic
+0xA53A0C	18	@[11] LV\n{1A}@[12]
+0xA53B6B	31	ATK @[11]{1B}\nDEF @[12]
+0xA53B8B	28	SPD @[11]{1B}\nWIS @[12]
+0xA53CF4	15	@[10]'s\n@[11] rose
+0xA53D04	15	@[10]'s\n@[11] fell
+0xA5F789	14	@[11] took\n@[12] dmg
+0xA5F7C7	15	@[10] used\n@[11]
+0xA5F7F7	20	@[10] used\n@[11] magic
+0xA5F8DC	18	@[11] LV\n{1A}@[12]
+0xA5F90B	31	ATK @[11]{1B}\nDEF @[12]
+0xA5F92B	28	SPD @[11]{1B}\nWIS @[12]
+0xA5FA94	15	@[10]'s\n@[11] rose
+0xA5FAA4	15	@[10]'s\n@[11] fell
+0xA75FEF	14	@[11] took\n@[12] dmg
+0xA7602D	15	@[10] used\n@[11]
+0xA7605D	20	@[10] used\n@[11] magic
+0xA76142	18	@[11] LV\n{1A}@[12]
+0xA762A1	31	ATK @[11]{1B}\nDEF @[12]
+0xA762C1	28	SPD @[11]{1B}\nWIS @[12]
+0xA7642A	15	@[10]'s\n@[11] rose
+0xA7643A	15	@[10]'s\n@[11] fell
+0xA8718A	14	@[11] took\n@[12] dmg
+0xA871C8	15	@[10] used\n@[11]
+0xA871F8	20	@[10] used\n@[11] magic
+0xA872DD	18	@[11] LV\n{1A}@[12]
+0xA8730C	31	ATK @[11]{1B}\nDEF @[12]
+0xA8732C	28	SPD @[11]{1B}\nWIS @[12]
+0xA87495	15	@[10]'s\n@[11] rose
+0xA874A5	15	@[10]'s\n@[11] fell
+0xA9A59E	14	@[11] took\n@[12] dmg
+0xA9A5DC	15	@[10] used\n@[11]
+0xA9A60C	20	@[10] used\n@[11] magic
+0xA9A6F1	18	@[11] LV\n{1A}@[12]
+0xA9A720	31	ATK @[11]{1B}\nDEF @[12]
+0xA9A740	28	SPD @[11]{1B}\nWIS @[12]
+0xA9A8A9	15	@[10]'s\n@[11] rose
+0xA9A8B9	15	@[10]'s\n@[11] fell
+0xAAF576	14	@[11] took\n@[12] dmg
+0xAAF5B4	15	@[10] used\n@[11]
+0xAAF5E4	20	@[10] used\n@[11] magic
+0xAAF6C9	18	@[11] LV\n{1A}@[12]
+0xAAF6F8	31	ATK @[11]{1B}\nDEF @[12]
+0xAAF718	28	SPD @[11]{1B}\nWIS @[12]
+0xAAF9B1	15	@[10]'s\n@[11] rose
+0xAAF9C1	15	@[10]'s\n@[11] fell
+0xAC1975	14	@[11] took\n@[12] dmg
+0xAC19B3	15	@[10] used\n@[11]
+0xAC19E3	20	@[10] used\n@[11] magic
+0xAC1AC8	18	@[11] LV\n{1A}@[12]
+0xAC1AF7	31	ATK @[11]{1B}\nDEF @[12]
+0xAC1B17	28	SPD @[11]{1B}\nWIS @[12]
+0xAC1C80	15	@[10]'s\n@[11] rose
+0xAC1C90	15	@[10]'s\n@[11] fell
+0xAD2B7D	14	@[11] took\n@[12] dmg
+0xAD2BBB	15	@[10] used\n@[11]
+0xAD2BEB	20	@[10] used\n@[11] magic
+0xAD2CD0	18	@[11] LV\n{1A}@[12]
+0xAD2CFF	31	ATK @[11]{1B}\nDEF @[12]
+0xAD2D1F	28	SPD @[11]{1B}\nWIS @[12]
+0xAD2E88	15	@[10]'s\n@[11] rose
+0xAD2E98	15	@[10]'s\n@[11] fell
+0xAE5969	14	@[11] took\n@[12] dmg
+0xAE59A7	15	@[10] used\n@[11]
+0xAE59D7	20	@[10] used\n@[11] magic
+0xAE5ABC	18	@[11] LV\n{1A}@[12]
+0xAE5AEB	31	ATK @[11]{1B}\nDEF @[12]
+0xAE5B0B	28	SPD @[11]{1B}\nWIS @[12]
+0xAE5C74	15	@[10]'s\n@[11] rose
+0xAE5C84	15	@[10]'s\n@[11] fell
+0xAF8F82	14	@[11] took\n@[12] dmg
+0xAF8FC0	15	@[10] used\n@[11]
+0xAF8FF0	20	@[10] used\n@[11] magic
+0xAF9205	18	@[11] LV\n{1A}@[12]
+0xAF9234	31	ATK @[11]{1B}\nDEF @[12]
+0xAF9254	28	SPD @[11]{1B}\nWIS @[12]
+0xAF93BD	15	@[10]'s\n@[11] rose
+0xAF93CD	15	@[10]'s\n@[11] fell
+0xB0A31D	14	@[11] took\n@[12] dmg
+0xB0A35B	15	@[10] used\n@[11]
+0xB0A38B	20	@[10] used\n@[11] magic
+0xB0A5A0	18	@[11] LV\n{1A}@[12]
+0xB0A5CF	31	ATK @[11]{1B}\nDEF @[12]
+0xB0A5EF	28	SPD @[11]{1B}\nWIS @[12]
+0xB0A758	15	@[10]'s\n@[11] rose
+0xB0A768	15	@[10]'s\n@[11] fell
+0xB16AEF	14	@[11] took\n@[12] dmg
+0xB16B2D	15	@[10] used\n@[11]
+0xB16B5D	20	@[10] used\n@[11] magic
+0xB16C42	18	@[11] LV\n{1A}@[12]
+0xB16C71	31	ATK @[11]{1B}\nDEF @[12]
+0xB16C91	28	SPD @[11]{1B}\nWIS @[12]
+0xB16F2A	15	@[10]'s\n@[11] rose
+0xB16F3A	15	@[10]'s\n@[11] fell
+0xB2C56A	14	@[11] took\n@[12] dmg
+0xB2C5A8	15	@[10] used\n@[11]
+0xB2C5D8	20	@[10] used\n@[11] magic
+0xB2C6BD	18	@[11] LV\n{1A}@[12]
+0xB2C6EC	31	ATK @[11]{1B}\nDEF @[12]
+0xB2C70C	28	SPD @[11]{1B}\nWIS @[12]
+0xB2C875	15	@[10]'s\n@[11] rose
+0xB2C885	15	@[10]'s\n@[11] fell
+0xB3CA8D	14	@[11] took\n@[12] dmg
+0xB3CACB	15	@[10] used\n@[11]
+0xB3CAFB	20	@[10] used\n@[11] magic
+0xB3CBE0	18	@[11] LV\n{1A}@[12]
+0xB3CC0F	31	ATK @[11]{1B}\nDEF @[12]
+0xB3CEC8	15	@[10]'s\n@[11] rose
+0xB3CED8	15	@[10]'s\n@[11] fell
+0xB4DD50	14	@[11] took\n@[12] dmg
+0xB4DD8E	15	@[10] used\n@[11]
+0xB4DDBE	20	@[10] used\n@[11] magic
+0xB4DEA3	18	@[11] LV\n{1A}@[12]
+0xB4DED2	31	ATK @[11]{1B}\nDEF @[12]
+0xB4DEF2	28	SPD @[11]{1B}\nWIS @[12]
+0xB4E18B	15	@[10]'s\n@[11] rose
+0xB4E19B	15	@[10]'s\n@[11] fell
+0xB62DB4	14	@[11] took\n@[12] dmg
+0xB62DF2	15	@[10] used\n@[11]
+0xB62E22	20	@[10] used\n@[11] magic
+0xB62F07	18	@[11] LV\n{1A}@[12]
+0xB62F36	31	ATK @[11]{1B}\nDEF @[12]
+0xB62F56	28	SPD @[11]{1B}\nWIS @[12]
+0xB630BF	15	@[10]'s\n@[11] rose
+0xB630CF	15	@[10]'s\n@[11] fell
+0xB71D16	14	@[11] took\n@[12] dmg
+0xB71D54	15	@[10] used\n@[11]
+0xB71D84	20	@[10] used\n@[11] magic
+0xB71E69	18	@[11] LV\n{1A}@[12]
+0xB71E98	31	ATK @[11]{1B}\nDEF @[12]
+0xB71EB8	28	SPD @[11]{1B}\nWIS @[12]
+0xB72021	15	@[10]'s\n@[11] rose
+0xB72031	15	@[10]'s\n@[11] fell
+0xB85A0E	14	@[11] took\n@[12] dmg
+0xB85A4C	15	@[10] used\n@[11]
+0xB85A7C	20	@[10] used\n@[11] magic
+0xB85C91	18	@[11] LV\n{1A}@[12]
+0xB85CC0	31	ATK @[11]{1B}\nDEF @[12]
+0xB85CE0	28	SPD @[11]{1B}\nWIS @[12]
+0xB85E49	15	@[10]'s\n@[11] rose
+0xB85E59	15	@[10]'s\n@[11] fell
+0xC2E78C	14	@[11] took\n@[12] dmg
+0xC2E7CA	15	@[10] used\n@[11]
+0xC2E7FA	20	@[10] used\n@[11] magic
+0xC2EA0F	18	@[11] LV\n{1A}@[12]
+0xC2EA3E	31	ATK @[11]{1B}\nDEF @[12]
+0xC2EA5E	28	SPD @[11]{1B}\nWIS @[12]
+0xC2EBC7	15	@[10]'s\n@[11] rose
+0xC2EBD7	15	@[10]'s\n@[11] fell
+0xC4378D	14	@[11] took\n@[12] dmg
+0xC437CB	15	@[10] used\n@[11]
+0xC437FB	20	@[10] used\n@[11] magic
+0xC438E0	18	@[11] LV\n{1A}@[12]
+0xC4390F	31	ATK @[11]{1B}\nDEF @[12]
+0xC4392F	28	SPD @[11]{1B}\nWIS @[12]
+0xC43A98	15	@[10]'s\n@[11] rose
+0xC43AA8	15	@[10]'s\n@[11] fell
+0xC652A7	14	@[11] took\n@[12] dmg
+0xC652E5	15	@[10] used\n@[11]
+0xC65315	20	@[10] used\n@[11] magic
+0xC653FA	18	@[11] LV\n{1A}@[12]
+0xC65429	31	ATK @[11]{1B}\nDEF @[12]
+0xC65449	28	SPD @[11]{1B}\nWIS @[12]
+0xC655B2	15	@[10]'s\n@[11] rose
+0xC655C2	15	@[10]'s\n@[11] fell
+0xC770EF	14	@[11] took\n@[12] dmg
+0xC7712D	15	@[10] used\n@[11]
+0xC7715D	20	@[10] used\n@[11] magic
+0xC77242	18	@[11] LV\n{1A}@[12]
+0xC77271	31	ATK @[11]{1B}\nDEF @[12]
+0xC77291	28	SPD @[11]{1B}\nWIS @[12]
+0xC773FA	15	@[10]'s\n@[11] rose
+0xC7740A	15	@[10]'s\n@[11] fell
+0xD19324	14	@[11] took\n@[12] dmg
+0xD19362	15	@[10] used\n@[11]
+0xD19392	20	@[10] used\n@[11] magic
+0xD19477	18	@[11] LV\n{1A}@[12]
+0xD194A6	31	ATK @[11]{1B}\nDEF @[12]
+0xD194C6	28	SPD @[11]{1B}\nWIS @[12]
+0xD1975F	15	@[10]'s\n@[11] rose
+0xD1976F	15	@[10]'s\n@[11] fell
+0xD8D393	14	@[11] took\n@[12] dmg
+0xD8D3D1	15	@[10] used\n@[11]
+0xD8D401	20	@[10] used\n@[11] magic
+0xD8D4E6	18	@[11] LV\n{1A}@[12]
+0xD8D515	31	ATK @[11]{1B}\nDEF @[12]
+0xD8D535	28	SPD @[11]{1B}\nWIS @[12]
+0xD8D7CE	15	@[10]'s\n@[11] rose
+0xD8D7DE	15	@[10]'s\n@[11] fell
+0xD9C30E	14	@[11] took\n@[12] dmg
+0xD9C34C	15	@[10] used\n@[11]
+0xD9C37C	20	@[10] used\n@[11] magic
+0xD9C461	18	@[11] LV\n{1A}@[12]
+0xD9C5E0	28	SPD @[11]{1B}\nWIS @[12]
+0xD9C749	15	@[10]'s\n@[11] rose
+0xD9C759	15	@[10]'s\n@[11] fell
+0xDBD90D	14	@[11] took\n@[12] dmg
+0xDBD94B	15	@[10] used\n@[11]
+0xDBDB90	18	@[11] LV\n{1A}@[12]
+0xDBDBBF	31	ATK @[11]{1B}\nDEF @[12]
+0xDBDBDF	28	SPD @[11]{1B}\nWIS @[12]
+0xDBDD48	15	@[10]'s\n@[11] rose
+0xDBDD58	15	@[10]'s\n@[11] fell

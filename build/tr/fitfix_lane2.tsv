@@ -1,0 +1,451 @@
+# offset	target	ja	current_english	max_chars
+0X12B592	11	＠·12·の毒が消えた{1B}	@[12]'s poison\nis cured.[1B]	15
+0X12B5B3	14		Masuura's spell\nwore off.[1B]	18
+0X12EC56	41		Ameri's mark\n{1A}burst orange light,\n{1A}lit @D with radiance.[1B]	56
+0X135EA1	64	ギーギギ{1A}ハテ？\n{1A}ヲタシハ\n{1A}マチカエタ{1A}ヨウダ？\n{1E}アナタタチハ{1A}ヲカシュ\n{1A}モンビットサマ{1A}デスネ\n{1A}ギギギー{1A}スミマセン	Gii gii. Huh?\nSeems I came to\nthe wrong place?\nYou must be the\nMonbit tribe.\nGii gii. Sorry.	81
+0X15A164	12		@[10]'s {1A} attack miss[1B]	20
+0X15A171	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X15A1F4	17		@[11] was {1A} unaffected[1B]	23
+0X15A706	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X16D1DB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X16D370	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X16D5A3	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] {1A} deflected @[10]'s attack[1B]	31
+0X17EA39	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X18E90E	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X18ED73	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X1A40AF	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X1A4625	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X1A4644	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X1B2865	15		@[10]'s light wall vanished[1B]	23
+0X1B2B76	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X1B2B95	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X1C8920	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X1DB5EE	17		@[11] was {1A} unaffected[1B]	23
+0X1DBB00	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X1ED2A4	17		@[11] was {1A} unaffected[1B]	23
+0X1ED7B6	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X1FC11F	17		@[11] was {1A} unaffected[1B]	23
+0X20E481	15		@[10]'s light wall vanished[1B]	23
+0X20E662	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X224349	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X22439F	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X2243BE	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X224423	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X23156D	59	世界を{1A}ひどい目にあわしてるのは\n{1A}邪帝ギールと{1A}·15·人の邪王なんだ\n{1A}うーん…{1A}恐しい奴らだぜ{1B}	The world's suffering comes\nfrom Evil Emperor Gheel and\n[15] evil kings.\nHmm...terrifying foes!	74
+0X237838	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X23788E	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X2378AD	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X237A20	19		Cursed eyes were {1A}@[10]and @[11][1B]	31
+0X26851C	32	お兄ちゃん{1A}強そうだね{1B}\n{1A}ぼくも{1A}強い人になりたいな{1B}	Big brother, you look strong!\nI want to be strong too.	41
+0X26929A	59	主人は{1A}この村の{1A}兵士です\n{1A}外のようすを見に{1A}出かけましたが\n{1A}無事帰ってくるか{1A}心配です	My husband is a soldier of this village.\nHe went to see outside,\nbut I worry if he will return safe.	77
+0X2692D7	32	や{1B}{1A}あなたのその長い耳{1B}\n{1A}うーん…\n{1A}思い出します	Oh! Those long ears!\nHmm...it brings back memories.	39
+0X27579A	97	光が戻った{1A}今ならば\n{1A}石男の欲している{1A}進化のコケを\n{1A}さがし出せるかも{1A}しれません{1B}\n{1E}どこかに{1A}きっと\n{1A}光にあたると{1A}輝きだす\n{1A}そんな岩場が{1A}あるはずですよ{1B}	Now that light has returned\nThe moss of evolution the stone man wants\nI might find it\nSomewhere for sure\nIt shines in light\nThere must be a rocky place like that.	134
+0X2822C2	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X282755	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X28E5B3	48	わーん{1B}{1A}こわかったよー{1B}\n{1A}コマ要塞に邪王がいて\n{1A}にらんでる夢を{1A}見たんだよー{1B}	Waaah! I had a scary dream! A\nwicked king in Koma Fortress was\nglaring at me!	61
+0X28E5E5	55	わーん{1B}{1A}恐かったよー{1B}\n{1A}石像を持った怪物が{1A}洞くつで\n{1A}笑ってる夢を{1A}見たんだよぇー{1B}	Waaah! I was scared! I dreamed a\nmonster with a stone statue was\nlaughing in a cave!	71
+0X2A0FD7	39	ぼく{1A}見たんだ\n{1A}石像をもった化け物が\n{1A}東の洞くつへ行くのを	I saw it! A monster with a stone\nstatue heading to the eastern cave.	53
+0X2A109F	24	ねっ{1B}ねっ{1B}ねっ{1B}\n{1A}私って{1A}きれいでしょっ{1B}	Hey! Hey! Hey! Aren't I beautiful!	23
+0X2A1207	35	それじゃ\n{1A}ドラゴンを連れてた{1A}お兄ちゃんと\n{1A}お友達なのね{1B}	That's it.\nWith my brother who brought a dragon\nYou're my friend.	48
+0X2AC368	95	世界は{1A}邪帝ギールのために\n{1A}めちゃくちゃだし\n{1A}まっ暗けには{1A}なるし…\n{1E}どうしたら{1A}いいんだ\n{1A}俺たちには{1A}情けないことに\n{1A}石像を取り返す{1A}勇気も力もない	Evil Emperor Gheel wrecked the world.\nIt's gone pitch black...\nWhat can we do?\nShamefully, we lack the courage\nand strength to take back the statue.	125
+0X2AE60E	61	世界の国々には{1A}皆ひとつづつ\n{1A}その国の平和を守る{1A}神の石像が\n{1A}ほこらに{1A}安置されているんだ	In every country of the world,\none god's stone statue guarding that country's peace\nis enshrined in a shrine.	81
+0X2BE7A5	9	ンモ{1A}ンモモェー{1B}	Mmo... mmomoeh!	9
+0X2D17B2	21	しーっ{1B}\n{1A}釣りのじゃまを{1A}せんでくれ{1B}	Shh!\nDon't disturb my fishing!	25
+0X2E2CCC	49	よお{1B}{1A}おまえさんかい\n{1A}そ{1A}そいつは{1A}進化のコケだね？\n{1A}ありがたい{1B}早く使ってくれよ{1B}	Yo! Is it you?\nTh-that's evolution moss, right?\nThankful! Hurry and use it!	61
+0X2E2CFF	43	よお{1B}{1A}おら、石男つうもんだ{1B}\n{1A}石ころだからって{1A}バォにしちゃ\n{1A}なんねえぞ{1B}	Yo! I'm Ishiotoko.\nJust because I'm a stone,\ndon't treat me like Baobab!	51
+0X332F82	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X35BE7D	17		@[11] was {1A} unaffected[1B]	23
+0X35C370	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X35C38F	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X35C3F4	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X37ED1E	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X39154E	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X3C6E6F	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X3C775B	52	北にある遺跡では{1A}その昔\n{1A}モンビット族が{1A}人々のために\n{1A}お薬を{1A}つくってたんですって	In the ruins to the north, long ago,\nthe Monbit tribe made medicine\nfor the people, they say.	71
+0X3C7BAD	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X3D236B	56	邪王レッダを{1A}倒したあの方も\n{1A}あなたのように{1A}耳が長かったわ\n{1A}伝説の{1A}モンビット族のように	The one who beat Evil King Redda\nalso had long ears like you,\nlike the legendary Monbit tribe.	76
+0X3E50F1	37	ひでえ{1B}{1A}ひどすぎる{1B}\n{1A}奴がいる限り\n{1A}この村にゃ平和はこねぅ	Terrible! Too terrible!\nAs long as he's around,\nthis village will have no peace.	51
+0X3E51D1	40	えれえこったい\n{1A}せっかく橋をかけても\n{1A}化け物が来て{1A}壊しちまうんだ	It's awful.\nWe build a bridge,\nbut monsters come\nand break it.	50
+0X3ED570	29	では＠·10·ゴールド\n{1A}いただきます\n{1A}ごゆっくり{1A}どうぞ{1B}	Then that will be\n@[10] gold.\nPlease relax and enjoy.	41
+0X3EDA6B	33	この村に{1A}橋がかかったのは\n{1A}＠Ｍさん達のおかげですわ{1B}	The bridge to this village\nis thanks to @M and friends!	40
+0X3EE51E	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X3F02A8	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X420DD2	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X4356A4	17		@[11] was {1A} unaffected[1B]	23
+0X435A86	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X435AEB	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X44833E	17		@[11] was {1A} unaffected[1B]	23
+0X448720	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X448785	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X45B727	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X45B78C	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X469587	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X4695EC	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X4B336D	41	その{1A}磁力の石ってな便利ですなあ\n{1A}·15··10··10·ゴールドでゆずっては…？\n{1A}	That magnetic stone is\nhandy. How about I let it\ngo for [15][10][10] gold...?	62
+0X4B3727	36	はい{1A}お客さん{1A}よく来ましたね{1B}\n{1A}かごは·11··10·ゴールド{1B}{1A}のるかね？	Yes, many customers come here.\nDoes the basket hold ·11 · ·10 · gold?	48
+0X4DCC13	34	ははは{1A}ひやかして{1A}ごめんよ\n{1A}·11··10··10·ゴールドだけど{1A}つけるか？\n{1A}	Haha, sorry for teasing.\nIt's [11][10][10] gold,\nwant me to add it?	51
+0X4DD970	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X4E5F6B	52	そのオーラが{1A}影の力を集め\n{1A}輝きを増した時{1A}いつでも\n{1A}影の戦士を{1A}呼びだせます{1B}	When that aura gathers shadow power\nand shines brighter, you can\nsummon a shadow warrior anytime.	68
+0X4E6007	48	くれぐれも{1A}ゆだんはきんもつ{1B}\n{1A}りっぱなドラゴンを{1A}育てあげ\n{1A}更に{1A}力をつけなされよ{1B}	Never let your guard down.\nRaise a fine dragon,\nand grow even stronger.	60
+0X4EA7B9	17		@[11] was {1A} unaffected[1B]	23
+0X4EAC56	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X4EACCB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X4EAD30	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X4EAEE8	13		@[10]'s {1A} @[11] attack[1B]	21
+0X4EAF28	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0X4EAF63	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] {1A} deflected @[10]'s attack[1B]	31
+0X4FE78D	33	汚れた物も{1A}よおく洗って\n{1A}ピッォピォにしてくれるそうよっ{1B}	(no machine draft - translate from the Japanese)	40
+0X4FE9FA	52	はあ？{1A}ああ{1A}あちしかい\n{1A}あちしは{1A}こん村の村長じゃがよ\n{1A}村長のおばばじゃよ{1A}ふえっふえっ	Huh? Oh, it's you. I'm this village's chief. The chief's granny. Heh heh.	62
+0X4FEA30	50	はあ？{1A}おお{1A}あんたあ{1B}\n{1A}肩もんでもろうたこと{1A}忘れんよ\n{1A}待っとったんじゃあ{1A}礼せんとな	Huh? Oh, it's you! I won't forget\nyou rubbed my shoulders.\nI've waited, so let me thank you.	61
+0X4FEAE7	52	はあ？{1A}おや{1A}あんたかい{1B}\n{1A}汚れたつぼは{1A}売れたかいのお？\n{1A}親切は{1A}一生忘れんからの{1B}	Huh? Oh my god\nDid you sell the dirty pot?\nI'll never forget your kindness.	63
+0X4FECA9	50	はあ？{1A}おや{1A}あんたかい\n{1A}肩もんでもろうて{1A}うれしかったよ\n{1A}忘れんで{1A}必ず礼はするでの{1B}	Huh? Oh my god\nGlad I got my shoulder hurt.\nDon't forget to thank me.	59
+0X4FF42F	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X50A7D7	53	そう思い{1A}うばの止めるのも聞かず\n{1A}一日でも早く会わなければと\n{1A}私も{1A}旅に出たのです	Thinking so, ignoring my nurse's\nwarnings, I set out too, to meet\nhim a day sooner.	67
+0X51D074	57	そうだよね{1B}{1A}ぼくたち子どもが\n{1A}がんばって{1A}もっともっと住みよい\n{1A}美しく平和な世界を{1A}つくるんだ	That's right! We children will do\nour best to build a much better,\nmore beautiful and peaceful world.	74
+0X51D11B	48	うわーん{1A}うわーん{1B}\n{1A}みんな{1A}みんな{1A}影にされたよー{1B}\n{1A}ブラガールに{1A}影にされちゃったー	Waaah! Waaah! Everyone, everyone was turned into shadows! Bragirl turned them into shadows.	58
+0X5267C3	95	びっくりしちゃった{1B}\n{1A}岩みたいな人に{1A}アルマの村への\n{1A}道を{1A}聞かれちゃったの\n{1E}海底温泉に{1A}行きたいんですって\n{1A}ちょっと{1A}こわかったけど\n{1A}やさしそうな人だったわ	I was startled. A man like a rock asked me the way to Alma village.\nHe said he wants to go to the undersea hot spring. A bit scary, but he seemed kind.	125
+0X5268F2	50	なんだってなあ…{1A}ドラゴンてのは\n{1A}育つと{1A}主人をのせて海も渡るとか\n{1A}てえしたもんよな	I hear dragons, once grown, carry their master and cross the sea. That's something.	66
+0X526ABF	43	ほこらから出て\n{1A}ずうっと東へ行った{1A}海辺に\n{1A}アルマの村が{1A}あるそうよ{1B}	Go out of the shrine and far east to the seaside. Alma village is there, they say.	61
+0X526C97	53	おそろしや{1A}おそろしや…\n{1A}ブラガールの呪いを{1A}破れるのは\n{1A}昔聞いた{1A}アゼスさまの力だけじゃ	How dreadful, how dreadful... Only Lord Azes's power, which I heard of long ago, can break Bragirl's curse.	66
+0X526D03	47	きっと{1A}セイドンの親も\n{1A}海のどこかで{1A}心配してるでしょう\n{1A}会えると{1A}いいわねー{1B}	I'm sure Seidon's parents too.\nHe's probably worried somewhere out at sea.\nI hope I can meet you.	59
+0X52706A	57	でもね…邪王たちをあやつってる\n{1A}邪帝ギールって{1A}はんぱじゃないよ\n{1A}もんのすごく{1A}強いんだってさ{1B}{1B}	But... he's controlling the evil kings.\nThe evil emperor Gheel is not a hanpa.\nI heard that Mon is very strong.	76
+0X527110	51	よく{1A}このポロッサの町に{1A}来たね\n{1A}ほこらのじいちゃんが{1A}入れたの？\n{1A}てことは{1A}もしかして…	You came all the way to Porossa!\nDid the old man at the shrine let\nyou in? Then that means...	72
+0X527609	48	これは{1A}よく来てくだしゃった{1B}\n{1A}ほこらの老人より{1A}聞きました\n{1A}よくぞ{1A}ブラガールを{1B}	Well, you've come! I heard from\nthe old man at the shrine.\nWell done beating Bragirl!	63
+0X527D45	39	洗い物は{1A}なんでも{1A}·11··10·ゴールド\n{1A}お客はん{1B}{1A}なんぞ洗いまっか？\n{1A}	Wash anything - 11 - - 10 - Gold.\nDo all the customers wash their clothes?	47
+0X527E80	36	えらいすんまへん\n{1A}粉やこけは{1A}道具がないんで\n{1A}洗えまへんのや	Very sorry.\nNo tools for powder or moss,\nso we cannot wash them.	46
+0X538393	52	海や島にはね{1A}昔っから\n{1A}いろんな怪物が{1A}住みついてんだと\n{1A}だからね{1A}海を渡る時はね	The seas and islands, since long\nago, have all sorts of monsters\nliving there. So, when you cross...	71
+0X5457BA	54	ゴーザミックは{1A}汚い手を使うの\n{1A}あちしも{1A}だまされて捕まったんよ\n{1A}やっつけたんで{1A}スッガリしたわ	Gozamic uses dirty tricks.\nI was tricked and captured too.\nYou beat him, so I feel refreshed.	69
+0X54894F	17		@[11] was {1A} unaffected[1B]	23
+0X548DEC	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X548E42	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X548E61	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X548EC6	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X55BACE	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X55BB51	17		@[11] was {1A} unaffected[1B]	23
+0X55C044	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X55C063	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X55C0C8	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X580616	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X580B8C	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X580BAB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X580C10	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X591126	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X59169C	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X5916BB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X591720	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X5918D8	13		@[10]'s {1A} @[11] attack[1B]	21
+0X591918	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0X5A860C	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X5A8871	15		@[10]'s light wall vanished[1B]	23
+0X5A8A52	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X5A8A71	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X5A8AD6	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X5A8C20	9		Threw a{1A}bullet[1B]	14
+0X5B49E1	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X5D9F45	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X5DA737	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0X6001AA	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X60020F	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X631129	38	こんなことなら\n{1A}友だちの言うことを\n{1A}聞いとくんだったよ{1A}あーあ…	If it came to this,\nI should have listened\nto my friend. Oh well...	51
+0X63BD53	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X63BDC8	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X63BFC2	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s {1A} paralysis failed[1B]	24
+0X648971	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X6489F4	17		@[11] was {1A} unaffected[1B]	23
+0X648A30	20		@M was {1A} defeated in battle[1B]	25
+0X648BD6	15		@[10]'s light wall vanished[1B]	23
+0X648D61	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X648DD6	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X649079	19		Cursed eyes were {1A}@[10]and @[11][1B]	31
+0X67EF64	38	では{1A}旅のお方よ\n{1A}その·14·つの真珠と{1A}城の宝と\n{1A}ひきかえじゃ{1B}	Then,{1A}traveler,\n{1A}take these [14] pearls{1A}and castle treasure\n{1A}in exchange.	65
+0X67F25C	37	くれぐれも{1A}気をつけて\n{1A}旅をなさってね\n{1A}無事を{1A}祈ってるわ{1B}	Please be very careful\non your journey.\nI pray for your safety.	48
+0X67F352	42	ああ{1A}よかったわ\n{1A}人間に{1A}もどることができて\n{1A}お礼のことばも{1A}ありませんわ	Oh, thank goodness.\nYou are human again.\nI have no words to thank you.	54
+0X692E43	17		@[11] was {1A} unaffected[1B]	23
+0X6932E0	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X693355	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X6A87E1	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X6A8BD1	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X6A8C27	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X6A8C46	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X6A8DDB	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X6B108C	36	こいつう{1B}\n{1A}アルゴール様を{1A}どうした{1B}\n{1A}帰して{1A}やらないからな{1B}	Why you!\nWhat did you do to Lord Argol?\nWe won't let you go back!	45
+0X6B67D7	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X6B68B1	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X6B6B76	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s {1A} paralysis failed[1B]	24
+0X6FA98F	48	昔から{1A}アルマの村の東の島には\n{1A}プテラードという怪鳥の\n{1A}巣があるという話よ{1B}	Long ago, on the island east\nof Alma Village, a monster bird\ncalled Pterad had a nest.	65
+0X703059	30	なんなら\n{1A}フープの玉だけでも\n{1A}お持ちになりなさいな{1B}	Even just a hoop ball,\nplease take it with you.	39
+0X70332C	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X713018	29	ふー{1A}ふー\n{1A}のぼせちゃったよー\n{1A}ふー{1A}ふー{1A}ふーっ…	Phew, phew.\nI got too hot.\nPhew, phew, phew...	34
+0X74BD20	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X74C28F	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X75650F	52	氷も溶げで{1A}雪もなぐなっだのにー\n{1A}あだじの{1A}カゼば{1A}なぼんないよー\n{1A}ズビッ{1A}ズルルーウ{1A}ズルッ	The ice melted and snow softened,\nbut my cold won't heal.\nSniff, snuffle, snort.	63
+0X756545	47	ズルーッ{1B}{1A}あだ{1A}やだあー\n{1A}あだじ{1A}おバナ{1A}ダレぢゃっだー{1B}\n{1A}ばずがじい{1A}ズル{1A}ズルルーッ	Snuffle. Oh, no.\nWho are you, miss?\nMy nose is stuffy. Sniff, snuffle.	55
+0X75C632	33	よかったあ{1B}{1A}あたたかくなって\n{1A}やっと{1A}外で{1A}遊べるもんね{1B}	Thank goodness.\nIt got warm, so at last\nwe can play outside.	40
+0X771216	47	アメリランドと{1A}南の方にある\n{1A}オースランドの間には\n{1A}トンネルがあるとかって{1A}話よ{1B}	Between Amerirand and\nOthland to the south,\nthey say there's a tunnel!	59
+0X771EA5	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X7726F4	29	では＠·10·ゴールド\n{1A}いただきます\n{1A}ごゆっくり{1A}どうぞ{1B}	Then that will be\n@[10] gold.\nPlease relax and enjoy.	41
+0X77B269	45	ヘックション{1B}{1B}\n{1A}まいったなー{1A}暖かくなったてのに\n{1A}ォゼが{1A}なおんねえよ{1A}クション{1B}	Hexion\nIt's so hot even though it's just warmed up\nOze is not recovering.	56
+0X77B467	18	ズズ{1A}ズモェーッ\n{1A}ズルルッ{1A}ブモェ	Zuzu{1A}zumoeh\n{1A}Zururu{1A}bumoe	28
+0X781F44	54	妖星ギールは{1A}·13··10··10·年に·11·度\n{1A}この星に近づくのじゃがな\n{1A}今は{1A}遠ざかって行くところじゃ	Demon star Gheel nears this star\n[11] times every [13][10][10] years,\nbut now it is moving away.	78
+0X7942B0	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X7948E1	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X7A005E	52	お母さんたちは{1A}あぶないから\n{1A}外に出ちゃ{1A}だめっていうのよ\n{1A}でも{1A}お外で遊びたいもの{1A}私	Mom says it is dangerous,\nso I must not go outside.\nBut I want to play outside.	67
+0X7A00CA	32	しまった{1B}\n{1A}見張りをしていたのに\n{1A}また{1A}子供たちが{1B}	It's gone\nI was on watch\nWorried about the kids again	41
+0X7A0187	46	この村は{1A}ウタルの村\n{1A}私たちは{1A}ギフル族です\n{1A}ォボチャの家に{1A}住んでますのよ	This is Utal village.\nWe are the Gheel tribe.\nWe live in the pumpkin house.	62
+0X7A035F	30		@[10] handed @[11]\nto @[12] from\nthe item bag[1B]	41
+0X7A0643	57	ハッ{1B}{1A}ど{1A}どうなったんじゃ？\n{1A}体が動かず{1A}頭がボーッとしてたが\n{1A}何がなんだか……お{1B}{1A}なんと…	Hah! What happened?\nMy body would not move, my head\nwas blank, and I know nothing...	70
+0X7A8165	29	では＠·10·ゴールド\n{1A}いただきます\n{1A}ごゆっくり{1A}どうぞ{1B}	Then that will be\n@[10] gold.\nPlease relax and enjoy.	41
+0X7B9CDA	112	こんにちは{1B}\n{1A}望遠鏡を{1A}のぞきに来たのね\n{1A}料金は{1A}·11··10·ゴールドよ{1B}\n{1E}今なら{1A}大空に浮かぶ\n{1A}浮遊大陸が{1A}見れるわよ{1B}\n{1A}料金を{1A}投入口に入れればいいの\n{1E}のぞいてみる？\n{1A}\n{1A}	Hello.\nYou came to look through the telescope.\nThe cost is 11 10 gold.\nNow it floats in the sky.\nYou can see the floating continent.\nAll I do is put the fee in the slot.\nWould you like a look?	152
+0X7B9D73	38	あら{1A}お仲間が前に立ってたのね\n{1A}もう·11·度{1A}ごらんになります？\n{1A}	Oh, your companion stood in front.\nWill you look once more?	49
+0X7B9EC6	105	旅先で{1A}邪悪の者が\n{1A}シーアランドの西側の北にある\n{1A}·13·軒家へ{1A}行くのを見たぞ\n{1E}\nそれも{1A}·11·人の男を連れてな\n{1A}ガクージさんに{1A}似ていたが\n{1A}誰か{1A}助けに行ってやらんと…	On my travels, I saw evil ones\ngo to the house north of the west\nside of Sealand.\n{1E}\nThey had [11] men with them.\nHe looked like Gakuji, but\nsomeone must go help him...	145
+0X7C44FB	47	おいら·11·人じゃ{1A}どうもなんねえよ\n{1A}にしても…{1A}あんたら\n{1A}よくここまで{1A}来なすったねえ	One person cannot do a thing.\nStill... you all\nmade it all the way here.	62
+0X7CA55C	47	親切は{1A}決して忘れません{1B}\n{1A}どうか{1A}無理をなさらず\n{1A}いつまでも{1A}お元気で{1B}	I will never forget your kindness.\nPlease do not overdo it.\nStay well, always.	62
+0X7CAD70	67		\I hear Ra village\nwashed into the sea...\n{1E}\nStrange things happen.\nI wonder if the villagers\nare all right.	96
+0X7D7511	30	なんと\n地震のショックで\n島が{1A}流れだしてしまった{1B}	Wow! Quake shock sent\nisland {1A}drifting off[1B]	39
+0X7D7A79	71	たいへんだ{1B}\n{1A}あの{1A}村を漂流させた野郎が\n{1A}逃げちまいやがった{1B}\n{1E}あんたら{1A}まさか…{1B}\n{1A}いや{1A}ごめんよ\n{1A}うたぐったりして	It's a big deal.\nThe bastard who set that village adrift,\nI ran away!\nYou never expected...\nNo, I'm sorry.\nI'm so tired.	90
+0X7D7CFA	34	きっと\n{1A}守り神の石像が\n{1A}見守って{1A}くださってるのね{1B}	I'm sure.\nA stone statue of a guardian deity.\nYou're watching over me.	45
+0X7E1B64	36	村を{1A}助けてくれた\n{1A}あの{1A}セイドンの親子は\n{1A}元気かしらね	I wonder if Seidon and child, who saved the\nvillage, are well.	45
+0X7E1CF0	14	さしい{1A}動物だったのね{1B}	It was a\nkind animal[1B]	19
+0X7E1E6A	39	うれしいな{1B}\n{1A}氷が溶けて{1A}あったかくなって\n{1A}お外でも{1A}あそべるもん{1B}	I'm happy!\nThe ice melted and it's warm, so I can play\noutside!	45
+0X7E1F0E	21	やだわー{1B}\n{1A}時々{1A}地震があるのよ	Oh no!\nSometimes there are quakes	26
+0X7E278E	33	ほんと{1B}\n{1A}はなっから{1A}いい人だなって\n{1A}思ってたんすから、ー	Really!\nI thought from the start you were a good\nperson, --.	43
+0X7E2852	34	ほんと{1A}困っちまってよぇ\n{1A}ごかいだって{1A}言ってんのにい…\n{1A}	I'm really stuck.\nEven though I said\nit was a mistake...	41
+0X7E329F	32	困った時は{1A}おたがいさま\n{1A}くじけず{1A}旅をお続けくだされ	In hard times{1A}we help each other\n{1A}Don't give up{1A}keep traveling	45
+0X7E3711	45	村ひとつ{1A}海へ流してしまうとは\n{1A}なんて{1A}恐しい奴なんだ\n{1A}邪王ブールは{1B}{1B}	To wash a whole village{1A}out to sea,\n{1A}what{1A}a dreadful fiend,\n{1A}Evil King Buul.	70
+0X7F12AA	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X807B79	42	邪悪の者が\n{1A}うろうろしているような所に\n{1A}·11·人で{1A}大丈夫なのかねー	Is it safe to be alone\nin a place where evil ones\nare wandering about?	55
+0X808776	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X80A6C1	35	えらいすんまへん\n{1A}そちらの品物は{1A}紙なんで\n{1A}洗えまへんのや	Very sorry.\nThat item is paper,\nso we cannot wash it.	45
+0X80A751	36	えらいすんまへん\n{1A}粉やこけは{1A}道具がないんで\n{1A}洗えまへんのや	Very sorry.\nNo tools for powder or moss,\nso we cannot wash them.	46
+0X857E26	33	ふん{1B}\n{1A}ここは{1A}ノートンの村よ{1B}\n{1A}よそ者は{1A}出てってよ{1B}	Hmph!\nThis is Norton village!\nOutsiders get out!	38
+0X85F54C	38	カスタの村じゃ\n{1A}邪悪の化け物たちを\n{1A}ブタにしちゃったんだって{1B}	It's Kasta's village.\nMonsters of evil,\nyou turned me into a pig.	51
+0X860CFB	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X86F596	20	うわわっ{1B}\n{1A}あー{1A}びっくりした…\n{1A}	Whoa! Ah, you startled\nme...	23
+0X87CADC	56	＠Ｍの町へ{1A}ようこそ{1B}\n{1A}旅の方{1A}この間まで{1A}この町が\n{1A}地中に埋ってたって{1A}信じられる？	Welcome to @M town!\nTraveler, can you believe\nthis town was buried\nunderground until recently?	67
+0X87CB16	56	バニールの町へ{1A}ようこそ{1B}\n{1A}旅の方{1A}この間まで{1A}この町が\n{1A}地中に埋ってたって{1A}信じられる？	Welcome to Vanir town.\nFor travelers, this town\nwas buried underground, can you believe it?	73
+0X87CB50	45	町のそばにある\n{1A}山に囲まれた{1A}砂漠には\n{1A}モンビット族の{1A}遺跡があるのよ	In the desert near town,\nsurrounded by mountains,\nthere are ruins of\nthe Monbit tribe.	57
+0X87CBFE	47	この町の音楽{1A}すてきでしょ{1B}？\n{1A}勇者{1A}＠Ｍ様を\n{1A}讃えた曲なんだってさ{1B}	The music of this town\nis lovely, no?\nIt is a song praising\nthe hero @M!	58
+0X88826D	40	まさか{1A}町ごと\n{1A}地中に{1A}埋れていたとは\n{1A}誰が{1A}想像したろうか{1B}	Who would have imagined\nthe whole town was\nburied underground!	49
+0X888F1A	12	ププ{1A}プペ\n{1A}プウーン{1B}	Pupu pupe\npuuun.	11
+0X888FF8	32	カスタの村には{1A}なぜか\n{1A}ブタが{1A}いっぱい\n{1A}いるんですってさ	They say Kasta village has lots of pigs for some reason.	43
+0X88A0EE	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X88A646	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X88B03C	43	ところで{1A}聖なる武器は\n{1A}原石から{1A}·11·種類しか作れません\n{1A}それは…	By the way, only [11] kinds\nof holy weapons can be made\nfrom raw stone. They are...	57
+0X88B71E	54	前に{1A}ほこらの南の湖にある\n{1A}タルクの村で{1A}バスチという\n{1A}弓つくりの伝説を{1A}聞いたっけな、	Before, at Tark village by the lake south of the shrine, I heard the legend of Baschi the bowmaker.	75
+0X88F951	47	バニールの町が\n{1A}地中から{1A}姿を現したそうよ{1B}\n{1A}また{1A}大陸も活気づくわねー	They say Banir town\nhas appeared from underground.\nThe continent will liven up again.	59
+0X88F982	38	町には{1A}ププっていう\n{1A}動物が{1A}いるんでしょ{1B}？\n{1A}かわいんだろうな、	Town called Pupu.\nThere are animals, right?\nI guess it's cute,	48
+0X8970C7	45	オースランドの\n{1A}石像のほこらは{1A}山脈の向こう\n{1A}森の湖の地に{1A}ありますわ	The stone statue shrine of Oathland is beyond the mountains, at the forest lake.	62
+0X898398	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X8A1531	38	あんた{1A}すごいねえ{1B}\n{1A}カスタの村まで\n{1A}よく{1A}無事に旅ができたねえ	You're amazing\nTo the village of Kasta\nI hope you had a safe trip.	48
+0X8A1998	48	村を荒す{1A}邪悪の化け物を\n{1A}みんなブタに{1A}しちゃったんだぜ\n{1A}すごいだろ{1B}{1A}エヘン{1B}	The evil monsters ravaging\nthe village all became pigs!\nAmazing, right? Ahem!	61
+0X8A97D4	47	北西の方に{1A}町があるよ\n{1A}バニールの町って{1A}いうんだ\n{1A}やられてなきゃ{1A}いいけどなー	There is a town to the northwest.\nIt is called Banir Town.\nI hope it was not attacked.	62
+0X8ACBCE	17		@[11] was {1A} unaffected[1B]	23
+0X8ACF91	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X8ACFB0	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X8AD2FD	13		@[10]'s {1A} @[11] attack[1B]	21
+0X8B99E3	55	うちの人も{1A}他の村人と共に\n{1A}あの{1A}いまわしい城へ…\n{1A}残された子供が{1A}ふびんで…ううう	My husband, with other villagers,\nwent to that cursed castle...\nThe child left behind is pitiful... uuu.	75
+0X8BA27D	48	ぼくの{1A}ファアンセです{1B}\n{1A}おかげで{1A}約束通り結婚できます\n{1A}ほんとーに{1A}ありがとう{1B}	They are my fiances.\nThanks to you, I can marry as promised.\nThank you so much	64
+0X8BA6AF	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X8C61F0	51	へえーっ{1B}{1A}湖を渡ったの{1B}？\n{1A}よく来たね{1A}タルクの村へ\n{1A}よその人に会うの{1A}久しぶりさ	What?! You crossed the lake?\nWelcome to Taruk village.\nIt has been a while since I met\nan outsider.	66
+0X8CD08F	46	バスチさんとは\n{1A}破邪の矢じりを作ったという\n{1A}伝説の{1A}弓つくりの名人だよ	Baschi was a legendary bowmaker\nsaid to have made the\nevil-banishing arrowhead.	59
+0X8CD24E	50	バスチさんていうのは\n{1A}破邪の矢じりを{1A}作ったという\n{1A}伝説の{1A}弓つくりの名人だよ	Baschi was a legendary bowmaker\nsaid to have made the\nevil-banishing arrowhead.	64
+0X8CDDAD	44	そういや{1A}この前な\n{1A}オンアダという者が{1A}来たときにゃ\n{1A}·13·回鳴きおったべな{1B}	Come to think of it,\nwhen a fellow named Onada\ncame by before,\nit mooed [13] times.	57
+0X8CE4A0	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X8DFD65	34	ありがとう{1B}\n{1A}ププって{1A}とてもかわいいわ\n{1A}たいせつに{1A}育てます	Thank you!\nPupu is so cute.\nI'll raise it with care.	43
+0X8E0108	55	エナさんは{1A}歌が好きだそうだが\n{1A}人前で歌うのは{1A}見たことがない\n{1A}理由でも{1A}ありなさんのかな	They say Ena loves to sing,\nbut I've never seen her sing\nin front of others.\nI wonder if there's a reason.	71
+0X8E0926	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	27
+0X90F9A2	39	や{1B}{1A}その耳{1A}その尻尾{1B}\n{1A}愛をたたえし{1A}温かきその瞳は…{1B}\n{1A}	Oh! Those ears, that tail!\nThose warm eyes praising love are...	48
+0X93FCE7	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X93FFB9	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0X95A30F	50	おお{1B}{1A}その耳は…モンビット族{1B}\n{1A}よくぞ{1A}浮遊大陸まで\n{1A}いらしてくださいましたのう	Oh! Those ears... Monbit tribe!\nHow good of you to come\nall the way to the\nfloating continent.	67
+0X95A343	61	わしは{1A}浮遊城に住まい\n{1A}下界の人々に{1A}平和の時を告げる\n{1A}平和の鐘を{1A}司ってきた者です	I lived in the floating castle\nand have tended the bell of\npeace that announces the time\nof peace to the lower world.	81
+0X961897	39	わはは…{1A}わっははははは\n{1A}約束通り{1A}王家の証は\n{1A}くれてやる{1B}	Wahaha...wahahahahaha\nAs promised, the royal proof\nI'll give to you.	50
+0X971252	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X9712C7	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X983FB2	17		@[11] was {1A} unaffected[1B]	23
+0X984394	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X996619	12		@[10]'s {1A} attack miss[1B]	20
+0X996626	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X9966A9	17		@[11] was {1A} unaffected[1B]	23
+0X996A16	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X996A8B	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X996DB5	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s {1A} paralysis failed[1B]	24
+0X9A8B86	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X9A8C09	17		@[11] was {1A} unaffected[1B]	23
+0X9A8FEB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X9A9050	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X9BA8D6	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0X9BA959	17		@[11] was {1A} unaffected[1B]	23
+0X9BAD1C	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0X9BAD3B	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X9BADA0	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X9CAF56	17		@[11] was {1A} unaffected[1B]	23
+0X9CB3F3	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X9CB468	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X9CB4CD	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X9CB662	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s {1A} paralysis failed[1B]	24
+0X9DF2F8	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0X9DF36D	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0X9DF3D2	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0X9F6EC2	17		@[11] was {1A} unaffected[1B]	23
+0X9F72A4	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XA09442	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XA094C5	17		@[11] was {1A} unaffected[1B]	23
+0XA09BF4	13		@[10]'s {1A} @[11] attack[1B]	21
+0XA1A92D	17		@[11] was {1A} unaffected[1B]	23
+0XA1AE3F	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XA2A048	53	さあ{1A}この階段を降り\n{1A}大神官の剣を{1A}封印せし扉を\n{1A}王家の証にて{1A}開かれよ{1B}	Come down these stairs.\nSeal the door with the Great Priest's sword.\nOpen with the royal seal.	72
+0XA2A0E0	58	＠Ｍ様{1B}{1A}王女＠Ｑ様{1B}\n{1A}ギールより{1A}王家の証を奪い返し\n{1A}このほこらへ{1A}いらしてください	Lord @M! Princess @Q!\nTake back the royal proof\nfrom Gheel and come\nto this shrine.	68
+0XA2A142	33	＠Ｍの{1A}傷がいえた{1B}\n＠Ｍの体に\n力が{1A}みなぎった{1B}	@M healed.[1B]\n@M's body\n{1A}surged with power.	40
+0XA2A18E	33	＠Ｄの{1A}傷がいえた{1B}\n＠Ｄの体に\n力が{1A}みなぎった{1B}	@D healed.[1B]\n@D's body\n{1A}surged with power.	40
+0XA3552F	53	ククククッ{1A}これは{1A}これは\n{1A}モンビットの大神官の{1A}むすこどの\n{1A}隠れていなされば{1A}よいものを…	Kukukuku. Well, well. Son of the Great Priest of Monbit. You should have stayed hidden...	67
+0XA35607	53	その代わり{1A}冥土のみやげに\n{1A}我が能力を{1A}とくと見よ\n{1A}クククッ{1A}これぞ{1A}闇分身なり{1B}	Instead, as a souvenir for the afterlife, behold my power. Kukuku. This is the dark clone.	68
+0XA356EE	26	ふふふ…\n{1A}私だよ\n{1A}私が{1A}邪帝ギールだよ	Fufufu... It is me. I am evil emperor Gheel.	36
+0XA3576E	41	エローなど{1A}邪王と言えど\n{1A}たかだか{1A}偵察隊の\n{1A}隊長にすぎぬわ{1B}	Even called an evil king, Elow is merely a scouting unit's captain.	53
+0XA358BB	19		Something fell\n{1A}on the right.[1B]	29
+0XA3AB47	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XA3ABCA	17		@[11] was {1A} unaffected[1B]	23
+0XA3B067	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XA3B0BD	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0XA3B0DC	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XA3B141	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XA49AF3	17		@[10]'s HP\nrecovered.\n[1B]	22
+0XA5393C	17		@[11] was {1A} unaffected[1B]	23
+0XA53E4E	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XA53EB3	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XA5A4B3	48	ぐふふっ{1A}おまえは\n{1A}シーアランドの{1A}守り神の石像と\n{1A}シーアの印が{1A}ほしいのだろうが	Gufufu. You want the guardian\nstatue of Sealand and\nthe Seal of Shia, don't you.	61
+0XA5A5CE	44	私だ{1A}邪帝ギールだ{1B}\n{1A}また会えて{1A}うれしいよ\n{1A}ええ{1A}大神官のこせがれよ	I'm evil emperor Gheel.\nGlad to see you again.\nYes, come from the Great Priest.	56
+0XA5A65D	52	海は{1A}恐ろしいところよ\n{1A}バーブのような{1A}まぬけはおらぬわ\n{1A}楽しい旅だとよいな{1B}{1A}はははは…	The sea is a terrifying place.\nThere is no fool like Baab.\nI hope your trip is fun.\nHahahaha...	67
+0XA5F80C	17		@[11] was {1A} unaffected[1B]	23
+0XA5FD1E	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XA5FD83	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XA75FEF	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XA76584	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XA765E9	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XA8720D	17		@[11] was {1A} unaffected[1B]	23
+0XA9A621	17		@[11] was {1A} unaffected[1B]	23
+0XA9A9E4	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0XA9AA03	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XA9ABFD	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s {1A} paralysis failed[1B]	24
+0XAA56B7	21	王女＠Ｑは\n＠·11·を{1A}使えない{1B}	Princess @Q cannot\nuse @[11].{1A}[1B]	29
+0XAAF5F9	17		@[11] was {1A} unaffected[1B]	23
+0XAAFA96	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XAAFB0B	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XAAFD05	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s {1A} paralysis failed[1B]	24
+0XAC19F8	17		@[11] was {1A} unaffected[1B]	23
+0XAC1D65	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XAC1DDA	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XAC1F6F	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XAC207D	19		Cursed eyes were {1A}@[10]and @[11][1B]	31
+0XAD2C00	17		@[11] was {1A} unaffected[1B]	23
+0XAD2F6D	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XAD2FE2	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XAD3047	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XAE5969	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XAE5DAF	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0XAE5DCE	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XAE6066	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] {1A} deflected @[10]'s attack[1B]	31
+0XAF8F82	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XAF9005	17		@[11] was {1A} unaffected[1B]	23
+0XAF94A2	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XAF9517	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XB0A3A0	17		@[11] was {1A} unaffected[1B]	23
+0XB0A8B2	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XB0AB0F	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0XB12771	40	モンビット族の王女までも\n{1A}いっしょだったとは\n{1A}少々{1A}おどろいたぞ{1B}	Even the princess of\nthe Monbit tribe was with you.\nI am a little surprised.	53
+0XB129A3	17	すると…\n階段が{1A}現れた{1B}	Then...\nstairs{1A}\nappeared[1B]	25
+0XB129B5	26	＠·10·は\n石像の\nスイッチを{1A}押すのをやめた{1B}	@[10] stopped\npressing the\nstatue switch[1B]	36
+0XB16B72	17		@[11] was {1A} unaffected[1B]	23
+0XB1700F	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XB17065	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0XB17084	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XB170E9	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XB17178	24	木の人形は\n邪悪の攻撃を{1A}うけた{1B}	Wood doll has\nreceived {1A}evil attack[1B]	35
+0XB28800	37	でへへへーえっ\n{1A}この城の{1A}ビング様が\n{1A}ギールの手下だってぅー？	Heh heh heh! So Bing of this\ncastle is Gheel's minion?	45
+0XB28A5F	44	なに？{1A}邪帝ギールだ？\n{1A}そんな奴は…ヒック…\n{1A}おいらの手で{1A}ペペペンさ{1B}	What?{1A}Evil Emperor Gheel?\n{1A}That guy...hic...\n{1A}I'll beat him{1A}pe-pe-pow!	68
+0XB2C5ED	17		@[11] was {1A} unaffected[1B]	23
+0XB2C95A	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XB2C9B0	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0XB2C9CF	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XB2CCF9	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s {1A} paralysis failed[1B]	24
+0XB37456	37	グモモモッ\n{1A}やっと{1A}来おったかい\n{1A}モンビット族の{1A}生き残りよ{1B}	Gumomomo. So you finally\ncame, last survivor of the\nMonbit tribe.	49
+0XB3CA8D	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XB3CB10	17		@[11] was {1A} unaffected[1B]	23
+0XB3CFAD	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XB3D022	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XB3D087	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XB4DDD3	17		@[11] was {1A} unaffected[1B]	23
+0XB4E2E5	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XB5098D	32	氷に固めて\n{1A}海へでも{1A}放り込んでやるわ\n{1A}フフフフフ	I'll freeze them in ice and toss them into the sea. Heh heh heh heh.	42
+0XB5BDE6	36	おまえ{1A}ここ来たのまちがい\n{1A}わし{1A}邪王レッダ\n{1A}ブホッ{1A}ブホホッ	You came here by mistake. I am Redda the Evil King. Buho. Buhoho.	45
+0XB62DB4	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XB631A4	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XB631FA	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0XB63219	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XB6327E	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XB63566	13		@[10]'s {1A} @[11] attack[1B]	21
+0XB635A6	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0XB635E1	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] {1A} deflected @[10]'s attack[1B]	31
+0XB6DE59	35	こうなりゃ{1A}このあっしが\n{1A}オンアダさまが\n{1A}やったろうじゃねいかい{1B}	If this happens, I'll suck it up.\nOnada-sama\nYou did it, right?	42
+0XB71D09	12		@[10]'s {1A} attack miss[1B]	20
+0XB71D16	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XB71D99	17		@[11] was {1A} unaffected[1B]	23
+0XB72106	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XB7217B	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XB721E0	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XB72508	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0XB85A91	17		@[11] was {1A} unaffected[1B]	23
+0XB86200	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0XC25BF9	51	あなたたち{1A}私が{1A}女だからって\n{1A}やさしくすると思ってたら\n{1A}大きなまちがいよ{1A}ほほほほほ…	If you thought I'd go easy because I'm a woman, you're badly mistaken. Hohohohoho...	63
+0XC2E78C	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XC2E80F	17		@[11] was {1A} unaffected[1B]	23
+0XC2ED21	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XC39667	17		@[10]'s HP\nrecovered.\n[1B]	22
+0XC39824	17		@[10]'s HP\nrecovered.\n[1B]	22
+0XC43B7D	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XC43BF2	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XC43D87	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XC43E95	19		Cursed eyes were {1A}@[10]and @[11][1B]	31
+0XC43F1C	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s {1A} paralysis failed[1B]	24
+0XC43F7F	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0XC624BF	45	ドラゴンを{1A}そこまで育て\n{1A}操る力は{1A}並みではない\n{1A}敵ながら{1A}たいしたものよ{1B}	Raising a dragon that far\nand controlling it is no\nordinary skill.\nEven as foe, impressive!	57
+0XC6532A	17		@[11] was {1A} unaffected[1B]	23
+0XC65697	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XC6570C	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XC702A6	35	そういえば{1A}ギールの奴\n{1A}いつになく{1A}あわてて\n{1A}帰ってきたが…	Speaking of which, Gheel\ncame back in a panic,\nmore than ever...	49
+0XC70323	48	でも…{1A}浮遊城の扉は{1A}固く\n{1A}閉じられて{1A}とても入ることは…\n{1A}そ{1A}そうだわ{1B}	But...the floating castle door is solid.\nClosed and very intrusive...\nThat's right	65
+0XC770EF	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XC77172	17		@[11] was {1A} unaffected[1B]	23
+0XC774DF	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XC776C7	19		Cursed eyes were {1A}@[10]and @[11][1B]	31
+0XC778E1	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11]'s {1A}poison wore off[1B]	23
+0XD14AE4	46	·15·つの力を合せよ{1B}\n{1A}結集し{1A}·15·体を成せ{1B}\n{1A}姿を見せよ{1A}我がドラゴンよ{1B}	Combine your [15] powers!\nGather and form [15] bodies!\nShow yourself, my dragon!	61
+0XD14BF0	30	＠Ｍたちは\n平和の神の声に{1A}呼び止められた{1B}	@M and co. halted by\n{1A}peace god's voice[1B]	37
+0XD14F48	31	＠·11·は{1A}復活した{1B}\n＠·11·の体に\n力が{1A}みなぎった{1B}	@[11] revived[1B]\nPower surged through\n@[11]'s body	43
+0XD193A7	17		@[11] was {1A} unaffected[1B]	23
+0XD19844	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] poisoned {1A} paralysis[1B]	24
+0XD1989A	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0XD198B9	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XD1991E	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XD4037F	60	思いやりのある{1A}あたたかな心\n{1A}信頼と友情{1A}そして愛と勇気\n{1A}それも皆{1A}人々には{1A}大切なもの	A caring, warm heart.\nTrust and friendship, love\nand courage. All are\nprecious to all people.	77
+0XD403BD	50	大切なものを汚し{1A}奪おうとする\n{1A}邪悪の者らと{1A}よく戦い\n{1A}取り戻してきてくれた	You fought well against the\nevil ones who defile and\nseize precious things, and\nwon them back.	66
+0XD840E9	45	北{1A}マランゼの村\n{1A}東{1A}モンビットの遺跡\n{1A}南{1A}高山のため通行不可	North: Maranze Village\nEast: Monbit Ruins\nSouth: High mountains, no passage	54
+0XD8D386	12		@[10]'s {1A} attack miss[1B]	20
+0XD8D393	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XD8D416	17		@[11] was {1A} unaffected[1B]	23
+0XD8D928	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XD8D98D	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XD9C30E	14	＠·11·に\n＠·12·のダメージ{1B}	@[11] took @[12] damage[1B]	21
+0XD9C391	17		@[11] was {1A} unaffected[1B]	23
+0XD9C884	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0XD9C8A3	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XD9C908	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XDBDAC0	17		@[11] was {1A} unaffected[1B]	23
+0XDBDE83	16		@[10]has\nfired a {1A}boomerang[1B]	26
+0XDBDEA2	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	20
+0XDBDF07	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10]has raised a {1A}blizzard[1B]	25
+0XDCC638	20	なんと{1B}\n{1A}·15·枚と交換ですか？\n{1A}	What!\nExchange for [15] tickets?\n	27
+0XDD5954	90	·11·等を{1A}当てれば\n{1A}すてきな品物と{1A}交換できる\n{1A}当たり券を{1A}さしあげますよ{1B}\n{1E}さあ{1A}さあ\n{1A}レースも{1A}今や最高潮だ{1B}\n{1A}券·11·枚{1A}·11··10··10·ゴールドだよ{1B}	[11] etc.\nCan be exchanged for nice items\nI'll give you a winning ticket.\nCome on, come on\nThe race is now at its peak.\nTickets [11][10][10]Gold	123
+0XDD5EFB	23	やっぱし\n{1A}ハダォは{1A}寒いのねん\n{1A}グシュッ	As I thought,\nHadao is cold.\nSniff.	28
+0XDE6C2E	112	第·12·部{1A}ふしぎふしぎの\n{1A}大マージックを\n{1A}ご覧いただきましょう{1B}\n{1E}お客様に{1A}ご注意いたします\n{1A}舞台には{1A}あき缶やゴミは\n{1A}投げないよう{1A}お願いします\n{1E}それでは\n{1A}始まり{1A}始まりーっ{1B}\n{1A}	Part 12 Mysterious Mysterious\nbig magic\nLet's take a look\nA reminder to our customers\nNo empty cans or trash on the stage.\nPlease do not throw\nWell then\nThe beginning, the beginning...	152
+0XE04341	43	待ちに待った\n{1A}平和な世界が{1A}やっと…\n{1A}やっと{1A}実現したんですね{1B}	I've been waiting for this.\nA peaceful world at last...\nIt has finally come true.	58

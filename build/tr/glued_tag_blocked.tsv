@@ -1,0 +1,36 @@
+offset	class	distinct_text	copies	enc_bytes
+# Rows the glued_tag space cannot land in yet. CHARGED by `prose-ratchet` (gate_baselines `glued_tag`).
+#
+# MEASURED 2026-12-05: the 165 blocked offsets are only 17 DISTINCT texts - two are 75 copies each.
+# Work the distinct texts, never the offsets. Classes are READ, not regexed (a heuristic called
+# `Threw{1A}bullet` a sound; it is two words).
+#
+# word-join     Real missing space. Each is exactly +1 B over its box and no READABLE 1-byte saving
+#               exists (contractions 0/158, filler-drop 0/158). Do NOT drop a word or pick a worse
+#               word ('numbing goo') to pass the gate - that is the least-cutting rule.
+# syllable-run  DO NOT add a space: a laugh/moan/cry drawn as one sound. 'Buh{1A}Bu' -> 'Buh Bu'
+#               reads as a stutter. Needs a prose_lint exception decided by reading, not an edit.
+# needs-reading Ambiguous from bytes alone: decide by watching the scene, not by pattern.
+# garbled       Not English yet - a translation defect, not a spacing one.
+#
+# THE REAL FIX for word-join is ONE ENGINE BYTE, not 158 edits: draw a space when `{1A}` sits between
+# two word glyphs (zero-width today). No text churn, kills the class - bank-$68 code, needs live
+# verification, so it is its own card.
+0X15A706	word-join	@[10] spat{1A}numb venom[1B]	75	19
+0X15A691	word-join	@[10] spat{1A}numbing venom[1B]	75	22
+0X3AD91C	word-join	Ah{1A}no no\n{1A}Outsiders can't enter\n{1A}this hot spring\n{1A}without village consent.	1	70
+0X8A1BDB	syllable-run	Bihi{1A}Bih	1	7
+0X8A1BE2	syllable-run	Bubububu{1A}Bu	1	10
+0X8A1BC4	syllable-run	Buh{1A}Bu	1	5
+0X7E329F	word-join	Hard times{1A}help each\nother{1A}Don't quit{1A}keep going	1	45
+0X8A1BFD	needs-reading	Hog{1A}hog hog	1	10
+0X5A56AB	word-join	I have{1A}guarded it all along.\n{1A}Gigi.{1A}By our king's{1A}order,\n{1A}please{1A}take it.{1A}Gigi.	1	72
+0X299E0F	syllable-run	Kuruk{1A}kuku{1A}kuruk	1	14
+0XA28F25	needs-reading	Madomi{1A}BuBuBu[10]	1	13
+0X77B47B	garbled	Moe{1A}momomo{1A}moocktion\n{1A}Zuruu{1A}zubibi	1	30
+0XAE6220	word-join	Not enough{1A}power[1B]	1	16
+0X2F5975	needs-reading	Pi[1B]\npi{1A}pi[1B]\n{1A}	1	10
+0X7CAC11	word-join	This is{1A}our Tokos tribe\nvillage,\n{1A}called Dale.	1	44
+0X5A8C20	word-join	Threw{1A}bullet[1B]	1	12
+0X77B467	syllable-run	Zuzu{1A}zumoeh{1A}Zururu{1A}bumoe	1	21
+0XCA3270	syllable-run	[1B]Hi{1A}hi[1B]hi{1A}hi[1B]hi{1A}hi[1B]hi	1	18
