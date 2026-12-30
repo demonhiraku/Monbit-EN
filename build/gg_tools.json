@@ -1,0 +1,2466 @@
+{
+ "debug_pause": {
+  "name": "debug_pause",
+  "title": "Debug Pause",
+  "description": "Pause execution at current instruction; enter debugger.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "debug_continue": {
+  "name": "debug_continue",
+  "title": "Debug Continue",
+  "description": "Resume emulator execution from pause or breakpoint.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "debug_step_into": {
+  "name": "debug_step_into",
+  "title": "Debug Step Into",
+  "description": "Step next HuC6280 CPU instruction; enter JSR subroutines.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "debug_step_over": {
+  "name": "debug_step_over",
+  "title": "Debug Step Over",
+  "description": "Step next HuC6280 CPU instruction; skip JSR subroutines.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "debug_step_out": {
+  "name": "debug_step_out",
+  "title": "Debug Step Out",
+  "description": "Run until RTS/RTI returns from current subroutine.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "debug_step_frame": {
+  "name": "debug_step_frame",
+  "title": "Debug Step Frame",
+  "description": "Run one or more video frames to VBlank. Default mode is async; use mode sync to wait until all requested frames complete.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "frames": {
+     "type": "integer",
+     "description": "Number of frames to step. Default 1.",
+     "minimum": 1,
+     "maximum": 1000
+    },
+    "mode": {
+     "type": "string",
+     "description": "async returns after scheduling; sync waits until all requested frames complete. Default async.",
+     "enum": [
+      "async",
+      "sync"
+     ]
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "debug_reset": {
+  "name": "debug_reset",
+  "title": "Debug Reset",
+  "description": "Reset the emulated PC Engine/TurboGrafx system.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "stop_at_start": {
+     "type": "boolean",
+     "description": "Stop in the debugger before the first instruction; the answer's paused tells. Default: the Start Paused setting."
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "debug_get_status": {
+  "name": "debug_get_status",
+  "title": "Debug Get Status",
+  "description": "Read debugger state: paused, breakpoint hit, current PC.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "set_breakpoint": {
+  "name": "set_breakpoint",
+  "title": "Set Breakpoint",
+  "description": "Add execute/read/write breakpoint at CPU address (logical ROM/RAM), VRAM, palette, VDC, VCE, SYSTEM RAM, ROM, Card RAM or CD RAM address.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "address": {
+     "type": "string",
+     "description": "Address hex for selected memory area: '8000', '0x8000', or '$8000'."
+    },
+    "memory_area": {
+     "type": "string",
+     "description": "Memory area: cpu_addr (default), rom_ram, vram, palette, huc6270_reg, huc6260_reg, system_ram, rom, zp, card_ram, cd_ram, backup_ram",
+     "enum": [
+      "cpu_addr",
+      "rom_ram",
+      "vram",
+      "zp",
+      "palette",
+      "huc6270_reg",
+      "huc6260_reg",
+      "system_ram",
+      "rom",
+      "card_ram",
+      "cd_ram",
+      "backup_ram"
+     ]
+    },
+    "read": {
+     "type": "boolean",
+     "description": "Break on memory reads; PC stops after the access. Default false."
+    },
+    "write": {
+     "type": "boolean",
+     "description": "Break on memory writes; PC stops after the access. Default false."
+    },
+    "execute": {
+     "type": "boolean",
+     "description": "Break on execution. Valid for cpu_addr, rom_ram, rom, card_ram, cd_ram"
+    }
+   },
+   "required": [
+    "address"
+   ]
+  }
+ },
+ "set_breakpoint_range": {
+  "name": "set_breakpoint_range",
+  "title": "Set Breakpoint Range",
+  "description": "Add execute/read/write breakpoint over a logical address range.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "start_address": {
+     "type": "string",
+     "description": "Start address hex for selected memory area, e.g. '8000'."
+    },
+    "end_address": {
+     "type": "string",
+     "description": "End address hex for selected memory area, e.g. '8FFF'."
+    },
+    "memory_area": {
+     "type": "string",
+     "description": "Memory area: cpu_addr, rom_ram, vram, palette, huc6270_reg, huc6260_reg, system_ram, zp, rom, card_ram, cd_ram, backup_ram",
+     "enum": [
+      "cpu_addr",
+      "rom_ram",
+      "vram",
+      "palette",
+      "huc6270_reg",
+      "huc6260_reg",
+      "system_ram",
+      "zp",
+      "rom",
+      "card_ram",
+      "cd_ram",
+      "backup_ram"
+     ]
+    },
+    "read": {
+     "type": "boolean",
+     "description": "Break on memory reads; PC stops after the access. Default false."
+    },
+    "write": {
+     "type": "boolean",
+     "description": "Break on memory writes; PC stops after the access. Default false."
+    },
+    "execute": {
+     "type": "boolean",
+     "description": "Break on execution; Valid for cpu_addr, rom_ram, rom, card_ram, cd_ram."
+    }
+   },
+   "required": [
+    "start_address",
+    "end_address"
+   ]
+  }
+ },
+ "remove_breakpoint": {
+  "name": "remove_breakpoint",
+  "title": "Remove Breakpoint",
+  "description": "Remove matching single/range breakpoint by address, end_address, and memory area.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "address": {
+     "type": "string",
+     "description": "Address hex for selected memory area; range removals use this as start."
+    },
+    "end_address": {
+     "type": "string",
+     "description": "Range end address hex; required only for range breakpoints."
+    },
+    "memory_area": {
+     "type": "string",
+     "description": "Memory area: cpu_addr (default), rom_ram, vram, palette, huc6270_reg, huc6260_reg, system_ram, zp, rom, card_ram, cd_ram, backup_ram",
+     "enum": [
+      "cpu_addr",
+      "rom_ram",
+      "vram",
+      "palette",
+      "huc6270_reg",
+      "huc6260_reg",
+      "system_ram",
+      "zp",
+      "rom",
+      "card_ram",
+      "cd_ram",
+      "backup_ram"
+     ]
+    }
+   },
+   "required": [
+    "address"
+   ]
+  }
+ },
+ "list_breakpoints": {
+  "name": "list_breakpoints",
+  "title": "List Breakpoints",
+  "description": "List all execution/read/write breakpoints.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "list_memory_areas": {
+  "name": "list_memory_areas",
+  "title": "List Memory Areas",
+  "description": "List memory spaces/tabs, including logical CPU and physical bus views; returns area IDs, sizes in addressable units, unit sizes, and byte sizes.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "read_memory": {
+  "name": "read_memory",
+  "title": "Read Memory",
+  "description": "Read bytes from memory area/tab by physical 0-based addressable-unit offset.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    },
+    "offset": {
+     "type": "string",
+     "description": "0-based hex offset in area addressable units, e.g. '0100'. Word-addressed areas report unit_size=2."
+    },
+    "size": {
+     "type": "integer",
+     "description": "Number of bytes to read."
+    }
+   },
+   "required": [
+    "area",
+    "offset",
+    "size"
+   ]
+  }
+ },
+ "write_memory": {
+  "name": "write_memory",
+  "title": "Write Memory",
+  "description": "Write hex bytes to memory area/tab by physical 0-based addressable-unit offset.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    },
+    "offset": {
+     "type": "string",
+     "description": "0-based hex offset in area addressable units, e.g. '0100'. Word-addressed areas report unit_size=2."
+    },
+    "bytes": {
+     "type": "string",
+     "description": "Hex bytes, spaces optional, e.g. 'A9 00 85 10'."
+    }
+   },
+   "required": [
+    "area",
+    "offset",
+    "bytes"
+   ]
+  }
+ },
+ "write_huc6280_register": {
+  "name": "write_huc6280_register",
+  "title": "Write HuC6280 Register",
+  "description": "Write HuC6280 CPU register PC/A/X/Y/S/P.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "type": "string",
+     "description": "CPU register name: PC, A, X, Y, S, or P."
+    },
+    "value": {
+     "type": "string",
+     "description": "Hex value."
+    }
+   },
+   "required": [
+    "name",
+    "value"
+   ]
+  }
+ },
+ "get_disassembly": {
+  "name": "get_disassembly",
+  "title": "Get Disassembly",
+  "description": "Read recorded HuC6280 disassembly for logical range: bank, segment, mnemonic, bytes. Records exist after execution; max practical range 0x2000.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "start_address": {
+     "type": "string",
+     "description": "Start logical address hex: 'E177', '0xE177', or '$E177'."
+    },
+    "end_address": {
+     "type": "string",
+     "description": "End logical address hex; must be >= start_address."
+    },
+    "bank": {
+     "type": "string",
+     "description": "Optional physical bank 00-FF for the requested 8KB CPU window; other windows use current MPR mappings."
+    },
+    "resolve_symbols": {
+     "type": "boolean",
+     "description": "Resolve operands to symbols, automatic symbols, and hardware labels using the request's effective bank context. Default false."
+    },
+    "detailed": {
+     "type": "boolean",
+     "description": "Include opcode bytes, jump targets and banks, IRQ metadata. Default false compact output."
+    }
+   },
+   "required": [
+    "start_address",
+    "end_address"
+   ]
+  }
+ },
+ "get_media_info": {
+  "name": "get_media_info",
+  "title": "Get Media Info",
+  "description": "Read loaded media info: ROM/CD path, type, size, console, mapper, BIOS.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "list_recent_media": {
+  "name": "list_recent_media",
+  "title": "List Recent Media",
+  "description": "List recent ROM/CD images with file_path values for load_media.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "list_mmi_media": {
+  "name": "list_mmi_media",
+  "title": "List MMI Media",
+  "description": "List LaserActive MMI discs/sides and the selected/ejected state.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "eject_mmi_media": {
+  "name": "eject_mmi_media",
+  "title": "Eject MMI Media",
+  "description": "Eject the currently selected virtual LaserDisc without resetting the machine.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "insert_mmi_media": {
+  "name": "insert_mmi_media",
+  "title": "Insert MMI Media",
+  "description": "Insert the selected virtual LaserDisc without resetting the machine.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "select_mmi_media": {
+  "name": "select_mmi_media",
+  "title": "Select MMI Media",
+  "description": "Select an MMI disc/side by zero-based index while the virtual drive is ejected.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "index": {
+     "type": "integer",
+     "minimum": 0
+    }
+   },
+   "required": [
+    "index"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "get_huc6280_status": {
+  "name": "get_huc6280_status",
+  "title": "Get HuC6280 Status",
+  "description": "Read HuC6280 CPU state: PC/A/X/Y/S/P registers, MPR banks, timer, IRQ flags, speed.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "get_huc6270_registers": {
+  "name": "get_huc6270_registers",
+  "title": "Get HuC6270 Registers",
+  "description": "Read HuC6270 VDC registers: 0x00-0x13 data, address register, status; vdc selects SuperGrafx chip.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "vdc": {
+     "type": "integer",
+     "description": "VDC number: 1 or 2 for SuperGrafx. Default 1."
+    }
+   }
+  }
+ },
+ "write_huc6270_register": {
+  "name": "write_huc6270_register",
+  "title": "Write HuC6270 Register",
+  "description": "Write HuC6270 VDC register 0-19 or address register 20; vdc selects SuperGrafx chip.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "register": {
+     "type": "integer",
+     "description": "Register number: 0-19 data, 20 address register.",
+     "minimum": 0,
+     "maximum": 20
+    },
+    "value": {
+     "type": "string",
+     "description": "16-bit hex value: '1234', '0x1234', or '$1234'."
+    },
+    "vdc": {
+     "type": "integer",
+     "description": "VDC number: 1 or 2 for SuperGrafx. Default 1."
+    }
+   },
+   "required": [
+    "register",
+    "value"
+   ]
+  }
+ },
+ "get_huc6270_status": {
+  "name": "get_huc6270_status",
+  "title": "Get HuC6270 Status",
+  "description": "Read HuC6270 VDC video state: raster position, scanline, display control, HBlank/VBlank/RCR IRQ.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "vdc": {
+     "type": "integer",
+     "description": "VDC number: 1 or 2 for SuperGrafx. Default 1."
+    }
+   }
+  }
+ },
+ "get_huc6260_status": {
+  "name": "get_huc6260_status",
+  "title": "Get HuC6260 Status",
+  "description": "Read HuC6260 VCE video/color state: position, sync, dot clock/control, CTA, blur, B&W.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "get_huc6202_status": {
+  "name": "get_huc6202_status",
+  "title": "Get HuC6202 Status",
+  "description": "Read HuC6202 VPC SuperGrafx state: dual-VDC priority, windows, selected VDC, IRQ.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "get_psg_status": {
+  "name": "get_psg_status",
+  "title": "Get PSG Status",
+  "description": "Read PSG audio state: 6 channels, frequency, amplitude, waveform, noise, DDA.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "get_cdrom_status": {
+  "name": "get_cdrom_status",
+  "title": "Get CD-ROM Status",
+  "description": "Read CD-ROM drive state: command/status, LBA, sector transfer, IRQ, data/audio mode.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "list_cdrom_tracks": {
+  "name": "list_cdrom_tracks",
+  "title": "List CD-ROM Tracks",
+  "description": "Read the CD-ROM TOC summary and tracks: type, MSF/LBA ranges, duration, sectors, lead-in, file offset, and current track.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "get_arcade_card_status": {
+  "name": "get_arcade_card_status",
+  "title": "Get Arcade Card Status",
+  "description": "Read Arcade Card state: ports, base, offset, increment, transfer registers.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "get_cdrom_audio_status": {
+  "name": "get_cdrom_audio_status",
+  "title": "Get CD-ROM Audio Status",
+  "description": "Read CD-ROM audio playback: output state, track-relative position, seek and playback timing, samples, and fader.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "get_adpcm_status": {
+  "name": "get_adpcm_status",
+  "title": "Get ADPCM Status",
+  "description": "Read ADPCM audio state: playback, read/write pointers, length, rate, status, IRQ.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "get_screenshot": {
+  "name": "get_screenshot",
+  "title": "Get Screenshot",
+  "description": "Capture current screen/frame/video output as PNG screenshot image.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "start_video_recording": {
+  "name": "start_video_recording",
+  "title": "Start Video Recording",
+  "description": "Start recording emulated video and audio to an AVI file (MJPEG or uncompressed video, PCM audio). The file is written to disk only; its path is returned. Options given here update the recording settings, same as the GUI menu.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "file_path": {
+     "type": "string",
+     "description": "Absolute destination .avi file path. If omitted, an automatic name is used in the configured video recordings directory."
+    },
+    "scale": {
+     "type": "integer",
+     "description": "Output height multiplier (1-20).",
+     "minimum": 1,
+     "maximum": 20
+    },
+    "aspect_ratio": {
+     "type": "string",
+     "description": "Output aspect ratio. screen follows the current display settings (square pixels while debugging).",
+     "enum": [
+      "screen",
+      "square",
+      "4:3",
+      "16:9",
+      "16:10",
+      "6:5"
+     ]
+    },
+    "quality": {
+     "type": "string",
+     "description": "low and medium halve color resolution; lossless writes uncompressed video with very large files; lossless_compressed stores PNG frames, much smaller but needs an FFmpeg based player.",
+     "enum": [
+      "low",
+      "medium",
+      "high",
+      "lossless",
+      "lossless_compressed"
+     ]
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "stop_video_recording": {
+  "name": "stop_video_recording",
+  "title": "Stop Video Recording",
+  "description": "Stop the active video recording and finalize the AVI file. Returns the file path and recorded frame count.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": false,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "load_media": {
+  "name": "load_media",
+  "title": "Load Media",
+  "description": "Load ROM/CD/MMI media (.pce .sgx .hes .cue .chd .mmi .zip); reset emulator and auto-load symbols. Debugger state may be lost unless saved debugger settings are enabled.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "file_path": {
+     "type": "string",
+     "description": "Absolute ROM or CD image path."
+    },
+    "stop_at_start": {
+     "type": "boolean",
+     "description": "Stop in the debugger before the first instruction; the answer's paused tells. Default: the Start Paused setting."
+    }
+   },
+   "required": [
+    "file_path"
+   ]
+  }
+ },
+ "load_bios": {
+  "name": "load_bios",
+  "title": "Load BIOS",
+  "description": "Load a System Card, Game Express, or 512KB LaserActive NEC PAC BIOS.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "file_path": {
+     "type": "string",
+     "description": "Absolute BIOS file path."
+    },
+    "type": {
+     "type": "string",
+     "enum": [
+      "syscard",
+      "gameexpress",
+      "pac_japan",
+      "pac_us"
+     ],
+     "description": "BIOS type: syscard, gameexpress, pac_japan, or pac_us."
+    }
+   },
+   "required": [
+    "file_path",
+    "type"
+   ]
+  }
+ },
+ "load_symbols": {
+  "name": "load_symbols",
+  "title": "Load Symbols",
+  "description": "Load .sym debug symbols (BANK:ADDRESS LABEL); append to symbol table.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "file_path": {
+     "type": "string",
+     "description": "Absolute symbol file path."
+    }
+   },
+   "required": [
+    "file_path"
+   ]
+  }
+ },
+ "list_save_state_slots": {
+  "name": "list_save_state_slots",
+  "title": "List Save State Slots",
+  "description": "List save-state slots: slot, ROM name, timestamp, screenshot flag.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "select_save_state_slot": {
+  "name": "select_save_state_slot",
+  "title": "Select Save State Slot",
+  "description": "Select active save-state slot 1-5 for save_state/load_state.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "slot": {
+     "type": "integer",
+     "description": "Slot number 1-5.",
+     "minimum": 1,
+     "maximum": 5
+    }
+   },
+   "required": [
+    "slot"
+   ]
+  }
+ },
+ "save_state": {
+  "name": "save_state",
+  "title": "Save State",
+  "description": "Save emulator state to active save-state slot.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "load_state": {
+  "name": "load_state",
+  "title": "Load State",
+  "description": "Load emulator state from active save-state slot.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "save_state_file": {
+  "name": "save_state_file",
+  "title": "Save State File",
+  "description": "Save emulator state to an explicit file path.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "file_path": {
+     "type": "string",
+     "description": "Absolute destination file path."
+    }
+   },
+   "required": [
+    "file_path"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "load_state_file": {
+  "name": "load_state_file",
+  "title": "Load State File",
+  "description": "Load emulator state from an explicit file path.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "file_path": {
+     "type": "string",
+     "description": "Absolute save-state file path."
+    }
+   },
+   "required": [
+    "file_path"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "set_fast_forward_speed": {
+  "name": "set_fast_forward_speed",
+  "title": "Set Fast Forward Speed",
+  "description": "Set fast-forward speed index: 0=1.5x, 1=2x, 2=2.5x, 3=3x, 4=unlimited.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "speed": {
+     "type": "integer",
+     "description": "Speed index 0-4.",
+     "minimum": 0,
+     "maximum": 4
+    }
+   },
+   "required": [
+    "speed"
+   ]
+  }
+ },
+ "toggle_fast_forward": {
+  "name": "toggle_fast_forward",
+  "title": "Toggle Fast Forward",
+  "description": "Enable/disable fast-forward mode at configured speed.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "enabled": {
+     "type": "boolean",
+     "description": "true enables fast forward; false disables."
+    }
+   },
+   "required": [
+    "enabled"
+   ]
+  }
+ },
+ "get_rewind_status": {
+  "name": "get_rewind_status",
+  "title": "Get Rewind Status",
+  "description": "Read rewind buffer: snapshot count, capacity, buffered seconds, settings.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "additionalProperties": false
+  }
+ },
+ "rewind_seek": {
+  "name": "rewind_seek",
+  "title": "Rewind Seek",
+  "description": "Load rewind snapshot by number (1 oldest, snapshot_count newest); refresh screen; non-consuming seek.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "snapshot": {
+     "type": "integer",
+     "description": "Snapshot number: 1 oldest, snapshot_count newest.",
+     "minimum": 1
+    }
+   },
+   "required": [
+    "snapshot"
+   ]
+  }
+ },
+ "controller_button": {
+  "name": "controller_button",
+  "title": "Controller Button",
+  "description": "Press/release/tap player input; pad buttons up/down/left/right/select/run/I-VI; mouse uses motion plus select/run/I/II.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "player": {
+     "type": "integer",
+     "description": "Player number 1-5.",
+     "minimum": 1,
+     "maximum": 5
+    },
+    "button": {
+     "type": "string",
+     "description": "Button: up, down, left, right, select, run, I, II, III, IV, V, VI.",
+     "enum": [
+      "up",
+      "down",
+      "left",
+      "right",
+      "select",
+      "run",
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI"
+     ]
+    },
+    "action": {
+     "type": "string",
+     "description": "Action; press_and_release auto-releases after several frames.",
+     "enum": [
+      "press",
+      "release",
+      "press_and_release"
+     ]
+    }
+   },
+   "required": [
+    "player",
+    "button",
+    "action"
+   ]
+  }
+ },
+ "controller_macro": {
+  "name": "controller_macro",
+  "title": "Controller Macro",
+  "description": "Run a frame-based controller macro. Commands are tap, press, release, and wait; player defaults to 1.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "player": {
+     "type": "integer",
+     "description": "Default player number 1-5.",
+     "minimum": 1,
+     "maximum": 5
+    },
+    "commands": {
+     "type": "array",
+     "description": "Ordered macro commands, e.g. [{\"tap\":\"run\"},{\"wait\":30},{\"press\":\"right\"},{\"wait\":60},{\"release\":\"right\"}].",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "properties": {
+       "tap": {
+        "type": "string",
+        "description": "Tap button for one frame.",
+        "enum": [
+         "up",
+         "down",
+         "left",
+         "right",
+         "select",
+         "run",
+         "I",
+         "II",
+         "III",
+         "IV",
+         "V",
+         "VI"
+        ]
+       },
+       "press": {
+        "type": "string",
+        "description": "Press and hold button.",
+        "enum": [
+         "up",
+         "down",
+         "left",
+         "right",
+         "select",
+         "run",
+         "I",
+         "II",
+         "III",
+         "IV",
+         "V",
+         "VI"
+        ]
+       },
+       "release": {
+        "type": "string",
+        "description": "Release button.",
+        "enum": [
+         "up",
+         "down",
+         "left",
+         "right",
+         "select",
+         "run",
+         "I",
+         "II",
+         "III",
+         "IV",
+         "V",
+         "VI"
+        ]
+       },
+       "wait": {
+        "type": "integer",
+        "description": "Frames to wait.",
+        "minimum": 1,
+        "maximum": 1000
+       },
+       "player": {
+        "type": "integer",
+        "description": "Player override for this command, 1-5.",
+        "minimum": 1,
+        "maximum": 5
+       }
+      },
+      "additionalProperties": false
+     }
+    }
+   },
+   "required": [
+    "commands"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "get_input_state": {
+  "name": "get_input_state",
+  "title": "Get Input State",
+  "description": "Get effective pressed buttons and current controller input state.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "get_turbolink_status": {
+  "name": "get_turbolink_status",
+  "title": "Get TurboLink Status",
+  "description": "Read PC Engine GT BU5782K control, actual sampled K/line state, event timing, and TurboLink session, readiness, pacing, barrier, and recovery diagnostics.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "additionalProperties": false
+  }
+ },
+ "reset_turbolink_metrics": {
+  "name": "reset_turbolink_metrics",
+  "title": "Reset TurboLink Metrics",
+  "description": "Reset TurboLink transport and stall diagnostics.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "additionalProperties": false
+  }
+ },
+ "controller_set_type": {
+  "name": "controller_set_type",
+  "title": "Controller Set Type",
+  "description": "Set player controller type: standard, avenue_pad_3, avenue_pad_6, mouse.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "player": {
+     "type": "integer",
+     "description": "Player number 1-5.",
+     "minimum": 1,
+     "maximum": 5
+    },
+    "type": {
+     "type": "string",
+     "description": "Controller type.",
+     "enum": [
+      "standard",
+      "avenue_pad_3",
+      "avenue_pad_6",
+      "mouse"
+     ]
+    }
+   },
+   "required": [
+    "player",
+    "type"
+   ]
+  }
+ },
+ "controller_set_turbo_tap": {
+  "name": "controller_set_turbo_tap",
+  "title": "Controller Set Turbo Tap",
+  "description": "Enable/disable Turbo Tap multitap for 5-player input; disable for single player.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "enabled": {
+     "type": "boolean",
+     "description": "true enables Turbo Tap; false uses single player."
+    }
+   },
+   "required": [
+    "enabled"
+   ]
+  }
+ },
+ "controller_get_type": {
+  "name": "controller_get_type",
+  "title": "Controller Get Type",
+  "description": "Read player controller type: standard, avenue_pad_3, avenue_pad_6, mouse.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "player": {
+     "type": "integer",
+     "description": "Player number 1-5.",
+     "minimum": 1,
+     "maximum": 5
+    }
+   },
+   "required": [
+    "player"
+   ]
+  }
+ },
+ "list_sprites": {
+  "name": "list_sprites",
+  "title": "List Sprites",
+  "description": "List VDC hardware sprites: index, position, size, pattern, palette, flags; vdc selects SuperGrafx chip.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "vdc": {
+     "type": "integer",
+     "description": "VDC number: 1 or 2 for SuperGrafx. Default 1."
+    }
+   }
+  }
+ },
+ "get_sprite_image": {
+  "name": "get_sprite_image",
+  "title": "Get Sprite Image",
+  "description": "Capture one VDC sprite as PNG image; vdc selects SuperGrafx chip.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "sprite_index": {
+     "type": "integer",
+     "description": "Sprite index 0-63."
+    },
+    "vdc": {
+     "type": "integer",
+     "description": "VDC number: 1 or 2 for SuperGrafx. Default 1."
+    }
+   },
+   "required": [
+    "sprite_index"
+   ]
+  }
+ },
+ "debug_run_to_cursor": {
+  "name": "debug_run_to_cursor",
+  "title": "Debug Run To Cursor",
+  "description": "Continue execution until logical address.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "address": {
+     "type": "string",
+     "description": "Logical hex address, e.g. 'E177'."
+    }
+   },
+   "required": [
+    "address"
+   ]
+  }
+ },
+ "add_disassembler_bookmark": {
+  "name": "add_disassembler_bookmark",
+  "title": "Add Disassembler Bookmark",
+  "description": "Add disassembler bookmark at logical address.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "address": {
+     "type": "string",
+     "description": "Logical hex address, e.g. 'E177'."
+    },
+    "name": {
+     "type": "string",
+     "description": "Bookmark name; optional, auto-generated if omitted."
+    }
+   },
+   "required": [
+    "address"
+   ]
+  }
+ },
+ "remove_disassembler_bookmark": {
+  "name": "remove_disassembler_bookmark",
+  "title": "Remove Disassembler Bookmark",
+  "description": "Remove disassembler bookmark at logical address.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "address": {
+     "type": "string",
+     "description": "Logical hex address, e.g. 'E177'."
+    }
+   },
+   "required": [
+    "address"
+   ]
+  }
+ },
+ "add_symbol": {
+  "name": "add_symbol",
+  "title": "Add Symbol",
+  "description": "Add disassembler symbol/label at bank:logical address.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "bank": {
+     "type": "string",
+     "description": "Bank hex byte, e.g. '00'."
+    },
+    "address": {
+     "type": "string",
+     "description": "Logical hex address, e.g. 'E177'."
+    },
+    "name": {
+     "type": "string",
+     "description": "Symbol/label name."
+    }
+   },
+   "required": [
+    "bank",
+    "address",
+    "name"
+   ]
+  }
+ },
+ "remove_symbol": {
+  "name": "remove_symbol",
+  "title": "Remove Symbol",
+  "description": "Remove disassembler symbol/label at bank:logical address.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "bank": {
+     "type": "string",
+     "description": "Bank hex byte, e.g. '00'."
+    },
+    "address": {
+     "type": "string",
+     "description": "Logical hex address, e.g. 'E177'."
+    }
+   },
+   "required": [
+    "bank",
+    "address"
+   ]
+  }
+ },
+ "select_memory_range": {
+  "name": "select_memory_range",
+  "title": "Select Memory Range",
+  "description": "Select memory editor range by area and 0-based offsets.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    },
+    "start_address": {
+     "type": "string",
+     "description": "Start 0-based hex offset, e.g. '0100'."
+    },
+    "end_address": {
+     "type": "string",
+     "description": "End 0-based hex offset, e.g. '01FF'."
+    }
+   },
+   "required": [
+    "area",
+    "start_address",
+    "end_address"
+   ]
+  }
+ },
+ "set_memory_selection_value": {
+  "name": "set_memory_selection_value",
+  "title": "Set Memory Selection Value",
+  "description": "Fill current memory selection with byte value; use select_memory_range first.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    },
+    "value": {
+     "type": "string",
+     "description": "Byte hex value, e.g. 'FF' or '00'."
+    }
+   },
+   "required": [
+    "area",
+    "value"
+   ]
+  }
+ },
+ "add_memory_bookmark": {
+  "name": "add_memory_bookmark",
+  "title": "Add Memory Bookmark",
+  "description": "Add memory bookmark at area offset.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    },
+    "address": {
+     "type": "string",
+     "description": "0-based hex offset in physical memory area."
+    },
+    "name": {
+     "type": "string",
+     "description": "Bookmark name; optional."
+    }
+   },
+   "required": [
+    "area",
+    "address"
+   ]
+  }
+ },
+ "remove_memory_bookmark": {
+  "name": "remove_memory_bookmark",
+  "title": "Remove Memory Bookmark",
+  "description": "Remove memory bookmark at area offset.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    },
+    "address": {
+     "type": "string",
+     "description": "0-based hex offset in physical memory area."
+    }
+   },
+   "required": [
+    "area",
+    "address"
+   ]
+  }
+ },
+ "add_memory_watch": {
+  "name": "add_memory_watch",
+  "title": "Add Memory Watch",
+  "description": "Add memory watch at area offset with optional notes and bit size.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    },
+    "address": {
+     "type": "string",
+     "description": "0-based hex offset in physical memory area."
+    },
+    "notes": {
+     "type": "string",
+     "description": "Watch notes; optional."
+    },
+    "size": {
+     "type": "integer",
+     "description": "Watch bit size: 8, 16, 24, or 32; default 8.",
+     "enum": [
+      8,
+      16,
+      24,
+      32
+     ]
+    }
+   },
+   "required": [
+    "area",
+    "address"
+   ]
+  }
+ },
+ "remove_memory_watch": {
+  "name": "remove_memory_watch",
+  "title": "Remove Memory Watch",
+  "description": "Remove memory watch at area offset.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    },
+    "address": {
+     "type": "string",
+     "description": "0-based hex offset in physical memory area."
+    }
+   },
+   "required": [
+    "area",
+    "address"
+   ]
+  }
+ },
+ "list_disassembler_bookmarks": {
+  "name": "list_disassembler_bookmarks",
+  "title": "List Disassembler Bookmarks",
+  "description": "List disassembler bookmarks.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "list_symbols": {
+  "name": "list_symbols",
+  "title": "List Symbols",
+  "description": "List disassembler symbols/labels.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "lookup_symbol_by_name": {
+  "name": "lookup_symbol_by_name",
+  "title": "Lookup Symbol by Name",
+  "description": "Find exact symbol name; return all matches.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "type": "string",
+     "description": "Exact symbol name."
+    }
+   },
+   "required": [
+    "name"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "lookup_symbol_at_address": {
+  "name": "lookup_symbol_at_address",
+  "title": "Lookup Symbol at Address",
+  "description": "Find symbol at bank/address.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "bank": {
+     "type": "string",
+     "description": "Hex bank, 00-FF."
+    },
+    "address": {
+     "type": "string",
+     "description": "Hex address, 0000-FFFF."
+    }
+   },
+   "required": [
+    "bank",
+    "address"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "get_call_stack": {
+  "name": "get_call_stack",
+  "title": "Get Call Stack",
+  "description": "List current call stack/subroutine hierarchy.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {},
+   "additionalProperties": false
+  }
+ },
+ "list_memory_bookmarks": {
+  "name": "list_memory_bookmarks",
+  "title": "List Memory Bookmarks",
+  "description": "List bookmarks for memory area.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    }
+   },
+   "required": [
+    "area"
+   ]
+  }
+ },
+ "list_memory_watches": {
+  "name": "list_memory_watches",
+  "title": "List Memory Watches",
+  "description": "List watches for memory area.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    }
+   },
+   "required": [
+    "area"
+   ]
+  }
+ },
+ "get_memory_selection": {
+  "name": "get_memory_selection",
+  "title": "Get Memory Selection",
+  "description": "Read current memory selection range for area.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    }
+   },
+   "required": [
+    "area"
+   ]
+  }
+ },
+ "memory_search_capture": {
+  "name": "memory_search_capture",
+  "title": "Memory Search Capture",
+  "description": "Snapshot memory area for later value-change search.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    }
+   },
+   "required": [
+    "area"
+   ]
+  }
+ },
+ "memory_search": {
+  "name": "memory_search",
+  "title": "Memory Search",
+  "description": "Search memory values by comparison against snapshot, constant value, or address.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas"
+    },
+    "operator": {
+     "type": "string",
+     "description": "Comparison operator: <, >, ==, !=, <=, >=.",
+     "enum": [
+      "<",
+      ">",
+      "==",
+      "!=",
+      "<=",
+      ">="
+     ]
+    },
+    "compare_type": {
+     "type": "string",
+     "description": "Compare against previous snapshot, constant value, or value at address.",
+     "enum": [
+      "previous",
+      "value",
+      "address"
+     ]
+    },
+    "compare_value": {
+     "type": "integer",
+     "description": "Search value or address used for compare_type value/address."
+    },
+    "data_type": {
+     "type": "string",
+     "description": "Value type: unsigned default, signed, or hex.",
+     "enum": [
+      "unsigned",
+      "signed",
+      "hex"
+     ]
+    }
+   },
+   "required": [
+    "area",
+    "operator",
+    "compare_type"
+   ]
+  }
+ },
+ "memory_find": {
+  "name": "memory_find",
+  "title": "Find Bytes or Text in Memory",
+  "description": "Find consecutive hex bytes or text in memory; return addresses.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "area": {
+     "type": "integer",
+     "description": "Memory area ID from list_memory_areas."
+    },
+    "hex_bytes": {
+     "type": "string",
+     "description": "Hex byte pairs to find, e.g. '04E5FF32' (spaces optional). Use either hex_bytes or text.",
+     "minLength": 1
+    },
+    "text": {
+     "type": "string",
+     "description": "UTF-8 text to find. Use either text or hex_bytes.",
+     "minLength": 1
+    },
+    "case_sensitive": {
+     "type": "boolean",
+     "description": "Match text case. Default true; false folds ASCII letters. Ignored for hex_bytes."
+    }
+   },
+   "required": [
+    "area"
+   ],
+   "oneOf": [
+    {
+     "required": [
+      "hex_bytes"
+     ]
+    },
+    {
+     "required": [
+      "text"
+     ]
+    }
+   ],
+   "additionalProperties": false
+  }
+ },
+ "get_trace_log": {
+  "name": "get_trace_log",
+  "title": "Get Trace Log",
+  "description": "Read trace log entries: CPU instructions and hardware events. enabled says whether it records; after a reset or media change stopped it, stopped_by says which.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "start": {
+     "type": "integer",
+     "description": "Absolute trace sequence, or a negative value to read that many entries from the retained tail (omit for latest 100)"
+    },
+    "count": {
+     "type": "integer",
+     "description": "Entries to return (default 100, max 1000)",
+     "minimum": 1,
+     "maximum": 1000
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "set_trace_log": {
+  "name": "set_trace_log",
+  "title": "Set Trace Logger",
+  "description": "Enable/disable trace logging to memory or disk; configure capacity, file limit, output directory, and event filters. A reset or media change stops it.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "enabled": {
+     "type": "boolean",
+     "description": "true starts logging, false stops; preserves entries."
+    },
+    "output": {
+     "type": "string",
+     "description": "Trace destination. Defaults to memory when starting a stopped logger.",
+     "enum": [
+      "memory",
+      "disk"
+     ]
+    },
+    "memory_size": {
+     "type": "string",
+     "description": "Maximum entries retained in memory mode.",
+     "enum": [
+      "100K",
+      "500K",
+      "1M",
+      "2M",
+      "5M"
+     ]
+    },
+    "disk_size": {
+     "type": "string",
+     "description": "Maximum disk trace file size.",
+     "enum": [
+      "10MB",
+      "50MB",
+      "100MB",
+      "250MB",
+      "500MB",
+      "1GB",
+      "unbounded"
+     ]
+    },
+    "output_path": {
+     "type": "string",
+     "description": "Directory for the automatically named disk trace file."
+    },
+    "vblank_watch_address": {
+     "type": "string",
+     "description": "CPU logical address hex watched by vdc.missed_vblank: '2000', '0x2000', or '$2000'. Omit to keep current."
+    },
+    "vblank_watch_operation": {
+     "type": "string",
+     "description": "Access that marks a frame as on time for vdc.missed_vblank. Omit to keep current.",
+     "enum": [
+      "read",
+      "write",
+      "read_write"
+     ]
+    },
+    "filters": {
+     "type": "array",
+     "description": "Exact event streams to record. Defaults to CPU instructions and IRQs.",
+     "items": {
+      "type": "string",
+      "enum": [
+       "cpu.instructions",
+       "cpu.irqs",
+       "vdc.registers",
+       "vdc.irqs",
+       "vdc.dma",
+       "vdc.sprite_budget",
+       "vdc.sprite_limit",
+       "vdc.missed_vblank",
+       "vce.registers",
+       "vce.timing",
+       "input.reads",
+       "input.writes",
+       "input.turbolink",
+       "input.turbolink.writes",
+       "input.turbolink.drive",
+       "input.turbolink.samples",
+       "input.turbolink.cable",
+       "timer.irqs",
+       "timer.registers",
+       "cdrom.irqs",
+       "cdrom.control",
+       "cdrom.audio",
+       "psg.global_lfo",
+       "psg.frequency",
+       "psg.channel",
+       "psg.wave_dda",
+       "psg.noise",
+       "adpcm.registers",
+       "adpcm.dma",
+       "adpcm.playback",
+       "adpcm.transfers",
+       "adpcm.irqs",
+       "scsi.commands",
+       "scsi.phases",
+       "scsi.responses",
+       "scsi.response_bytes",
+       "scsi.transfers",
+       "scsi.problems",
+       "system.mpr",
+       "system.mapper",
+       "system.interrupts"
+      ]
+     },
+     "minItems": 1,
+     "uniqueItems": true
+    }
+   },
+   "required": [
+    "enabled"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "set_profiler": {
+  "name": "set_profiler",
+  "title": "Set Profiler",
+  "description": "Start (opens the Profiler window), stop (closes it), or reset the function profiler. Collects only while the window is visible.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "action": {
+     "type": "string",
+     "description": "start opens the window and resumes collection; stop closes the window; reset clears collected data.",
+     "enum": [
+      "start",
+      "stop",
+      "reset"
+     ]
+    }
+   },
+   "required": [
+    "action"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "get_profiler_data": {
+  "name": "get_profiler_data",
+  "title": "Get Profiler Data",
+  "description": "Read function profiler results: totals plus per-function symbol, address, bank, calls, calls per frame, inclusive/exclusive cycles and percentages, and avg/min/max cycles per call.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "sort": {
+     "type": "string",
+     "description": "Sort order, highest first (default inclusive).",
+     "enum": [
+      "inclusive",
+      "exclusive",
+      "calls",
+      "average",
+      "max"
+     ]
+    },
+    "count": {
+     "type": "integer",
+     "description": "Functions to return (default 50, max 1000)",
+     "minimum": 1,
+     "maximum": 1000
+    },
+    "filter": {
+     "type": "string",
+     "description": "Case-insensitive substring matched against function name or hex address."
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "list_cheats": {
+  "name": "list_cheats",
+  "title": "List Cheats",
+  "description": "List cheats: index, code, description, enabled, valid, active.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {}
+  }
+ },
+ "add_cheat": {
+  "name": "add_cheat",
+  "title": "Add Cheat",
+  "description": "Add enabled cheat: AAAAAA:VV or AAAAAA?CC:VV at 21-bit physical address; join codes with +.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "code": {
+     "type": "string",
+     "description": "Cheat code, e.g. 1F0DB1:09 (work RAM $0DB1) or 0010CC:EE+00121E:AD."
+    },
+    "description": {
+     "type": "string",
+     "description": "Cheat description; optional."
+    }
+   },
+   "required": [
+    "code"
+   ]
+  }
+ },
+ "remove_cheat": {
+  "name": "remove_cheat",
+  "title": "Remove Cheat",
+  "description": "Remove cheat by index from list_cheats.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "index": {
+     "type": "integer",
+     "description": "0-based cheat index from list_cheats.",
+     "minimum": 0
+    }
+   },
+   "required": [
+    "index"
+   ]
+  }
+ },
+ "search_tools": {
+  "name": "search_tools",
+  "title": "Search Tools",
+  "description": "Find tools by words, by category or by exact name. With 5 matches or fewer each comes with its inputSchema; call the routed ones through execute_tool.",
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string",
+     "description": "Words that must all match, or an exact tool name."
+    },
+    "category": {
+     "type": "string",
+     "enum": "<m_toolRegistry.GetCategoryNames()>"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "execute_tool": {
+  "name": "execute_tool",
+  "title": "Execute Routed Tool",
+  "description": "Run a routed tool with its arguments. A wrong name answers with a hint, arguments that don't fit the tool's inputSchema with that schema.",
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "idempotentHint": false,
+   "openWorldHint": true
+  },
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "type": "string"
+    },
+    "arguments": {
+     "type": "object",
+     "additionalProperties": true
+    }
+   },
+   "required": [
+    "name"
+   ],
+   "additionalProperties": false
+  }
+ }
+}

@@ -1,0 +1,27 @@
+# Outside class: `00`-headed item-description records. Columns: offset, slot_len, en[, tail_len, tail_en]
+#
+# slot_len is the MEASURED pre-wall span (build/tr/outside_class_slots.tsv); the tool re-measures it
+# from the image and refuses if this column disagrees. `\n` is literal backslash-n (enc_body -> 0x0D).
+# The kana reading （ほしのかみかざり）etc. is a furigana gloss of the kanji name and is dropped: it
+# means nothing to an English reader and the slot cannot hold both.
+#
+# Each row translates the WHOLE slot (name + effect line), and reads correctly when joined to the
+# continuation that already lives in the next sector -- see `jp_full_len`/`cont_*` in the slots table.
+# A row that ends in \n hands the next line to the continuation; a row without one continues inline.
+#
+# NAME RULE: this file must NOT be called draft*.tsv. `rec_assemble.sh` step 0 merges every
+# `build/tr/draft*.tsv` into the corpus work set, and these offsets are not corpus records - the
+# merge then writes `src_bytes = None` for them and `dte_fit` dies on the int() (measured: the build
+# stopped at step 1 with `invalid literal for int() with base 10: 'None'`).
+offset	slot_len	en	tail_len	tail_en
+0x74BDB5	26	Star Hair Ornament\nEquip raises
+0x7E4054	43	Danda's Ring\nFrom towers and deep caves\nin an instant:\n
+0x199EAD	18	Well the rock has\nwoken		
+0x12E87D	50	Mark of Aus: Ausland's\nsign, the god who guards\nthe love that nurtures.\n
+0x7F13A7	40	Powerful Hammer\nEquip: attack power\n+[15][16] points	8	
+0x4DD66E	33	Hoop Ring\nTo towns you have seen:\n
+0x3A101C	34	Vigor Moss\nused on a wounded
+0x3EDF4A	21	Bronze Shield\n
+0xC65A23	12	Aura too low
+0x9BAE2E	17	Wood doll\ntook an evil
+0x8BA364	10	Full Moon\n

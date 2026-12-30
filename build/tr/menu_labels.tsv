@@ -1,0 +1,117 @@
+# The field-menu / save-list UI block: ud 0x890A2-0x890EA, 16 rows of composer bytes.
+# One row per label. `ud` is the offset of the first label byte in the PRISTINE track; `ja` must
+# match the JP image byte for byte (the patcher asserts it, so a moved block cannot be mispatched).
+# `en` is the English the row will draw; it must fit in `cells` 8-px cells at a 5 px pitch
+# (m/w 5 px, i/l/t 3 px, space 3 px) - `--check` prints the width and refuses a label that overflows.
+# `ja` readings: はなす talk / ねんぱ ESP / まほう magic / とぶ fly / おりる leave / どうぐ items
+#               つよさ stats / そうび equip / モード mode / モンビットの印 the Monbit seal
+# Wording is the full English word: 2-cell slots are only used where the word is 3 letters
+# (Psi, Fly, both 13 px).
+key	ud	cells	ja	en	mode
+menu_talk	0x890A4	3	ca c5 bd	Talk	art	AF,CE,C4
+menu_esp	0x890A8	3	c8 dd 27	Psi	art	8D,D8
+menu_magic	0x890AE	3	cf ce b3	Magic	art	9E,9F,F3
+menu_fly	0x890BE	3	c4 20 24	Fly	art	01,02
+menu_leave	0x890C8	3	b5 d8 d9	Leave	art	03,07,08
+menu_items	0x890CE	3	ee b3 e2	Items	art	09,0A,0B
+menu_stats	0x890D2	3	c2 d6 bb	Stats	art	0C,0D,0F
+menu_equip	0x890D8	3	bf b3 23	Equip	art	10,12,13
+menu_mode	0x890DC	3	93 19 0e	Mode	art	8E,15,16
+menu_seal	0x890E2	7	93 9d 10 6f 84 c9 3d	Monbit Seal	art	17,18,CA,96,C7,CB,CD
+# --- the rest of the block: words short enough to draw in the page's own bold ASCII
+# (3 cells = 3 letters, so these need no art at all - and each one frees the kana cells it used,
+# which is where the art for the labels above comes from). A row is `FE 21 <text> FE FE`, so the
+# English may be one byte longer than the JP; `--check` enforces both limits.
+#
+# The seal line is art too. The pool is 93 cells once the art rows are rewritten (s55, CENSUS-1;
+# the s53 answer estimated 100-115): a label's own kana are free the moment the label is rewritten,
+# and no other drawn string reaches the rest.
+#
+# PINS ARE RE-CHECKED, not just remembered: s55 completed `live_codes()` (flag-tested rows, block-
+# opening rows, the six place-name fields, the companion name `8F 19 11 99`) and four s54 pins turned
+# out to be drawn by still-Japanese rows - $14 (パンチ, ud 0x89449), $BD/$C5/$C8/$CF (すばやさ /
+# なめる / おかね / ま, ud 0x89173 / 0x8945F / 0x896AB) and $B5 (おかね). Re-pinned to cells no
+# string draws and no captured state references (npc_elder_hint_jp.ggs used to show す/な/ね/ま
+# at exactly the old cells).
+# s56: the shop menu's ものをかう / ものをうる / ものをみる -> Buy / Sell / Look (untranslated ui.state; the
+# buy row opens with `df 21`, not `FE 21`, so composer_rows never walked it - census blind spot).
+# Same blind spot: あずける (deposit, beside Take) -> Store, おかね (beside Item) -> Gold, つかう (beside Give/Drop) -> Use.
+# s56: みる (look) beside Use in the Monbit Seal submenu, and ものをみる (look at things) by Give/Drop - both
+# still drew kana (the maintainer's screenshot). The seal row has 2 kana cells, so 3 bold ASCII letters at most: "See".
+seal_look	0x8918D	2	d0 d9	See	ascii
+item_use	0x89192	3	c2 b6 b3	Use	ascii
+store_deposit	0x89690	4	b1 e7 b9 d9	Store	ascii
+money_gold	0x896AC	3	b5 b6 c8	Gold	art	8C,92,95
+item_use2	0x89729	2	c2 b6 b3	Use	art	97,98
+shop_buy	0x896FF	5	d3 c9 a6 b6 b3	Buy	ascii
+shop_sell	0x89707	5	d3 c9 a6 b3 d9	Sell	ascii
+item_look	0x8970F	5	d3 c9 a6 d0 d9	Look	ascii
+item_dispel	0x89562	5	c9 db b2 c4 b8	Curse	ascii
+item_grow	0x8956A	5	be b2 c1 ae b3	Grow	ascii
+item_take	0x89697	4	cb b7 ea bd	Take	ascii
+item_items	0x896B2	3	ee b3 e2	Items	art	09,0A,0B
+item_give	0x8972F	3	dc c0 bd	Give	art	9D,D3,D4
+item_drop	0x89735	3	bd c3 d9	Drop	art	D9,DA,DC
+
+# --- MENU-KANA-2 (s58): the three stat names. ASCII, because the stats screen above them already
+# ships ATK/DEF/SPD (the stats panel; SPD since s64) and these labels sit in the same 5 cells including the trailing
+# space (measured: `fe ba b3 e3 b7 20 fd ...` - the row ends at an FD opcode, so there is NO +1 spare
+# here, which is why "Attack" cannot be used; Claude's s57 handback §D1).
+stat_attack	0x8915E	5	ba b3 e3 b7 20	ATK	ascii
+stat_defence	0x89169	5	26 b3 e1 ae 20	DEF	ascii
+stat_speed	0x89174	5	bd 22 d4 bb 20	SPD	ascii
+
+# MENU-KANA-2 (s58) ASCII rows: the attack list's winnable ones and the Course 1-5 block.
+# `Course 1` does not fit 4 cells; Claude's s57 handback §3 settled the reading ($7A=コ $19=ー
+# $7D=ス, so 1コース..5コース) and `Crs1` is the short form that keeps the number. All five
+# are 4 bytes, not 5: the last row of the block ends `fe ff`, so there is no +1 spare to spend - a
+# "Crs 1" only fits rows 1-4 and a list where one row is styled differently is worse than four chars.
+attack_bite	0x89444	3	b6 d0 c2 b7	Bite	art	DD,DF,E0
+course1	0x89585	4	31 7a 19 7d	Crs1	ascii
+course2	0x8958C	4	32 7a 19 7d	Crs2	ascii
+course3	0x89593	4	33 7a 19 7d	Crs3	ascii
+course4	0x8959A	4	34 7a 19 7d	Crs4	ascii
+course5	0x895A1	4	35 7a 19 7d	Crs5	ascii
+
+# MENU-KANA-2 (s58) ASCII rows, second slice. Every one of these rows is `F9 ... text FE FE`, so the
+# spare `FE` buys exactly one byte: 3-cell attacks take 4 letters, the 8-cell multi-hit rows take 9,
+# the 4-cell attribute rows take 4 and then hit the `FC c8 38` opcode + `$05` icon that follows.
+attack_kick	0x8945B	3	77 6f 78	Kick	art	E1,E3,C4
+attack_lick	0x89466	3	c5 d2 d9	Lick	art	E4,E3,C4
+attack_fear	0x89471	3	b2 b6 b8	Fear	art	E5,E6,E7
+attack_multi3	0x894A5	8	20 33 da dd ba b3 e3 b7	 3-Hit	ascii
+attack_multi2	0x894B5	8	20 32 ea dd ba b3 e3 b7	 2-Stage	ascii
+attr_guts	0x89503	4	00 6f 82 20	Guts	ascii
+attr_luck	0x8950E	4	b3 20 dd 20	Luck	ascii
+attr_love	0x89524	4	b1 20 b2 20	Love	ascii
+
+# MENU-KANA-2 (s58) ART rows: the words that will not fit the row's own cells as bold ASCII.
+# These are the first rows to spend the spare `FE` on ART (cells = JP cells + 1) - the patcher gained
+# that right in this slice, and it checks the byte after the JP text really is `FE` before it does.
+# ツノ/ツメ are 2-cell rows and "Horn"/"Claw" is 18 px, so they need the third cell or nothing.
+# Wording: the maintainer's ruling (Claude's reading, handback §2) - Valor for ゆうき so all six attribute
+# names are nouns; Sense not Gut (Guts is already a row); Fear for いかく (Scare is 5 cells of width
+# in 4 available).
+# Pins are written by `--check`: a row left unpinned takes cells from the pool in order, and pinning
+# the result keeps the allocation stable when the next row is added.
+attack_horn	0x89425	3	82 89	Horn	art	00,14,7F
+attack_claw	0x8942F	3	82 92	Claw	art	81,82,83
+attack_punch	0x89450	3	14 9d 81	Punch	art	85,86,87
+attack_guard	0x8947C	3	b6 22 b3	Guard	art	D1,D2,D5
+attr_valor	0x894ED	4	d5 b3 b7 20	Valor	art	D7,90,91
+attr_sense	0x894F8	4	b6 20 dd 20	Sense	art	94,9A,9B
+attr_wisdom	0x89519	4	c1 20 b4 20	Wisdom	art	9C,A6,A7,A8
+magic_revive	0x8955B	4	cc af b6 c2	Raise	ascii
+class_shadow	0x893EC	8	20 b6 e3 be dd bc de 20	 SHADOW:	ascii
+attack_tail	0x89439	3	bc af 2b	Tail	art	AF,EC,CD
+attack_multi3b	0x894C5	8	20 33 ea dd ba b3 e3 b7	 3-Stage	ascii
+magic_charm	0x89554	4	cf e6 c5 b2	Save	ascii
+# ATTR-PAGE-1 (s85): Stats page 2 panel headers (`F4 D0` green headers missed by the old census).
+# `ワ ザ` (Moves, 3 cells = 24 px) and `ドーラのみ` (Dora Fruit, 5 cells = bold ASCII "Fruit").
+dragon_moves	0x89418	3	9c 20 05	Moves	art	04,05,06
+dragon_fruit	0x894DF	5	0e 19 97 c9 d0	Fruit	ascii
+# s85 full-UI sweep: three block-opening rows after FF FF missed by the old census (all bold ASCII, 0 art cells):
+# 2れんこうげき (sibling of 3-Hit/2-Stage/3-Stage), ざんだか (Bank balance), きんがく (Bank amount).
+attack_multi2_hit	0x89495	8	20 32 da dd ba b3 e3 b7	 2-Hit	ascii
+bank_balance	0x8964E	6	20 20 e5 dd ea b6	 Saved	ascii
+bank_amount	0x8966E	6	20 20 b7 dd e0 b8	Amount	ascii

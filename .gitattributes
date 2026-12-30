@@ -1,0 +1,10 @@
+# Normalize line endings: LF in the repo, no CRLF conversion noise.
+* text=auto eol=lf
+
+# Binary files must never be line-ending-converted.
+*.bin binary
+*.raw binary
+*.pce binary
+*.zip binary
+*.png binary
+*.iso binary

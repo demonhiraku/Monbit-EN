@@ -1,0 +1,23 @@
+offset	src_bytes	en	notes
+0x3a101c	36	{00}Great Grass\nUse HP {17}{10}	item desc
+0x74bdb5	27	{00}Star Hair Orn\nEquip	item desc, truncated
+0x3edf4a	22	{00}Bronze Shield\nEquip	item desc
+0xc65a23	13	{00}To call\nAura	shop dialog
+0x7e4054	44	{00}Danda's Ring\nTower/cave depths\nTeleport	item desc
+0x9bae2e	18	{00}Wood Doll\nvs Evil	item desc, short
+0x8ce6b5	64	{00}Steel Borcan\nEquip for attack\nvs far/near enemies\nGain {18}{15} ATK	item desc
+0x199ead	19	{00}Rock awakes\nRises	dialog, truncated
+0xd703c1	21	{00}Sorry, no money{00}	shop dialog
+0x8ba364	12	{00}Moon Shield	item name, incomplete
+0xa9a423	13	{00}Light Strike	skill, short
+0x88a6af	67	{00}Steel Borcan\nEquip for attack\nvs far/near enemies\nGain {18}{15} ATK{00}	item desc
+0x7e4257	63	{00}Iron Borcan\nEquip for attack\nvs far/near enemies\nGain {16}{12} ATK{00}	item desc
+0x7f1340	63	{00}Iron Borcan\nEquip for attack\nvs far/near enemies\nGain {16}{12} ATK{00}	item desc
+0x12e87d	51	{00}Sign of Oos\nOosland symbol\nProtects love\nGreat.90	emblem desc
+0x7f13a7	41	{00}Power Hammer\nEquip to\nGain {15} ATK	item desc
+0x4dd66e	34	{00}Hoop's Ring\nFor visited\nvillages	item desc
+0x52970b	120	{00}Iron Bow\nEquip attack\nvs far/near enemies\nGain {13}{16} ATK{00}\n\nWood Borcan\nEquip attack\nvs far/near enemies\nGain {15}{10} ATK{00}	item desc, 2 items
+0x3daff4	60	{00}Great Grass\nUse HP {17}{10}\nRestore {1A}Medicine'	item desc, truncated
+0x888e80	12		dialog, truncated/incomplete
+0xaf9150	16		dialog, fragment
+0x794345	43	{00}Star Hair Orn\nEquip to gain\n{12}{10} DEF{00}	item desc, truncated

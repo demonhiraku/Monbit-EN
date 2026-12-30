@@ -1,0 +1,470 @@
+offset	block_kind	text_at	text_kind	head	body_bytes	ja	note
+0x08AAA3	quarantine		none				no self-marking start in 64 B
+0x12A1B3	quarantine		none				no self-marking start in 64 B
+0x12B4E9	quarantine		none				no self-marking start in 64 B
+0x12C88E	quarantine		none				no self-marking start in 64 B
+0x130583	quarantine		none				no self-marking start in 64 B
+0x13592D	quarantine		none				no self-marking start in 64 B
+0x13668A	quarantine		none				no self-marking start in 64 B
+0x14F35B	quarantine		none				no self-marking start in 64 B
+0x150645	quarantine	0x15064B	markerless-call	6	15	＠·10·は\n念波を使った	writable as marker-less text
+0x158ABA	quarantine		none				no self-marking start in 64 B
+0x15A0C7	quarantine		none				no self-marking start in 64 B
+0x16813E	quarantine		none				no self-marking start in 64 B
+0x16AC84	quarantine		none				no self-marking start in 64 B
+0x16CCCC	quarantine		none				no self-marking start in 64 B
+0x17E3FA	quarantine		none				no self-marking start in 64 B
+0x186BA3	quarantine	0x186BA9	markerless-call	6	15	＠·10·は\n念波を使った	writable as marker-less text
+0x18BE5B	quarantine		none				no self-marking start in 64 B
+0x18E864	quarantine		none				no self-marking start in 64 B
+0x198A0E	quarantine		none				no self-marking start in 64 B
+0x199E48	quarantine	0x199E5F	1E-record	23	61	ぐー{1A}ピー\n{1A}すー{1A}ピー{1A}ズズッ\n{1A}ぐおーっ{1A}ぐおーっ{1B}\nふしぎなことに\nこの岩は{1A}いびきをかいて\n眠っているようだ	writable as a record (prefix untouched)
+0x1A0598	quarantine		none				no self-marking start in 64 B
+0x1A4005	quarantine		none				no self-marking start in 64 B
+0x1AB85F	quarantine	0x1AB869	markerless-call	10	41	＠Ｑは\n海よ静まれと祈りつつ{1A}海神のツノを\n海へ{1A}投げ入れた	writable as marker-less text
+0x1B07B6	quarantine		none				no self-marking start in 64 B
+0x1B2556	quarantine		none				no self-marking start in 64 B
+0x1C534C	quarantine		none				no self-marking start in 64 B
+0x1C82E1	quarantine		none				no self-marking start in 64 B
+0x1D0387	quarantine		none				no self-marking start in 64 B
+0x1D0B26	quarantine		none				no self-marking start in 64 B
+0x1D12B7	quarantine		none				no self-marking start in 64 B
+0x1DB4C1	quarantine		none				no self-marking start in 64 B
+0x1E310A	quarantine		none				no self-marking start in 64 B
+0x1E7265	quarantine		none				no self-marking start in 64 B
+0x1EB9C6	quarantine		none				no self-marking start in 64 B
+0x1ED177	quarantine		none				no self-marking start in 64 B
+0x1F506F	quarantine	0x1F5075	markerless-call	6	15	＠·10·は\n念波を使った	writable as marker-less text
+0x1F966A	quarantine		none				no self-marking start in 64 B
+0x1FBFF2	quarantine		none				no self-marking start in 64 B
+0x207031	quarantine	0x207037	markerless-call	6	15	＠·10·は\n念波を使った	writable as marker-less text
+0x20A0B8	quarantine		none				no self-marking start in 64 B
+0x20C44F	quarantine		none				no self-marking start in 64 B
+0x20E172	quarantine		none				no self-marking start in 64 B
+0x21AAC9	quarantine		none				no self-marking start in 64 B
+0x2202EE	quarantine		none				no self-marking start in 64 B
+0x221391	quarantine		none				no self-marking start in 64 B
+0x22228E	quarantine		none				no self-marking start in 64 B
+0x2234CE	quarantine		none				no self-marking start in 64 B
+0x223EAF	quarantine		none				no self-marking start in 64 B
+0x231653	quarantine	0x23165C	1E-record	9	42	ぼく{1A}大きくなったら\n{1A}戦士になって{1A}邪帝ギールを\n{1A}やっつけてやるんだ	writable as a record (prefix untouched)
+0x232473	quarantine	0x23247E	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x23321D	quarantine	0x233257	1E-record	58	94	おお{1B}{1A}あなたはモンビット族{1B}\n{1A}大神官＠Ｍどのの他にも\n{1A}いらっしゃったとは…\n{1E}お願いいたします{1B}\n{1A}どうか{1A}モンビット族の力で\n{1A}世界を{1A}お救いください	writable as a record (prefix untouched)
+0x233BFD	quarantine		none				no self-marking start in 64 B
+0x23726E	quarantine		none				no self-marking start in 64 B
+0x253D81	quarantine		none				no self-marking start in 64 B
+0x2541BB	quarantine		none				no self-marking start in 64 B
+0x255D91	quarantine		none				no self-marking start in 64 B
+0x268515	quarantine	0x26851C	1E-record	7	32	お兄ちゃん{1A}強そうだね{1B}\n{1A}ぼくも{1A}強い人になりたいな	writable as a record (prefix untouched)
+0x2685EC	quarantine	0x268605	1E-record	25	47	あたし{1A}大きくなったらね\n{1A}お兄ちゃんみたいにね\n{1A}強い人の{1A}お嫁さんになりたいな	writable as a record (prefix untouched)
+0x268CB3	quarantine	0x268CBE	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x2691CF	quarantine	0x26920C	1E-record	61	87	私の主人は{1A}兵士ですの\n{1A}以前{1A}戦いに傷ついた時\n{1A}旅の方に{1A}助けていただいたのよ\n{1E}あなたのように{1A}耳の長い\n{1A}勇敢な{1A}少年でしたわ	writable as a record (prefix untouched)
+0x2755AE	quarantine	0x2755BD	1E-record	15	14	エーデンの町へ{1A}ようこそ	writable as a record (prefix untouched)
+0x280E9C	quarantine	0x280EA3	1E-record	7	60	えっ{1B}？{1A}君はモンビット族の人？\n{1A}やったー{1B}{1A}早くドラゴンを育てて\n{1A}きっと{1A}平和な世界にしてね{1B}	writable as a record (prefix untouched)
+0x28111E	quarantine	0x28112B	1E-record	13	36	ねっね{1A}見て{1A}見て{1B}\n{1A}私のペットのププよ{1B}\n{1A}かわいいでしょっ	writable as a record (prefix untouched)
+0x281374	quarantine	0x28137B	1E-record	7	52	ぼくね{1A}お兄ちゃんのこと\n{1A}日記に{1A}書いたんだよ{1B}{1A}すごいな\n{1A}お兄ちゃんは{1A}勇者だよね	writable as a record (prefix untouched)
+0x28E6A4	quarantine	0x28E6AB	1E-record	7	56	おお{1B}{1A}モンビット族の大神官様{1B}\n{1A}全世界の人々が{1A}あなたの力を\n{1A}まち望んでおります	writable as a record (prefix untouched)
+0x28F3C4	quarantine	0x28F3CF	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x29B03D	quarantine		none				no self-marking start in 64 B
+0x2A1089	quarantine	0x2A109F	1E-record	22	24	ねっ{1B}ねっ{1B}ねっ{1B}\n{1A}私って{1A}きれいでしょっ	writable as a record (prefix untouched)
+0x2A11DA	quarantine	0x2A11E5	1E-record	11	69	ねっねっねっ{1A}お姉さん\n{1A}モンビット族の人じゃない{1B}？\n{1A}\n{1E}それじゃ\n{1A}ドラゴンを連れてた{1A}お兄ちゃんと\n{1A}お友達なのね	writable as a record (prefix untouched)
+0x2A1FEC	quarantine	0x2A1FF6	1E-record	10	147	北の山を{1A}ひとつこえた所に\n{1A}ハスの池があって{1A}そこには\n{1A}光のつゆ草が生えています\n{1E}光のつゆ草さえあれば\n{1A}いかな邪王といえど\n{1A}ひとたまりも{1A}ありますまい{1B}\n{1E}光のつゆ草を{1A}用意なされよ\n{1A}その時までに{1A}コマ要塞の居所を\n{1A}占っておきましょうぞ	writable as a record (prefix untouched)
+0x2AE6D3	quarantine	0x2AE6DA	1E-record	7	53	ええーっ{1B}{1A}あなたはモンビット{1B}\n{1A}なんて{1A}うれしいことでしょう{1B}\n{1A}どうぞ{1A}私達をお守り下さい	writable as a record (prefix untouched)
+0x2AF9F2	quarantine	0x2AF9FD	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x2AFCAF	quarantine		none				no self-marking start in 64 B
+0x2BE5D4	quarantine	0x2BE5E5	1E-record	17	28	おかげで{1A}この村も\n{1A}みな{1A}平和に{1A}くらしてます	writable as a record (prefix untouched)
+0x2C16A6	quarantine	0x2C16B1	1E-record	11	49	えっ{1B}？{1A}お姉ちゃんは\n{1A}ぼくらを助けてくれた{1A}兄ちゃんと\n{1A}お友達なの？{1A}すごいなー	writable as a record (prefix untouched)
+0x2DC728	quarantine	0x2DC72F	1E-record	7	43	このユーアランドの国へ\n{1A}攻めて来たのは{1A}邪王エローと\n{1A}いう奴らしいな	writable as a record (prefix untouched)
+0x2DD03D	quarantine	0x2DD048	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x2E2CB5	quarantine	0x2E2CCC	1E-record	23	49	よお{1B}{1A}おまえさんかい\n{1A}そ{1A}そいつは{1A}進化のコケだね？\n{1A}ありがたい{1B}早く使ってくれよ	writable as a record (prefix untouched)
+0x307CB9	quarantine	0x307CCC	markerless-call	19	15	＠·10·は\n念波を使った	writable as marker-less text
+0x32CAC8	quarantine	0x32CAD6	1E-record	14	21	ギー…\n{1A}ギッヒヒヒー…{1A}こっちだよ	writable as a record (prefix untouched)
+0x330494	quarantine		none				no self-marking start in 64 B
+0x330D1E	quarantine		none				no self-marking start in 64 B
+0x331556	quarantine	0x331562	1E-record	12	69	ひーひひひひ{1B}\n{1A}なんじゃ？{1A}タマゴを\n{1A}取り返しに来たのかえ{1A}小僧{1B}\n{1E}バォめが\n{1A}あちしの{1A}猛ギ酸の\n{1A}えじきじゃわえ	writable as a record (prefix untouched)
+0x3329B8	quarantine		none				no self-marking start in 64 B
+0x3448BE	quarantine	0x3448CC	markerless-call	14	15	＠·10·は\n念波を使った	writable as marker-less text
+0x344D63	quarantine		none				no self-marking start in 64 B
+0x3451D2	quarantine		none				no self-marking start in 64 B
+0x3454CA	quarantine		none				no self-marking start in 64 B
+0x3457B7	quarantine		none				no self-marking start in 64 B
+0x345A83	quarantine		none				no self-marking start in 64 B
+0x3465D5	quarantine		none				no self-marking start in 64 B
+0x3579AE	quarantine	0x3579BD	1E-record	15	61	ここは{1A}エロー様の部屋へ通じる\n{1A}暗闇の間だぜ…おや？{1A}よく見たら\n{1A}なんだおまえ{1B}{1A}怪しい奴だな	writable as a record (prefix untouched)
+0x357B71	quarantine		none				no self-marking start in 64 B
+0x35BD50	quarantine		none				no self-marking start in 64 B
+0x3761F2	quarantine	0x37621A	1E-record	40	49	タウリーさんから{1A}聞いてます\n{1A}ありがとう{1A}ございました{1B}\n{1A}気をつけて{1A}旅をしてください	writable as a record (prefix untouched)
+0x37DD7B	quarantine	0x37DDA5	1E-record	42	43	あたし{1A}おねえちゃんみてたら\n{1A}ウサギさんの{1A}おにんぎょうを\n{1A}ほしくなっちゃったわ	writable as a record (prefix untouched)
+0x37E126	quarantine	0x37E142	1E-record	28	117	この先の{1A}洞くつの邪悪なる者\n{1A}バーマによって{1A}モッコロの村人は\n{1A}口もきけぬような目に…うううっ\n{1E}バーマは{1A}邪帝ギールの部下\n{1A}邪王レッダの軍団の者で\n{1A}魔術を使う{1A}恐ろしい奴です	writable as a record (prefix untouched)
+0x37E458	quarantine	0x37E465	1E-record	13	44	えへへ{1A}おとうさんにね\n{1A}この地下室をね\n{1A}子供部屋にしてもらったんだー	writable as a record (prefix untouched)
+0x37E673	quarantine	0x37E693	1E-record	32	52	ほこらの{1A}守り神の石像が\n{1A}この国を{1A}見守ってくださる限り\n{1A}安心してくらせますわ	writable as a record (prefix untouched)
+0x3886E7	quarantine	0x3886F5	1E-record	14	34	ぼく達は{1A}タルブ族です\n{1A}リスォの村に{1A}ようこそ旅人さん	writable as a record (prefix untouched)
+0x39002D	quarantine	0x390034	1E-record	7	52	その昔{1A}ォリアランドの勇士は\n{1A}メカロの盾によって{1A}炎から\n{1A}身を守った{1A}ということです	writable as a record (prefix untouched)
+0x3901A7	quarantine	0x3901B2	1E-record	11	53	ォリアランドを{1A}救ってくれたのは\n{1A}とても勇気と力のある\n{1A}耳の長い{1A}旅の少年でしたわ	writable as a record (prefix untouched)
+0x3902C2	quarantine	0x3902C9	1E-record	7	44	もう{1A}村に\n{1A}化け物達が{1A}来ることはないのね{1B}\n{1A}あーよかった{1B}{1A}ありがとう	writable as a record (prefix untouched)
+0x3907D1	quarantine		none				no self-marking start in 64 B
+0x3A0A35	quarantine	0x3A0A3C	1E-record	7	55	守り神の石像が{1A}ほこらで\n{1A}わしらを見守ってくれてる限り\n{1A}この国の土地は{1A}安心だぜ	writable as a record (prefix untouched)
+0x3A0C21	quarantine	0x3A0C27	1E-record	6	40	いやー\n{1A}世の中{1A}何がおこるかわからんぜ\n{1A}レッダが{1A}たおされたんだとよ	writable as a record (prefix untouched)
+0x3B4A77	quarantine	0x3B4A7E	1E-record	7	41	ありがとう{1A}ございました\n{1A}おかげでも少し{1A}長生きが\n{1A}できるようですじゃ	writable as a record (prefix untouched)
+0x3B53C3	quarantine	0x3B53CE	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x3C3CAF	quarantine		none				no self-marking start in 64 B
+0x3C6B89	quarantine	0x3C6B98	1E-record	15	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x3DA4EB	quarantine	0x3DA4F2	1E-record	7	44	わあ{1B}{1A}おねえちゃんの耳って\n{1A}長くて{1A}ふさふさしてて\n{1A}とても{1A}かわいいんだねぅ	writable as a record (prefix untouched)
+0x3DA5E9	quarantine	0x3DA607	1E-record	30	102	おお{1A}＠Ｍどの{1B}\n{1A}ちょうど{1A}良い所へ来られました\n{1A}溶岩固めの粉が{1A}できましたぞ{1B}\n{1E}準備は整いました\n{1A}さあ{1A}私めもいっしょに行きますぞ\n{1A}いざ{1A}邪王レッダを倒さん	writable as a record (prefix untouched)
+0x3DBF21	quarantine	0x3DBF2C	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x3E4F10	quarantine		none				no self-marking start in 64 B
+0x3ED2EF	quarantine	0x3ED2F6	1E-record	7	42	えがったー{1B}{1A}ふんとによ\n{1A}橋が{1A}かかったで\n{1A}村の行き来が{1A}できるでよー	writable as a record (prefix untouched)
+0x3EDC7A	quarantine	0x3EDCB4	1E-record	58	112	おお{1A}あなた達が{1A}邪王バーブを{1B}\n{1A}なんと{1A}たのもしいお方達だ{1B}\n{1A}しかし{1A}旅にゆだんは禁物ですぞ\n{1E}邪帝ギールには{1A}すごい部下が\n{1A}たくさんいると{1A}聞いてますからな\n{1A}くれぐれも{1A}お気をつけて	writable as a record (prefix untouched)
+0x3EE2F8	quarantine	0x3EE332	1E-record	58	48	シーアランドはね\n{1A}とっても{1A}水のきれいなお国なのよ\n{1A}いつまでも{1A}汚れないで欲しいな	writable as a record (prefix untouched)
+0x3EEC2A	quarantine	0x3EEC37	1E-record	13	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x3EFD34	quarantine		none				no self-marking start in 64 B
+0x40933F	quarantine		none				no self-marking start in 64 B
+0x41F12F	quarantine	0x41F136	1E-record	7	143	ややや？{1A}こぞおう{1A}スハー\n{1A}よくも{1A}スハー\n{1A}入って{1A}スハー{1A}来れたなー{1B}\n{1E}お前も{1A}スハー{1A}このバーマ様が\n{1A}動けぬように{1A}スハー\n{1A}したろうかい{1A}スハー{1A}それとも\n{1E}そこの奴みたいに{1A}スハー{1A}石像に\n{1A}しちまおかい{1A}スハー{1A}スハー\n{1A}そおれ{1B}{1A}スハー{1A}こうだっ{1B}	writable as a record (prefix untouched)
+0x42072E	quarantine		none				no self-marking start in 64 B
+0x4215FC	quarantine		none				no self-marking start in 64 B
+0x4224AF	quarantine		none				no self-marking start in 64 B
+0x42294E	quarantine		none				no self-marking start in 64 B
+0x42DEA4	quarantine		none				no self-marking start in 64 B
+0x43217C	quarantine		none				no self-marking start in 64 B
+0x432922	quarantine	0x43292C	1E-record	10	103	グオッ{1B}{1A}誰だあ{1A}おまえは？\n{1A}おれの奪った{1A}石像を取りに来たか\n{1A}グオッホッホ{1B}{1A}ちょうどいい…\n{1E}ここにいる男といっしょに\n{1A}溶岩の池に{1A}たたき落してやるぜ{1B}\n{1A}グオッホッホッ	writable as a record (prefix untouched)
+0x4345B4	quarantine		none				no self-marking start in 64 B
+0x435577	quarantine		none				no self-marking start in 64 B
+0x446318	quarantine		none				no self-marking start in 64 B
+0x4480E1	quarantine		none				no self-marking start in 64 B
+0x448C90	quarantine		none				no self-marking start in 64 B
+0x4495A0	quarantine		none				no self-marking start in 64 B
+0x45501C	quarantine		none				no self-marking start in 64 B
+0x45A1EA	quarantine		none				no self-marking start in 64 B
+0x45A584	quarantine		none				no self-marking start in 64 B
+0x45CAE5	quarantine		none				no self-marking start in 64 B
+0x469078	quarantine		none				no self-marking start in 64 B
+0x489536	quarantine		none				no self-marking start in 64 B
+0x49051F	quarantine	0x49052A	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x491E99	quarantine		none				no self-marking start in 64 B
+0x49C352	quarantine	0x49C364	1E-record	18	35	ここは{1A}鉱山の入り口さね\n{1A}よかったら{1A}入ってみるといいや	writable as a record (prefix untouched)
+0x4A4465	quarantine	0x4A4484	1E-record	31	42	こんな石ころで{1A}よかったら\n{1A}いつでも{1A}みやげにやるからな\n{1A}また来るといいや	writable as a record (prefix untouched)
+0x4B31C5	quarantine	0x4B31CF	1E-record	10	109	あっ{1A}お客さん{1A}こんにちは{1B}\n{1A}えっ{1B}{1A}磁力の石？{1A}そうかあ{1B}\n{1A}そいつで金具を{1A}ォチンと…{1B}\n{1E}すいませんねえ{1A}お客さん\n{1A}下の草っぱらですぜ{1A}落としたの\n{1A}ひとつ{1A}金具をお願いしますよ	writable as a record (prefix untouched)
+0x4D293E	quarantine		none				no self-marking start in 64 B
+0x4D2EAE	quarantine		none				no self-marking start in 64 B
+0x4D3698	quarantine		none				no self-marking start in 64 B
+0x4DBEE1	quarantine	0x4DBEE4	1E-record	3	39	まったく…\n{1A}うちのやどろくときたら\n{1A}また酒場に{1A}入りびたってるよ	writable as a record (prefix untouched)
+0x4DBF8A	quarantine		none				no self-marking start in 64 B
+0x4DCFF4	quarantine	0x4DCFFA	1E-record	6	52	私は{1A}バニーカールのエミーよ{1B}\n{1A}いつかは{1A}きっと{1A}世界一の\n{1A}ダンサーになるのが{1A}夢なのよ	writable as a record (prefix untouched)
+0x4DE7BD	quarantine		none				no self-marking start in 64 B
+0x4EA68C	quarantine		none				no self-marking start in 64 B
+0x4FE764	quarantine	0x4FE76B	1E-record	7	67	ポロッサの町には\n{1A}洗い物屋さんが{1A}あるんですって{1B}\n{1A}\n{1E}汚れた物も{1A}よおく洗って\n{1A}ピッォピォにしてくれるそうよっ	writable as a record (prefix untouched)
+0x4FEECE	quarantine	0x4FEED5	1E-record	7	58	いいわねえ{1A}旅ができるなんて…\n{1A}私たちも{1A}自由に旅のできる\n{1A}平和な世界に{1A}なってほしいなあ	writable as a record (prefix untouched)
+0x51D064	quarantine	0x51D074	1E-record	16	107	そうだよね{1B}{1A}ぼくたち子どもが\n{1A}がんばって{1A}もっともっと住みよい\n{1A}美しく平和な世界を{1A}つくるんだ\n{1E}あんな{1A}邪帝ギールになんか\n{1A}負けてちゃいけないんだよね{1B}\n{1A}旅の人も{1A}がんばってね	writable as a record (prefix untouched)
+0x526B9E	quarantine	0x526BBB	1E-record	29	112	くくくっ{1A}なんと{1A}まあ{1A}あんた\n{1A}あたしが{1A}生きてる内に{1A}次つぎと\n{1A}邪王が倒れ{1A}国がよみがえりよる\n{1E}こりゃあ{1A}あんた{1A}このばば\n{1A}ますます長生きして{1A}あのギールが\n{1A}やられよるのを見にゃ{1A}死ねんよ	writable as a record (prefix untouched)
+0x527020	quarantine	0x52702F	1E-record	15	116	すげえ{1B}{1A}邪王をやっつけたの？\n{1A}話に聞く{1A}モンビットの大神官か\n{1A}それより強いんじゃないのかい{1B}\n{1E}でもね…邪王たちをあやつってる\n{1A}邪帝ギールって{1A}はんぱじゃないよ\n{1A}もんのすごく{1A}強いんだってさ{1B}	writable as a record (prefix untouched)
+0x528967	quarantine		none				no self-marking start in 64 B
+0x52F59A	quarantine	0x52F5A7	1E-record	13	60	おお{1A}よくご無事で戻られました{1B}\n{1A}いつも愛の心を忘れず{1A}信じあい\n{1A}助けあって{1A}旅をおつづけなさい	writable as a record (prefix untouched)
+0x538AE8	quarantine	0x538AF3	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x539931	quarantine	0x53993E	markerless-call	13	15	＠·10·は\n念波を使った	writable as marker-less text
+0x53A5B2	quarantine		none				no self-marking start in 64 B
+0x544FEB	quarantine	0x544FFA	markerless-call	15	15	＠·10·は\n念波を使った	writable as marker-less text
+0x545AA7	quarantine	0x545AB6	markerless-call	15	15	＠·10·は\n念波を使った	writable as marker-less text
+0x545C58	quarantine	0x545C67	markerless-call	15	15	＠·10·は\n念波を使った	writable as marker-less text
+0x548822	quarantine		none				no self-marking start in 64 B
+0x55BA24	quarantine		none				no self-marking start in 64 B
+0x565E89	quarantine	0x565EAC	1E-record	35	93	おっ{1B}{1A}神火のランプを…{1B}\n{1A}なんと{1A}うわさのゴーザミックを\n{1A}倒したと{1A}言われるのか{1B}？\n{1E}これはすごい{1B}{1B}\n{1A}たのもしい方が{1A}来られたものだ\n{1A}さあ{1A}お通りください	writable as a record (prefix untouched)
+0x57CABD	quarantine		none				no self-marking start in 64 B
+0x57CC85	quarantine		none				no self-marking start in 64 B
+0x58056C	quarantine		none				no self-marking start in 64 B
+0x58AF13	quarantine	0x58AF25	1E-record	18	37	この{1A}かじやのジンタ\n{1A}一生{1A}あなたさまの\n{1A}ご恩は{1A}忘れません	writable as a record (prefix untouched)
+0x5901B4	quarantine		none				no self-marking start in 64 B
+0x59107C	quarantine		none				no self-marking start in 64 B
+0x5A5B2F	quarantine		none				no self-marking start in 64 B
+0x5A5FB4	quarantine	0x5A5FC2	markerless-call	14	15	＠·10·は\n念波を使った	writable as marker-less text
+0x5A6288	quarantine	0x5A6296	markerless-call	14	15	＠·10·は\n念波を使った	writable as marker-less text
+0x5A641D	quarantine		none				no self-marking start in 64 B
+0x5A8562	quarantine		none				no self-marking start in 64 B
+0x5B4937	quarantine		none				no self-marking start in 64 B
+0x5C6747	quarantine		none				no self-marking start in 64 B
+0x5D9E9B	quarantine		none				no self-marking start in 64 B
+0x5F9646	quarantine	0x5F9655	markerless-call	15	15	＠·10·は\n念波を使った	writable as marker-less text
+0x5FE656	quarantine	0x5FE675	markerless-call	31	15	＠·10·は\n念波を使った	writable as marker-less text
+0x5FE9ED	quarantine	0x5FE9F3	markerless-call	6	15	＠·10·は\n念波を使った	writable as marker-less text
+0x5FFB6B	quarantine		none				no self-marking start in 64 B
+0x60B462	quarantine	0x60B46E	1E-record	12	54	わ{1B}{1A}わ{1B}{1A}わ{1B}{1A}すごい{1B}\n{1A}こんな所まで{1A}人が来るなんて{1B}\n{1A}ここは{1A}世界一小さな村だよ	writable as a record (prefix untouched)
+0x60EC40	quarantine		none				no self-marking start in 64 B
+0x610929	quarantine	0x610930	1E-record	7	105	そうですか{1B}{1A}あんた方\n{1A}ガクージさんに{1A}お会いなさったか\n{1A}よかったなあ{1A}無事でいらして…\n{1E}なんにしても{1A}ガクージさんは\n{1A}目の効く方だ{1B}{1A}あんた方が\n{1A}シーラミックを{1A}倒したんだから	writable as a record (prefix untouched)
+0x610BBE	quarantine	0x610BC5	1E-record	7	56	まあ{1A}あなたが{1A}あの邪悪の者\n{1A}シーラミックを{1A}倒したとは…{1B}\n{1A}すごい力を{1A}秘めているのですね	writable as a record (prefix untouched)
+0x6217B7	quarantine		none				no self-marking start in 64 B
+0x621ACB	quarantine		none				no self-marking start in 64 B
+0x630C28	quarantine	0x630C3B	markerless-call	19	15	＠·10·は\n念波を使った	writable as marker-less text
+0x638C87	quarantine	0x638C8D	1E-record	6	50	この町の者はな{1A}みんな\n{1A}海を渡って{1A}やって来たんだが\n{1A}帰りたくなくなっちまったんだ	writable as a record (prefix untouched)
+0x638EB2	quarantine	0x638EB8	1E-record	6	47	この町は{1A}最高よ{1B}\n{1A}人はみな{1A}とても親切だし\n{1A}品物は{1A}なんでも安いのよ	writable as a record (prefix untouched)
+0x63999D	quarantine	0x6399AB	1E-record	14	48	どうです{1A}この町\n{1A}気に入ったんじゃ{1A}ありませんか？\n{1A}旅などやめて{1A}お住みなさいな	writable as a record (prefix untouched)
+0x63B789	quarantine		none				no self-marking start in 64 B
+0x6488C7	quarantine		none				no self-marking start in 64 B
+0x658948	quarantine		none				no self-marking start in 64 B
+0x67A12D	quarantine		none				no self-marking start in 64 B
+0x67EB5F	quarantine		none				no self-marking start in 64 B
+0x691007	quarantine		none				no self-marking start in 64 B
+0x6911D3	quarantine		none				no self-marking start in 64 B
+0x692D16	quarantine		none				no self-marking start in 64 B
+0x69ECCA	quarantine		none				no self-marking start in 64 B
+0x6A8737	quarantine		none				no self-marking start in 64 B
+0x6A9172	quarantine		none				no self-marking start in 64 B
+0x6A9C03	quarantine		none				no self-marking start in 64 B
+0x6AA469	quarantine		none				no self-marking start in 64 B
+0x6B0586	quarantine		none				no self-marking start in 64 B
+0x6B1045	quarantine		none				no self-marking start in 64 B
+0x6B5596	quarantine		none				no self-marking start in 64 B
+0x6B633D	quarantine		none				no self-marking start in 64 B
+0x6C324C	quarantine	0x6C325B	markerless-call	15	15	＠·10·は\n念波を使った	writable as marker-less text
+0x6C8497	quarantine	0x6C849C	markerless-call	5	15	＠·10·は\n念波を使った	writable as marker-less text
+0x6D8CC6	quarantine		none				no self-marking start in 64 B
+0x6FB585	quarantine		none				no self-marking start in 64 B
+0x70CA54	quarantine		none				no self-marking start in 64 B
+0x712F35	quarantine		none				no self-marking start in 64 B
+0x73158D	quarantine	0x731592	1E-record	5	184	やっぱり{1B}{1A}私の目は確かでした{1B}\n{1A}あなた方は{1A}きっといつの日にか\n{1A}世界を{1A}救ってくださるはずです\n{1E}なによりも{1A}あなた方の持つ\n{1A}その勇気{1A}その知恵{1A}そして…\n{1A}愛の心が{1A}邪悪を滅ぼすのです{1B}\n{1E}これからも{1A}仲間を愛する心\n{1A}人々を愛する心{1A}世界を愛する心を\n{1A}大切に{1A}旅を{1A}お続けください	writable as a record (prefix untouched)
+0x74411D	quarantine	0x744129	1E-record	12	51	＠Ｍさまを{1A}ご存知ですか？\n{1A}ここユーアランドの光を\n{1A}とり戻してくださった方ですのよ	writable as a record (prefix untouched)
+0x74B7A0	quarantine	0x74B7A7	1E-record	7	58	あれえ{1A}変なの{1B}{1A}耳が長くてさ\n{1A}それに{1A}後の人なんか熱くないの？\n{1A}そんな{1A}ぬいぐるみ着ちゃってさ	writable as a record (prefix untouched)
+0x74C8E9	quarantine	0x74C8F4	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x75629E	quarantine	0x7562AA	1E-record	12	41	ふ、{1A}ふ、ーっと{1B}\n{1A}んー{1A}いいねえ{1A}あたたかくてよ\n{1A}ねむくなっちまあな{1B}{1A}ね	writable as a record (prefix untouched)
+0x75C61D	quarantine	0x75C632	1E-record	21	33	よかったあ{1B}{1A}あたたかくなって\n{1A}やっと{1A}外で{1A}遊べるもんね	writable as a record (prefix untouched)
+0x768C87	quarantine	0x768C93	1E-record	12	51	やっほー{1B}{1A}ごらんよ{1B}\n{1A}この前までは{1A}氷の大陸だったけど\n{1A}うそみたいに{1A}暖かくなったぜ	writable as a record (prefix untouched)
+0x770F91	quarantine	0x770F98	1E-record	7	178	もしかと思うておったがの…\n{1A}おまえ様の勇気ある行動やその姿は\n{1A}ひょっとして{1A}モンビットさま…\n{1E}やはり{1B}{1B}{1A}いや{1A}判ってますじゃ\n{1A}おおっぴらにして{1A}邪悪のもんらに\n{1A}知れては{1A}なりませんからの\n{1E}あたしの{1A}爺様も{1A}その昔にゃあ\n{1A}邪悪の軍団と戦ったんじゃきに…\n{1A}どうか{1A}爺様の分も仇を頼みます	writable as a record (prefix untouched)
+0x771644	quarantine	0x77164B	1E-record	7	33	前には{1A}氷のォベで\n{1A}囲まれていたなんて\n{1A}ウソのようだわ	writable as a record (prefix untouched)
+0x771BA0	quarantine	0x771BB3	1E-record	19	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x77B25D	quarantine	0x77B269	1E-record	12	45	ヘックション{1B}{1B}\n{1A}まいったなー{1A}暖かくなったてのに\n{1A}ォゼが{1A}なおんねえよ{1A}クション	writable as a record (prefix untouched)
+0x77F184	quarantine		none				no self-marking start in 64 B
+0x77F1A4	quarantine		none				no self-marking start in 64 B
+0x7822A7	quarantine	0x7822B4	1E-record	13	45	この間まで{1A}氷の山がかこむ\n{1A}寒々とした大陸だったなんて\n{1A}ウソのようだよ	writable as a record (prefix untouched)
+0x783200	quarantine	0x78320B	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x78D83B	quarantine	0x78D847	1E-record	12	51	いい{1A}おひよりですねー\n{1A}よく{1A}ォプルの村まで来ましたね\n{1A}私達{1A}ポコ族の村に{1A}ようこそ	writable as a record (prefix untouched)
+0x7916C2	quarantine		none				no self-marking start in 64 B
+0x7A0026	quarantine	0x7A0034	1E-record	14	40	私{1A}これからは\n{1A}お母さんたちの言うこと\n{1A}ちゃんと{1A}聞くようにするわ	writable as a record (prefix untouched)
+0x7A6ED7	quarantine		none				no self-marking start in 64 B
+0x7A75E1	quarantine	0x7A75E8	1E-record	7	21	ぼくたちを\n{1A}助けてくれて{1A}ありがとう	writable as a record (prefix untouched)
+0x7A76F4	quarantine	0x7A7706	1E-record	18	43	あたしたちが\n{1A}邪悪の者になってしまうだなんて\n{1A}とんでもないところだったのね	writable as a record (prefix untouched)
+0x7A7829	quarantine	0x7A7833	1E-record	10	39	海を東へ行くと\n{1A}ォリアランドという\n{1A}大陸へ行けるそうですわね	writable as a record (prefix untouched)
+0x7A7944	quarantine	0x7A794B	1E-record	7	92	おまえ様が{1A}うちの孫を\n{1A}助けてくださったのじゃね\n{1A}なんと{1A}勇気のある方じゃ{1B}\n{1E}孫は{1A}とても元気で\n{1A}今{1A}となりで遊んでますじゃ\n{1A}ありがとう{1A}ございました	writable as a record (prefix untouched)
+0x7A7A8C	quarantine	0x7A7A99	1E-record	13	49	子供たちを{1A}化け物から\n{1A}助けてくださった方ですね\n{1A}なんと{1A}お礼を言ってよいか	writable as a record (prefix untouched)
+0x7A7D4E	quarantine	0x7A7D5B	1E-record	13	41	ありがとう{1B}\n{1A}うちの子は{1A}無事帰ってきました\n{1A}ほんとうに{1A}ありがとう	writable as a record (prefix untouched)
+0x7CA53D	quarantine	0x7CA55C	1E-record	31	47	親切は{1A}決して忘れません{1B}\n{1A}どうか{1A}無理をなさらず\n{1A}いつまでも{1A}お元気で	writable as a record (prefix untouched)
+0x7D741E	quarantine		none				no self-marking start in 64 B
+0x7E16C1	quarantine		none				no self-marking start in 64 B
+0x7E1E53	quarantine	0x7E1E6A	1E-record	23	39	うれしいな{1B}\n{1A}氷が溶けて{1A}あったかくなって\n{1A}お外でも{1A}あそべるもん	writable as a record (prefix untouched)
+0x7E31CA	quarantine	0x7E31D4	1E-record	10	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x7E96DA	quarantine	0x7E96E6	1E-record	12	40	やれ{1A}やれだ\n{1A}雪も溶けて{1A}やっと村の衆も\n{1A}元気が出てきただよ	writable as a record (prefix untouched)
+0x7F0655	quarantine	0x7F0664	1E-record	15	47	村の勇者のお婆様は\n{1A}ターラの村で{1A}元気に\n{1A}おすごしのことと{1A}思いますわ	writable as a record (prefix untouched)
+0x7F0DC0	quarantine	0x7F0DCF	1E-record	15	40	おお{1B}\n{1A}また{1A}あなたに会えるとは…\n{1A}いち段と力を{1A}つけられたようだ	writable as a record (prefix untouched)
+0x7F1068	quarantine	0x7F10A2	1E-record	58	54	おぬしたち{1A}ただ者ではないな{1B}\n{1A}その光り輝く瞳は\n{1A}常ならぬ能力を有する証拠と見た	writable as a record (prefix untouched)
+0x7F1982	quarantine	0x7F198A	1E-record	8	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x80859C	quarantine	0x8085D8	1E-record	60	37	ちぅっ{1B}\n{1A}レース場で{1A}すっかり\n{1A}散財しちまったい…もうやめた	writable as a record (prefix untouched)
+0x809084	quarantine	0x809097	1E-record	19	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x809BD7	quarantine	0x809BE7	1E-record	16	80	この町が\n{1A}こうして{1A}復興できましたのは\n{1A}あなたたちの{1A}おかげですじゃ\n{1E}もう{1A}二度と\n{1A}邪悪の者どもに\n{1A}町を荒させは{1A}いたしませぬぞ	writable as a record (prefix untouched)
+0x80A5DD	quarantine	0x80A5EA	1E-record	13	42	いらっしゃい{1B}\n{1A}うちは{1A}洗い物屋でっせ{1B}\n{1A}なんでも洗って{1A}ピーォピォや	writable as a record (prefix untouched)
+0x80DDC3	quarantine		none				no self-marking start in 64 B
+0x80E1EF	quarantine		none				no self-marking start in 64 B
+0x815EEF	quarantine	0x815EF6	1E-record	7	81	昔っから\n{1A}雪男っていう怪物が\n{1A}この大陸に{1A}いるんですって{1B}\n{1E}雪男は{1A}溶けることのない\n{1A}万年雪の下に\n{1A}住んでるってことだわ	writable as a record (prefix untouched)
+0x8162F9	quarantine	0x816300	1E-record	7	174	おお{1A}あなた方が\n{1A}雪男から\n{1A}マントを{1A}奪い返されたじゃと？\n{1E}それは{1A}たいしたものじゃ{1B}\n{1A}\n{1A}\n{1E}その{1A}力強きまなざしこそは\n{1A}まさしく{1A}勇者たる者の証じゃ\n{1A}\n{1E}大神官様のマントを\n{1A}お使いなさるのに\n{1A}ふさわしい{1A}お方じゃ{1B}\n{1E}大神官様のマントは\n{1A}あなたが{1A}身につけてこそ\n{1A}生きましょう	writable as a record (prefix untouched)
+0x8367EA	quarantine		none				no self-marking start in 64 B
+0x8576A8	quarantine		none				no self-marking start in 64 B
+0x857B04	quarantine	0x857B12	1E-record	14	84	大陸も{1A}バニールの町も\n{1A}復興したというのに\n{1A}すなおに{1A}よろこべないわ\n{1E}だって{1A}そうでしょ\n{1A}邪帝ギールが{1A}いる限り\n{1A}不安は{1A}つきまとうのよ	writable as a record (prefix untouched)
+0x858BB9	quarantine		none				no self-marking start in 64 B
+0x85F536	quarantine	0x85F53D	1E-record	7	53	ね{1B}{1A}聞いた、？\n{1A}\n{1A}\n{1E}カスタの村じゃ\n{1A}邪悪の化け物たちを\n{1A}ブタにしちゃったんだって	writable as a record (prefix untouched)
+0x85FE73	quarantine	0x85FE7E	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x86A224	quarantine		none				no self-marking start in 64 B
+0x88504D	quarantine		none				no self-marking start in 64 B
+0x888241	quarantine	0x888247	1E-record	6	78	なんと{1A}この部屋は\n{1A}地下·15·階ではなく\n{1A}·11·階だったとはな、\n{1E}まさか{1A}町ごと\n{1A}地中に{1A}埋れていたとは\n{1A}誰が{1A}想像したろうか	writable as a record (prefix untouched)
+0x888B22	quarantine	0x888B2C	1E-record	10	48	ププちゃんを{1A}大事に大事に\n{1A}やさしく{1A}飼ってあげて\n{1A}ちょうだいざますわよっ{1B}{1A}ね	writable as a record (prefix untouched)
+0x88927A	quarantine	0x88929D	1E-record	35	109	いかがですか？\n{1A}このハナォシが{1A}作曲した町の曲\n{1A}＠Ｍ様を{1A}讃えた曲です{1B}\n{1E}これからは{1A}この曲が流れる限り\n{1A}人々も{1A}勇気をふるい立たせ\n{1A}町を{1A}邪悪より守りぬきましょう	writable as a record (prefix untouched)
+0x889B7C	quarantine	0x889BB8	1E-record	60	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x88ABDB	quarantine		none				no self-marking start in 64 B
+0x88B803	quarantine	0x88B82C	1E-record	41	45	＠Ｍ様{1A}良い名を\n{1A}ありがとう{1A}ございました\n{1A}また{1A}＠Ｍの町へ{1A}どうぞ	writable as a record (prefix untouched)
+0x89719D	quarantine	0x8971A4	1E-record	7	45	カスタの村じゃさ\n{1A}化け物を{1A}ブタにしちゃったってさ\n{1A}おっもしろいこと{1A}したよね	writable as a record (prefix untouched)
+0x897625	quarantine	0x89764E	1E-record	41	49	ありがとう{1A}ございました\n{1A}少しすれば{1A}みなも気付いて\n{1A}村も{1A}元通りとなりましょう	writable as a record (prefix untouched)
+0x8989CA	quarantine	0x8989D5	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x8A2730	quarantine		none				no self-marking start in 64 B
+0x8AA5C9	quarantine	0x8AA5D4	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x8AB8D1	quarantine		none				no self-marking start in 64 B
+0x8ACAA1	quarantine		none				no self-marking start in 64 B
+0x8B858E	quarantine		none				no self-marking start in 64 B
+0x8B92FC	quarantine	0x8B9307	1E-record	11	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x8BA0C8	quarantine	0x8BA104	1E-record	60	39	うれしいなっ{1B}{1A}うれしいなっ{1B}\n{1A}おとうたんが\n{1A}帰ってきて{1A}うれしいなっ	writable as a record (prefix untouched)
+0x8C57D2	quarantine		none				no self-marking start in 64 B
+0x8CDD68	quarantine	0x8CDD76	1E-record	14	99	おら{1A}さっきまちがえたべ\n{1A}ええ人なら·11·回{1A}悪い奴には·13·回\n{1A}牛は{1A}鳴くんじゃったよ{1A}ははは\n{1E}そういや{1A}この前な\n{1A}オンアダという者が{1A}来たときにゃ\n{1A}·13·回鳴きおったべな	writable as a record (prefix untouched)
+0x8DFD2F	quarantine	0x8DFD65	1E-record	54	78	ありがとう{1B}\n{1A}ププって{1A}とてもかわいいわ\n{1A}たいせつに{1A}育てます\n{1E}それに{1A}今では\n{1A}人前でも{1A}歌が歌えます\n{1A}肩の荷が{1A}おりたようです	writable as a record (prefix untouched)
+0x8E0FE3	quarantine	0x8E101F	1E-record	60	46	おお{1A}＠Ｍどの\n{1A}ご無念で{1A}ございましたな、\n{1A}我がまじないにて{1A}復活なされ	writable as a record (prefix untouched)
+0x901E01	quarantine		none				no self-marking start in 64 B
+0x9354DF	quarantine		none				no self-marking start in 64 B
+0x93980B	quarantine		none				no self-marking start in 64 B
+0x93DF6C	quarantine		none				no self-marking start in 64 B
+0x93F84D	quarantine		none				no self-marking start in 64 B
+0x946844	quarantine		none				no self-marking start in 64 B
+0x95F8FE	quarantine		none				no self-marking start in 64 B
+0x96072F	quarantine		none				no self-marking start in 64 B
+0x961891	quarantine	0x961897	1E-record	6	39	わはは…{1A}わっははははは\n{1A}約束通り{1A}王家の証は\n{1A}くれてやる	writable as a record (prefix untouched)
+0x96B805	quarantine		none				no self-marking start in 64 B
+0x970C88	quarantine		none				no self-marking start in 64 B
+0x983E85	quarantine		none				no self-marking start in 64 B
+0x98483F	quarantine		none				no self-marking start in 64 B
+0x99057B	quarantine		none				no self-marking start in 64 B
+0x993A0D	quarantine		none				no self-marking start in 64 B
+0x99657C	quarantine		none				no self-marking start in 64 B
+0x996F36	quarantine		none				no self-marking start in 64 B
+0x9A2B39	quarantine		none				no self-marking start in 64 B
+0x9A40F3	quarantine		none				no self-marking start in 64 B
+0x9A8ADC	quarantine		none				no self-marking start in 64 B
+0x9A9496	quarantine		none				no self-marking start in 64 B
+0x9BA82C	quarantine		none				no self-marking start in 64 B
+0x9BB1E6	quarantine		none				no self-marking start in 64 B
+0x9CAE29	quarantine		none				no self-marking start in 64 B
+0x9DED2E	quarantine		none				no self-marking start in 64 B
+0x9E2296	quarantine		none				no self-marking start in 64 B
+0x9E23E5	quarantine		none				no self-marking start in 64 B
+0x9E450B	quarantine		none				no self-marking start in 64 B
+0x9EC051	quarantine		none				no self-marking start in 64 B
+0x9EFE2C	quarantine	0x9EFE32	markerless-call	6	15	＠·10·は\n念波を使った	writable as marker-less text
+0x9F6D95	quarantine		none				no self-marking start in 64 B
+0x9FE651	quarantine		none				no self-marking start in 64 B
+0xA0242F	quarantine	0xA02435	markerless-call	6	15	＠·10·は\n念波を使った	writable as marker-less text
+0xA09398	quarantine		none				no self-marking start in 64 B
+0xA0FF3E	quarantine		none				no self-marking start in 64 B
+0xA15583	quarantine		none				no self-marking start in 64 B
+0xA16FC9	quarantine	0xA16FE3	markerless-call	26	15	＠·10·は\n念波を使った	writable as marker-less text
+0xA1739F	quarantine	0xA173B9	markerless-call	26	15	＠·10·は\n念波を使った	writable as marker-less text
+0xA1A800	quarantine		none				no self-marking start in 64 B
+0xA29D85	quarantine	0xA29D98	1E-record	19	77	こうして{1A}お目にかかれるとは\n{1A}我ら{1A}光栄に存じます\n{1A}\n{1E}何年も{1A}何十年も\n{1A}ほこらを{1A}守ってきた\n{1A}かいがあると{1A}いうものです	writable as a record (prefix untouched)
+0xA2A79C	quarantine	0xA2A7AE	1E-record	18	153	大神官＠Ｍ様\n{1A}そして{1A}王女＠Ｑ様\n{1A}ご無事で{1A}なによりです\n{1E}世界中の民が{1A}平和の訪れは\n{1A}今日か明日かと\n{1A}不安な毎日を{1A}過していましょう\n{1E}今{1A}世界を救うことができるのは\n{1A}モンビット族たる{1A}お二人と\n{1A}ドラゴンの力だけです	writable as a record (prefix untouched)
+0xA2ABE9	quarantine	0xA2ABF8	1E-record	15	159	これは{1A}これは…\n{1A}大神官＠·10·様\n{1A}よく{1A}来られました{1B}\n{1E}＠·10·様の{1A}愛の心あらばこそ\n{1A}ドラゴンも{1A}そこまで\n{1A}育ったのでしょう\n{1E}ドラゴンの力は\n{1A}＠·10·様の{1A}知恵あってこそ\n{1A}生きるもの\n{1E}必ず{1A}邪帝ギールを倒し\n{1A}邪悪を{1A}滅ぼしてくださると\n{1A}信じております	writable as a record (prefix untouched)
+0xA2B2D1	quarantine	0xA2B2E0	markerless-call	15	18	＠Ｓは\n＠·11·を高く掲げた	writable as marker-less text
+0xA3AA9D	quarantine		none				no self-marking start in 64 B
+0xA3BA18	quarantine		none				no self-marking start in 64 B
+0xA4FDA2	quarantine		none				no self-marking start in 64 B
+0xA5380F	quarantine		none				no self-marking start in 64 B
+0xA5A427	quarantine	0xA5A448	1E-record	33	54	ぐふふふっ{1A}待っていたぞ{1B}\n{1A}おまえが{1A}大神官の血を引く者か？\n{1A}なんとまだ{1A}カガではないか	writable as a record (prefix untouched)
+0xA5F6DF	quarantine		none				no self-marking start in 64 B
+0xA6D48D	quarantine		none				no self-marking start in 64 B
+0xA6E955	quarantine		none				no self-marking start in 64 B
+0xA7496E	quarantine		none				no self-marking start in 64 B
+0xA75132	quarantine	0xA75140	markerless-call	14	15	＠·10·は\n念波を使った	writable as marker-less text
+0xA754AA	quarantine		none				no self-marking start in 64 B
+0xA75F45	quarantine		none				no self-marking start in 64 B
+0xA7FEF1	quarantine		none				no self-marking start in 64 B
+0xA81397	quarantine		none				no self-marking start in 64 B
+0xA870E0	quarantine		none				no self-marking start in 64 B
+0xA88ADD	quarantine		none				no self-marking start in 64 B
+0xA9340F	quarantine		none				no self-marking start in 64 B
+0xA98C97	quarantine		none				no self-marking start in 64 B
+0xA9A3C4	quarantine		none				no self-marking start in 64 B
+0xAA3F5B	quarantine		none				no self-marking start in 64 B
+0xAADEBF	quarantine		none				no self-marking start in 64 B
+0xAAF4CC	quarantine		none				no self-marking start in 64 B
+0xAB7604	quarantine	0xAB760A	1E-record	6	127	＠Ｍさま{1B}\n{1A}\n{1A}\n王女＠Ｑが\n話しかけてきた{1B}\n{1A}\n{1E}＠Ｍさま{1A}私の家は\n{1A}アルマの村にあるの{1A}アルマの村は\n{1A}シーアのほこらの{1A}ずっと東よ\n{1E}＠Ｍさま{1B}\n{1A}私{1A}アルマの村でしたくしないと\n{1A}水には{1A}入れないわ	writable as a record (prefix untouched)
+0xABCD3D	quarantine		none				no self-marking start in 64 B
+0xABF883	quarantine		none				no self-marking start in 64 B
+0xAC18CB	quarantine		none				no self-marking start in 64 B
+0xAD2AD3	quarantine		none				no self-marking start in 64 B
+0xAE27FA	quarantine		none				no self-marking start in 64 B
+0xAEDD91	quarantine		none				no self-marking start in 64 B
+0xAEE52F	quarantine		none				no self-marking start in 64 B
+0xAEECCE	quarantine		none				no self-marking start in 64 B
+0xAF8ED8	quarantine		none				no self-marking start in 64 B
+0xB00E8D	quarantine		none				no self-marking start in 64 B
+0xB067E2	quarantine		none				no self-marking start in 64 B
+0xB07885	quarantine		none				no self-marking start in 64 B
+0xB08652	quarantine		none				no self-marking start in 64 B
+0xB09892	quarantine		none				no self-marking start in 64 B
+0xB0A273	quarantine		none				no self-marking start in 64 B
+0xB16A45	quarantine		none				no self-marking start in 64 B
+0xB19D80	quarantine		none				no self-marking start in 64 B
+0xB244B1	quarantine		none				no self-marking start in 64 B
+0xB24643	quarantine		none				no self-marking start in 64 B
+0xB250D4	quarantine		none				no self-marking start in 64 B
+0xB2593A	quarantine		none				no self-marking start in 64 B
+0xB29C4D	quarantine		none				no self-marking start in 64 B
+0xB2C4C0	quarantine		none				no self-marking start in 64 B
+0xB3C9E3	quarantine		none				no self-marking start in 64 B
+0xB49462	quarantine	0xB49472	markerless-call	16	15	＠·10·は\n念波を使った	writable as marker-less text
+0xB4DCA6	quarantine		none				no self-marking start in 64 B
+0xB60A3D	quarantine		none				no self-marking start in 64 B
+0xB61D50	quarantine		none				no self-marking start in 64 B
+0xB62D0A	quarantine		none				no self-marking start in 64 B
+0xB71C6C	quarantine		none				no self-marking start in 64 B
+0xB75BFA	quarantine		none				no self-marking start in 64 B
+0xB80210	quarantine	0xB8021E	markerless-call	14	15	＠·10·は\n念波を使った	writable as marker-less text
+0xB83ED8	quarantine		none				no self-marking start in 64 B
+0xB85964	quarantine		none				no self-marking start in 64 B
+0xBEA7DF	quarantine		none				no self-marking start in 64 B
+0xC0B1A4	quarantine		none				no self-marking start in 64 B
+0xC0B2D2	quarantine		none				no self-marking start in 64 B
+0xC15B02	quarantine		none				no self-marking start in 64 B
+0xC16F0F	quarantine		none				no self-marking start in 64 B
+0xC18913	quarantine		none				no self-marking start in 64 B
+0xC25A5B	quarantine	0xC25A6D	1E-record	18	53	邪帝ギール様{1B}{1A}このビングが\n{1A}この者たちの{1A}魂をささげ\n{1A}更なる忠誠を{1A}ちかいましょう	writable as a record (prefix untouched)
+0xC26439	quarantine		none				no self-marking start in 64 B
+0xC26ECA	quarantine		none				no self-marking start in 64 B
+0xC27730	quarantine		none				no self-marking start in 64 B
+0xC2A5F5	quarantine		none				no self-marking start in 64 B
+0xC2E6E2	quarantine		none				no self-marking start in 64 B
+0xC3929A	quarantine		none				no self-marking start in 64 B
+0xC39511	quarantine	0xC3954E	1E-record	61	127	＠Ｍさま{1B}\n{1A}\n{1A}\n王女＠Ｑが\n話しかけてきた{1B}\n{1A}\n{1E}＠Ｍさま{1A}私の家は\n{1A}アルマの村にあるの{1A}アルマの村は\n{1A}シーアのほこらの{1A}ずっと東よ\n{1E}＠Ｍさま{1B}\n{1A}私{1A}アルマの村でしたくしないと\n{1A}水には{1A}入れないわ	writable as a record (prefix untouched)
+0xC3DAE0	quarantine		none				no self-marking start in 64 B
+0xC3DE99	quarantine		none				no self-marking start in 64 B
+0xC41E02	quarantine		none				no self-marking start in 64 B
+0xC436E3	quarantine		none				no self-marking start in 64 B
+0xC701A3	quarantine	0xC701AC	1E-record	9	123	きゃっ{1B}{1A}びっくりした、\n{1A}もうちょっとで\n{1A}踏んづけられちゃうとこよ{1B}\n{1E}浮遊城には{1A}約束どおり\n{1A}あたしたちで{1A}穴を開けたわ{1B}\n{1A}\n{1E}城の穴から{1A}忍び込んで\n{1A}きっと{1A}あの憎い{1A}ギールを\n{1A}やっつけて{1A}くださいね{1B}	writable as a record (prefix untouched)
+0xC77045	quarantine		none				no self-marking start in 64 B
+0xC81E6F	quarantine		none				no self-marking start in 64 B
+0xC82C6F	quarantine		none				no self-marking start in 64 B
+0xC862AC	quarantine		none				no self-marking start in 64 B
+0xC8ADE1	quarantine		none				no self-marking start in 64 B
+0xC8BAFC	quarantine		none				no self-marking start in 64 B
+0xCA4F81	quarantine		none				no self-marking start in 64 B
+0xCAAB96	quarantine		none				no self-marking start in 64 B
+0xCAB145	quarantine		none				no self-marking start in 64 B
+0xCABCB4	quarantine		none				no self-marking start in 64 B
+0xCAD82D	quarantine		none				no self-marking start in 64 B
+0xCAEF77	quarantine		none				no self-marking start in 64 B
+0xCB2D57	quarantine		none				no self-marking start in 64 B
+0xCB2DC1	quarantine		none				no self-marking start in 64 B
+0xCB2E33	quarantine		none				no self-marking start in 64 B
+0xCB2E74	quarantine		none				no self-marking start in 64 B
+0xCBA7E7	quarantine		none				no self-marking start in 64 B
+0xCC078D	quarantine		none				no self-marking start in 64 B
+0xCC7EAB	quarantine		none				no self-marking start in 64 B
+0xCCF317	quarantine		none				no self-marking start in 64 B
+0xCD6878	quarantine		none				no self-marking start in 64 B
+0xCD7E51	quarantine		none				no self-marking start in 64 B
+0xCDE56D	quarantine		none				no self-marking start in 64 B
+0xCDF399	quarantine		none				no self-marking start in 64 B
+0xCE0E31	quarantine		none				no self-marking start in 64 B
+0xCE223E	quarantine		none				no self-marking start in 64 B
+0xCE3C42	quarantine		none				no self-marking start in 64 B
+0xCF5E2A	quarantine		none				no self-marking start in 64 B
+0xCFD7E2	quarantine		none				no self-marking start in 64 B
+0xCFDB9C	quarantine		none				no self-marking start in 64 B
+0xD04C5A	quarantine		none				no self-marking start in 64 B
+0xD07EB7	quarantine		none				no self-marking start in 64 B
+0xD0AE90	quarantine		none				no self-marking start in 64 B
+0xD10FE1	quarantine		none				no self-marking start in 64 B
+0xD11DE1	quarantine		none				no self-marking start in 64 B
+0xD1489E	quarantine	0xD148D2	1E-record	52	43	なんと{1A}なんと\n{1A}しょうこりも無く{1A}おまえたち\n{1A}生きて帰ることは{1A}許さぬぞ	writable as a record (prefix untouched)
+0xD157E3	quarantine		none				no self-marking start in 64 B
+0xD1927A	quarantine		none				no self-marking start in 64 B
+0xD1CC11	quarantine		none				no self-marking start in 64 B
+0xD4EB00	quarantine		none				no self-marking start in 64 B
+0xD4F85D	quarantine		none				no self-marking start in 64 B
+0xD4F8FB	quarantine		none				no self-marking start in 64 B
+0xD840A7	quarantine		none				no self-marking start in 64 B
+0xD8D2E9	quarantine		none				no self-marking start in 64 B
+0xD95A81	quarantine		none				no self-marking start in 64 B
+0xD9998B	quarantine		none				no self-marking start in 64 B
+0xD9C264	quarantine		none				no self-marking start in 64 B
+0xDA8187	quarantine		none				no self-marking start in 64 B
+0xDA8926	quarantine		none				no self-marking start in 64 B
+0xDAD99F	quarantine		none				no self-marking start in 64 B
+0xDB913E	quarantine		none				no self-marking start in 64 B
+0xDBD863	quarantine		none				no self-marking start in 64 B
+0xDDE21A	quarantine	0xDDE225	1E-record	11	32	お楽しみいただけましたか？\n{1A}よろしかったら\n{1A}また{1A}どうぞ	writable as a record (prefix untouched)
+0xDE6A67	quarantine	0xDE6A72	1E-record	11	81	これは{1A}ようこそ{1A}お客様{1B}\n{1A}私が{1A}当曲芸団の{1A}団長です{1B}\n{1A}\n{1E}さあ{1A}お客様\n{1A}まもなく{1A}始まりますので\n{1A}お席に{1A}ついてくださいよ	writable as a record (prefix untouched)
+0xDF5A59	quarantine		none				no self-marking start in 64 B
+0xDF7384	quarantine		none				no self-marking start in 64 B
+0xE042BF	quarantine	0xE042D2	1E-record	19	42	ありがとう{1A}ございました{1B}\n{1A}あたしたち{1A}どんなにこの時を\n{1A}待っていたことか	writable as a record (prefix untouched)
+0xE0D947	quarantine		none				no self-marking start in 64 B
+0xE0F16F	quarantine		none				no self-marking start in 64 B

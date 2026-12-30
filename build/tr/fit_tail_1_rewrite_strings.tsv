@@ -1,0 +1,116 @@
+n_rows	src_bytes	need	tail	jp_text	english_now	offsets
+75	15	1	1b	＠<10>N<0D>巻,付#E,>！	@[10]has\nwrapped around[1B]	0x15A6A2,0x16D177,0x17E9D5,0x18ED0F,0x1A45E0,0x1B2B31
+75	13	1	1b	＠<10>M　真空切i！	@[10]'s {1A}vacuum cut[1B]	0x15A6F8,0x16D1CD,0x17EA2B,0x18ED65,0x1A4636,0x1B2B87
+75	15	1	1b	＠<10>M　＠<12>段攻撃！	@[10]'s {1A}@[12]stage attack[1B]	0x15A7AD,0x16D3B2,0x17EAE0,0x18EE1A,0x1A46EB,0x1B2C3C
+75	10	1	1b	＠<11>+　現k>！	@[11]has {1A}appeared[1B]	0x15A86E,0x16D473,0x17EBA1,0x18EEDB,0x1A47AC,0x1B2CFD
+74	13	1	1b	＠<10>N<0D>眠iJ)@>！	@[10]has fallen asleep[1B]	0x15A7BD,0x16D3C2,0x17EAF0,0x18EE2A,0x1A46FB,0x1B2C4C
+42	16	1	1a	Z*Ma<0D>　見E^j*#？<0D>　	Want to see\nthe others?	0x232CE0,0x2699E6,0x281E51,0x282414,0x282990,0x28EC35
+28	24	1	1b	確*J　ｭーﾈM]7I#N<0D>　#>6]6>=！	Indeed, the save spell\nhas been cast.	0x2325D3,0x268E13,0x2836A0,0x28F5C7,0x2AFB52,0x2DD19D
+7	29	1	1b	FN＠<10>ｦーﾞｻ<0D>　#>?,]8<0D>　3eB.i　H%=！	Then that will be\n@[10] gold.\nRelax and enjoy.	0x37E781,0x390B74,0x3A1418,0x3B4F50,0x3DAC0F,0x490623
+4	33	1	1c	%B！<0D>　<　<%F8*…<0D>　気J入BE　#>?0]:r*？	Ugh!\nI-is that so...\nWon't you take a liking to it?	0x58B15F,0x58B1DF,0x58B25F,0x58B2DF
+4	16	1	1b	＠ＤN<0D>＠<11>q　*OB>！	@D defended @[11].	0x8AD32C,0x93FFA8,0x971513,0x984710
+3	16	1	1b	＠ＤN<0D>＠<11>q　*OB>！	@D defended\n@[11].{1B}	0x333243,0x346D30,0x35C5DB
+2	7	1	1b	 蝋ﾐｻ2！	Wax candle[1B]	0x16A239,0xABEE38
+2	27	1	1a	]!！　%k6#n<0D>　g.　#h6E.?4#]6><0D>　	My! How wonderful.\nThank you for coming.	0x67F1E5,0x67F283
+2	18	1	1a	TJb…<0D>　H%6>r7bl？<0D>　	Mnya...\nWhat is the matter?	0x88F1E8,0x88F3C7
+2	33	1	1b	＠ＤM　傷+#'>！<0D>＠ＤM体J<0D>力+　^I-B>！	@D healed.[1B]\n@D's body\n{1A}surged with power.	0xA2A18E,0xD40322
+1	38	1	1b	ｦーｨﾑｵ｡N<0D>戦#M　*]'qGB>！<0D>ｦーｨﾑｵ｡M先制攻撃！	Goza Mick took\ncombat stance.[1B]\nGoza Mick strikes first.	0x135AAF
+1	26	1	1b	｢　｢箏！<0D>　2　2M光N……<0D>　｢tーｵ！	Gu... guh!\nThis light is...\nGwaaah!	0x135EE3
+1	18	1	1d1b	2rIJ　言BEa<0D>　?` ﾖー！	I said so much,\nbut no!	0x136BFE
+1	12	1	1b	｡｢ｶーﾂq　倒6>！	Beat Kugutsuub	0x136D06
+1	32	1	1b	|ー玳M鏡N<0D>青.輝,　<M光F<0D>＠<11>q　包r?！	Mirror shone blue,\nwrapping @[11]\nin light.	0x1370B1
+1	34	1	1b	#*r！　#*r！<0D>　外N　!UI#=！<0D>　出EN　#*rM?！	No! No!\nIt's dangerous outside!\nDon't go out!	0x22C151
+1	5	1	1b	rﾕーｵ！	Nmmmm	0x22C345
+1	32	1	1c	#hB6b#！<0D>　%@NIrFa屋?g<0D>　HrI用事*L？	Welcome!\nThis is a general store.\nWhat do you need?	0x232940
+1	44	1	1b	)願##>6]8！<0D>　H%*　ﾕ貲ｵｺ族M力F<0D>　世界q　)救#.?4#！	Thank you.\nPlease use the power of the\nMonbit tribe to save the\nworld.	0x233289
+1	14	1	1b	zーｹ覡町W　g%2<！	Welcome to Eden town!	0x2755BD
+1	25	1	1b	8#]:r+　蔵+#BP#F<0D>　!9*k]:r！	Sorry, storage is\nfull. Can't hold\nit.	0x282E02
+1	44	1	1a	引,?8時J　!9*i代G6E<0D>　<11><10>ｦーﾞｻ　#>?,]8+<0D>　##F8*？<0D>　	When withdrawing, I charge\n[11][10] gold as a holding fee.\nIs that okay?	0x282F12
+1	55	2	1d1b	nーr！　恐*B>gー！<0D>　石像q持B>怪物+　洞.CF<0D>　笑BEj夢q　見>r?g(ー！	Waaah! I was scared! I dreamed a\nmonster with a stone statue was\nlaughing in a cave!	0x28E5E5
+1	56	1	1b	))！　ﾕ貲ｵｺ族M大神官様！<0D>　全世界M人々+　!I>M力q<0D>　]@望rF)i]8！	Oh! Great Priest of the Monbit\ntribe! People all over the world\nawait your power.	0x28E6AB
+1	35	1	1b	!h！　旅M方<0D>　2rI　]B暗I中<0D>　g.　来k>nL'！	Oh! Traveler, in such darkness, you\ncame all this way.	0x299C4E
+1	12	1	1d	｡ﾞｵ　｡｡　｡ﾞｵ｡ー	Kuruk{1A}kuku{1A}kuruk	0x299E0F
+1	24	1	1b	LB！LB！LB！<0D>　私BE　,k#F6fB！	Hey! Hey! Aren't I beautiful!	0x2A109F
+1	9	2	1d1b	贏　贏ﾕ{ー！	Mmo... mmom!	0x2BE7A5
+1	25	1	1a	)！　Ir?　)]'N？<0D>　H2*h入B>！<0D>　	Oh. Who are you?\nHow did you get in?	0x3570EF
+1	151	1	1b	2M扉　反対側*h<0D>　閉`hk@]BEjh6.EI<0D>　H%6Ea　通kI#r?0H…<0D>「4B,　変I石2l+cBE来Eg<0D>　<2M　扉M欠0>穴*h<0D>　通BE行,c+B>！<0D>「2rI　小4I穴7b<0D>　H%cB>BE　俺>@7b<0D>　通j2GN　不可能?l%I！	From the other side of this door,\nit seems closed.\nI just cannot pass...\nA strange stone just came to me.\nThrough the chipped hole in that door\nI passed by.\nIt is such a small hole.\nWhat did we do?\nIt would be impossible to pass.	0x363B59
+1	148	1	1b	!r>a　旅6ErM*#？<0D>　残念?0H　22*h先WN<0D>　行0I#^>#?;<0D>「H%a　扉+反対側*h<0D>　閉`hk@]BEjh6.EI<0D>　>?　扉N@f#G欠0Ej+…<0D>「2rI　小4I穴7b<0D>　H%cB>BE　俺>@7b<0D>　通j2GN　不可能?l%I！	Are you traveling too?\nSorry, but where do I go from here?\nSeems I cannot go.\nThe door is closed from the other side.\nHowever, the door is missing a bit...\nIt is such a small hole.\nWhat did we do?\nIt would be impossible to pass.	0x363BF2
+1	13	1	1b	譴譴譴ｵ　VnーB！	Gungungun{1A}whoosh[1B]	0x3C6176
+1	40	2	1d1b	ccc？　2=)%　ｫﾁー<0D>　g.a　ｫﾁー<0D>　入BE　ｫﾁー　来k>Iー！	Wha? Rude, Suhar.\nHow dare you, Suhar,\ncome in, Suhar!	0x41F136
+1	7	1	1d	ﾕ|ー　ﾕ|ー	Moo! Moo!	0x4D390F
+1	34	1	1b1c	H%?#　2M曲<0D>　##?l？<0D>　気J入BE　ah'>*#！？	How's this song?\nIsn't it good?\nDid you like it?	0x4DCA18
+1	45	1	1a	%B　]　]>kg<0D>　2k]F7b<0D>　＠ＭHM！<0D>＠ＭN<0D>攻撃q　c`>！<0D>　	Stay up there.\nTill now\n@M which\n@M is\nStopped attacking	0x4E5DC6
+1	33	1	1b	汚k>物a　g).洗BE<0D>　ﾆｵ}ﾆ}J6E.kj<%gB！	They say they wash\n{1A}dirty items until\n{1A}they shine.	0x4FE78D
+1	82	1	1a	)仲間+　見C*B>今<0D>　tｮｫHMq　4+8M+<0D>　邪悪M者q倒8　最上M策<0D>「ﾕ貲ｵｺ族　e*iM地Fa<0D>　4+4kE^EN…<0D>　	Now your companion is\nfound,\nseeking Lord Azes is the\nbest way\n{1E}\nto beat evil.\n{1E}\nTry the lands\nlinked to the Monbit tribe...	0x50B02E
+1	71	1	1d	<2M影B>h<0D>　^rI　呪#+　G0>BEMJ<0D>　元J　aHhI#r?…<0D>「I!rE　%<ﾉー！<0D>　[.@rM　)ｩｵ･M!G?gー	That shadow there,\nthough everyone's\ncurse is lifted,\nwon't go back...\nNah, just kidding!\nIt's my pee!	0x51D483
+1	48	1	1b	2kN　g.来E.?6bB>！<0D>　Z2hM老人gi　聞,]6><0D>　g.=　ﾈﾜ<7F>ーﾞq！	Well, you came! Heard from shrine\nold man. Well done beating Bragirl!	0x527609
+1	39	1	1a	洗#物N　IrFa　<11><10>ｦーﾞｻ<0D>　)客Nr！　Ir=洗#]B*？<0D>　	Wash anything - 11 - - 10 Gold.\nDo all customers wash?	0x527D45
+1	36	2	1b1c	H%?#？<0D>　2M前M)礼Jg<0D>　!B6a　手伝B>l%*#！？	How about it?\nTo repay you for before,\nshall I help too?	0x554666
+1	18	1	1a	｢âー|！<0D>　~ﾞﾞｵ　~ﾞﾞﾞ<0D>　	Gwooo!\nKaruru! Karururu!	0x58B442
+1	50	1	1d	ｼ~vtvｲ　ﾐﾕｵｸ<7F>ﾐｩｱ<0D>　  　|xﾛﾝ　tｬ}ﾝｩｱ}ﾜ<0D>　ｻxｰ　|ﾕｳ｡ｲｧv　  ー	I have{1A}guarded it all along.\n{1A}Gigi.{1A}By our king's{1A}order,\n{1A}please{1A}take it.{1A}Gigi.	0x5A56AB
+1	54	1	1b	n！　n！　n！　83#！<0D>　2rI所]F　人+来jIrE！<0D>　22N　世界一小4I村?g！	Wa!Wa!Wa!Amazing!\nPeople come even here!\nThis is the world's smallest village!	0x60B46E
+1	35	1	1b	.c6#;！<0D>　|ﾟ>@b　ｧｺﾝﾔｫM<0D>　'4J　4k@]B>r?！	How frustrating!\nWe were made into\nSatorimesu's food!	0x63100F
+1	43	2	1b1b	C`>.E　4^6.E<0D>　a%vﾗ　2rIG2l！<0D>　H2+　ﾙーｺﾆtM島IM！！	So cold and lonely.\nI hate this place.\nWhat kind of utopia is this!	0x6310FC
+1	49	1	1b	Qb!　人+来jIrE<0D>　GBEa　)久6UiIMLr！<0D>　22N　温泉M島IMgr！	Can't believe someone came.\nIt's been very long.\nThis is a hot spring island.	0x66779A
+1	37	1	1b	.k/ka　気qC0E<0D>　旅qI4BEL<0D>　無事q　祈BEjn！	Please be careful on your journey.\nI pray for your safety.	0x67F25C
+1	49	1	1b	)ZZ！　<%*#　<%*#！<0D>　<kFN　4B<.　2M薬q<0D>　ｻﾜｦ覊　与'E^g%=！	Ohoho! Is that so!\n{1A}Then let's give this medicine\n{1A}to the dragon right away!	0x6FACAD
+1	33	1	1b	N#H%a！　<11><10><10>ｦーﾞｻL！<0D>　eB.i　!>>]BEBEg！	Thank you! That's\n{1A}[11][10][10] gold.\n{1A}Relax and warm up!	0x70D01F
+1	33	1	1b	g*B>!！　!>>*.IBE<0D>　cBG　外F　遊XjarL！	Good. It's warm, so\nwe can finally play outside.	0x75C632
+1	8	1	1a1c	(爛Nｳ　？ 	Want some?{1A}	0x768AE6
+1	18	1	1c	器屋?g<0D>　HrI用事*L？	Pottery shop.\n{1A}Need what?	0x771D60
+1	32	1	1b	6]B>！<0D>　見張iq6E#>MJ<0D>　]>　子供>@+！	It's gone. I was on watch.\nKids again, I'm worried.	0x7A00CA
+1	20	1	1a	xーｵ　ﾈﾞﾈﾞｵ<0D>　4^#I!…<0D>　	Brr.{1A}Shiver shiver.\n{1A}So cold...	0x7D7641
+1	28	1	1b	%来>L'<0D>　22N　ｱーﾜM村4<0D>　xー　寒B！	You came.\nThis is Tarla Village.\nUu, cold!	0x7D7790
+1	29	1	1b	!@6N<0D>　死K]F<0D>　!r>方M2GN　忘krg！	Achishiha\nuntil death\nI'll never forget you	0x7E1A49
+1	33	1	1d	ZrG！<0D>　NIB*h　##人?IBE<0D>　思BE>r8*h ー	Really! Thought you were good from\nthe start, --.	0x7E278E
+1	41	1	1b	<%<%！<0D>　ｻーﾜM実q　知BE]8*#？<0D>　<kq　46!1@b#]6f！	Yes, yes.\nDo you know the Dora fruit?\nLet me give it to you.	0x7E28E0
+1	35	1	1b	))！　IrG#%2G?<0D>　邪王ﾈーﾞM仕業J<0D>　@+#I#！	Oh!{1A}What a thing.\n{1A}This must be{1A}evil King Buul's work.	0x7E36EC
+1	44	1	1c	勇者様　?#7f%U*I!…<0D>　西M塔M化0者J<0D>　勝Ejr?l%*？	I wonder if the hero is okay...\nCan they beat the monster\nin the west tower?	0x7F09B1
+1	19	1	1d	化0物+]?#jIrE　恐#Iー	Monsters still here?\n{1A}How scary.	0x7F0BD0
+1	40	1	1b	貴重品?*hI…<0D>　g6　<11><10><10><10><10><10><10>ｦーﾞｻF<0D>　売BE!1g%！	It is precious...\nAll right, I will sell it\nfor [11][10][10][10][10][10][10] gold.	0x809512
+1	5	1	1d1b	%ibー！	Ryah	0x80A0C5
+1	19	1	1a	%'ーr　%'ーr！<0D>　2n#gー<0D>　	Waaah, waaah!\nI am scared!	0x80E7D2
+1	164	1	1b	#c#c　他言N#>6]:K<0D>　>?…<0D>　<0D>「%k6.E<0D>　涙+　出E]#i]8M7b…<0D>　<0D>「ﾕ貲ｵｺ族M方+<0D>　2M世J　生,E)hk>GN！<0D>　%%%…　%%…<0D>「H%*　H%*<0D>　2M上N　　<M)力F<0D>　再R　世J平和q！<0D>「H%*<0D>　昔Mg%J<0D>　私hq　)守i.?4#！	No, I won't say more.\nJust...\n\nI'm happy.\nTears come out...\n\nThe Monbit tribe is better.\nWhat is it like to live here?\nUuuu...uuu...\nPlease, or not,\nwith your help,\npeace in the world again.\nPlease,\nlike in the old days,\nplease protect us.	0x817495
+1	51	1	1b	I　Ir?#　!r>！<0D>　妙I耳6E…　村M者7bI#L！<0D>　出E)#,g　)#,B>h！	Wha, what are you!\nStrange ears... not from\nthis village!\nGet out! Get out now!	0x857DC7
+1	36	1	1b1b	女性J　気安.<0D>　声q*0I#FgL！<0D>　zｵｳ！　ｶーæ！！	Don't call out to women\nso casually, okay?\nEcchitoon.	0x857F41
+1	42	1	1c	c!　)kN}ﾗﾂｩー?！<0D>　]>　来E.k>M*#<0D>　外Mg%8N　H%*L？	Hi, I am Oyabashy. You\ncame again? How are\nthings outside?	0x86F4EE
+1	20	1	1a	%nnB！<0D>　!ー　RB.i6>…<0D>　	Whoa! Ah, you startled me...	0x86F596
+1	117	1	1b	F,]8！　町M曲NF,]8=！<0D>　今度　町W#h6>時JN<0D>　町J　音楽+　流kE]6f%！<0D>「ﾕ貲ｵｺM大神官様<0D>　＠Ｍ様M　勇気G力G<M愛q<0D>　讃'>　町M曲q作i]8=B！	I can do it! I can make\na song for the town.\nNext time you come,\nmusic will play there.\n{1E}Great Priest of Monbit,\nI will make a song\npraising @M's courage,\npower and love.	0x8893BD
+1	52	1	1d1b1b	n6h<0D>　邪帝 ーﾞq<0D>　%c]BE#>IrE…<0D>「%ー<0D>　ﾈﾞﾈﾞﾈﾞｵ<0D>　GBGrFaLー！！	We\nEvil Emperor Gheel\nI was so jealous...\nUgh\nBuru Buru Buru\nNot at all	0x88F83D
+1	47	1	1d	ﾂｽーﾞM町+<0D>　地中*h　姿q現6><%g！<0D>　]>　大陸a活気D.nLー	They say\nBanir town appeared from\nunderground.\nContinent's lively again.	0x88F951
+1	46	1	1b	))　＠ＭHM<0D>　3無念F　35#]6>I <0D>　我+]7I#JE　復活I4k！	Oh@Mdo\nI apologize for the inconvenience.\nRevive with my spell	0x8989D5
+1	30	1	1b	2h2h<0D>　H2M家M　ﾈｱ?？<0D>　逃1@b　#*rg！	Hey, whose pig is this?\nYou must not run off!	0x8A1593
+1	48	1	1b	村q荒8　邪悪M化0物q<0D>　^rIﾈｱJ　6@bB>r?;<0D>　83#?l！　zﾊæ！	Evil monsters ravaged\nthe village, all became pigs!\nAmazing, right, ahem!	0x8A1998
+1	9	1	1c	｡譯æ　ﾈﾄｵ？	Sniff{1A}Oink?	0x8A1BEA
+1	8	1	1d	ﾆ ー　ﾆー ー	Piggy{1A}Pig	0x8A1BF4
+1	28	1	1b	8#]:r0H<0D>　3'rif6EL<0D>　L'　!I> r！	Sorry, but please hold off.\nHey you, hmm?	0x8B9716
+1	47	2	1b1c	]!　<M*n##動物N…！？<0D>　ﾉﾉ　<%L！　ﾉﾉIML！<0D>　<kq　私J…！？	What about that cute animal...?\nPupu. Yes, Pupu.\nGive it to me...?	0x8DFDB5
+1	39	1	1a	混乱G恐怖M支配8j<0D>　邪悪M魔界G　化6]6f%=<0D>　	Let us make this an evil demon world ruled by chaos and fear.	0x95A618
+1	48	1	1c	見kO　48+J<0D>　2k]FM疲労N　隠:Kg%8<0D>　肩F　息6Gjg%FNI#*？	Looking at you, you cannot hide your fatigue. You seem to gasp for breath?	0x9D9AB6
+1	7	1	1a	'<14>ﾛ0mX　	E[14]Yokebe{1A}	0xA18278
+1	8	1	1b	炎q　T#>！	Breathed{1A}fire[1B]	0xA1ADC1
+1	100	1	1b	大神官＠Ｍ様<0D>　H%*　!I>様M知恵G勇気<0D>　<6E　ｻﾜｦ覡力qaBE<0D>「王女＠Ｑ様q守i<0D>　必9c　邪帝 ーﾞM野望q<0D>　打@破BE.?4#！	High Priest @M, please\nlend your wisdom and\ncourage, and the power\nof the dragon.\n{1E}Protect Princess @Q\nand defeat the\nambition of Gheel.	0xA2A922
+1	219	2	1b1b	邪王ﾟｵｲa　#I.Ii<0D>　人々Ja　明日WM希望G活力+<0D>　n#E.j2GF6f%！<0D>「!i+G%　35#]6>！<0D>　私N　4B<.村W戻i<0D>　皆q安心4:jCaiF8！<0D>「一足先J行*:E　#>?,]8+<0D>　}ﾂ潼村W来hk>時JN<0D>　;Q　私M家J寄BE.?4#！<0D>「ﾟｵｲ+　#I.IB>GN#'<0D>　邪悪M者N　]?%lC#E#]8<0D>　＠ＭHMa　)気qC0E！！	Evil king Redda is gone too.\nPeople have hope and vitality for tomorrow.\nSurely it will come.\nThank you very much.\nI returned to the village at once\nto reassure everyone.\nI'll go a step further.\nWhen you come to Obaro village,\nplease come to my house.\nEven though Redda is gone,\nthe evil one still prowls.\n@M, everyone, please be careful.	0xA4981A
+1	30	1	1a	賢#者F!kO<0D>　無駄I努力N　:KaMg！<0D>　	A wise person does not\nmake futile efforts.	0xB12807
+1	93	1	1a	足q　8Xh6@]BEg<0D>　落B2B@]%g<0D>　<0D>「I　頼_g<0D>　手q　*6E.kg<0D>　助0E.kg！　I！　I！<0D>「N　早.　早.<0D>　助0E.k…手　手+…<0D>　	Don't let your feet slip.\nI'm going to fall\n\nI beg you\nGive me your hand.\nPlease help me\nquickly, quickly\nPlease help me...I need help...	0xB1BA7D
+1	37	1	1d1c	FWWWー'B<0D>　2M城M　ﾅ譴様+<0D>　 ーﾞM手下?BE&ー？	Heh heh heh! So Bing of this\ncastle is Gheel's minion?	0xB28800
+1	11	1	1b	恵+＠<12>JIB>！	Grace became @[12][1B]	0xB3CD70
+1	9	1	1a	<19><10>&ﾐ？<10><16>ﾐ　	[19][10]Ma?[10][16]ma{1A}	0xBFAA84
+1	39	1	1b	ﾅ譴N　<M瞳*h<0D>赤#光q放CG<0D>＠<10>>@M目q　射K#>！	Bing shot red light\nfrom its eyes,\npiercing @[10]'s group.	0xC25DDF
+1	39	1	1b	ﾅ譴N　<M瞳*h<0D>赤#光q放CG<0D>＠<10>>@M目q　射K#>！	Bing{1A}shot red light from\\nthose eyes{1A}and\\npierced @[10]'s.	0xC2607F
+1	16	1	1b	<k　情07bB<0D>　ｹｱｫ}！	That's so sad.\nDetaso.	0xC39812
+1	23	1	1a	君a　進化M･｣　欲6#*a(<0D>　<0D>　	You want evolution moss\ntoo, moe?	0xC398DE
+1	47	1	1d1b	<%*#　<rIh##0Hﾕ{<0D>　[.+　6bXkjMNﾕ{<0D>　;ーB>#　I#6f?ﾕ{ー！	I see, fine then, moe.\nThat I can talk, moe,\nis a total secret, moe!	0xC39945
+1	45	1	1b	ｻﾜｦ誨　<2]F育E<0D>　操j力N　並^FNI#<0D>　敵I+h　>#6>aMg！	Raise dragon that far, control it.\nNo ordinary skill. Impressive!	0xC624BF
+1	27	1	1b	TTTT…<0D>　4!！<0D>　'rif:9　取j+g#！	Hehehehe...\nCome on\nDon't hesitate to take it.	0xC625D6
+1	45	1	1b	[.>@　足元J#jr?;<0D>　虫ﾔ~ｿ+!jIh　<2F<0D>　g.見E　).kg(！	We're at your feet.\nIf you've a bug magnifier,\nlook closely there.	0xC704C5
+1	31	1	1b	＠<11>N　復活6>！<0D>＠<11>M体J<0D>力+　^I-B>！	@[11] revived[1B]\nPower surged through\n@[11]'s body	0xD14F48
+1	33	1	1b	＠ＱM傷+　#'>！<0D>＠ＱM体J<0D>力+　^I-B>！	@Q healed.[1B]\n@Q's body\n{1A}surged with power.	0xD40300
+1	55	1	1b	仲間q愛6　信7合%2G?！<0D>　aEj勇気G知恵　<6E<0D>　聖竜M力q　駆使:g！	Love and trust your\nfriends. Use your\ncourage, wisdom, and\nthe holy dragon's power.	0xD4060E
+1	46	1	1b	<%*！　IhO心6E<0D>　気力G体力q　充実4:E<0D>　 ーﾞJ　挑_2G?！	I see. Steel yourself,\nbuild spirit and strength,\nand face Gheel.	0xD40919
+1	16	1	1b	FN　確*J　!9*i]6>！	Well, we stored it safely.	0xD704B5
+1	23	1	1b	)客4r　<rIJ<0D>　)金+!i]:rg！	Customer, you lack that\nmuch\nmoney.	0xD70531
+1	71	1	1a	残念?B>L　)客4r！<0D>　N9k>　ﾟーｫ券N<0D>　#>?#G,]6f%！<0D>「]>　遊R>.IB>h<0D>　;Q　来E.?4#I！<0D>　	That's unfortunate, customer.\nThe lost race ticket\nLet's have it\nIf you want to play again\nPlease come	0xDD5CAB
+1	42	1	1b	GBEa　悲6.E<0D>　涙I6FN　語kI#Mgr<0D>　%B%%%…　｡ｩﾚæ！	So very sad,\nI can't speak of it without tears.\nBoohoo... sob!	0xDD5ECF
+1	63	1	1b	私N　;B>#J<0D>　次N　第<11>･ーｫ+<0D>　<11>等?G　思%n！<0D>「I;BE…<0D>　cBPi<0D>　女M勘BE　cCg！	I'm sure\nNext is course 11.\nI think it's [11] etc.\nWhy...\nAs expected\nA woman's intuition	0xDD5F8F
+1	44	1	1b	4!！　)聞,.?4#！<0D>　世界中J　鳴iQR.<0D>　平和M鐘M音qB！	Now, listen!\nHear the sound of the\nbell of peace ringing worldwide!	0xE045F2

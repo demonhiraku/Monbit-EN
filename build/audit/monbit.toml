@@ -1,0 +1,99 @@
+# Monbit config for build/audit — PROJECT ADDRESSES ONLY.
+# Library code (load.py / classify.py / cli.py) must never contain a Monbit
+# address; a second title is a new config file, not a code change.
+
+[project]
+name = "monbit"
+root = "."
+sector_size = 2352
+user_offset = 16
+user_size = 2048
+built_image = "build/t2_en_disc.bin"
+pristine_image = "Games/Seiryuu Densetsu - Monbit (Japan) (Rev 4) (Track 2).bin"
+
+# ---- regions: bytes the CPU can actually see, placed at their CPU address ----
+
+[regions.cdram_program]
+# The resident program copy: CDRAM offset 0 .. $7FFF appears at CPU $4000-$BFFF
+# (MPR2=$80 at $4000, MPR3=$81 at $6000, MPR4=$82 at $8000, MPR5=$83 at $A000).
+# On disc it is contiguous user data starting at user-flat 0x83000 (= LBA 262,
+# cross-checked against build/mem_render/CDRAM_s25.bin and the pce notes'
+# "ud offset = logical + 0x7F000").
+kind = "disc"
+disc_user_base = 0x83000
+size = 0x8000
+cpu_base = 0x4000
+
+[regions.renderer_bank68]
+# Bank $68 ($C000-$DFFF) — the renderer installed at boot: font $C000, widths
+# $C600, dispatcher $CD00, DTE expander $C710, DTE table $DE00 (192 B).
+kind = "file"
+path = "build/bank68_install.bin"
+cpu_base = 0xC000
+bank = 0x68
+
+# ---- classification ----
+
+[classify]
+# Declared code ranges below are ALSO linearly decoded (`origin = "declared"`).
+# Reachability alone cannot reach them: this engine dispatches to most routines
+# through RAM vectors (BIOS SETVEC / jmp ($2023)), which is invisible statically.
+# A declared range must decode cleanly (0 undecodable bytes, 0 conflicts) or the
+# gate fails — that is what keeps this from being a blind sweep.
+declare = true
+# A block-move source of at most this many bytes is a copied literal (data);
+# a larger one is code relocation (`tai $4091,$2620,$15E0`), not a table.
+data_ref_max = 64
+
+# Entry points: the boot prologue plus the drawer/pump entries the project has
+# already proven by measurement (address card, build/notes/engine.md).
+entries = [
+  "$4000",   # boot prologue (csh / cld / ldx #$FF / txs / jsr $4029)
+  "$5DFE",   # caller of the pad decoder ($455A)
+  "$7598",   # pump advance path
+  "$76FE",   # generic two-byte string drawer
+  "$75DF",   # name/variable marker handler
+  "$C000",   # renderer font block (bank $68)
+  "$CD00",   # renderer dispatcher
+  "$C710",   # DTE expander
+  # Dispatcher targets whose CALL SITE is still pre-install in the image
+  # ($771C = `jsr $FF8A`, $7747 = `jmp $FF6A`, $78AA = `jsr $E060`,
+  #  $7915 = `jsr $FF0A`); the boot installer rewrites them to `jsr $7919`,
+  # so the table follow below covers $7444->$C960 but not these. Kept as
+  # documented entries until the audit can apply install.asm in memory.
+  "$C750",   # glyph shift
+  "$C7B0",   # advance
+  "$C7C2",   # advance2 (drawer)
+  "$C800",   # glyph fetch ($82 $4F..$58 -> $30..$39)
+  "$C950",   # name-marker stride
+  "$C960",   # per-cell advance stride (T2)
+]
+
+# A1 golden ranges: known code, asserted >= 99.5 % classified.
+code_ranges = [
+  "$4000-$46FF",   # boot + pad decoder
+  "$6700-$6FFF",   # field / movement / menu walk + the menu draw block
+                   # ($6BEB draw-one-entry, $6C1D cooked dispatch, $6DCE drawer,
+                   #  $6F6D window interior — all named in build/tr/r1_item_menu.md,
+                   #  menu_capture_protocol.md; extended from $6BFF because the
+                   #  routines the hang and R1 live in cross that boundary)
+  "$7400-$77FF",   # text pump + drawers + marker handler
+  "$8E00-$8EFF",   # card/RAM helper block
+]
+
+# A2 negatives: must contain ZERO code bytes.
+[[classify.negatives]]
+name = "dte_table_bank68"
+addr = "$DE00"
+size = 192
+
+# The bank-$68 dispatcher: BFS follows it per call site (no hand-listed targets).
+#   $7919  jsr trampoline: pha / tma #$40 / lda #$68 / tam #$40 / jmp $CD00
+#   $CD00  tsx / lda $2101,x  -> PCL of the pushed return address (= site+2)
+#   $CD1E  tgtTbl, word per index i = (site+2) & $0F, value = target-1 (RTS adds 1)
+# Must stay LAST in this table: a new [table] header would capture the keys below it.
+[classify.dispatch]
+trampoline = "$7919"
+table = "$CD1E"
+stride = 2
+bias = 1

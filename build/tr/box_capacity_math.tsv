@@ -1,0 +1,36 @@
+# Monbit message-box capacity math
+# width px = candidate text wrap; mix advance = px/char from build/vwf/fontwidth.bin
+# effective = min(raw, 30) because the drawer hard-wraps a line at 30 glyphs (s26_wrap_class.md)
+# chars/box = effective x 5 lines (slot 6 = 邪帝ギール band, engine limit 5)
+# words/box uses corpus mean word length 4.292
+box_width_px	mix	advance_px_per_char	chars_per_line_raw	chars_per_line_effective	lines	chars_per_box	words_per_box
+192	worst_9px	9.0000	21	21	5	105	24.5
+192	A_8px	8.0000	24	24	5	120	28.0
+192	realistic_corpus	6.7592	28	28	5	140	32.6
+192	space_heavy	6.0129	31	30	5	150	34.9
+216	worst_9px	9.0000	24	24	5	120	28.0
+216	A_8px	8.0000	27	27	5	135	31.5
+216	realistic_corpus	6.7592	31	30	5	150	34.9
+216	space_heavy	6.0129	35	30	5	150	34.9
+240	worst_9px	9.0000	26	26	5	130	30.3
+240	A_8px	8.0000	30	30	5	150	34.9
+240	realistic_corpus	6.7592	35	30	5	150	34.9
+240	space_heavy	6.0129	39	30	5	150	34.9
+256	worst_9px	9.0000	28	28	5	140	32.6
+256	A_8px	8.0000	32	30	5	150	34.9
+256	realistic_corpus	6.7592	37	30	5	150	34.9
+256	space_heavy	6.0129	42	30	5	150	34.9
+#
+# storage / DTE section (separate from pixel math)
+# dte_dict_rec96.bin = 96 codes x 2 ASCII bytes; all 96 entries are exactly 2 printable chars => max density 2.0 chars/byte
+# corpus mixed density (printable chars / src_bytes) = 1.1811
+# box 192x5 realistic needs 140 chars => 70 B at 2.0, 119 B at 1.1811
+# corpus: 17209 rows, 521719 chars, 441707 src_bytes, median src_bytes 18, p90 48, p99 149, max 396
+# rows with src_bytes >= 70: 605; >=119: 237; >=140: 186
+# slot 396 B -> 792 chars at 2.0, 468 at 1.1811 (up to ~5.7 boxes at 140)
+# rows storage-bound (src_bytes*1.1811 < pages*5*28): 17203 of 17209
+#
+# corpus structure
+# 17209 rows; 33413 lines per page-split; max lines per page = 5; max pages per message = 8; pages over 5 = 0
+# line-length percentiles (message rows only): p95 26 chars / 176 px, p99 29 chars / 190 px, max 37 chars / 255 px
+# 149 raw lines exceed 192 px, but they are all {1A}-indent name-entry strings, not message boxes

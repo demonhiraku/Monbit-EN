@@ -1,0 +1,1385 @@
+# offset	target	ja	current_english	max_chars	missing
+0X12B547	18	＠·10·は＠·11·の魔法を\n使った{1B}	@[10] used the\nmagic of @[11].[1B]	29	keep every word: the
+0X12B592	11	＠·12·の毒が消えた{1B}	@[12]'s poison\nis cured.[1B]	17	keep every word: cured., is
+0X12B5B3	14		Masuura's spell\nwore off.[1B]	21	keep every word: off.
+0X12EB83	37		Blue light burst\nfrom Shea's mark\nand wrapped @D.[1B]	49	keep every word: Blue, burst, light
+0X12EBA9	114		Now Sea's seal makes\n@D evolve into\na Sea Dragon.[1B]\n@D grew webbed feet.[1B]\nIt can carry @M and\nothers swimming.[1B]\n@D healed; strength\nsurge through @D.	151	keep every word: Now, and
+0X135A00	19		Maguda took a\ncombat stance{1A}[1B]	32	keep every word: a
+0X135A42	21		Great Boar took\na battle stance.[1B]	32	keep every word: a
+0X135E6D	37	スパイの男は\nふいをくらい\nふかでを{1A}おった{1B}\n村人Ｂの攻撃{1B}	The spy is\ncaught off guard\nand takes a deep wound\nVillager B attacks	49	keep every word: The, a, guard, is, wound
+0X1367AE	19		Onada took a\ncombat stance{1A}[1B]	31	keep every word: a
+0X15A141	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X15A164	12		@[10] attack miss[1B]	19	keep every word: miss
+0X15A230	20		@M was defeated in battle[1B]	25	keep every word: was
+0X15A506	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X15A691	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X15A6E7	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X15A706	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X15A76B	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X15A7CB	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X15A82F	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X15A859	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X15A900	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X15A923	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X15A931	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X15A963	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X15A99E	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X162C2B	34	グッ{1A}ググ{1A}ググ\n荷車は{1A}うごかない{1B}\n力が{1A}たりないようだ{1B}	Guh gug gug\n{1A}Cart won't move.[1B]\nNot enough strength.	54	keep every word: Guh, gug
+0X16CD46	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X16CD69	12		@[10] attack miss[1B]	19	keep every word: miss
+0X16CE35	20		@M was defeated in battle[1B]	25	keep every word: was
+0X16CFDB	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X16D166	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X16D1BC	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X16D1DB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X16D370	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X16D3D0	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X16D434	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X16D45E	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X16D505	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X16D528	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X16D536	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X16D568	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X16D5A3	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X17E474	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X17E497	12		@[10] attack miss[1B]	19	keep every word: miss
+0X17E563	20		@M was defeated in battle[1B]	25	keep every word: was
+0X17E839	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X17E9C4	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X17EA1A	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X17EA39	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X17EA9E	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X17EAFE	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X17EB62	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X17EB8C	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X17EC33	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X17EC56	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X17EC64	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X17EC96	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X17ECD1	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X18E8DE	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X18E901	12		@[10] attack miss[1B]	19	keep every word: miss
+0X18E9CD	20		@M was defeated in battle[1B]	25	keep every word: was
+0X18EB73	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X18ECFE	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X18ED54	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X18ED73	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X18EDD8	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X18EE38	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X18EE9C	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X18EEC6	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X18EF6D	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X18EF90	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X18EF9E	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X18EFD0	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X18F00B	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X1A407F	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X1A40A2	12		@[10] attack miss[1B]	19	keep every word: miss
+0X1A416E	20		@M was defeated in battle[1B]	25	keep every word: was
+0X1A4314	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X1A45CF	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X1A4625	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X1A4644	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X1A46A9	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X1A4709	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X1A476D	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X1A4797	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X1A483E	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X1A4861	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X1A486F	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X1A48A1	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X1A48DC	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X1AB869	41		@Q prayed for calm seas\nand cast the horn of\nthe Sea God.[1B]	57	keep every word: the
+0X1B25D0	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X1B25F3	12		@[10] attack miss[1B]	19	keep every word: miss
+0X1B26BF	20		@M was defeated in battle[1B]	25	keep every word: was
+0X1B2865	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X1B2B20	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X1B2B76	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X1B2B95	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X1B2BFA	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X1B2C5A	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X1B2CBE	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X1B2CE8	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X1B2D8F	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X1B2DB2	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X1B2DC0	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X1B2DF2	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X1B2E2D	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X1C835B	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X1C837E	12		@[10] attack miss[1B]	19	keep every word: miss
+0X1C844A	20		@M was defeated in battle[1B]	25	keep every word: was
+0X1C85F0	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X1C88AB	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X1C8901	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X1C8920	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X1C8985	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X1C89E5	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X1C8A49	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X1C8A73	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X1C8B1A	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X1C8B3D	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X1C8B4B	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X1C8B7D	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X1C8BB8	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X1DB53B	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X1DB55E	12		@[10] attack miss[1B]	19	keep every word: miss
+0X1DB75A	20		@M was defeated in battle[1B]	25	keep every word: was
+0X1DB900	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X1DBA8B	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X1DBAE1	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X1DBB00	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X1DBB65	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X1DBBC5	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X1DBC29	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X1DBC53	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X1DBCFA	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X1DBD1D	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X1DBD2B	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X1DBD5D	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X1DBD98	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X1ED1F1	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X1ED214	12		@[10] attack miss[1B]	19	keep every word: miss
+0X1ED5B6	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X1ED741	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X1ED797	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X1ED7B6	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X1ED81B	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X1ED87B	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X1ED8DF	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X1ED909	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X1ED9B0	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X1ED9D3	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X1ED9E1	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X1EDA13	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X1EDA4E	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X1FC06C	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X1FC08F	12		@[10] attack miss[1B]	19	keep every word: miss
+0X1FC15B	20		@M was defeated in battle[1B]	25	keep every word: was
+0X1FC431	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X1FC5BC	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X1FC612	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X1FC631	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X1FC696	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X1FC6F6	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X1FC75A	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X1FC784	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X1FC82B	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X1FC84E	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X1FC85C	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X1FC88E	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X1FC8C9	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X20E1EC	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X20E20F	12		@[10] attack miss[1B]	19	keep every word: miss
+0X20E2DB	20		@M was defeated in battle[1B]	25	keep every word: was
+0X20E481	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X20E60C	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X20E662	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X20E681	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X20E6E6	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X20E746	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X20E7AA	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X20E904	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X20E9AB	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X20E9CE	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X20E9DC	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X20EA0E	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X20EA49	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X223F29	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X223F4C	12		@[10] attack miss[1B]	19	keep every word: miss
+0X224018	20		@M was defeated in battle[1B]	25	keep every word: was
+0X2241BE	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X224349	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X22439F	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X2243BE	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X224423	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X224483	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X224641	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X2246E8	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X22470B	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X224719	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X22474B	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X224786	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X23156D	59	世界を{1A}ひどい目にあわしてるのは\n{1A}邪帝ギールと{1A}·15·人の邪王なんだ\n{1A}うーん…{1A}恐しい奴らだぜ{1B}	The world's suffering comes\nfrom Evil Emperor Gheel and\n[15] evil kings.\nHmm...terrifying foes!	83	keep every word: The, and
+0X231C2D	57		The chest held an egg and\nfather's letter.\n{1A}\n@M got\nthe egg and\nfather's letter.[1B]	84	keep every word: The, an, the
+0X2372E8	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X23730B	12		@[10] attack miss[1B]	19	keep every word: miss
+0X2373D7	20		@M was defeated in battle[1B]	25	keep every word: was
+0X2376AD	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X237838	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X23788E	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X2378AD	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X237912	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X237972	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X2379D6	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X237A00	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X237AA7	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X237ACA	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X237AD8	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X237B0A	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X237B45	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X26851C	32	お兄ちゃん{1A}強そうだね{1B}\n{1A}ぼくも{1A}強い人になりたいな{1B}	Big brother, you look strong!\nI want to be strong too.	46	keep every word: I, too.
+0X26929A	59	主人は{1A}この村の{1A}兵士です\n{1A}外のようすを見に{1A}出かけましたが\n{1A}無事帰ってくるか{1A}心配です	My husband is a soldier of this village.\nHe went to see outside,\nbut I worry if he will return safe.	86	keep every word: He, a, is, of, return
+0X2692D7	32	や{1B}{1A}あなたのその長い耳{1B}\n{1A}うーん…\n{1A}思い出します	Oh! Those long ears!\nHmm...it brings back memories.	43	keep every word: Oh
+0X27579A	97	光が戻った{1A}今ならば\n{1A}石男の欲している{1A}進化のコケを\n{1A}さがし出せるかも{1A}しれません{1B}\n{1E}どこかに{1A}きっと\n{1A}光にあたると{1A}輝きだす\n{1A}そんな岩場が{1A}あるはずですよ{1B}	Now that light has returned\nThe moss of evolution the stone man wants\nI might find it\nSomewhere for sure\nIt shines in light\nThere must be a rocky place like that.	150	keep every word: Now, The, a, in, light, place
+0X2822C2	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X282755	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X28E5B3	48	わーん{1B}{1A}こわかったよー{1B}\n{1A}コマ要塞に邪王がいて\n{1A}にらんでる夢を{1A}見たんだよー{1B}	Waaah! I had a scary dream! A\nwicked king in Koma Fortress was\nglaring at me!	69	keep every word: A, a, was
+0X2A0FD7	39	ぼく{1A}見たんだ\n{1A}石像をもった化け物が\n{1A}東の洞くつへ行くのを	I saw it! A monster with a stone\nstatue heading to the eastern cave.	59	keep every word: A, a, the
+0X2A109F	24	ねっ{1B}ねっ{1B}ねっ{1B}\n{1A}私って{1A}きれいでしょっ{1B}	Hey! Hey! Hey! Aren't I beautiful!	26	keep every word: Aren't, I
+0X2A1207	35	それじゃ\n{1A}ドラゴンを連れてた{1A}お兄ちゃんと\n{1A}お友達なのね{1B}	That's it.\nWith my brother who brought a dragon\nYou're my friend.	54	keep every word: That's, You're, a
+0X2AC368	95	世界は{1A}邪帝ギールのために\n{1A}めちゃくちゃだし\n{1A}まっ暗けには{1A}なるし…\n{1E}どうしたら{1A}いいんだ\n{1A}俺たちには{1A}情けないことに\n{1A}石像を取り返す{1A}勇気も力もない	Evil Emperor Gheel wrecked the world.\nIt's gone pitch black...\nWhat can we do?\nShamefully, we lack the courage\nand strength to take back the statue.	139	keep every word: It's, the
+0X2AE60E	61	世界の国々には{1A}皆ひとつづつ\n{1A}その国の平和を守る{1A}神の石像が\n{1A}ほこらに{1A}安置されているんだ	In every country of the world,\none god's stone statue guarding that country's peace\nis enshrined in a shrine.	90	keep every word: a, is, of, the, world
+0X2BE7A5	9	ンモ{1A}ンモモェー{1B}	Mmo... mmomoeh!	10	keep every word: mmomoeh
+0X2D17B2	21	しーっ{1B}\n{1A}釣りのじゃまを{1A}せんでくれ{1B}	Shh!\nDon't disturb my fishing!	28	keep every word: fishing, my
+0X2E2CCC	49	よお{1B}{1A}おまえさんかい\n{1A}そ{1A}そいつは{1A}進化のコケだね？\n{1A}ありがたい{1B}早く使ってくれよ{1B}	Yo! Is it you?\nTh-that's evolution moss, right?\nThankful! Hurry and use it!	68	keep every word: Is, Th-that's
+0X2E2CFF	43	よお{1B}{1A}おら、石男つうもんだ{1B}\n{1A}石ころだからって{1A}バォにしちゃ\n{1A}なんねえぞ{1B}	Yo! I'm Ishiotoko.\nJust because I'm a stone,\ndon't treat me like Baobab!	57	keep every word: Baobab, Just, a
+0X3315FC	31		@M discarded @[11]\nand got the dragon egg[1B]	41	keep every word: the
+0X33185A	20	エッグマンだ{1B}\n＠Ｍは{1A}襲われた{1B}	Eggman [1B]\n@M {1A} was attacked	28	keep every word: was
+0X33187F	20	エッグマンだ{1B}\n＠Ｍは{1A}襲われた{1B}	Eggman [1B]\n@M {1A} was attacked	28	keep every word: was
+0X3318A4	20	エッグマンだ{1B}\n＠Ｍは{1A}襲われた{1B}	Eggman [1B]\n@M {1A} was attacked	28	keep every word: was
+0X3318C9	20	エッグマンだ{1B}\n＠Ｍは{1A}襲われた{1B}	Eggman [1B]\n@M {1A} was attacked	28	keep every word: was
+0X3318EE	20	エッグマンだ{1B}\n＠Ｍは{1A}襲われた{1B}	Eggman [1B]\n@M {1A} was attacked	28	keep every word: was
+0X331913	20	エッグマンだ{1B}\n＠Ｍは{1A}襲われた{1B}	Eggman [1B]\n@M {1A} was attacked	28	keep every word: was
+0X331938	20	エッグマンだ{1B}\n＠Ｍは{1A}襲われた{1B}	Eggman [1B]\n@M {1A} was attacked	28	keep every word: was
+0X33195D	20	エッグマンだ{1B}\n＠Ｍは{1A}襲われた{1B}	Eggman [1B]\n@M {1A} was attacked	28	keep every word: was
+0X332A32	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X332A55	12		@[10] attack miss[1B]	19	keep every word: miss
+0X332B21	20		@M was defeated in battle[1B]	25	keep every word: was
+0X332DF7	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X332F82	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X332FD8	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X332FF7	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X33305C	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X3330BC	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X333120	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X33314A	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X3331F1	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X333214	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X333222	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X333254	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X33328F	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X34664F	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X346672	12		@[10] attack miss[1B]	19	keep every word: miss
+0X34673E	20		@M was defeated in battle[1B]	25	keep every word: was
+0X3468E4	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X346A6F	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X346AC5	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X346AE4	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X346B49	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X346BA9	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X346C0D	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X346C37	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X346CDE	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X346D01	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X346D0F	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X346D41	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X346D7C	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X35BDCA	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X35BDED	12		@[10] attack miss[1B]	19	keep every word: miss
+0X35BEB9	20		@M was defeated in battle[1B]	25	keep every word: was
+0X35C05F	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X35C31A	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X35C370	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X35C38F	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X35C3F4	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X35C454	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X35C4B8	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X35C4E2	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X35C589	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X35C5AC	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X35C5BA	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X35C5EC	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X35C627	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X37ED1E	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X39154E	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X3C6E6F	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X3C775B	52	北にある遺跡では{1A}その昔\n{1A}モンビット族が{1A}人々のために\n{1A}お薬を{1A}つくってたんですって	In the ruins to the north, long ago,\nthe Monbit tribe made medicine\nfor the people, they say.	79	keep every word: the
+0X3C7BAD	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X3D236B	56	邪王レッダを{1A}倒したあの方も\n{1A}あなたのように{1A}耳が長かったわ\n{1A}伝説の{1A}モンビット族のように	The one who beat Evil King Redda\nalso had long ears like you,\nlike the legendary Monbit tribe.	85	keep every word: Redda, The, the
+0X3E50F1	37	ひでえ{1B}{1A}ひどすぎる{1B}\n{1A}奴がいる限り\n{1A}この村にゃ平和はこねぅ	Terrible! Too terrible!\nAs long as he's around,\nthis village will have no peace.	57	keep every word: around, as, have, he's, no
+0X3E51D1	40	えれえこったい\n{1A}せっかく橋をかけても\n{1A}化け物が来て{1A}壊しちまうんだ	It's awful.\nWe build a bridge,\nbut monsters come\nand break it.	56	keep every word: It's, a
+0X3ED570	29	では＠·10·ゴールド\n{1A}いただきます\n{1A}ごゆっくり{1A}どうぞ{1B}	Then that will be\n@[10] gold.\nPlease relax and enjoy.	45	keep every word: gold.
+0X3EDA6B	33	この村に{1A}橋がかかったのは\n{1A}＠Ｍさん達のおかげですわ{1B}	The bridge to this village\nis thanks to @M and friends!	45	keep every word: The, and, friends, is
+0X3EE51E	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X3EFDAE	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X3EFDD1	12		@[10] attack miss[1B]	19	keep every word: miss
+0X3EFE9D	20		@M was defeated in battle[1B]	25	keep every word: was
+0X3F0043	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X3F01CE	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X3F0224	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X3F0243	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X3F02A8	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X3F0308	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X3F036C	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X3F0396	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X3F056D	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X3F0590	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X3F059E	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X3F05D0	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X3F060B	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X4207A8	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X4207CB	12		@[10] attack miss[1B]	19	keep every word: miss
+0X4209C7	20		@M was defeated in battle[1B]	25	keep every word: was
+0X420B6D	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X420CF8	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X420D4E	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X420D6D	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X420DD2	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X420E32	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X420E96	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X420EC0	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X420F67	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X420F8A	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X420F98	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X420FCA	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X421005	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X4355F1	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X435614	12		@[10] attack miss[1B]	19	keep every word: miss
+0X4356E0	20		@M was defeated in battle[1B]	25	keep every word: was
+0X435886	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X435A11	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X435A67	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X435A86	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X435AEB	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X435B4B	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X435BAF	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X435D09	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X435DB0	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X435DD3	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X435DE1	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X435E13	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X435E4E	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X44815B	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X44817E	12		@[10] attack miss[1B]	19	keep every word: miss
+0X44837A	20		@M was defeated in battle[1B]	25	keep every word: was
+0X448520	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X4486AB	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X448701	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X448720	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X448785	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X4487E5	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X448849	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X448873	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X44891A	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X44893D	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X44894B	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X44897D	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X4489B8	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X45B292	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X45B2B5	12		@[10] attack miss[1B]	19	keep every word: miss
+0X45B381	20		@M was defeated in battle[1B]	25	keep every word: was
+0X45B527	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X45B6B2	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X45B708	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X45B727	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X45B78C	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X45B7EC	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X45B850	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X45B87A	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X45B921	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X45B944	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X45B952	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X45B984	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X45B9BF	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X4690F2	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X469115	12		@[10] attack miss[1B]	19	keep every word: miss
+0X4691E1	20		@M was defeated in battle[1B]	25	keep every word: was
+0X469387	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X469512	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X469568	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X469587	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X4695EC	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X46964C	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X46980A	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X4698B1	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X4698D4	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X4698E2	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X469914	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X46994F	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X4B336D	41	その{1A}磁力の石ってな便利ですなあ\n{1A}·15··10··10·ゴールドでゆずっては…？\n{1A}	That magnetic stone is\nhandy. How about I let it\ngo for [15][10][10] gold...?	69	keep every word: is
+0X4DCC13	34	ははは{1A}ひやかして{1A}ごめんよ\n{1A}·11··10··10·ゴールドだけど{1A}つけるか？\n{1A}	Haha, sorry for teasing.\nIt's [11][10][10] gold,\nwant me to add it?	57	keep every word: It's, it
+0X4DD970	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X4E5F6B	52	そのオーラが{1A}影の力を集め\n{1A}輝きを増した時{1A}いつでも\n{1A}影の戦士を{1A}呼びだせます{1B}	When that aura gathers shadow power\nand shines brighter, you can\nsummon a shadow warrior anytime.	76	keep every word: a, gathers, warrior, you
+0X4EA706	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X4EA729	12		@[10] attack miss[1B]	19	keep every word: miss
+0X4EA7F5	20		@M was defeated in battle[1B]	25	keep every word: was
+0X4EA99B	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X4EAC56	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X4EACAC	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X4EACCB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X4EAD30	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X4EAD90	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X4EADF4	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X4EAE1E	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X4EAEC5	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X4EAEE8	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X4EAEF6	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X4EAF28	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X4EAF63	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X4F85C1	32	旅の少年が\n＠Ｍと＠Ｄの\n仲間に{1A}加わった{1B}	A traveling boy joined\n@M and @D's party[1B]	41	keep every word: A
+0X4FEA30	50	はあ？{1A}おお{1A}あんたあ{1B}\n{1A}肩もんでもろうたこと{1A}忘れんよ\n{1A}待っとったんじゃあ{1A}礼せんとな	Huh? Oh, it's you! I won't forget\nyou rubbed my shoulders.\nI've waited, so let me thank you.	68	keep every word: Oh, it's, so, you, you.
+0X4FEAE7	52	はあ？{1A}おや{1A}あんたかい{1B}\n{1A}汚れたつぼは{1A}売れたかいのお？\n{1A}親切は{1A}一生忘れんからの{1B}	Huh? Oh my god\nDid you sell the dirty pot?\nI'll never forget your kindness.	70	keep every word: Oh
+0X4FECA9	50	はあ？{1A}おや{1A}あんたかい\n{1A}肩もんでもろうて{1A}うれしかったよ\n{1A}忘れんで{1A}必ず礼はするでの{1B}	Huh? Oh my god\nGlad I got my shoulder hurt.\nDon't forget to thank me.	66	keep every word: Oh
+0X4FF42F	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X50A7D7	53	そう思い{1A}うばの止めるのも聞かず\n{1A}一日でも早く会わなければと\n{1A}私も{1A}旅に出たのです	Thinking so, ignoring my nurse's\nwarnings, I set out too, to meet\nhim a day sooner.	75	keep every word: a, so
+0X51D074	57	そうだよね{1B}{1A}ぼくたち子どもが\n{1A}がんばって{1A}もっともっと住みよい\n{1A}美しく平和な世界を{1A}つくるんだ	That's right! We children will do\nour best to build a much better,\nmore beautiful and peaceful world.	83	keep every word: That's, a, do, much, will
+0X51D11B	48	うわーん{1A}うわーん{1B}\n{1A}みんな{1A}みんな{1A}影にされたよー{1B}\n{1A}ブラガールに{1A}影にされちゃったー	Waaah! Waaah! Everyone, everyone was turned into shadows! Bragirl turned them into shadows.	64	keep every word: Everyone, Waah, was
+0X5267C3	95	びっくりしちゃった{1B}\n{1A}岩みたいな人に{1A}アルマの村への\n{1A}道を{1A}聞かれちゃったの\n{1E}海底温泉に{1A}行きたいんですって\n{1A}ちょっと{1A}こわかったけど\n{1A}やさしそうな人だったわ	I was startled. A man like a rock asked me the way to Alma village.\nHe said he wants to go to the undersea hot spring. A bit scary, but he seemed kind.	139	keep every word: was
+0X5268F2	50	なんだってなあ…{1A}ドラゴンてのは\n{1A}育つと{1A}主人をのせて海も渡るとか\n{1A}てえしたもんよな	I hear dragons, once grown, carry their master and cross the sea. That's something.	74	keep every word: That's, the
+0X526ABF	43	ほこらから出て\n{1A}ずうっと東へ行った{1A}海辺に\n{1A}アルマの村が{1A}あるそうよ{1B}	Go out of the shrine and far east to the seaside. Alma village is there, they say.	68	keep every word: and, far, is, the
+0X526C97	53	おそろしや{1A}おそろしや…\n{1A}ブラガールの呪いを{1A}破れるのは\n{1A}昔聞いた{1A}アゼスさまの力だけじゃ	How dreadful, how dreadful... Only Lord Azes's power, which I heard of long ago, can break Bragirl's curse.	74	keep every word: Lord, ago, dreadful..., long, of
+0X526D03	47	きっと{1A}セイドンの親も\n{1A}海のどこかで{1A}心配してるでしょう\n{1A}会えると{1A}いいわねー{1B}	I'm sure Seidon's parents too.\nHe's probably worried somewhere out at sea.\nI hope I can meet you.	66	keep every word: I, at, meet, parents, sea., too.
+0X52706A	57	でもね…邪王たちをあやつってる\n{1A}邪帝ギールって{1A}はんぱじゃないよ\n{1A}もんのすごく{1A}強いんだってさ{1B}{1B}	But... he's controlling the evil kings.\nThe evil emperor Gheel is not a hanpa.\nI heard that Mon is very strong.	84	keep every word: I, The, a, is, strong., the
+0X527110	51	よく{1A}このポロッサの町に{1A}来たね\n{1A}ほこらのじいちゃんが{1A}入れたの？\n{1A}てことは{1A}もしかして…	You came all the way to Porossa!\nDid the old man at the shrine let\nyou in? Then that means...	80	keep every word: You, the, you
+0X527609	48	これは{1A}よく来てくだしゃった{1B}\n{1A}ほこらの老人より{1A}聞きました\n{1A}よくぞ{1A}ブラガールを{1B}	Well, you've come! I heard from\nthe old man at the shrine.\nWell done beating Bragirl!	70	keep every word: Well, the
+0X527D45	39	洗い物は{1A}なんでも{1A}·11··10·ゴールド\n{1A}お客はん{1B}{1A}なんぞ洗いまっか？\n{1A}	Wash anything - 11 - - 10 - Gold.\nDo all the customers wash their clothes?	53	keep every word: 10, Gold., the, wash
+0X527E80	36	えらいすんまへん\n{1A}粉やこけは{1A}道具がないんで\n{1A}洗えまへんのや	Very sorry.\nNo tools for powder or moss,\nso we cannot wash them.	52	keep every word: Very, so, we
+0X538393	52	海や島にはね{1A}昔っから\n{1A}いろんな怪物が{1A}住みついてんだと\n{1A}だからね{1A}海を渡る時はね	The seas and islands, since long\nago, have all sorts of monsters\nliving there. So, when you cross...	79	keep every word: So, The, long, of, since
+0X5457BA	54	ゴーザミックは{1A}汚い手を使うの\n{1A}あちしも{1A}だまされて捕まったんよ\n{1A}やっつけたんで{1A}スッガリしたわ	Gozamic uses dirty tricks.\nI was tricked and captured too.\nYou beat him, so I feel refreshed.	77	keep every word: I, You, so, tricks., was
+0X54889C	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X5488BF	12		@[10] attack miss[1B]	19	keep every word: miss
+0X54898B	20		@M was defeated in battle[1B]	25	keep every word: was
+0X548B31	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X548DEC	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X548E42	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X548E61	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X548EC6	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X548F26	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X548F8A	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X548FB4	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X54905B	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X54907E	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X54908C	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X5490BE	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X5490F9	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X559A1F	25	壁の氷は{1A}溶けかかり\nうすくなっている{1B}\n{1A}	The wall ice is melting\nand growing thin[1B]\n{1A}	44	keep every word: is
+0X55BA9E	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X55BAC1	12		@[10] attack miss[1B]	19	keep every word: miss
+0X55BB8D	20		@M was defeated in battle[1B]	25	keep every word: was
+0X55BE63	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X55BFEE	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X55C044	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X55C063	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X55C0C8	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X55C128	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X55C18C	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X55C1B6	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X55C25D	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X55C280	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X55C28E	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X55C2C0	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X55C2FB	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X57CDFC	21	<6F?>ロゾぁ{1A}ぇロゾぁ{1B}ぇロゾぁ？ぇロゾ·12·ブゾ	Zozo{1A}zo zo[1B]zo?\nZozo[12] buzz	31	keep every word: buzz
+0X5805E6	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X580609	12		@[10] attack miss[1B]	19	keep every word: miss
+0X5806D5	20		@M was defeated in battle[1B]	25	keep every word: was
+0X5809AB	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X580B36	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X580B8C	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X580BAB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X580C10	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X580C70	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X580CD4	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X580CFE	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X580DA5	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X580DC8	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X580DD6	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X580E08	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X580E43	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X5910F6	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X591119	12		@[10] attack miss[1B]	19	keep every word: miss
+0X5911E5	20		@M was defeated in battle[1B]	25	keep every word: was
+0X5914BB	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X591646	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X59169C	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X5916BB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X591720	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X591780	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X5917E4	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X59180E	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X5918B5	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X5918D8	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X5918E6	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X591918	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X591953	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X5A5500	22	ショウ{1B}\n{1A}セォイノ{1A}ヘイヲ<E5?>イノリツツ…	Sho[1B]\n{1A}Seoino Heiwo\nprays...\n[1B]	37	keep every word: prays...
+0X5A85DC	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X5A85FF	12		@[10] attack miss[1B]	19	keep every word: miss
+0X5A86CB	20		@M was defeated in battle[1B]	25	keep every word: was
+0X5A8871	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X5A89FC	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X5A8A52	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X5A8A71	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X5A8AD6	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X5A8C20	9		Threw a{1A}bullet[1B]	16	keep every word: abullet
+0X5A8C66	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X5A8CCA	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X5A8CF4	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X5A8D9B	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X5A8DBE	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X5A8DCC	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X5A8DFE	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X5A8E39	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X5B49B1	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X5B49D4	12		@[10] attack miss[1B]	19	keep every word: miss
+0X5B4AA0	20		@M was defeated in battle[1B]	25	keep every word: was
+0X5B4D76	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X5B4F01	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X5B4F57	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X5B4F76	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X5B4FDB	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X5B503B	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X5B509F	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X5B50C9	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X5B5170	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X5B5193	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X5B51A1	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X5B51D3	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X5B520E	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X5D9F15	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X5D9F38	12		@[10] attack miss[1B]	19	keep every word: miss
+0X5DA004	20		@M was defeated in battle[1B]	25	keep every word: was
+0X5DA2DA	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X5DA465	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X5DA4BB	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X5DA4DA	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X5DA53F	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X5DA59F	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X5DA603	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X5DA62D	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X5DA6D4	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X5DA6F7	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X5DA705	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X5DA737	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X5DA772	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X5FFBE5	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X5FFC08	12		@[10] attack miss[1B]	19	keep every word: miss
+0X5FFCD4	20		@M was defeated in battle[1B]	25	keep every word: was
+0X5FFE7A	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X600135	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X60018B	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X6001AA	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X60020F	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X60026F	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X6002D3	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X6002FD	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X6003A4	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X6003C7	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X6003D5	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X600407	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X600442	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X631129	38	こんなことなら\n{1A}友だちの言うことを\n{1A}聞いとくんだったよ{1A}あーあ…	If it came to this,\nI should have listened\nto my friend. Oh well...	57	keep every word: Oh, well...
+0X63B803	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X63B826	12		@[10] attack miss[1B]	19	keep every word: miss
+0X63B8F2	20		@M was defeated in battle[1B]	25	keep every word: was
+0X63BA98	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X63BD53	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X63BDA9	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X63BDC8	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X63BE2D	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X63BE8D	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X63BEF1	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X63BF1B	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X63BFC2	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X63BFE5	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X63BFF3	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X63C025	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X63C060	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X642DCD	36	王女＠Ｑが\n＠Ｍと＠Ｄの\n旅の仲間に{1A}加わった{1B}	Princess @Q, @M\nand @D joined\nthe party.[1B]	42	keep every word: the
+0X648941	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X648964	12		@[10] attack miss[1B]	19	keep every word: miss
+0X648A30	20		@M was defeated in battle[1B]	25	keep every word: was
+0X648BD6	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X648D61	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X648DB7	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X648DD6	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X648FCB	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X64902F	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X649059	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X649100	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X649123	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X649131	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X649163	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X64919E	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X67EF64	38	では{1A}旅のお方よ\n{1A}その·14·つの真珠と{1A}城の宝と\n{1A}ひきかえじゃ{1B}	Then,{1A}traveler,\n{1A}take these [14] pearls{1A}and castle treasure\n{1A}in exchange.	73	keep every word: pearlsand
+0X67F25C	37	くれぐれも{1A}気をつけて\n{1A}旅をなさってね\n{1A}無事を{1A}祈ってるわ{1B}	Please be very careful\non your journey.\nI pray for your safety.	54	keep every word: I, very
+0X67F352	42	ああ{1A}よかったわ\n{1A}人間に{1A}もどることができて\n{1A}お礼のことばも{1A}ありませんわ	Oh, thank goodness.\nYou are human again.\nI have no words to thank you.	61	keep every word: I, Oh, You, are
+0X692D90	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X692DB3	12		@[10] attack miss[1B]	19	keep every word: miss
+0X692E7F	20		@M was defeated in battle[1B]	25	keep every word: was
+0X693155	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X6932E0	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X693336	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X693355	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X6933BA	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X69341A	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X69347E	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X6934A8	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X69354F	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X693572	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X693580	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X6935B2	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X6935ED	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X6A87B1	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X6A87D4	12		@[10] attack miss[1B]	19	keep every word: miss
+0X6A88A0	20		@M was defeated in battle[1B]	25	keep every word: was
+0X6A8A46	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X6A8BD1	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X6A8C27	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X6A8C46	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X6A8DDB	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X6A8E3B	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X6A8E9F	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X6A8EC9	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X6A8F70	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X6A8F93	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X6A8FA1	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X6A8FD3	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X6A900E	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X6B108C	36	こいつう{1B}\n{1A}アルゴール様を{1A}どうした{1B}\n{1A}帰して{1A}やらないからな{1B}	Why you!\nWhat did you do to Lord Argol?\nWe won't let you go back!	50	keep every word: Lord, We, back, to
+0X6B63B7	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X6B63DA	12		@[10] attack miss[1B]	19	keep every word: miss
+0X6B64A6	20		@M was defeated in battle[1B]	25	keep every word: was
+0X6B664C	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X6B67D7	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X6B682D	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X6B684C	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X6B68B1	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X6B6A41	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X6B6AA5	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X6B6ACF	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X6B6B76	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X6B6B99	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X6B6BA7	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X6B6BD9	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X6B6C14	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X6D8DB0	65		@[10] used\ntelepathy[1B]\n{1A}\nStone tablet had\nwords left by\nBasti{1A}written.\n@[10] read\nthe tablet{1A}\n{1A}\n	109	keep every word: Stone, had, tablet, the
+0X6FA98F	48	昔から{1A}アルマの村の東の島には\n{1A}プテラードという怪鳥の\n{1A}巣があるという話よ{1B}	Long ago, on the island east\nof Alma Village, a monster bird\ncalled Pterad had a nest.	72	keep every word: a, east, the
+0X70332C	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X713018	29	ふー{1A}ふー\n{1A}のぼせちゃったよー\n{1A}ふー{1A}ふー{1A}ふーっ…	Phew, phew.\nI got too hot.\nPhew, phew, phew...	38	keep every word: I, phew.
+0X74BD20	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X74C28F	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X75650F	52	氷も溶げで{1A}雪もなぐなっだのにー\n{1A}あだじの{1A}カゼば{1A}なぼんないよー\n{1A}ズビッ{1A}ズルルーウ{1A}ズルッ	The ice melted and snow softened,\nbut my cold won't heal.\nSniff, snuffle, snort.	71	keep every word: The, and, heal., snow
+0X756545	47	ズルーッ{1B}{1A}あだ{1A}やだあー\n{1A}あだじ{1A}おバナ{1A}ダレぢゃっだー{1B}\n{1A}ばずがじい{1A}ズル{1A}ズルルーッ	Snuffle. Oh, no.\nWho are you, miss?\nMy nose is stuffy. Sniff, snuffle.	61	keep every word: Oh, are, is
+0X75C632	33	よかったあ{1B}{1A}あたたかくなって\n{1A}やっと{1A}外で{1A}遊べるもんね{1B}	Thank goodness.\nIt got warm, so at last\nwe can play outside.	45	keep every word: at, last, so, we
+0X771EA5	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X7726F4	29	では＠·10·ゴールド\n{1A}いただきます\n{1A}ごゆっくり{1A}どうぞ{1B}	Then that will be\n@[10] gold.\nPlease relax and enjoy.	45	keep every word: gold.
+0X77B269	45	ヘックション{1B}{1B}\n{1A}まいったなー{1A}暖かくなったてのに\n{1A}ォゼが{1A}なおんねえよ{1A}クション{1B}	Hexion\nIt's so hot even though it's just warmed up\nOze is not recovering.	62	keep every word: just, so
+0X77B467	18	ズズ{1A}ズモェーッ\n{1A}ズルルッ{1A}ブモェ	Zuzu{1A}zumoeh\n{1A}Zururu{1A}bumoe	31	keep every word: Zururubumoe
+0X781F44	54	妖星ギールは{1A}·13··10··10·年に·11·度\n{1A}この星に近づくのじゃがな\n{1A}今は{1A}遠ざかって行くところじゃ	Demon star Gheel nears this star\n[11] times every [13][10][10] years,\nbut now it is moving away.	88	keep every word: is, now
+0X7942B0	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X7948E1	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X7A00CA	32	しまった{1B}\n{1A}見張りをしていたのに\n{1A}また{1A}子供たちが{1B}	It's gone\nI was on watch\nWorried about the kids again	46	keep every word: It's, was
+0X7A0187	46	この村は{1A}ウタルの村\n{1A}私たちは{1A}ギフル族です\n{1A}ォボチャの家に{1A}住んでますのよ	This is Utal village.\nWe are the Gheel tribe.\nWe live in the pumpkin house.	70	keep every word: are, is
+0X7A0643	57	ハッ{1B}{1A}ど{1A}どうなったんじゃ？\n{1A}体が動かず{1A}頭がボーッとしてたが\n{1A}何がなんだか……お{1B}{1A}なんと…	Hah! What happened?\nMy body would not move, my head\nwas blank, and I know nothing...	78	keep every word: was
+0X7A8165	29	では＠·10·ゴールド\n{1A}いただきます\n{1A}ごゆっくり{1A}どうぞ{1B}	Then that will be\n@[10] gold.\nPlease relax and enjoy.	45	keep every word: gold.
+0X7B9CDA	112	こんにちは{1B}\n{1A}望遠鏡を{1A}のぞきに来たのね\n{1A}料金は{1A}·11··10·ゴールドよ{1B}\n{1E}今なら{1A}大空に浮かぶ\n{1A}浮遊大陸が{1A}見れるわよ{1B}\n{1A}料金を{1A}投入口に入れればいいの\n{1E}のぞいてみる？\n{1A}\n{1A}	Hello.\nYou came to look through the telescope.\nThe cost is 11 10 gold.\nNow it floats in the sky.\nYou can see the floating continent.\nAll I do is put the fee in the slot.\nWould you like a look?	169	keep every word: Now, The, You, a, gold., in
+0X7B9D73	38	あら{1A}お仲間が前に立ってたのね\n{1A}もう·11·度{1A}ごらんになります？\n{1A}	Oh, your companion stood in front.\nWill you look once more?	55	keep every word: Oh
+0X7B9EC6	105	旅先で{1A}邪悪の者が\n{1A}シーアランドの西側の北にある\n{1A}·13·軒家へ{1A}行くのを見たぞ\n{1E}\nそれも{1A}·11·人の男を連れてな\n{1A}ガクージさんに{1A}似ていたが\n{1A}誰か{1A}助けに行ってやらんと…	On my travels, I saw evil ones\ngo to the house north of the west\nside of Sealand.\n{1E}\nThey had [11] men with them.\nHe looked like Gakuji, but\nsomeone must go help him...	162	keep every word: He, They, evil, the
+0X7CA55C	47	親切は{1A}決して忘れません{1B}\n{1A}どうか{1A}無理をなさらず\n{1A}いつまでも{1A}お元気で{1B}	I will never forget your kindness.\nPlease do not overdo it.\nStay well, always.	70	keep every word: I, well
+0X7D7511	30	なんと\n地震のショックで\n島が{1A}流れだしてしまった{1B}	Wow! Quake shock sent\nisland {1A}drifting off[1B]	44	keep every word: sent
+0X7D7A79	71	たいへんだ{1B}\n{1A}あの{1A}村を漂流させた野郎が\n{1A}逃げちまいやがった{1B}\n{1E}あんたら{1A}まさか…{1B}\n{1A}いや{1A}ごめんよ\n{1A}うたぐったりして	It's a big deal.\nThe bastard who set that village adrift,\nI ran away!\nYou never expected...\nNo, I'm sorry.\nI'm so tired.	101	keep every word: I, I'm, It's, The, You, a
+0X7D7CFA	34	きっと\n{1A}守り神の石像が\n{1A}見守って{1A}くださってるのね{1B}	I'm sure.\nA stone statue of a guardian deity.\nYou're watching over me.	50	keep every word: A, You're, a, deity., guardian, of
+0X7E1B64	36	村を{1A}助けてくれた\n{1A}あの{1A}セイドンの親子は\n{1A}元気かしらね	I wonder if Seidon and child, who saved the\nvillage, are well.	51	keep every word: are, the, well.
+0X7E1E6A	39	うれしいな{1B}\n{1A}氷が溶けて{1A}あったかくなって\n{1A}お外でも{1A}あそべるもん{1B}	I'm happy!\nThe ice melted and it's warm, so I can play\noutside!	51	keep every word: I, The, it's, so
+0X7E1F0E	21	やだわー{1B}\n{1A}時々{1A}地震があるのよ	Oh no!\nSometimes there are quakes	29	keep every word: Oh
+0X7E278E	33	ほんと{1B}\n{1A}はなっから{1A}いい人だなって\n{1A}思ってたんすから、ー	Really!\nI thought from the start you were a good\nperson, --.	48	keep every word: Really, were
+0X7E2852	34	ほんと{1A}困っちまってよぇ\n{1A}ごかいだって{1A}言ってんのにい…\n{1A}	I'm really stuck.\nEven though I said\nit was a mistake...	46	keep every word: really
+0X7E329F	32	困った時は{1A}おたがいさま\n{1A}くじけず{1A}旅をお続けくだされ	In hard times{1A}we help each other\n{1A}Don't give up{1A}keep traveling	50	keep every word: each, help, traveling
+0X7E3711	45	村ひとつ{1A}海へ流してしまうとは\n{1A}なんて{1A}恐しい奴なんだ\n{1A}邪王ブールは{1B}{1B}	To wash a whole village{1A}out to sea,\n{1A}what{1A}a dreadful fiend,\n{1A}Evil King Buul.	78	keep every word: a, dreadful, villageout, whata
+0X7F12AA	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X807B79	42	邪悪の者が\n{1A}うろうろしているような所に\n{1A}·11·人で{1A}大丈夫なのかねー	Is it safe to be alone\nin a place where evil ones\nare wandering about?	62	keep every word: Is, are
+0X808776	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X80A751	36	えらいすんまへん\n{1A}粉やこけは{1A}道具がないんで\n{1A}洗えまへんのや	Very sorry.\nNo tools for powder or moss,\nso we cannot wash them.	52	keep every word: Very, so, we
+0X857E26	33	ふん{1B}\n{1A}ここは{1A}ノートンの村よ{1B}\n{1A}よそ者は{1A}出てってよ{1B}	Hmph!\nThis is Norton village!\nOutsiders get out!	43	keep every word: is
+0X85F54C	38	カスタの村じゃ\n{1A}邪悪の化け物たちを\n{1A}ブタにしちゃったんだって{1B}	It's Kasta's village.\nMonsters of evil,\nyou turned me into a pig.	57	keep every word: It's, a
+0X860CFB	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X86F596	20	うわわっ{1B}\n{1A}あー{1A}びっくりした…\n{1A}	Whoa! Ah, you startled\nme...	26	keep every word: Ah
+0X87CADC	56	＠Ｍの町へ{1A}ようこそ{1B}\n{1A}旅の方{1A}この間まで{1A}この町が\n{1A}地中に埋ってたって{1A}信じられる？	Welcome to @M town!\nTraveler, can you believe\nthis town was buried\nunderground until recently?	75	keep every word: believe, town, was
+0X87CB16	56	バニールの町へ{1A}ようこそ{1B}\n{1A}旅の方{1A}この間まで{1A}この町が\n{1A}地中に埋ってたって{1A}信じられる？	Welcome to Vanir town.\nFor travelers, this town\nwas buried underground, can you believe it?	82	keep every word: town., was
+0X87CB50	45	町のそばにある\n{1A}山に囲まれた{1A}砂漠には\n{1A}モンビット族の{1A}遺跡があるのよ	In the desert near town,\nsurrounded by mountains,\nthere are ruins of\nthe Monbit tribe.	64	keep every word: are, the, tribe.
+0X87CBFE	47	この町の音楽{1A}すてきでしょ{1B}？\n{1A}勇者{1A}＠Ｍ様を\n{1A}讃えた曲なんだってさ{1B}	The music of this town\nis lovely, no?\nIt is a song praising\nthe hero @M!	65	keep every word: is
+0X88826D	40	まさか{1A}町ごと\n{1A}地中に{1A}埋れていたとは\n{1A}誰が{1A}想像したろうか{1B}	Who would have imagined\nthe whole town was\nburied underground!	55	keep every word: was
+0X888F1A	12	ププ{1A}プペ\n{1A}プウーン{1B}	Pupu pupe\npuuun.	12	keep every word: puun.
+0X888FF8	32	カスタの村には{1A}なぜか\n{1A}ブタが{1A}いっぱい\n{1A}いるんですってさ	They say Kasta village has lots of pigs for some reason.	48	keep every word: They, for, some
+0X88A0EE	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X88A646	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X88B03C	43	ところで{1A}聖なる武器は\n{1A}原石から{1A}·11·種類しか作れません\n{1A}それは…	By the way, only [11] kinds\nof holy weapons can be made\nfrom raw stone. They are...	64	keep every word: are..., be, kinds, made, the
+0X88B71E	54	前に{1A}ほこらの南の湖にある\n{1A}タルクの村で{1A}バスチという\n{1A}弓つくりの伝説を{1A}聞いたっけな、	Before, at Tark village by the lake south of the shrine, I heard the legend of Baschi the bowmaker.	84	keep every word: the
+0X88F555	65	邪帝ギール様の炎を\n{1A}汚す者が\n{1A}入りこんでいるわよーっ{1B}{1B}\n{1E}帰れ{1B}{1A}帰れ{1B}\n{1A}村から{1A}出て行け{1B}{1B}\n{1A}	One defiles the flames\nof evil emperor Gheel.\nI'm getting in.\nGo home, go home.\nLeave the village.	96	keep every word: the
+0X88F677	65	邪帝ギール様の炎を\n{1A}汚す者が\n{1A}入りこんでいるわよーっ{1B}{1B}\n{1E}帰れ{1B}{1A}帰れ{1B}\n{1A}村から{1A}出て行け{1B}{1B}\n{1A}	One defiles the flame\nof evil emperor Gheel.\nI'm getting in.\nGo home, go home.\nLeave the village.	95	keep every word: the
+0X88F951	47	バニールの町が\n{1A}地中から{1A}姿を現したそうよ{1B}\n{1A}また{1A}大陸も活気づくわねー	They say Banir town\nhas appeared from underground.\nThe continent will liven up again.	66	keep every word: The, They, again., from
+0X88F982	38	町には{1A}ププっていう\n{1A}動物が{1A}いるんでしょ{1B}？\n{1A}かわいんだろうな、	Town called Pupu.\nThere are animals, right?\nI guess it's cute,	53	keep every word: are, it's
+0X8970C7	45	オースランドの\n{1A}石像のほこらは{1A}山脈の向こう\n{1A}森の湖の地に{1A}ありますわ	The stone statue shrine of Oathland is beyond the mountains, at the forest lake.	69	keep every word: The, is, the
+0X898398	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X8A1531	38	あんた{1A}すごいねえ{1B}\n{1A}カスタの村まで\n{1A}よく{1A}無事に旅ができたねえ	You're amazing\nTo the village of Kasta\nI hope you had a safe trip.	54	keep every word: You're, a, the
+0X8A1998	48	村を荒す{1A}邪悪の化け物を\n{1A}みんなブタに{1A}しちゃったんだぜ\n{1A}すごいだろ{1B}{1A}エヘン{1B}	The evil monsters ravaging\nthe village all became pigs!\nAmazing, right? Ahem!	69	keep every word: The, the
+0X8A97D4	47	北西の方に{1A}町があるよ\n{1A}バニールの町って{1A}いうんだ\n{1A}やられてなきゃ{1A}いいけどなー	There is a town to the northwest.\nIt is called Banir Town.\nI hope it was not attacked.	70	keep every word: a, is, the, was
+0X8ACB1B	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X8ACB3E	12		@[10] attack miss[1B]	19	keep every word: miss
+0X8ACC0A	20		@M was defeated in battle[1B]	25	keep every word: was
+0X8ACDB0	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X8ACF3B	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X8ACF91	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X8ACFB0	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X8AD1A5	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X8AD209	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X8AD233	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X8AD2DA	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X8AD2FD	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X8AD30B	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X8AD33D	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X8AD378	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X8B99E3	55	うちの人も{1A}他の村人と共に\n{1A}あの{1A}いまわしい城へ…\n{1A}残された子供が{1A}ふびんで…ううう	My husband, with other villagers,\nwent to that cursed castle...\nThe child left behind is pitiful... uuu.	83	keep every word: The, castle..., is, pitiful..., uu.
+0X8B9B70	51		Stay strong\n{1A}and never gaze upon evil.\n{1A}Join forces{1A}and protect\n{1A}the village.[1B]	89	keep every word: the
+0X8BA27D	48	ぼくの{1A}ファアンセです{1B}\n{1A}おかげで{1A}約束通り結婚できます\n{1A}ほんとーに{1A}ありがとう{1B}	They are my fiances.\nThanks to you, I can marry as promised.\nThank you so much	71	keep every word: so
+0X8BA6AF	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X8C61F0	51	へえーっ{1B}{1A}湖を渡ったの{1B}？\n{1A}よく来たね{1A}タルクの村へ\n{1A}よその人に会うの{1A}久しぶりさ	What?! You crossed the lake?\nWelcome to Taruk village.\nIt has been a while since I met\nan outsider.	74	keep every word: I, a, an, met, since, the
+0X8CD08F	46	バスチさんとは\n{1A}破邪の矢じりを作ったという\n{1A}伝説の{1A}弓つくりの名人だよ	Baschi was a legendary bowmaker\nsaid to have made the\nevil-banishing arrowhead.	66	keep every word: a, the, was
+0X8CD24E	50	バスチさんていうのは\n{1A}破邪の矢じりを{1A}作ったという\n{1A}伝説の{1A}弓つくりの名人だよ	Baschi was a legendary bowmaker\nsaid to have made the\nevil-banishing arrowhead.	72	keep every word: was
+0X8CDDAD	44	そういや{1A}この前な\n{1A}オンアダという者が{1A}来たときにゃ\n{1A}·13·回鳴きおったべな{1B}	Come to think of it,\nwhen a fellow named Onada\ncame by before,\nit mooed [13] times.	64	keep every word: Onada, a, it, of
+0X8CE4A0	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X8DFD65	34	ありがとう{1B}\n{1A}ププって{1A}とてもかわいいわ\n{1A}たいせつに{1A}育てます	Thank you!\nPupu is so cute.\nI'll raise it with care.	48	keep every word: so
+0X8E0108	55	エナさんは{1A}歌が好きだそうだが\n{1A}人前で歌うのは{1A}見たことがない\n{1A}理由でも{1A}ありなさんのかな	They say Ena loves to sing,\nbut I've never seen her sing\nin front of others.\nI wonder if there's a reason.	80	keep every word: I, They, a, her, sing, to
+0X8E0926	22	うーん{1A}残念だけど\n{1A}しかたがないね\n{1A}	Hmm, too bad,\nbut it can't be helped.	30	keep every word: be, helped.
+0X90F9A2	39	や{1B}{1A}その耳{1A}その尻尾{1B}\n{1A}愛をたたえし{1A}温かきその瞳は…{1B}\n{1A}	Oh! Those ears, that tail!\nThose warm eyes praising love are...	53	keep every word: Oh, are..., tail, that
+0X93F8C7	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X93F8EA	12		@[10] attack miss[1B]	19	keep every word: miss
+0X93F9B6	20		@M was defeated in battle[1B]	25	keep every word: was
+0X93FB5C	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X93FCE7	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X93FD3D	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X93FD5C	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X93FDC1	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X93FE21	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X93FE85	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X93FEAF	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X93FF56	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X93FF79	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X93FF87	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X93FFB9	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X93FFF4	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X95A30F	50	おお{1B}{1A}その耳は…モンビット族{1B}\n{1A}よくぞ{1A}浮遊大陸まで\n{1A}いらしてくださいましたのう	Oh! Those ears... Monbit tribe!\nHow good of you to come\nall the way to the\nfloating continent.	75	keep every word: Oh, come, the, to
+0X95A343	61	わしは{1A}浮遊城に住まい\n{1A}下界の人々に{1A}平和の時を告げる\n{1A}平和の鐘を{1A}司ってきた者です	I lived in the floating castle\nand have tended the bell of\npeace that announces the time\nof peace to the lower world.	91	keep every word: I, of, the
+0X961897	39	わはは…{1A}わっははははは\n{1A}約束通り{1A}王家の証は\n{1A}くれてやる{1B}	Wahaha...wahahahahaha\nAs promised, the royal proof\nI'll give to you.	56	keep every word: proof, the
+0X970E55	12		@[10] attack miss[1B]	19	keep every word: miss
+0X970F21	20		@M was defeated in battle[1B]	25	keep every word: was
+0X9710C7	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X971252	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X9712A8	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X9712C7	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X97132C	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X97138C	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X9713F0	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X97141A	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X9714C1	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X9714E4	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X9714F2	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X971524	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X97155F	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X983EFF	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X983F22	12		@[10] attack miss[1B]	19	keep every word: miss
+0X983FEE	20		@M was defeated in battle[1B]	25	keep every word: was
+0X984194	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X98431F	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X984375	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X984394	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X9843F9	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X984459	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X9844BD	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X9844E7	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X9846BE	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X9846E1	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X9846EF	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X984721	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X98475C	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X9965F6	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X996619	12		@[10] attack miss[1B]	19	keep every word: miss
+0X9966E5	20		@M was defeated in battle[1B]	25	keep every word: was
+0X99688B	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X996A16	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X996A6C	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X996A8B	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X996AF0	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X996B50	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X996CE4	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X996D0E	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X996DB5	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X996DD8	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X996DE6	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X996E18	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X996E53	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X9A8B56	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X9A8B79	12		@[10] attack miss[1B]	19	keep every word: miss
+0X9A8C45	20		@M was defeated in battle[1B]	25	keep every word: was
+0X9A8DEB	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X9A8F76	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X9A8FCC	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X9A8FEB	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X9A9050	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X9A90B0	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X9A9114	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X9A913E	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X9A9315	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X9A9338	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X9A9346	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X9A9378	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X9A93B3	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X9BA8A6	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X9BA8C9	12		@[10] attack miss[1B]	19	keep every word: miss
+0X9BA995	20		@M was defeated in battle[1B]	25	keep every word: was
+0X9BAB3B	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X9BACC6	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X9BAD1C	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X9BAD3B	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X9BADA0	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X9BAE00	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X9BAF94	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X9BAFBE	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X9BB065	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X9BB088	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X9BB096	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X9BB0C8	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X9BB103	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X9CAEA3	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X9CAEC6	12		@[10] attack miss[1B]	19	keep every word: miss
+0X9CB0C2	20		@M was defeated in battle[1B]	25	keep every word: was
+0X9CB268	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X9CB3F3	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X9CB449	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X9CB468	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X9CB4CD	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X9CB52D	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X9CB591	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X9CB5BB	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X9CB662	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X9CB685	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X9CB693	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X9CB6C5	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X9CB700	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X9DEDA8	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X9DEDCB	12		@[10] attack miss[1B]	19	keep every word: miss
+0X9DEE97	20		@M was defeated in battle[1B]	25	keep every word: was
+0X9DF03D	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X9DF2F8	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X9DF34E	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X9DF36D	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X9DF3D2	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X9DF432	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X9DF496	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X9DF4C0	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X9DF567	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X9DF58A	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X9DF598	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X9DF5CA	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X9DF605	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0X9F6E0F	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0X9F6E32	12		@[10] attack miss[1B]	19	keep every word: miss
+0X9F6EFE	20		@M was defeated in battle[1B]	25	keep every word: was
+0X9F70A4	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0X9F722F	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0X9F7285	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0X9F72A4	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0X9F7439	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0X9F7499	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0X9F74FD	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0X9F7527	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0X9F75CE	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0X9F75F1	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0X9F75FF	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0X9F7631	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0X9F766C	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XA09412	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XA09435	12		@[10] attack miss[1B]	19	keep every word: miss
+0XA09501	20		@M was defeated in battle[1B]	25	keep every word: was
+0XA096A7	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XA09832	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XA09888	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XA098A7	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XA09A3C	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XA09A9C	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XA09B00	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XA09B2A	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XA09BD1	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XA09BF4	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XA09C02	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XA09C34	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XA09C6F	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XA1A87A	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XA1A89D	12		@[10] attack miss[1B]	19	keep every word: miss
+0XA1A969	20		@M was defeated in battle[1B]	25	keep every word: was
+0XA1AB0F	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XA1ADCA	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XA1AE20	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XA1AE3F	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XA1AEA4	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XA1AF04	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XA1AF68	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XA1AF92	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XA1B039	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XA1B05C	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XA1B06A	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XA1B09C	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XA1B0D7	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XA2A048	53	さあ{1A}この階段を降り\n{1A}大神官の剣を{1A}封印せし扉を\n{1A}王家の証にて{1A}開かれよ{1B}	Come down these stairs.\nSeal the door with the Great Priest's sword.\nOpen with the royal seal.	80	keep every word: the
+0XA2A0E0	58	＠Ｍ様{1B}{1A}王女＠Ｑ様{1B}\n{1A}ギールより{1A}王家の証を奪い返し\n{1A}このほこらへ{1A}いらしてください	Lord @M! Princess @Q!\nTake back the royal proof\nfrom Gheel and come\nto this shrine.	76	keep every word: Lord, the
+0XA3552F	53	ククククッ{1A}これは{1A}これは\n{1A}モンビットの大神官の{1A}むすこどの\n{1A}隠れていなされば{1A}よいものを…	Kukukuku. Well, well. Son of the Great Priest of Monbit. You should have stayed hidden...	75	keep every word: Well, the, well.
+0XA35607	53	その代わり{1A}冥土のみやげに\n{1A}我が能力を{1A}とくと見よ\n{1A}クククッ{1A}これぞ{1A}闇分身なり{1B}	Instead, as a souvenir for the afterlife, behold my power. Kukuku. This is the dark clone.	76	keep every word: a, is, the
+0XA356EE	26	ふふふ…\n{1A}私だよ\n{1A}私が{1A}邪帝ギールだよ	Fufufu... It is me. I am evil emperor Gheel.	40	keep every word: evil, is
+0XA3576E	41	エローなど{1A}邪王と言えど\n{1A}たかだか{1A}偵察隊の\n{1A}隊長にすぎぬわ{1B}	Even called an evil king, Elow is merely a scouting unit's captain.	59	keep every word: a, an, is
+0XA3AB17	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XA3AB3A	12		@[10] attack miss[1B]	19	keep every word: miss
+0XA3AC06	20		@M was defeated in battle[1B]	25	keep every word: was
+0XA3ADAC	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XA3B067	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XA3B0BD	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XA3B0DC	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XA3B141	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XA3B1A1	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XA3B205	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XA3B22F	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XA3B2D6	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XA3B2F9	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XA3B307	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XA3B339	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XA3B374	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XA53889	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XA538AC	12		@[10] attack miss[1B]	19	keep every word: miss
+0XA53978	20		@M was defeated in battle[1B]	25	keep every word: was
+0XA53C4E	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XA53DD9	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XA53E2F	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XA53E4E	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XA53EB3	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XA53F13	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XA53F77	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XA53FA1	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XA54048	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XA5406B	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XA54079	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XA540AB	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XA540E6	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XA5A4B3	48	ぐふふっ{1A}おまえは\n{1A}シーアランドの{1A}守り神の石像と\n{1A}シーアの印が{1A}ほしいのだろうが	Gufufu. You want the guardian\nstatue of Sealand and\nthe Seal of Shia, don't you.	69	keep every word: the
+0XA5A5CE	44	私だ{1A}邪帝ギールだ{1B}\n{1A}また会えて{1A}うれしいよ\n{1A}ええ{1A}大神官のこせがれよ	I'm evil emperor Gheel.\nGlad to see you again.\nYes, come from the Great Priest.	62	keep every word: Priest., again., the
+0XA5A65D	52	海は{1A}恐ろしいところよ\n{1A}バーブのような{1A}まぬけはおらぬわ\n{1A}楽しい旅だとよいな{1B}{1A}はははは…	The sea is a terrifying place.\nThere is no fool like Baab.\nI hope your trip is fun.\nHahahaha...	75	keep every word: I, The, a, is
+0XA5F759	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XA5F77C	12		@[10] attack miss[1B]	19	keep every word: miss
+0XA5F848	20		@M was defeated in battle[1B]	25	keep every word: was
+0XA5F9EE	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XA5FCA9	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XA5FCFF	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XA5FD1E	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XA5FD83	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XA5FDE3	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XA5FE47	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XA5FE71	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XA5FF18	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XA5FF3B	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XA5FF49	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XA5FF7B	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XA5FFB6	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XA75FBF	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XA75FE2	12		@[10] attack miss[1B]	19	keep every word: miss
+0XA760AE	20		@M was defeated in battle[1B]	25	keep every word: was
+0XA76384	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XA7650F	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XA76565	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XA76584	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XA765E9	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XA76649	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XA766AD	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XA766D7	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XA7677E	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XA767A1	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XA767AF	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XA767E1	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XA7681C	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XA8715A	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XA8717D	12		@[10] attack miss[1B]	19	keep every word: miss
+0XA87249	20		@M was defeated in battle[1B]	25	keep every word: was
+0XA873EF	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XA876AA	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XA87700	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XA8771F	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XA87784	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XA877E4	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XA87848	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XA87872	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XA87919	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XA8793C	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XA8794A	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XA8797C	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XA879B7	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XA9A56E	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XA9A591	12		@[10] attack miss[1B]	19	keep every word: miss
+0XA9A65D	20		@M was defeated in battle[1B]	25	keep every word: was
+0XA9A803	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XA9A98E	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XA9A9E4	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XA9AA03	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XA9AA68	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XA9AAC8	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XA9AB2C	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XA9AB56	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XA9ABFD	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XA9AC20	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XA9AC2E	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XA9AC60	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XA9AC9B	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XAAF546	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XAAF569	12		@[10] attack miss[1B]	19	keep every word: miss
+0XAAF635	20		@M was defeated in battle[1B]	25	keep every word: was
+0XAAF7DB	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XAAFA96	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XAAFAEC	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XAAFB0B	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XAAFB70	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XAAFBD0	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XAAFC34	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XAAFC5E	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XAAFD05	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XAAFD28	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XAAFD36	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XAAFD68	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XAAFDA3	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XAC1945	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XAC1968	12		@[10] attack miss[1B]	19	keep every word: miss
+0XAC1A34	20		@M was defeated in battle[1B]	25	keep every word: was
+0XAC1BDA	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XAC1D65	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XAC1DBB	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XAC1DDA	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XAC1F6F	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XAC1FCF	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XAC2033	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XAC205D	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XAC2104	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XAC2127	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XAC2135	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XAC2167	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XAC21A2	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XAD2B4D	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XAD2B70	12		@[10] attack miss[1B]	19	keep every word: miss
+0XAD2C3C	20		@M was defeated in battle[1B]	25	keep every word: was
+0XAD2DE2	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XAD2F6D	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XAD2FC3	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XAD2FE2	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XAD3047	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XAD30A7	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XAD310B	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XAD3135	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XAD330C	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XAD332F	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XAD333D	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XAD336F	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XAD33AA	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XAE5939	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XAE595C	12		@[10] attack miss[1B]	19	keep every word: miss
+0XAE5A28	20		@M was defeated in battle[1B]	25	keep every word: was
+0XAE5BCE	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XAE5D59	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XAE5DAF	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XAE5DCE	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XAE5E33	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XAE5E93	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XAE5EF7	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XAE5F21	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XAE5FC8	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XAE5FEB	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XAE5FF9	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XAE602B	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XAE6066	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XAF8F52	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XAF8F75	12		@[10] attack miss[1B]	19	keep every word: miss
+0XAF9171	20		@M was defeated in battle[1B]	25	keep every word: was
+0XAF9317	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XAF94A2	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XAF94F8	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XAF9517	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XAF957C	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XAF95DC	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XAF9640	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XAF966A	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XAF9711	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XAF9734	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XAF9742	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XAF9774	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XAF97AF	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XB0A2ED	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XB0A310	12		@[10] attack miss[1B]	19	keep every word: miss
+0XB0A50C	20		@M was defeated in battle[1B]	25	keep every word: was
+0XB0A6B2	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XB0A83D	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XB0A893	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XB0A8B2	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XB0A917	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XB0A977	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XB0A9DB	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XB0AA05	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XB0AAAC	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XB0AACF	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XB0AADD	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XB0AB0F	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XB0AB4A	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XB12771	40	モンビット族の王女までも\n{1A}いっしょだったとは\n{1A}少々{1A}おどろいたぞ{1B}	Even the princess of\nthe Monbit tribe was with you.\nI am a little surprised.	59	keep every word: I, a, the, was
+0XB129A3	17	すると…\n階段が{1A}現れた{1B}	Then...\nstairs{1A}\nappeared[1B]	28	keep every word: Then...
+0XB129B5	26	＠·10·は\n石像の\nスイッチを{1A}押すのをやめた{1B}	@[10] stopped\npressing the\nstatue switch[1B]	40	keep every word: the
+0XB16ABF	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XB16AE2	12		@[10] attack miss[1B]	19	keep every word: miss
+0XB16BAE	20		@M was defeated in battle[1B]	25	keep every word: was
+0XB16D54	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XB1700F	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XB17065	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XB17084	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XB170E9	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XB17149	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XB171AD	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XB171D7	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XB1727E	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XB172A1	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XB172AF	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XB172E1	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XB1731C	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XB2C53A	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XB2C55D	12		@[10] attack miss[1B]	19	keep every word: miss
+0XB2C629	20		@M was defeated in battle[1B]	25	keep every word: was
+0XB2C7CF	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XB2C95A	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XB2C9B0	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XB2C9CF	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XB2CA34	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XB2CA94	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XB2CC52	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XB2CCF9	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XB2CD1C	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XB2CD2A	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XB2CD5C	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XB2CD97	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XB37456	37	グモモモッ\n{1A}やっと{1A}来おったかい\n{1A}モンビット族の{1A}生き残りよ{1B}	Gumomomo. So you finally\ncame, last survivor of the\nMonbit tribe.	54	keep every word: So, of, the
+0XB3CA5D	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XB3CA80	12		@[10] attack miss[1B]	19	keep every word: miss
+0XB3CB4C	20		@M was defeated in battle[1B]	25	keep every word: was
+0XB3CE22	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XB3CFAD	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XB3D003	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XB3D022	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XB3D087	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XB3D0E7	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XB3D14B	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XB3D175	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XB3D21C	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XB3D23F	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XB3D24D	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XB3D27F	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XB3D2BA	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XB4DD20	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XB4DD43	12		@[10] attack miss[1B]	19	keep every word: miss
+0XB4DE0F	20		@M was defeated in battle[1B]	25	keep every word: was
+0XB4DFB5	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XB4E270	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XB4E2C6	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XB4E2E5	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XB4E34A	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XB4E3AA	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XB4E40E	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XB4E438	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XB4E4DF	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XB4E502	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XB4E510	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XB4E542	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XB4E57D	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XB5098D	32	氷に固めて\n{1A}海へでも{1A}放り込んでやるわ\n{1A}フフフフフ	I'll freeze them in ice and toss them into the sea. Heh heh heh heh.	46	keep every word: Heh, and, ice, in, sea., the
+0XB5BDE6	36	おまえ{1A}ここ来たのまちがい\n{1A}わし{1A}邪王レッダ\n{1A}ブホッ{1A}ブホホッ	You came here by mistake. I am Redda the Evil King. Buho. Buhoho.	50	keep every word: Buho., I, King., You, mistake., the
+0XB62D84	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XB62DA7	12		@[10] attack miss[1B]	19	keep every word: miss
+0XB62E73	20		@M was defeated in battle[1B]	25	keep every word: was
+0XB63019	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XB631A4	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XB631FA	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XB63219	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XB6327E	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XB632DE	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XB63342	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XB6336C	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XB63543	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XB63566	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XB63574	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XB635A6	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XB635E1	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XB6DE59	35	こうなりゃ{1A}このあっしが\n{1A}オンアダさまが\n{1A}やったろうじゃねいかい{1B}	If this happens, I'll suck it up.\nOnada-sama\nYou did it, right?	48	keep every word: I'll, You, it, suck, up.
+0XB71CE6	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XB71D09	12		@[10] attack miss[1B]	19	keep every word: miss
+0XB71DD5	20		@M was defeated in battle[1B]	25	keep every word: was
+0XB71F7B	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XB72106	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XB7215C	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XB7217B	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XB721E0	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XB72240	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XB723FE	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XB724A5	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XB724C8	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XB724D6	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XB72508	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XB72543	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XB859DE	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XB85A01	12		@[10] attack miss[1B]	19	keep every word: miss
+0XB85ACD	20		@M was defeated in battle[1B]	25	keep every word: was
+0XB85DA3	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XB85F2E	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XB85F84	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XB85FA3	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XB86008	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XB86068	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XB860CC	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XB860F6	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XB8619D	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XB861C0	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XB861CE	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XB86200	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XB8623B	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XC25BF9	51	あなたたち{1A}私が{1A}女だからって\n{1A}やさしくすると思ってたら\n{1A}大きなまちがいよ{1A}ほほほほほ…	If you thought I'd go easy because I'm a woman, you're badly mistaken. Hohohohoho...	71	keep every word: a, easy, mistaken., you're
+0XC2E75C	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XC2E77F	12		@[10] attack miss[1B]	19	keep every word: miss
+0XC2E97B	20		@M was defeated in battle[1B]	25	keep every word: was
+0XC2EB21	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XC2ECAC	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XC2ED02	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XC2ED21	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XC2ED86	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XC2EDE6	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XC2EE4A	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XC2EE74	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XC2EF1B	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XC2EF3E	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XC2EF4C	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XC2EF7E	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XC2EFB9	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XC4375D	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XC43780	12		@[10] attack miss[1B]	19	keep every word: miss
+0XC4384C	20		@M was defeated in battle[1B]	25	keep every word: was
+0XC439F2	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XC43B7D	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XC43BD3	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XC43BF2	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XC43D87	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XC43DE7	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XC43E4B	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XC43E75	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XC43F1C	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XC43F3F	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XC43F4D	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XC43F7F	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XC43FBA	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XC624BF	45	ドラゴンを{1A}そこまで育て\n{1A}操る力は{1A}並みではない\n{1A}敵ながら{1A}たいしたものよ{1B}	Raising a dragon that far\nand controlling it is no\nordinary skill.\nEven as foe, impressive!	63	keep every word: a, far, impressive, is, no, that
+0XC65277	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XC6529A	12		@[10] attack miss[1B]	19	keep every word: miss
+0XC65366	20		@M was defeated in battle[1B]	25	keep every word: was
+0XC6550C	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XC65697	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XC656ED	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XC6570C	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XC65771	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XC657D1	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XC65835	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XC6585F	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XC65906	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XC65929	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XC65937	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XC65969	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XC659A4	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XC702A6	35	そういえば{1A}ギールの奴\n{1A}いつになく{1A}あわてて\n{1A}帰ってきたが…	Speaking of which, Gheel\ncame back in a panic,\nmore than ever...	54	keep every word: Gheel, a
+0XC70323	48	でも…{1A}浮遊城の扉は{1A}固く\n{1A}閉じられて{1A}とても入ることは…\n{1A}そ{1A}そうだわ{1B}	But...the floating castle door is solid.\nClosed and very intrusive...\nThat's right	73	keep every word: very
+0XC770BF	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XC770E2	12		@[10] attack miss[1B]	19	keep every word: miss
+0XC771AE	20		@M was defeated in battle[1B]	25	keep every word: was
+0XC77354	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XC774DF	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XC77535	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XC77554	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XC775B9	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XC77619	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XC7767D	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XC776A7	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XC7787E	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XC778A1	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XC778AF	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XC778E1	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XC7791C	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XD14AE4	46	·15·つの力を合せよ{1B}\n{1A}結集し{1A}·15·体を成せ{1B}\n{1A}姿を見せよ{1A}我がドラゴンよ{1B}	Combine your [15] powers!\nGather and form [15] bodies!\nShow yourself, my dragon!	68	keep every word: bodies
+0XD14BF0	30	＠Ｍたちは\n平和の神の声に{1A}呼び止められた{1B}	@M and co. halted by\n{1A}peace god's voice[1B]	41	keep every word: by
+0XD192F4	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XD19317	12		@[10] attack miss[1B]	19	keep every word: miss
+0XD193E3	20		@M was defeated in battle[1B]	25	keep every word: was
+0XD19589	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XD19844	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XD1989A	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XD198B9	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XD1991E	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XD1997E	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XD199E2	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XD19A0C	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XD19AB3	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XD19AD6	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XD19AE4	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XD19B16	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XD19B51	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XD4037F	60	思いやりのある{1A}あたたかな心\n{1A}信頼と友情{1A}そして愛と勇気\n{1A}それも皆{1A}人々には{1A}大切なもの	A caring, warm heart.\nTrust and friendship, love\nand courage. All are\nprecious to all people.	86	keep every word: are
+0XD403BD	50	大切なものを汚し{1A}奪おうとする\n{1A}邪悪の者らと{1A}よく戦い\n{1A}取り戻してきてくれた	You fought well against the\nevil ones who defile and\nseize precious things, and\nwon them back.	74	keep every word: You, and, defile, the, well
+0XD840E9	45	北{1A}マランゼの村\n{1A}東{1A}モンビットの遺跡\n{1A}南{1A}高山のため通行不可	North: Maranze Village\nEast: Monbit Ruins\nSouth: High mountains, no passage	60	keep every word: Maranze, North, Village, no
+0XD8D363	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XD8D386	12		@[10] attack miss[1B]	19	keep every word: miss
+0XD8D452	20		@M was defeated in battle[1B]	25	keep every word: was
+0XD8D728	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XD8D8B3	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XD8D909	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XD8D928	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XD8D98D	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XD8D9ED	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XD8DA51	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XD8DA7B	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XD8DB22	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XD8DB45	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XD8DB53	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XD8DB85	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XD8DBC0	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XD9C2DE	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XD9C301	12		@[10] attack miss[1B]	19	keep every word: miss
+0XD9C3CD	20		@M was defeated in battle[1B]	25	keep every word: was
+0XD9C6A3	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XD9C82E	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XD9C884	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XD9C8A3	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XD9C908	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XD9C968	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XD9C9CC	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XD9C9F6	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XD9CA9D	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XD9CAC0	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XD9CACE	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XD9CB00	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XD9CB3B	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XDBD8DD	18	邪悪の者の{1A}先制攻撃{1B}	Evil's preemptive strike[1B]	26	keep every word: strike
+0XDBD900	12		@[10] attack miss[1B]	19	keep every word: miss
+0XDBDAFC	20		@M was defeated in battle[1B]	25	keep every word: was
+0XDBDCA2	15		@[10]'s light wall gone[1B]	25	keep every word: gone
+0XDBDE2D	16	＠·10·は\nシビレ毒を{1A}はいた{1B}	@[10] spat{1A}numb venom[1B]	28	keep every word: spatnumb, venom
+0XDBDE83	16		@[10]has\nfired a {1A}boomerang[1B]	29	keep every word: a
+0XDBDEA2	15	＠·10·は\nマヒ毒を{1A}はいた{1B}	@[10] spat\nnumb venom[1B]	23	keep every word: venom
+0XDBDF07	16	＠·10·は\n吹雪を{1A}おこした{1B}	@[10] raised a blizzard[1B]	24	keep every word: a
+0XDBDF67	23	泥人形は\n邪悪の魔法を{1A}うけた{1B}	Clay doll has\nreceived {1A}evil magic[1B]	36	keep every word: Clay, doll, has
+0XDBDFCB	20	＠·10·は\n攻撃を{1A}封じられている{1B}	@[10]has\nbeen {1A}sealed from attack[1B]	35	keep every word: attack, from
+0XDBDFF5	20		@[10]has\nbeen {1A}sealed from action[1B]	35	keep every word: action, from
+0XDBE09C	16	＠·11·は\n金縛りが{1A}とけた{1B}	@[11]'s bind broke[1B]	23	keep every word: bind, broke
+0XDBE0BF	13		@[10]'s @[11]attack[1B]	21	keep every word: attack
+0XDBE0CD	16	＠Ｄは\n大声で{1A}ほえた{1B}	@D gave a loud roar[1B]	23	keep every word: a, gave, loud, roar
+0XDBE0FF	15	＠·11·の\n毒が{1A}きえさった{1B}	@[11] poison is gone[1B]	24	keep every word: gone, is
+0XDBE13A	22	＠·11·は\n＠·10·の攻撃を\nはね返した{1B}	@[11] parried @[10]'s attack[1B]	35	keep every word: attack, parried
+0XDCC638	20	なんと{1B}\n{1A}·15·枚と交換ですか？\n{1A}	What!\nExchange for [15] tickets?\n	28	keep every word: tickets
+0XDCC990	12	券が{1A}こーんなだぜっ{1B}	Ticket is so huge[1B]	18	keep every word: so
+0XDD5954	90	·11·等を{1A}当てれば\n{1A}すてきな品物と{1A}交換できる\n{1A}当たり券を{1A}さしあげますよ{1B}\n{1E}さあ{1A}さあ\n{1A}レースも{1A}今や最高潮だ{1B}\n{1A}券·11·枚{1A}·11··10··10·ゴールドだよ{1B}	[11] etc.\nCan be exchanged for nice items\nI'll give you a winning ticket.\nCome on, come on\nThe race is now at its peak.\nTickets [11][10][10]Gold	138	keep every word: a
+0XDD5EFB	23	やっぱし\n{1A}ハダォは{1A}寒いのねん\n{1A}グシュッ	As I thought,\nHadao is cold.\nSniff.	32	keep every word: cold., is
+0XDE6C2E	112	第·12·部{1A}ふしぎふしぎの\n{1A}大マージックを\n{1A}ご覧いただきましょう{1B}\n{1E}お客様に{1A}ご注意いたします\n{1A}舞台には{1A}あき缶やゴミは\n{1A}投げないよう{1A}お願いします\n{1E}それでは\n{1A}始まり{1A}始まりーっ{1B}\n{1A}	Part 12 Mysterious Mysterious\nbig magic\nLet's take a look\nA reminder to our customers\nNo empty cans or trash on the stage.\nPlease do not throw\nWell then\nThe beginning, the beginning...	170	keep every word: A, The, Well, a, customers, on
+0XE04341	43	待ちに待った\n{1A}平和な世界が{1A}やっと…\n{1A}やっと{1A}実現したんですね{1B}	I've been waiting for this.\nA peaceful world at last...\nIt has finally come true.	65	keep every word: A, for, this., true.

@@ -1,0 +1,115 @@
+key	class	jp	jp_hex	en	cells	art_cells	patch_location	surface	note
+menu_talk	menu-label-art	はなす	ca c5 bd	Talk	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+menu_esp	menu-label-art	ねんぱ	c8 dd 27	Psi	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+menu_magic	menu-label-art	まほう	cf ce b3	Magic	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+menu_fly	menu-label-art	とぶ	c4 20 24	Fly	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+menu_leave	menu-label-art	おりる	b5 d8 d9	Leave	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+menu_items	menu-label-art	どうぐ	ee b3 e2	Items	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+menu_stats	menu-label-art	つよさ	c2 d6 bb	Stats	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+menu_equip	menu-label-art	そうび	bf b3 23	Equip	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+menu_mode	menu-label-art	モード	93 19 0e	Mode	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+menu_seal	menu-label-art	モンビットの印	93 9d 10 6f 84 c9 3d	Monbit Seal	7		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+seal_look	menu-label-ascii	みる	d0 d9	See	2		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+item_use	menu-label-ascii	つかう	c2 b6 b3	Use	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+store_deposit	menu-label-ascii	あずける	b1 e7 b9 d9	Store	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+money_gold	menu-label-ascii	おかね	b5 b6 c8	Gold	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+item_use2	menu-label-ascii	つかう	c2 b6 b3	Use	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+shop_buy	menu-label-ascii	ものをかう	d3 c9 a6 b6 b3	Buy	5		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+shop_sell	menu-label-ascii	ものをうる	d3 c9 a6 b3 d9	Sell	5		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+item_look	menu-label-ascii	ものをみる	d3 c9 a6 d0 d9	Look	5		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+item_dispel	menu-label-ascii	のろい	c9 db b2 c4 b8	Curse	5		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+item_grow	menu-label-ascii	そだつ	be b2 c1 ae b3	Grow	5		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+item_take	menu-label-ascii	とる	cb b7 ea bd	Take	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+item_items	menu-label-ascii		ee b3 e2	Item	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+item_give	menu-label-ascii	わたす	dc c0 bd	Give	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+item_drop	menu-label-ascii	すてる	bd c3 d9	Drop	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+stat_attack	menu-label-ascii		ba b3 e3 b7 20	ATK	5		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+stat_defence	menu-label-ascii		26 b3 e1 ae 20	DEF	5		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+stat_speed	menu-label-ascii		bd 22 d4 bb 20	SPD	5		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attack_bite	menu-label-ascii		b6 d0 c2 b7	Bite	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+course1	menu-label-ascii		31 7a 19 7d	Crs1	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+course2	menu-label-ascii		32 7a 19 7d	Crs2	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+course3	menu-label-ascii		33 7a 19 7d	Crs3	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+course4	menu-label-ascii		34 7a 19 7d	Crs4	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+course5	menu-label-ascii		35 7a 19 7d	Crs5	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attack_kick	menu-label-ascii		77 6f 78	Kick	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attack_lick	menu-label-ascii		c5 d2 d9	Lick	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attack_fear	menu-label-ascii		b2 b6 b8	Fear	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attack_multi3	menu-label-ascii		20 33 da dd ba b3 e3 b7	 3-Hit	8		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attack_multi2	menu-label-ascii		20 32 ea dd ba b3 e3 b7	 2-Stage	8		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attr_guts	menu-label-ascii		00 6f 82 20	Guts	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attr_luck	menu-label-ascii		b3 20 dd 20	Luck	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attr_love	menu-label-ascii		b1 20 b2 20	Love	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attack_horn	menu-label-art		82 89	Horn	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+attack_claw	menu-label-art		82 92	Claw	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+attack_punch	menu-label-art		14 9d 81	Punch	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+attack_guard	menu-label-art		b6 22 b3	Guard	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+attr_valor	menu-label-art		d5 b3 b7 20	Valor	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+attr_sense	menu-label-art		b6 20 dd 20	Sense	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+attr_wisdom	menu-label-art		c1 20 b4 20	Wisdom	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	tile-art frozen label
+magic_revive	menu-label-ascii		cc af b6 c2	Raise	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+class_shadow	menu-label-ascii		20 b6 e3 be dd bc de 20	 SHADOW:	8		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attack_tail	menu-label-ascii		bc af 2b	Tail	3		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+attack_multi3b	menu-label-ascii		20 33 ea dd ba b3 e3 b7	 3-Stage	8		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+magic_charm	menu-label-ascii		cf e6 c5 b2	Save	4		build/tr/menu_labels.tsv	field-menu/save/shop composer block	bold-ASCII composer label
+title_start	tile-label-title	ＳＴＡＲＴ	82728273826082718273	START	5	ascii-pair	build/labels_patch.py	title/menu	drawn by $76FE string drawer; frozen
+title_continue	tile-label-title	ＣＯＮＴＩＮＵＥ	8262826e826d82738268826d82748264	CONTINUE	8	ascii-pair	build/labels_patch.py	title/menu	drawn by $76FE string drawer; frozen
+prompt_yesno	tile-label-title	はい　　　いいえ	82cd82a281408140814082a282a282a6	YES        NO 	8	ascii-pair	build/labels_patch.py	confirmation prompt	drawn by $76FE string drawer; frozen
+place_field_1	tile-label-place	ユーアランド	951971979d0e	Yourland	6		build/place_names_patch.py	field menu / save slot / gold box fields (ud 0x89071)	six-cell place-name field frozen name
+place_field_2	tile-label-place	カリアランド	769871979d0e	Karialand	6		build/place_names_patch.py	field menu / save slot / gold box fields (ud 0x89071)	six-cell place-name field frozen name
+place_field_3	tile-label-place	シーアランド	7c1971979d0e	Sealand	6		build/place_names_patch.py	field menu / save slot / gold box fields (ud 0x89071)	six-cell place-name field frozen name
+place_field_4	tile-label-place	アメリランド	719298979d0e	Amerirand	6		build/place_names_patch.py	field menu / save slot / gold box fields (ud 0x89071)	six-cell place-name field frozen name
+place_field_5	tile-label-place	オースランド	75197d979d0e	Ausland	6		build/place_names_patch.py	field menu / save slot / gold box fields (ud 0x89071)	six-cell place-name field frozen name
+place_field_6	tile-label-place	フユウ	8c9573202020	Fuyuu	6		build/place_names_patch.py	field menu / save slot / gold box fields (ud 0x89071)	six-cell place-name field frozen name
+status_label_1	tile-label-status	ちえ:	c1b4de20202020	WIS:	7	c1b4de20202020	build/status_labels_patch.py	status panel labels	frozen status label
+status_label_2	tile-label-status	せいめいか:	beb2d2b2dfde20	VIT:	7	beb2d2b2dfde20	build/status_labels_patch.py	status panel labels	frozen status label
+status_label_3	tile-label-status	ちから:	c1b6d7de202020	STR:	7	c1b6d7de202020	build/status_labels_patch.py	status panel labels	frozen status label
+status_label_4	tile-label-status	すばやさ:	bd22d4bbde2020	SPD:	7	bd22d4bbde2020	build/status_labels_patch.py	status panel labels	frozen status label
+status_label_5	tile-label-status	こうげきか:	bab3e3b7dfde20	ATK:	7	bab3e3b7dfde20	build/status_labels_patch.py	status panel labels	frozen status label
+status_label_6	tile-label-status	ぼうぎょか:	26b3e1aedfde20	DEF:	7	26b3e1aedfde20	build/status_labels_patch.py	status panel labels	frozen status label
+status_label_7	tile-label-status	さいだいHP:	bbb2eab24850de	MAX HP:	7	bbb2eab24850de	build/status_labels_patch.py	status panel labels	frozen status label
+status_label_8	tile-label-status	さいだいMP:	bbb2eab24d50de	MAX MP:	7	bbb2eab24d50de	build/status_labels_patch.py	status panel labels	frozen status label
+status_level	tile-label-status	レベル	9a1299	Lvl	3	9a1299	build/status_labels_patch.py	status panel level row	frozen status label
+banner_2628ac	tile-label-banner	トコス	836783528358	Tokos	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_2872ef	tile-label-banner	ランダ	83898393835f	Randa	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_2be2b4	tile-label-banner	ドイル	83688343838b	Doyle	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_3883f9	tile-label-banner	リスカ	838a8358834a	Riska	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_39aa3c	tile-label-banner	サニア	8354836a8341	Sania	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_3bf4d4	tile-label-banner	アルジ	8341838b8357	Arji	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_3e47f7	tile-label-banner	ゴラン	835383898393	Golan	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_489a97	tile-label-banner	ヤンプ	838483938376	Yamp	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_49c1ba	tile-label-banner	ペノン	8379836d8393	Penon	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_4f7c9d	tile-label-banner	トムス	836783808358	Tomus	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_52f1aa	tile-label-banner	アルマ	8341838b837d	Alma	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_6fa755	tile-label-banner	ムスク	83808358834e	Musk	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_743f5b	tile-label-banner	タリア	835e838a8341	Talia	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_77b11d	tile-label-banner	ゼルス	835b838b8358	Zelus	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_78d74d	tile-label-banner	カプル	834a8376838b	Kaple	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_79fcc5	tile-label-banner	ウタル	8345835e838b	Utal	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_7b1eb7	tile-label-banner	ウルバ	8345838b836f	Ulba	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_80e41c	tile-label-banner	エルパ	8347838b8370	Elpa	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_88ec07	tile-label-banner	ベラン	837883898393	Beran	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_8a1186	tile-label-banner	ガスタ	834b8358835e	Gasta	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_8b32d2	tile-label-banner	ランス	838983938358	Reims	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_8c5dcf	tile-label-banner	タルク	835e838b834e	Tark	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_8d8369	tile-label-banner	トレモ	8367838c8382	Tremo	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_4d349b	tile-label-banner	ビマール	8372837d815b838b	Bimaal	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_3ad3aa	tile-label-banner	カバロ	834a836f838d	Kabaro	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_7561a8	tile-label-banner	セリナ	835a838a8369	Selina	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_86a0f4	tile-label-banner	リントン	838a839383678393	Linton	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_22b8b6	tile-label-banner	ノール	836d815b838b	Noor	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_27524a	tile-label-banner	エーデン	8347815b83668393	Eden	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_2d1089	tile-label-banner	エーデン	8347815b83668393	Eden	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_2ac021	tile-label-banner	マール	837d815b838b	Marl	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_768b45	tile-label-banner	トレーク	8367838c815b834e	Trek	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_7c441f	tile-label-banner	デール	8366815b838b	Dale	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_7d7170	tile-label-banner	ターラ	835e815b8389	Tara	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_7fbe38	tile-label-banner	ロールック	838d815b838b8362834e	Rolook	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_844fad	tile-label-banner	オーガ	8349815b834b	Oga	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_8579a4	tile-label-banner	ノートン	836d815b83678393	Norton	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_87c91b	tile-label-banner	バニール	836f836a815b838b	Banir	6		build/ui_banner_patch.py	HUD place-name banner (inline script field)	frozen place name / tile glyph canon
+banner_2998f8	tile-label-banner	カバチ	834a836f8360	Kabachi	7		build/ui_banner_patch.py	HUD place-name banner (inline script field)	seven-cell long name; NAME-1 widened 0x50 descriptor
+banner_3760a8	tile-label-banner	モッコロ	838283628352838d	Mokkoro	7		build/ui_banner_patch.py	HUD place-name banner (inline script field)	seven-cell long name; NAME-1 widened 0x50 descriptor
+banner_3d2136	tile-label-banner	トルポノ	8367838b837c836d	Torpono	7		build/ui_banner_patch.py	HUD place-name banner (inline script field)	seven-cell long name; NAME-1 widened 0x50 descriptor
+banner_51ce1f	tile-label-banner	ポロッサ	837c838d83628354	Porossa	7		build/ui_banner_patch.py	HUD place-name banner (inline script field)	seven-cell long name; NAME-1 widened 0x50 descriptor
+banner_7e95c0	tile-label-banner	マランゼ	837d83898393835b	Maranze	7		build/ui_banner_patch.py	HUD place-name banner (inline script field)	seven-cell long name; NAME-1 widened 0x50 descriptor

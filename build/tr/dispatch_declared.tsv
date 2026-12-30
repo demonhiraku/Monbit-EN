@@ -1,0 +1,22 @@
+# declared runtime dispatch sites - build/dispatch_census.py --tsv
+# site_bank	site_addr	opcode	operand	note
+68	C064	6C	386C	not in the traced map
+68	C586	6C	3838	not in the traced map
+68	DEA7	6C	2E73	not in the traced map
+80	413A	6C	2023	not in the traced map
+80	41A9	6C	2023	not in the traced map
+80	491A	7C	204A	not in the traced map
+80	5DCF	7C	204C	not in the traced map
+81	6150	7C	20A9	not in the traced map
+81	6160	6C	28A9	not in the traced map
+81	63E5	6C	2033	not in the traced map
+81	727F	6C	2075	not in the traced map
+81	7394	7C	348D	not in the traced map
+81	73CF	7C	36AD	not in the traced map
+81	73E0	7C	348D	not in the traced map
+81	7590	7C	348D	not in the traced map
+81	75EA	6C	2DEE	not in the traced map
+81	7C99	7C	2385	not in the traced map
+81	7C9E	7C	2485	not in the traced map
+82	8888	6C	2005	not in the traced map
+82	8BC2	6C	20F8	not in the traced map

@@ -1,0 +1,631 @@
+offset	bytes	start_how	ja	why
+0xb5d65	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb5d6a	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb5d78	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb5d7f	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb5d86	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb5da2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb5da7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x133fd6	22	table	毒沼でのダメージを\n減らすことができる	00 on both sides, item effect table; was in corpus.tsv only
+0x15f384	6	walk	トビー	same bytes as 0xb5d34
+0x15f3b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x15f3ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x15f3c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x15f3cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x15f3d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x15f3f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x15f3f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x171984	6	walk	トビー	same bytes as 0xb5d34
+0x1719b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1719ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1719c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1719cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1719d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1719f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1719f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x183f84	6	walk	トビー	same bytes as 0xb5d34
+0x183fb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x183fba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x183fc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x183fcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x183fd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x183ff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x183ff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x196584	6	walk	トビー	same bytes as 0xb5d34
+0x1965b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1965ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1965c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1965cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1965d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1965f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1965f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1a8b84	6	walk	トビー	same bytes as 0xb5d34
+0x1a8bb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1a8bba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1a8bc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1a8bcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1a8bd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1a8bf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1a8bf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1bb184	6	walk	トビー	same bytes as 0xb5d34
+0x1bb1b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1bb1ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1bb1c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1bb1cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1bb1d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1bb1f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1bb1f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1cd784	6	walk	トビー	same bytes as 0xb5d34
+0x1cd7b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1cd7ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1cd7c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1cd7cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1cd7d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1cd7f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1cd7f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1dfd84	6	walk	トビー	same bytes as 0xb5d34
+0x1dfdb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1dfdba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1dfdc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1dfdcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1dfdd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1dfdf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1dfdf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1f2384	6	walk	トビー	same bytes as 0xb5d34
+0x1f23b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1f23ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1f23c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1f23cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1f23d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1f23f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x1f23f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x204984	6	walk	トビー	same bytes as 0xb5d34
+0x2049b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2049ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2049c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2049cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2049d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2049f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2049f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x216f84	6	walk	トビー	same bytes as 0xb5d34
+0x216fb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x216fba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x216fc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x216fcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x216fd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x216ff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x216ff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x229584	6	walk	トビー	same bytes as 0xb5d34
+0x2295b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2295ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2295c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2295cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2295d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2295f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x2295f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x23bb84	6	walk	トビー	same bytes as 0xb5d34
+0x23bbb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x23bbba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x23bbc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x23bbcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x23bbd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x23bbf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x23bbf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x250378	95	pointer	＊＊{1A}警告{1B}{1B}{1A}＊＊\nバックアップＲＡＭが\n初期化されていません{1B}\n一度リセットして\nバックアップＲＡＭを初期化してから\nゲームをスタートして下さい	start proven: operand `E0 B0 18 B9` before it points at $B918 = this byte (narration $BA00 = 0x250460)
+0x281151	10	record	ププ{1A}プペ{1A}プウン	whole message: 00 before the 1E opener, 00 after; scene bank 0x28112B dialogue
+0x2d1865	7	1E	モー{1A}モー{1A}	same bytes as 0x2759bf
+0x2d186d	6	1E	んモォーッ	same bytes as 0x2759c7
+0x33cf84	6	walk	トビー	same bytes as 0xb5d34
+0x33cfb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x33cfba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x33cfc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x33cfcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x33cfd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x33cff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x33cff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x34f584	6	walk	トビー	same bytes as 0xb5d34
+0x34f5b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x34f5ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x34f5c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x34f5cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x34f5d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x34f5f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x34f5f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x361b84	6	walk	トビー	same bytes as 0xb5d34
+0x361bb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x361bba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x361bc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x361bcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x361bd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x361bf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x361bf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x3f4b84	6	walk	トビー	same bytes as 0xb5d34
+0x3f4bb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x3f4bba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x3f4bc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x3f4bcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x3f4bd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x3f4bf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x3f4bf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x42bd84	6	walk	トビー	same bytes as 0xb5d34
+0x42bdb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x42bdba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x42bdc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x42bdcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x42bdd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x42bdf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x42bdf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x43e384	6	walk	トビー	same bytes as 0xb5d34
+0x43e3b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x43e3ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x43e3c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x43e3cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x43e3d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x43e3f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x43e3f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x445b11	25	1E	＠Ｍ様{1B}\n上の溶岩を{1A}固めますか？	same bytes as 0x440c81
+0x450984	6	walk	トビー	same bytes as 0xb5d34
+0x4509b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4509ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4509c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4509cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4509d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4509f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4509f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x453b41	15	name	＠·10·は\n念波を使った{1B}	same bytes as 0x3575c0
+0x45b24e	15	walk	それは\nここでは{1A}使えない{1B}	no ledger row; same text as u_6bb37f51fa44
+0x462f84	6	walk	トビー	same bytes as 0xb5d34
+0x462fb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x462fba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x462fc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x462fcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x462fd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x462ff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x462ff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x475584	6	walk	トビー	same bytes as 0xb5d34
+0x4755b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4755ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4755c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4755cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4755d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4755f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4755f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4f5f84	6	walk	トビー	same bytes as 0xb5d34
+0x4f5fb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4f5fba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4f5fc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4f5fcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4f5fd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4f5ff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x4f5ff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x551d84	6	walk	トビー	same bytes as 0xb5d34
+0x551db5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x551dba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x551dc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x551dcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x551dd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x551df2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x551df7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x564384	6	walk	トビー	same bytes as 0xb5d34
+0x5643b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5643ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5643c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5643cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5643d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5643f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5643f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x588f84	6	walk	トビー	same bytes as 0xb5d34
+0x588fb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x588fba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x588fc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x588fcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x588fd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x588ff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x588ff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x59b584	6	walk	トビー	same bytes as 0xb5d34
+0x59b5b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x59b5ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x59b5c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x59b5cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x59b5d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x59b5f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x59b5f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5adb84	6	walk	トビー	same bytes as 0xb5d34
+0x5adbb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5adbba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5adbc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5adbcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5adbd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5adbf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5adbf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5c0184	6	walk	トビー	same bytes as 0xb5d34
+0x5c01b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5c01ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5c01c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5c01cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5c01d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5c01f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5c01f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5e4d84	6	walk	トビー	same bytes as 0xb5d34
+0x5e4db5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5e4dba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5e4dc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5e4dcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5e4dd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5e4df2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x5e4df7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x609984	6	walk	トビー	same bytes as 0xb5d34
+0x6099b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6099ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6099c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6099cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6099d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6099f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6099f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x640b84	6	walk	トビー	same bytes as 0xb5d34
+0x640bb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x640bba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x640bc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x640bcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x640bd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x640bf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x640bf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x653184	6	walk	トビー	same bytes as 0xb5d34
+0x6531b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6531ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6531c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6531cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6531d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6531f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6531f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x69c984	6	walk	トビー	same bytes as 0xb5d34
+0x69c9b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x69c9ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x69c9c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x69c9cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x69c9d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x69c9f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x69c9f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6a3de1	15	name	＠·10·は\n念波を使った{1B}	same bytes as 0x3575c0
+0x6aef84	6	walk	トビー	same bytes as 0xb5d34
+0x6aefb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6aefba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6aefc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6aefcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6aefd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6aeff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6aeff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6c1584	6	walk	トビー	same bytes as 0xb5d34
+0x6c15b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6c15ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6c15c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6c15cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6c15d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6c15f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x6c15f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x8a1bcb	2	plain	ブウ	00 on both sides, between two translated pig noises
+0x8a1bd7	3	plain	ピギー	00 on both sides, between two translated pig noises
+0x8b1784	6	walk	トビー	same bytes as 0xb5d34
+0x8b17b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x8b17ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x8b17c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x8b17cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x8b17d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x8b17f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x8b17f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x944784	6	walk	トビー	same bytes as 0xb5d34
+0x9447b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9447ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9447c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9447cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9447d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9447f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9447f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x97b984	6	walk	トビー	same bytes as 0xb5d34
+0x97b9b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x97b9ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x97b9c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x97b9cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x97b9d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x97b9f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x97b9f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x97dffe	15	name	＠·10·は\n念波を使った{1B}	same bytes as 0x3575c0
+0x98df84	6	walk	トビー	same bytes as 0xb5d34
+0x98dfb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x98dfba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x98dfc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x98dfcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x98dfd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x98dff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x98dff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9a0584	6	walk	トビー	same bytes as 0xb5d34
+0x9a05b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9a05ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9a05c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9a05cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9a05d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9a05f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9a05f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9b2b84	6	walk	トビー	same bytes as 0xb5d34
+0x9b2bb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9b2bba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9b2bc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9b2bcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9b2bd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9b2bf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9b2bf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9b53a2	15	name	＠·10·は\n念波を使った{1B}	same bytes as 0x3575c0
+0x9c5184	6	walk	トビー	same bytes as 0xb5d34
+0x9c51b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9c51ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9c51c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9c51cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9c51d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9c51f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9c51f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9d7784	6	walk	トビー	same bytes as 0xb5d34
+0x9d77b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9d77ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9d77c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9d77cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9d77d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9d77f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9d77f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9e9d84	6	walk	トビー	same bytes as 0xb5d34
+0x9e9db5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9e9dba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9e9dc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9e9dcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9e9dd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9e9df2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9e9df7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9fc384	6	walk	トビー	same bytes as 0xb5d34
+0x9fc3b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9fc3ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9fc3c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9fc3cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9fc3d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9fc3f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0x9fc3f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa0e984	6	walk	トビー	same bytes as 0xb5d34
+0xa0e9b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa0e9ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa0e9c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa0e9cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa0e9d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa0e9f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa0e9f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa20f84	6	walk	トビー	same bytes as 0xb5d34
+0xa20fb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa20fba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa20fc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa20fcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa20fd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa20ff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa20ff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa45b84	6	walk	トビー	same bytes as 0xb5d34
+0xa45bb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa45bba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa45bc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa45bcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa45bd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa45bf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa45bf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa58184	6	walk	トビー	same bytes as 0xb5d34
+0xa581b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa581ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa581c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa581cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa581d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa581f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa581f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa6a784	6	walk	トビー	same bytes as 0xb5d34
+0xa6a7b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa6a7ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa6a7c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa6a7cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa6a7d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa6a7f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa6a7f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa7cd84	6	walk	トビー	same bytes as 0xb5d34
+0xa7cdb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa7cdba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa7cdc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa7cdcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa7cdd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa7cdf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa7cdf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa8f384	6	walk	トビー	same bytes as 0xb5d34
+0xa8f3b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa8f3ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa8f3c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa8f3cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa8f3d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa8f3f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xa8f3f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaa1984	6	walk	トビー	same bytes as 0xb5d34
+0xaa19b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaa19ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaa19c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaa19cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaa19d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaa19f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaa19f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xab3f84	6	walk	トビー	same bytes as 0xb5d34
+0xab3fb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xab3fba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xab3fc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xab3fcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xab3fd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xab3ff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xab3ff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xac6584	6	walk	トビー	same bytes as 0xb5d34
+0xac65b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xac65ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xac65c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xac65cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xac65d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xac65f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xac65f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xad8b84	6	walk	トビー	same bytes as 0xb5d34
+0xad8bb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xad8bba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xad8bc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xad8bcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xad8bd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xad8bf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xad8bf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaeb184	6	walk	トビー	same bytes as 0xb5d34
+0xaeb1b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaeb1ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaeb1c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaeb1cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaeb1d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaeb1f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xaeb1f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xafd784	6	walk	トビー	same bytes as 0xb5d34
+0xafd7b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xafd7ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xafd7c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xafd7cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xafd7d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xafd7f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xafd7f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb0fd84	6	walk	トビー	same bytes as 0xb5d34
+0xb0fdb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb0fdba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb0fdc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb0fdcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb0fdd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb0fdf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb0fdf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb125a1	26	walk	邪悪の軍団は\n待ち伏せを{1A}していた{1B}\n{1A}	pointer $BB3F right before it; the same text follows again in this scene
+0xb22384	6	walk	トビー	same bytes as 0xb5d34
+0xb223b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb223ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb223c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb223cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb223d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb223f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb223f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb34984	6	walk	トビー	same bytes as 0xb5d34
+0xb349b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb349ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb349c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb349cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb349d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb349f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb349f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb46f84	6	walk	トビー	same bytes as 0xb5d34
+0xb46fb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb46fba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb46fc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb46fcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb46fd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb46ff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb46ff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb59584	6	walk	トビー	same bytes as 0xb5d34
+0xb595b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb595ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb595c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb595cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb595d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb595f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb595f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb6bb84	6	walk	トビー	same bytes as 0xb5d34
+0xb6bbb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb6bbba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb6bbc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb6bbcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb6bbd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb6bbf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb6bbf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb7e184	6	walk	トビー	same bytes as 0xb5d34
+0xb7e1b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb7e1ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb7e1c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb7e1cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb7e1d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb7e1f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb7e1f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb90784	6	walk	トビー	same bytes as 0xb5d34
+0xb907b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb907ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb907c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb907cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb907d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb907f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xb907f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc35d84	6	walk	トビー	same bytes as 0xb5d34
+0xc35db5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc35dba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc35dc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc35dcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc35dd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc35df2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc35df7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc48384	6	walk	トビー	same bytes as 0xb5d34
+0xc483b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc483ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc483c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc483cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc483d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc483f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc483f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc5a984	6	walk	トビー	same bytes as 0xb5d34
+0xc5a9b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc5a9ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc5a9c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc5a9cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc5a9d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc5a9f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc5a9f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc6cf84	6	walk	トビー	same bytes as 0xb5d34
+0xc6cfb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc6cfba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc6cfc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc6cfcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc6cfd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc6cff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc6cff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc7f584	6	walk	トビー	same bytes as 0xb5d34
+0xc7f5b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc7f5ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc7f5c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc7f5cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc7f5d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc7f5f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xc7f5f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd24b84	6	walk	トビー	same bytes as 0xb5d34
+0xd24bb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd24bba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd24bc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd24bcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd24bd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd24bf2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd24bf7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd92f84	6	walk	トビー	same bytes as 0xb5d34
+0xd92fb5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd92fba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd92fc8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd92fcf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd92fd6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd92ff2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xd92ff7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xda5584	6	walk	トビー	same bytes as 0xb5d34
+0xda55b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xda55ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xda55c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xda55cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xda55d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xda55f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xda55f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xdca184	6	walk	トビー	same bytes as 0xb5d34
+0xdca1b5	4	table	ツノ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xdca1ba	4	table	ツメ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xdca1c8	6	table	パンチ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xdca1cf	6	table	しっぽ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xdca1d6	6	table	キック	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xdca1f2	4	table	ＨＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xdca1f7	4	table	ＭＰ	word list of トビー/かみつき/攻撃力, 00 on both sides, one copy per scene bank
+0xdd4a8b	15	name	＠·10·は\n念波を使った{1B}	same bytes as 0x3575c0

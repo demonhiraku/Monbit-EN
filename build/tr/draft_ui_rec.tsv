@@ -1,0 +1,2075 @@
+offset	src_bytes	en
+0x0904CC	16	Invalid input.
+0x0904DD	24	No matching line.
+0x0904F6	23	Invalid input. Press
+0x090539	14	Defining macro
+0x090548	12	Searching
+0x090555	10	Explore
+0x090623	21	FE.CRF not found
+0x090646	28	No ID found.
+0x090663	20	Cannot jump.
+0x090678	18	Command repeat.
+0x09068b	30	No search string.
+0x0906aa	30	No file name.
+0x0906c9	22	Running GREP...
+0x0906F7	25	File not found.
+0x090718	32	Cannot open output file.
+0x0907BC	26	File not found.
+0x0907D7	22	Invalid file name.
+0x0907EE	18	Marked.
+0x090801	14	Saving now.
+0x090867	31	Abandoning save of current
+0x090887	30	Editing of current text
+0x0908A6	19	Abandoning current
+0x0908BA	30	Continue editing of current
+0x0908D9	30	Continue editing of all text.
+0x0908F8	31	Ending editor.
+0x090918	26	Ending save of all text.
+0x090933	28	Forcibly ending save of all
+0x090950	31	Operation of blocks.
+0x090970	21	Reading file.
+0x090986	29	Writing block buffer.
+0x0909A4	29	Printing block buffer.
+0x090F6E	31	Starting OS command.
+0x090F8E	31	System mode.
+0x090FAE	27	Displaying directory.
+0x090FCA	29	Displaying directory.
+0x090FE8	31	Starting child process.
+0x091008	28	Starting compiler.
+0x091025	19	Press other command
+0x091039	31	Press other, attack, other
+0x091059	25	Change current text
+0x091197	32	Press search text, attack
+0x0911B8	23	Go forward search text
+0x0911D0	23	Go backward search text
+0x0911E8	32	Press search cursor text
+0x091209	32	Go forward search cursor
+0x09122A	32	Go backward search cursor
+0x09124B	32	Press replace all text
+0x09126C	30	Press replace all text, no
+0x09128B	30	Replace all text, check.
+0x0912AA	30	Replace text, range.
+0x0912C9	32	Search again, attack, other.
+0x0912EA	25	Re-run previous search
+0x091304	32	Press grep, attack, other
+0x0914DA	35	Press margin change, attack
+0x0914FE	34	Right margin change
+0x091521	34	Left margin change
+0x0916BD	30	Cannot add more files
+0x0916DC	22	Invalid file name.
+0x0916F3	28	Already opened
+0x091710	10	Right marg
+0x0917BC	42	Press any key to return
+0x0917E7	52	Invalid file settings
+0x09181C	16	Press other, oth
+0x091ec4	49	Not enough disk space.\nChange the path name.
+0x091ef6	49	Try things like changing\nthe path name.
+0x091f28	49	When done, press a key.
+0x092002	49	When done, press a key.
+0x092077	48	Temporary file overflow
+0x0920A8	48	Processing interrupted. Take
+0x0920D9	48	Press ESC after confirming.
+0x0A3480	14	waka-chan
+0x0A348F	14	uri-chan
+0x0A349E	14	oka-chan
+0x0A34AD	14	naga-chan
+0x0A34BC	14	san-chan
+0x0A34CB	14	yon-chan
+0x0A34DA	14	gon-chan
+0x0A45B1	4	Mag
+0x0A45B6	6	Flee
+0x0A45BD	4	Item
+0x0A45C2	8	Shadow
+0x0A45CB	4	Def
+0x0b5d3b	8	Tomohon
+0x0b5d44	8	Traveler
+0x0b5d4d	14	Hero's Barzan
+0x0b5d5c	8	Onada
+0x0b5d6f	8	Bite
+0x0b5d8d	6	Atk
+0x0B5D94	6	DefPwr
+0x0B5D9B	6	Speed
+0x0B6AC4	8	Signet
+0x0B6ACD	10	Yua's Seal
+0x0B6AD8	10	Karia Seal
+0x0B6AE3	10	Shia Seal
+0x0B6AEE	10	Ameri Seal
+0x0B6AF9	10	Aus's Seal
+0x0B6C98	4	Mag
+0x0B6C9D	10	Message
+0x0b6ca8	8	World Map
+0x12A3BA	10	@[11]dropped
+0x12A3C5	27	Drop something?
+0x12A3E1	16	OK to drop @[11]?
+0x131A7A	54	<@[10]>MP@[11]\n[11]group[17][10]pts\n@[12]thunder spell
+0x131AB1	54	<@[10]>MP@[11]\n[11]group[11]@[12][10]pts\n[12]thunder spell
+0x131AE8	48	<@[10]>MP@[11]\n[11]HP[13][10]pts\nheal spell
+0x131B19	48	<@[10]>MP@[11]\n[11]HP[19][10]pts\nheal spell
+0x131B4A	43	<@[10]>MP@[11]\n[11]HPfull heal spell
+0x131B76	54	<@[10]>MP@[11]\nvisitedvillages or towns\ninstant return spell
+0x131BAD	56	<@[10]>MP @[11]\nRow of foes [16][15]pts\n@[12] Aurora
+0x131BE6	56	<@[10]>MP @[11]\nRow of foes [19][10]pts\n@[12] Aurora
+0x131C1F	57	<@[10]>MP @[11]\nRow of foes [11][17][10]pts\n@[12] Aurora
+0x131EBC	49	<@[10]>MP @[11]\nHeal [11] folk\n[11][18][10]pts
+0x131EEE	54	<@[10]>MP @[11]\nAll allies: heal\n[12][10][10]pts
+0x131F25	48	<@[10]>MP @[11]\nAll allies: full heal
+0x132108	56	<@[10]>MP @[11]\nErase magic/ability effects
+0x132141	57	@[10]>MP@[11]\npoisoned bodycure spell
+0x1323F2	57	@[10] MP@[11]\nSpell: all Def x[12] in battle.
+0x13242C	56	<@[10]>MP @[11]\nAll foes: [11][11][10]pts dmg\n@[12] airburst spell
+0x132465	56	<@[10]>MP @[11]\nAll foes: [11][16][10]pts dmg\n@[12] airburst spell
+0x13249E	52	@[10] MP@[11]\nBlinds foes, causing misses.
+0x1324D3	55	<@[10]>MP@[11]\n[11]enemies[13][10][10]pts\n@[12]fireball spell
+0x13250B	55	<@[10]>MP@[11]\n[11]enemies[13][16][10]pts\n@[12]fireball spell
+0x132543	55	<@[10]>MP@[11]\n[11]enemies[14][10][10]pts\n@[12]fireball spell
+0x13257B	52	<@[10]>MP @[11]\nAll foes: [11][10][10]pts dmg\n@[12] fire spell
+0x1325B0	52	<@[10]>MP @[11]\nAll foes: [11][13][15]pts dmg\n@[12] fire spell
+0x1325E5	52	<@[10]>MP @[11]\nAll foes: [11][18][10]pts\n@[12] fire spell
+0x13261A	57	<@[10]>MP @[11]\nFar foes: [18][10]pts dmg\n@[12] sonic spell
+0x132719	54	<@[10]>MP @[11]\nAll foes: [11][13][15]pts dmg\n@[12] lightning spell
+0x132750	54	<@[10]>MP @[11]\nAll foes: [11][16][15]pts dmg\n@[12] lightning spell
+0x132787	54	<@[10]>MP @[11]\nAll foes: [13][10][10]pts dmg\n@[12] lightning spell
+0x1327BE	53	<@[10]>MP @[11]\nAll foes: @[12][10][10]pts dmg\n[12] tornado spell
+0x132D19	47	@[11]evolvebeastsmysterious\nshining moss
+0x132D49	45	@[10] (lotus seed)\nThrow in a pond: a boat
+0x132D77	55	@[10](magic die)\n2 dice damage enemies\nmysterious die
+0x132DAF	51	@[11]Monbithigh priestfather\nletterson
+0x132DE3	54	@[11]Monbithigh priestalone\nlegendarydragon egg
+0x132E1A	34	@[10] (milk)\nCow milk; baby dragon food
+0x132E3D	49	@[10](poison grass)\nHerb clears all poison\nin the body
+0x132E6F	58	legendaryguardian
+0x132EAA	45	@[10] (pupu)\nCute; women keep this\nrare pet
+0x132ED8	50	magicring
+0x132F0B	51	medicinalmoss
+0x132F3F	53	medicinalmoss
+0x132F75	50	holyfruit
+0x132FA8	55	@[11]monstersnumbattacklower
+0x132FE0	48	@[11]milklongerbabydragon\ncriersuppresstool
+0x133011	52	@[10](vine rope)\nUsing itmakes vine
+0x133046	50	@[10](awakening pollen)\nWillbe awakened
+0x133079	41	@[10](paper)\nWhere Bimaal resides
+0x1330A3	41	@[10](secret medicine)
+0x1330CD	58	@[10](magic ring)\nmagicring that escapesto\nFrom towe
+0x133108	41	@[10] (dragon scale)\nIn battle: Def x [12]
+0x133132	38	@[10](dragon claw)\nIn battle, speed\nrises [12]x
+0x133159	56	@[10](charm powder)\nLures distantmonster
+0x133192	59	@[10](mud doll)\nmagicdoll made of red
+0x1331CE	54	@[10](dragon herb)\nFound onlyon poison
+0x133205	37	@[10](magnetite)
+0x133384	32	@[10](hook)\nHookmoves hanging cage
+0x1333A5	30	@[10](dirty stone)
+0x1333C4	28	@[10](dirty pot)\nolddirty pot
+0x1333E1	41	@[10](crest)\nMonbit royal familycrest
+0x13340B	50	@[10](warp orb)\nWarps you at once to any\nvillage or town you've seen
+0x13343E	38	@[10](napalm ball)\nThrown, it bursts\nand deals damage
+0x133465	28	@[10](gem)\nA shining, costly jewel
+0x133482	58	@[10](purple pearl)\nSaid to be hidden on some\nisland. Only [14] in all.
+0x1334BD	57	@[10](magic berry)\nEat it to restore all MP.\nYou can carry only [11].
+0x1334F7	59	@[10](sea horn)\nHoly-carved tool said to\ncalm the sea's whirlpools\nwith a woman's love
+0x133533	52	@[10](ice hammer)\nMagic hammer said to\nshatter even great icebergs
+0x133568	28	@[10]\nPure gold, priceless.
+0x133585	49	@[10]\nMagic flute that charms\nchildren who hear it.
+0x1335B7	48	@[10](truth orb)\nExposes false shapes\nand shows the true form
+0x133666	30	@[10](dirty dress)\nolddirty dress
+0x133685	33	@[10]\nDirty gem, no luster.
+0x1336A7	56	@[10](wood doll)\nA magic doll of hard wood\nthat takes hits for you
+0x13371F	54	@[10](genie lamp)\nMakes a wall of flame,\nsaid to stop blizzards
+0x133756	41	@[10](fine dress)\nA gorgeous dress with\ndelicate embroidery
+0x133780	31	@[10](dragon nut)\nStronger than the Dora berry
+0x1337A0	40	@[10]\nKey to the jail in\nGozamic's tower.
+0x1337F6	33	@[10](glass)\nA crow trinket\ndressed as a gem
+0x133818	29	@[10]\nHolebulgingbroken pot
+0x133836	33	@[10](pick ticket)\nPick a chest at the races
+0x133858	56	@[10](sealed pot)\nEvil pot; Rolock's folk\nare cursed and sealed in
+0x133891	52	@[10](magnifier)\nA convex lens that makes\nsmall things look big
+0x1338C6	49	@[10](blast shroom)\nThrown at evil troops, it\nbursts and does damage
+0x1338F8	56	@[10](holy arrow)\nA holy arrowhead with\npower to break evil wards
+0x133F97	49	@[10](@[12])\nMoss salve: heals [11][16][10]\npoints of HP on a wound{1A}
+0x133FC9	12	Antacid atta
+0x133FD6	22	Reduces damagepoison s
+0x133FED	17	Resistant to ice
+0x133FFF	35	Using itmagicmay restoresome
+0x134023	36	Equipping itdamagemay restoresome
+0x134048	17	@[14]MP restored lit
+0x13405A	25	Strong againstfirelightni
+0x134074	15	Easily dodgesat
+0x134084	15	Easily dodgesat
+0x134094	12	Strong again
+0x1340AA	11	Resists poi
+0x1340B6	32	Lightning strikeeasybut dodged
+0x1340D7	32	Lightning strikeeasybut dodged
+0x1340F8	32	Lightning strikeeasybut dodged
+0x134119	11	@[14]Fire appe
+0x134125	12	Sells forhig
+0x134132	18	Lightning strikeea
+0x134145	13	Chain attacks
+0x134153	10	@[14]Fire app
+0x13415E	20	@[14]Firelightningice b
+0x134173	13	Chain attacks
+0x134181	14	@[14]HP restored
+0x134190	19	@[14]Restores all HP
+0x1341A4	12	@[14]Damage all
+0x1341B1	15	Easily dodgesat
+0x1341C1	15	Easily dodgesat
+0x1341D1	15	Calms princess'
+0x1341E1	25	Strong againstfirelightni
+0x1341FB	37	@[10](@[12])\nEquipping it raises\n@[11]points
+0x134221	28	Effective vs distant
+0x13423E	37	@[10](@[12])\nEquipping it raises\n@[11]points
+0x134264	36	@[10](@[12])\nEquipping it raises\n@[11]points
+0x134289	34	@[10](@[12])\nEquipping it raises\n?points
+0x1343EC	16	Sturdy helmet
+0x1343FD	14	Sage's helmet
+0x13440C	12	Charm helmet
+0x134419	16	Hayabusa helmet
+0x13442A	14	Keikawa helmet
+0x134439	12	Traveler's h
+0x134446	12	River helmet
+0x134453	12	Iron helmet
+0x134460	14	Lightning mask
+0x13446F	12	Strange mask
+0x13447C	18	Shasha's mask
+0x1345CA	12	Wisdom helme
+0x1345D7	14	Courage helmet
+0x1345E6	20	Great Priest's helme
+0x1345FB	12	White ribbon
+0x134608	16	Star necklace
+0x134619	12	Moon pearl
+0x134626	20	Prince's crown
+0x13463B	16	Light crown
+0x13464C	14	Traveler's clo
+0x13465B	14	Sturdy clothes
+0x13466A	12	River armor
+0x134677	12	Dragon armor
+0x134684	12	iron armor
+0x134691	16	black armor
+0x1346A2	14	steel armor
+0x1346B1	16	dragon armor
+0x1346C2	16	hero armor
+0x1346D3	20	great priest armor
+0x1346E8	14	winged robe
+0x1346F7	12	linen robe
+0x134704	12	ice robe
+0x134711	14	magic robe
+0x134720	14	light robe
+0x13472F	10	river shie
+0x13473A	10	stone shie
+0x134745	10	iron shiel
+0x134750	12	eye shield
+0x13475D	12	laugh shield
+0x13476A	12	steel shield
+0x134777	14	eye shield
+0x134786	12	justice shie
+0x134793	14	hero shield
+0x1347A2	14	bean shield
+0x1347B1	14	shine shield
+0x1347C0	18	great priest shiel
+0x1347D3	10	star shiel
+0x1347DE	14	moon shield
+0x1347ED	14	full moon shie
+0x1347FC	12	light shield
+0x134809	12	foot bag
+0x134816	8	Explore
+0x13481f	8	Wood Bow
+0x134828	10	iron bow
+0x134833	12	wood bomb
+0x134840	16	steel bomb
+0x134851	8	Stone Ax
+0x13485A	10	iron axe
+0x134865	12	steel axe
+0x134872	14	iron bomb
+0x134881	10	stone swor
+0x13488C	10	iron sword
+0x134897	12	steel sword
+0x1348A4	14	hero sword
+0x1348B3	12	eye sword
+0x1348C0	14	stone sword
+0x1348CF	14	steel sword
+0x1348DE	16	dragon sword
+0x1348EF	12	empty sword
+0x1348FC	14	phantom sword
+0x13490B	14	ghost sword
+0x13491A	14	Sun's Sword
+0x134929	14	Silver's Shiel
+0x134938	18	Great Sword
+0x13494B	18	Great Sword
+0x13495E	18	No Water
+0x134971	12	No Star
+0x13497E	10	Bomb
+0x134989	18	Fast Bomb
+0x13499C	10	Tea Cup
+0x1349A7	14	Wind Tea Cup
+0x1349B6	10	River Whip
+0x1349C1	10	Thorn Whip
+0x1349CC	16	Dragon Whip
+0x1349DD	12	Greeting Sta
+0x1349EA	14	Recovery Staff
+0x1349F9	10	Love Staff
+0x134A04	12	Mana Staff
+0x134A11	12	Light Staff
+0x134a1e	8	Hammer
+0x134A27	12	Grand Hammer
+0x134A34	20	Power Hammer
+0x134A49	14	Unicorn Egg
+0x134A58	18	Mana Moss
+0x134A6B	14	Keikawa helmet
+0x134A7A	16	Shadow Mantle
+0x134A8B	14	Beast Mantle
+0x134A9A	18	Great Sword Mantle
+0x134AAD	20	Princess Earrings
+0x134AC2	20	Mana Earrings
+0x134AD7	18	Mist Earrings
+0x134AEA	18	Light Earrings
+0x134AFD	16	Gold Armor
+0x134B0E	16	Flower Necklace
+0x15B9AE	14	waka-chan
+0x15B9BD	14	uri-chan
+0x15B9CC	14	oka-chan
+0x15B9DB	14	naga-chan
+0x15B9EA	14	san-chan
+0x15B9F9	14	yon-chan
+0x15BA08	14	gon-chan
+0x15CAFF	4	Mag
+0x15CB04	6	Flee
+0x15CB0B	4	Item
+0x15CB10	8	Shadow
+0x15CB19	4	Def
+0x15F38B	8	Tomohon
+0x15F394	8	Traveler
+0x15F39D	14	Hero's Barzan
+0x15F3AC	8	Onada
+0x15F3BF	8	Bite
+0x15F3DD	6	Atk
+0x15F3E4	6	DefPwr
+0x15F3EB	6	Speed
+0x16DFAE	14	waka-chan
+0x16DFBD	14	uri-chan
+0x16DFCC	14	oka-chan
+0x16DFDB	14	naga-chan
+0x16DFEA	14	san-chan
+0x16DFF9	14	yon-chan
+0x16E008	14	gon-chan
+0x16F0FF	4	Mag
+0x16F104	6	Flee
+0x16F10B	4	Item
+0x16F110	8	Shadow
+0x16F119	4	Def
+0x17198B	8	Tomohon
+0x171994	8	Traveler
+0x17199D	14	Hero's Barzan
+0x1719AC	8	Onada
+0x1719BF	8	Bite
+0x1719DD	6	Atk
+0x1719E4	6	DefPwr
+0x1719EB	6	Speed
+0x1805AE	14	waka-chan
+0x1805BD	14	uri-chan
+0x1805CC	14	oka-chan
+0x1805DB	14	naga-chan
+0x1805EA	14	san-chan
+0x1805F9	14	yon-chan
+0x180608	14	gon-chan
+0x1816FF	4	Mag
+0x181704	6	Flee
+0x18170B	4	Item
+0x181710	8	Shadow
+0x181719	4	Def
+0x183F8B	8	Tomohon
+0x183F94	8	Traveler
+0x183F9D	14	Hero's Barzan
+0x183FAC	8	Onada
+0x183FBF	8	Bite
+0x183FDD	6	Atk
+0x183FE4	6	DefPwr
+0x183FEB	6	Speed
+0x192BAE	14	waka-chan
+0x192BBD	14	uri-chan
+0x192BCC	14	oka-chan
+0x192BDB	14	naga-chan
+0x192BEA	14	san-chan
+0x192BF9	14	yon-chan
+0x192C08	14	gon-chan
+0x193CFF	4	Mag
+0x193D04	6	Flee
+0x193D0B	4	Item
+0x193D10	8	Shadow
+0x193D19	4	Def
+0x19658B	8	Tomohon
+0x196594	8	Traveler
+0x19659D	14	Hero's Barzan
+0x1965AC	8	Onada
+0x1965BF	8	Bite
+0x1965DD	6	Atk
+0x1965E4	6	DefPwr
+0x1965EB	6	Speed
+0x1A51AE	14	waka-chan
+0x1A51BD	14	uri-chan
+0x1A51CC	14	oka-chan
+0x1A51DB	14	naga-chan
+0x1A51EA	14	san-chan
+0x1A51F9	14	yon-chan
+0x1A5208	14	gon-chan
+0x1A62FF	4	Mag
+0x1A6304	6	Flee
+0x1A630B	4	Item
+0x1A6310	8	Shadow
+0x1A6319	4	Def
+0x1A8B8B	8	Tomohon
+0x1A8B94	8	Traveler
+0x1A8B9D	14	Hero's Barzan
+0x1A8BAC	8	Onada
+0x1A8BBF	8	Bite
+0x1A8BDD	6	Atk
+0x1A8BE4	6	DefPwr
+0x1A8BEB	6	Speed
+0x1B77AE	14	waka-chan
+0x1B77BD	14	uri-chan
+0x1B77CC	14	oka-chan
+0x1B77DB	14	naga-chan
+0x1B77EA	14	san-chan
+0x1B77F9	14	yon-chan
+0x1B7808	14	gon-chan
+0x1B88FF	4	Mag
+0x1B8904	6	Flee
+0x1B890B	4	Item
+0x1B8910	8	Shadow
+0x1B8919	4	Def
+0x1BB18B	8	Tomohon
+0x1BB194	8	Traveler
+0x1BB19D	14	Hero's Barzan
+0x1BB1AC	8	Onada
+0x1BB1BF	8	Bite
+0x1BB1DD	6	Atk
+0x1BB1E4	6	DefPwr
+0x1BB1EB	6	Speed
+0x1C9DAE	14	waka-chan
+0x1C9DBD	14	uri-chan
+0x1C9DCC	14	oka-chan
+0x1C9DDB	14	naga-chan
+0x1C9DEA	14	san-chan
+0x1C9DF9	14	yon-chan
+0x1C9E08	14	gon-chan
+0x1CAEFF	4	Mag
+0x1CAF04	6	Flee
+0x1CAF0B	4	Item
+0x1CAF10	8	Shadow
+0x1CAF19	4	Def
+0x1CD78B	8	Tomohon
+0x1CD794	8	Traveler
+0x1CD79D	14	Hero's Barzan
+0x1CD7AC	8	Onada
+0x1CD7BF	8	Bite
+0x1CD7DD	6	Atk
+0x1CD7E4	6	DefPwr
+0x1CD7EB	6	Speed
+0x1DC3AE	14	waka-chan
+0x1DC3BD	14	uri-chan
+0x1DC3CC	14	oka-chan
+0x1DC3DB	14	naga-chan
+0x1DC3EA	14	san-chan
+0x1DC3F9	14	yon-chan
+0x1DC408	14	gon-chan
+0x1DD4FF	4	Mag
+0x1DD504	6	Flee
+0x1DD50B	4	Item
+0x1DD510	8	Shadow
+0x1DD519	4	Def
+0x1DFD8B	8	Tomohon
+0x1DFD94	8	Traveler
+0x1DFD9D	14	Hero's Barzan
+0x1DFDAC	8	Onada
+0x1DFDBF	8	Bite
+0x1DFDDD	6	Atk
+0x1DFDE4	6	DefPwr
+0x1DFDEB	6	Speed
+0x1EE9AE	14	waka-chan
+0x1EE9BD	14	uri-chan
+0x1EE9CC	14	oka-chan
+0x1EE9DB	14	naga-chan
+0x1EE9EA	14	san-chan
+0x1EE9F9	14	yon-chan
+0x1EEA08	14	gon-chan
+0x1EFAFF	4	Mag
+0x1EFB04	6	Flee
+0x1EFB0B	4	Item
+0x1EFB10	8	Shadow
+0x1EFB19	4	Def
+0x1F238B	8	Tomohon
+0x1F2394	8	Traveler
+0x1F239D	14	Hero's Barzan
+0x1F23AC	8	Onada
+0x1F23BF	8	Bite
+0x1F23DD	6	Atk
+0x1F23E4	6	DefPwr
+0x1F23EB	6	Speed
+0x200FAE	14	waka-chan
+0x200FBD	14	uri-chan
+0x200FCC	14	oka-chan
+0x200FDB	14	naga-chan
+0x200FEA	14	san-chan
+0x200FF9	14	yon-chan
+0x201008	14	gon-chan
+0x2020FF	4	Mag
+0x202104	6	Flee
+0x20210B	4	Item
+0x202110	8	Shadow
+0x202119	4	Def
+0x20498B	8	Tomohon
+0x204994	8	Traveler
+0x20499D	14	Hero's Barzan
+0x2049AC	8	Onada
+0x2049BF	8	Bite
+0x2049DD	6	Atk
+0x2049E4	6	DefPwr
+0x2049EB	6	Speed
+0x2135AE	14	waka-chan
+0x2135BD	14	uri-chan
+0x2135CC	14	oka-chan
+0x2135DB	14	naga-chan
+0x2135EA	14	san-chan
+0x2135F9	14	yon-chan
+0x213608	14	gon-chan
+0x2146FF	4	Mag
+0x214704	6	Flee
+0x21470B	4	Item
+0x214710	8	Shadow
+0x214719	4	Def
+0x216F8B	8	Tomohon
+0x216F94	8	Traveler
+0x216F9D	14	Hero's Barzan
+0x216FAC	8	Onada
+0x216FBF	8	Bite
+0x216FDD	6	Atk
+0x216FE4	6	DefPwr
+0x216FEB	6	Speed
+0x225BAE	14	waka-chan
+0x225BBD	14	uri-chan
+0x225BCC	14	oka-chan
+0x225BDB	14	naga-chan
+0x225BEA	14	san-chan
+0x225BF9	14	yon-chan
+0x225C08	14	gon-chan
+0x226CFF	4	Mag
+0x226D04	6	Flee
+0x226D0B	4	Item
+0x226D10	8	Shadow
+0x226D19	4	Def
+0x22958B	8	Tomohon
+0x229594	8	Traveler
+0x22959D	14	Hero's Barzan
+0x2295AC	8	Onada
+0x2295BF	8	Bite
+0x2295DD	6	Atk
+0x2295E4	6	DefPwr
+0x2295EB	6	Speed
+0x232C50	55	Mana Moss. Use on wounded
+0x232C88	41	Travel Knife. Atk+[17]
+0x232CB2	43	Travel Clothes Def+[16]
+0x2381B0	14	waka-chan
+0x2381BF	14	uri-chan
+0x2381CE	14	oka-chan
+0x2381DD	14	naga-chan
+0x2381EC	14	san-chan
+0x2381FB	14	yon-chan
+0x23820A	14	gon-chan
+0x2392F5	4	Mag
+0x2392FA	6	Flee
+0x239301	4	Item
+0x239306	8	Shadow
+0x23930F	4	Def
+0x23BB8B	8	Tomohon
+0x23BB94	8	Traveler
+0x23BB9D	14	Hero's Barzan
+0x23BBAC	8	Onada
+0x23BBBF	8	Bite
+0x23BBDD	6	Atk
+0x23BBE4	6	DefPwr
+0x23BBEB	6	Speed
+0x269941	38	Dagger. Atk+[11][12]
+0x269968	41	Travel Hat. Def+[12]
+0x269992	43	Travel Clothes Def+[16]
+0x2699BE	39	Mantle. Agi+[15]
+0x281DD4	40	Leather Helm. Def+[16]
+0x281DFD	41	Armor. Def+[12][10]
+0x281E27	39	Shield. Def+[19]
+0x2823A3	58	Numb Powder. Makes
+0x2823DE	53	Hoop. Instantly move
+0x2828E0	15	What do you
+0x2828F0	38	Dagger. Atk+[11][12]
+0x282917	40	Stone axe. Atk+[11][18]
+0x282940	38	Hammer. Atk+[12][12]
+0x282967	40	Copper sword. Atk+[12][17]
+0x28EE06	41	Travel Knife. Atk+[17]
+0x28EE30	38	Dagger. Atk+[11][12]
+0x28EE57	40	Stone axe. Atk+[11][18]
+0x2A1934	38	Dagger. Atk+[11][12]
+0x2A195B	40	Stone axe. Atk+[11][18]
+0x2A1984	38	Hammer. Atk+[12][12]
+0x2A1D5A	41	Travel Hat. Def+[12]
+0x2A1D84	40	Leather Helm. Def+[16]
+0x2A1DAD	44	Clothes Def+[11][10]
+0x2A1DDA	39	Shield. Def+[19]
+0x2AEE66	41	Travel Hat. Def+[12]
+0x2AEE90	44	Clothes Def+[11][10]
+0x2AEEBD	39	Mantle. Agi+[15]
+0x2C1D7A	55	Mana Moss. Use on wounded
+0x2C1DD5	53	Hoop. Instantly move
+0x307D2C	34	However, @[10]\nand must drop
+0x307D4F	14	@M\nused @[11]
+0x307D5E	19	before your eyes
+0x3395AE	14	waka-chan
+0x3395BD	14	uri-chan
+0x3395CC	14	oka-chan
+0x3395DB	14	naga-chan
+0x3395EA	14	san-chan
+0x3395F9	14	yon-chan
+0x339608	14	gon-chan
+0x33A6FF	4	Mag
+0x33A704	6	Flee
+0x33A70B	4	Item
+0x33A710	8	Shadow
+0x33A719	4	Def
+0x33CF8B	8	Tomohon
+0x33CF94	8	Traveler
+0x33CF9D	14	Hero's Barzan
+0x33CFAC	8	Onada
+0x33CFBF	8	Bite
+0x33CFDD	6	Atk
+0x33CFE4	6	DefPwr
+0x33CFEB	6	Speed
+0x34BBAE	14	waka-chan
+0x34BBBD	14	uri-chan
+0x34BBCC	14	oka-chan
+0x34BBDB	14	naga-chan
+0x34BBEA	14	san-chan
+0x34BBF9	14	yon-chan
+0x34BC08	14	gon-chan
+0x34CCFF	4	Mag
+0x34CD04	6	Flee
+0x34CD0B	4	Item
+0x34CD10	8	Shadow
+0x34CD19	4	Def
+0x34F58B	8	Tomohon
+0x34F594	8	Traveler
+0x34F59D	14	Hero's Barzan
+0x34F5AC	8	Onada
+0x34F5BF	8	Bite
+0x34F5DD	6	Atk
+0x34F5E4	6	DefPwr
+0x34F5EB	6	Speed
+0x35E1AE	14	waka-chan
+0x35E1BD	14	uri-chan
+0x35E1CC	14	oka-chan
+0x35E1DB	14	naga-chan
+0x35E1EA	14	san-chan
+0x35E1F9	14	yon-chan
+0x35E208	14	gon-chan
+0x35F2FF	4	Mag
+0x35F304	6	Flee
+0x35F30B	4	Item
+0x35F310	8	Shadow
+0x35F319	4	Def
+0x361B8B	8	Tomohon
+0x361B94	8	Traveler
+0x361B9D	14	Hero's Barzan
+0x361BAC	8	Onada
+0x361BBF	8	Bite
+0x361BDD	6	Atk
+0x361BE4	6	DefPwr
+0x361BEB	6	Speed
+0x37ED89	59	Moss of Great Vitality. Use\nrestore 17-10 HP.
+0x37EDE8	53	Hoop. Instantly move
+0x37EE1E	58	Numb Powder. Makes
+0x37EED0	40	Leather Helm Def+[16] worn
+0x37EEF9	41	Leather Armor. Equip: +20 defense
+0x37EF23	39	Leather Shield. Equip: +9 defense
+0x37EF4B	40	Copper Shield. Equip: +17 defense
+0x39108B	59	Moss of Great Vitality. Use\nrestore 17-10 HP.
+0x3910C7	50	Pacifier. Suppresses baby\nthan milk.
+0x3915B9	56	Wooden bow. Atk+[12][14]\nall foes.
+0x3915F2	40	Iron Axe. Equip to raise +32 attack
+0x39161B	40	Copper Sword. Equip to raise +27 attack
+0x3916AD	40	Leather Helm Def+[16] worn
+0x3916D6	41	Copper armor. Equip to raise
+0x391700	40	Copper Shield. Equip: +17 defense
+0x391729	44	Durable Cloak. Equip: +18 speed
+0x3B65C7	56	Wooden bow. Atk+[12][14]\nall foes.
+0x3B6600	40	Copper Sword. Equip to raise +27 attack
+0x3B6629	40	Iron Axe. Equip to raise +32 attack
+0x3B6A01	40	Leather Helm Def+[16] worn
+0x3B6A2A	41	Leather Armor. Equip: +20 defense
+0x3B6A54	40	Copper Shield. Equip: +17 defense
+0x3C700A	59	Moss of Great Vitality. Use\nrestore 17-10 HP.
+0x3C7C18	56	Wooden bow. Atk+[12][14]\nall foes.
+0x3C7C51	40	Stone Axe. Equip to raise +18 attack
+0x3C7C7A	38	Hammer. Equip to raise +22 attack
+0x3C7CA1	40	Copper Sword. Equip to raise +27 attack
+0x3DB5AB	56	Wooden bow. Atk+[12][14]\nall foes.
+0x3DB5E4	40	Copper Sword. Equip to raise +27 attack
+0x3DB60D	40	Iron Axe. Equip to raise +32 attack
+0x3DB636	42	Great Hammer. Equip to raise +36 attack
+0x3DBB68	40	Leather Helm Def+[16] worn
+0x3DBB91	41	Leather Armor. Equip: +20 defense
+0x3DBBBB	40	Copper Shield. Equip: +17 defense
+0x3DBBE4	44	Durable Cloak. Equip: +18 speed
+0x3EE090	19	And defense
+0x3EE0A4	40	Iron shield. Def+[12][17]\nworn.
+0x3EE0CD	44	Durable Cloak. Equip: +18 speed
+0x3F11B0	14	waka-chan
+0x3F11BF	14	uri-chan
+0x3F11CE	14	oka-chan
+0x3F11DD	14	naga-chan
+0x3F11EC	14	san-chan
+0x3F11FB	14	yon-chan
+0x3F120A	14	gon-chan
+0x3F22FF	4	Mag
+0x3F2304	6	Flee
+0x3F230B	4	Item
+0x3F2310	8	Shadow
+0x3F2319	4	Def
+0x3F4B8B	8	Tomohon
+0x3F4B94	8	Traveler
+0x3F4B9D	14	Hero's Barzan
+0x3F4BAC	8	Onada
+0x3F4BBF	8	Bite
+0x3F4BDD	6	Atk
+0x3F4BE4	6	DefPwr
+0x3F4BEB	6	Speed
+0x3FC0D0	37	@[10]\nThought Wave\nStatue inside\nempty
+0x3FC0F6	37	@[10]\nThought Wave\nStatue inside\nempty
+0x3FC11C	37	@[10]\nThought Wave\nStatue inside\nempty
+0x3FC142	37	@[10]\nThought Wave\nStatue inside\nempty
+0x3FC2BC	34	However, @[10]\nand must drop
+0x3FC2DF	37	@[10]\nThought Wave\nStatue inside\nempty
+0x3FC305	37	@[10]\nThought Wave\nStatue inside\nempty
+0x4283AE	14	waka-chan
+0x4283BD	14	uri-chan
+0x4283CC	14	oka-chan
+0x4283DB	14	naga-chan
+0x4283EA	14	san-chan
+0x4283F9	14	yon-chan
+0x428408	14	gon-chan
+0x4294FF	4	Mag
+0x429504	6	Flee
+0x42950B	4	Item
+0x429510	8	Shadow
+0x429519	4	Def
+0x42BD8B	8	Tomohon
+0x42BD94	8	Traveler
+0x42BD9D	14	Hero's Barzan
+0x42BDAC	8	Onada
+0x42BDBF	8	Bite
+0x42BDDD	6	Atk
+0x42BDE4	6	DefPwr
+0x42BDEB	6	Speed
+0x43A9AE	14	waka-chan
+0x43A9BD	14	uri-chan
+0x43A9CC	14	oka-chan
+0x43A9DB	14	naga-chan
+0x43A9EA	14	san-chan
+0x43A9F9	14	yon-chan
+0x43AA08	14	gon-chan
+0x43BAFF	4	Mag
+0x43BB04	6	Flee
+0x43BB0B	4	Item
+0x43BB10	8	Shadow
+0x43BB19	4	Def
+0x43E38B	8	Tomohon
+0x43E394	8	Traveler
+0x43E39D	14	Hero's Barzan
+0x43E3AC	8	Onada
+0x43E3BF	8	Bite
+0x43E3DD	6	Atk
+0x43E3E4	6	DefPwr
+0x43E3EB	6	Speed
+0x440C9B	19	\ncannot help you..
+0x440CC9	19	\ncannot help you..
+0x440CF7	19	\ncannot help you..
+0x440D25	19	\ncannot help you..
+0x440D53	19	\ncannot help you..
+0x440D81	19	\ncannot help you..
+0x440DAF	19	\ncannot help you..
+0x440DDD	19	\ncannot help you..
+0x440E0B	19	\ncannot help you..
+0x440E39	19	\ncannot help you..
+0x440E67	19	\ncannot help you..
+0x440E95	19	\ncannot help you..
+0x440EC3	19	\ncannot help you..
+0x440EF1	19	\ncannot help you..
+0x445B2B	19	\ncannot help you..
+0x445B59	19	\ncannot help you..
+0x445B87	19	\ncannot help you..
+0x445BB5	19	\ncannot help you..
+0x445BE3	19	\ncannot help you..
+0x445C11	19	\ncannot help you..
+0x445C3F	19	\ncannot help you..
+0x445C6D	19	\ncannot help you..
+0x445C9B	19	\ncannot help you..
+0x445CC9	19	\ncannot help you..
+0x44CFAE	14	waka-chan
+0x44CFBD	14	uri-chan
+0x44CFCC	14	oka-chan
+0x44CFDB	14	naga-chan
+0x44CFEA	14	san-chan
+0x44CFF9	14	yon-chan
+0x44D008	14	gon-chan
+0x44E0FF	4	Mag
+0x44E104	6	Flee
+0x44E10B	4	Item
+0x44E110	8	Shadow
+0x44E119	4	Def
+0x45098B	8	Tomohon
+0x450994	8	Traveler
+0x45099D	14	Hero's Barzan
+0x4509AC	8	Onada
+0x4509BF	8	Bite
+0x4509DD	6	Atk
+0x4509E4	6	DefPwr
+0x4509EB	6	Speed
+0x45F5AE	14	waka-chan
+0x45F5BD	14	uri-chan
+0x45F5CC	14	oka-chan
+0x45F5DB	14	naga-chan
+0x45F5EA	14	san-chan
+0x45F5F9	14	yon-chan
+0x45F608	14	gon-chan
+0x4606FF	4	Mag
+0x460704	6	Flee
+0x46070B	4	Item
+0x460710	8	Shadow
+0x460719	4	Def
+0x462F8B	8	Tomohon
+0x462F94	8	Traveler
+0x462F9D	14	Hero's Barzan
+0x462FAC	8	Onada
+0x462FBF	8	Bite
+0x462FDD	6	Atk
+0x462FE4	6	DefPwr
+0x462FEB	6	Speed
+0x471BAE	14	waka-chan
+0x471BBD	14	uri-chan
+0x471BCC	14	oka-chan
+0x471BDB	14	naga-chan
+0x471BEA	14	san-chan
+0x471BF9	14	yon-chan
+0x471C08	14	gon-chan
+0x472CFF	4	Mag
+0x472D04	6	Flee
+0x472D0B	4	Item
+0x472D10	8	Shadow
+0x472D19	4	Def
+0x47558B	8	Tomohon
+0x475594	8	Traveler
+0x47559D	14	Hero's Barzan
+0x4755AC	8	Onada
+0x4755BF	8	Bite
+0x4755DD	6	Atk
+0x4755E4	6	DefPwr
+0x4755EB	6	Speed
+0x48FC47	42	Great Hammer. Equip to raise +36 attack
+0x48FC72	57	Iron bow.\nAtk+[13][16]\nvs near/far foes\nwhen worn.
+0x48FCAC	40	Iron Axe. Equip to raise +32 attack
+0x4A3D76	41	Iron helmet. Def+[11][12]\nworn.
+0x4A3DA0	41	Copper armor. Equip to raise
+0x4A3DCA	40	Copper Shield. Equip: +17 defense
+0x4A3DF3	40	Iron shield. Def+[12][17]\nworn.
+0x4DD9DB	57	Iron bow.\nAtk+[13][16]\nvs near/far foes\nwhen worn.
+0x4DDA15	43	Steel axe (hagane no\nEquip it attack +14-17
+0x4DDA41	40	Iron Axe. Equip to raise +32 attack
+0x4DDA6A	40	Iron sword (tetsu\nEquip it attack +14-13
+0x4DDAFA	40	Iron shield. Def+[12][17]\nworn.
+0x4DDB23	41	Iron helmet. Def+[11][12]\nworn.
+0x4DDB4D	41	Iron armor. Def+[14][15]\nwhen worn.
+0x4F25AE	14	waka-chan
+0x4F25BD	14	uri-chan
+0x4F25CC	14	oka-chan
+0x4F25DB	14	naga-chan
+0x4F25EA	14	san-chan
+0x4F25F9	14	yon-chan
+0x4F2608	14	gon-chan
+0x4F36FF	4	Mag
+0x4F3704	6	Flee
+0x4F370B	4	Item
+0x4F3710	8	Shadow
+0x4F3719	4	Def
+0x4F5F8B	8	Tomohon
+0x4F5F94	8	Traveler
+0x4F5F9D	14	Hero's Barzan
+0x4F5FAC	8	Onada
+0x4F5FBF	8	Bite
+0x4F5FDD	6	Atk
+0x4F5FE4	6	DefPwr
+0x4F5FEB	6	Speed
+0x529980	41	Iron Helmet (tetsu). Equip: +12 defense
+0x5299AA	41	Iron armor. Def+[14][15]\nwhen worn.
+0x5299D4	40	Iron shield. Def+[12][17]\nworn.
+0x5299FD	43	Steel Shield (hagane). Equip: +35 defense
+0x5392FC	40	Iron sword (tetsu\nEquip it attack +14-13
+0x539325	56	Effective vs distant\nenemies. Attack +13-16
+0x53935E	57	Effective vs distant\nenemies. Attack +15-10
+0x539398	43	Steel axe (hagane no\nEquip it attack +14-17
+0x54E3B0	14	waka-chan
+0x54E3BF	14	uri-chan
+0x54E3CE	14	oka-chan
+0x54E3DD	14	naga-chan
+0x54E3EC	14	san-chan
+0x54E3FB	14	yon-chan
+0x54E40A	14	gon-chan
+0x54F4F5	4	Mag
+0x54F4FA	6	Flee
+0x54F501	4	Item
+0x54F506	8	Shadow
+0x54F50F	4	Def
+0x551D8B	8	Tomohon
+0x551D94	8	Traveler
+0x551D9D	14	Hero's Barzan
+0x551DAC	8	Onada
+0x551DBF	8	Bite
+0x551DDD	6	Atk
+0x551DE4	6	DefPwr
+0x551DEB	6	Speed
+0x5609AE	14	waka-chan
+0x5609BD	14	uri-chan
+0x5609CC	14	oka-chan
+0x5609DB	14	naga-chan
+0x5609EA	14	san-chan
+0x5609F9	14	yon-chan
+0x560A08	14	gon-chan
+0x561AFF	4	Mag
+0x561B04	6	Flee
+0x561B0B	4	Item
+0x561B10	8	Shadow
+0x561B19	4	Def
+0x56438B	8	Tomohon
+0x564394	8	Traveler
+0x56439D	14	Hero's Barzan
+0x5643AC	8	Onada
+0x5643BF	8	Bite
+0x5643DD	6	Atk
+0x5643E4	6	DefPwr
+0x5643EB	6	Speed
+0x5855AE	14	waka-chan
+0x5855BD	14	uri-chan
+0x5855CC	14	oka-chan
+0x5855DB	14	naga-chan
+0x5855EA	14	san-chan
+0x5855F9	14	yon-chan
+0x585608	14	gon-chan
+0x5866FF	4	Mag
+0x586704	6	Flee
+0x58670B	4	Item
+0x586710	8	Shadow
+0x586719	4	Def
+0x588F8B	8	Tomohon
+0x588F94	8	Traveler
+0x588F9D	14	Hero's Barzan
+0x588FAC	8	Onada
+0x588FBF	8	Bite
+0x588FDD	6	Atk
+0x588FE4	6	DefPwr
+0x588FEB	6	Speed
+0x597BAE	14	waka-chan
+0x597BBD	14	uri-chan
+0x597BCC	14	oka-chan
+0x597BDB	14	naga-chan
+0x597BEA	14	san-chan
+0x597BF9	14	yon-chan
+0x597C08	14	gon-chan
+0x598CFF	4	Mag
+0x598D04	6	Flee
+0x598D0B	4	Item
+0x598D10	8	Shadow
+0x598D19	4	Def
+0x59B58B	8	Tomohon
+0x59B594	8	Traveler
+0x59B59D	14	Hero's Barzan
+0x59B5AC	8	Onada
+0x59B5BF	8	Bite
+0x59B5DD	6	Atk
+0x59B5E4	6	DefPwr
+0x59B5EB	6	Speed
+0x5AA1B0	14	waka-chan
+0x5AA1BF	14	uri-chan
+0x5AA1CE	14	oka-chan
+0x5AA1DD	14	naga-chan
+0x5AA1EC	14	san-chan
+0x5AA1FB	14	yon-chan
+0x5AA20A	14	gon-chan
+0x5AB2FF	4	Mag
+0x5AB304	6	Flee
+0x5AB30B	4	Item
+0x5AB310	8	Shadow
+0x5AB319	4	Def
+0x5ADB8B	8	Tomohon
+0x5ADB94	8	Traveler
+0x5ADB9D	14	Hero's Barzan
+0x5ADBAC	8	Onada
+0x5ADBBF	8	Bite
+0x5ADBDD	6	Atk
+0x5ADBE4	6	DefPwr
+0x5ADBEB	6	Speed
+0x5BC7AE	14	waka-chan
+0x5BC7BD	14	uri-chan
+0x5BC7CC	14	oka-chan
+0x5BC7DB	14	naga-chan
+0x5BC7EA	14	san-chan
+0x5BC7F9	14	yon-chan
+0x5BC808	14	gon-chan
+0x5BD8FF	4	Mag
+0x5BD904	6	Flee
+0x5BD90B	4	Item
+0x5BD910	8	Shadow
+0x5BD919	4	Def
+0x5C018B	8	Tomohon
+0x5C0194	8	Traveler
+0x5C019D	14	Hero's Barzan
+0x5C01AC	8	Onada
+0x5C01BF	8	Bite
+0x5C01DD	6	Atk
+0x5C01E4	6	DefPwr
+0x5C01EB	6	Speed
+0x5E13AE	14	waka-chan
+0x5E13BD	14	uri-chan
+0x5E13CC	14	oka-chan
+0x5E13DB	14	naga-chan
+0x5E13EA	14	san-chan
+0x5E13F9	14	yon-chan
+0x5E1408	14	gon-chan
+0x5E24FF	4	Mag
+0x5E2504	6	Flee
+0x5E250B	4	Item
+0x5E2510	8	Shadow
+0x5E2519	4	Def
+0x5E4D8B	8	Tomohon
+0x5E4D94	8	Traveler
+0x5E4D9D	14	Hero's Barzan
+0x5E4DAC	8	Onada
+0x5E4DBF	8	Bite
+0x5E4DDD	6	Atk
+0x5E4DE4	6	DefPwr
+0x5E4DEB	6	Speed
+0x605FB0	14	waka-chan
+0x605FBF	14	uri-chan
+0x605FCE	14	oka-chan
+0x605FDD	14	naga-chan
+0x605FEC	14	san-chan
+0x605FFB	14	yon-chan
+0x60600A	14	gon-chan
+0x6070FF	4	Mag
+0x607104	6	Flee
+0x60710B	4	Item
+0x607110	8	Shadow
+0x607119	4	Def
+0x60998B	8	Tomohon
+0x609994	8	Traveler
+0x60999D	14	Hero's Barzan
+0x6099AC	8	Onada
+0x6099BF	8	Bite
+0x6099DD	6	Atk
+0x6099E4	6	DefPwr
+0x6099EB	6	Speed
+0x639223	47	Crystal knife (suishou\nEquip it attack +12-15
+0x639253	59	Boomerang (bu-me-ran)\nEquip it vs\nenemies. Attack +12-12
+0x63928F	42	Star knife (hoshi\nEquip it attack +13-15
+0x6392BA	43	Steel axe (hagane no\nEquip it attack +14-15
+0x639DB8	42	Moon veil (tsuki\nEquip it defense +12-10
+0x639DE3	43	Wing dress (tsubasa\nEquip it defense +13-17
+0x639E0F	41	Iron mask (tetsu\nEquip it defense +12-10
+0x639E39	40	Star Shield (hoshi). Equip: +32 defense
+0x63D1B0	14	waka-chan
+0x63D1BF	14	uri-chan
+0x63D1CE	14	oka-chan
+0x63D1DD	14	naga-chan
+0x63D1EC	14	san-chan
+0x63D1FB	14	yon-chan
+0x63D20A	14	gon-chan
+0x63E2E1	4	Mag
+0x63E2E6	6	Flee
+0x63E2ED	4	Item
+0x63E2F2	8	Shadow
+0x63E2FB	4	Def
+0x640B8B	8	Tomohon
+0x640B94	8	Traveler
+0x640B9D	14	Hero's Barzan
+0x640BAC	8	Onada
+0x640BBF	8	Bite
+0x640BDD	6	Atk
+0x640BE4	6	DefPwr
+0x640BEB	6	Speed
+0x64F7AE	14	waka-chan
+0x64F7BD	14	uri-chan
+0x64F7CC	14	oka-chan
+0x64F7DB	14	naga-chan
+0x64F7EA	14	san-chan
+0x64F7F9	14	yon-chan
+0x64F808	14	gon-chan
+0x6508FF	4	Mag
+0x650904	6	Flee
+0x65090B	4	Item
+0x650910	8	Shadow
+0x650919	4	Def
+0x65318B	8	Tomohon
+0x653194	8	Traveler
+0x65319D	14	Hero's Barzan
+0x6531AC	8	Onada
+0x6531BF	8	Bite
+0x6531DD	6	Atk
+0x6531E4	6	DefPwr
+0x6531EB	6	Speed
+0x698FAE	14	waka-chan
+0x698FBD	14	uri-chan
+0x698FCC	14	oka-chan
+0x698FDB	14	naga-chan
+0x698FEA	14	san-chan
+0x698FF9	14	yon-chan
+0x699008	14	gon-chan
+0x69A0FF	4	Mag
+0x69A104	6	Flee
+0x69A10B	4	Item
+0x69A110	8	Shadow
+0x69A119	4	Def
+0x69C98B	8	Tomohon
+0x69C994	8	Traveler
+0x69C99D	14	Hero's Barzan
+0x69C9AC	8	Onada
+0x69C9BF	8	Bite
+0x69C9DD	6	Atk
+0x69C9E4	6	DefPwr
+0x69C9EB	6	Speed
+0x6AB5AE	14	waka-chan
+0x6AB5BD	14	uri-chan
+0x6AB5CC	14	oka-chan
+0x6AB5DB	14	naga-chan
+0x6AB5EA	14	san-chan
+0x6AB5F9	14	yon-chan
+0x6AB608	14	gon-chan
+0x6AC6FF	4	Mag
+0x6AC704	6	Flee
+0x6AC70B	4	Item
+0x6AC710	8	Shadow
+0x6AC719	4	Def
+0x6AEF8B	8	Tomohon
+0x6AEF94	8	Traveler
+0x6AEF9D	14	Hero's Barzan
+0x6AEFAC	8	Onada
+0x6AEFBF	8	Bite
+0x6AEFDD	6	Atk
+0x6AEFE4	6	DefPwr
+0x6AEFEB	6	Speed
+0x6BDBAE	14	waka-chan
+0x6BDBBD	14	uri-chan
+0x6BDBCC	14	oka-chan
+0x6BDBDB	14	naga-chan
+0x6BDBEA	14	san-chan
+0x6BDBF9	14	yon-chan
+0x6BDC08	14	gon-chan
+0x6BECFF	4	Mag
+0x6BED04	6	Flee
+0x6BED0B	4	Item
+0x6BED10	8	Shadow
+0x6BED19	4	Def
+0x6C158B	8	Tomohon
+0x6C1594	8	Traveler
+0x6C159D	14	Hero's Barzan
+0x6C15AC	8	Onada
+0x6C15BF	8	Bite
+0x6C15DD	6	Atk
+0x6C15E4	6	DefPwr
+0x6C15EB	6	Speed
+0x703141	42	Equipping it raises\nyour defense
+0x70316C	43	Equipping it raises\nyour defense by 42
+0x703198	43	Steel shield (hagane)\nEquip it +35 defense
+0x74BF00	20	your defense +20
+0x74BF15	43	Equipping it raises\nyour defense by 42
+0x74BF41	41	Iron mask (tetsu\nEquip it defense +12-10
+0x74C2FA	42	Equipping it raises\nyour attack by 41
+0x74C325	59	Boomerang (Buumeran)\nyour attack +44\nagainst far, near
+0x74C361	43	Steel axe (hagane no\nEquip it attack +14-17
+0x74C38D	59	Raises your attack\nagainst distant foes\nby 50
+0x771F10	47	Equipping it raises\nattack by 30
+0x771F40	59	Boomerang (Buumeran)\nyour attack +44\nagainst far, near
+0x771F7C	42	Equipping it raises\nyour attack by 41
+0x771FA7	43	Steel axe (hagane no\nEquip it attack +14-17
+0x77203A	59	Moss of Great Vitality. Use\nrestore 17-10 HP.
+0x782870	48	Equipping it raises\nattack by 15
+0x7828A1	43	Steel axe (hagane no\nEquip it attack +14-17
+0x7828CD	47	Equipping it raises\nattack by 30
+0x7828FD	59	Boomerang (Buumeran)\nyour attack +44\nagainst far, near
+0x782CFD	42	Equipping it raises\ndefense by 12
+0x782D28	46	Equipping it raises\ndefense by 20
+0x782D57	40	Equipping it raises\ndefense by 37
+0x782D80	44	Equipping it raises\ndefense by 60
+0x7944A5	40	Equipping it raises\ndefense by 37
+0x7944CE	41	Iron mask (tetsu\nEquip it defense +12-10
+0x7A8CE8	42	Equipping it raises\nyour attack by 41
+0x7A8D13	59	Boomerang (Buumeran)\nyour attack +44\nagainst far, near
+0x7A8D4F	48	Equipping it raises\nattack by 15
+0x7E3EEA	44	Equipping it raises\ndefense by 60
+0x7E3F17	46	Equipping it raises\ndefense by 45
+0x7E3F46	43	Equipping it raises\ndefense by 45
+0x808A71	46	Equipping it raises\ndefense by 45
+0x808AA0	42	Equipping it raises\ndefense by 55
+0x808ACB	43	Equipping it raises\ndefense by 45
+0x808AF7	44	Equipping it raises\ndefense by 60
+0x88A804	42	Equipping it raises\ndefense by 70
+0x88A82F	44	Equipping it raises\ndefense by 55
+0x88A85C	45	Equipping it raises\ndefense by 70
+0x88A88A	44	Equipping it raises\ndefense by 60
+0x8AA0A5	42	Equipping it raises\ndefense by 70
+0x8AA0D0	42	Equipping it raises\ndefense by 55
+0x8AA0FB	43	Equipping it raises\ndefense by 68
+0x8AA127	45	Equipping it raises\ndefense by 70
+0x8ADDB0	14	waka-chan
+0x8ADDBF	14	uri-chan
+0x8ADDCE	14	oka-chan
+0x8ADDDD	14	naga-chan
+0x8ADDEC	14	san-chan
+0x8ADDFB	14	yon-chan
+0x8ADE0A	14	gon-chan
+0x8AEEF5	4	Mag
+0x8AEEFA	6	Flee
+0x8AEF01	4	Item
+0x8AEF06	8	Shadow
+0x8AEF0F	4	Def
+0x8B178B	8	Tomohon
+0x8B1794	8	Traveler
+0x8B179D	14	Hero's Barzan
+0x8B17AC	8	Onada
+0x8B17BF	8	Bite
+0x8B17DD	6	Atk
+0x8B17E4	6	DefPwr
+0x8B17EB	6	Speed
+0x8BA4A0	34	Equipping it raises\ndefense by 16
+0x8BA4C3	42	Equipping it raises\ndefense by 70
+0x8BA4EE	44	Equipping it raises\ndefense by 55
+0x8BA51B	45	Equipping it raises\ndefense by 83
+0x8CD949	37	However @[10] full\nand cannot receive @[11]
+0x8CD9CD	15	Throw something
+0x8CD9DD	15	What to throw ?
+0x8CD9ED	15	@[12]withokay?
+0x8E09CF	49	Dragon Claw (Ryu\nUsing it\nfor short time speed
+0x8E0A01	47	Dragon Jaw (Ryu\nUse in battle\nfor short time
+0x8E0A31	53	Dragon Scales (Ryu no\nUse in battle\ndefense [12]x.
+0x8E15C0	44	Equipping it raises\ndefense by 60
+0x8E15ED	42	Equipping it raises\ndefense by 70
+0x8E1618	44	Equipping it raises\ndefense by 55
+0x8E1645	45	Equipping it raises\ndefense by 83
+0x940DAE	14	waka-chan
+0x940DBD	14	uri-chan
+0x940DCC	14	oka-chan
+0x940DDB	14	naga-chan
+0x940DEA	14	san-chan
+0x940DF9	14	yon-chan
+0x940E08	14	gon-chan
+0x941EFF	4	Mag
+0x941F04	6	Flee
+0x941F0B	4	Item
+0x941F10	8	Shadow
+0x941F19	4	Def
+0x94478B	8	Tomohon
+0x944794	8	Traveler
+0x94479D	14	Hero's Barzan
+0x9447AC	8	Onada
+0x9447BF	8	Bite
+0x9447DD	6	Atk
+0x9447E4	6	DefPwr
+0x9447EB	6	Speed
+0x977FAE	14	waka-chan
+0x977FBD	14	uri-chan
+0x977FCC	14	oka-chan
+0x977FDB	14	naga-chan
+0x977FEA	14	san-chan
+0x977FF9	14	yon-chan
+0x978008	14	gon-chan
+0x9790FF	4	Mag
+0x979104	6	Flee
+0x97910B	4	Item
+0x979110	8	Shadow
+0x979119	4	Def
+0x97B98B	8	Tomohon
+0x97B994	8	Traveler
+0x97B99D	14	Hero's Barzan
+0x97B9AC	8	Onada
+0x97B9BF	8	Bite
+0x97B9DD	6	Atk
+0x97B9E4	6	DefPwr
+0x97B9EB	6	Speed
+0x98A5AE	14	waka-chan
+0x98A5BD	14	uri-chan
+0x98A5CC	14	oka-chan
+0x98A5DB	14	naga-chan
+0x98A5EA	14	san-chan
+0x98A5F9	14	yon-chan
+0x98A608	14	gon-chan
+0x98B6FF	4	Mag
+0x98B704	6	Flee
+0x98B70B	4	Item
+0x98B710	8	Shadow
+0x98B719	4	Def
+0x98DF8B	8	Tomohon
+0x98DF94	8	Traveler
+0x98DF9D	14	Hero's Barzan
+0x98DFAC	8	Onada
+0x98DFBF	8	Bite
+0x98DFDD	6	Atk
+0x98DFE4	6	DefPwr
+0x98DFEB	6	Speed
+0x99CBAE	14	waka-chan
+0x99CBBD	14	uri-chan
+0x99CBCC	14	oka-chan
+0x99CBDB	14	naga-chan
+0x99CBEA	14	san-chan
+0x99CBF9	14	yon-chan
+0x99CC08	14	gon-chan
+0x99DCFF	4	Mag
+0x99DD04	6	Flee
+0x99DD0B	4	Item
+0x99DD10	8	Shadow
+0x99DD19	4	Def
+0x9A058B	8	Tomohon
+0x9A0594	8	Traveler
+0x9A059D	14	Hero's Barzan
+0x9A05AC	8	Onada
+0x9A05BF	8	Bite
+0x9A05DD	6	Atk
+0x9A05E4	6	DefPwr
+0x9A05EB	6	Speed
+0x9AF1AE	14	waka-chan
+0x9AF1BD	14	uri-chan
+0x9AF1CC	14	oka-chan
+0x9AF1DB	14	naga-chan
+0x9AF1EA	14	san-chan
+0x9AF1F9	14	yon-chan
+0x9AF208	14	gon-chan
+0x9B02FF	4	Mag
+0x9B0304	6	Flee
+0x9B030B	4	Item
+0x9B0310	8	Shadow
+0x9B0319	4	Def
+0x9B2B8B	8	Tomohon
+0x9B2B94	8	Traveler
+0x9B2B9D	14	Hero's Barzan
+0x9B2BAC	8	Onada
+0x9B2BBF	8	Bite
+0x9B2BDD	6	Atk
+0x9B2BE4	6	DefPwr
+0x9B2BEB	6	Speed
+0x9C17AE	14	waka-chan
+0x9C17BD	14	uri-chan
+0x9C17CC	14	oka-chan
+0x9C17DB	14	naga-chan
+0x9C17EA	14	san-chan
+0x9C17F9	14	yon-chan
+0x9C1808	14	gon-chan
+0x9C28FF	4	Mag
+0x9C2904	6	Flee
+0x9C290B	4	Item
+0x9C2910	8	Shadow
+0x9C2919	4	Def
+0x9C518B	8	Tomohon
+0x9C5194	8	Traveler
+0x9C519D	14	Hero's Barzan
+0x9C51AC	8	Onada
+0x9C51BF	8	Bite
+0x9C51DD	6	Atk
+0x9C51E4	6	DefPwr
+0x9C51EB	6	Speed
+0x9D3DAE	14	waka-chan
+0x9D3DBD	14	uri-chan
+0x9D3DCC	14	oka-chan
+0x9D3DDB	14	naga-chan
+0x9D3DEA	14	san-chan
+0x9D3DF9	14	yon-chan
+0x9D3E08	14	gon-chan
+0x9D4EFF	4	Mag
+0x9D4F04	6	Flee
+0x9D4F0B	4	Item
+0x9D4F10	8	Shadow
+0x9D4F19	4	Def
+0x9D778B	8	Tomohon
+0x9D7794	8	Traveler
+0x9D779D	14	Hero's Barzan
+0x9D77AC	8	Onada
+0x9D77BF	8	Bite
+0x9D77DD	6	Atk
+0x9D77E4	6	DefPwr
+0x9D77EB	6	Speed
+0x9E63AE	14	waka-chan
+0x9E63BD	14	uri-chan
+0x9E63CC	14	oka-chan
+0x9E63DB	14	naga-chan
+0x9E63EA	14	san-chan
+0x9E63F9	14	yon-chan
+0x9E6408	14	gon-chan
+0x9E74FF	4	Mag
+0x9E7504	6	Flee
+0x9E750B	4	Item
+0x9E7510	8	Shadow
+0x9E7519	4	Def
+0x9E9D8B	8	Tomohon
+0x9E9D94	8	Traveler
+0x9E9D9D	14	Hero's Barzan
+0x9E9DAC	8	Onada
+0x9E9DBF	8	Bite
+0x9E9DDD	6	Atk
+0x9E9DE4	6	DefPwr
+0x9E9DEB	6	Speed
+0x9F89AE	14	waka-chan
+0x9F89BD	14	uri-chan
+0x9F89CC	14	oka-chan
+0x9F89DB	14	naga-chan
+0x9F89EA	14	san-chan
+0x9F89F9	14	yon-chan
+0x9F8A08	14	gon-chan
+0x9F9AFF	4	Mag
+0x9F9B04	6	Flee
+0x9F9B0B	4	Item
+0x9F9B10	8	Shadow
+0x9F9B19	4	Def
+0x9FC38B	8	Tomohon
+0x9FC394	8	Traveler
+0x9FC39D	14	Hero's Barzan
+0x9FC3AC	8	Onada
+0x9FC3BF	8	Bite
+0x9FC3DD	6	Atk
+0x9FC3E4	6	DefPwr
+0x9FC3EB	6	Speed
+0xA0AFAE	14	waka-chan
+0xA0AFBD	14	uri-chan
+0xA0AFCC	14	oka-chan
+0xA0AFDB	14	naga-chan
+0xA0AFEA	14	san-chan
+0xA0AFF9	14	yon-chan
+0xA0B008	14	gon-chan
+0xA0C0FF	4	Mag
+0xA0C104	6	Flee
+0xA0C10B	4	Item
+0xA0C110	8	Shadow
+0xA0C119	4	Def
+0xA0E98B	8	Tomohon
+0xA0E994	8	Traveler
+0xA0E99D	14	Hero's Barzan
+0xA0E9AC	8	Onada
+0xA0E9BF	8	Bite
+0xA0E9DD	6	Atk
+0xA0E9E4	6	DefPwr
+0xA0E9EB	6	Speed
+0xA1D5B0	14	waka-chan
+0xA1D5BF	14	uri-chan
+0xA1D5CE	14	oka-chan
+0xA1D5DD	14	naga-chan
+0xA1D5EC	14	san-chan
+0xA1D5FB	14	yon-chan
+0xA1D60A	14	gon-chan
+0xA1E6F5	4	Mag
+0xA1E6FA	6	Flee
+0xA1E701	4	Item
+0xA1E706	8	Shadow
+0xA1E70F	4	Def
+0xA20F8B	8	Tomohon
+0xA20F94	8	Traveler
+0xA20F9D	14	Hero's Barzan
+0xA20FAC	8	Onada
+0xA20FBF	8	Bite
+0xA20FDD	6	Atk
+0xA20FE4	6	DefPwr
+0xA20FEB	6	Speed
+0xA421AE	14	waka-chan
+0xA421BD	14	uri-chan
+0xA421CC	14	oka-chan
+0xA421DB	14	naga-chan
+0xA421EA	14	san-chan
+0xA421F9	14	yon-chan
+0xA42208	14	gon-chan
+0xA432FF	4	Mag
+0xA43304	6	Flee
+0xA4330B	4	Item
+0xA43310	8	Shadow
+0xA43319	4	Def
+0xA45B8B	8	Tomohon
+0xA45B94	8	Traveler
+0xA45B9D	14	Hero's Barzan
+0xA45BAC	8	Onada
+0xA45BBF	8	Bite
+0xA45BDD	6	Atk
+0xA45BE4	6	DefPwr
+0xA45BEB	6	Speed
+0xA547AE	14	waka-chan
+0xA547BD	14	uri-chan
+0xA547CC	14	oka-chan
+0xA547DB	14	naga-chan
+0xA547EA	14	san-chan
+0xA547F9	14	yon-chan
+0xA54808	14	gon-chan
+0xA558FF	4	Mag
+0xA55904	6	Flee
+0xA5590B	4	Item
+0xA55910	8	Shadow
+0xA55919	4	Def
+0xA5818B	8	Tomohon
+0xA58194	8	Traveler
+0xA5819D	14	Hero's Barzan
+0xA581AC	8	Onada
+0xA581BF	8	Bite
+0xA581DD	6	Atk
+0xA581E4	6	DefPwr
+0xA581EB	6	Speed
+0xA66DAE	14	waka-chan
+0xA66DBD	14	uri-chan
+0xA66DCC	14	oka-chan
+0xA66DDB	14	naga-chan
+0xA66DEA	14	san-chan
+0xA66DF9	14	yon-chan
+0xA66E08	14	gon-chan
+0xA67EFF	4	Mag
+0xA67F04	6	Flee
+0xA67F0B	4	Item
+0xA67F10	8	Shadow
+0xA67F19	4	Def
+0xA6A78B	8	Tomohon
+0xA6A794	8	Traveler
+0xA6A79D	14	Hero's Barzan
+0xA6A7AC	8	Onada
+0xA6A7BF	8	Bite
+0xA6A7DD	6	Atk
+0xA6A7E4	6	DefPwr
+0xA6A7EB	6	Speed
+0xA793AE	14	waka-chan
+0xA793BD	14	uri-chan
+0xA793CC	14	oka-chan
+0xA793DB	14	naga-chan
+0xA793EA	14	san-chan
+0xA793F9	14	yon-chan
+0xA79408	14	gon-chan
+0xA7A4FF	4	Mag
+0xA7A504	6	Flee
+0xA7A50B	4	Item
+0xA7A510	8	Shadow
+0xA7A519	4	Def
+0xA7CD8B	8	Tomohon
+0xA7CD94	8	Traveler
+0xA7CD9D	14	Hero's Barzan
+0xA7CDAC	8	Onada
+0xA7CDBF	8	Bite
+0xA7CDDD	6	Atk
+0xA7CDE4	6	DefPwr
+0xA7CDEB	6	Speed
+0xA8B9AE	14	waka-chan
+0xA8B9BD	14	uri-chan
+0xA8B9CC	14	oka-chan
+0xA8B9DB	14	naga-chan
+0xA8B9EA	14	san-chan
+0xA8B9F9	14	yon-chan
+0xA8BA08	14	gon-chan
+0xA8CAFF	4	Mag
+0xA8CB04	6	Flee
+0xA8CB0B	4	Item
+0xA8CB10	8	Shadow
+0xA8CB19	4	Def
+0xA8F38B	8	Tomohon
+0xA8F394	8	Traveler
+0xA8F39D	14	Hero's Barzan
+0xA8F3AC	8	Onada
+0xA8F3BF	8	Bite
+0xA8F3DD	6	Atk
+0xA8F3E4	6	DefPwr
+0xA8F3EB	6	Speed
+0xA9DFAE	14	waka-chan
+0xA9DFBD	14	uri-chan
+0xA9DFCC	14	oka-chan
+0xA9DFDB	14	naga-chan
+0xA9DFEA	14	san-chan
+0xA9DFF9	14	yon-chan
+0xA9E008	14	gon-chan
+0xA9F0FF	4	Mag
+0xA9F104	6	Flee
+0xA9F10B	4	Item
+0xA9F110	8	Shadow
+0xA9F119	4	Def
+0xAA198B	8	Tomohon
+0xAA1994	8	Traveler
+0xAA199D	14	Hero's Barzan
+0xAA19AC	8	Onada
+0xAA19BF	8	Bite
+0xAA19DD	6	Atk
+0xAA19E4	6	DefPwr
+0xAA19EB	6	Speed
+0xAB05B0	14	waka-chan
+0xAB05BF	14	uri-chan
+0xAB05CE	14	oka-chan
+0xAB05DD	14	naga-chan
+0xAB05EC	14	san-chan
+0xAB05FB	14	yon-chan
+0xAB060A	14	gon-chan
+0xAB16F5	4	Mag
+0xAB16FA	6	Flee
+0xAB1701	4	Item
+0xAB1706	8	Shadow
+0xAB170F	4	Def
+0xAB3F8B	8	Tomohon
+0xAB3F94	8	Traveler
+0xAB3F9D	14	Hero's Barzan
+0xAB3FAC	8	Onada
+0xAB3FBF	8	Bite
+0xAB3FDD	6	Atk
+0xAB3FE4	6	DefPwr
+0xAB3FEB	6	Speed
+0xAC2BAE	14	waka-chan
+0xAC2BBD	14	uri-chan
+0xAC2BCC	14	oka-chan
+0xAC2BDB	14	naga-chan
+0xAC2BEA	14	san-chan
+0xAC2BF9	14	yon-chan
+0xAC2C08	14	gon-chan
+0xAC3CFF	4	Mag
+0xAC3D04	6	Flee
+0xAC3D0B	4	Item
+0xAC3D10	8	Shadow
+0xAC3D19	4	Def
+0xAC658B	8	Tomohon
+0xAC6594	8	Traveler
+0xAC659D	14	Hero's Barzan
+0xAC65AC	8	Onada
+0xAC65BF	8	Bite
+0xAC65DD	6	Atk
+0xAC65E4	6	DefPwr
+0xAC65EB	6	Speed
+0xAD51AE	14	waka-chan
+0xAD51BD	14	uri-chan
+0xAD51CC	14	oka-chan
+0xAD51DB	14	naga-chan
+0xAD51EA	14	san-chan
+0xAD51F9	14	yon-chan
+0xAD5208	14	gon-chan
+0xAD62FF	4	Mag
+0xAD6304	6	Flee
+0xAD630B	4	Item
+0xAD6310	8	Shadow
+0xAD6319	4	Def
+0xAD8B8B	8	Tomohon
+0xAD8B94	8	Traveler
+0xAD8B9D	14	Hero's Barzan
+0xAD8BAC	8	Onada
+0xAD8BBF	8	Bite
+0xAD8BDD	6	Atk
+0xAD8BE4	6	DefPwr
+0xAD8BEB	6	Speed
+0xAE77AE	14	waka-chan
+0xAE77BD	14	uri-chan
+0xAE77CC	14	oka-chan
+0xAE77DB	14	naga-chan
+0xAE77EA	14	san-chan
+0xAE77F9	14	yon-chan
+0xAE7808	14	gon-chan
+0xAE88FF	4	Mag
+0xAE8904	6	Flee
+0xAE890B	4	Item
+0xAE8910	8	Shadow
+0xAE8919	4	Def
+0xAEB18B	8	Tomohon
+0xAEB194	8	Traveler
+0xAEB19D	14	Hero's Barzan
+0xAEB1AC	8	Onada
+0xAEB1BF	8	Bite
+0xAEB1DD	6	Atk
+0xAEB1E4	6	DefPwr
+0xAEB1EB	6	Speed
+0xAF9DAE	14	waka-chan
+0xAF9DBD	14	uri-chan
+0xAF9DCC	14	oka-chan
+0xAF9DDB	14	naga-chan
+0xAF9DEA	14	san-chan
+0xAF9DF9	14	yon-chan
+0xAF9E08	14	gon-chan
+0xAFAEFF	4	Mag
+0xAFAF04	6	Flee
+0xAFAF0B	4	Item
+0xAFAF10	8	Shadow
+0xAFAF19	4	Def
+0xAFD78B	8	Tomohon
+0xAFD794	8	Traveler
+0xAFD79D	14	Hero's Barzan
+0xAFD7AC	8	Onada
+0xAFD7BF	8	Bite
+0xAFD7DD	6	Atk
+0xAFD7E4	6	DefPwr
+0xAFD7EB	6	Speed
+0xB0C3AE	14	waka-chan
+0xB0C3BD	14	uri-chan
+0xB0C3CC	14	oka-chan
+0xB0C3DB	14	naga-chan
+0xB0C3EA	14	san-chan
+0xB0C3F9	14	yon-chan
+0xB0C408	14	gon-chan
+0xB0D4FF	4	Mag
+0xB0D504	6	Flee
+0xB0D50B	4	Item
+0xB0D510	8	Shadow
+0xB0D519	4	Def
+0xB0FD8B	8	Tomohon
+0xB0FD94	8	Traveler
+0xB0FD9D	14	Hero's Barzan
+0xB0FDAC	8	Onada
+0xB0FDBF	8	Bite
+0xB0FDDD	6	Atk
+0xB0FDE4	6	DefPwr
+0xB0FDEB	6	Speed
+0xB1292D	34	However, @[10]\nand must drop
+0xB12950	41	@[10]\nstone statue hadswitch
+0xB1297A	17	press the switch?
+0xB1BADC	17	help Onada?
+0xB1BB57	21	Onada ispowerful fell
+0xB1E9B0	14	waka-chan
+0xB1E9BF	14	uri-chan
+0xB1E9CE	14	oka-chan
+0xB1E9DD	14	naga-chan
+0xB1E9EC	14	san-chan
+0xB1E9FB	14	yon-chan
+0xB1EA0A	14	gon-chan
+0xB1FAF5	4	Mag
+0xB1FAFA	6	Flee
+0xB1FB01	4	Item
+0xB1FB06	8	Shadow
+0xB1FB0F	4	Def
+0xB2238B	8	Tomohon
+0xB22394	8	Traveler
+0xB2239D	14	Hero's Barzan
+0xB223AC	8	Onada
+0xB223BF	8	Bite
+0xB223DD	6	Atk
+0xB223E4	6	DefPwr
+0xB223EB	6	Speed
+0xB30FAE	14	waka-chan
+0xB30FBD	14	uri-chan
+0xB30FCC	14	oka-chan
+0xB30FDB	14	naga-chan
+0xB30FEA	14	san-chan
+0xB30FF9	14	yon-chan
+0xB31008	14	gon-chan
+0xB320FF	4	Mag
+0xB32104	6	Flee
+0xB3210B	4	Item
+0xB32110	8	Shadow
+0xB32119	4	Def
+0xB3498B	8	Tomohon
+0xB34994	8	Traveler
+0xB3499D	14	Hero's Barzan
+0xB349AC	8	Onada
+0xB349BF	8	Bite
+0xB349DD	6	Atk
+0xB349E4	6	DefPwr
+0xB349EB	6	Speed
+0xB435AE	14	waka-chan
+0xB435BD	14	uri-chan
+0xB435CC	14	oka-chan
+0xB435DB	14	naga-chan
+0xB435EA	14	san-chan
+0xB435F9	14	yon-chan
+0xB43608	14	gon-chan
+0xB446FF	4	Mag
+0xB44704	6	Flee
+0xB4470B	4	Item
+0xB44710	8	Shadow
+0xB44719	4	Def
+0xB46F8B	8	Tomohon
+0xB46F94	8	Traveler
+0xB46F9D	14	Hero's Barzan
+0xB46FAC	8	Onada
+0xB46FBF	8	Bite
+0xB46FDD	6	Atk
+0xB46FE4	6	DefPwr
+0xB46FEB	6	Speed
+0xB55BAE	14	waka-chan
+0xB55BBD	14	uri-chan
+0xB55BCC	14	oka-chan
+0xB55BDB	14	naga-chan
+0xB55BEA	14	san-chan
+0xB55BF9	14	yon-chan
+0xB55C08	14	gon-chan
+0xB56CFF	4	Mag
+0xB56D04	6	Flee
+0xB56D0B	4	Item
+0xB56D10	8	Shadow
+0xB56D19	4	Def
+0xB5958B	8	Tomohon
+0xB59594	8	Traveler
+0xB5959D	14	Hero's Barzan
+0xB595AC	8	Onada
+0xB595BF	8	Bite
+0xB595DD	6	Atk
+0xB595E4	6	DefPwr
+0xB595EB	6	Speed
+0xB5BF7F	21	so\nI can't help you..
+0xB5BFB1	21	so\nI can't help you..
+0xB5BFE3	21	so\nI can't help you..
+0xB5C015	21	so\nI can't help you..
+0xB5C047	21	so\nI can't help you..
+0xB5C079	21	so\nI can't help you..
+0xB5C0AB	21	so\nI can't help you..
+0xB5C0DD	21	so\nI can't help you..
+0xB681AE	14	waka-chan
+0xB681BD	14	uri-chan
+0xB681CC	14	oka-chan
+0xB681DB	14	naga-chan
+0xB681EA	14	san-chan
+0xB681F9	14	yon-chan
+0xB68208	14	gon-chan
+0xB692FF	4	Mag
+0xB69304	6	Flee
+0xB6930B	4	Item
+0xB69310	8	Shadow
+0xB69319	4	Def
+0xB6BB8B	8	Tomohon
+0xB6BB94	8	Traveler
+0xB6BB9D	14	Hero's Barzan
+0xB6BBAC	8	Onada
+0xB6BBBF	8	Bite
+0xB6BBDD	6	Atk
+0xB6BBE4	6	DefPwr
+0xB6BBEB	6	Speed
+0xB7A7B0	14	waka-chan
+0xB7A7BF	14	uri-chan
+0xB7A7CE	14	oka-chan
+0xB7A7DD	14	naga-chan
+0xB7A7EC	14	san-chan
+0xB7A7FB	14	yon-chan
+0xB7A80A	14	gon-chan
+0xB7B8F5	4	Mag
+0xB7B8FA	6	Flee
+0xB7B901	4	Item
+0xB7B906	8	Shadow
+0xB7B90F	4	Def
+0xB7E18B	8	Tomohon
+0xB7E194	8	Traveler
+0xB7E19D	14	Hero's Barzan
+0xB7E1AC	8	Onada
+0xB7E1BF	8	Bite
+0xB7E1DD	6	Atk
+0xB7E1E4	6	DefPwr
+0xB7E1EB	6	Speed
+0xB8CDAE	14	waka-chan
+0xB8CDBD	14	uri-chan
+0xB8CDCC	14	oka-chan
+0xB8CDDB	14	naga-chan
+0xB8CDEA	14	san-chan
+0xB8CDF9	14	yon-chan
+0xB8CE08	14	gon-chan
+0xB8DEFF	4	Mag
+0xB8DF04	6	Flee
+0xB8DF0B	4	Item
+0xB8DF10	8	Shadow
+0xB8DF19	4	Def
+0xB9078B	8	Tomohon
+0xB90794	8	Traveler
+0xB9079D	14	Hero's Barzan
+0xB907AC	8	Onada
+0xB907BF	8	Bite
+0xB907DD	6	Atk
+0xB907E4	6	DefPwr
+0xB907EB	6	Speed
+0xC00A64	26	Production/Direction Kudo
+0xC00A7F	41	producerAoyamaHideji\nKoyamaToshinori
+0xC00AA9	21	directorKajinoRyutaro
+0xC00ABF	50	character design\nSuzukiJunichi\n(Seiproject)
+0xC00AF2	47	map design\nHonmaTomoki\n(Seiproject)
+0xC00B22	49	scenario message\nEnomotoKazuo\n(Seiproject)
+0xC00B54	30	chief programmer\nKikuchiKenji
+0xC00B73	41	programmerAbeRiye\nWakabayashiTetsuya
+0xC00BDC	41	designerItoMaki\nMukaiYumi
+0xC00C06	32	technical advisor\nTodaMasahiro
+0xC00C27	31	sound director\nTakimotoRiichiro
+0xC00D3B	36	burning publishers\nIPA
+0xC00D60	53	title logo design\nShimadaHideaki\n(BGS)
+0xC00D96	43	assistantNakamuraNanae\nNishinoMiho
+0xC00DC2	41	assistantNakazawaEimi\nKanazawaMasako
+0xC00DEC	21	Cooperation
+0xC00E02	42	Cooperation\nMatsumoto Tsuneo\n(Garamel Mama)
+0xC00E2D	47	special thanks\nSakuma Akira\nMasuda Sho
+0xc00e5d	41	{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Omagari\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Takahisa\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Akamatsu\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Naoto
+0xc00e87	41	{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Matsuo\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Hiroyuki\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Kitade\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Kazuhiko
+0xc00eb1	41	{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Chiba\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Keiichi\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Nakahara\n{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}{1A}Kazuhiko
+0xC00EDB	51	special thanks\nYasudaKeigo\nWakiMasanori
+0xC00FB6	50	special thanks\nFujiiYasuharu\nKobayashiIsamu
+0xC0103D	37	executive producer\nNakamotoShinichi
+0xC01063	18	planSeiproject
+0xC323AE	14	waka-chan
+0xC323BD	14	uri-chan
+0xC323CC	14	oka-chan
+0xC323DB	14	naga-chan
+0xC323EA	14	san-chan
+0xC323F9	14	yon-chan
+0xC32408	14	gon-chan
+0xC334FF	4	Mag
+0xC33504	6	Flee
+0xC3350B	4	Item
+0xC33510	8	Shadow
+0xC33519	4	Def
+0xC35D8B	8	Tomohon
+0xC35D94	8	Traveler
+0xC35D9D	14	Hero's Barzan
+0xC35DAC	8	Onada
+0xC35DBF	8	Bite
+0xC35DDD	6	Atk
+0xC35DE4	6	DefPwr
+0xC35DEB	6	Speed
+0xC449AE	14	waka-chan
+0xC449BD	14	uri-chan
+0xC449CC	14	oka-chan
+0xC449DB	14	naga-chan
+0xC449EA	14	san-chan
+0xC449F9	14	yon-chan
+0xC44A08	14	gon-chan
+0xC45AFF	4	Mag
+0xC45B04	6	Flee
+0xC45B0B	4	Item
+0xC45B10	8	Shadow
+0xC45B19	4	Def
+0xC4838B	8	Tomohon
+0xC48394	8	Traveler
+0xC4839D	14	Hero's Barzan
+0xC483AC	8	Onada
+0xC483BF	8	Bite
+0xC483DD	6	Atk
+0xC483E4	6	DefPwr
+0xC483EB	6	Speed
+0xC56FAE	14	waka-chan
+0xC56FBD	14	uri-chan
+0xC56FCC	14	oka-chan
+0xC56FDB	14	naga-chan
+0xC56FEA	14	san-chan
+0xC56FF9	14	yon-chan
+0xC57008	14	gon-chan
+0xC580EB	4	Mag
+0xC580F0	6	Flee
+0xC580F7	4	Item
+0xC580FC	8	Shadow
+0xC58105	4	Def
+0xC5A98B	8	Tomohon
+0xC5A994	8	Traveler
+0xC5A99D	14	Hero's Barzan
+0xC5A9AC	8	Onada
+0xC5A9BF	8	Bite
+0xC5A9DD	6	Atk
+0xC5A9E4	6	DefPwr
+0xC5A9EB	6	Speed
+0xC695AE	14	waka-chan
+0xC695BD	14	uri-chan
+0xC695CC	14	oka-chan
+0xC695DB	14	naga-chan
+0xC695EA	14	san-chan
+0xC695F9	14	yon-chan
+0xC69608	14	gon-chan
+0xC6A6FF	4	Mag
+0xC6A704	6	Flee
+0xC6A70B	4	Item
+0xC6A710	8	Shadow
+0xC6A719	4	Def
+0xC6CF8B	8	Tomohon
+0xC6CF94	8	Traveler
+0xC6CF9D	14	Hero's Barzan
+0xC6CFAC	8	Onada
+0xC6CFBF	8	Bite
+0xC6CFDD	6	Atk
+0xC6CFE4	6	DefPwr
+0xC6CFEB	6	Speed
+0xC7BBB0	14	waka-chan
+0xC7BBBF	14	uri-chan
+0xC7BBCE	14	oka-chan
+0xC7BBDD	14	naga-chan
+0xC7BBEC	14	san-chan
+0xC7BBFB	14	yon-chan
+0xC7BC0A	14	gon-chan
+0xC7CCF5	4	Mag
+0xC7CCFA	6	Flee
+0xC7CD01	4	Item
+0xC7CD06	8	Shadow
+0xC7CD0F	4	Def
+0xC7F58B	8	Tomohon
+0xC7F594	8	Traveler
+0xC7F59D	14	Hero's Barzan
+0xC7F5AC	8	Onada
+0xC7F5BF	8	Bite
+0xC7F5DD	6	Atk
+0xC7F5E4	6	DefPwr
+0xC7F5EB	6	Speed
+0xD211AE	14	waka-chan
+0xD211BD	14	uri-chan
+0xD211CC	14	oka-chan
+0xD211DB	14	naga-chan
+0xD211EA	14	san-chan
+0xD211F9	14	yon-chan
+0xD21208	14	gon-chan
+0xD222FF	4	Mag
+0xD22304	6	Flee
+0xD2230B	4	Item
+0xD22310	8	Shadow
+0xD22319	4	Def
+0xD24B8B	8	Tomohon
+0xD24B94	8	Traveler
+0xD24B9D	14	Hero's Barzan
+0xD24BAC	8	Onada
+0xD24BBF	8	Bite
+0xD24BDD	6	Atk
+0xD24BE4	6	DefPwr
+0xD24BEB	6	Speed
+0xD8F5AE	14	waka-chan
+0xD8F5BD	14	uri-chan
+0xD8F5CC	14	oka-chan
+0xD8F5DB	14	naga-chan
+0xD8F5EA	14	san-chan
+0xD8F5F9	14	yon-chan
+0xD8F608	14	gon-chan
+0xD906FF	4	Mag
+0xD90704	6	Flee
+0xD9070B	4	Item
+0xD90710	8	Shadow
+0xD90719	4	Def
+0xD92F8B	8	Tomohon
+0xD92F94	8	Traveler
+0xD92F9D	14	Hero's Barzan
+0xD92FAC	8	Onada
+0xD92FBF	8	Bite
+0xD92FDD	6	Atk
+0xD92FE4	6	DefPwr
+0xD92FEB	6	Speed
+0xDA1BAE	14	waka-chan
+0xDA1BBD	14	uri-chan
+0xDA1BCC	14	oka-chan
+0xDA1BDB	14	naga-chan
+0xDA1BEA	14	san-chan
+0xDA1BF9	14	yon-chan
+0xDA1C08	14	gon-chan
+0xDA2CFF	4	Mag
+0xDA2D04	6	Flee
+0xDA2D0B	4	Item
+0xDA2D10	8	Shadow
+0xDA2D19	4	Def
+0xDA558B	8	Tomohon
+0xDA5594	8	Traveler
+0xDA559D	14	Hero's Barzan
+0xDA55AC	8	Onada
+0xDA55BF	8	Bite
+0xDA55DD	6	Atk
+0xDA55E4	6	DefPwr
+0xDA55EB	6	Speed
+0xDC67AE	14	waka-chan
+0xDC67BD	14	uri-chan
+0xDC67CC	14	oka-chan
+0xDC67DB	14	naga-chan
+0xDC67EA	14	san-chan
+0xDC67F9	14	yon-chan
+0xDC6808	14	gon-chan
+0xDC78FF	4	Mag
+0xDC7904	6	Flee
+0xDC790B	4	Item
+0xDC7910	8	Shadow
+0xDC7919	4	Def
+0xDCA18B	8	Tomohon
+0xDCA194	8	Traveler
+0xDCA19D	14	Hero's Barzan
+0xDCA1AC	8	Onada
+0xDCA1BF	8	Bite
+0xDCA1DD	6	Atk
+0xDCA1E4	6	DefPwr
+0xDCA1EB	6	Speed
+0x090639	12	Searching

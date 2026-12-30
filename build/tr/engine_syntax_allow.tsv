@@ -1,0 +1,13 @@
+# Engine-syntax allowances — reviewed, per-row exemptions for `build/engine_syntax.py`.
+# Format: offset<TAB>class<TAB>reason<TAB>expiry-card
+# class is one of: envelope | end_punct | drift | glyph
+#
+# A row passes ONLY if its offset AND class are listed here; anything else fails the gate.
+# The ledger is documentary for humans; it is not a wildcard. Do not add a row to turn a build
+# green — a lost glyph run with room is a writer defect (see the composer rule in AGENTS.md).
+#
+# The FIT-TAIL residue is NOT listed row-by-row: it is the END PUNCT "no room" class, bounded by
+# `--max-short 853` in rec_assemble.sh (853 on the 2026-12-04 build). If that number grows, the
+# gate fails and the new rows must be explained (card: WRITE-2 / fitter reserve-tail).
+#
+# offset	class	reason	expiry

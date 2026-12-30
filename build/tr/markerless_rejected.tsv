@@ -1,0 +1,53 @@
+offset	src_bytes	en	reason
+0x25042B	20	Select a file\nto load.[1B]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x25044D	8	Loaded.[1B]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x250456	9	Cannot load.[1B]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x231ae7	29	@M used\ntelepathy.[1B]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x12D11D	14	Rozomig now\nno use[1B]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x133F53	67	@[10](@[12])\nLuck draws monsters near,\nso battles yield EXP.	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x3E4ACD	11	Ro[1F]nchi{1A}ane[14]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x3EE847	11	Hate{1A}Ro[11]ji, Ro	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x408EDD	7	Ro{1A}clear[14]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x4A212B	26	Drop [11], eat [10]\nseeds, [17]? [18]?{1A}	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x6C8204	10	Beat Roge{1A}Shi[14]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x7005ED	26	Drop [11], eat [10]\nseeds, [17]? [18]?{1A}	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0x7B8B5C	11	Rozo{1A}zo[14]dream[16]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0xC00823	73	\Voice Cast: {1A}Galaxy\nBanjou\nKishino {1A}Yukimasa\nInoue {1A}Amami	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0xDD5398	7	Ro{1A}hide[14]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0xDD5620	7	Ro{1A}confuse[14]	opcode-prefixed body: the first bytes are VM script opcodes (E0 xx), the string is its tail - writing English over the head destroys the script
+0xD06111	63	Wo[18] wo[19] wo, wo?\nWo? Wo--\n{1E}Wo[1F], wo? wo? Ah ha\nhee hee hu hu e eh o	BG tile map, not text: a constant non-SJIS palette byte in one lane (map_claim_gate.is_tile_map); English here draws as garbage tiles - the L1 strip, measured 2026-12-06, notes/l1_strip_root_cause_s41.md
+0x3E4ACD	11		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x3EE847	11		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x408EDD	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x440790	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x440812	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x440894	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x44584A	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x4458C8	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x44594A	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x4459C8	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x445A46	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C8204	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C821C	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C8234	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C824C	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C8264	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C82AC	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C82F4	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C830C	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C8324	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C833C	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C8354	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C836C	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C83B4	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C83CC	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C83E4	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C83FC	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C8414	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C842C	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C845C	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C8474	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x6C848C	10		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0x7B8B5C	11		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0xDD5398	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
+0xDD5620	7		bytecode romanized (s59 gate audit): pristine is VM script (e0 1a <kana operands> 14 00 / e0 31 41 ...); an ASCII rewrite replaces the e0 opcode itself. Left pristine.
